@@ -9,15 +9,19 @@ assent: "2004-11-21"
 
 # Care of Children Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 21 November 2004
+
+**Commencement:** see section 2
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+The Care of Children Act 2004 is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -426,7 +430,7 @@ If a child's father is not a guardian of the child just because of section [17(2
 
 <a id="DLM317424"></a>
 
-#### 20 Declaration that father is guardian because of section [17](#DLM317418)
+#### 20 Declaration that father is guardian because of section 17
 
 (1) A man who alleges that he is a guardian of a child because of section [17](#DLM317418) (other than because of an order under section [19](#DLM317422)) may apply to the Court for an order declaring that the man is a guardian of the child because of section [17](#DLM317418).
 
@@ -449,7 +453,7 @@ If a child's father is not a guardian of the child just because of section [17(2
 
 <a id="DLM317427"></a>
 
-#### 21 Who may appoint additional guardian under section [23](#DLM317431)
+#### 21 Who may appoint additional guardian under section 23
 
 (1) In this section, **appointment** means an appointment of an eligible spouse or partner of a parent as an additional guardian of a child under section [23](#DLM317431).
 
@@ -469,7 +473,7 @@ If a child's father is not a guardian of the child just because of section [17(2
 
 <a id="DLM317430"></a>
 
-#### 22 Restrictions on making appointments under section [23](#DLM317431)
+#### 22 Restrictions on making appointments under section 23
 
 (1) No appointment of an additional guardian of a child may be made under section [23](#DLM317431) if the child—
 
@@ -541,7 +545,7 @@ If a child's father is not a guardian of the child just because of section [17(2
 
 <a id="DLM317438"></a>
 
-#### 24 Declarations required by section [23(5)(a)](#DLM317431)
+#### 24 Declarations required by section 23(5)(a)
 
 The declarations required by section [23(5)(a)](#DLM317431) are statutory declarations by every person making the appointment and by the proposed additional guardian declaring—
 
@@ -560,7 +564,7 @@ The declarations required by section [23(5)(a)](#DLM317431) are statutory declar
 
 <a id="DLM317440"></a>
 
-#### 25 Appointments under section [23](#DLM317431) take effect on approval
+#### 25 Appointments under section 23 take effect on approval
 
 (1) An appointment under section [23](#DLM317431) takes effect only on the Registrar of a Family Court approving the form and declarations referred to in section [23(5)](#DLM317431).
 
@@ -673,7 +677,7 @@ The declarations required by section [23(5)(a)](#DLM317431) are statutory declar
 
 <a id="DLM317452"></a>
 
-#### 30 Concurrent jurisdiction under section [31](#DLM317453)
+#### 30 Concurrent jurisdiction under section 31
 
 (1) The following Courts have jurisdiction under section [31](#DLM317453):
 
@@ -917,7 +921,7 @@ The declarations required by section [23(5)(a)](#DLM317431) are statutory declar
 
 <a id="DLM317475"></a>
 
-#### 39 Purpose of sections [40 to 43](#DLM317476)
+#### 39 Purpose of sections 40 to 43
 
 The purpose of sections [40 to 43](#DLM317476) is to encourage parents, guardians, and donors to agree to their own arrangements for the child's care, development, and upbringing.
 
@@ -967,7 +971,7 @@ The purpose of sections [40 to 43](#DLM317476) is to encourage parents, guardian
 
 <a id="DLM317478"></a>
 
-#### 42 Definitions for section [41](#DLM317477)
+#### 42 Definitions for section 41
 
 In this section and section [41](#DLM317477),—
 
@@ -1030,7 +1034,7 @@ Sections [40(2)](#DLM317476) and [41(2)](#DLM317477) apply to an agreement even 
 
 <a id="DLM317492"></a>
 
-#### 45 [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) dispute resolution provisions apply to certain proceedings
+#### 45 Family Proceedings Act 1980 dispute resolution provisions apply to certain proceedings
 
 (1) This subsection applies to proceedings resulting from a spouse, civil union partner, or de facto partner applying for an order under this Act relating to the role of providing day-to-day care for a child of the marriage, civil union, or de facto relationship, or contact with a child of that kind, or both of those matters.
 
@@ -1207,7 +1211,7 @@ If a Court proposes to make a parenting order that does not give a parent the ro
 
 <a id="DLM317617"></a>
 
-#### 53 Orders in proceedings under [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722)
+#### 53 Orders in proceedings under Family Proceedings Act 1980
 
 (1) This section applies to a Court if it is a Family Court hearing or otherwise dealing with proceedings under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) for a separation order, an order declaring a marriage or civil union to be void *ab initio*, or an order dissolving a marriage or civil union.
 
@@ -1232,7 +1236,7 @@ If a Court proposes to make a parenting order that does not give a parent the ro
 
 <a id="DLM317620"></a>
 
-#### 54 Orders in proceedings under [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+#### 54 Orders in proceedings under Domestic Violence Act 1995
 
 (1) A Family Court hearing or otherwise dealing with proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) for a protection order may make any 1 or more of the following orders if it considers the order or orders necessary to protect the welfare and best interests of the child concerned:
 
@@ -1365,7 +1369,7 @@ In this section and sections [59 to 62](#DLM317638), unless the context otherwis
 
 <a id="DLM317639"></a>
 
-#### 60 Procedure for dealing with proceedings in section [59(1)](#DLM317638)
+#### 60 Procedure for dealing with proceedings in section 59(1)
 
 (1) In proceedings to which this section applies in accordance with section [59](#DLM317638) (the **proceedings**), the Court must, as soon as practicable,—
 
@@ -1398,7 +1402,7 @@ In this section and sections [59 to 62](#DLM317638), unless the context otherwis
 
 <a id="DLM317642"></a>
 
-#### 61 Matters relevant to question in section [60(4)](#DLM317639)
+#### 61 Matters relevant to question in section 60(4)
 
 In considering, for the purposes of section [60(4)](#DLM317639), whether a child will be safe if a violent party provides day-to-day care for, or has contact (other than supervised contact) with, the child, the Court must, so far as is practicable, have regard to the following matters:
 
@@ -1435,7 +1439,7 @@ In considering, for the purposes of section [60(4)](#DLM317639), whether a child
 
 <a id="DLM317645"></a>
 
-#### 63 Purpose and overview of sections [64 to 80](#DLM317646)
+#### 63 Purpose and overview of sections 64 to 80
 
 (1) The purpose of sections [64 to 80](#DLM317646) is to provide to the Court, and to parties to a parenting order, a range of options for making the order work.
 
@@ -1474,7 +1478,7 @@ In considering, for the purposes of section [60(4)](#DLM317639), whether a child
 
 <a id="DLM317648"></a>
 
-#### 66 Procedure for request under section [65(1)](#DLM317647) or [(2)](#DLM317647)
+#### 66 Procedure for request under section 65(1) or (2)
 
 The following sections of the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) apply, with the following and all other necessary modifications, to a request under section [65(1)](#DLM317647) or [(2)](#DLM317647) as if the request were one under section [9(1)](../1980/94-family-proceedings-act-1980.md#DLM40085) of that Act by a party to a marriage, civil union, or de facto relationship for counselling in respect of the marriage, civil union, or de facto relationship:
 
@@ -1492,7 +1496,7 @@ The following sections of the [Family Proceedings Act 1980](../1980/94-family-pr
 
 <a id="DLM317650"></a>
 
-#### 67 Registrar may decline requests for counselling and recommend instead applications under section [68](#DLM317651)
+#### 67 Registrar may decline requests for counselling and recommend instead applications under section 68
 
 (1) The Registrar may decline a request under section [65(1)](#DLM317647) that relates to a parenting order if he or she considers that arranging for the matter to be referred to a counsellor is unlikely to help the parties to resolve the dispute.
 
@@ -1529,7 +1533,7 @@ The following sections of the [Family Proceedings Act 1980](../1980/94-family-pr
 
 <a id="DLM317652"></a>
 
-#### 69 Court may require parties to attend for counselling or for hearing of application under section [68](#DLM317651)
+#### 69 Court may require parties to attend for counselling or for hearing of application under section 68
 
 (1) On an application for the purpose or on its own initiative, the Court may issue a summons requiring a person to attend at a time and place to be specified in the summons if the person fails to comply with—
 
@@ -1672,7 +1676,7 @@ The following sections of the [Family Proceedings Act 1980](../1980/94-family-pr
 
 (5) A faxed copy of a warrant in respect of which an authorisation granted under this section is in force must, for all purposes, be treated as if it were the warrant, and the provisions of this Act (for example, sections [75](#DLM317663) and [79](#DLM317669)) apply accordingly with all necessary modifications.
 
-(6) Without limiting any other enactment or rule of law, section [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) (which relates to the protection of members of the police for acts pursuant to process) applies in relation to a faxed copy of a warrant in respect of which an authorisation granted under this section is in force as if that faxed copy were the warrant.
+(6) Without limiting any other enactment or rule of law, [section 44](../2008/72-policing-act-2008.md#DLM1102245) of the Policing Act 2008 (which relates to protection of Police employees for acts pursuant to process) applies in relation to a faxed copy of a warrant in respect of which an authorisation granted under this section is in force as if that faxed copy were the warrant.
 
 (7) Subsection [(6)](#DLM317664) is for the avoidance of doubt.
 
@@ -1682,6 +1686,7 @@ The following sections of the [Family Proceedings Act 1980](../1980/94-family-pr
 
 - Section 76(1): substituted, on 20 September 2007, by [section 4(1)](../2007/44-care-of-children-amendment-act-2007.md#DLM968106) of the Care of Children Amendment Act 2007 (2007 No 44).
 - Section 76(3): substituted, on 20 September 2007, by [section 4(2)](../2007/44-care-of-children-amendment-act-2007.md#DLM968106) of the Care of Children Amendment Act 2007 (2007 No 44).
+- Section 76(6): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -1845,7 +1850,7 @@ Nothing in section [81](#DLM317673) prevents a Court from receiving evidence of 
 
 <a id="DLM317679"></a>
 
-#### 87 Costs of returning child: order for payment when warrant issued under section [72](#DLM317658)
+#### 87 Costs of returning child: order for payment when warrant issued under section 72
 
 (1) This section applies to a Court if, for the purpose of enforcing the role, conferred by an overseas parenting order that is registered in New Zealand, of providing day-to-day care for a child, the Court issues, or has issued, in relation to any child, a warrant under section [72](#DLM317658).
 
@@ -1945,7 +1950,7 @@ Depositions taken for the purposes of any of sections [72 to 76](#DLM317658) or 
 
 <a id="DLM317686"></a>
 
-#### 93 Restrictions on right to make request under section [92](#DLM317685)
+#### 93 Restrictions on right to make request under section 92
 
 (1) A request may not be made to the Registrar under section [92](#DLM317685) in respect of an order about the role of providing day-to-day care for, or about contact with, a child unless,—
 
@@ -2399,7 +2404,7 @@ Every application under section [102](#DLM317925) or section [112](#DLM317936) i
 
 <a id="DLM317946"></a>
 
-#### 121 Costs of returning child: order for payment or refund when order under section [105(2)](#DLM317928) applied for or made
+#### 121 Costs of returning child: order for payment or refund when order under section 105(2) applied for or made
 
 (1) A Court that makes an order under section [105(2)](#DLM317928) for the return of a child may, if it thinks just, make an order directing that the whole or part of any costs of (or incidental to) returning the child in accordance with the order (for example, the cost and travelling expenses of any necessary escort) must be paid by the person who removed the child to New Zealand.
 
@@ -2424,7 +2429,7 @@ Every application under section [102](#DLM317925) or section [112](#DLM317936) i
 
 <a id="DLM317947"></a>
 
-#### 122 Order under section [121](#DLM317946) may be lodged in High Court
+#### 122 Order under section 121 may be lodged in High Court
 
 (1) A copy of an order made under section [121](#DLM317946) may be lodged in the High Court.
 
@@ -2643,7 +2648,7 @@ In all proceedings under this Act (other than criminal proceedings, but includin
 
 <a id="DLM317964"></a>
 
-#### 134 Distribution, etc, of reports under sections [132](#DLM317962) and [133](#DLM317963)
+#### 134 Distribution, etc, of reports under sections 132 and 133
 
 (1) The Registrar of the Court must copy a report under section [132](#DLM317962) or section [133](#DLM317963) (the **report**)—
 
@@ -2669,7 +2674,7 @@ In all proceedings under this Act (other than criminal proceedings, but includin
 
 <a id="DLM317966"></a>
 
-#### 135 Costs of reports under section [133](#DLM317963)
+#### 135 Costs of reports under section 133
 
 (1) Fees for reports prepared under a request under section [133(2)](#DLM317963), and reasonable expenses incurred,—
 
@@ -2734,7 +2739,7 @@ In all proceedings under this Act (other than criminal proceedings, but includin
 
 <a id="DLM317969"></a>
 
-#### 138 Attendance at hearings of persons involved in counselling or conciliation under [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722)
+#### 138 Attendance at hearings of persons involved in counselling or conciliation under Family Proceedings Act 1980
 
 (1) This subsection applies to a person (other than a party to the proceedings, the counsellor, or the Family Court Judge who presided over the mediation conference) who attended one of the following kinds of event involving a matter under this Act that is to proceed to a hearing:
 
@@ -2938,7 +2943,7 @@ Except as provided in section [145(1)(b)](#DLM317978), an order or decision of t
 
 <a id="DLM317984"></a>
 
-#### 149 Amendments in Schedule [2](#DLM318163)
+#### 149 Amendments in Schedule 2
 
 The [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) is amended in the manner specified in Schedule [2](#DLM318163).
 
@@ -2946,7 +2951,7 @@ The [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM3
 
 <a id="DLM317986"></a>
 
-#### 150 Amendments in Schedule [3](#DLM318177)
+#### 150 Amendments in Schedule 3
 
 The [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) is amended in the manner specified in Schedule [3](#DLM318177).
 
@@ -2954,7 +2959,7 @@ The [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM3
 
 <a id="DLM317988"></a>
 
-#### 151 Other amendments in Schedule [4](#DLM318199)
+#### 151 Other amendments in Schedule 4
 
 The Acts listed in Schedule [4](#DLM318199) are amended in the manner specified in that schedule.
 
@@ -3489,7 +3494,7 @@ The Ministry of Foreign Affairs of the Kingdom of the Netherlands shall notify t
 
 <a id="DLM318163"></a>
 
-## Schedule 2 Amendments to [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) (extending counselling and conciliation provisions to same-sex de facto partners)
+## Schedule 2 Amendments to Family Proceedings Act 1980 (extending counselling and conciliation provisions to same-sex de facto partners)
 
 s [149](#DLM317984)
 
@@ -3583,7 +3588,7 @@ Omit the words “or civil union” in each place where they appear and substitu
 
 <a id="DLM318177"></a>
 
-## Schedule 3 Amendments to [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) (parentage tests in civil proceedings)
+## Schedule 3 Amendments to Family Proceedings Act 1980 (parentage tests in civil proceedings)
 
 s [150](#DLM317986)
 
@@ -4068,13 +4073,15 @@ Omit from paragraph (c)(ii) of the definition of **support person** in section [
 
 ### 1 General
 
-This is an eprint of the Care of Children Act 2004. It incorporates all the amendments to the Care of Children Act 2004 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Care of Children Act 2004. It incorporates all the amendments to the Care of Children Act 2004 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 [Care of Children Amendment Act 2007](../2007/44-care-of-children-amendment-act-2007.md#DLM968099) (2007 No 44)
 
