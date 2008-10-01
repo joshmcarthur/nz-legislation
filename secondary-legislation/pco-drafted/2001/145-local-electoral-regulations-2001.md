@@ -2,6 +2,7 @@
 title: "Local Electoral Regulations 2001"
 work: "secondary-legislation/pco-drafted/2001/145"
 number: "SR 2001/145"
+made: "2001-06-25"
 gazetted: "2001-06-28"
 ---
 
@@ -9,11 +10,27 @@ gazetted: "2001-06-28"
 
 # Local Electoral Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/145/en/2007-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/145/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Department of Internal Affairs.
+**Version as at:** 1 October 2008
 
-Pursuant to sections [139](../../../act/public/2001/35-local-electoral-act-2001.md#DLM95311) and [144](../../../act/public/2001/35-local-electoral-act-2001.md#DLM95321) of the Local Electoral Act 2001, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Silvia Cartwright, Governor-General
+
+**Order in Council**
+
+At Wellington this 25th day of June 2001
+
+Present: <br>Her Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Department of Internal Affairs.
+
+Pursuant to [sections 139](../../../act/public/2001/35-local-electoral-act-2001.md#DLM95311) and [144](../../../act/public/2001/35-local-electoral-act-2001.md#DLM95321) of the Local Electoral Act 2001, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
 
 <a id="DLM49297"></a>
 
@@ -25,15 +42,22 @@ These regulations are the Local Electoral Regulations 2001.
 
 #### 2 Commencement
 
-(1) Except for Part [1](#DLM55146), regulation [31](#DLM55189), and the [Schedule](#DLM57545), these regulations come into force on 1 July 2001.
+(1) Except for [Part 1](#DLM55146), [regulation 31](#DLM55189), and [Schedule 1](#DLM57545), these regulations come into force on 1 July 2001.
 
-(2) Part [1](#DLM55146), regulation [31](#DLM55189), and the [Schedule](#DLM57545) come into force on 14 October 2001.
+(2) [Part 1](#DLM55146), [regulation 31](#DLM55189), and [Schedule 1](#DLM57545) come into force on 14 October 2001.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2(1): amended, on 1 January 2004, pursuant to [regulation 42](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238433) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 2(2): amended, on 1 January 2004, pursuant to [regulation 42](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238433) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+
+</details>
 
 <a id="DLM49299"></a>
 
 #### 3 Expiry
 
-Regulations [95](#DLM56294) and [96](#DLM56297) expire at the close of 30 June 2002.
+[Regulations 95](#DLM56294) and [96](#DLM56297) expire at the close of 30 June 2002.
 
 <a id="DLM55100"></a>
 
@@ -43,65 +67,17 @@ Regulations [95](#DLM56294) and [96](#DLM56297) expire at the close of 30 June 2
 
 **Act** means the [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93300)
 
-**blank voting document**
+**booth voting** means the method of voting commonly known as booth voting, a general description of which is set out in [regulation 7](#DLM55142)
 
-<details><summary>Amendment history</summary>
+**First Past the Post electoral system** means the electoral system commonly known as the First Past the Post electoral system, a general description of which is set out in [section 5A](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93433) of the Act
 
-- blank voting document: this definition was inserted, as from 13 December 2002, by regulation [3(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237904) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- blank voting document: this definition was revoked, as from 1 January 2004, by regulation [3(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237904) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+**New Zealand method of counting single transferable votes** means the method set out in [Schedule 1A](#DLM57125)
 
-</details>
+**postal voting** means the method of voting commonly known as postal voting, a general description of which is set out in [regulation 6](#DLM55141)
 
-**booth voting** means the method of voting commonly known as booth voting, a general description of which is set out in regulation [7](#DLM55142)
+**Single Transferable Voting electoral system** means the electoral system commonly known as Single Transferable Voting using the New Zealand method of counting single transferable votes, a general description of which is set out in [section 5B](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93435) of the Act
 
-**First Past the Post electoral system** means the electoral system commonly known as the First Past the Post electoral system, a general description of which is set out in section [5A](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93433) of the Act
-
-<details><summary>Amendment history</summary>
-
-- First Past the Post electoral system: this definition was amended, as from 7 July 2004, by section [19(2)(a)](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185) Local Electoral Amendment Act 2004 (2004 No 62) by substituting the words “section 5A of the Act” for the expression “regulation 5”.
-
-</details>
-
-**informal voting document**
-
-<details><summary>Amendment history</summary>
-
-- informal voting document: this definition was substituted, as from 13 December 2002, by regulation [3(2)](../2002/399-local-electoral-amendment-regulations-2002.md#DLM174598) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- informal voting document: this definition was revoked, as from 1 January 2004, by regulation [3(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237904) Local Electoral Amendment Regulations 2003 (SR 2003/391).
-
-</details>
-
-**New Zealand method of counting single transferable votes** means the method set out in Schedule [1A](#DLM57125)
-
-<details><summary>Amendment history</summary>
-
-- New Zealand method of counting single transferable votes: this definition was inserted, as from 1 January 2004, by regulation [3(2)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237904) Local Electoral Amendment Regulations 2003 (SR 2003/391).
-
-</details>
-
-**postal voting** means the method of voting commonly known as postal voting, a general description of which is set out in regulation [6](#DLM55141)
-
-**Single Transferable Voting electoral system** means the electoral system commonly known as Single Transferable Voting using the New Zealand method of counting single transferable votes, a general description of which is set out in section [5B](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93435) of the Act
-
-<details><summary>Amendment history</summary>
-
-- Single Transferable Voting electoral system: this definition was inserted, as from 13 December 2002, by regulation [3(3)](../2002/399-local-electoral-amendment-regulations-2002.md#DLM174598) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Single Transferable Voting electoral system: this definition was amended, as from 25 December 2002, by section [52](../../../act/public/2002/85-local-electoral-amendment-act-2002.md#DLM181939) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “the New Zealand method of counting Single Transferable Votes” for the words “Meek's method of counting votes”.
-- Single Transferable Voting electoral system: this definition was substituted, as from 1 January 2004, by regulation [3(3)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237904) Local Electoral Amendment Regulations 2003 (SR 2003/391).
-- Single Transferable Voting electoral system: this definition was amended, as from 7 July 2004, by section [19(2)(b)](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185) Local Electoral Amendment Act 2004 (2004 No 62) by substituting the words “section 5B of the Act” for the expression “regulation 5A”.
-
-</details>
-
-**special voter**, in relation to any election or poll, means a person exercising a vote under section [21](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93946) of the Act.
-
-**valid voting document**
-
-<details><summary>Amendment history</summary>
-
-- valid voting document: this definition was inserted, as from 13 December 2002, by regulation [3(4)](../2002/399-local-electoral-amendment-regulations-2002.md#DLM174598) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- valid voting document: this definition was revoked, as from 1 January 2004, by regulation [3(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237904) Local Electoral Amendment Regulations 2003 (SR 2003/391).
-
-</details>
+**special voter**, in relation to any election or poll, means a person exercising a vote under [section 21](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93946) of the Act.
 
 (2) In these regulations, every reference to the electoral officer is, unless the context otherwise requires, a reference to the electoral officer responsible for the conduct or undertaking of the election or poll or other thing to which the reference relates.
 
@@ -109,14 +85,25 @@ Regulations [95](#DLM56294) and [96](#DLM56297) expire at the close of 30 June 2
 
 (4) In these regulations, unless the context otherwise requires, a word or expression defined in the Act has the same meaning as it has in the Act.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1) **blank voting document**: revoked, on 1 January 2004, by [regulation 3(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237904) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 4(1) **First Past the Post electoral system**: amended, on 7 July 2004, by [section 19(2)(a)](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Regulation 4(1) **informal voting document**: revoked, on 1 January 2004, by [regulation 3(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237904) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 4(1) **New Zealand method of counting single transferable votes**: inserted, on 1 January 2004, by [regulation 3(2)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237904) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 4(1) **Single Transferable Voting electoral system**: substituted, on 1 January 2004, by [regulation 3(3)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237904) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 4(1) **Single Transferable Voting electoral system**: amended, on 7 July 2004, by [section 19(2)(b)](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Regulation 4(1) **valid voting document**: revoked, on 1 January 2004, by [regulation 3(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237904) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+
+</details>
+
 <a id="DLM55133"></a>
 
 #### 5 General description of First Past the Post electoral system
 
 <details><summary>Amendment history</summary>
 
-- Regulations 5 and 5A were substituted, as from 1 January 2004, by regulation [4(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237909) Local Electoral Amendment Regulations 2003 (SR 2003/391).
-- Regulations 5 and 5A were revoked, as from 7 July 2004, by section [19(3)](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185) Local Electoral Amendment Act 2004 (2004 No 62).
+- Regulation 5: revoked, on 7 July 2004, by [section 19(3)](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
@@ -128,10 +115,7 @@ Regulations [95](#DLM56294) and [96](#DLM56297) expire at the close of 30 June 2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5A was inserted, as from 13 December 2002, by regulation [4](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175507) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Subclause (2) was amended, as from 25 December 2002, by section [52](../../../act/public/2002/85-local-electoral-amendment-act-2002.md#DLM181939) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “the New Zealand method of counting Single Transferable Votes” for the words “Meek's method of counting votes”.
-- Regulations 5 and 5A were substituted, as from 1 January 2004, by regulation [4(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237909) Local Electoral Amendment Regulations 2003 (SR 2003/391).
-- Regulations 5 and 5A were revoked, as from 7 July 2004, by section [19(3)](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185) Local Electoral Amendment Act 2004 (2004 No 62).
+- Regulation 5A: revoked, on 7 July 2004, by [section 19(3)](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
@@ -172,7 +156,7 @@ The following electoral systems may be used at an election or poll conducted und
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8 was substituted, as from 13 December 2002, by regulation [5](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175509) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 8: substituted, on 13 December 2002, by [regulation 5](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175509) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -194,18 +178,20 @@ The voting methods that may be used at an election or poll are—
 
 #### 10 Relevant date for inclusion of electors on roll
 
-(1) Residential electors are entitled to be included on the electoral roll (if compiled for use at a triennial general election) if, as at 7 July in the year in which a triennial general election is to be held, they are qualified under section [23](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93948) of the Act.
+(1) Residential electors are entitled to be included on the electoral roll (if compiled for use at a triennial general election) if, as at 7 July in the year in which a triennial general election is to be held, they are qualified under [section 23](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93948) of the Act.
 
-(2) Ratepayer electors are entitled to be included on the electoral roll (if compiled for use at a triennial general election) if, in the period beginning on 2 March and ending with the close of 6 July in the year in which a triennial general election is to be held, they are qualified under section [24](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93949) of the Act.
+(2) Ratepayer electors are entitled to be included on the electoral roll (if compiled for use at a triennial general election) if, in the period beginning on 2 March and ending with the close of 6 July in the year in which a triennial general election is to be held, they are qualified under [section 24](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93949) of the Act.
 
-(3) Residential electors are entitled to be included in the electoral roll (if compiled for use at an election to fill an extraordinary vacancy or vacancies, or at a poll that is not held in conjunction with a triennial general election) if, as at the 50th day before polling day, they are qualified under section [23](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93948) of the Act.
+(3) Residential electors are entitled to be included in the electoral roll (if compiled for use at an election to fill an extraordinary vacancy or vacancies, or at a poll that is not held in conjunction with a triennial general election) if, as at the 50th day before polling day, they are qualified under [section 23](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93948) of the Act.
 
-(4) Ratepayer electors are entitled to be included on the electoral roll (if compiled for use at an election to fill an extraordinary vacancy or vacancies, or at a poll that is not held in conjunction with a triennial general election) if, as at the 50th day before polling day, they are qualified under section [24](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93949) of the Act.
+(4) Ratepayer electors are entitled to be included on the electoral roll (if compiled for use at an election to fill an extraordinary vacancy or vacancies, or at a poll that is not held in conjunction with a triennial general election) if, as at the 50th day before polling day, they are qualified under [section 24](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93949) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (1) and (2) were amended, as from 16 October 2001, by regulation [3](315-local-electoral-amendment-regulations-2001.md#DLM88638) Local Electoral Amendment Regulations 2001 (SR 2001/315) by inserting the words “(if compiled for use at a triennial general election)” after the words “electoral roll”.
-- Subclauses (3) and (4) were inserted, as from 16 October 2001, by regulation [3](315-local-electoral-amendment-regulations-2001.md#DLM88638) Local Electoral Amendment Regulations 2001 (SR 2001/315).
+- Regulation 10(1): amended, on 16 October 2001, by [regulation 3(1)](315-local-electoral-amendment-regulations-2001.md#DLM88638) of the Local Electoral Amendment Regulations 2001 (SR 2001/315).
+- Regulation 10(2): amended, on 16 October 2001, by [regulation 3(2)](315-local-electoral-amendment-regulations-2001.md#DLM88638) of the Local Electoral Amendment Regulations 2001 (SR 2001/315).
+- Regulation 10(3): added, on 16 October 2001, by [regulation 3(3)](315-local-electoral-amendment-regulations-2001.md#DLM88638) of the Local Electoral Amendment Regulations 2001 (SR 2001/315).
+- Regulation 10(4): added, on 16 October 2001, by [regulation 3(3)](315-local-electoral-amendment-regulations-2001.md#DLM88638) of the Local Electoral Amendment Regulations 2001 (SR 2001/315).
 
 </details>
 
@@ -223,7 +209,7 @@ The voting methods that may be used at an election or poll are—
 - (a) for each residential elector,—
   - (i) his or her postal address; and
   - (ii) the statistical meshblock area of his or her residence; and
-  - (iii) any other information that has been supplied by the Chief Registrar of Electors under section [113](../../../act/public/1993/87-electoral-act-1993.md#DLM309174) of the [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md#DLM307518) in respect of the elector; and
+  - (iii) any other information that has been supplied by the Chief Registrar of Electors under [section 113](../../../act/public/1993/87-electoral-act-1993.md#DLM309174) of the Electoral Act 1993 in respect of the elector; and
   - (iv) identification of the elections in which the elector is qualified to exercise a vote; and
 - (b) for each ratepayer elector,—
   - (i) his or her postal address; and
@@ -256,27 +242,27 @@ If a local government area contains 1 or more communities, the electoral roll mu
 
 #### 14 Enrolment for residential electors
 
-Every application for enrolment as a residential elector must be on the “Application for registration as a Parliamentary elector” form, which is form [1](../1996/93-electoral-regulations-1996.md#DLM210587) in Schedule 1 of the [Electoral Regulations 1996](../1996/93-electoral-regulations-1996.md#DLM209677) (SR 1996/93).
+Every application for enrolment as a residential elector must be on the “Application for registration as a parliamentary elector” form, which is [form 1](../1996/93-electoral-regulations-1996.md#DLM210587) of Schedule 1 of the Electoral Regulations 1996 (SR 1996/93).
 
 <a id="DLM55154"></a>
 
 #### 15 Public notice of procedures for enrolment as ratepayer on electoral roll
 
-For the purpose of section [39(1)(a)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94309) of the Act, the public notice of the qualifications and procedures for enrolment or nomination as a ratepayer elector must state the following:
+For the purpose of [section 39(1)(a)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94309) of the Act, the public notice of the qualifications and procedures for enrolment or nomination as a ratepayer elector must state the following:
 
 - (a) that a person may be a ratepayer elector for a local government area if he or she is listed on the district valuation roll as a ratepayer of a rating unit in that area and the address in respect of which he or she is registered as a parliamentary elector is outside that area; and
-- (b) that any organisation, body, society, or association (whether corporate or unincorporate), or any joint owners, that are ratepayers in respect of a rating unit may nominate as a ratepayer elector any member or officer of the organisation, body, society, or association, or 1 of the joint owners, as long as the person nominated is registered as a parliamentary elector for an address that is outside the local government area in which the rating unit is situated; and
+- (b) that any organisation, body, society, or association (whether corporate or unincorporate), or any joint owners, that are ratepayers in respect of a rating unit may nominate as a ratepayer elector any member or officer of the organisation, body, society, or association, or one of the joint owners, as long as the person nominated is registered as a parliamentary elector for an address that is outside the local government area in which the rating unit is situated; and
 - (c) that eligibility to enrol or be nominated depends on criteria in the Act and in the regulations; and
-- (d) that only 1 enrolment or nomination may be made for any local government area, even if more than one rating unit is owned in that area; and
+- (d) that only 1 enrolment or nomination may be made for any local government area, even if more than 1 rating unit is owned in that area; and
 - (e) that no person may be enrolled or nominated more than once for any local government area; and
 - (f) that existing ratepayer electors should have already received an enrolment confirmation form; and
 - (g) that if a person believes that he or she may be eligible to enrol as a ratepayer elector, that person must obtain an enrolment form from the local authority.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was amended, as from 7 July 2004, by section [14(2)(a)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) Local Government (Rating) Amendment Act 2004 (2004 No 66) by substituting the words “a ratepayer of a rating unit” for the words “an occupier of a separately rateable property”.
-- Paragraph (b) was substituted, as from 7 July 2004, by section [14(2)(b)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) Local Government (Rating) Amendment Act 2004 (2004 No 66).
-- Paragraph (d) was amended, as from 7 July 2004, by section [14(2)(c)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) Local Government (Rating) Amendment Act 2004 (2004 No 66) by substituting the words “even if more than one rating unit is owned in that area” for the words “no matter how many properties are owned within that area”.
+- Regulation 15(a): amended, on 7 July 2004, by [section 14(2)(a)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Regulation 15(b): substituted, on 7 July 2004, by [section 14(2)(b)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Regulation 15(d): amended, on 7 July 2004, by [section 14(2)(c)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
 
 </details>
 
@@ -289,19 +275,19 @@ For the purpose of section [39(1)(a)](../../../act/public/2001/35-local-electora
 - (a) the name of any person is, on 1 March of that year, on the electoral roll for a local government area as a ratepayer elector; or
 - (b) any person has, before the close of 1 March in that year (but since the electoral roll in force on 1 March was compiled),—
   - (i) applied for enrolment on the electoral roll for a local government area as a ratepayer elector; or
-  - (ii) been nominated under regulation [18](#DLM55164) to have his or her name entered on the electoral roll for a local government area as a ratepayer elector,—
+  - (ii) been nominated under [regulation 18](#DLM55164) to have his or her name entered on the electoral roll for a local government area as a ratepayer elector,—
 
 the electoral officer must, before the end of April in that year, send an enrolment confirmation form to the person or persons listed on the valuation roll as the ratepayer or ratepayers of each rating unit in respect of which any such name is entered or any such application or nomination has been made.
 
-(2) The ratepayer or ratepayers of any rating unit may, at any time in the period specified in regulation [10(2)](#DLM55147), confirm the enrolment of any person as a ratepayer elector of the rateable unit by delivering to the electoral officer a completed enrolment confirmation form for the person and the rateable unit.
+(2) The ratepayer or ratepayers of any rating unit may, at any time in the period specified in [regulation 10(2)](#DLM55147), confirm the enrolment of any person as a ratepayer elector of the rateable unit by delivering to the electoral officer a completed enrolment confirmation form for the person and the rateable unit.
 
-(3) If 2 or more persons are listed on the valuation roll as the ratepayer of a rating unit within the local government area, it is sufficient for the purposes of subclause [(1)](#DLM55158) if the electoral officer sends an enrolment confirmation form to 1 of those persons.
+(3) If 2 or more persons are listed on the valuation roll as the ratepayer of a rating unit within the local government area, it is sufficient for the purposes of subclause (1) if the electoral officer sends an enrolment confirmation form to 1 of those persons.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 7 July 2004, by section [14(3)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) Local Government (Rating) Amendment Act 2004 (2004 No 66) by substituting the words “ratepayer or ratepayers of each rating unit” for the words “occupier or occupiers of each separately rateable property”.
-- Subclause (2) was substituted, as from 7 July 2004, by section [14(4)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) Local Government (Rating) Amendment Act 2004 (2004 No 66).
-- Subclause (3) was amended, as from 7 July 2004, by section [14(5)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) Local Government (Rating) Amendment Act 2004 (2004 No 66) by substituting the words “ratepayer of a rating unit” for the words “occupiers of a separately rateable property”.
+- Regulation 16(1): amended, on 7 July 2004, by [section 14(3)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Regulation 16(2): substituted, on 7 July 2004, by [section 14(4)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Regulation 16(3): amended, on 7 July 2004, by [section 14(5)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
 
 </details>
 
@@ -326,7 +312,7 @@ the electoral officer must, before the end of April in that year, send an enrolm
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(a)(ii) was amended, as from 7 July 2004, by section [14(6)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) Local Government (Rating) Amendment Act 2004 (2004 No 66) by substituting the words “rating unit” for the word “property”.
+- Regulation 17(1)(a)(ii): amended, on 7 July 2004, by [section 14(6)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
 
 </details>
 
@@ -336,23 +322,23 @@ the electoral officer must, before the end of April in that year, send an enrolm
 
 (1) Any organisation, body, society, or association (whether corporate or unincorporate) who is the ratepayer of a rating unit may nominate a member or officer of the organisation, body, society, or association to be entered on the electoral roll as a ratepayer elector for the region, district, or community in which the rating unit is situated.
 
-(2) Any persons who are ratepayers for a rating unit may nominate 1 of those ratepayers to be entered on the electoral roll as a ratepayer elector for the region, district, or community in which the rating unit is situated.
+(2) Any persons who are ratepayers for a rating unit may nominate one of those ratepayers to be entered on the electoral roll as a ratepayer elector for the region, district, or community in which the rating unit is situated.
 
 (3) No person may be nominated as a ratepayer elector unless the address for which the person is registered as a parliamentary elector is outside the region, district, or community in which the rating unit is situated and the person consents to that nomination.
 
-(4) If an organisation, body, society, or association, or the joint owners, own 2 or more rating units within the region, district, or community, the organisation, body, society, or association, or the joint owners, may nominate under subclause [(1)](#DLM55164) or subclause [(2)](#DLM55164) only 1 person to be on the electoral roll as a ratepayer elector for the region, district, or community.
+(4) If an organisation, body, society, or association, or the joint owners, own 2 or more rating units within the region, district, or community, the organisation, body, society, or association, or the joint owners, may nominate under subclause (1) or subclause (2) only 1 person to be on the electoral roll as a ratepayer elector for the region, district, or community.
 
-(5) The organisation, body, society, or association, or the joint owners, may revoke a nomination under subclause [(1)](#DLM55164) or subclause [(2)](#DLM55164) at any time by notice in writing to the electoral officer.
+(5) The organisation, body, society, or association, or the joint owners, may revoke a nomination under subclause (1) or subclause (2) at any time by notice in writing to the electoral officer.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 7 July 2004, by section [14(7)(a)(i)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) Local Government (Rating) Amendment Act 2004 (2004 No 66) by substituting the words “is the ratepayer of a rating unit” for the words “occupies any separately rateable property within the meaning of the Rating Powers Act 1988 and whose name appears in the occupier's column of the district valuation roll as the occupier of that separately rateable property”.
-- Subclause (1) was amended, as from 7 July 2004, by section [14(7)(a)(ii)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) Local Government (Rating) Amendment Act 2004 (2004 No 66) by substituting the words “the rating unit” for the words “the property”.
-- Subclause (2) was amended, as from 7 July 2004, by section [14(7)(b)(i)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) Local Government (Rating) Amendment Act 2004 (2004 No 66) by substituting the words “are ratepayers for a rating unit may nominate 1 of those ratepayers” for the words “jointly occupy any separately rateable property within the meaning of the Rating Powers Act 1988 and whose names appear in the occupier's column of the district valuation roll as the joint occupiers of that separately rateable property may nominate 1 of those joint occupiers”.
-- Subclause (2) was amended, as from 7 July 2004, by section [14(7)(b)(ii)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) Local Government (Rating) Amendment Act 2004 (2004 No 66) by substituting the words “the rating unit” for the words “the property”.
-- Subclause (3) was amended, as from 7 July 2004, by section [14(7)(c)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) Local Government (Rating) Amendment Act 2004 (2004 No 66) by substituting the words “rating unit” for the word “property”.
-- Subclause (4) was amended, as from 7 July 2004, by section [14(7)(d)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) Local Government (Rating) Amendment Act 2004 (2004 No 66) by substituting the words “owners, own 2 or more rating units within the region, district, or community, the organisation, body, society, or association, or the joint owners” for the words “occupiers, own 2 or more separately rateable properties within the region, district, or community, the organisation, body, society, or association, or the joint occupiers”.
-- Subclause (5) was amended, as from 7 July 2004, by section [14(7)(e)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) Local Government (Rating) Amendment Act 2004 (2004 No 66) by substituting the word “owners” for the word “occupiers”.
+- Regulation 18(1): amended, on 7 July 2004, by [section 14(7)(a)(i)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Regulation 18(1): amended, on 7 July 2004, by [section 14(7)(a)(ii)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Regulation 18(2): amended, on 7 July 2004, by [section 14(7)(b)(i)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Regulation 18(2): amended, on 7 July 2004, by [section 14(7)(b)(ii)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Regulation 18(3): amended, on 7 July 2004, by [section 14(7)(c)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Regulation 18(4): amended, on 7 July 2004, by [section 14(7)(d)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Regulation 18(5): amended, on 7 July 2004, by [section 14(7)(e)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
 
 </details>
 
@@ -360,13 +346,13 @@ the electoral officer must, before the end of April in that year, send an enrolm
 
 #### 19 Application for enrolment as ratepayer elector
 
-(1) Any person who qualifies as a ratepayer elector under section [24](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93949) of the Act may apply at any time for enrolment on the electoral roll as a ratepayer elector.
+(1) Any person who qualifies as a ratepayer elector under [section 24](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93949) of the Act may apply at any time for enrolment on the electoral roll as a ratepayer elector.
 
 (2) If the electoral officer is satisfied that the applicant is qualified, and after making any inquiries that the electoral officer considers appropriate, and after determining that the name of no other person has been included on the electoral roll as a ratepayer elector for the rating unit of which the applicant is a ratepayer, the electoral officer must include on the electoral roll, as a ratepayer elector, the name of the applicant.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was amended, as from 7 July 2004, by section [14(8)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) Local Government (Rating) Amendment Act 2004 (2004 No 66) by substituting the words “rating unit of which the applicant is a ratepayer” for the words “separately rateable property of which the applicant is an occupier”.
+- Regulation 19(2): amended, on 7 July 2004, by [section 14(8)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
 
 </details>
 
@@ -374,7 +360,13 @@ the electoral officer must, before the end of April in that year, send an enrolm
 
 #### 20 Application and nomination form for ratepayer electors
 
-Every application or nomination for enrolment as a ratepayer elector must be in the enrolment form set out in the Schedule.
+Every application or nomination for enrolment as a ratepayer elector must be in the [enrolment form](#DLM57545) set out in Schedule 1.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20: amended, on 1 January 2004, pursuant to [regulation 42](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238433) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+
+</details>
 
 <a id="DLM55175"></a>
 
@@ -386,7 +378,7 @@ Every electoral roll is to be treated as closed at the close of business on the 
 
 #### 22 Certification of roll
 
-Every electoral roll must be certified by the electoral officer under section [51](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94323) of the Act before the 25th day before polling day.
+Every electoral roll must be certified by the electoral officer under [section 51](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94323) of the Act before the 25th day before polling day.
 
 <a id="DLM55177"></a>
 
@@ -420,13 +412,13 @@ Every electoral roll comes into force on the 25th day before polling day.
 
 - (a) the full name and address of the candidate; and
 - (b) the office for which the candidate is standing; and
-- (c) how the candidate complies with the candidate qualification requirements set out in section [25](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93965) of the Act; and
+- (c) how the candidate complies with the candidate qualification requirements set out in [section 25](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93965) of the Act; and
 - (d) the full names and addresses of the 2 electors who are making the nomination; and
 - (e) in the case of an election for a local government area, the name of the local government area; and
 - (f) in the case of an election for a subdivision, the name of that subdivision; and
-- (g) the matters required by section [55(4)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94331) of the Act.
+- (g) the matters required by [section 55(4)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94331) of the Act.
 
-(3) The amount of the deposit that must accompany each nomination under section [55(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94331) of the Act is, in every class of election, $200, inclusive of GST.
+(3) The amount of the deposit that must accompany each nomination under [section 55(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94331) of the Act is, in every class of election, $200, inclusive of GST.
 
 (4) The electoral officer must give a receipt in writing for every nomination that he or she receives. The receipt does not constitute an acknowledgement that the nomination is in order.
 
@@ -440,21 +432,21 @@ To avoid any doubt, if 1 person has been nominated at an election for more than 
 
 #### 27 Translation of candidate profile statement
 
-If a candidate provides a candidate profile statement that, in whole or in part, is in a language other than English or Maori, the candidate must provide, at the same time, to the electoral officer a translation into English or Maori of the material that is in the other language.
+If a candidate provides a candidate profile statement that, in whole or in part, is in a language other than English or Māori, the candidate must provide, at the same time, to the electoral officer a translation into English or Māori of the material that is in the other language.
 
 <a id="DLM55184"></a>
 
 #### 28 Photograph of candidate with candidate profile statement
 
-If, under section [61(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94355) of the Act, a candidate includes a recent photograph of the candidate with the candidate's candidate profile statement, the size of the photograph must be approximately 50 mm by 40 mm (ie, a passport-size photograph).
+If, under [section 61(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94355) of the Act, a candidate includes a recent photograph of the candidate with the candidate's candidate profile statement, the size of the photograph must be approximately 50 mm by 40 mm (ie, a passport-size photograph).
 
 <a id="DLM55185"></a>
 
 #### 29 Provision of candidate profile statements to electors
 
-(1) Every voting document for an election that is issued to a voter in person, or posted or otherwise delivered to an elector, must be accompanied by those candidate profile statements that comply with section [61](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94355) of the Act submitted at the election for the local government area or subdivision, as the case may be.
+(1) Every voting document for an election that is issued to a voter in person, or posted or otherwise delivered to an elector, must be accompanied by those candidate profile statements that comply with [section 61](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94355) of the Act submitted at the election for the local government area or subdivision, as the case may be.
 
-(2) In addition to subclause [(1)](#DLM55185), a local authority may, during the voting period, publish or display candidate profile statements in any manner that it considers appropriate.
+(2) In addition to subclause (1), a local authority may, during the voting period, publish or display candidate profile statements in any manner that it considers appropriate.
 
 ### Further notice of election or poll
 
@@ -462,7 +454,7 @@ If, under section [61(2)](../../../act/public/2001/35-local-electoral-act-2001.m
 
 #### 30 Further notice to electors of election or poll
 
-Every further public notice given under section [65(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94365) of the Act must, in addition to the matters stated in section [65(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94365) of the Act, also state that a person may apply to enrol as either a residential elector or a ratepayer elector not later than the day before the close of voting.
+Every further public notice given under [section 65(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94365) of the Act must, in addition to the matters stated in section 65(2) of the Act, also state that a person may apply to enrol as either a residential elector or a ratepayer elector not later than the day before the close of voting.
 
 ### Voting documents
 
@@ -472,11 +464,11 @@ Every further public notice given under section [65(1)](../../../act/public/2001
 
 (1) The names under which each candidate is seeking election may be arranged on the voting document in alphabetical order of surname, pseudo-random order, or random order.
 
-(2) Before the electoral officer gives further public notice under section [65(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94365) of the Act, a local authority may determine, by a resolution, which order, as set out in subclause [(1)](#DLM55189), the candidates' names are to be arranged on the voting document.
+(2) Before the electoral officer gives further public notice under [section 65(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94365) of the Act, a local authority may determine, by a resolution, which order, as set out in subclause (1), the candidates' names are to be arranged on the voting document.
 
 (3) If there is no applicable resolution, the candidates' names must be arranged in alphabetical order of surname.
 
-(4) If a local authority has determined that pseudo-random order is to be used, the electoral officer must state, in the notice given under section [65(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94365) of the Act, the date, time, and place at which the order of the candidates' names will be arranged and any person is entitled to attend.
+(4) If a local authority has determined that pseudo-random order is to be used, the electoral officer must state, in the notice given under [section 65(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94365) of the Act, the date, time, and place at which the order of the candidates' names will be arranged and any person is entitled to attend.
 
 (5) In this regulation,—
 
@@ -489,9 +481,9 @@ Every further public notice given under section [65(1)](../../../act/public/2001
 
 <details><summary>Amendment history</summary>
 
-- Subclause (4) was amended, as from 1 January 2004, by regulation [5(1)(a)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237912) Local Electoral Amendment Regulations 2003 (SR 2003/391) by omitting the words “or random order”.
-- Subclause (4) was amended, as from 1 January 2004, by regulation [5(1)(b)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237912) Local Electoral Amendment Regulations 2003 (SR 2003/391) by inserting the words “and any person is entitled to attend”.
-- Subclause (5) was substituted, as from 1 January 2004, by regulation [5(2)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237912) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 31(4): amended, on 1 January 2004, by [regulation 5(1)(a)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237912) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 31(4): amended, on 1 January 2004, by [regulation 5(1)(b)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237912) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 31(5): substituted, on 1 January 2004, by [regulation 5(2)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237912) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -513,7 +505,7 @@ In any case where 1 election is being conducted simultaneously with another elec
 
 #### 34 Specified difficulties in voting
 
-(1) A voting document or special voting document may be marked in the manner described in subclause [(2)](#DLM55199) if the voter—
+(1) A voting document or special voting document may be marked in the manner described in subclause (2) if the voter—
 
 - (a) is physically impaired; or
 - (b) is unable to read or write; or
@@ -537,7 +529,7 @@ In any case where 1 election is being conducted simultaneously with another elec
 
 (2) A person may apply for special voting documents at any time during ordinary office hours and also on polling day before the close of voting.
 
-(3) The electoral officer may issue special voting documents to any person who applies in accordance with subclauses [(1)](#DLM55601) and [(2)](#DLM55601).
+(3) The electoral officer may issue special voting documents to any person who applies in accordance with subclauses (1) and (2).
 
 <a id="DLM55602"></a>
 
@@ -547,14 +539,14 @@ In any case where 1 election is being conducted simultaneously with another elec
 
 - (a) the voting document to be used by the special voter; and
 - (b) a special voting declaration; and
-- (c) in the case of an election, those candidate profile statements that comply with section [61](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94355) of the Act for each candidate in the election for the local government area or subdivision, as the case may be; and
-- (d) in the case of a poll, any neutral information that is required, under regulation [46](#DLM55616), to be provided to the special voter; and
+- (c) in the case of an election, those candidate profile statements that comply with [section 61](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94355) of the Act for each candidate in the election for the local government area or subdivision, as the case may be; and
+- (d) in the case of a poll, any neutral information that is required, under [regulation 46](#DLM55616), to be provided to the special voter; and
 - (e) instructions for the return of the documents; and
 - (f) if the documents are to be posted or delivered to the voter other than in person, a reply-paid return envelope.
 
-(2) The special voting declaration may, if subclause [(1)(f)](#DLM55602) applies, be printed on the envelope to be returned by the voter.
+(2) The special voting declaration may, if subclause (1)(f) applies, be printed on the envelope to be returned by the voter.
 
-(3) Subject to regulation [37](#DLM55603), every voting document issued to a special voter must be in the same form as the voting document issued to an elector who is not a special voter but with the following modifications:
+(3) Subject to [regulation 37](#DLM55603), every voting document issued to a special voter must be in the same form as the voting document issued to an elector who is not a special voter but with the following modifications:
 
 - (a) the voting document must be marked “Special voting document”; and
 - (b) election issues may be deleted from the voting document if the special voter is not qualified to vote on those election issues.
@@ -563,7 +555,7 @@ In any case where 1 election is being conducted simultaneously with another elec
 
 #### 37 Special voting document for 2001 triennial general election
 
-(1) For the purposes of the triennial general election and any poll to be held on 13 October 2001, the voting document issued to a special voter must, subject to subclause [(2)](#DLM55603), be in the same form as form 6 or form 8, as the case may be, in the Schedule of the Local Government (Electoral) Regulations 1992 (SR 1992/62).
+(1) For the purposes of the triennial general election and any poll to be held on 13 October 2001, the voting document issued to a special voter must, subject to subclause (2), be in the same form as form 6 or form 8, as the case may be, of the Schedule of the Local Government (Electoral) Regulations 1992 (SR 1992/62).
 
 (2) Any reference in forms 6 and 8 to a “Special-voting paper” is to be treated as a reference to a “special voting document”, and any other necessary modifications may be made to those forms.
 
@@ -583,7 +575,7 @@ In any case where 1 election is being conducted simultaneously with another elec
 - (b) whether or not the special voter is enrolled as a parliamentary elector; and
 - (c) the full name, occupation, residential address, and postal address of the special voter; and
 - (d) that the special voter has not already voted at the election or poll; and
-- (e) why the special voter is qualified to vote as a special voter under section [21](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93946) of the Act.
+- (e) why the special voter is qualified to vote as a special voter under [section 21](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93946) of the Act.
 
 <a id="DLM55605"></a>
 
@@ -599,23 +591,23 @@ In any case where 1 election is being conducted simultaneously with another elec
 
 #### 40 Checking of special voting declarations
 
-(1) Before counting any special votes, the electoral officer must check each special voting declaration returned with the special voting documents and be satisfied that it complies with the requirements of regulation [38](#DLM55604).
+(1) Before counting any special votes, the electoral officer must check each special voting declaration returned with the special voting documents and be satisfied that it complies with the requirements of [regulation 38](#DLM55604).
 
-(2) If the declaration does not comply with subclause [(1)](#DLM55606), the declaration must be marked “Disallowed, declaration not in order”.
+(2) If the declaration does not comply with subclause (1), the declaration must be marked “Disallowed, declaration not in order”.
 
-(3) If the declaration complies with subclause [(1)](#DLM55606), the electoral officer must—
+(3) If the declaration complies with subclause (1), the electoral officer must—
 
 - (a) determine whether or not the special voter was qualified to vote; and
 - (b) mark the declaration with the word “Qualified”, if the electoral officer is satisfied that the special voter was qualified to vote; and
 - (c) mark the declaration with the words “Not qualified”, if the electoral officer is not satisfied that the special voter was qualified to vote.
 
-(4) Subclause [(3)](#DLM55606) is subject to regulations [41 to 43](#DLM55607).
+(4) Subclause (3) is subject to [regulations 41 to 43](#DLM55607).
 
 <a id="DLM55607"></a>
 
 #### 41 Residential address outside local government area
 
-For the purposes of regulation [40(3)](#DLM55606), if the residential address shown on the special voting declaration is not within the local government area, the electoral officer must determine whether the person was qualified to vote as a special voter because—
+For the purposes of [regulation 40(3)](#DLM55606), if the residential address shown on the special voting declaration is not within the local government area, the electoral officer must determine whether the person was qualified to vote as a special voter because—
 
 - (a) the person had qualified as a ratepayer elector before the close of voting; and
 - (b) the person had applied for enrolment as a ratepayer elector not later than the day before the close of voting.
@@ -624,9 +616,9 @@ For the purposes of regulation [40(3)](#DLM55606), if the residential address sh
 
 #### 42 Residential address inside local government area
 
-(1) For the purposes of regulation [40(3)](#DLM55606), if the residential address shown on the special voting declaration is within the local government area, and the special voter is on the electoral roll in respect of that local government area, the electoral officer must determine whether the person was qualified to vote as a special voter.
+(1) For the purposes of [regulation 40(3)](#DLM55606), if the residential address shown on the special voting declaration is within the local government area, and the special voter is on the electoral roll in respect of that local government area, the electoral officer must determine whether the person was qualified to vote as a special voter.
 
-(2) For the purposes of regulation [40(3)](#DLM55606), if the residential address shown on the special voting declaration is within the local government area, and the special voter is not on the electoral roll, the electoral officer must send to the Registrar of Electors for the electoral district appropriate to the special voter's present residential address—
+(2) For the purposes of [regulation 40(3)](#DLM55606), if the residential address shown on the special voting declaration is within the local government area, and the special voter is not on the electoral roll, the electoral officer must send to the Registrar of Electors for the electoral district appropriate to the special voter's present residential address—
 
 - (a) the declaration; or
 - (b) a list containing sufficient details from the declaration to enable the Registrar of Electors to determine whether the person was qualified to vote as a special voter.
@@ -635,18 +627,18 @@ For the purposes of regulation [40(3)](#DLM55606), if the residential address sh
 
 #### 43 Duties of Registrars of Electors
 
-(1) If the Registrar of Electors receives a special voting declaration or list under regulation [42(2)](#DLM55608), the Registrar must determine whether the person was qualified to vote as a special voter because—
+(1) If the Registrar of Electors receives a special voting declaration or list under [regulation 42(2)](#DLM55608), the Registrar must determine whether the person was qualified to vote as a special voter because—
 
 - (a) the person is registered as a parliamentary elector; and
 - (b) the person had applied for enrolment as a residential elector not later than the day before the close of voting; and
 - (c) the address in respect of which the person is registered as a parliamentary elector is the person's present residential address.
 
-(2) If the Registrar of Electors is satisfied that the person is qualified under subclause [(1)](#DLM55609), the Registrar must—
+(2) If the Registrar of Electors is satisfied that the person is qualified under subclause (1), the Registrar must—
 
 - (a) mark the declaration or list with the word “Qualified”; and
 - (b) immediately return the declaration or list to the electoral officer.
 
-(3) If the Registrar of Electors is not satisfied that the person was qualified under subclause [(1)](#DLM55609), the Registrar must—
+(3) If the Registrar of Electors is not satisfied that the person was qualified under subclause (1), the Registrar must—
 
 - (a) mark the declaration or list with the words “Not qualified”; and
 - (b) immediately return the declaration or list to the electoral officer.
@@ -655,20 +647,20 @@ For the purposes of regulation [40(3)](#DLM55606), if the residential address sh
 
 #### 44 Procedure when special votes allowed
 
-If a special voting declaration or list is marked under regulation [40](#DLM55606) or regulation [43](#DLM55609) with the word “qualified”,—
+If a special voting declaration or list is marked under [regulation 40](#DLM55606) or [regulation 43](#DLM55609) with the word “qualified”,—
 
-- (a) the corresponding voting document is a special voting document for the purposes of Parts [3](#DLM55619) and [4](#DLM56248); and
+- (a) the corresponding voting document is a special voting document for the purposes of [Parts 3](#DLM55619) and [4](#DLM56248); and
 - (b) the electoral officer must, as soon as practicable,—
   - (i) in the case of elections and polls under the First Past the Post electoral system, deal with the corresponding voting document under—
-    - (A) regulations [56 to 58](#DLM55658), in the case of postal voting; or
-    - (B) regulations [78](#DLM56209) and [79](#DLM56213), in the case of booth voting:
+    - (A) [regulations 56 to 58](#DLM55658), in the case of postal voting; or
+    - (B) [regulations 78](#DLM56209) and [79](#DLM56213), in the case of booth voting:
   - (ii) in the case of elections and polls under the Single Transferable Voting electoral system, deal with the corresponding voting document under—
-    - (A) regulations [101 to 103](#DLM56608), in the case of postal voting; or
-    - (B) regulations [123](#DLM56668) and [123A](#DLM56671), in the case of booth voting.
+    - (A) [regulations 101 to 103](#DLM56608), in the case of postal voting; or
+    - (B) [regulations 123](#DLM56668) and [123A](#DLM56671), in the case of booth voting.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 44 and 45 were substituted, as from 1 January 2004, by regulation [6](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237917) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 44: substituted, on 1 January 2004, by [regulation 6](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237917) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -676,15 +668,14 @@ If a special voting declaration or list is marked under regulation [40](#DLM5560
 
 #### 45 Procedure when special votes not allowed
 
-If a declaration or list is marked under regulation [40](#DLM55606) or regulation [43](#DLM55609) with the words “not qualified”,—
+If a declaration or list is marked under [regulation 40](#DLM55606) or [regulation 43](#DLM55609) with the words “not qualified”,—
 
-- (a) the electoral officer must, as soon as practicable, mark the declaration with the words “disallowed, not qualified” ; and
-- (b) the corresponding voting document must not be dealt with under Parts [3](#DLM55619) and [4](#DLM56248).
+- (a) the electoral officer must, as soon as practicable, mark the declaration with the words “disallowed, not qualified”; and
+- (b) the corresponding voting document must not be dealt with under [Parts 3](#DLM55619) and [4](#DLM56248).
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 13 December 2002, by regulation [6](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175511) Local Electoral Amendment Regulations 2002 (SR 2002/399) by substituting the words “and regulations 55 and 100” for the words “and regulation 55”.
-- Regulations 44 and 45 were substituted, as from 1 January 2004, by regulation [6](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237917) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 45: substituted, on 1 January 2004, by [regulation 6](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237917) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -696,12 +687,12 @@ If a declaration or list is marked under regulation [40](#DLM55606) or regulatio
 
 (1) The electoral officer may, if he or she considers it appropriate to provide neutral information on the matter or matters that are the subject of a poll, decide that every voting document for that poll that is issued to a voter in person or posted or otherwise delivered to an elector must be accompanied by neutral information on the matter or matters.
 
-(2) For the purposes of deciding whether to provide neutral information under subclause [(1)](#DLM55616), or ensuring that any information provided is neutral, the electoral officer may seek advice from any person he or she considers appropriate.
+(2) For the purposes of deciding whether to provide neutral information under subclause (1), or ensuring that any information provided is neutral, the electoral officer may seek advice from any person he or she considers appropriate.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 1 January 2004, by regulation [7(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237920) Local Electoral Amendment Regulations 2003 (SR 2003/391) by substituting the words “matter or matters that are the subject of” for the words “proposal or the proposals of”.
-- Subclause (1) was amended, as from 1 January 2004, by regulation [7(2)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237920) Local Electoral Amendment Regulations 2003 (SR 2003/391) by substituting the words “matter or matters” for the words “proposal or the proposals”.
+- Regulation 46(1): amended, on 1 January 2004, by [regulation 7(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237920) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 46(1): amended, on 1 January 2004, by [regulation 7(2)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237920) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -743,7 +734,7 @@ This Part applies if the electoral system to be used at an election or poll is t
 - (b) on which the number of candidates for whom the voter has voted exceeds the number of candidates to be elected; or
 - (c) is not a blank voting document and does not clearly indicate the candidate or candidates for whom the voter desired to vote
 
-**operation**, with respect to a checking system, includes any act for the purposes of regulations [56 to 58](#DLM55658), [78](#DLM56209) and [79](#DLM56213) and any set of such acts, including (but not limited to) a set of acts defined by sampling
+**operation**, with respect to a checking system, includes any act for the purposes of [regulations 56 to 58](#DLM55658), [78](#DLM56209) and [79](#DLM56213) and any set of such acts, including (but not limited to) a set of acts defined by sampling
 
 **ordinary vote** means a vote from a valid ordinary voting document
 
@@ -761,13 +752,13 @@ This Part applies if the electoral system to be used at an election or poll is t
 
 **special vote** means a vote from a valid special voting document
 
-**special voting document** means a voting document declared to be a special voting document under regulation [44](#DLM55610)
+**special voting document** means a voting document declared to be a special voting document under [regulation 44](#DLM55610)
 
 **valid**, with respect to a voting document, means a voting document that is not—
 
 - (a) a blank voting document; or
 - (b) an informal voting document; or
-- (c) precluded from being a valid voting document under regulation [61(2)](#DLM55670) or regulation [80(2)](#DLM56219)
+- (c) precluded from being a valid voting document under [regulation 61(2)](#DLM55670) or [regulation 80(2)](#DLM56219)
 
 **votes** means ordinary votes and special votes.
 
@@ -777,8 +768,7 @@ This Part applies if the electoral system to be used at an election or poll is t
 
 <details><summary>Amendment history</summary>
 
-- Regulation 48 was substituted, as from 13 December 2002, by regulation [7](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175512) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Regulation 48 was substituted, as from 1 January 2004, by regulation [8](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237921) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 48: substituted, on 1 January 2004, by [regulation 8](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237921) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -786,7 +776,7 @@ This Part applies if the electoral system to be used at an election or poll is t
 
 #### 49 Forfeiture of deposit
 
-A candidate forfeits his or her deposit under section [59](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94350) of the Act if the total number of votes received by the candidate was less than one-quarter of the votes received by the successful candidate or, as the case may be, by the successful candidate who received the fewest votes.
+A candidate forfeits his or her deposit under [section 59](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94350) of the Act if the total number of votes received by the candidate was less than one-quarter of the votes received by the successful candidate or, as the case may be, by the successful candidate who received the fewest votes.
 
 ### Postal voting
 
@@ -796,7 +786,7 @@ A candidate forfeits his or her deposit under section [59](../../../act/public/2
 
 <details><summary>Amendment history</summary>
 
-- Regulation 50 was revoked, as from 1 January 2004, by regulation [9](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237946) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 50: revoked, on 1 January 2004, by [regulation 9](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237946) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -809,23 +799,23 @@ A candidate forfeits his or her deposit under section [59](../../../act/public/2
 (1) As soon as practicable after the 23rd day before the close of voting and, in any case, not later than the 17th day before the close of voting, the electoral officer must send to each elector on the electoral roll—
 
 - (a) the voting documents for any election or poll for which the elector is eligible to vote; and
-- (b) in the case of an election, the candidate profile statements as set out in regulation [29](#DLM55185); and
-- (c) any other material required to be sent to the elector by regulation [46](#DLM55616) or any other enactment; and
+- (b) in the case of an election, the candidate profile statements as set out in [regulation 29](#DLM55185); and
+- (c) any other material required to be sent to the elector by [regulation 46](#DLM55616) or any other enactment; and
 - (d) a reply-paid return envelope; and
 - (e) instructions for the return of the voting documents.
 
-(2) The electoral officer must send the documents under subclause [(1)](#DLM55651) to each elector—
+(2) The electoral officer must send the documents under subclause (1) to each elector—
 
 - (a) at the address shown against that elector's name on the electoral roll; or
 - (b) at the elector's usual postal address if, to the electoral officer's knowledge, that address is different from the address shown on the roll.
 
-(3) The envelope referred to in subclause [(1)(d)](#DLM55651) must include the information necessary to identify the elector on the electoral roll to whom the voting documents have been sent.
+(3) The envelope referred to in subclause (1)(d) must include the information necessary to identify the elector on the electoral roll to whom the voting documents have been sent.
 
 <a id="DLM55652"></a>
 
 #### 52 Spoilt voting documents
 
-An elector who spoils or loses or fails to receive his or her voting documents before the close of voting must be treated as a special voter, and regulations [35 to 45](#DLM55601) apply.
+An elector who spoils or loses or fails to receive his or her voting documents before the close of voting must be treated as a special voter, and [regulations 35 to 45](#DLM55601) apply.
 
 <a id="DLM55653"></a>
 
@@ -848,19 +838,18 @@ During the voting period, the electoral officer must keep his or her offices ope
 (1) At any time before the close of voting, an electoral officer may use the information from a returned envelope to—
 
 - (a) deal with the envelope in any way that facilitates the processing of the voting document:
-- (b) carry out the tasks set out in section [83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act (which relates to the scrutiny of the roll).
+- (b) carry out the tasks set out in [section 83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act (which relates to the scrutiny of the roll).
 
 (2) The electoral officer must—
 
-- (a) inform candidates and their scrutineers when and where he or she will carry out the tasks specified in subclause [(1)(b)](#DLM55655); and
+- (a) inform candidates and their scrutineers when and where he or she will carry out the tasks specified in subclause (1)(b); and
 - (b) allow the scrutineers to be present.
 
 (3) Nothing in this regulation authorises an electoral officer to process a voting document.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 13 December 2002, by regulation [8](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175518) Local Electoral Amendment Regulations 2002 (SR 2002/399) by substituting the words “visible from the unopened envelopes” for the words “on the envelopes”.
-- Regulations 55 to 60 were substituted, as from 1 January 2004, by regulation [10](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237947) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 55: substituted, on 1 January 2004, by [regulation 10](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237947) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -868,14 +857,13 @@ During the voting period, the electoral officer must keep his or her offices ope
 
 #### 56 Processing voting documents during voting period
 
-(1) If a local authority has made a determination under section [79](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94389) of the Act, an electoral officer may process voting documents during the voting period.
+(1) If a local authority has made a determination under [section 79](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94389) of the Act, an electoral officer may process voting documents during the voting period.
 
-(2) An electoral officer may not act under subclause [(1)](#DLM55658) with respect to a voting document before he or she has acted under regulation [55(1)(b)](#DLM55655) with respect to that voting document.
+(2) An electoral officer may not act under subclause (1) with respect to a voting document before he or she has acted under [regulation 55(1)(b)](#DLM55655) with respect to that voting document.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (3)(c) was amended, as from 13 December 2002, by regulation [9](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175519) Local Electoral Amendment Regulations 2002 (SR 2002/399) by inserting the words “or a blank voting document”.
-- Regulations 55 to 60 were substituted, as from 1 January 2004, by regulation [10](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237947) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 56: substituted, on 1 January 2004, by [regulation 10](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237947) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -883,11 +871,11 @@ During the voting period, the electoral officer must keep his or her offices ope
 
 #### 57 Processing voting documents after voting period
 
-If a local authority has not made a determination under section [79](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94389) of the Act, the electoral officer must process voting documents as soon as practicable after the close of voting.
+If a local authority has not made a determination under [section 79](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94389) of the Act, the electoral officer must process voting documents as soon as practicable after the close of voting.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 55 to 60 were substituted, as from 1 January 2004, by regulation [10](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237947) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 57: substituted, on 1 January 2004, by [regulation 10](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237947) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -900,7 +888,7 @@ If a local authority has not made a determination under section [79](../../../ac
 - (a) all ordinary voting documents have been processed; and
 - (b) the close of voting.
 
-(2) The determination under subclause [(1)](#DLM55663)—
+(2) The determination under subclause (1)—
 
 - (a) must be made using all ordinary votes; and
 - (b) may be made by also using special votes from valid special voting documents identified at that time.
@@ -908,17 +896,17 @@ If a local authority has not made a determination under section [79](../../../ac
 (3) The electoral officer must determine the official result of the election in accordance with the First Past the Post electoral system as soon as practicable after—
 
 - (a) all special voting documents have been—
-  - (i) dealt with under regulation [44](#DLM55610) or regulation [45](#DLM55612); and
-  - (ii) processed under regulation [56](#DLM55658) or regulation [57](#DLM55661); and
-- (b) the tasks set out in section [83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act (which relates to the scrutiny of the roll) and regulation [61](#DLM55670) (which relates to the disallowance of votes) have been completed.
+  - (i) dealt with under [regulation 44](#DLM55610) or [regulation 45](#DLM55612); and
+  - (ii) processed under [regulation 56](#DLM55658) or [regulation 57](#DLM55661); and
+- (b) the tasks set out in [section 83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act (which relates to the scrutiny of the roll) and [regulation 61](#DLM55670) (which relates to the disallowance of votes) have been completed.
 
-(4) The determination under subclause [(3)](#DLM55663) must be made using all votes.
+(4) The determination under subclause (3) must be made using all votes.
 
-(5) If, in acting under subclause [(3)](#DLM55663), there is an equality of votes between candidates and the addition of 1 vote would entitle any of those candidates to be declared elected, the electoral officer must determine by lot which candidate is to be declared elected.
+(5) If, in acting under subclause (3), there is an equality of votes between candidates and the addition of 1 vote would entitle any of those candidates to be declared elected, the electoral officer must determine by lot which candidate is to be declared elected.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 55 to 60 were substituted, as from 1 January 2004, by regulation [10](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237947) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 58: substituted, on 1 January 2004, by [regulation 10](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237947) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -926,12 +914,11 @@ If a local authority has not made a determination under section [79](../../../ac
 
 #### 59 Checking systems
 
-The electoral officer must apply a checking system to the operations under regulations [56 to 58](#DLM55658).
+The electoral officer must apply a checking system to the operations under [regulations 56 to 58](#DLM55658).
 
 <details><summary>Amendment history</summary>
 
-- Subclause (3) was amended, as from 13 December 2002, by regulation [10](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175520) Local Electoral Amendment Regulations 2002 (SR 2002/399) by inserting the words “or any blank voting documents”.
-- Regulations 55 to 60 were substituted, as from 1 January 2004, by regulation [10](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237947) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 59: substituted, on 1 January 2004, by [regulation 10](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237947) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -939,19 +926,19 @@ The electoral officer must apply a checking system to the operations under regul
 
 #### 60 Performance standard for checking systems
 
-(1) The checking system must ensure that the results of the counting specified in regulation [58(3)](#DLM55663) are as least as accurate as those that would be produced by—
+(1) The checking system must ensure that the results of the counting specified in [regulation 58(3)](#DLM55663) are as least as accurate as those that would be produced by—
 
 - (a) carrying out the following operations manually:
   - (i) rejecting blank voting documents and informal voting documents:
   - (ii) counting votes from valid voting documents; and
-- (b) repeating the operations in paragraph [(a)](#DLM55668); and
+- (b) repeating the operations in paragraph (a); and
 - (c) resolving any discrepancies.
 
-(2) In determining whether or not the performance standard in subclause [(1)](#DLM55668) is met, it is sufficient to make reasonable inferences about the errors that are likely to be generated by the operations specified in subclause [(1)(a)](#DLM55668).
+(2) In determining whether or not the performance standard in subclause (1) is met, it is sufficient to make reasonable inferences about the errors that are likely to be generated by the operations specified in subclause (1)(a).
 
 <details><summary>Amendment history</summary>
 
-- Regulations 55 to 60 were substituted, as from 1 January 2004, by regulation [10](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237947) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 60: substituted, on 1 January 2004, by [regulation 10](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237947) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -959,13 +946,13 @@ The electoral officer must apply a checking system to the operations under regul
 
 #### 61 Other disallowed votes
 
-(1) For the purpose of section [83(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act, the manner of disallowing a vote where the electoral officer is satisfied that more than 1 vote has been cast in the name of an elector at the same election or poll is to mark on every voting document for that elector the words “Disallowed, more than 1 vote cast”.
+(1) For the purpose of [section 83(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act, the manner of disallowing a vote where the electoral officer is satisfied that more than 1 vote has been cast in the name of an elector at the same election or poll is to mark on every voting document for that elector the words “Disallowed, more than 1 vote cast”.
 
-(2) A voting document dealt with under subclause [(1)](#DLM55670) is not a valid voting document for the purposes of this Part.
+(2) A voting document dealt with under subclause (1) is not a valid voting document for the purposes of this Part.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was inserted, as from 1 January 2004, by regulation [11](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237954) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 61(2): added, on 1 January 2004, by [regulation 11](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237954) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -973,21 +960,21 @@ The electoral officer must apply a checking system to the operations under regul
 
 #### 61A Preliminary results of elections
 
-(1) For the purposes of section [85](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94702) of the Act, the electoral officer must—
+(1) For the purposes of [section 85](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94702) of the Act, the electoral officer must—
 
-- (a) announce the determination specified in regulation [58(1)](#DLM55663) as soon as practicable after it is completed; and
+- (a) announce the determination specified in [regulation 58(1)](#DLM55663) as soon as practicable after it is completed; and
 - (b) state—
   - (i) the number of persons to be elected for the local government area; and
   - (ii) the full names of the candidates; and
   - (iii) the number of votes for each candidate.
 
-(2) The announcement required by subclause [(1)](#DLM55672) may be made by any means that the electoral officer considers appropriate.
+(2) The announcement required by subclause (1) may be made by any means that the electoral officer considers appropriate.
 
 (3) Nothing in this regulation prevents the electoral officer from making other announcements about an election at other times after the close of voting.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 61A was inserted, as from 1 January 2004, by regulation [12](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237955) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 61A: inserted, on 1 January 2004, by [regulation 12](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237955) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -995,9 +982,9 @@ The electoral officer must apply a checking system to the operations under regul
 
 #### 62 Public notice of official result of election
 
-For the purposes of section [86](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94704) of the Act, the public notice declaring the official result of an election must
+For the purposes of [section 86](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94704) of the Act, the public notice declaring the official result of an election must—
 
-- (a) record the determination specified in regulation [58(3)](#DLM55663); and
+- (a) record the determination specified in [regulation 58(3)](#DLM55663); and
 - (b) state—
   - (i) the number of persons to be elected for the local government area; and
   - (ii) the full names of the candidates; and
@@ -1008,9 +995,7 @@ For the purposes of section [86](../../../act/public/2001/35-local-electoral-act
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (e) was amended, as from 13 December 2002, by regulation [11](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175521) Local Electoral Amendment Regulations 2002 (SR 2002/399) by inserting the word “and”.
-- Paragraph (f) was inserted, as from 13 December 2002, by regulation [11](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175521) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Regulation 62 was substituted, as from 1 January 2004, by regulation [13](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237957) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 62: substituted, on 1 January 2004, by [regulation 13](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237957) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1020,9 +1005,7 @@ For the purposes of section [86](../../../act/public/2001/35-local-electoral-act
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (e) was amended, as from 13 December 2002, by regulation [12](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175522) Local Electoral Amendment Regulations 2002 (SR 2002/399) by inserting the word “and”.
-- Paragraph (f) was inserted, as from 13 December 2002, by regulation [12](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175522) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Regulation 63 was revoked, as from 1 January 2004, by regulation [14](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237959) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 63: revoked, on 1 January 2004, by [regulation 14](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237959) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1040,7 +1023,7 @@ For the purposes of section [86](../../../act/public/2001/35-local-electoral-act
 
 #### 65 Electoral records
 
-(1) As soon as practicable after making the determination specified in regulation [58(3)](#DLM55663), for the purpose of section [89(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the voting documents must be secured as follows:
+(1) As soon as practicable after making the determination specified in [regulation 58(3)](#DLM55663), for the purpose of [section 89(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the voting documents must be secured as follows:
 
 - (a) the electoral officials must make up the voting documents (including special voting documents) into parcels and place them in secure containers; and
 - (b) the electoral officer must endorse and sign a memorandum on each container that states—
@@ -1050,20 +1033,20 @@ For the purposes of section [86](../../../act/public/2001/35-local-electoral-act
   - (iv) the number of votes in the container received by each candidate; and
   - (v) *\[Revoked\]*
 
-(2) For the purpose of section [89(5)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the specified materials that must be secured with the voting documents are—
+(2) For the purpose of [section 89(5)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the specified materials that must be secured with the voting documents are—
 
-- (a) copies of electoral rolls (other than the roll or rolls used for the scrutiny of the roll under section [83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act); and
+- (a) copies of electoral rolls (other than the roll or rolls used for the scrutiny of the roll under [section 83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act); and
 - (b) special voting declarations; and
 - (c) any other documents used in connection with the election.
 
-(3) For the purpose of section [89(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the specified materials must be placed in secure containers, and the electoral officer must endorse and sign a memorandum on the containers giving a general description of the contents of the containers.
+(3) For the purpose of [section 89(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the specified materials must be placed in secure containers, and the electoral officer must endorse and sign a memorandum on the containers giving a general description of the contents of the containers.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(b)(iv) was amended, as from 1 January 2004, by regulation [15(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237960) Local Electoral Amendment Regulations 2003 (SR 2003/391) by omitting the words “in the case of an election”.
-- Subclause (1)(b)(v) was revoked, as from 1 January 2004, by regulation [15(2)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237960) Local Electoral Amendment Regulations 2003 (SR 2003/391).
-- Subclause (1) was amended, as from 7 July 2004, by section [19(4)](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185) Local Electoral Amendment Act 2004 (2004 No 62) by substituting the words “making the determination specified in regulation 58(3)” for the words “the voting documents have been counted for a second time”.
-- Subclause (2)(c) was amended, as from 1 January 2004, by regulation [15(3)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237960) Local Electoral Amendment Regulations 2003 (SR 2003/391) by omitting the words “or poll”.
+- Regulation 65(1): amended, on 7 July 2004, by [section 19(4)](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Regulation 65(1)(b)(iv): amended, on 1 January 2004, by [regulation 15(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237960) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 65(1)(b)(v): revoked, on 1 January 2004, by [regulation 15(2)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237960) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 65(2)(c): amended, on 1 January 2004, by [regulation 15(3)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237960) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1071,24 +1054,22 @@ For the purposes of section [86](../../../act/public/2001/35-local-electoral-act
 
 #### 66 Electoral officer's certificate
 
-(1) When all voting documents have been dealt with as described in regulation [65](#DLM55683), the electoral officer must prepare and sign a certificate that states—
+(1) When all voting documents have been dealt with as described in [regulation 65](#DLM55683), the electoral officer must prepare and sign a certificate that states—
 
 - (a) the total number of voting documents (including special voting documents) used at the election (other than spoilt voting documents); and
 - (b) the total number of votes received by each candidate; and
 - (c) the names of the successful candidates; and
-- (d) the number of informal votes recorded and
+- (d) the number of informal votes recorded; and
 - (e) the number of blank votes recorded.
 
 (2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 1 January 2004, by regulation [16(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237961) Local Electoral Amendment Regulations 2003 (SR 2003/391) by omitting the words “In the case of an election,”.
-- Subclause (1)(d) was amended, as from 13 December 2002, by regulation [13(1)](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175523) Local Electoral Amendment Regulations 2002 (SR 2002/399) by inserting the word “and”.
-- Subclause (1)(f) was inserted, as from 13 December 2002, by regulation [13(1)](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175523) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Subclause (2)(e) was amended, as from 13 December 2002, by regulation [13(2)](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175523) Local Electoral Amendment Regulations 2002 (SR 2002/399) by inserting the word “and”.
-- Subclause (2)(f) was inserted, as from 13 December 2002, by regulation [13(2)](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175523) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Subclause (2) was revoked, as from 1 January 2004, by regulation [16(2)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237961) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 66(1): amended, on 1 January 2004, by [regulation 16(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237961) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 66(1)(d): amended, on 13 December 2002, by [regulation 13(1)](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175523) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 66(1)(e): added, on 13 December 2002, by [regulation 13(1)](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175523) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 66(2): revoked, on 1 January 2004, by [regulation 16(2)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237961) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1096,7 +1077,7 @@ For the purposes of section [86](../../../act/public/2001/35-local-electoral-act
 
 #### 67 Security of voting documents
 
-The electoral officer is personally responsible for the safe custody of all used voting documents until they are deposited with the Registrar of a District Court as required by section [89(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act.
+The electoral officer is personally responsible for the safe custody of all used voting documents until they are deposited with the Registrar of a District Court as required by [section 89(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act.
 
 <a id="DLM55696"></a>
 
@@ -1108,13 +1089,13 @@ The electoral officer may, from time to time during the voting period and up to 
 
 #### 69 Master roll
 
-(1) The electoral officer must keep the roll or rolls that were used for the scrutiny of the roll under section [83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act until the next triennial general election of members of the local authority.
+(1) The electoral officer must keep the roll or rolls that were used for the scrutiny of the roll under [section 83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act until the next triennial general election of members of the local authority.
 
 (2) An elector of the local government area may inspect the roll or rolls at the offices of the local authority without payment of a fee at any time during ordinary office hours.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 13 December 2002, by regulation [14](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175524) Local Electoral Amendment Regulations 2002 (SR 2002/399) by inserting the word “triennial” before the words “general election”.
+- Regulation 69(1): amended, on 13 December 2002, by [regulation 14](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175524) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -1126,7 +1107,7 @@ The electoral officer may, from time to time during the voting period and up to 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 70 was revoked, as from 1 January 2004, by regulation [17](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237962) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 70: revoked, on 1 January 2004, by [regulation 17](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237962) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1156,13 +1137,19 @@ The electoral officer must provide the following things for holding an election 
 
 #### 73 Persons may not remain in official places
 
-No person not actually engaged in voting may remain in an official place except the electoral officials, any of the scrutineers, and as many members of the police as the electoral official in charge thinks necessary to keep the peace.
+No person not actually engaged in voting may remain in an official place except the electoral officials, any of the scrutineers, and as many constables as the electoral official in charge thinks necessary to keep the peace.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 73: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM56205"></a>
 
 #### 74 Voters may not be spoken to in booths
 
-Subject to regulation [34](#DLM55199) and except for an electoral official, no person may speak to, or communicate in any way with, any voter in a polling booth, either before or after the voter has voted.
+Subject to [regulation 34](#DLM55199) and except for an electoral official, no person may speak to, or communicate in any way with, any voter in a polling booth, either before or after the voter has voted.
 
 <a id="DLM56206"></a>
 
@@ -1203,9 +1190,7 @@ The electoral officer must process voting documents as soon as practicable after
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was amended, as from 13 December 2002, by regulation [15(1)](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175525) Local Electoral Amendment Regulations 2002 (SR 2002/399) by inserting the words “or any blank voting documents”.
-- Subclause (3) was amended, as from 13 December 2002, by regulation [15(2)](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175525) Local Electoral Amendment Regulations 2002 (SR 2002/399) by inserting the words “or poll” after the words “the election”.
-- Regulations 78 and 79 were substituted, as from 1 January 2004, by regulation [18](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237963) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 78: substituted, on 1 January 2004, by [regulation 18](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237963) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1218,7 +1203,7 @@ The electoral officer must process voting documents as soon as practicable after
 - (a) all ordinary voting documents have been processed; and
 - (b) the close of voting.
 
-(2) The determination under subclause [(1)](#DLM56213)—
+(2) The determination under subclause (1)—
 
 - (a) must be made using all ordinary votes; and
 - (b) may be made by also using special votes from valid special voting documents identified at that time.
@@ -1226,17 +1211,17 @@ The electoral officer must process voting documents as soon as practicable after
 (3) The electoral officer must determine the official result of the election in accordance with the First Past the Post electoral system as soon as practicable after—
 
 - (a) all special voting documents have been—
-  - (i) dealt with under regulation [44](#DLM55610) or regulation [45](#DLM55612); and
-  - (ii) processed under regulation [78](#DLM56209); and
-- (b) the tasks set out in section [83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act (which relates to the scrutiny of the roll) and regulation [80](#DLM56219) (which relates to the disallowance of votes) have been completed.
+  - (i) dealt with under [regulation 44](#DLM55610) or [regulation 45](#DLM55612); and
+  - (ii) processed under [regulation 78](#DLM56209); and
+- (b) the tasks set out in [section 83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act (which relates to the scrutiny of the roll) and [regulation 80](#DLM56219) (which relates to the disallowance of votes) have been completed.
 
-(4) The determination under subclause [(3)](#DLM56213) must be made using all votes.
+(4) The determination under subclause (3) must be made using all votes.
 
-(5) If, in acting under subclause [(3)](#DLM56213), there is an equality of votes between candidates and the addition of 1 vote would entitle any of those candidates to be declared elected, the electoral officer must determine by lot which candidate is to be declared elected.
+(5) If, in acting under subclause (3), there is an equality of votes between candidates and the addition of 1 vote would entitle any of those candidates to be declared elected, the electoral officer must determine by lot which candidate is to be declared elected.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 78 and 79 were substituted, as from 1 January 2004, by regulation [18](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237963) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 79: substituted, on 1 January 2004, by [regulation 18](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237963) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1244,11 +1229,11 @@ The electoral officer must process voting documents as soon as practicable after
 
 #### 79A Checking systems
 
-The electoral officer must apply a checking system to the operations under regulations [78](#DLM56209) and [79](#DLM56213).
+The electoral officer must apply a checking system to the operations under [regulations 78](#DLM56209) and [79](#DLM56213).
 
 <details><summary>Amendment history</summary>
 
-- Regulations 79A and 79B were inserted, as from 1 January 2004, by regulation [18](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237963) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 79A: inserted, on 1 January 2004, by [regulation 18](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237963) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1256,19 +1241,19 @@ The electoral officer must apply a checking system to the operations under regul
 
 #### 79B Performance standard for checking system
 
-(1) The checking system must ensure that the results of the determination specified in regulation [79(3)](#DLM56213) are as least as accurate as those that would be produced by—
+(1) The checking system must ensure that the results of the determination specified in [regulation 79(3)](#DLM56213) are as least as accurate as those that would be produced by—
 
 - (a) carrying out the following operations manually:
   - (i) rejecting blank voting documents and informal voting documents:
   - (ii) counting votes from valid voting documents; and
-- (b) repeating the operations in paragraph [(a)](#DLM56217); and
+- (b) repeating the operations in paragraph (a); and
 - (c) resolving any discrepancies.
 
-(2) In determining whether or not the performance standard in subclause [(1)](#DLM56217) is met, it is sufficient to make reasonable inferences about the errors that are likely to be generated by the operations specified in subclause [(1)(a)](#DLM56217).
+(2) In determining whether or not the performance standard in subclause (1) is met, it is sufficient to make reasonable inferences about the errors that are likely to be generated by the operations specified in subclause (1)(a).
 
 <details><summary>Amendment history</summary>
 
-- Regulations 79A and 79B were inserted, as from 1 January 2004, by regulation [18](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237963) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 79B: inserted, on 1 January 2004, by [regulation 18](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237963) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1276,13 +1261,13 @@ The electoral officer must apply a checking system to the operations under regul
 
 #### 80 Other disallowed votes
 
-(1) For the purpose of section [83(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act, the manner of disallowing a vote where the electoral officer is satisfied that more than 1 vote has been cast in the name of an elector at the same election or poll is to mark on every voting document for that elector the words “Disallowed, more than 1 vote cast”.
+(1) For the purpose of [section 83(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act, the manner of disallowing a vote where the electoral officer is satisfied that more than 1 vote has been cast in the name of an elector at the same election or poll is to mark on every voting document for that elector the words “Disallowed, more than 1 vote cast”.
 
-(2) A voting document dealt with under subclause [(1)](#DLM56219) is not a valid voting document for the purposes of this Part.
+(2) A voting document dealt with under subclause (1) is not a valid voting document for the purposes of this Part.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was inserted, as from 1 January 2004, by regulation [19](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237968) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 80(2): added, on 1 January 2004, by [regulation 19](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237968) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1290,21 +1275,21 @@ The electoral officer must apply a checking system to the operations under regul
 
 #### 80A Preliminary results of elections
 
-(1) For the purposes of section [85](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94702) of the Act, the electoral officer must—
+(1) For the purposes of [section 85](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94702) of the Act, the electoral officer must—
 
-- (a) announce the determination specified in regulation [79(1)](#DLM56213) as soon as practicable after it is completed; and
+- (a) announce the determination specified in [regulation 79(1)](#DLM56213) as soon as practicable after it is completed; and
 - (b) state—
   - (i) the number of persons to be elected for the local government area; and
   - (ii) the full names of the candidates; and
   - (iii) the number of votes for each candidate.
 
-(2) The announcement required by subclause [(1)](#DLM56221) maybe made by any means that the electoral officer considers appropriate.
+(2) The announcement required by subclause (1) may be made by any means that the electoral officer considers appropriate.
 
 (3) Nothing in this regulation prevents the electoral officer from making other announcements about an election at other times after the close of voting.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 80A was inserted, as from 1 January 2004, by regulation [20](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237969) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 80A: inserted, on 1 January 2004, by [regulation 20](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237969) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1312,9 +1297,9 @@ The electoral officer must apply a checking system to the operations under regul
 
 #### 81 Public notice of official result of election
 
-For the purposes of section [86](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94704) of the Act, the public notice declaring the official result of an election must—
+For the purposes of [section 86](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94704) of the Act, the public notice declaring the official result of an election must—
 
-- (a) record the determination specified in regulation [79(3)](#DLM56213); and
+- (a) record the determination specified in [regulation 79(3)](#DLM56213); and
 - (b) state—
   - (i) the number of persons to be elected for the local government area; and
   - (ii) the full names of the candidates; and
@@ -1325,9 +1310,7 @@ For the purposes of section [86](../../../act/public/2001/35-local-electoral-act
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (e) was amended, as from 13 December 2002, by regulation [16](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175526) Local Electoral Amendment Regulations 2002 (SR 2002/399) by inserting the word “and”.
-- Paragraph (f) was inserted, as from 13 December 2002, by regulation [16](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175526) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Regulation 81 was substituted, as from 1 January 2004, by regulation [21](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237971) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 81: substituted, on 1 January 2004, by [regulation 21](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237971) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1337,9 +1320,7 @@ For the purposes of section [86](../../../act/public/2001/35-local-electoral-act
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (e) was amended, as from 13 December 2002, by regulation [17](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175527) Local Electoral Amendment Regulations 2002 (SR 2002/399) by inserting the word “and”.
-- Paragraph (f) was inserted, as from 13 December 2002, by regulation [17](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175527) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Regulation 82 was revoked, as from 1 January 2004, by regulation [22](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237973) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 82: revoked, on 1 January 2004, by [regulation 22](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237973) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1349,30 +1330,30 @@ For the purposes of section [86](../../../act/public/2001/35-local-electoral-act
 
 #### 83 Electoral records
 
-(1) As soon as practicable after making the determination specified in regulation [79(3)](#DLM56213), for the purpose of section [89(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the voting documents must be secured as follows:
+(1) As soon as practicable after making the determination specified in [regulation 79(3)](#DLM56213), for the purpose of [section 89(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the voting documents must be secured as follows:
 
 - (a) the electoral officials must make up the voting documents (including special voting documents) into parcels and place them in secure containers; and
 - (b) the electoral officer must endorse and sign a memorandum on each container that states—
   - (i) the name of the local authority and the local government area; and
-  - (ii) the date of polling: and
+  - (ii) the date of polling; and
   - (iii) the number of voting documents in the container; and
   - (iv) the number of votes in the container received by each candidate; and
   - (v) *\[Revoked\]*
   - (vi) the place where the votes were cast.
 
-(2) For the purpose of section [89(5)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the specified materials that must be secured with the voting documents are—
+(2) For the purpose of [section 89(5)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the specified materials that must be secured with the voting documents are—
 
-- (a) copies of electoral rolls (other than the roll or rolls used for the scrutiny of the roll under section [83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act); and
+- (a) copies of electoral rolls (other than the roll or rolls used for the scrutiny of the roll under [section 83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act); and
 - (b) special voting declarations; and
 - (c) any other documents used in connection with the election or poll.
 
-(3) For the purpose of section [89(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the specified materials must be placed in secure containers, and the electoral officer must endorse and sign a memorandum on the containers giving a general description of the contents of the containers.
+(3) For the purpose of [section 89(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the specified materials must be placed in secure containers, and the electoral officer must endorse and sign a memorandum on the containers giving a general description of the contents of the containers.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(b)(iv) was amended, as from 1 January 2004, by regulation [23(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237974) Local Electoral Amendment Regulations 2003 (SR 2003/391) by omitting the words “in the case of an election,”.
-- Subclause (1)(b)(v) was revoked, as from 1 January 2004, by regulation [23(2)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237974) Local Electoral Amendment Regulations 2003 (SR 2003/391).
-- Subclause (1) was amended, as from 7 July 2004, by section [19(5)](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185) Local Electoral Amendment Act 2004 (2004 No 62) by substituting the words “making the determination specified in regulation 79(3)” for the words “the voting documents have been counted for a second time”.
+- Regulation 83(1): amended, on 7 July 2004, by [section 19(5)](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Regulation 83(1)(b)(iv): amended, on 1 January 2004, by [regulation 23(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237974) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 83(1)(b)(v): revoked, on 1 January 2004, by [regulation 23(2)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237974) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1380,24 +1361,22 @@ For the purposes of section [86](../../../act/public/2001/35-local-electoral-act
 
 #### 84 Electoral officer's certificate
 
-(1) When all voting documents have been dealt with as described in regulation [83](#DLM56231), the electoral officer must prepare and sign a certificate that states—
+(1) When all voting documents have been dealt with as described in [regulation 83](#DLM56231), the electoral officer must prepare and sign a certificate that states—
 
 - (a) the total number of voting documents (including special voting documents) used at the election (other than spoilt voting documents); and
 - (b) the total number of votes received by each candidate; and
 - (c) the names of the successful candidates; and
-- (d) the number of informal votes recorded and.
+- (d) the number of informal votes recorded; and
 - (e) the number of blank votes recorded.
 
 (2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 1 January 2004, by regulation [24(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237975) Local Electoral Amendment Regulations 2003 (SR 2003/391) by omitting the words “In the case of an election,”.
-- Subclause (1)(d) was amended, as from 13 December 2002, by regulation [18(1)](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175528) Local Electoral Amendment Regulations 2002 (SR 2002/399) by inserting the word “and”.
-- Subclause (1)(e) was inserted, as from 13 December 2002, by regulation [18(1)](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175528) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Subclause (2)(e) was amended, as from 13 December 2002, by regulation [18(2)](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175528) Local Electoral Amendment Regulations 2002 (SR 2002/399) by inserting the word “and”.
-- Subclause (2)(f) was inserted, as from 13 December 2002, by regulation [18(2)](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175528) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Subclause (2) was revoked, as from 1 January 2004, by regulation [24(2)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237975) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 84(1): amended, on 1 January 2004, by [regulation 24(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237975) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 84(1)(d): amended, on 13 December 2002, by [regulation 18(1)](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175528) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 84(1)(e): added, on 13 December 2002, by [regulation 18(1)](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175528) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 84(2): revoked, on 1 January 2004, by [regulation 24(2)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237975) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1407,19 +1386,19 @@ For the purposes of section [86](../../../act/public/2001/35-local-electoral-act
 
 (1) The electoral official in charge of a polling booth must give to the electoral officer a receipt that specifies the total number of voting documents that the electoral official in charge has received for the conduct of voting at the polling booth. The electoral official in charge is personally responsible for the safe custody of those voting documents (whether used or unused) from the time he or she receives them until they are delivered back to the electoral officer after the close of voting.
 
-(2) On receiving the voting documents under subclause [(1)](#DLM56242), the electoral officer is personally responsible for the safe custody of all used and unused voting documents until they are deposited with the Registrar of a District Court as required by section [89(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act.
+(2) On receiving the voting documents under subclause (1), the electoral officer is personally responsible for the safe custody of all used and unused voting documents until they are deposited with the Registrar of a District Court as required by [section 89(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act.
 
 <a id="DLM56243"></a>
 
 #### 86 Master roll
 
-(1) The electoral officer must keep the roll or rolls that were used for the scrutiny of the roll under section [83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act until the next triennial general election of members of the local authority.
+(1) The electoral officer must keep the roll or rolls that were used for the scrutiny of the roll under [section 83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act until the next triennial general election of members of the local authority.
 
 (2) An elector of the local government area may inspect the roll or rolls at the offices of the local authority without payment of a fee at any time during ordinary office hours.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 13 December 2002, by regulation [19](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175529) Local Electoral Amendment Regulations 2002 (SR 2002/399) by inserting the word “triennial” before the words “general election”.
+- Regulation 86(1): amended, on 13 December 2002, by [regulation 19](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175529) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -1429,9 +1408,9 @@ For the purposes of section [86](../../../act/public/2001/35-local-electoral-act
 
 (1) An electoral officer may determine for an election or poll where booth voting is being used that mobile polling booths may be used as polling booths.
 
-(2) If the electoral officer has made a determination under subclause [(1)](#DLM56245),—
+(2) If the electoral officer has made a determination under subclause (1),—
 
-- (a) regulations [71 to 77](#DLM56202) apply in relation to the conduct of the election or poll at each mobile polling booth, with any necessary modifications; and
+- (a) [regulations 71 to 77](#DLM56202) apply in relation to the conduct of the election or poll at each mobile polling booth, with any necessary modifications; and
 - (b) as soon as practicable after the close of voting, the ballot boxes from a mobile polling booth must be transferred to another official place, as determined by the electoral officer, to enable the voting documents to be counted.
 
 <a id="DLM56246"></a>
@@ -1444,9 +1423,9 @@ A local authority may determine, by a resolution, that the voting period for an 
 
 #### 89 Arrangements for booth voting over consecutive days
 
-(1) This regulation applies if the local authority makes a determination under regulation [88](#DLM56246).
+(1) This regulation applies if the local authority makes a determination under [regulation 88](#DLM56246).
 
-(2) Regulations [71 to 77](#DLM56202) apply in relation to the conduct of the election or poll over consecutive days, with any necessary modifications.
+(2) [Regulations 71 to 77](#DLM56202) apply in relation to the conduct of the election or poll over consecutive days, with any necessary modifications.
 
 (3) The hours of voting (except for polling day) are the ordinary office hours during the voting period.
 
@@ -1458,7 +1437,7 @@ A local authority may determine, by a resolution, that the voting period for an 
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399). The heading to Part 4 previously read “Miscellaneous provisions”. The heading above section 90 previously read “Declarations”
+- Part 4: substituted, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -1470,7 +1449,7 @@ This Part applies if the electoral system to be used at an election or poll is t
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 90: substituted, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -1480,8 +1459,7 @@ This Part applies if the electoral system to be used at an election or poll is t
 
 <details><summary>Amendment history</summary>
 
-- Regulations 90A and 90B were inserted, as from 1 January 2004, by regulation [25](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237976) Local Electoral Amendment Regulations 2003 (SR 2003/391).
-- Regulation 90A was revoked, as from 7 July 2004, by section [19(3)](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185) Local Electoral Amendment Act 2004 (2004 No 62).
+- Regulation 90A: revoked, on 7 July 2004, by [section 19(3)](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
@@ -1491,7 +1469,7 @@ This Part applies if the electoral system to be used at an election or poll is t
 
 #### 90B Multiple elections with common candidates
 
-(1) This regulation applies to elections if the circumstances set out in section [84(3)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94700) or [(5B)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94700) of the Act (which relate to candidacies for positions that cannot be held concurrently) could occur.
+(1) This regulation applies to elections if the circumstances set out in [section 84(3)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94700) or [(5B)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94700) of the Act (which relate to candidacies for positions that cannot be held concurrently) could occur.
 
 (2) If this regulation applies, the electoral officer must count the votes in the following order:
 
@@ -1501,7 +1479,7 @@ This Part applies if the electoral system to be used at an election or poll is t
 
 <details><summary>Amendment history</summary>
 
-- Regulations 90A and 90B were inserted, as from 1 January 2004, by regulation [25](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237976) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 90B: inserted, on 1 January 2004, by [regulation 25](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237976) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1516,7 +1494,7 @@ This Part applies if the electoral system to be used at an election or poll is t
 **checking system** means a system that—
 
 - (a) is designed to ensure that votes recorded from valid voting documents correctly record the intentions of voters expressed in those voting documents; and
-- (b) may include components that
+- (b) may include components that—
   - (i) identify errors and processes likely to generate errors, including (but not limited to) components that entail the—
     - (A) repetition of operations and the comparison of the results produced without varying the processes used to perform the operation or by varying the processes used to perform the operation or by using different processes to perform the operation; and
     - (B) use of selection methods, for example, selecting all operations or selecting operations by type or selecting operations carried out over a period of time or selecting operations by sampling:
@@ -1526,16 +1504,10 @@ This Part applies if the electoral system to be used at an election or poll is t
 
 **informal voting document** means a voting document that—
 
-- (a) the electoral officer has reasonable cause to believe was riot issued to an elector by the electoral officer or other electoral official; or
+- (a) the electoral officer has reasonable cause to believe was not issued to an elector by the electoral officer or other electoral official; or
 - (b) is not a blank voting document and does not clearly indicate the voter's unique first preference
 
-<details><summary>Amendment history</summary>
-
-- informal voting document: paragraph (b) of this definition was amended, as from 7 July 2004, by section [19(6)](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185) Local Electoral Amendment Act 2004 (2004 No 62) by substituting the words “the voter's unique first preference” for the words “any recognisable preference for any candidate”.
-
-</details>
-
-**operation**, with respect to a checking system, includes any act for the purposes of regulations [101](#DLM56608), [102](#DLM56611), and [123](#DLM56668)
+**operation**, with respect to a checking system, includes any act for the purposes of [regulations 101](#DLM56608), [102](#DLM56611), and [123](#DLM56668)
 
 **ordinary vote** means a vote from a valid ordinary voting document
 
@@ -1551,13 +1523,13 @@ This Part applies if the electoral system to be used at an election or poll is t
 
 **special vote** means a vote from a valid special voting document
 
-**special voting document** means a voting document declared to be a special voting document under regulation [44](#DLM55610)
+**special voting document** means a voting document declared to be a special voting document under [regulation 44](#DLM55610)
 
 **valid**, with respect to a voting document, means a voting document that is not—
 
 - (a) a blank voting document; or
 - (b) an informal voting document; or
-- (b) precluded from being a valid voting document under regulation [105(2)](#DLM56622) or regulation [125(2)](#DLM56678)
+- (b) precluded from being a valid voting document under [regulation 105(2)](#DLM56622) or [regulation 125(2)](#DLM56678)
 
 **votes** means ordinary votes or special votes.
 
@@ -1567,8 +1539,8 @@ This Part applies if the electoral system to be used at an election or poll is t
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Regulation 91 was substituted, as from 1 January 2004, by regulation [26(1)](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237979) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 91: substituted, on 1 January 2004, by [regulation 26](../2003/391-local-electoral-amendment-regulations-2003.md#DLM237979) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 91(1) **informal voting document** paragraph (b): amended, on 7 July 2004, by [section 19(6)](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
@@ -1578,8 +1550,7 @@ This Part applies if the electoral system to be used at an election or poll is t
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Regulations 92 and 93 were revoked, as from 1 January 2004, by regulation [27](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238404) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 92: revoked, on 1 January 2004, by [regulation 27](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238404) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1591,8 +1562,7 @@ This Part applies if the electoral system to be used at an election or poll is t
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Regulations 92 and 93 were revoked, as from 1 January 2004, by regulation [27](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238404) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 93: revoked, on 1 January 2004, by [regulation 27](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238404) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1602,14 +1572,14 @@ This Part applies if the electoral system to be used at an election or poll is t
 
 #### 94 Forfeiture of deposit
 
-A candidate forfeits his or her deposit under section [59](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94350) of the Act if the total number of votes received by the candidate was,—
+A candidate forfeits his or her deposit under [section 59](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94350) of the Act if the total number of votes received by the candidate was,—
 
 - (a) in the case of an election for multi-member vacancies, less than one-quarter of the final quota as determined at the last iteration; and
 - (b) in the case of an election for a mayoral or single member vacancy, less than one-quarter of the final absolute majority of votes as determined at the last iteration.
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 94: substituted, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -1617,7 +1587,7 @@ A candidate forfeits his or her deposit under section [59](../../../act/public/2
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399). The heading above section 95 previously read “Transitional regulations”.
+- Heading: substituted, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -1627,8 +1597,7 @@ A candidate forfeits his or her deposit under section [59](../../../act/public/2
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Regulation 95 was revoked, as from 1 January 2004, by regulation [28](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238405) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 95: revoked, on 1 January 2004, by [regulation 28](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238405) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1641,21 +1610,21 @@ A candidate forfeits his or her deposit under section [59](../../../act/public/2
 (1) As soon as practicable after the 23rd day before the close of voting and, in any case, not later than the 17th day before the close of voting, the electoral officer must send to each elector on the electoral roll—
 
 - (a) the voting documents for any election or poll for which the elector is eligible to vote; and
-- (b) in the case of an election, the candidate profile statements as set out in regulation [29](#DLM55185); and
-- (c) any other material required to be sent to the elector by regulation [46](#DLM55616) or any other enactment; and
+- (b) in the case of an election, the candidate profile statements as set out in [regulation 29](#DLM55185); and
+- (c) any other material required to be sent to the elector by [regulation 46](#DLM55616) or any other enactment; and
 - (d) a reply-paid return envelope; and
 - (e) instructions for the return of the voting documents.
 
-(2) The electoral officer must send the documents under subclause [(1)](#DLM56297) to each elector—
+(2) The electoral officer must send the documents under subclause (1) to each elector—
 
 - (a) at the address shown against that elector's name on the electoral roll; or
 - (b) at the elector's usual postal address if, to the electoral officer's knowledge, that address is different from the address shown on the roll.
 
-(3) The envelope referred to in subclause [(1)(d)](#DLM56297) must include the information necessary to identify the elector on the electoral roll to whom the voting documents have been sent.
+(3) The envelope referred to in subclause (1)(d) must include the information necessary to identify the elector on the electoral roll to whom the voting documents have been sent.
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 96: substituted, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -1663,11 +1632,11 @@ A candidate forfeits his or her deposit under section [59](../../../act/public/2
 
 #### 97 Spoilt voting documents
 
-An elector who spoils or loses or fails to receive his or her voting documents before the close of voting must be treated as a special voter, and regulations [35 to 45](#DLM55601) apply accordingly.
+An elector who spoils or loses or fails to receive his or her voting documents before the close of voting must be treated as a special voter, and [regulations 35 to 45](#DLM55601) apply accordingly.
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 97: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -1679,7 +1648,7 @@ During the voting period, the electoral officer must keep his or her offices ope
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 98: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -1687,13 +1656,13 @@ During the voting period, the electoral officer must keep his or her offices ope
 
 #### 99 Voting documents received after close of voting must be marked
 
-(1) Any voting documents that are delivered after the close of voting to the electoral officer must be marked “Disallowed, delivered late.”
+(1) Any voting documents that are delivered after the close of voting to the electoral officer must be marked “Disallowed, delivered late”.
 
-(2) Any voting documents marked “Disallowed, delivered late.” are to be dealt with separately and must not be counted.
+(2) Any voting documents marked “Disallowed, delivered late” are to be dealt with separately and must not be counted.
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 99: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -1704,19 +1673,18 @@ During the voting period, the electoral officer must keep his or her offices ope
 (1) At any time before the close of voting, an electoral officer may use the information from a returned envelope to—
 
 - (a) deal with the envelope in any way that facilitates the processing of the voting document:
-- (b) carry out the tasks set out in section [83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act (which relates to the scrutiny of the roll).
+- (b) carry out the tasks set out in [section 83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act (which relates to the scrutiny of the roll).
 
 (2) The electoral officer must—
 
-- (a) inform candidates and their scrutineers when and where he or she will carry out the tasks specified in subclause [(1)(b)](#DLM56605); and
+- (a) inform candidates and their scrutineers when and where he or she will carry out the tasks specified in subclause (1)(b); and
 - (b) allow the scrutineers to be present.
 
 (3) Nothing in this regulation authorises an electoral officer to process a voting document.
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Regulations 100 to 104 were substituted, as from 1 January 2004, by regulation [29](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238406) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 100: substituted, on 1 January 2004, by [regulation 29](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238406) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1724,14 +1692,13 @@ During the voting period, the electoral officer must keep his or her offices ope
 
 #### 101 Processing voting documents during voting period
 
-(1) If a local authority has made a determination under section [79](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94389) of the Act, an electoral officer may process voting documents during the voting period.
+(1) If a local authority has made a determination under [section 79](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94389) of the Act, an electoral officer may process voting documents during the voting period.
 
-(2) An electoral officer must not act under subclause [(1)](#DLM56608) with respect to a voting document before he or she has acted under regulation [100(1)(b)](#DLM56605) with respect to that voting document.
+(2) An electoral officer must not act under subclause (1) with respect to a voting document before he or she has acted under [regulation 100(1)(b)](#DLM56605) with respect to that voting document.
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Regulations 100 to 104 were substituted, as from 1 January 2004, by regulation [29](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238406) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 101: substituted, on 1 January 2004, by [regulation 29](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238406) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1739,12 +1706,11 @@ During the voting period, the electoral officer must keep his or her offices ope
 
 #### 102 Processing voting documents after voting period
 
-If a local authority has not made a determination under section [79](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94389) of the Act, the electoral officer must process voting documents as soon as practicable after the close of voting.
+If a local authority has not made a determination under [section 79](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94389) of the Act, the electoral officer must process voting documents as soon as practicable after the close of voting.
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Regulations 100 to 104 were substituted, as from 1 January 2004, by regulation [29](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238406) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 102: substituted, on 1 January 2004, by [regulation 29](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238406) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1757,7 +1723,7 @@ If a local authority has not made a determination under section [79](../../../ac
 - (a) all ordinary voting documents have been processed; and
 - (b) the close of voting.
 
-(2) The determination under subclause [(1)](#DLM56614)—
+(2) The determination under subclause (1)—
 
 - (a) must be made using all ordinary votes; and
 - (b) may be made by also using special votes from valid special voting documents identified at that time.
@@ -1765,16 +1731,15 @@ If a local authority has not made a determination under section [79](../../../ac
 (3) The electoral officer must determine the official result of the election using a certified counting program as soon as practicable after—
 
 - (a) all special voting documents have been—
-  - (i) dealt with under regulation [44](#DLM55610) or regulation [45](#DLM55612); and
-  - (ii) processed under regulation [101](#DLM56608) or regulation [102](#DLM56611); and
-- (b) the tasks set out in section [83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act (which relates to the scrutiny of the roll) and regulation [105](#DLM56622) (which relates to the disallowance of votes) have been completed.
+  - (i) dealt with under [regulation 44](#DLM55610) or [regulation 45](#DLM55612); and
+  - (ii) processed under [regulation 101](#DLM56608) or [regulation 102](#DLM56611); and
+- (b) the tasks set out in [section 83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act (which relates to the scrutiny of the roll) and [regulation 105](#DLM56622) (which relates to the disallowance of votes) have been completed.
 
-(4) The determination under subclause [(3)](#DLM56614) must be made using all votes.
+(4) The determination under subclause (3) must be made using all votes.
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Regulations 100 to 104 were substituted, as from 1 January 2004, by regulation [29](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238406) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 103: substituted, on 1 January 2004, by [regulation 29](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238406) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1782,12 +1747,11 @@ If a local authority has not made a determination under section [79](../../../ac
 
 #### 104 Checking systems
 
-The electoral officer must apply a checking system to the operations under regulations [101](#DLM56608) and [102](#DLM56611).
+The electoral officer must apply a checking system to the operations under [regulations 101](#DLM56608) and [102](#DLM56611).
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Regulations 100 to 104 were substituted, as from 1 January 2004, by regulation [29](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238406) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 104: substituted, on 1 January 2004, by [regulation 29](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238406) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1795,19 +1759,19 @@ The electoral officer must apply a checking system to the operations under regul
 
 #### 104A Performance standard for checking systems
 
-(1) The checking system must ensure the preferences recorded under regulation [101](#DLM56608) or regulation [102](#DLM56611) are as least as accurate as those that would be recorded by—
+(1) The checking system must ensure the preferences recorded under [regulation 101](#DLM56608) or [regulation 102](#DLM56611) are as least as accurate as those that would be recorded by—
 
 - (a) carrying out the following operations manually:
   - (i) rejecting blank voting documents and informal voting documents:
   - (ii) recording votes from valid voting documents; and
-- (b) repeating the operations in paragraph [(a)](#DLM56620); and
+- (b) repeating the operations in paragraph (a); and
 - (c) resolving any discrepancies.
 
-(2) In determining whether or not the performance standard in subclause [(1)](#DLM56620) is met, it is sufficient to make reasonable inferences about the errors that are likely to be generated by the operations specified in subclause [(1)(a)](#DLM56620).
+(2) In determining whether or not the performance standard in subclause (1) is met, it is sufficient to make reasonable inferences about the errors that are likely to be generated by the operations specified in subclause (1)(a).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 104A was inserted, as from 1 January 2004, by regulation [29](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238406) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 104A: inserted, on 1 January 2004, by [regulation 29](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238406) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1815,14 +1779,14 @@ The electoral officer must apply a checking system to the operations under regul
 
 #### 105 Other disallowed votes
 
-(1) For the purpose of section [83(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act, the manner of disallowing a voting document where the electoral officer is satisfied that more than 1 vote has been cast in the name of an elector at the same election or poll is to mark on every voting document for that elector the words “Disallowed, more than 1 vote cast”.
+(1) For the purpose of [section 83(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act, the manner of disallowing a voting document where the electoral officer is satisfied that more than 1 vote has been cast in the name of an elector at the same election or poll is to mark on every voting document for that elector the words “Disallowed, more than 1 vote cast”.
 
-(2) A voting document dealt with under subclause [(1)](#DLM56622) is not a valid voting document for the purposes of this Part.
+(2) A voting document dealt with under subclause (1) is not a valid voting document for the purposes of this Part.
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Subclause (2) was inserted, as from 1 January 2004, by regulation [30](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238413) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 105: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 105(2): added, on 1 January 2004, by [regulation 30](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238413) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1830,22 +1794,22 @@ The electoral officer must apply a checking system to the operations under regul
 
 #### 105A Preliminary results of elections
 
-(1) For the purposes of section [85](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94702) of the Act, the electoral officer must—
+(1) For the purposes of [section 85](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94702) of the Act, the electoral officer must—
 
-- (a) announce the determination specified in regulation [103(1)](#DLM56614) as soon as practicable after it is completed; and
+- (a) announce the determination specified in [regulation 103(1)](#DLM56614) as soon as practicable after it is completed; and
 - (b) state, in the following order,—
   - (i) the number of persons to be elected for the local government area; and
   - (ii) the full names of the successful candidates in the order in which they became successful; and
   - (iii) the full names of any candidates who were hopeful candidates when counting was complete, in descending order of their number of votes; and
   - (iv) the full names of the excluded candidates in the reverse of the order in which they became excluded.
 
-(2) The announcement required by subsection [(1)](#DLM56625) may be made by any means that the electoral officer considers appropriate.
+(2) The announcement required by subsection (1) may be made by any means that the electoral officer considers appropriate.
 
 (3) Nothing in this regulation prevents the electoral officer from making other announcements about an election at other times after the close of voting.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 105A was inserted, as from 1 January 2004, by regulation [31](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238414) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 105A: inserted, on 1 January 2004, by [regulation 31](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238414) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1855,7 +1819,7 @@ The electoral officer must apply a checking system to the operations under regul
 
 (1) The official result of an election for multi-member vacancies must—
 
-- (a) record the determination specified in regulation [103(3)](#DLM56614); and
+- (a) record the determination specified in [regulation 103(3)](#DLM56614); and
 - (b) state—
   - (i) the quota as determined at the first iteration; and
   - (ii) the quota as determined at each iteration at which a candidate was successful or excluded; and
@@ -1870,7 +1834,7 @@ The electoral officer must apply a checking system to the operations under regul
 
 (2) The official result of an election for a mayoral or single member vacancy must—
 
-- (a) record the determination specified in regulation [103(3)](#DLM56614); and
+- (a) record the determination specified in [regulation 103(3)](#DLM56614); and
 - (b) state—
   - (i) the absolute majority of votes determined at the first iteration; and
   - (ii) the absolute majority of votes determined at each iteration at which a candidate was elected or excluded; and
@@ -1884,8 +1848,7 @@ The electoral officer must apply a checking system to the operations under regul
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Regulation 106 was substituted, as from 1 January 2004, by regulation [32](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238416) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 106: substituted, on 1 January 2004, by [regulation 32](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238416) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1895,8 +1858,7 @@ The electoral officer must apply a checking system to the operations under regul
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Regulation 107 was revoked, as from 1 January 2004, by regulation [33](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238418) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 107: revoked, on 1 January 2004, by [regulation 33](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238418) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1906,7 +1868,7 @@ The electoral officer must apply a checking system to the operations under regul
 
 #### 108 Public notice of official result of election
 
-(1) For the purpose of section [86](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94704) of the Act, the public notice declaring the official result of an election for multi-member vacancies must state—
+(1) For the purpose of [section 86](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94704) of the Act, the public notice declaring the official result of an election for multi-member vacancies must state—
 
 - (a) the number of persons to be elected for the local government area; and
 - (b) the final quota as determined at the last iteration; and
@@ -1916,7 +1878,7 @@ The electoral officer must apply a checking system to the operations under regul
 - (f) the number of blank voting documents recorded; and
 - (g) a statement that full details of the official results of the election are available on request from the electoral officer.
 
-(2) For the purpose of section [86](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94704) of the Act, the public notice declaring the official result of an election for a mayoral or single member vacancy must state—
+(2) For the purpose of [section 86](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94704) of the Act, the public notice declaring the official result of an election for a mayoral or single member vacancy must state—
 
 - (a) the local government area; and
 - (b) the final absolute majority of votes as determined at the last iteration; and
@@ -1928,7 +1890,7 @@ The electoral officer must apply a checking system to the operations under regul
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 108: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -1938,8 +1900,7 @@ The electoral officer must apply a checking system to the operations under regul
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Regulation 109 was revoked, as from 1 January 2004, by regulation [33](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238418) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 109: revoked, on 1 January 2004, by [regulation 33](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238418) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1955,7 +1916,7 @@ The electoral officer must apply a checking system to the operations under regul
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 110: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -1963,7 +1924,7 @@ The electoral officer must apply a checking system to the operations under regul
 
 #### 111 Electoral records
 
-(1) As soon as practicable after making the determination specified in regulation [103(3)](#DLM56614) for the purpose of section [89(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the voting documents must be secured as follows:
+(1) As soon as practicable after making the determination specified in [regulation 103(3)](#DLM56614) for the purpose of [section 89(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the voting documents must be secured as follows:
 
 - (a) the electoral officials must make up the voting documents (including special voting documents) into parcels and place them in secure containers; and
 - (b) the electoral officer must endorse and sign a memorandum on each container that states—
@@ -1971,18 +1932,18 @@ The electoral officer must apply a checking system to the operations under regul
   - (ii) the voting period; and
   - (iii) the number of used voting documents in the container.
 
-(2) For the purpose of section [89(5)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the specified materials that must be secured with the voting documents are—
+(2) For the purpose of [section 89(5)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the specified materials that must be secured with the voting documents are—
 
-- (a) copies of electoral rolls (other than the roll or rolls used for the scrutiny of the roll under section [83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act); and
+- (a) copies of electoral rolls (other than the roll or rolls used for the scrutiny of the roll under [section 83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act); and
 - (b) special voting declarations; and
 - (c) any other documents used in connection with the election or poll.
 
-(3) For the purpose of section [89(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the specified materials must be placed in secure containers, and the electoral officer must endorse and sign a memorandum on the containers giving a general description of the contents of the containers.
+(3) For the purpose of [section 89(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the specified materials must be placed in secure containers, and the electoral officer must endorse and sign a memorandum on the containers giving a general description of the contents of the containers.
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Subclause (1) was amended, as from 1 January 2004, by regulation [34](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238419) Local Electoral Amendment Regulations 2003 (SR 2003/391) by substituting the words “making the determination specified in regulation 103(3)” for the words “the voting documents have been counted a second time”.
+- Regulation 111: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 111(1): amended, on 1 January 2004, by [regulation 34](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238419) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -1990,11 +1951,11 @@ The electoral officer must apply a checking system to the operations under regul
 
 #### 112 Security of voting documents
 
-The electoral officer is personally responsible for the safe custody of all used voting documents until they are deposited with the Registrar of a District Court as required by section [89(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act.
+The electoral officer is personally responsible for the safe custody of all used voting documents until they are deposited with the Registrar of a District Court as required by [section 89(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 112: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2006,7 +1967,7 @@ The electoral officer may, from time to time during the voting period and up to 
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 113: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2014,13 +1975,13 @@ The electoral officer may, from time to time during the voting period and up to 
 
 #### 114 Master roll
 
-(1) The electoral officer must keep the roll or rolls that were used for the scrutiny of the roll under section [83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act until the next triennial general election of members of the local authority.
+(1) The electoral officer must keep the roll or rolls that were used for the scrutiny of the roll under [section 83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act until the next triennial general election of members of the local authority.
 
 (2) An elector of the local government area may inspect the roll or rolls at the offices of the local authority without payment of a fee at any time during ordinary office hours.
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 114: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2028,7 +1989,7 @@ The electoral officer may, from time to time during the voting period and up to 
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Heading: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2038,8 +1999,7 @@ The electoral officer may, from time to time during the voting period and up to 
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Regulation 115 was revoked, as from 1 January 2004, by regulation [35](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238420) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 115: revoked, on 1 January 2004, by [regulation 35](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238420) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -2059,7 +2019,7 @@ The electoral officer must provide the following things for holding an election 
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 116: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2073,7 +2033,7 @@ The electoral officer must provide the following things for holding an election 
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 117: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2081,11 +2041,12 @@ The electoral officer must provide the following things for holding an election 
 
 #### 118 Persons may not remain in official places
 
-No person not actually engaged in voting may remain in an official place except the electoral officials, any of the scrutineers, and as many members of the police as the electoral official in charge thinks necessary to keep the peace.
+No person not actually engaged in voting may remain in an official place except the electoral officials, any of the scrutineers, and as many constables as the electoral official in charge thinks necessary to keep the peace.
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 118: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 118: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -2093,11 +2054,11 @@ No person not actually engaged in voting may remain in an official place except 
 
 #### 119 Voters may not be spoken to in booths
 
-Subject to regulation [34](#DLM55199) and except for an electoral official, no person may speak to, or communicate in any way with, any voter in a polling booth, either before or after the voter has voted.
+Subject to [regulation 34](#DLM55199) and except for an electoral official, no person may speak to, or communicate in any way with, any voter in a polling booth, either before or after the voter has voted.
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 119: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2116,7 +2077,7 @@ Subject to regulation [34](#DLM55199) and except for an electoral official, no p
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 120: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2132,7 +2093,7 @@ Subject to regulation [34](#DLM55199) and except for an electoral official, no p
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 121: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2146,7 +2107,7 @@ Subject to regulation [34](#DLM55199) and except for an electoral official, no p
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 122: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2158,8 +2119,7 @@ The electoral officer must process voting documents as soon as practicable after
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Regulation 123 was substituted, as from 1 January 2004, by regulation [36](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238421) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 123: substituted, on 1 January 2004, by [regulation 36](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238421) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -2172,7 +2132,7 @@ The electoral officer must process voting documents as soon as practicable after
 - (a) all ordinary voting documents have been processed; and
 - (b) the close of voting.
 
-(2) The determination under subclause [(1)](#DLM56671)—
+(2) The determination under subclause (1)—
 
 - (a) must be made using all ordinary votes; and
 - (b) may be made by also using special votes from valid special voting documents identified at that time.
@@ -2180,15 +2140,15 @@ The electoral officer must process voting documents as soon as practicable after
 (3) The electoral officer must determine the official result of the election using a certified counting program as soon as practicable after—
 
 - (a) all special voting documents have been—
-  - (i) dealt with under regulation [44](#DLM55610) or regulation [45](#DLM55612); and
-  - (ii) processed under regulation [123](#DLM56668); and
-- (b) the tasks set out in section [83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act (which relates to the scrutiny of the roll) and regulation [125](#DLM56678) (which relates to the disallowance of votes) have been completed.
+  - (i) dealt with under [regulation 44](#DLM55610) or [regulation 45](#DLM55612); and
+  - (ii) processed under [regulation 123](#DLM56668); and
+- (b) the tasks set out in [section 83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act (which relates to the scrutiny of the roll) and [regulation 125](#DLM56678) (which relates to the disallowance of votes) have been completed.
 
-(4) The determination under subclause [(3)](#DLM56671) must be made using all votes.
+(4) The determination under subclause (3) must be made using all votes.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 123A was inserted, as from 1 January 2004, by regulation [36](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238421) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 123A: inserted, on 1 January 2004, by [regulation 36](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238421) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -2196,12 +2156,11 @@ The electoral officer must process voting documents as soon as practicable after
 
 #### 124 Checking systems
 
-The electoral officer must apply a checking system to the operations under regulation [123](#DLM56668).
+The electoral officer must apply a checking system to the operations under [regulation 123](#DLM56668).
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Regulation 124 was substituted, as from 1 January 2004, by regulation [36](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238421) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 124: substituted, on 1 January 2004, by [regulation 36](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238421) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -2209,19 +2168,19 @@ The electoral officer must apply a checking system to the operations under regul
 
 #### 124A Performance standard for checking system
 
-(1) The checking system must ensure the preferences recorded under regulation [123](#DLM56668) are as least as accurate as those that would be recorded by—
+(1) The checking system must ensure the preferences recorded under [regulation 123](#DLM56668) are as least as accurate as those that would be recorded by—
 
 - (a) carrying out the following operations manually:
   - (i) rejecting blank voting documents and informal voting documents:
   - (ii) recording votes from valid voting documents; and
-- (b) repeating the operations in paragraph [(a)](#DLM56676); and
+- (b) repeating the operations in paragraph (a); and
 - (c) resolving any discrepancies.
 
-(2) In determining whether or not the performance standard in subclause [(1)](#DLM56676) is met, it is sufficient to make reasonable inferences about the errors that are likely to be generated by the operations specified in subclause [(1)(a)](#DLM56676).
+(2) In determining whether or not the performance standard in subclause (1) is met, it is sufficient to make reasonable inferences about the errors that are likely to be generated by the operations specified in subclause (1)(a).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 124A was inserted, as from 1 January 2004, by regulation [36](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238421) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 124A: inserted, on 1 January 2004, by [regulation 36](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238421) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -2229,14 +2188,14 @@ The electoral officer must apply a checking system to the operations under regul
 
 #### 125 Other disallowed votes
 
-(1) For the purpose of section [83(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act, the manner of disallowing a voting document where the electoral officer is satisfied that more than 1 vote has been cast in the name of an elector at the same election or poll is to mark on every voting document for that elector the words “Disallowed, more than 1 vote cast”.
+(1) For the purpose of [section 83(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act, the manner of disallowing a voting document where the electoral officer is satisfied that more than 1 vote has been cast in the name of an elector at the same election or poll is to mark on every voting document for that elector the words “Disallowed, more than 1 vote cast”.
 
-(2) A voting document dealt with under subclause [(1)](#DLM56678) is not a valid voting document for the purposes of this Part.
+(2) A voting document dealt with under subclause (1) is not a valid voting document for the purposes of this Part.
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Subclause (2) was inserted, as from 1 January 2004, by regulation [37](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238426) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 125: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 125(2): added, on 1 January 2004, by [regulation 37](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238426) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -2244,22 +2203,22 @@ The electoral officer must apply a checking system to the operations under regul
 
 #### 125A Preliminary results of elections
 
-(1) For the purposes of section [85](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94702) of the Act, the electoral officer must—
+(1) For the purposes of [section 85](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94702) of the Act, the electoral officer must—
 
-- (a) announce the determination specified in regulation [123A(1)](#DLM56671) as soon as practicable after it is completed; and
+- (a) announce the determination specified in [regulation 123A(1)](#DLM56671) as soon as practicable after it is completed; and
 - (b) state, in the following order,—
   - (i) the number of persons to be elected for the local government area; and
   - (ii) the full names of the successful candidates in the order in which they became successful; and
   - (iii) the full names of any candidates who were hopeful candidates when counting was complete, in descending order of their number of votes; and
   - (iv) the full names of the excluded candidates in the reverse of the order in which they became excluded.
 
-(2) The announcement required by subsection [(1)](#DLM56681) may be made by any means that the electoral officer considers appropriate.
+(2) The announcement required by subsection (1) may be made by any means that the electoral officer considers appropriate.
 
 (3) Nothing in this regulation prevents the electoral officer making announcements about an election at other times after the close of voting.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 125A was inserted, as from 1 January 2004, by regulation [38](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238427) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 125A: inserted, on 1 January 2004, by [regulation 38](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238427) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -2269,7 +2228,7 @@ The electoral officer must apply a checking system to the operations under regul
 
 (1) The official result of an election for multi-member vacancies must—
 
-- (a) record the determination specified in regulation [123A(3)](#DLM56671); and
+- (a) record the determination specified in [regulation 123A(3)](#DLM56671); and
 - (b) state—
   - (i) the quota as determined at the first iteration; and
   - (ii) the quota as determined at each iteration at which a candidate was successful or excluded; and
@@ -2284,7 +2243,7 @@ The electoral officer must apply a checking system to the operations under regul
 
 (2) The official result of an election for a mayoral or single member vacancy must—
 
-- (a) record the determination specified in regulation [123A(3)](#DLM56671); and
+- (a) record the determination specified in [regulation 123A(3)](#DLM56671); and
 - (b) state—
   - (i) the absolute majority of votes determined at the first iteration; and
   - (ii) the absolute majority of votes determined at each iteration at which a candidate was elected or excluded; and
@@ -2298,8 +2257,7 @@ The electoral officer must apply a checking system to the operations under regul
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Regulation 126 was substituted, as from 1 January 2004, by regulation [39](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238429) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 126: substituted, on 1 January 2004, by [regulation 39](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238429) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -2309,8 +2267,7 @@ The electoral officer must apply a checking system to the operations under regul
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Regulation 127 was revoked, as from 1 January 2004, by regulation [40](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238431) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 127: revoked, on 1 January 2004, by [regulation 40](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238431) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -2320,7 +2277,7 @@ The electoral officer must apply a checking system to the operations under regul
 
 #### 128 Public notice of official result of election
 
-(1) For the purpose of section [86](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94704) of the Act, the public notice declaring the official result of an election for multi-member vacancies must state—
+(1) For the purpose of [section 86](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94704) of the Act, the public notice declaring the official result of an election for multi-member vacancies must state—
 
 - (a) the number of persons to be elected for the local government area; and
 - (b) the final quota as determined at the last iteration; and
@@ -2330,7 +2287,7 @@ The electoral officer must apply a checking system to the operations under regul
 - (f) the number of blank voting documents recorded; and
 - (g) a statement that full details of the official results of the election are available on request from the electoral officer.
 
-(2) For the purpose of section [86](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94704) of the Act, the public notice declaring the official result of an election for a mayoral or single member vacancy must state—
+(2) For the purpose of [section 86](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94704) of the Act, the public notice declaring the official result of an election for a mayoral or single member vacancy must state—
 
 - (a) the local government area; and
 - (b) the final absolute majority of votes as determined at the last iteration; and
@@ -2342,7 +2299,7 @@ The electoral officer must apply a checking system to the operations under regul
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 128: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2352,8 +2309,7 @@ The electoral officer must apply a checking system to the operations under regul
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Regulation 129 was revoked, as from 1 January 2004, by regulation [40](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238431) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Regulation 129: revoked, on 1 January 2004, by [regulation 40](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238431) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -2363,7 +2319,7 @@ The electoral officer must apply a checking system to the operations under regul
 
 #### 130 Electoral records
 
-(1) As soon as practicable after making the determination specified in regulation [123A(3)](#DLM56671), for the purpose of section [89(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the voting documents must be secured as follows:
+(1) As soon as practicable after making the determination specified in [regulation 123A(3)](#DLM56671), for the purpose of [section 89(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the voting documents must be secured as follows:
 
 - (a) the electoral officials must make up the voting documents (including special voting documents) into parcels and place them in secure containers; and
 - (b) the electoral officer must endorse and sign a memorandum on each container that states—
@@ -2372,18 +2328,18 @@ The electoral officer must apply a checking system to the operations under regul
   - (iii) the number of used voting documents in the container; and
   - (iv) the place where the votes were cast.
 
-(2) For the purpose of section [89(5)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the specified materials that must be secured with the voting documents are—
+(2) For the purpose of [section 89(5)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the specified materials that must be secured with the voting documents are—
 
-- (a) copies of electoral rolls (other than the roll or rolls used for the scrutiny of the roll under section [83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act); and
+- (a) copies of electoral rolls (other than the roll or rolls used for the scrutiny of the roll under [section 83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act); and
 - (b) special voting declarations; and
 - (c) any other documents used in connection with the election or poll.
 
-(3) For the purpose of section [89(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the specified materials must be placed in secure containers, and the electoral officer must endorse and sign a memorandum on the containers giving a general description of the contents of the containers.
+(3) For the purpose of [section 89(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act, the specified materials must be placed in secure containers, and the electoral officer must endorse and sign a memorandum on the containers giving a general description of the contents of the containers.
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
-- Subclause (1) was amended, as from 1 January 2004, by regulation [41](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238432) Local Electoral Amendment Regulations 2003 (SR 2003/391) by substituting the words “making the determination specified in regulation 123A(3)” for the words “the voting documents have been counted a second time”.
+- Regulation 130: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 130(1): amended, on 1 January 2004, by [regulation 41](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238432) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
@@ -2393,11 +2349,11 @@ The electoral officer must apply a checking system to the operations under regul
 
 (1) The electoral official in charge of a polling booth must give to the electoral officer a receipt that specifies the total number of voting documents that the electoral official in charge has received for the conduct of voting at the polling booth. The electoral official in charge is personally responsible for the safe custody of those voting documents (whether used or unused) from the time he or she receives them until they are delivered back to the electoral officer after the close of voting.
 
-(2) On receiving the voting documents under subclause [(1)](#DLM56697), the electoral officer is personally responsible for the safe custody of all used and unused voting documents until they are deposited with the Registrar of a District Court as required by section [89(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act.
+(2) On receiving the voting documents under subclause (1), the electoral officer is personally responsible for the safe custody of all used and unused voting documents until they are deposited with the Registrar of a District Court as required by [section 89(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94722) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 131: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2405,13 +2361,13 @@ The electoral officer must apply a checking system to the operations under regul
 
 #### 132 Master roll
 
-(1) The electoral officer must keep the roll or rolls that were used for the scrutiny of the roll under section [83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act until the next triennial general election of members of the local authority.
+(1) The electoral officer must keep the roll or rolls that were used for the scrutiny of the roll under [section 83](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94398) of the Act until the next triennial general election of members of the local authority.
 
 (2) An elector of the local government area may inspect the roll or rolls at the offices of the local authority without payment of a fee at any time during ordinary office hours.
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 132: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2421,14 +2377,14 @@ The electoral officer must apply a checking system to the operations under regul
 
 (1) An electoral officer may determine for an election or poll where booth voting is being used that mobile polling booths may be used as polling booths.
 
-(2) If the electoral officer has made a determination under subclause [(1)](#DLM57101),—
+(2) If the electoral officer has made a determination under subclause (1),—
 
-- (a) regulations [116 to 122](#DLM56654) apply in relation to the conduct of the election or poll at each mobile polling booth, with any necessary modifications; and
+- (a) [regulations 116 to 122](#DLM56654) apply in relation to the conduct of the election or poll at each mobile polling booth, with any necessary modifications; and
 - (b) as soon as practicable after the close of voting, the ballot boxes from a mobile polling booth must be transferred to a central place, as determined by the electoral officer, to enable the voting documents to be counted.
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 133: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2440,7 +2396,7 @@ A local authority may determine, by a resolution, that the voting period for an 
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 134: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2448,9 +2404,9 @@ A local authority may determine, by a resolution, that the voting period for an 
 
 #### 135 Arrangements for booth voting over consecutive days
 
-(1) This regulation applies if the local authority makes a determination under regulation [134](#DLM57103).
+(1) This regulation applies if the local authority makes a determination under [regulation 134](#DLM57103).
 
-(2) Regulations [116 to 122](#DLM56654) apply in relation to the conduct of the election or poll over consecutive days, with any necessary modifications.
+(2) [Regulations 116 to 122](#DLM56654) apply in relation to the conduct of the election or poll over consecutive days, with any necessary modifications.
 
 (3) The hours of voting (except for polling day) are the ordinary office hours during the voting period.
 
@@ -2458,7 +2414,7 @@ A local authority may determine, by a resolution, that the voting period for an 
 
 <details><summary>Amendment history</summary>
 
-- Part 4 (comprising sections 90 to 96) was substituted by a new Part 4 (comprising sections 90 to 135), as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 135: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2468,7 +2424,7 @@ A local authority may determine, by a resolution, that the voting period for an 
 
 <details><summary>Amendment history</summary>
 
-- Part 5 (comprising sections 136 to 140) was inserted, as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Part 5: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2476,7 +2432,7 @@ A local authority may determine, by a resolution, that the voting period for an 
 
 <details><summary>Amendment history</summary>
 
-- Part 5 (comprising sections 136 to 140) was inserted, as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Heading: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2491,7 +2447,7 @@ Every electoral officer, deputy electoral officer, and other electoral official 
 
 <details><summary>Amendment history</summary>
 
-- Part 5 (comprising sections 136 to 140) was inserted, as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 136: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2502,12 +2458,12 @@ Every electoral officer, deputy electoral officer, and other electoral official 
 Every scrutineer must make a declaration that—
 
 - (a) he or she will properly exercise the powers conferred on a scrutineer by the Act and regulations made under the Act; and
-- (b) he or she is not a person to whom section [68(3)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94370) of the Act applies; and
+- (b) he or she is not a person to whom [section 68(3)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94370) of the Act applies; and
 - (c) he or she will not, directly or indirectly, disclose any fact that comes to his or her knowledge at an election or poll that he or she is required by the Act or these regulations not to disclose.
 
 <details><summary>Amendment history</summary>
 
-- Part 5 (comprising sections 136 to 140) was inserted, as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 137: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2515,7 +2471,7 @@ Every scrutineer must make a declaration that—
 
 <details><summary>Amendment history</summary>
 
-- Part 5 (comprising sections 136 to 140) was inserted, as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Heading: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2523,7 +2479,7 @@ Every scrutineer must make a declaration that—
 
 #### 138 Eligibility of Justices to observe processing of voting documents
 
-To be eligible for appointment as a Justice of the Peace to observe the processing of voting documents under section [82](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94397) of the Act, a Justice must—
+To be eligible for appointment as a Justice of the Peace to observe the processing of voting documents under [section 82](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94397) of the Act, a Justice must—
 
 - (a) be nominated by a member of the Royal Federation of New Zealand Justices' Associations (Inc); and
 - (b) indicate to the electoral officer that the Justice is not—
@@ -2534,7 +2490,7 @@ To be eligible for appointment as a Justice of the Peace to observe the processi
 
 <details><summary>Amendment history</summary>
 
-- Part 5 (comprising sections 136 to 140) was inserted, as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 138: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2542,7 +2498,7 @@ To be eligible for appointment as a Justice of the Peace to observe the processi
 
 <details><summary>Amendment history</summary>
 
-- Part 5 (comprising sections 136 to 140) was inserted, as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Heading: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2550,11 +2506,11 @@ To be eligible for appointment as a Justice of the Peace to observe the processi
 
 #### 139 Application for recount
 
-The amount of the deposit that must accompany an application for a recount under section [90](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94727) of the Act is $750 inclusive of GST.
+The amount of the deposit that must accompany an application for a recount under [section 90](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94727) of the Act is $750 inclusive of GST.
 
 <details><summary>Amendment history</summary>
 
-- Part 5 (comprising sections 136 to 140) was inserted, as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 139: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2562,11 +2518,11 @@ The amount of the deposit that must accompany an application for a recount under
 
 #### 140 Petition for inquiry
 
-The amount of the deposit that must accompany a petition under section [93](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94731) of the Act is $750 inclusive of GST.
+The amount of the deposit that must accompany a petition under [section 93](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94731) of the Act is $750 inclusive of GST.
 
 <details><summary>Amendment history</summary>
 
-- Part 5 (comprising sections 136 to 140) was inserted, as from 13 December 2002, by regulation [20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) Local Electoral Amendment Regulations 2002 (SR 2002/399).
+- Regulation 140: added, on 13 December 2002, by [regulation 20](../2002/399-local-electoral-amendment-regulations-2002.md#DLM175530) of the Local Electoral Amendment Regulations 2002 (SR 2002/399).
 
 </details>
 
@@ -2574,17 +2530,15 @@ The amount of the deposit that must accompany a petition under section [93](../.
 
 ## Schedule 1A New Zealand method of counting single transferable votes
 
-rr 4(1), 90A
+[rr 4(1)](#DLM55100), [90A](#DLM56252)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1A was inserted, as from 1 January 2004, by regulation [42](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238433) Local Electoral Amendment Regulations 2003 (SR 2003/391).
+- Schedule 1A: inserted, on 1 January 2004, by [regulation 42](../2003/391-local-electoral-amendment-regulations-2003.md#DLM238433) of the Local Electoral Amendment Regulations 2003 (SR 2003/391).
 
 </details>
 
-<a id="DLM57127"></a>
-
-###### Purpose of schedule
+### Purpose of schedule
 
 <a id="DLM57128"></a>
 
@@ -2592,15 +2546,13 @@ rr 4(1), 90A
 
 <details><summary>Amendment history</summary>
 
-- Clause 1 was revoked, as from 7 July 2004, by section [19(7)](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185) Local Electoral Amendment Act 2004 (2004 No 62).
+- Schedule 1A clause 1: revoked, on 7 July 2004, by [section 19(7)](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
 *\[Revoked\]*
 
-<a id="DLM57130"></a>
-
-###### Interpretation
+### Interpretation
 
 <a id="DLM57131"></a>
 
@@ -2608,9 +2560,9 @@ rr 4(1), 90A
 
 In this schedule, unless the context otherwise requires,—
 
-**AAFD Method** means the Ahead At First Difference Method set out in Part [5](#DLM57526)
+**AAFD Method** means the Ahead At First Difference Method set out in [Part 5](#DLM57526)
 
-**exhausted**, in relation to a voting document, means the point at which no further votes from that voting document can be redistributed by the operations in clause [10](#DLM57164)
+**exhausted**, in relation to a voting document, means the point at which no further votes from that voting document can be redistributed by the operations in [clause 10](#DLM57164)
 
 **non-transferable votes** means the votes remaining untransferred when a voting document becomes exhausted
 
@@ -2618,25 +2570,21 @@ In this schedule, unless the context otherwise requires,—
 
 **PRN** means the pseudo-random number generated by the PRNG method
 
-**PRNG method** means the Pseudo Random Number Generation Method set out in Part [5](#DLM57526).
+**PRNG method** means the Pseudo Random Number Generation Method set out in [Part 5](#DLM57526).
 
-<a id="DLM57144"></a>
+<a id="DLM2375375"></a>
 
-### 1 Multi-member vacancies
+## Part 1 Multi-member vacancies
 
-<a id="DLM57145"></a>
-
-###### Counting
+### *Counting*
 
 <a id="DLM57146"></a>
 
 #### 3
 
-In the case of multi-member vacancies, votes are counted under the New Zealand method of counting single Transferable votes by recognising preferences as provided for in Part [3](#DLM57520) and carrying out the steps in clauses [5 to 18](#DLM57154) until counting is complete. Counting is complete when the number of successful candidates is equal to the number of vacancies or any of clauses [19 to 23](#DLM57184) (which relate to exceptional cases) provide that counting is complete. Counting is also complete when the number of successful candidates and hopeful candidates is equal to the number of vacancies. In this case, the hopeful candidates become successful candidates. When counting is complete, successful candidates are elected.
+In the case of multi-member vacancies, votes are counted under the New Zealand method of counting single transferable votes by recognising preferences as provided for in [Part 3](#DLM57520) and carrying out the steps in [clauses 5 to 18](#DLM57154) until counting is complete. Counting is complete when the number of successful candidates is equal to the number of vacancies or any of [clauses 19 to 23](#DLM57184) (which relate to exceptional cases) provide that counting is complete. Counting is also complete when the number of successful candidates and hopeful candidates is equal to the number of vacancies. In this case, the hopeful candidates become successful candidates. When counting is complete, successful candidates are elected.
 
-<a id="DLM57147"></a>
-
-###### Interpretation
+### *Interpretation*
 
 <a id="DLM57148"></a>
 
@@ -2644,13 +2592,11 @@ In the case of multi-member vacancies, votes are counted under the New Zealand m
 
 In this part, unless the context otherwise requires,—
 
-**vote** includes non integer values
+**hopeful candidates** means all candidates before the commencement of step 1
 
-**hopeful candidates** means all candidates before the commencement of step 1.
+**vote** includes non integer values.
 
-<a id="DLM57153"></a>
-
-###### Step 1
+### *Step 1*
 
 <a id="DLM57154"></a>
 
@@ -2662,10 +2608,13 @@ Calculate a quota using the following formula:
 
 where—
 
-- (q) is the quota
-- (v) is the total number of valid voting documents
-- (vnt) is the number of non transferable votes
-- (n) is the number of vacancies
+*q* is the quota
+
+*v* is the total number of valid voting documents
+
+*vnt* is the number of non transferable votes
+
+*n* is the number of vacancies
 
 and q is truncated to 9 decimal digits after the point with no rounding.
 
@@ -2675,9 +2624,7 @@ and q is truncated to 9 decimal digits after the point with no rounding.
 
 A candidate whose first preferences equal or exceed the quota becomes successful.
 
-<a id="DLM57158"></a>
-
-###### Step 2
+### *Step 2*
 
 <a id="DLM57159"></a>
 
@@ -2689,9 +2636,11 @@ Give each successful candidate a keep value calculated using the following formu
 
 where—
 
-- (kc) is the keep value for the successful candidate
-- (q) is the quota for this step
-- (vc) is the candidate's votes
+*kc* is the keep value for the successful candidate
+
+*q* is the quota for this step
+
+*vc* is the candidate's votes
 
 and kc is truncated to 9 decimal digits after the point and rounded up if not exact.
 
@@ -2713,14 +2662,17 @@ Give withdrawn candidates a keep value of 0.
 
 Allocate votes from each voting document according to the following scheme:
 
-![Image](145-local-electoral-regulations-2001/reg_nzl_pub.2003_391_end_sch_gph.5_v1.jpg)
+vm = (1 – k1) × (1 – k2) × (1 – km-1) × km
 
 where—
 
-- (vm) is the votes to allocate to the mth preference candidate on the voting document
-- (k1) is the keep value for the first preference candidate on the voting document
-- (k2) is the keep value for the second preference candidate on the voting document
-- (km) is the keep value for the mth preference candidate on the voting document
+*vm* is the votes to allocate to the mth preference candidate on the voting document
+
+*k1* is the keep value for the first preference candidate on the voting document
+
+*k2* is the keep value for the second preference candidate on the voting document
+
+*km* is the keep value for the mth preference candidate on the voting document
 
 and the product of each multiplication on the right hand side of the equation must be calculated to 9 decimal digits after the point and rounded up if not exact and the multiplications must be calculated from left to right.
 
@@ -2734,10 +2686,13 @@ Calculate a new quota using the following formula:
 
 where—
 
-- (q) is the quota
-- (v) is the total number of valid voting documents
-- (vnt) is the number of non transferable votes
-- (n) is the number of vacancies
+*q* is the quota
+
+*v* is the total number of valid voting documents
+
+*vnt* is the number of non transferable votes
+
+*n* is the number of vacancies
 
 and q is truncated to 9 decimal digits after the point with no rounding.
 
@@ -2757,17 +2712,15 @@ Exclude the hopeful candidate with the least votes if the sum of his or her vote
 
 #### 14
 
-In clause [13](#DLM57171), **total surplus** means the sum of all candidates' surpluses. **Surplus** means the number of votes that a candidate has in excess of the quota.
+In [clause 13](#DLM57171), **total surplus** means the sum of all candidates' surpluses. **Surplus** means the number of votes that a candidate has in excess of the quota.
 
-<a id="DLM57175"></a>
-
-###### Step 3 and subsequent steps
+### *Step 3 and subsequent steps*
 
 <a id="DLM57176"></a>
 
 #### 15
 
-Repeat the operations set out in the second step with the changes set out in clauses [16](#DLM57177) and [17](#DLM57178).
+Repeat the operations set out in the second step with the changes set out in [clauses 16](#DLM57177) and [17](#DLM57178).
 
 <a id="DLM57177"></a>
 
@@ -2779,31 +2732,29 @@ Set the keep value of excluded candidates to 0.
 
 #### 17
 
-Use the following formula instead of the formula in clause [7](#DLM57159):
+Use the following formula instead of the formula in [clause 7](#DLM57159):
 
 ![Image](145-local-electoral-regulations-2001/reg_nzl_pub.2003_391_end_sch_gph.7_v1.jpg)
 
 where—
 
-- (kc) is the keep value for the successful candidate
-- (q) is the quota for this step
-- (vc) is the candidate's votes
+*kc* is the keep value for the successful candidate
+
+*q* is the quota for this step
+
+*vc* is the candidate's votes
 
 and the product of q and kc is truncated to 9 digits after the point and rounded up if not exact before being divided by vc and kc is also truncated to 9 digits after the point and rounded up if not exact.
 
-<a id="DLM57181"></a>
-
-###### Exceptional cases
+### *Exceptional cases*
 
 <a id="DLM57182"></a>
 
 #### 18
 
-If 1 or more of clauses [19 to 23](#DLM57184) apply, the operations in steps in clauses [5 to 17](#DLM57154) must be modified by carrying out the operations set out in the clause or clauses that apply.
+If 1 or more of [clauses 19 to 23](#DLM57184) apply, the operations in steps in [clauses 5 to 17](#DLM57154) must be modified by carrying out the operations set out in the clause or clauses that apply.
 
-<a id="DLM57183"></a>
-
-###### Ties
+### *Ties*
 
 <a id="DLM57184"></a>
 
@@ -2811,9 +2762,7 @@ If 1 or more of clauses [19 to 23](#DLM57184) apply, the operations in steps in 
 
 This clause applies if a candidate with the lowest number of votes is to be excluded but 2 or more candidates share the lowest number of votes. If this clause applies, exclude the candidate identified by the AAFD method as the candidate to exclude. If the AAFD method does not identify a single candidate to exclude, exclude the candidate with the lowest PRN.
 
-<a id="DLM57185"></a>
-
-###### Zero votes: Case 1
+### *Zero votes: Case 1*
 
 <a id="DLM57186"></a>
 
@@ -2821,9 +2770,7 @@ This clause applies if a candidate with the lowest number of votes is to be excl
 
 This clause applies to any candidate who, at the commencement of step 1, has no first preferences and no other preferences. A candidate to whom this clause applies, becomes withdrawn.
 
-<a id="DLM57187"></a>
-
-###### Zero votes: Case 2
+### *Zero votes: Case 2*
 
 <a id="DLM57188"></a>
 
@@ -2831,33 +2778,27 @@ This clause applies to any candidate who, at the commencement of step 1, has no 
 
 This clause applies if, at the commencement of step 1, there are fewer candidates with votes than positions to be filled. If this clause applies, the candidates who attracted votes are successful, the counting is complete, and, for the avoidance of doubt, the remaining vacancies are extraordinary vacancies.
 
-<a id="DLM57189"></a>
-
-###### Candidate not able to be elected
+### *Candidate not able to be elected*
 
 <a id="DLM57190"></a>
 
 #### 22
 
-A candidate becomes withdrawn if, at the commencement of step 1, any of the following provisions apply to him or her: section [71(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94377) of the Act (which relates to retirement, death, incapacity, or invalid nomination), section [88(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94707) of the Act (which relates to a candidate being elected as both mayor and member), or section [88A](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94710) of the Act (which relates to a candidate being elected as both member and community board member).
+A candidate becomes withdrawn if, at the commencement of step 1, any of the following provisions apply to him or her: [section 71(2)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94377) of the Act (which relates to retirement, death, incapacity, or invalid nomination), [section 88(1)](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94707) of the Act (which relates to a candidate being elected as both mayor and member), or [section 88A](../../../act/public/2001/35-local-electoral-act-2001.md#DLM94710) of the Act (which relates to a candidate being elected as both member and community board member).
 
-<a id="DLM57191"></a>
-
-###### Stable state in counting
+### *Stable state in counting*
 
 <a id="DLM57192"></a>
 
 #### 23
 
-This clause applies if the operations in clauses [5 to 22](#DLM57154) result in a state where any number of iterations would not result in further candidates becoming excluded or successful. If this clause applies, the candidate with the lowest total votes becomes excluded. Recommence counting at the step following the step at which the stable state occurred.
+This clause applies if the operations in [clauses 5 to 22](#DLM57154) result in a state where any number of iterations would not result in further candidates becoming excluded or successful. If this clause applies, the candidate with the lowest total votes becomes excluded. Recommence counting at the step following the step at which the stable state occurred.
 
-<a id="DLM57193"></a>
+<a id="DLM2375389"></a>
 
-### 2 Single member vacancies
+## Part 2 Single member vacancies
 
-<a id="DLM57194"></a>
-
-###### Interpretation
+### *Interpretation*
 
 <a id="DLM57195"></a>
 
@@ -2865,19 +2806,17 @@ This clause applies if the operations in clauses [5 to 22](#DLM57154) result in 
 
 In this Part, unless the context otherwise requires,—
 
-**votes** means whole number values
+**hopeful candidates** means all candidates before the commencement of step 1
 
-**hopeful candidates** means all candidates before the commencement of step 1.
+**votes** means whole number values.
 
 <a id="DLM57500"></a>
 
 #### 25
 
-In the case of single member vacancies, before the commencement of step 1, votes are counted under the New Zealand method of counting single transferable votes by recognising preferences as provided for in Part [3](#DLM57520) and by carrying out the steps in clauses [26 to 33](#DLM57502) until a candidate is elected.
+In the case of single member vacancies, before the commencement of step 1, votes are counted under the New Zealand method of counting single transferable votes by recognising preferences as provided for in [Part 3](#DLM57520) and by carrying out the steps in [clauses 26 to 33](#DLM57502) until a candidate is elected.
 
-<a id="DLM57501"></a>
-
-###### Step 1
+### *Step 1*
 
 <a id="DLM57502"></a>
 
@@ -2889,9 +2828,11 @@ Determine the absolute majority of votes using the following formula:
 
 where—
 
-- (m) is the absolute majority of votes
-- (v) is the number of voting documents
-- (vnt) is the total number of non-transferable votes
+*m* is the absolute majority of votes
+
+*v* is the number of voting documents
+
+*vnt* is the total number of non-transferable votes
 
 and if m is not a whole number, it is rounded up to the next whole number.
 
@@ -2901,9 +2842,7 @@ and if m is not a whole number, it is rounded up to the next whole number.
 
 A candidate is elected if his or her first preference votes equal or exceed the absolute majority of votes.
 
-<a id="DLM57506"></a>
-
-###### Step 2
+### *Step 2*
 
 <a id="DLM57507"></a>
 
@@ -2921,7 +2860,7 @@ For each voting document on which a withdrawn candidate is the first preference,
 
 #### 30
 
-For each voting document on which the candidate excluded under clause [28](#DLM57507) was the first preference, redistribute that vote to the candidate who is the next preference on that voting document.
+For each voting document on which the candidate excluded under [clause 28](#DLM57507) was the first preference, redistribute that vote to the candidate who is the next preference on that voting document.
 
 <a id="DLM57510"></a>
 
@@ -2933,21 +2872,17 @@ A candidate is elected if his or her votes equal or exceed the absolute majority
 
 #### 32
 
-If no candidate is elected, repeat the operations in clauses [26 to 31](#DLM57502).
+If no candidate is elected, repeat the operations in [clauses 26 to 31](#DLM57502).
 
-<a id="DLM57512"></a>
-
-###### Exceptional cases
+### *Exceptional cases*
 
 <a id="DLM57513"></a>
 
 #### 33
 
-If any of clauses [34 to 37](#DLM57515) apply, the steps in clauses [26 to 32](#DLM57502) must be modified by carrying out the operations set out in the clause or clauses that apply.
+If any of [clauses 34 to 37](#DLM57515) apply, the steps in [clauses 26 to 32](#DLM57502) must be modified by carrying out the operations set out in the clause or clauses that apply.
 
-<a id="DLM57514"></a>
-
-###### Ties
+### *Ties*
 
 <a id="DLM57515"></a>
 
@@ -2960,9 +2895,7 @@ This clause applies if—
 
 If this clause applies, in the case of (a), exclude the candidate identified by the AAFD method as the candidate to exclude. If the AAFD method does not identify a candidate to exclude, exclude the candidate with the lowest PRN. In case of (b), the candidate who is not excluded is elected.
 
-<a id="DLM57516"></a>
-
-###### Zero votes
+### *Zero votes*
 
 <a id="DLM57517"></a>
 
@@ -2970,33 +2903,29 @@ If this clause applies, in the case of (a), exclude the candidate identified by 
 
 This clause applies if, at the commencement of step 1, only 1 candidate has any votes. If this clause applies, that candidate is elected.
 
-<a id="DLM57518"></a>
-
-###### Candidate not able to be elected
+### *Candidate not able to be elected*
 
 <a id="DLM57519"></a>
 
 #### 36
 
-Clause [22](#DLM57190) applies, with any necessary modifications, to single member vacancies.
+[Clause 22](#DLM57190) applies, with any necessary modifications, to single member vacancies.
 
-<a id="DLM57520"></a>
+<a id="DLM2375397"></a>
 
-### 3 Recognising preferences
+## Part 3 Recognising preferences
 
 <a id="DLM57521"></a>
 
 #### 37
 
-In carrying out the operations in Parts [1](#DLM57144) and [2](#DLM57193), do not recognise—
+In carrying out the operations in [Parts 1](#DLM57144) and [2](#DLM57193), do not recognise—
 
 - (a) a preference that is not unique; or
 - (b) a preference (other than a first preference) that is not consecutive; or
 - (c) any preference on the same voting document lower in rank than a preference to which (a) or (b) applies.
 
-**Example**
-
-**Example 1: Not unique**
+### *Example 1: Not unique*
 
 A voting document that expresses these preferences—
 
@@ -3007,7 +2936,6 @@ A voting document that expresses these preferences—
 | Candidate C | 3 |  |
 | Candidate D | 2 | Not unique |
 | Candidate E | 4 |  |
-|  |  |  |
 
 generates the following preferences for the purposes of counting votes:
 
@@ -3016,9 +2944,7 @@ generates the following preferences for the purposes of counting votes:
 | First preference | Second preference | Third preference | Fourth preference | Fifth preference |
 | A | None | None | None | None |
 
-**Example**
-
-**Example 2: Not consecutive**
+### *Example 2: Not consecutive*
 
 A voting document that expresses these preferences—
 
@@ -3039,7 +2965,7 @@ generates the following preferences for the purposes of counting votes:
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (b) was amended, as from 7 July 2004, by section [19(8)](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185) Local Electoral Amendment Act 2004 (2004 No 62) by inserting the words “(other than a first preference)” after the words “a preference”.
+- Schedule 1A clause 37(b): amended, on 7 July 2004, by [section 19(8)](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
@@ -3049,9 +2975,7 @@ generates the following preferences for the purposes of counting votes:
 
 Do not recognise a preference for a withdrawn candidate. In the case of voting documents that contain a preference for a withdrawn candidate, recognise preferences lower in rank on the same voting document as preferences of the rank stated.
 
-**Example**
-
-**Example 3: Withdrawn candidate**
+### *Example 3: Withdrawn candidate*
 
 A voting document that expresses these preferences—
 
@@ -3070,23 +2994,21 @@ generates the following preferences for the purposes of counting votes:
 | First preference | Second preference | Third preference | Fourth preference | Fifth preference |
 | A | None | C | None | E |
 
-<a id="DLM57524"></a>
+<a id="DLM2376505"></a>
 
-### 4 Polls
+## Part 4 Polls
 
 <a id="DLM57525"></a>
 
 #### 39
 
-In the case of polls, votes are counted under the single transferable voting system by applying Part [1](#DLM57144) or Part [2](#DLM57193), with any necessary modifications; as if every reference to a candidate or candidates is a reference to the matter or matters that are the subject of the poll, and references to withdrawn candidates are of no effect.
+In the case of polls, votes are counted under the single transferable voting system by applying [Part 1](#DLM57144) or [Part 2](#DLM57193), with any necessary modifications, as if every reference to a candidate or candidates is a reference to the matter or matters that are the subject of the poll, and references to withdrawn candidates are of no effect.
 
-<a id="DLM57526"></a>
+<a id="DLM2376506"></a>
 
-### 5 Methods relevant to tie breaking
+## Part 5 Methods relevant to tie breaking
 
-<a id="DLM57527"></a>
-
-###### Ahead at first difference method (AAFD method)
+### *Ahead at first difference method (AAFD method)*
 
 <a id="DLM57528"></a>
 
@@ -3094,9 +3016,7 @@ In the case of polls, votes are counted under the single transferable voting sys
 
 To use the Ahead At First Difference Method determine which tied candidate, or candidates, did not have more votes than another tied candidate at the earliest step at which the candidates had different numbers of votes. If one candidate is identified, exclude him or her.
 
-<a id="DLM57529"></a>
-
-###### PRNG method
+### *PRNG method*
 
 <a id="DLM57530"></a>
 
@@ -3114,14 +3034,17 @@ x = c+5
 
 y = n
 
-z = (v + 1000 (v rem 10)) rem 30 323
+z = (v + 1 000 (v rem 10)) rem 30 323
 
 where—
 
-- (c) is the number of candidates
-- (n) is the number of vacancies
-- (v) is the total number of valid voting documents
-- (rem) is the remainder operator such that a rem b gives the remainder of dividing whole number a by whole number b.
+*c* is the number of candidates
+
+*n* is the number of vacancies
+
+*v* is the total number of valid voting documents
+
+*rem* is the remainder operator such that a rem b gives the remainder of dividing whole number a by whole number b.
 
 <a id="DLM57535"></a>
 
@@ -3129,24 +3052,25 @@ where—
 
 Generate a random whole number rc using the following formulae:
 
-x = (171x) rem 30269
+x = (171x) rem 30 269
 
-y = (172y) rem 30307
+y = (172y) rem 30 307
 
-z = (170z) rem 30323
+z = (170z) rem 30 323
 
-rc = (10000x) div 30269 + (10000y) div 30307 + (10000z) div 30323
+rc = (10 000x) div 30 269 + (10 000y) div 30 307 + (10 000z) div 30 323
 
 where—
 
-- (rc) is a pseudo-random number
-- (div) is the integer division operator such that a div b gives the whole number quotient of dividing whole number a by whole number b.
+*rc* is a pseudo-random number
+
+*div* is the integer division operator such that a div b gives the whole number quotient of dividing whole number a by whole number b.
 
 <a id="DLM57540"></a>
 
 #### 44
 
-Repeat the step in clause [43](#DLM57535) four times, discarding the first 4 values of rc.
+Repeat the step in [clause 43](#DLM57535) four times, discarding the first 4 values of rc.
 
 <a id="DLM57541"></a>
 
@@ -3158,66 +3082,251 @@ Assign the current value of rc to the first candidate.
 
 #### 46
 
-Repeat the step in clause [43](#DLM57535) until a pseudo-random number r results that is distinct from all previous pseudo random numbers assigned to candidates. Assign rc to the next candidate.
+Repeat the step in [clause 43](#DLM57535) until a pseudo-random number r results that is distinct from all previous pseudo random numbers assigned to candidates. Assign rc to the next candidate.
 
 <a id="DLM57543"></a>
 
 #### 47
 
-Repeat the step in clause [43](#DLM57535) until all candidates have been assigned a pseudo-random number.
+Repeat the step in [clause 43](#DLM57535) until all candidates have been assigned a pseudo-random number.
 
 <a id="DLM57544"></a>
 
 #### 48
 
-For the second and subsequent steps, replace the pseudo random number for each candidate with the candidate's PRN at the previous step subtracted from 10000.
+For the second and subsequent steps, replace the pseudo-random number for each candidate with the candidate's PRN at the previous step subtracted from 10 000.
 
 <a id="DLM57545"></a>
 
 ## Schedule 1 Enrolment form for ratepayer electors
 
-r [20](#DLM55174)
-
-![Image](145-local-electoral-regulations-2001/act_nzl_pub.2004_066_end_sch_gph.1_v1.jpg)
-
-![Image](145-local-electoral-regulations-2001/act_nzl_pub.2004_066_end_sch_gph.2_v1.jpg)
-
-![Image](145-local-electoral-regulations-2001/act_nzl_pub.2004_066_end_sch_gph.3_v1.jpg)
-
-![Image](145-local-electoral-regulations-2001/act_nzl_pub.2004_066_end_sch_gph.4_v1.jpg)
-
-![Image](145-local-electoral-regulations-2001/act_nzl_pub.2004_066_end_sch_gph.5_v1.jpg)
+[r 20](#DLM55174)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 was substituted, as from 7 July 2004, by section 14(9)No 66).
+- Schedule 1: substituted, on 7 July 2004, by [section 14(9)](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
 
 </details>
 
-Marie Shroff,
+This form must be used for every application for enrolment as a ratepayer elector and for every nomination for enrolment as a ratepayer elector. People who may be eligible to enrol as ratepayer electors or to nominate certain people for enrolment as ratepayer electors are—
 
-Clerk of the Executive Council.
+- parliamentary electors who are owners of rateable property within the region, district, or community but whose addresses as parliamentary electors are outside that region, district, or community:
+- legal persons such as companies, banks, or bodies corporate who are owners of rateable property in the region, district, or community:
+- people such as joint tenants and tenants in common who are owners of rateable property in the region, district, or community.
 
-<a id="DLM57553"></a>
+You are entitled to be a ratepayer elector only in respect of a property that is a rating unit under the Local Government (Rating) Act 2002. If a property is a rating unit, the local authority will generally have issued a rates assessment for it.
 
-## Explanatory note
+Please note that sole ratepayers must complete section A (E1, E2, and E3) on the form, and that ratepayers appointing a nominee (for example, joint ratepayers or companies) must complete section B (E4, E5, and E6) on the form. You may be required to complete section C if you are applying in respect of more than 1 property. The ratepayer elector and property information will be published in the electoral roll and other information provided may be included on that roll. (You may apply to the local authority at any time for the correction of that information.)
 
-*This note is not part of the regulations, but is intended to indicate their general effect.*
+To:
 
-These regulations, except for *Part 1, regulation 31*, and the *Schedule*, come into force on 1 July 2001. *Part 1, regulation 31*, and the *Schedule*, come into force on 14 October 2001.
+The Electoral Officer
 
-These regulations set out the details and procedures for the conduct of elections and polls under the [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md#DLM93300).
+\[*insert name and address of local authority*\]
 
-*Regulations 1 to 9* contain the Title, commencement, expiry, and interpretation provisions. They also give general descriptions of the First Past the Post electoral system, and the postal voting and booth voting methods.
+|  |  |
+| --- | --- |
+| **Section A** | **If you are the sole ratepayer (sole person) for the property, complete the following:** |
+| **E1** | This application relates to the property at \[*street address of the property*\]: |
 
-*Part 1 (regulations 10 to 24)* contains the provisions dealing with enrolment and the compilation of the electoral roll. This Part comes into force on 14 October 2001, after the triennial general elections on 13 October 2001. Sections 155 and 156 of the Local Electoral Act 2001 provide that the provisions of the Local Elections and Polls Act 1976 that relate to electoral rolls continue to apply, with certain modifications, for the triennial general election on 13 October 2001 and any poll conducted with that election.
+\_\_\_\_
 
-*Part 2 (regulations 25 to 46)* contains general provisions relating to the conduct of elections and polls. The regulations cover candidacy, voting documents, special voting, and the provision of neutral information in polls.
+\_\_\_\_
 
-*Part 3 (regulations 47 to 89)* relates specifically to the conduct of elections and polls using the First Past the Post electoral system in conjunction with the postal voting or booth voting methods. This part includes regulations about the early processing of voting documents, counting of votes, public notice of official results, and the security of voting documents.
+Assessment/billing No \[*if known*\]:  \_\_\_\_
 
-*Part 4 (regulations 90 to 96)* contains a number of miscellaneous matters.
+|  |  |
+| --- | --- |
+| **E2** | I, |
+| \_\_\_\_ |  |
+| \[*full name*\] |  |
+
+apply for enrolment as a ratepayer elector.
+
+My residential address \[*as it appears on the parliamentary electoral roll*\] is:
+
+\_\_\_\_  \_\_\_\_
+
+My postal address is:  \_\_\_\_
+
+|  |  |  |
+| --- | --- | --- |
+| **E3** |  | I declare that— |
+|  | • | I am a parliamentary elector. |
+|  | • | I am the sole person named as owner in the district valuation roll for the property described in E1. |
+| **either** |  |  |
+|  | \* | I have not applied or been nominated to be enrolled as a ratepayer elector for any other property. |
+| **or** |  |  |
+|  | \* | details of all other properties for which I have applied to be enrolled, or been nominated to be enrolled, as a ratepayer elector are shown in section C of this form. |
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+The statements made by me and the information provided on this form are correct:
+
+|  |
+| --- |
+| Signature:  \_\_\_\_ |
+| Date:  \_\_\_\_ |
+| Contact phone number:  \_\_\_\_ |
+
+|  |  |
+| --- | --- |
+| **Section B** | **If you are the joint ratepayer, or a firm, company, corporation, society (etc) ratepayer for the property, complete the following:** |
+| **E4** | This application relates to the property at \[*street address of the property*\]: |
+
+\_\_\_\_
+
+\_\_\_\_
+
+Assessment/billing No \[*if known*\]:  \_\_\_\_
+
+|  |  |
+| --- | --- |
+| **E5** | The name of the person nominated for enrolment as a ratepayer elector is: |
+
+\_\_\_\_
+
+|  |
+| --- |
+| \[*full name*\] |
+
+The nominee's residential address \[*as it appears on the parliamentary electoral roll*\] is:
+
+\_\_\_\_  \_\_\_\_
+
+The nominee's postal address is:  \_\_\_\_
+
+|  |  |  |
+| --- | --- | --- |
+| **E6** |  | I declare that— |
+|  | • | I am eligible to make this nomination on behalf of: |
+| \_\_\_\_ |  |  |
+| \[*full name that appears on rates notice*\] |  |  |
+|  |  | whose name(s) appear(s) as owner in the district valuation roll for the property described in E4. |
+| **either** |  |  |
+|  | \* | the nominee has not applied to be enrolled, or been nominated to be enrolled, as a ratepayer elector for any other property. |
+| **or** |  |  |
+|  | \* | details of all other properties for which the nominee has applied to be enrolled, or been nominated to be enrolled, as a ratepayer elector are in section C of this form. |
+| **either** |  |  |
+|  | \* | no other person has been nominated to be enrolled as a ratepayer elector by, or on behalf of, the ratepayer(s) listed above for any property. |
+| **or** |  |  |
+|  | \* | details of all other properties in respect of which other nominations have been made by, or on behalf of, the ratepayer(s) listed above are shown in section C of this form. |
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+The statements made by me and the information provided on this form are correct:
+
+Name:  \_\_\_\_
+
+Date:  \_\_\_\_
+
+Signature:  \_\_\_\_
+
+Residential address \[*as it appears on the parliamentary electoral roll*\]:  \_\_\_\_
+
+Contact phone number:  \_\_\_\_
+
+The nominee consents to their nomination and has signed the form immediately below.
+
+Signature of nominee:  \_\_\_\_
+
+Date:  \_\_\_\_
+
+|  |  |
+| --- | --- |
+| **Section C** | **Details to be supplied in relation to application or nomination** |
+|  | Details of other properties in respect of which the person to be enrolled has applied to be enrolled, or been nominated to be enrolled, as a ratepayer elector. |
+
+|  |  |
+| --- | --- |
+| Address of property \[*in full*\]: | City or district council to which the application or nomination has been made: |
+| \_\_\_\_ | \_\_\_\_ |
+| \_\_\_\_ | \_\_\_\_ |
+| \_\_\_\_ | \_\_\_\_ |
+| \_\_\_\_ | \_\_\_\_ |
+| \_\_\_\_ | \_\_\_\_ |
+| \[*Continue on a separate sheet if necessary.*\] |  |
+
+I declare the properties listed above are the only properties in respect of which I have applied to be enrolled, or been nominated to be enrolled, as a ratepayer elector.
+
+|  |  |
+| --- | --- |
+| Signature of applicant or nominee \[*as the case may require*\]: |  |
+| \_\_\_\_ |  |
+| Date:  \_\_\_\_ |  |
+| **Additional details to be supplied in relation to nomination** |  |
+| Details of other properties in respect of which the ratepayer or ratepayers making this nomination have made a nomination for enrolment as a ratepayer elector. |  |
+| Address of property \[*in full*\]: | City or district council to which the application or nomination has been made: |
+| \_\_\_\_ | \_\_\_\_ |
+| \_\_\_\_ | \_\_\_\_ |
+| \_\_\_\_ | \_\_\_\_ |
+| \_\_\_\_ | \_\_\_\_ |
+| \_\_\_\_ | \_\_\_\_ |
+| \[*Continue on a separate sheet if necessary.*\] |  |
+
+Marie Shroff,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 28 June 2001.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Local Electoral Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
+
+Local Government (Rating) Amendment Act 2004 (2004 No 66): [section 14](../../../act/public/2004/66-local-government-rating-amendment-act-2004.md#DLM304050)
+
+Local Electoral Amendment Act 2004 (2004 No 62): [section 19](../../../act/public/2004/62-local-electoral-amendment-act-2004.md#DLM303185)
+
+[Local Electoral Amendment Regulations 2003](../2003/391-local-electoral-amendment-regulations-2003.md#DLM236597) (SR 2003/391)
+
+[Local Electoral Amendment Regulations 2002](../2002/399-local-electoral-amendment-regulations-2002.md#DLM174592) (SR 2002/399)
+
+[Local Electoral Amendment Regulations 2001](315-local-electoral-amendment-regulations-2001.md#DLM88631) (SR 2001/315)
