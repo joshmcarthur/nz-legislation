@@ -10,17 +10,17 @@ gazetted: "2001-07-26"
 
 # Fisheries (Reporting) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/188/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/188/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 October 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this eprint.
 
-These regulations are administered in the Ministry of Fisheries.
+These regulations are administered by the Ministry of Fisheries.
 
-Pursuant to section [297(1)(h)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 297(1)(h)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) of the Fisheries Act 1996, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 <a id="DLM60581"></a>
 
@@ -48,13 +48,13 @@ These regulations come into force on 1 October 2001.
 
 **audit trail** means the ability to trace the species, state, and weight of fish product through the relevant systems of a licensed fish receiver or person acting as an agent of a licensed fish receiver
 
-**auditor** means an auditor appointed under regulation [21](#DLM61871)
+**auditor** means an auditor appointed under [regulation 21](#DLM61871)
 
 **beak and mouth**, in relation to squid, means the state in which the head, mantle, tentacles, and all internal organs, except the beak and mouth, have been removed
 
 **cheeks**, in relation to fish, means the state in which the head, body, and internal organs, except that portion of flesh with skin still attached that is extracted from the head forward of the operculum (gill cover), have been removed
 
-**client number** means the unique identification number assigned by the chief executive to a person who is included in any class listed in section [189](../../../act/public/1996/88-fisheries-act-1996.md#DLM398377) of the Act
+**client number** means the unique identification number assigned by the chief executive to a person who is included in any class listed in [section 189](../../../act/public/1996/88-fisheries-act-1996.md#DLM398377) of the Act
 
 **destination** means the place at which—
 
@@ -66,22 +66,10 @@ These regulations come into force on 1 October 2001.
 - (a) the head, body, and all internal organs, except the pectoral fins, dorsal fin, and lower lobe of the caudal fin, have been removed; and
 - (b) the pectoral fins, dorsal fin, and lower lobe of the caudal fin have been dried or otherwise processed
 
-<details><summary>Amendment history</summary>
-
-- dried fins: this definition was inserted, as from 1 October 2004, by regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
-
-</details>
-
 **dried shark fins by-product**, in relation to blue shark, mako shark, or porbeagle shark, means the additional landed state in which the pectoral fins, dorsal fins, or caudal fins—
 
 - (a) have been landed after drying or other processing; and
 - (b) have a moisture content not exceeding 18% by weight
-
-<details><summary>Amendment history</summary>
-
-- dried shark fins by-product: this definition was inserted, as from 1 October 2004, by regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
-
-</details>
 
 **fish** includes all fin fish, shellfish, aquatic life, and seaweed
 
@@ -102,20 +90,14 @@ These regulations come into force on 1 October 2001.
   - (ii) enters the exclusive economic zone through its seaward boundary; and
 - (b) ends when the vessel—
   - (i) returns from sea to a place at which the permit holder using the vessel is permitted to land fish and any fish is removed from the vessel or the vessel with fish on board is removed from the water; or
-  - (ii) having been granted permission under section [110](../../../act/public/1996/88-fisheries-act-1996.md#DLM396997) of the Act, leaves the exclusive economic zone by its seaward boundary; and
+  - (ii) having been granted permission under [section 110](../../../act/public/1996/88-fisheries-act-1996.md#DLM396997) of the Act, leaves the exclusive economic zone by its seaward boundary; and
 - (c) includes, in relation to a permit holder during a period when the permit holder is not using, or does not have the use of, a vessel or operates otherwise than from a vessel, any period that commences when the permit holder begins to take fish under a permit and ends when the permit holder returns to a point of landing
 
 **flaps** means the state in which the head, body, and all internal organs of a fish, except the flap of flesh and skin that surrounds the gut cavity, have been removed
 
-**foreign fishing vessel** means a foreign fishing vessel licensed under section [83](../../../act/public/1996/88-fisheries-act-1996.md#DLM396597) of the Act
+**foreign fishing vessel** means a foreign fishing vessel licensed under [section 83](../../../act/public/1996/88-fisheries-act-1996.md#DLM396597) of the Act
 
-**green-lipped mussel spat** means a shellfish of the species *Perna canaliculus* that is less than 10mm in length.
-
-<details><summary>Amendment history</summary>
-
-- green-lipped mussel spat: this definition was inserted, as from 1 October 2004, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
-
-</details>
+**green-lipped mussel spat** means a shellfish of the species *Perna canaliculus* that is less than 10 mm in length.
 
 **gut by-product** means an additional landed state in which the internal organs have been removed from the body cavity
 
@@ -133,12 +115,6 @@ These regulations come into force on 1 October 2001.
   - (ii) a live fish holding tank on land:
   - (iii) a holding pot at sea:
   - (iv) a sack, net, or trap used to store live freshwater eels.
-
-<details><summary>Amendment history</summary>
-
-- Holding receptacle: this definition was inserted, as from 1 October 2001, by regulation [3(1)](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79634) Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
-
-</details>
 
 **key internal controls** means the specific controls or procedures that are fundamental to the prevention or detection of errors that may undermine the adequacy or reliability of the audit trail in relation to systems or subsystems of a licensed fish receiver
 
@@ -159,16 +135,6 @@ These regulations come into force on 1 October 2001.
   - (i) when the vessel ceases to be registered or is re-registered under the Act, for whatever reason and by whatever mechanism; or
   - (ii) when fish are held on board the vessel at the close of a fishing year if the vessel is operated by, or on behalf of, a person who, during the fishing year ending on that day, has held 100 000 kilograms or more of annual catch entitlement under the Act
 
-<details><summary>Amendment history</summary>
-
-- Landing: this definition was substituted, as from 1 October 2001, by regulation [3(2)](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79634) Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
-- Landing: this definition was amended, as from 13 December 2001, by regulation [3(1)](344-fisheries-reporting-offences-and-other-matters-amendment-regulations-no-2-2001.md#DLM92658) Fisheries (Reporting Offences and Other Matters) Amendment Regulations (No 2) 2001 (SR 2001/344), by omitting “means”.
-- Landing: paragraph (a) of this definition was amended, as from 13 December 2001, by regulation [3(2)](344-fisheries-reporting-offences-and-other-matters-amendment-regulations-no-2-2001.md#DLM92658) Fisheries (Reporting Offences and Other Matters) Amendment Regulations (No 2) 2001 (SR 2001/344) by inserting “means” before “in relation to”.
-- Landing: paragraph (b) of this definition was amended, as from 13 December 2001, by regulation [3(3)](344-fisheries-reporting-offences-and-other-matters-amendment-regulations-no-2-2001.md#DLM92658) Fisheries (Reporting Offences and Other Matters) Amendment Regulations (No 2) 2001 (SR 2001/344) by inserting “means” before “in relation to”.
-- Landing: paragraph (c) of this definition was inserted, as from 13 December 2001, by regulation [3(4)](344-fisheries-reporting-offences-and-other-matters-amendment-regulations-no-2-2001.md#DLM92658) Fisheries (Reporting Offences and Other Matters) Amendment Regulations (No 2) 2001 (SR 2001/344).
-
-</details>
-
 **landing date** means the date on which fish are landed or the date on which a landing commences
 
 **length or overall length**, in relation to a vessel, means the overall length of the vessel entered in the Fishing Vessel Register
@@ -180,42 +146,40 @@ These regulations come into force on 1 October 2001.
 - (a) the head has been retained after the flesh has been dressed; and
 - (b) the flesh, with the skin still attached from immediately behind the head, has been retained
 
+**non-fish species** means the species listed in [Part 2A](#DLM1650368)or [2B](#DLM1650370) of Schedule 3
+
 **offal** means the state in which the head and body of a fish, except the contents of the gut cavity (including the gills), have been removed
 
 **oil**, in relation to processed fish or fish product, means an additional landed state in which oil derived from the processed fish or fish product has been removed
 
-**permit** means a fishing permit issued under section [91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) of the Act or a special permit issued under section [97](../../../act/public/1996/88-fisheries-act-1996.md#DLM396952) of the Act
+**permit** means a fishing permit issued under [section 91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) of the Act or a special permit issued under [section 97](../../../act/public/1996/88-fisheries-act-1996.md#DLM396952) of the Act
 
-**permit holder** means a person who holds a current fishing permit issued under section [91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) of the Act
+**permit holder** means a person who holds a current fishing permit issued under [section 91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) of the Act
 
 **point of landing**—
 
 - (a) means,—
-  - (i) in relation to fish taken by use of a vessel, a place where fish may be landed from the vessel or where the vessel, containing the fish, may be removed from New Zealand fisheries waters under the conditions of a permit issued in accordance with section [91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) or section [97](../../../act/public/1996/88-fisheries-act-1996.md#DLM396952) of the Act, being a place that is described on the permit issued to the person using the vessel to take fish for sale:
+  - (i) in relation to fish taken by use of a vessel, a place where fish may be landed from the vessel or where the vessel, containing the fish, may be removed from New Zealand fisheries waters under the conditions of a permit issued in accordance with [section 91](../../../act/public/1996/88-fisheries-act-1996.md#DLM396924) or [section 97](../../../act/public/1996/88-fisheries-act-1996.md#DLM396952) of the Act, being a place that is described on the permit issued to the person using the vessel to take fish for sale:
   - (ii) in relation to fish taken by a permit holder who does not use a vessel or have the use of a vessel or operates otherwise than from a vessel, a place where fish may be landed in accordance with the conditions of the permit; and
 - (b) includes—
-  - (i) a place where fish are transferred from a vessel to another vessel that is a New Zealand fishing vessel, a vessel registered under section [105](../../../act/public/1996/88-fisheries-act-1996.md#DLM396982) of the Act, or a foreign fishing vessel:
+  - (i) a place where fish are transferred from a vessel to another vessel that is a New Zealand fishing vessel, a vessel registered under [section 105](../../../act/public/1996/88-fisheries-act-1996.md#DLM396982) of the Act, or a foreign fishing vessel:
   - (ii) a place where a vessel leaves the exclusive economic zone of New Zealand by passing through the seaward boundary of that zone:
-  - (iii) the place at which a vessel that has fish on board is situated at the close of the fishing year if the vessel is being operated by, or on behalf of, a permit holder who, during the fishing year ending on that day, has held 100000 kilograms or more of annual catch entitlement under the Act:
+  - (iii) the place at which a vessel that has fish on board is situated at the close of the fishing year if the vessel is being operated by, or on behalf of, a permit holder who, during the fishing year ending on that day, has held 100 000 kilograms or more of annual catch entitlement under the Act:
   - (iv) the situation where the registration of a vessel is cancelled or a vessel is re-registered
   - (v) a place where fish or fish product is retained overnight in a holding receptacle.
 
-<details><summary>Amendment history</summary>
-
-- Point of landing: paragraph (b)(v) of this definition was inserted, as from 1 October 2001, by regulation [3(3)](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79634) Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
-
-</details>
-
 **principal landed state**, in the case of fish landed in 2 or more states, means the landed state that has the greatest actual weight
+
+**protected fish species** means the species listed in [Part 2C](#DLM1650372) of Schedule 3
 
 **related party**, in relation to a licensed fish receiver, means—
 
 - (a) any person or body who has the ability, directly or indirectly, to control or exercise significant influence over the licensed fish receiver in making operating, investing, or financing decisions; and
 - (b) any person or body over whom the licensed fish receiver has the ability, directly or indirectly, to control or exercise significant influence; and includes—
   - (i) any person or body over whom both that person or body and the licensed fish receiver are subject to common control or significant influence by a third party:
-  - (ii) the persons stated in regulation [21(3)](#DLM61871)
+  - (ii) the persons stated in [regulation 21(3)](#DLM61871)
 
-**return** means any return or report of a kind set out in regulation [4](#DLM61812)
+**return** means any return or report of a kind set out in [regulation 4](#DLM61812)
 
 **shark fins**, in the case of fish landed in more than 1 state, means,—
 
@@ -224,21 +188,17 @@ These regulations come into force on 1 October 2001.
 - (c) in relation to rig, ghost shark, sixgill shark, sevengill shark, and elephant fish, the state in which the pectoral fins and anterior dorsal fins have been landed:
 - (d) in relation to black shark, blue shark, whaler shark, mako shark, porbeagle shark, and basking shark, the state in which the pectoral fins, dorsal fins, and caudal (tail) fins have been landed
 
-<details><summary>Amendment history</summary>
-
-- shark fins: paragraph (d) of this definition was amended, as from 1 April 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/50-fisheries-reporting-amendment-regulations-no-2-2007.md) Fisheries (Reporting) Amendment Regulations (No 2) 2007 (SR 2007/50) by omitting “white shark,”.
-
-</details>
-
 **sounds** or **swim bladders** means the state in which the head, body, and all internal organs of a fish, except the swim bladders, have been removed
 
 **southern blue whiting mince by-product, skin-off fillets** means the additional landed state in which offcuts and offal from southern blue whiting mince, skin-off fillets have been rendered by a machine into a minced form
 
-**species** means the species set out in Part [2](#DLM63866) of Schedule 3
+**species** means the species set out in [Parts 2](#DLM62960), [2A](#DLM1650368), [2B](#DLM1650370), or [2C](#DLM1650372) of Schedule 3
 
-**state** means a state set out in Part [3](#DLM64807) or Part [4](#DLM64812) of Schedule 3
+**species** means the species set out in [Part 2](#DLM63866) of Schedule 3
 
-**statistical area** means a statistical area shown on a map referred to in regulation [38](#DLM62902)
+**state** means a state set out in [Part 3](#DLM64807) or [Part 4](#DLM64812) of Schedule 3
+
+**statistical area** means a statistical area shown on a map referred to in [regulation 38](#DLM62902)
 
 **target species**, in relation to a permit holder and any fishing method, means the main or major species or class of fish that the permit holder was attempting to take by use of that fishing method
 
@@ -256,21 +216,9 @@ These regulations come into force on 1 October 2001.
 - (a) the head, body, and all internal organs, except the pectoral fins, dorsal fin, and lower lobe of the caudal fin, have been removed; and
 - (b) no drying or other processing of the pectoral fins, dorsal fin, or lower lobe of the caudal fin has occurred
 
-<details><summary>Amendment history</summary>
-
-- wet fins: this definition was inserted, as from 1 October 2004, by regulation [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
-
-</details>
-
 **wet shark fins by-product**, in relation to blue shark, mako shark, or porbeagle shark, means the additional landed state in which the pectoral fins, dorsal fins, or caudal fins have been landed before drying or other processing
 
-<details><summary>Amendment history</summary>
-
-- wet shark fins by-product: this definition was inserted, as from 1 October 2004, by regulation [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
-
-</details>
-
-**wharf sale** means a sale or other disposition of fish by a commercial fisher to which section [191(2)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398383) of the Act applies
+**wharf sale** means a sale or other disposition of fish by a commercial fisher to which [section 191(2)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398383) of the Act applies
 
 **wings**, in relation to squid, means the state in which the head, mantle, tentacles, and all internal organs, except the mantle wings, have been removed.
 
@@ -283,14 +231,30 @@ These regulations come into force on 1 October 2001.
 
 (3) In these regulations, unless the context otherwise requires, terms used to describe any fishing gear or fishing method have the same meaning as in the Fisheries (Commercial Fishing) Regulations 1986.
 
-(4) A landed state that is specified in the first column of Part [3](#DLM64807) of Schedule 3 has the same meaning as in a notice given by the chief executive under section [188(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398372) of the Act, if the landed state—
+(4) A landed state that is specified in the first column of [Part 3](#DLM64807) of Schedule 3 has the same meaning as in a notice given by the chief executive under [section 188(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398372) of the Act, if the landed state—
 
 - (a) is not defined in these regulations; but
 - (b) is defined in the notice.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (4) was inserted, as from 1 October 2006, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
+- Regulation 3(1) **dried fins**: inserted, on 1 October 2004, on [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
+- Regulation 3(1) **dried shark fins by-product**: inserted, on 1 October 2004, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
+- Regulation 3(1) **green-lipped mussel spat**: inserted, on 1 October 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Regulation 3(1) **holding receptacle**: inserted, on 1 October 2001, by [regulation 3(1)](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79634) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Regulation 3(1) **landing**: substituted, on 1 October 2001, by [regulation 3(2)](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79634) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Regulation 3(1) **landing**: amended, on 13 December 2001, by [regulation 3(1)](344-fisheries-reporting-offences-and-other-matters-amendment-regulations-no-2-2001.md#DLM92658) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations (No 2) 2001 (SR 2001/344).
+- Regulation 3(1) **landing** paragraph (a): amended, on 13 December 2001, by [regulation 3(2)](344-fisheries-reporting-offences-and-other-matters-amendment-regulations-no-2-2001.md#DLM92658) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations (No 2) 2001 (SR 2001/344).
+- Regulation 3(1) **landing** paragraph (b): amended, on 13 December 2001, by [regulation 3(3)](344-fisheries-reporting-offences-and-other-matters-amendment-regulations-no-2-2001.md#DLM92658) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations (No 2) 2001 (SR 2001/344).
+- Regulation 3(1) **landing** paragraph (c): inserted, on 13 December 2001, by [regulation 3(4)](344-fisheries-reporting-offences-and-other-matters-amendment-regulations-no-2-2001.md#DLM92658) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations (No 2) 2001 (SR 2001/344).
+- Regulation 3(1) **non-fish species**: inserted, on 1 October 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
+- Regulation 3(1) **point of landing** paragraph (b)(v): added, on 1 October 2001, by [regulation 3(3)](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79634) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Regulation 3(1) **protected fish species**: inserted, on 1 October 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
+- Regulation 3(1) **shark fins** paragraph (d) amended, on 1 April 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/50-fisheries-reporting-amendment-regulations-no-2-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2007 (SR 2007/50).
+- Regulation 3(1) **species** first definition: inserted, on 1 October 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
+- Regulation 3(1) **wet fins**: inserted, on 1 October 2004, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
+- Regulation 3(1) **wet shark fins by-product**: inserted, on 1 October 2004, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
+- Regulation 3(4) added, on 1 October 2006, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
 
 </details>
 
@@ -313,6 +277,7 @@ The kinds of returns required by these regulations are as follows:
 - (eb) netting catch effort landing returns:
 - (ec) lining trip catch effort returns:
 - (ed) trawl catch effort returns:
+- (ee) non-fish and protected species catch return:
 - (f) squid jigging catch effort returns:
 - (g) tuna longlining catch effort returns:
 - (h) freshwater eel catch effort returns:
@@ -327,10 +292,11 @@ The kinds of returns required by these regulations are as follows:
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (ea) was inserted, as from 15 January 2004, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/380-fisheries-reporting-amendment-regulations-no-3-2003.md) Fisheries (Reporting) Amendment Regulations (No 3) 2003 (SR 2003/380).
-- Paragraph (eb) was inserted, as from 1 October 2006, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
+- Regulation 4(ea): inserted, on 15 January 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/380-fisheries-reporting-amendment-regulations-no-3-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2003 (SR 2003/380).
+- Regulation 4(eb): inserted, on 1 October 2006, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
 - Regulation 4(ec): inserted, on 1 October 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2007 (SR 2007/247).
 - Regulation 4(ed): inserted, on 1 October 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2007 (SR 2007/247).
+- Regulation 4(ee): inserted, on 1 October 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
 
 </details>
 
@@ -338,7 +304,7 @@ The kinds of returns required by these regulations are as follows:
 
 #### 5 Catch, effort, and landing returns
 
-(1) A permit holder who takes fish, or on whose behalf fish are taken, must complete and provide to the chief executive catch, effort, and landing returns for each particular type of fishing activity undertaken that does not require the permit holder to provide a return under regulation [6](#DLM61820), [8](#DLM61838), [9](#DLM61840), [10](#DLM61842), [11](#DLM61844), [11A](#DLM61847), [11B](#DLM61850), [11C](#DLM1069713), [11D](#DLM1069715), [12](#DLM61853), or [13](#DLM61856).
+(1) A permit holder who takes fish, or on whose behalf fish are taken, must complete and provide to the chief executive catch, effort, and landing returns for each particular type of fishing activity undertaken that does not require the permit holder to provide a return under [regulation 6](#DLM61820), [8](#DLM61838), [9](#DLM61840), [10](#DLM61842), [11](#DLM61844), [11A](#DLM61847), [11B](#DLM61850), [11C](#DLM1069713), [11D](#DLM1069715), [12](#DLM61853), or [13](#DLM61856).
 
 (2) *\[Revoked\]*
 
@@ -348,7 +314,7 @@ The kinds of returns required by these regulations are as follows:
 - (b) complete, immediately on landing, that section of the return headed “Catch Landing Data”; and
 - (c) complete those parts of the last 2 columns for which information is required from a licensed fish receiver immediately on receipt of the necessary information required from a licensed fish receiver.
 
-(4) Subject to a direction of the chief executive under regulation [40](#DLM62904), catch, effort, and landing returns for any fishing trip that ends on any day in a calendar month must be provided not later than 15 days after the last day of the calendar month.
+(4) Subject to a direction of the chief executive under [regulation 40](#DLM62904), catch, effort, and landing returns for any fishing trip that ends on any day in a calendar month must be provided not later than 15 days after the last day of the calendar month.
 
 (4A) A person contravenes this subclause if the person provides a catch, effort, and landing return after the date it was due, but not more than 1 calendar month after the date it was due.
 
@@ -364,10 +330,11 @@ The kinds of returns required by these regulations are as follows:
 <details><summary>Amendment history</summary>
 
 - Regulation 5(1): amended, on 1 October 2007, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2007 (SR 2007/247).
-- Subclause (1) was substituted, as from 14 January 2005, by regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
-- Subclause (1) was amended, as from 1 October 2006, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240) by inserting the expression “11B,” after the expression “11A,”.
-- Subclause (2) was revoked, as from 14 January 2005, by regulation [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
-- Subclauses (4A) and (4B) were inserted, as from 1 October 2001, by regulation [4](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79639) Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Regulation 5(1): substituted, on 14 January 2005, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
+- Regulation 5(1): amended, on 1 October 2006, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
+- Regulation 5(2): revoked, on 14 January 2005, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
+- Subclauses Regulation 5(4A): inserted, on 1 October 2001, by [regulation 4](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79639) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Subclauses Regulation 5(4B): inserted, on 1 October 2001, by [regulation 4](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79639) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
 
 </details>
 
@@ -375,7 +342,7 @@ The kinds of returns required by these regulations are as follows:
 
 #### 6 Catch landing returns
 
-(1) A permit holder who takes fish, or on whose behalf fish are taken, from a vessel must complete and provide to the chief executive catch landing returns for the vessel if the fish are taken from a vessel for which the following returns are required to be provided under regulations [11 to 13](#DLM61844):
+(1) A permit holder who takes fish, or on whose behalf fish are taken, from a vessel must complete and provide to the chief executive catch landing returns for the vessel if the fish are taken from a vessel for which the following returns are required to be provided under [regulations 11 to 13](#DLM61844):
 
 - (a) trawl catch, effort, and processing returns:
 - (aa) lining catch effort returns:
@@ -389,9 +356,9 @@ The kinds of returns required by these regulations are as follows:
 - (a) complete a return at the end of each landing, except those parts of the last 2 columns of the section of the return headed “Catch Landing Data” for which information is required from a licensed fish receiver; and
 - (b) complete those parts of the last 2 columns immediately on receipt of the necessary information from a licensed fish receiver.
 
-(3) Subject to a direction of the chief executive under regulation [40](#DLM62904), catch landing returns for a fishing trip must be provided to the chief executive not later than—
+(3) Subject to a direction of the chief executive under [regulation 40](#DLM62904), catch landing returns for a fishing trip must be provided to the chief executive not later than—
 
-- (a) 15 days after the last day of the fishing trip for permit holders who take fish, or on whose behalf fish are taken, from a vessel for which a return under subclause [(1)(aa)](#DLM61820), [(a)](#DLM61820), or [(b)](#DLM61820) must be provided:
+- (a) 15 days after the last day of the fishing trip for permit holders who take fish, or on whose behalf fish are taken, from a vessel for which a return under subclause (1)(aa), (a), or (b) must be provided:
 - (b) 15 days after the last day of the calendar month in which the fishing trip ended for permit holders who take fish, or on whose behalf fish are taken, from a vessel for which a return under subclause (1)(ab), (ac), or (c) must be provided.
 
 (3A) A person contravenes this subclause if the person provides a catch landing return after the date it was due, but not more than 1 calendar month after the date it was due.
@@ -407,13 +374,14 @@ The kinds of returns required by these regulations are as follows:
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(aa) was inserted, as from 15 January 2004, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/380-fisheries-reporting-amendment-regulations-no-3-2003.md) Fisheries (Reporting) Amendment Regulations (No 3) 2003 (SR 2003/380).
+- Regulation 6(1)(aa): inserted, on 15 January 2004, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/380-fisheries-reporting-amendment-regulations-no-3-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2003 (SR 2003/380).
 - Regulation 6(1)(ab): inserted, on 1 October 2007, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2007 (SR 2007/247).
 - Regulation 6(1)(ac): inserted, on 1 October 2007, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2007 (SR 2007/247).
-- Subclause (3) was substituted, as from 11 July 2002, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
-- Subclause (3)(a) was amended, as from 1 April 2004, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71) by substituting the expression “subclause (1)(aa), (a),” for the expression “subclause (1)(a)”.
+- Regulation 6(3): substituted, on 11 July 2002, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Regulation 6(3)(a): amended, on 1 April 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) of the Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
 - Regulation 6(3)(b): substituted, on 1 April 2008, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
-- Subclauses (3A) and (3B) were inserted, as from 11 July 2002, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Regulation 6(3A): inserted, on 11 July 2002, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Regulation 6(3B): inserted, on 11 July 2002, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
 
 </details>
 
@@ -424,21 +392,21 @@ The kinds of returns required by these regulations are as follows:
 (1) In addition to any other returns required to be completed and provided under these regulations, a person must complete and provide to the chief executive monthly harvest returns if the person—
 
 - (a) is a permit holder; or
-- (b) has been granted an approval under section [110](../../../act/public/1996/88-fisheries-act-1996.md#DLM396997) of the Act that contains a condition requiring the person to provide monthly harvest returns; or
-- (c) has been issued with a special permit under section [97](../../../act/public/1996/88-fisheries-act-1996.md#DLM396952) of the Act that contains a condition requiring the person to provide monthly returns; or
+- (b) has been granted an approval under [section 110](../../../act/public/1996/88-fisheries-act-1996.md#DLM396997) of the Act that contains a condition requiring the person to provide monthly harvest returns; or
+- (c) has been issued with a special permit under [section 97](../../../act/public/1996/88-fisheries-act-1996.md#DLM396952) of the Act that contains a condition requiring the person to provide monthly returns; or
 - (d) is advised by the chief executive in writing that the person must provide monthly harvest returns; or.
 - (e) is an operator who, being a New Zealand national using a New Zealand ship, takes any highly migratory species that is—
   - (i) subject to the quota management system outside New Zealand fisheries waters; and
   - (ii) taken outside New Zealand fisheries waters; and
   - (iii) taken for the purpose of sale
 
-(1A) Regulation [7(1)(e)](#DLM61825) does not apply, and no monthly harvest return is required, if the operator proves to the satisfaction of the chief executive that—
+(1A) [Regulation 7(1)(e)](#DLM61825) does not apply, and no monthly harvest return is required, if the operator proves to the satisfaction of the chief executive that—
 
 - (a) the operator was authorised to take the stock in the national fisheries jurisdiction of another State; and
 - (b) if the other State has a national allocation for the stock taken, the catch was recorded against the other State's allocation; and
 - (c) the other State has agreed to comply with all of the conservation and management measures of the competent regional fisheries management organisation for the relevant species.
 
-(2) Subject to a direction of the chief executive under regulation [40](#DLM62904), a person required to provide monthly harvest returns must—
+(2) Subject to a direction of the chief executive under [regulation 40](#DLM62904), a person required to provide monthly harvest returns must—
 
 - (a) complete a return for each calendar month for all fish taken during that month, except—
   - (i) in relation to any fish recorded in any kind of return under these regulations if the appropriate destination type code for those fish is F, R, P, Q, D, T, or X; or
@@ -452,12 +420,12 @@ The kinds of returns required by these regulations are as follows:
 
 (2B) A person contravenes this subclause if the person provides or fails to provide a monthly harvest return more than 1 calendar month after the date it was due.
 
-(3) If the exception in subclause [2(a)(i)](#DLM61825) or [(ii)](#DLM61825) ceases to apply, a person who subsequently lands that fish must—
+(3) If the exception in subclause 2(a)(i) or (ii) ceases to apply, a person who subsequently lands that fish must—
 
 - (a) include that fish in the monthly harvest return for the calendar month in which the exception ceased to apply; and
-- (b) comply with subclause [(2)(b)](#DLM61825).
+- (b) comply with subclause (2)(b).
 
-(3A) For the purposes of subclause [(3)](#DLM61825), in the case of fish that are required to be recorded against destination type code T, the fish must be recorded by the person who took the fish in the monthly harvest return for the calendar month in which the fish were subsequently landed.
+(3A) For the purposes of subclause (3), in the case of fish that are required to be recorded against destination type code T, the fish must be recorded by the person who took the fish in the monthly harvest return for the calendar month in which the fish were subsequently landed.
 
 (4) If no fish are required to be reported, the person required to provide the report must—
 
@@ -468,26 +436,28 @@ The kinds of returns required by these regulations are as follows:
   - (iii) is clearly marked as a nil return; and
   - (iv) is signed and dated by, or on behalf of, the person.
 
-(5) If a person considers that his or her monthly harvest return contains an error, the person may amend the form, using the monthly harvest return amendment set out in form 4 of Schedule [2](#DLM62924), only after his or her monthly harvest return has been received and accepted by the chief executive.
+(5) If a person considers that his or her monthly harvest return contains an error, the person may amend the form, using the monthly harvest return amendment set out in form 4 of [Schedule 2](#DLM62924), only after his or her monthly harvest return has been received and accepted by the chief executive.
 
-(6) If the chief executive requires corrections or amendments to be made to a monthly harvest return, the corrections or amendments must be made on the original monthly harvest return.
+(6) *\[Revoked\]*
 
-(7) This regulation does not require a person to report on a monthly harvest return any fish, aquatic life, or seaweed taken or retained by an observer under Part [12](../../../act/public/1996/88-fisheries-act-1996.md#DLM398666) of the Act.
+(7) This regulation does not require a person to report on a monthly harvest return any fish, aquatic life, or seaweed taken or retained by an observer under [Part 12](../../../act/public/1996/88-fisheries-act-1996.md#DLM398666) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(d) was amended, as from 1 October 2004, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277) by adding the word “; or”.
-- Subclause (1)(e) was inserted, as from 1 October 2004, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
-- Subclause (1A) was inserted, as from 1 October 2004, by regulation [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
-- Subclause (2)(a)(i) was amended, as from 11 July 2002, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152) by inserting the expression “F,” after the words “fish is”.
-- Subclause (2)(a)(i) was amended, as from 2 October 2003, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221) by inserting the expression “D,” after the expression “Q,”.
-- Subclause (2)(a)(ii) was amended, as from 1 October 2004, by regulation [4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277) by substituting the word “; or” for the word “and”.
-- Subclause (2)(a)(i) was amended, as from 1 October 2006, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240) by substituting the expression “T, or X” for the expression “or T”.
-- Subclause (2)(a)(iii) was inserted, as from 1 October 2004, by regulation [4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
-- Subclauses (2A) and (2B) were inserted, as from 1 October 2001, by regulation [5](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79640) Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
-- Subclause (3) was substituted, as from 11 July 2002, by regulation [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
-- Subclause (3A) was inserted, as from 11 July 2002, by regulation [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
-- Subclause (7) was inserted, as from 11 July 2002, by regulation [4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Regulation 7(1)(d): amended, on 1 October 2004, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Regulation 7(1)(e): inserted, on 1 October 2004, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Regulation 7(1A): inserted, on 1 October 2004, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Regulation 7(2)(a)(i): amended, on 1 October 2006, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
+- Regulation 7(2)(a)(i): amended, on 2 October 2003, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221).
+- Regulation 7(2)(a)(i): amended, on 11 July 2002, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Regulation 7(2)(a)(ii): amended, on 1 October 2004, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Regulation 7(2)(a)(iii): inserted, on 1 October 2004, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Regulation 7(2A): inserted, on 1 October 2001, by [regulation 5](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79640) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Regulation 7(2B): inserted, on 1 October 2001, by [regulation 5](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79640) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Regulation 7(3): substituted, on 11 July 2002, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Regulation 7(3A): inserted, on 11 July 2002, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Regulation 7(6): revoked, on 1 October 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/274-fisheries-reporting-amendment-regulations-no-2-2008.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2008 (SR 2008/274).
+- Regulation 7(7): inserted, on 11 July 2002, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
 
 </details>
 
@@ -499,7 +469,7 @@ The kinds of returns required by these regulations are as follows:
 
 (2) A person who is required to provide freshwater eel catch effort returns must complete, before the end of the day in which fishing gear was lifted or retrieved, as many lines of information in section [3](../../../act/public/1996/88-fisheries-act-1996.md#DLM395366) of the return as are necessary to record that day's fishing activity.
 
-(3) Subject to a direction of the chief executive under regulation [40](#DLM62904), freshwater eel catch effort returns for a calendar month must be provided to the chief executive not later than 15 days after the last day of that calendar month.
+(3) Subject to a direction of the chief executive under [regulation 40](#DLM62904), freshwater eel catch effort returns for a calendar month must be provided to the chief executive not later than 15 days after the last day of that calendar month.
 
 (4) A person contravenes this subclause if the person provides a freshwater eel catch effort return after the date it was due, but not more than 1 calendar month after the date it was due.
 
@@ -507,7 +477,8 @@ The kinds of returns required by these regulations are as follows:
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (4) and (5) were inserted, as from 1 October 2001, by regulation [6](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79641) Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Regulation 8(4): added, on 1 October 2001, by [regulation 6](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79641) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Regulation 8(5): added, on 1 October 2001, by [regulation 6](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79641) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
 
 </details>
 
@@ -515,17 +486,17 @@ The kinds of returns required by these regulations are as follows:
 
 #### 9 Freshwater eel catch landing returns
 
-(1) A permit holder who targets freshwater eels, or on whose behalf freshwater eels are targeted, by any method must complete and provide to the chief executive freshwater eel catch landing returns unless subclause [(4)](#DLM61840) applies.
+(1) A permit holder who targets freshwater eels, or on whose behalf freshwater eels are targeted, by any method must complete and provide to the chief executive freshwater eel catch landing returns unless subclause (4) applies.
 
-(2) A person who is required to provide freshwater eel catch landing returns must complete, immediately on landing, as many of the lines of information in section [3](../../../act/public/1996/88-fisheries-act-1996.md#DLM395366) of the return as are necessary to record that landing, with the exception of the last 2 columns, which must be completed immediately on receipt of the necessary information from a licensed fish receiver.
+(2) A person who is required to provide freshwater eel catch landing returns must complete, immediately on landing, as many of the lines of information in [section 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM395366) of the return as are necessary to record that landing, with the exception of the last 2 columns, which must be completed immediately on receipt of the necessary information from a licensed fish receiver.
 
-(3) Subject to a direction of the chief executive under regulation [40](#DLM62904), freshwater eel catch landing returns for a calendar month must be provided to the chief executive not later than 15 days after the last day of that calendar month.
+(3) Subject to a direction of the chief executive under [regulation 40](#DLM62904), freshwater eel catch landing returns for a calendar month must be provided to the chief executive not later than 15 days after the last day of that calendar month.
 
 (3A) A person contravenes this subclause if the person provides a freshwater eel catch landing return after the date it was due, but not more than 1 calendar month after the date it was due.
 
 (3B) A person contravenes this subclause if the person provides or fails to provide a freshwater eel catch landing return more than 1 calendar month after the date it was due.
 
-(4) If a permit holder is an operator or notified user of more than 1 fishing vessel, and no fish were landed in a calendar month that were taken while targeting freshwater eels, the permit holder must provide to the chief executive, not later than 15 days after the last day of the calendar month, a catch, effort, and landing return in accordance with regulation [5](#DLM61815) that—
+(4) If a permit holder is an operator or notified user of more than 1 fishing vessel, and no fish were landed in a calendar month that were taken while targeting freshwater eels, the permit holder must provide to the chief executive, not later than 15 days after the last day of the calendar month, a catch, effort, and landing return in accordance with [regulation 5](#DLM61815) that—
 
 - (a) states the permit holder's client name and number; and
 - (b) states the month and year to which the return relates; and
@@ -542,7 +513,8 @@ The kinds of returns required by these regulations are as follows:
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (3A) and (3B) were inserted, as from 1 October 2001, by regulation [7](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79642) Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Regulation 9(3A): inserted, on 1 October 2001, by [regulation 7](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79642) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Regulation 9(3B): inserted, on 1 October 2001, by [regulation 7](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79642) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
 
 </details>
 
@@ -554,10 +526,10 @@ The kinds of returns required by these regulations are as follows:
 
 (2) A person required to provide paua catch effort landing returns must—
 
-- (a) complete, before the end of each day that diving takes place, as many lines of information in section [3](../../../act/public/1996/88-fisheries-act-1996.md#DLM395366) of the return that are necessary to record that day's fishing activity; and
-- (b) complete, immediately on landing, as many lines of information in section [4](#DLM61812) of the return as are necessary to record that landing, except the last 2 columns, which must be completed immediately on receipt of the necessary information from a licensed fish receiver.
+- (a) complete, before the end of each day that diving takes place, as many lines of information in [section 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM395366) of the return that are necessary to record that day's fishing activity; and
+- (b) complete, immediately on landing, as many lines of information in [section 4](#DLM61812) of the return as are necessary to record that landing, except the last 2 columns, which must be completed immediately on receipt of the necessary information from a licensed fish receiver.
 
-(3) Subject to a direction of the chief executive under regulation [40](#DLM62904), paua catch effort landing returns for a calendar month must be provided to the chief executive not later than 15 days after the last day of the calendar month.
+(3) Subject to a direction of the chief executive under [regulation 40](#DLM62904), paua catch effort landing returns for a calendar month must be provided to the chief executive not later than 15 days after the last day of the calendar month.
 
 (3A) A person contravenes this subclause if the person provides a paua catch effort landing return after the date it was due, but not more than 1 calendar month after the date it was due.
 
@@ -573,7 +545,8 @@ The kinds of returns required by these regulations are as follows:
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (3A) and (3B) were inserted, as from 1 October 2001, by regulation [8](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79643) Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Regulation 10(3A): inserted, on 1 October 2001, by [regulation 8](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79643) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Regulation 10(3B): inserted, on 1 October 2001, by [regulation 8](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79643) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
 
 </details>
 
@@ -588,7 +561,7 @@ The kinds of returns required by these regulations are as follows:
 
 (2) A person required to provide trawl catch, effort, and processing returns for a vessel must—
 
-- (a) complete a return for each day or part-day that the vessel is on a fishing trip; and
+- (a) complete a return on each day or part-day that the vessel is on a fishing trip; and
 - (b) provide the return to the chief executive not later than 15 days after the last day of that fishing trip.
 
 (3) A person contravenes this subclause if the person provides a trawl catch, effort, and processing return after the date it was due, but not more than 1 calendar month after the date it was due.
@@ -597,8 +570,10 @@ The kinds of returns required by these regulations are as follows:
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2)(b) was amended, as from 11 July 2002, by regulation [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152) by substituting the expression “15” for the expression “7”.
-- Subclauses (3) and (4) were inserted, as from 11 July 2002, by regulation [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Regulation 11(2)(a): amended, on 1 October 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/274-fisheries-reporting-amendment-regulations-no-2-2008.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2008 (SR 2008/274).
+- Regulation 11(2)(b): amended, on 11 July 2002, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152) .
+- Regulation 11(3): added, on 11 July 2002, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Regulation 11(4): added, on 11 July 2002, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
 
 </details>
 
@@ -625,8 +600,8 @@ The kinds of returns required by these regulations are as follows:
 
 <details><summary>Amendment history</summary>
 
-- Regulation 11A was inserted, as from 15 January 2004, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/380-fisheries-reporting-amendment-regulations-no-3-2003.md) Fisheries (Reporting) Amendment Regulations (No 3) 2003 (SR 2003/380).
-- Subclause (1) was amended, as from 1 October 2005, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by inserting the words “or swordfish” after the word “tuna”.
+- Regulation 11A: inserted, on 15 January 2004, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/380-fisheries-reporting-amendment-regulations-no-3-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2003 (SR 2003/380).
+- Regulation 11A(1): amended, on 1 October 2005, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
 
 </details>
 
@@ -649,7 +624,7 @@ The kinds of returns required by these regulations are as follows:
 - (f) complete section 5 (relating to permit holder and vessel details), sign the declaration, and date the return; and
 - (g) provide the return to the chief executive no later than 15 days after the last day of the calendar month in which the fishing trip ends.
 
-(3) In subclause [(2)(b)](#DLM61850), a **set** includes all nets that are set—
+(3) In subclause (2)(b), a **set** includes all nets that are set—
 
 - (a) to target the same species; and
 - (b) within 2 nautical miles of the first net that is set; and
@@ -668,7 +643,7 @@ The kinds of returns required by these regulations are as follows:
 
 <details><summary>Amendment history</summary>
 
-- Regulation 11B was inserted, as from 1 October 2006, by regulation [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
+- Regulation 11B: inserted, on 1 October 2006, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
 
 </details>
 
@@ -736,6 +711,38 @@ The kinds of returns required by these regulations are as follows:
 
 </details>
 
+<a id="DLM1650342"></a>
+
+#### 11E Non-fish and protected species catch return
+
+(1) A permit holder who takes non-fish species or protected fish species listed in [Parts 2A](#DLM1650368), [2B](#DLM1650370), or [2C](#DLM1650372) of Schedule 3, whether alive or dead, or on whose behalf non-fish species or protected fish species are taken, whether alive or dead, must complete and provide to the chief executive non-fish and protected species catch returns.
+
+(2) The permit holder must—
+
+- (a) complete a return for each fishing trip on which a non-fish species or protected fish species is taken; and
+- (b) complete a row of non-fish or protected fish species catch information in section 3 of the return as soon as it becomes evident that a non-fish or protected fish species has been taken; and
+- (c) complete, as soon as the first row in section 3 of the non-fish and protected species catch return has been completed,—
+  - (i) section 4 of the return; and
+  - (ii) the permit holder and vessel details in section 5 of the return; and
+- (d) sign and date the return after all fishing reported on the return has been completed; and
+- (e) provide the return to the chief executive no later than the due date for the return that reports the effort during which the non-fish species or protected fish species was taken.
+
+(3) The permit holder must use the relevant species code listed in [Part 2C](#DLM1650372) of Schedule 3 to report protected fish species.
+
+(4) The permit holder must use the relevant species code listed in [Part 2A](#DLM1650368)of Schedule 3 to report non-fish species unless they cannot identify the species, in which case they must use the most appropriate species group code from [Part 2B](#DLM1650370) of Schedule 3.
+
+(5) If a permit holder finds a tag from a marine turtle, the tag number must be reported to the chief executive in the manner specified by the chief executive in relation to the non-fish and protected species catch return.
+
+(6) A person contravenes this subclause if the person provides a non-fish and protected species catch return after the date it is due, but not more than 1 calendar month after that date.
+
+(7) A person contravenes this subclause if the person provides or fails to provide a non-fish and protected species catch return more than 1 calendar month after the date it is due.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11E: inserted, on 1 October 2008, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
+
+</details>
+
 <a id="DLM61853"></a>
 
 #### 12 Squid jigging catch effort returns
@@ -744,7 +751,7 @@ The kinds of returns required by these regulations are as follows:
 
 (2) A person required to provide squid jigging catch effort returns for any vessel must—
 
-- (a) complete a return for each day or part-day that the vessel is on a fishing trip; and
+- (a) complete a return on each day or part-day that the vessel is on a fishing trip; and
 - (b) provide the return to the chief executive not later than 15 days after the last day of that fishing trip.
 
 (3) A person contravenes this subclause if the person provides a squid jigging catch effort return after the date it was due, but not more than 1 calendar month after the date it was due.
@@ -753,8 +760,10 @@ The kinds of returns required by these regulations are as follows:
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2)(b) was amended, as from 11 July 2002, by regulation [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152) by substituting the expression “15” for the expression “7”.
-- Subclauses (3) and (4) were inserted, as from 11 July 2002, by regulation [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Regulation 12(2)(a): amended, on 1 October 2008, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/274-fisheries-reporting-amendment-regulations-no-2-2008.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2008 (SR 2008/274).
+- Regulation 12(2)(b): amended, on 11 July 2002, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Regulation 12(3): added, on 11 July 2002, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Regulation 12(4): added, on 11 July 2002, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
 
 </details>
 
@@ -766,7 +775,7 @@ The kinds of returns required by these regulations are as follows:
 
 (2) A person required to provide tuna longlining catch effort returns for any vessel must—
 
-- (a) complete a return for every set made from the vessel on a fishing trip; and
+- (a) complete a return for every set made from the vessel on a fishing trip immediately after the set is completed; and
 - (b) provide the return for a fishing trip that ends on any day in a calendar month to the chief executive not later than 15 days after the last day of that calendar month.
 
 (3) A person contravenes this subclause if the person provides a tuna longlining catch effort return after the date it was due, but not more than 1 calendar month after the date it was due.
@@ -775,9 +784,11 @@ The kinds of returns required by these regulations are as follows:
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was substituted, as from 1 October 2005, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
-- Subclause (2)(b) was substituted, as from 11 July 2002, by regulation [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
-- Subclauses (3) and (4) were inserted, as from 11 July 2002, by regulation [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Clause 13(1): substituted, on 1 October 2005, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Regulation 13(2)(a): amended, on 1 October 2008, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/274-fisheries-reporting-amendment-regulations-no-2-2008.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2008 (SR 2008/274).
+- Regulation 13(2)(b): substituted, on 11 July 2002, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Regulation 13(3): added, on 11 July 2002, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Regulation 13(4): added, on 11 July 2002, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
 
 </details>
 
@@ -807,7 +818,7 @@ The kinds of returns required by these regulations are as follows:
 
 (1) A person who holds a fish receiver's licence under the [Fisheries (Licensed Fish Receivers) Regulations 1997](../1997/291-fisheries-licensed-fish-receivers-regulations-1997.md#DLM241426) must complete and provide to the chief executive licensed fish receiver returns.
 
-(2) Subject to a direction of the chief executive under regulation [40](#DLM62904), a person required to provide licensed fish receiver returns must—
+(2) Subject to a direction of the chief executive under [regulation 40](#DLM62904), a person required to provide licensed fish receiver returns must—
 
 - (a) complete a return for that calendar month for fish received during the month; and
 - (b) provide the return to the chief executive not later than 15 days after the last day of that calendar month.
@@ -825,13 +836,15 @@ The kinds of returns required by these regulations are as follows:
   - (iii) is clearly marked as a nil return; and
   - (iv) is signed and dated by, or on behalf of, the person.
 
-(4) If a person considers that his or her licensed fish receiver return contains an error, the person may amend the form, using a licensed fish receiver return amendment in form [11](#DLM62956) of Schedule 2, only after his or her licensed fish receiver return has been received and accepted by the chief executive.
+(4) If a person considers that his or her licensed fish receiver return contains an error, the person may amend the form, using a licensed fish receiver return amendment in [form 11](#DLM62956) of Schedule 2, only after his or her licensed fish receiver return has been received and accepted by the chief executive.
 
-(5) If the chief executive requires corrections or amendments to be made to a licensed fish receiver return, the corrections or amendments must be made on the original licensed fish receiver return.
+(5) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (2A) and (2B) were inserted, as from 1 October 2001, by regulation [9](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79644) Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Clause 16(2A): inserted, on 1 October 2001, by [regulation 9](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79644) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Clause 16(2B): inserted, on 1 October 2001, by [regulation 9](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79644) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Regulation 16(5): revoked, on 1 October 2008, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/274-fisheries-reporting-amendment-regulations-no-2-2008.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2008 (SR 2008/274).
 
 </details>
 
@@ -843,11 +856,11 @@ The kinds of returns required by these regulations are as follows:
 
 #### 17 Annual stocktake for purpose of providing annual inventory return
 
-(1) A licensed fish receiver must, at least once during each fishing year, carry out a physical stocktake in accordance with this regulation for the purpose of providing an annual inventory return under regulation [18](#DLM61866).
+(1) A licensed fish receiver must, at least once during each fishing year, carry out a physical stocktake in accordance with this regulation for the purpose of providing an annual inventory return under [regulation 18](#DLM61866).
 
 (2) The physical stocktake—
 
-- (a) may be undertaken on any date within the fishing year that the licensed fish receiver determines, being a date that is at least 6 months after the date of any previous stocktake for which an annual inventory was provided under regulation [18](#DLM61866):
+- (a) may be undertaken on any date within the fishing year that the licensed fish receiver determines, being a date that is at least 6 months after the date of any previous stocktake for which an annual inventory was provided under [regulation 18](#DLM61866):
 - (b) must be undertaken on the same day for all operating premises and storage locations of the licensed fish receiver:
 - (c) must cover all categories of inventory owned, and all categories of inventory held, by the licensed fish receiver on the date of the stocktake, including the following categories:
   - (i) processed fish that is ready for sale:
@@ -857,7 +870,7 @@ The kinds of returns required by these regulations are as follows:
   - (v) fish owned by the licensed fish receiver that is held by a person other than the licensed fish receiver:
   - (vi) fish held by the licensed fish receiver that is owned by another person:
   - (vii) bait:
-  - (viii) any other category of fish not included in the categories set out in subparagraphs [(i) to (vii)](#DLM61865).
+  - (viii) any other category of fish not included in the categories set out in subparagraphs (i) to (vii).
 
 <a id="DLM61866"></a>
 
@@ -867,10 +880,10 @@ The kinds of returns required by these regulations are as follows:
 
 (2) An annual inventory return for a fishing year must—
 
-- (a) relate to the physical stocktake carried out in accordance with regulation [17](#DLM61865); and
-- (b) be provided to the chief executive in the same manner and at the same time as the audit report provided under regulation [26](#DLM61876).
+- (a) relate to the physical stocktake carried out in accordance with [regulation 17](#DLM61865); and
+- (b) be provided to the chief executive in the same manner and at the same time as the audit report provided under [regulation 26](#DLM61876).
 
-(3) An annual inventory return must include, for all categories of fish referred to in regulation [17(2)(c)](#DLM61865), the following information:
+(3) An annual inventory return must include, for all categories of fish referred to in [regulation 17(2)(c)](#DLM61865), the following information:
 
 - (a) the species and state of all the fish:
 - (b) the number of fish containers, the net weight of the fish in each container, and the total net weight of each species of fish:
@@ -886,7 +899,7 @@ The kinds of returns required by these regulations are as follows:
 - (b) certify that the return does not contain false or misleading information, and is a true representation of all inventory owned and all inventory held by the licensed fish receiver on that date; and
 - (c) be signed by the licensed fish receiver or a person authorised to act on behalf of the licensed fish receiver.
 
-(6) References to weight in subclause [(3)(b)](#DLM61866) and [(e)](#DLM61866) must, in the case of Foveaux Strait dredge oysters, be read as references to the number of oysters.
+(6) References to weight in subclause (3)(b) and (e) must, in the case of Foveaux Strait dredge oysters, be read as references to the number of oysters.
 
 <a id="DLM61867"></a>
 
@@ -897,9 +910,9 @@ The kinds of returns required by these regulations are as follows:
 - (a) to provide a fresh return for the matters stated in the notice; or
 - (b) to undertake, within the same fishing year, another physical stocktake, and to provide an annual inventory return for that stocktake.
 
-(2) A notice given under subclause [(1)(a)](#DLM61867) must state the manner and form in which the return must be completed, and a reasonable time within which the return must be provided.
+(2) A notice given under subclause (1)(a) must state the manner and form in which the return must be completed, and a reasonable time within which the return must be provided.
 
-(3) A licensed fish receiver who receives a notice given under subclause [(1)](#DLM61867) must comply with the notice.
+(3) A licensed fish receiver who receives a notice given under subclause (1) must comply with the notice.
 
 <a id="DLM61868"></a>
 
@@ -918,14 +931,16 @@ The kinds of returns required by these regulations are as follows:
 
 (3) The first audit of a newly licensed fish receiver must be carried out within 6 months after the granting of the fish receiver's licence.
 
-(4) A person contravenes this subclause if the person carries out the first audit of a newly licensed fish receiver after the time frame specified in subclause [(3)](#DLM61868), but not more than 1 calendar month after that time frame.
+(4) A person contravenes this subclause if the person carries out the first audit of a newly licensed fish receiver after the time frame specified in subclause (3), but not more than 1 calendar month after that time frame.
 
-(5) A person contravenes this subclause if the person carries out or fails to carry out the first audit of a newly licensed fish receiver more than 1 month after the time frame specified in subclause [(3)](#DLM61868).
+(5) A person contravenes this subclause if the person carries out or fails to carry out the first audit of a newly licensed fish receiver more than 1 month after the time frame specified in subclause (3).
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (1A) and (1B) were inserted, as from 1 October 2001, by regulation [10](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79645) Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
-- Subclauses (4) and (5) were inserted, as from 11 July 2002, by regulation [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Clause 20(1A): inserted, on 1 October 2001, by [regulation 10](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79645) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Clause 20(1B): inserted, on 1 October 2001, by [regulation 10](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79645) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Clause 20(4): added, on 11 July 2002, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Clause 20(5): added, on 11 July 2002, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
 
 </details>
 
@@ -944,13 +959,13 @@ The kinds of returns required by these regulations are as follows:
 
 - (a) has a close relationship to the licensed fish receiver; or
 - (b) is an officer, employee, or shareholder of the licensed fish receiver; or
-- (c) is a person associated (in terms of paragraphs [(a)](#DLM61871) or [(b)](#DLM61871)) with a related party.
+- (c) is a person associated (in terms of paragraphs (a) or (b) with a related party.
 
 <a id="DLM61872"></a>
 
 #### 22 Contents of audit report
 
-(1) An audit report must contain the information and documentation set out in Schedule [1](#DLM62920) under each of the following section headings:
+(1) An audit report must contain the information and documentation set out in [Schedule 1](#DLM62920) under each of the following section headings:
 
 - (a) systems section:
 - (b) internal controls section:
@@ -990,9 +1005,9 @@ If, in an audit report, an auditor identifies a deficiency with the nature and e
 (1) Within 21 days after receiving an audit report from an auditor, a licensed fish receiver must provide to the chief executive—
 
 - (a) the audit report; and
-- (b) the certification and any written reservations referred to in regulation [24](#DLM61874); and
-- (c) any rectification report required by regulation [25](#DLM61875); and
-- (d) the annual inventory return for that fishing year required by regulation [18](#DLM61866).
+- (b) the certification and any written reservations referred to in [regulation 24](#DLM61874); and
+- (c) any rectification report required by [regulation 25](#DLM61875); and
+- (d) the annual inventory return for that fishing year required by [regulation 18](#DLM61866).
 
 (2) A licensed fish receiver must, either on or before the day on which the audit report is provided to the chief executive, advise the chief executive in writing of—
 
@@ -1045,7 +1060,7 @@ If, in an audit report, an auditor identifies a deficiency with the nature and e
 (3) An exemption, including any conditions to which the exemption is subject,—
 
 - (a) must be notified in writing to the person or persons concerned or, if it relates to or affects a class of persons, may be notified in the *Gazette* or in any New Zealand publication that relates primarily to commercial fishing:
-- (b) may be revoked by the chief executive at any time by notice given in the manner set out in paragraph [(a)](#DLM61877).
+- (b) may be revoked by the chief executive at any time by notice given in the manner set out in paragraph (a).
 
 <a id="DLM61878"></a>
 
@@ -1055,7 +1070,7 @@ If, in an audit report, an auditor identifies a deficiency with the nature and e
 
 #### 28 Separate returns required for each vessel or method
 
-A person who is required to provide returns under these regulations must provide appropriate returns under regulation [5](#DLM61815), [6](#DLM61820), [8](#DLM61838), [9](#DLM61840), [10](#DLM61842), [11](#DLM61844), [11A](#DLM61847), [11B](#DLM61850), [11C](#DLM1069713), [11D](#DLM1069715), [12](#DLM61853), or [13](#DLM61856) for—
+A person who is required to provide returns under these regulations must provide appropriate returns under [regulation 5](#DLM61815), [6](#DLM61820), [8](#DLM61838), [9](#DLM61840), [10](#DLM61842), [11](#DLM61844), [11A](#DLM61847), [11B](#DLM61850), [11C](#DLM1069713), [11D](#DLM1069715), [11E](#DLM1650342), [12](#DLM61853), or [13](#DLM61856) for—
 
 - (a) each vessel; and
 - (b) each method or group of methods—
@@ -1064,10 +1079,11 @@ A person who is required to provide returns under these regulations must provide
 
 <details><summary>Amendment history</summary>
 
+- Regulation 28 was substituted, as from 14 January 2005, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
+- Regulation 28: amended, on 1 October 2008, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
 - Regulation 28: amended, on 1 October 2007, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2007 (SR 2007/247).
-- Regulation 28 was amended, as from 15 January 2004, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/380-fisheries-reporting-amendment-regulations-no-3-2003.md) Fisheries (Reporting) Amendment Regulations (No 3) 2003 (SR 2003/380) by inserting the expression “11A,” after the expression “11,”.
-- Regulation 28 was substituted, as from 14 January 2005, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
-- Regulation 28 was amended, as from 1 October 2006, by regulation [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240) by inserting the expression “11B,” after the expression “11A,”.
+- Regulation 28: amended, on 1 October 2006, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
+- Regulation 28: amended, on 15 January 2004, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/380-fisheries-reporting-amendment-regulations-no-3-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2003 (SR 2003/380).
 
 </details>
 
@@ -1079,37 +1095,39 @@ A person who is required to provide returns under these regulations must provide
 
 (2) A return book must contain,—
 
-- (a) in the case of return books for catch, effort, and landing returns, returns in form [1](#DLM62925) of Schedule 2:
-- (b) in the case of return books for catch landing returns, returns in form [2](#DLM62930) of Schedule 2:
-- (c) in the case of return books for monthly harvest returns, returns in form [3](#DLM62932) of Schedule 2:
-- (d) in the case of return books for trawl catch, effort, and processing returns, returns in form [5](#DLM62936) of Schedule 2:
-- (da) in the case of return books for lining catch effort returns, returns in form [5A](#DLM62938) of Schedule 2:
-- (db) in the case of return books for netting catch effort landing returns, returns in form [5B](#DLM62941) of Schedule 2:
+- (a) in the case of return books for catch, effort, and landing returns, returns in [form 1](#DLM62925) of Schedule 2:
+- (b) in the case of return books for catch landing returns, returns in [form 2](#DLM62930) of Schedule 2:
+- (c) in the case of return books for monthly harvest returns, returns in [form 3](#DLM62932) of Schedule 2:
+- (d) in the case of return books for trawl catch, effort, and processing returns, returns in [form 5](#DLM62936) of Schedule 2:
+- (da) in the case of return books for lining catch effort returns, returns in [form 5A](#DLM62938) of Schedule 2:
+- (db) in the case of return books for netting catch effort landing returns, returns in [form 5B](#DLM62941) of Schedule 2:
 - (dc) in the case of return books for lining trip catch effort returns, returns in [form 5C](#DLM1112700) of Schedule 2:
 - (dd) in the case of return books for trawl catch effort returns, returns in [form 5D](#DLM1112702) of Schedule 2:
-- (e) in the case of return books for squid jigging catch effort returns, returns in form [6](#DLM62945) of Schedule 2:
-- (f) in the case of return books for tuna longlining catch effort returns, returns in form [7](#DLM62947) of Schedule 2:
-- (g) in the case of freshwater eel catch effort returns, returns in form [8](#DLM62950) of Schedule 2:
-- (h) in the case of freshwater eel catch landing returns, returns in form [9](#DLM62952) of Schedule 2:
-- (i) in the case of paua catch effort landing returns, returns in form [10](#DLM62954) of Schedule 2:
+- (e) in the case of return books for squid jigging catch effort returns, returns in [form 6](#DLM62945) of Schedule 2:
+- (f) in the case of return books for tuna longlining catch effort returns, returns in [form 7](#DLM62947) of Schedule 2:
+- (g) in the case of freshwater eel catch effort returns, returns in [form 8](#DLM62950) of Schedule 2:
+- (h) in the case of freshwater eel catch landing returns, returns in [form 9](#DLM62952) of Schedule 2:
+- (i) in the case of paua catch effort landing returns, returns in [form 10](#DLM62954) of Schedule 2:
 - (j) in the case of licensed fish receiver returns, returns in form [12](#DLM62958) of Schedule 2.
+- (k) in the case of return books for non-fish and protected species catch returns, returns in [form 13](#DLM1650383) of Schedule 2.
 
 (3) The chief executive may, if the chief executive thinks fit,—
 
 - (a) include within, or make separately available with, any return book—
   - (i) a copy or summary of any of the provisions of these regulations:
-  - (ii) a copy or summary of any of the notes that are set out in Schedule [2](#DLM62924) for the relevant return form:
+  - (ii) a copy or summary of any of the notes that are set out in [Schedule 2](#DLM62924) for the relevant return form:
   - (iii) explanatory notes explaining terms used in the form, or explaining or elaborating on the manner in which the return must be completed or provided:
 - (b) state in any language other than English, either in addition to, or in replacement of, the English version, any of the matters contained in—
   - (i) the return forms in a return book; or
-  - (ii) any material referred to in paragraph [(a)](#DLM61883).
+  - (ii) any material referred to in paragraph (a).
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2)(da) was inserted, as from 15 January 2004, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/380-fisheries-reporting-amendment-regulations-no-3-2003.md) Fisheries (Reporting) Amendment Regulations (No 3) 2003 (SR 2003/380).
-- Subclause (2)(db) was inserted, as from 1 October 2006, by regulation [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
+- Regulation 29(2)(da): inserted, on 15 January 2004, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/380-fisheries-reporting-amendment-regulations-no-3-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2003 (SR 2003/380).
+- Regulation 29(2)(db): inserted, on 1 October 2006, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
 - Regulation 29(2)(dc): inserted, on 1 October 2007, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2007 (SR 2007/247).
 - Regulation 29(2)(dd): inserted, on 1 October 2007, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2007 (SR 2007/247).
+- Regulation 29(2)(k): added, on 1 October 2008, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
 
 </details>
 
@@ -1117,17 +1135,17 @@ A person who is required to provide returns under these regulations must provide
 
 #### 30 Return books must be used for providing returns
 
-(1) A person who is required to provide returns of any sort under these regulations must, unless otherwise authorised under regulation [32](#DLM61888) or section [296](../../../act/public/1996/88-fisheries-act-1996.md#DLM399501) of the Act,—
+(1) A person who is required to provide returns of any sort under these regulations must, unless otherwise authorised under [regulation 32](#DLM61888) or [section 296](../../../act/public/1996/88-fisheries-act-1996.md#DLM399501) of the Act,—
 
 - (a) obtain books of the relevant returns from the chief executive; and
 - (b) enter all information required for the relevant return in the appropriate book—
   - (i) in duplicate (except in the case of monthly harvest returns, monthly harvest return amendments, licensed fish receiver returns, or licensed fish receiver return amendments); and
   - (ii) in a legible and durable manner; and
-  - (iii) in accordance with the requirements of these regulations and with any notes or explanatory notes supplied or made available by the chief executive under regulation [29(3)(a)(ii)](#DLM61883) and [(iii)](#DLM61883) or any directions notified by the chief executive to that person under regulation [39](#DLM62903); and
+  - (iii) in accordance with the requirements of these regulations and with any notes or explanatory notes supplied or made available by the chief executive under [regulation 29(3)(a)(ii) and (iii)](#DLM61883) or any directions notified by the chief executive to that person under [regulation 39](#DLM62903); and
 - (c) provide to the chief executive the top, or original, copy of the information entered; and
 - (d) retain in each book of returns the duplicate, or second, copy of that information (except in the case of monthly harvest returns or licensed fish receiver returns).
 
-(2) If a person is required by regulation [28](#DLM61879) to provide separate returns for different vessels or fishing methods,—
+(2) If a person is required by [regulation 28](#DLM61879) to provide separate returns for different vessels or fishing methods,—
 
 - (a) a separate book of returns must be obtained for each vessel, or each fishing method or group of methods; and
 - (b) the information to be entered in a particular book of returns must relate to the use of the particular vessel or other fishing method or group of methods only.
@@ -1152,7 +1170,7 @@ A person who is required to provide returns under these regulations must provide
 
 #### 32 Chief executive may authorise computer printouts instead of standard returns
 
-(1) Despite regulations [29 to 31](#DLM61883), the chief executive may authorise a particular person or class of person to supply a particular return or class of returns by way of a computer printout that is in the same or substantially the same style and form as the returns contained in the appropriate book of returns.
+(1) Despite [regulations 29 to 31](#DLM61883), the chief executive may authorise a particular person or class of person to supply a particular return or class of returns by way of a computer printout that is in the same or substantially the same style and form as the returns contained in the appropriate book of returns.
 
 (2) An authorisation—
 
@@ -1171,7 +1189,7 @@ A person who is required to provide returns under these regulations must provide
 
 #### 33 Chief executive may authorise returns to be sent to different place
 
-The chief executive may, at the request of a person required to provide returns, authorise the person in writing to send a particular return or class of returns to a place other than the place notified by the chief executive under section [295](../../../act/public/1996/88-fisheries-act-1996.md#DLM399399) of the Act.
+The chief executive may, at the request of a person required to provide returns, authorise the person in writing to send a particular return or class of returns to a place other than the place notified by the chief executive under [section 295](../../../act/public/1996/88-fisheries-act-1996.md#DLM399399) of the Act.
 
 <a id="DLM61890"></a>
 
@@ -1196,15 +1214,15 @@ A person who is required by these regulations to provide a return or who has cus
 
 #### 36 Method of entering certain details on return
 
-(1) For the purpose of completing a return, unless otherwise stated on the return or in any notes referred to in regulation [29(3)(a)(ii)](#DLM61883) and [(iii)](#DLM61883) or unless the chief executive otherwise notifies the person who is required to complete the return in writing,—
+(1) For the purpose of completing a return, unless otherwise stated on the return or in any notes referred to in [regulation 29(3)(a)(ii) and (iii)](#DLM61883) or unless the chief executive otherwise notifies the person who is required to complete the return in writing,—
 
-- (a) subject to subclause [(2)](#DLM61893), all weights and container capacities must be recorded in kilograms:
+- (a) subject to subclause (2), all weights and container capacities must be recorded in kilograms:
 - (b) all lengths and distances must be recorded in metres:
 - (c) all mesh sizes must be recorded in millimetres:
 - (d) all speeds must be recorded in knots, except that wind speed and wind force must be recorded in metres per second:
 - (e) all times must be recorded in hours and minutes according to a 24-hour clock in New Zealand standard time or New Zealand daylight time, whichever is for the time being applicable, and all dates must be recorded in terms of that applicable time:
 - (f) all temperatures must be recorded in degrees celsius:
-- (g) all matters for which a code is required by regulation [37](#DLM61897) to be entered must be entered using the most appropriate code:
+- (g) all matters for which a code is required by [regulation 37](#DLM61897) to be entered must be entered using the most appropriate code:
 - (h) a reference in a return to a landing of containers must,—
   - (i) if the landing occurs on the removal or discharge of fish from the vessel concerned, be read as a reference to the containers of fish removed or discharged:
   - (ii) if the landing occurs on the removal of the vessel concerned from New Zealand fisheries waters, be read as a reference to the containers of fish on the vessel.
@@ -1220,8 +1238,8 @@ A person who is required by these regulations to provide a return or who has cus
 (3) However,—
 
 - (a) all weights of fish, aquatic life, or seaweed (except scallops and Foveaux Strait dredge oysters) must be recorded in greenweight kilograms using, if appropriate to the landed state of the fish, aquatic life, or seaweed,—
-  - (i) the conversion factors stated in a notice or certificate given by the chief executive under section [188(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398372) or [(2)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398372) of the Act; or
-  - (ii) any spat ratio set by a notice made under section [188A](../../../act/public/1996/88-fisheries-act-1996.md#DLM398375) of the Act
+  - (i) the conversion factors stated in a notice or certificate given by the chief executive under [section 188(1) or (2)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398372) of the Act; or
+  - (ii) any spat ratio set by a notice made under [section 188A](../../../act/public/1996/88-fisheries-act-1996.md#DLM398375) of the Act
 - (b) all scallop weights must be recorded in meatweight, being the weight of scallops remaining when the shell, skirt, and gut has been removed and discarded:
 - (c) all Foveaux Strait dredge oysters must be recorded in oyster numbers, and those numbers must, if appropriate, be recorded in any part of a return that refers to weight as if 1 oyster weighed 1 kilogram.
 
@@ -1230,9 +1248,9 @@ A person who is required by these regulations to provide a return or who has cus
 <details><summary>Amendment history</summary>
 
 - Regulation 36(1)(i): added, on 1 April 2008, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
-- Subclause (3)(a) was substituted, as from 1 October 2004, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
-- Subclause (3)(a)(i) was substituted, as from 1 October 2006, by regulation [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
-- Subclause (4) was amended, as from 31 March 2003, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/25-fisheries-reporting-amendment-regulations-2003.md) Fisheries (Reporting) Amendment Regulations 2003 (SR 2003/25), by inserting the words “and tuna longlining catch effort returns” after the words “processing returns”.
+- Regulation 36(3)(a): substituted, on 1 October 2004, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
+- Regulation 36(3)(a)(i): substituted, on 1 October 2006, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
+- Regulation 36(4): amended, on 31 March 2003, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/25-fisheries-reporting-amendment-regulations-2003.md) of the Fisheries (Reporting) Amendment Regulations 2003 (SR 2003/25).
 
 </details>
 
@@ -1242,27 +1260,27 @@ A person who is required by these regulations to provide a return or who has cus
 
 Unless the chief executive otherwise notifies the person who is required to complete the return in writing, if there is required to be entered on a return—
 
-- (a) any fishstock to which the return relates, the person completing the return must enter the appropriate fishstock code stated in table 1 (or, in the case of freshwater eels, in table 11, or, in the case of green-lipped mussel and green-lipped mussel spat, in table 17, or, in the case of oreos, in table 21) in Part [1](#DLM62961) of Schedule 3 for the species or class of fish taken, the area in which the fish were taken (except in the case of offal), and, if appropriate, the fishing method by which the fish were taken:
-- (b) any species of fish to which the return relates, the person completing the return must enter the appropriate species code stated for the species in Part [2](#DLM63866) of Schedule 3:
+- (a) any fishstock to which the return relates, the person completing the return must enter the appropriate fishstock code stated in table 1 (or, in the case of freshwater eels, in table 11, or, in the case of green-lipped mussel and green-lipped mussel spat, in table 17, or, in the case of oreos, in table 21) in [Part 1](#DLM62961) of Schedule 3 for the species or class of fish taken, the area in which the fish were taken (except in the case of offal), and, if appropriate, the fishing method by which the fish were taken:
+- (b) any fish, non-fish, or protected fish species to which the return relates, the person completing the return must enter the appropriate code stated for the species in [Part 2](#DLM63866), [2A](#DLM1650368), [2B](#DLM1650370), or [2C](#DLM1650372) of Schedule 3:
 - (c) any statistical area in which any fishing method or fishing gear is or was being used to take any species of fish, the person completing the return must enter—
-  - (i) the appropriate statistical area code determined in accordance with, and by reference to, the maps referred to in regulation [38](#DLM62902); or
+  - (i) the appropriate statistical area code determined in accordance with, and by reference to, the maps referred to in [regulation 38](#DLM62902); or
   - (ii) the latitude and longitude of each place where the fish were taken or where fishing commenced; or
   - (iii) if the permit holder required to provide the return has been advised in writing by the chief executive to provide this information in a specific manner, the information in accordance with the advice of the chief executive
 - (d) the landed state of fish to which the return relates, the person completing the return must enter,—
-  - (i) in the case of fish landed whole or in only 1 state or as a principal landed state, the landed state code in Part [3](#DLM64807) of Schedule 3 that best represents that state:
-  - (ii) in the case of fish landed as an additional landed state, the landed state code in Part [4](#DLM64812) of Schedule 3 that best represents that state:
-- (e) the container type of the container in which the fish is landed, the person completing the return must enter the container type code stated in Part [5](#DLM64815) of Schedule 3 that best describes that type of container:
-- (f) the destination of fish taken, the person completing the return must enter the destination type code stated in Part [6](#DLM64820) of Schedule 3 that best describes the manner in which the fish is held or disposed of at the time of landing:
-- (g) the gear type used in taking any fish, the person completing the return (being a trawl return) must enter the gear code stated in Part [7](#DLM64828) of Schedule 3 that best describes the type of trawl net used in taking the fish:
-- (h) the method used in taking any fish, the person completing the return must enter the method code stated in Part [8](#DLM64830) of Schedule 3 that best describes the method used in taking the fish:
-- (i) the cloud cover for the taking of any fish, the person completing the return must enter the cloud cover code stated in Part [9](#DLM64833) of Schedule 3 that best describes the type of cloud cover at the time the fish were taken.
+  - (i) in the case of fish landed whole or in only 1 state or as a principal landed state, the landed state code in [Part 3](#DLM64807) of Schedule 3 that best represents that state:
+  - (ii) in the case of fish landed as an additional landed state, the landed state code in [Part 4](#DLM64812) of Schedule 3 that best represents that state:
+- (e) the container type of the container in which the fish is landed, the person completing the return must enter the container type code stated in [Part 5](#DLM64815) of Schedule 3 that best describes that type of container:
+- (f) the destination of fish taken, the person completing the return must enter the destination type code stated in [Part 6](#DLM64820) of Schedule 3 that best describes the manner in which the fish is held or disposed of at the time of landing:
+- (g) the gear type used in taking any fish, the person completing the return (being a trawl return) must enter the gear code stated in [Part 7](#DLM64828) of Schedule 3 that best describes the type of trawl net used in taking the fish:
+- (h) the method used in taking any fish, the person completing the return must enter the method code stated in [Part 8](#DLM64830) of Schedule 3 that best describes the method used in taking the fish:
+- (i) the cloud cover for the taking of any fish, the person completing the return must enter the cloud cover code stated in [Part 9](#DLM64833) of Schedule 3 that best describes the type of cloud cover at the time the fish were taken.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was amended, as from 1 October 2004, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277) by inserting “, or, in the case of green-lipped mussel and green-lipped mussel spat, in table 17” after “in table 11”.
-- Paragraph (a) was amended, as from 1 April 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) Fisheries (Reporting) Amendment Regulations 2007 (SR 2007/34) by inserting “, or, in the case of oreos, in table 21” after “in table 17”.
-- Paragraph (c)(ii) was substituted, as from 14 January 2005, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
-- Paragraph (c) was substituted, as from 1 October 2005, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Regulation 37(a): amended, on 1 October 2004, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Regulation 37(a): amended, on 1 April 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) of the Fisheries (Reporting) Amendment Regulations 2007 (SR 2007/34).
+- Regulation 37(b): substituted, on 1 October 2008, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
+- Regulation 37(c): substituted, on 1 October 2005, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
 
 </details>
 
@@ -1270,7 +1288,7 @@ Unless the chief executive otherwise notifies the person who is required to comp
 
 #### 38 Further provisions relating to use of codes for certain entries
 
-(1) For the purposes of regulation [37(c)(i)](#DLM61897), the chief executive must—
+(1) For the purposes of [regulation 37(c)(i)](#DLM61897), the chief executive must—
 
 - (a) certify any maps that may be required to show—
   - (i) the different statistical areas (for 1 or more species of fish that may be stated or referred to on the map) for which different statistical area codes are to be used; and
@@ -1278,7 +1296,7 @@ Unless the chief executive otherwise notifies the person who is required to comp
 - (b) lodge all certified maps at the head office of the Ministry; and
 - (c) ensure that copies of all maps (whether full-size or reduced) are available for supply to persons required to provide returns under these regulations.
 
-(2) For the purposes of subclause [(1)](#DLM62902), the chief executive must certify different maps for the following species and general locations:
+(2) For the purposes of subclause (1), the chief executive must certify different maps for the following species and general locations:
 
 - (a) scallops taken in waters adjacent to the east coast of the North Island between North Cape and Cape Rodney:
 - (b) scallops taken in waters adjacent to the east coast of the North Island between Cape Rodney and Town Point:
@@ -1291,7 +1309,7 @@ Unless the chief executive otherwise notifies the person who is required to comp
 - (i) eels taken in the internal and estuarine waters of the North Island (and any statistical area shown on the map must be treated as including, if appropriate, the estuarine waters adjacent or contiguous to that statistical area):
 - (j) eels taken in the internal and estuarine waters of the South Island and Chatham Islands (and any statistical area shown on the map must be treated as including, if appropriate, the estuarine waters adjacent or contiguous to that statistical area):
 - (k) all species or classes of fish taken in New Zealand fisheries waters that—
-  - (i) are not species or classes of fish stated in paragraphs [(a) to (j)](#DLM62902); or
+  - (i) are not species or classes of fish stated in paragraphs (a) to (j); or
   - (ii) are of a species or class referred to in any of those paragraphs, but are not taken in any statistical area shown on the relevant map.
 
 <a id="DLM62903"></a>
@@ -1305,7 +1323,7 @@ Unless the chief executive otherwise notifies the person who is required to comp
 
 (2) If the chief executive considers that a person required to provide returns under these regulations is not or has not been completing returns in an appropriate manner,—
 
-- (a) the chief executive may, by notice in writing, direct the person as to the manner in which returns must be completed by that person, whether by reference to material referred to in regulation [29(3)(a)](#DLM61883) or by specific direction in the particular case; and
+- (a) the chief executive may, by notice in writing, direct the person as to the manner in which returns must be completed by that person, whether by reference to material referred to in [regulation 29(3)(a)](#DLM61883) or by specific direction in the particular case; and
 - (b) the person must subsequently ensure that returns provided by the person comply with that direction.
 
 <a id="DLM62904"></a>
@@ -1317,7 +1335,7 @@ Unless the chief executive otherwise notifies the person who is required to comp
 - (a) the chief executive may, by notice in writing to a person required to provide returns under these regulations, direct the person to complete and provide returns of any kind at the intervals, periods, or dates that the chief executive may determine; and
 - (b) the person must subsequently complete and provide returns in accordance with that direction.
 
-(2) If a person is required to provide any return under this regulation, nothing in regulations [5](#DLM61815) to [16](#DLM61862) requires the person to provide a return of the same kind for any period that is included in the return required under this regulation, unless the chief executive stipulates otherwise.
+(2) If a person is required to provide any return under this regulation, nothing in [regulations 5 to 16](#DLM61815) requires the person to provide a return of the same kind for any period that is included in the return required under this regulation, unless the chief executive stipulates otherwise.
 
 <a id="DLM62905"></a>
 
@@ -1332,7 +1350,7 @@ Unless the chief executive otherwise notifies the person who is required to comp
 
 - (a) must be notified in writing to the person or persons concerned or, if it relates to a class of persons, may be notified in the *Gazette* or in any New Zealand publication that relates primarily to commercial fishing:
 - (b) must apply for the period and be subject to the conditions that may be stated by the chief executive:
-- (c) may be revoked by the chief executive at any time in the manner stated in paragraph [(a)](#DLM62905).
+- (c) may be revoked by the chief executive at any time in the manner stated in paragraph (a).
 
 <a id="DLM62906"></a>
 
@@ -1344,25 +1362,25 @@ Unless the chief executive otherwise notifies the person who is required to comp
 
 Every person commits an offence who—
 
-- (a) contravenes or fails to comply with the requirements of any of regulations [14](#DLM61860), [15](#DLM61861), [20(2)](#DLM61868), [31](#DLM61887), [32(3)(a)](#DLM61888), [34](#DLM61890), or [35](#DLM61891):
-- (b) contravenes or fails to comply with the requirements of any of regulations [5(3)](#DLM61815), [(4A)](#DLM61815), or [(5)](#DLM61815), [6(3A)](#DLM61820) or [(4)](#DLM61820), [7(2A)](#DLM61825), [(4)](#DLM61825), or [(6)](#DLM61825), [8(2)](#DLM61838) or [(4)](#DLM61838), [9(2)](#DLM61840), [(3A)](#DLM61840), [(4)](#DLM61840), or [(5)](#DLM61840), [10(2)](#DLM61842), [(3A)](#DLM61842), or [(4)](#DLM61842), [11(3)](#DLM61844), [11A(3)](#DLM61847), [11B(2)](#DLM61850), [(4)](#DLM61850), or [(6)](#DLM61850), [11C(2)](#DLM1069713) or (4), [11D(2)](#DLM1069715) or (3), [12(3)](#DLM61853), [13(3)](#DLM61856), [16(2A)](#DLM61862) or [(3)](#DLM61862), [18](#DLM61866), [19](#DLM61867), or [20(1A)](#DLM61868) or [(4)](#DLM61868):
-- (c) contravenes or fails to comply with the requirements of any of regulations [5(4B)](#DLM61815), [6(2)](#DLM61820) or [(3B)](#DLM61820), [7(2B)](#DLM61825), [8(5)](#DLM61838), [9(3B)](#DLM61840), [10(3B)](#DLM61842), [11(2)](#DLM61844) or [(4)](#DLM61844), [11A(4)](#DLM61847), [11B(5)](#DLM61850), [11C(5)](#DLM1069713), [11D(4)](#DLM1069715), [12(2)](#DLM61853) or [(4)](#DLM61853), [13(2)](#DLM61856) or [(4)](#DLM61856), [16(2B)](#DLM61862), [20(1B)](#DLM61868) or [(5)](#DLM61868), [21 to 26](#DLM61871), or [40](#DLM62904).
+- (a) contravenes or fails to comply with the requirements of any of [regulations 14](#DLM61860), [15](#DLM61861), [20(2)](#DLM61868), [31](#DLM61887), [32(3)(a)](#DLM61888), [34](#DLM61890), or [35](#DLM61891):
+- (b) contravenes or fails to comply with the requirements of any of [regulations 5(3), (4A), or (5)](#DLM61815), [6(3A) or (4)](#DLM61820), [7(2A), (4), or (6)](#DLM61825), [8(2) or (4)](#DLM61838), [9(2), (3A), (4), or (5)](#DLM61840), [10(2), (3A), or (4)](#DLM61842), [11(3)](#DLM61844), [11A(3)](#DLM61847), [11B(2), (4), or (6)](#DLM61850), [11C(2) or (4)](#DLM1069713), [11D(2) or (3)](#DLM1069715), [11E(2) or (6)](#DLM1650342), [12(3)](#DLM61853), [13(3)](#DLM61856), [16(2A) or (3)](#DLM61862), [18](#DLM61866), [19](#DLM61867), or [20(1A) or (4)](#DLM61868):
+- (c) contravenes or fails to comply with the requirements of any of [regulations 5(4B)](#DLM61815), [6(2) or (3B)](#DLM61820), [7(2B)](#DLM61825), [8(5)](#DLM61838), [9(3B)](#DLM61840), [10(3B)](#DLM61842), [11(2) or (4)](#DLM61844), [11A(4)](#DLM61847), [11B(5)](#DLM61850), [11C(5)](#DLM1069713), [11D(4)](#DLM1069715), [11E(7)](#DLM1650342), [12(2) or (4)](#DLM61853), [13(2) or (4)](#DLM61856), [16(2B)](#DLM61862), [20(1B) or (5)](#DLM61868), [21 to 26](#DLM61871), or [40](#DLM62904).
 - (d) fails to provide returns in the manner specified by these regulations:
 - (e) makes any false or misleading statement or entry of information in any returns required by these regulations.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 42 was substituted, as from 1 October 2001, by regulation [11](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79646) Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Regulation 42: substituted, on 1 October 2001, by [regulation 11](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79646) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Regulation 42(b): was substituted, as from 11 July 2002, by regulation [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Regulation 42(b): amended, on 1 October 2008, by [regulation 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
 - Regulation 42(b): amended, on 1 October 2007, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2007 (SR 2007/247).
-- Paragraph (b) was amended, as from 13 December 2001, by regulation [4(1)](344-fisheries-reporting-offences-and-other-matters-amendment-regulations-no-2-2001.md#DLM92659) Fisheries (Reporting Offences and Other Matters) Amendment Regulations (No 2) 2001 (SR 2001/344), by substituting the words “8(2) or (4)” for the words “8(2) or (3A)”.
-- Paragraph (b) was substituted, as from 11 July 2002, by regulation [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
-- Paragraph (b) was amended, as from 15 January 2004, by regulation [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/380-fisheries-reporting-amendment-regulations-no-3-2003.md) Fisheries (Reporting) Amendment Regulations (No 3) 2003 (SR 2003/380) by inserting the expression “11A(3),” after the expression “11(3),”.
-- Paragraph (b) was amended, as from 1 October 2006, by regulation [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240) by inserting the expression “11B(2), (4), or (6),” after the expression “11A(3),”.
+- Regulation 42(b): amended, on 1 October 2006, by [regulation 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
+- Regulation 42(b): amended, on 15 January 2004, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/380-fisheries-reporting-amendment-regulations-no-3-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2003 (SR 2003/380).
+- Regulation 42(c): substituted, on 11 July 2002, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Regulation 42(c): amended, on 1 October 2008, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
 - Regulation 42(c): amended, on 1 October 2007, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2007 (SR 2007/247).
-- Paragraph (c) was amended, as from 13 December 2001, by regulation [4(2)](344-fisheries-reporting-offences-and-other-matters-amendment-regulations-no-2-2001.md#DLM92659) Fisheries (Reporting Offences and Other Matters) Amendment Regulations (No 2) 2001 (SR 2001/344), by substituting the expression “8(5)” for the expression “8(3B)”.
-- Paragraph (c) was substituted, as from 11 July 2002, by regulation [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
-- Paragraph (c) was amended, as from 15 January 2004, by regulation [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/380-fisheries-reporting-amendment-regulations-no-3-2003.md) Fisheries (Reporting) Amendment Regulations (No 3) 2003 (SR 2003/380) by inserting the expression “11A(4),” after the expression “11(2) or (4),”.
-- Paragraph (c) was amended, as from 1 October 2006, by regulation [12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240) by inserting the expression “11B(5),” after the expression “11A(4),”.
+- Regulation 42(c): was amended, on 1 October 2006, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
+- Regulation 42(c): amended, on 15 January 2004, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/380-fisheries-reporting-amendment-regulations-no-3-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2003 (SR 2003/380).
 
 </details>
 
@@ -1372,13 +1390,13 @@ Every person commits an offence who—
 
 Every person who commits an offence—
 
-- (a) against regulation [42(a)](#DLM62907) is liable on summary conviction to a fine not exceeding $10,000:
-- (b) against regulation [42(b)](#DLM62907) is liable on summary conviction to a fine not exceeding $20,000:
-- (c) against regulation [42(c)](#DLM62907), [(d)](#DLM62907), or [(e)](#DLM62907) is liable on summary conviction to a fine not exceeding $100,000.
+- (a) against [regulation 42(a)](#DLM62907) is liable on summary conviction to a fine not exceeding $10,000:
+- (b) against [regulation 42(b)](#DLM62907) is liable on summary conviction to a fine not exceeding $20,000:
+- (c) against [regulation 42(c), (d), or (e)](#DLM62907), is liable on summary conviction to a fine not exceeding $100,000.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 43 was substituted, as from 1 October 2001, by regulation [12](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79648) Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Regulation 43: substituted, on 1 October 2001, by [regulation 12](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79648) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
 
 </details>
 
@@ -1392,7 +1410,7 @@ The Fisheries (Reporting) Regulations 1990 (SR 1990/214) are revoked.
 
 ## Schedule 1 Contents of audit report
 
-r [22](#DLM61872)
+[r 22](#DLM61872)
 
 <a id="DLM62921"></a>
 
@@ -1402,7 +1420,7 @@ r [22](#DLM61872)
 
 A narrative description of any of the identified systems or subsystems may be provided if, in the opinion of the auditor, it is more appropriate. The auditor must give reasons for this.
 
-(2) Identify on the flowchart (or narrative opinion if applicable) for each relevant system or subsystem the source document that, in the opinion of the auditor, represents the prescribed source document required under Part [2](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140077) of the [Fisheries (Recordkeeping) Regulations 1990](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM139497).
+(2) Identify on the flowchart (or narrative opinion if applicable) for each relevant system or subsystem the source document that, in the opinion of the auditor, represents the prescribed source document required under [Part 2](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140077) of the Fisheries (Recordkeeping) Regulations 1990.
 
 (3) Document for each of the prescribed source documents the extent to which they comply with the requirements of the [Fisheries (Recordkeeping) Regulations 1990](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM139497) in terms of—
 
@@ -1412,7 +1430,7 @@ A narrative description of any of the identified systems or subsystems may be pr
 
   Report exceptions in a manner that provides maximum assistance to the licensed fish receiver to enable subsequent compliance.
 
-(4) Append to the audit report a photocopy of a completed example of each source document that, in the opinion of the auditor, constitutes a prescribed source document within the meaning of regulation [11](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) of the [Fisheries (Recordkeeping) Regulations 1990](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM139497).
+(4) Append to the audit report a photocopy of a completed example of each source document that, in the opinion of the auditor, constitutes a prescribed source document within the meaning of [regulation 11](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) of the Fisheries (Recordkeeping) Regulations 1990.
 
 <a id="DLM62922"></a>
 
@@ -1424,7 +1442,7 @@ A narrative description of any of the identified systems or subsystems may be pr
 
 (3) Provide an opinion, with supporting reasons, on the effectiveness and verifiability of the internal control systems supporting the information that is provided to the Ministry on any return relevant to the function of the licensed fish receiver (eg, a licensed fish receiver return or an annual inventory return).
 
-(4) Reconcile the current annual inventory return with internal supporting work papers and review the return in terms of compliance with the requirements set out in regulation [18](#DLM61866). Provide positive confirmation of that reconciliation and review and document any unresolved areas of concern.
+(4) Reconcile the current annual inventory return with internal supporting work papers and review the return in terms of compliance with the requirements set out in [regulation 18](#DLM61866). Provide positive confirmation of that reconciliation and review and document any unresolved areas of concern.
 
 <a id="DLM62923"></a>
 
@@ -1444,21 +1462,21 @@ A narrative description of any of the identified systems or subsystems may be pr
 
 ## Schedule 2 Forms
 
-r [29](#DLM61883)
+[r 29](#DLM61883)
 
 <a id="DLM62925"></a>
 
-### 1
+### 1 Catch, effort and landing return
 
-![Image](188-fisheries-reporting-regulations-2001/reg_nzl_pub.2001_188_end_sch.2_frm.1_gph.68_v1.jpg)
+![Form 1 Catch, effort and landing return](188-fisheries-reporting-regulations-2001/fisheriessch2form1.jpg)
 
-###### Notes to Form 1
+###### Notes to form 1
 
 **A Effort data:** The information to be entered in the columns appearing under the heading “Effort data” will vary according to the fishing method involved. These columns should be completed in the manner indicated in notes 1 to 8 below in relation to the relevant fishing method.
 
 Any columns not specified should be left blank.
 
-**B Catch data**: The information to be entered under the heading “For each change of day, method, or stat area, enter estimated greenweight catch by species in order of quantity” will vary according to the fishing method involved. For “Lining methods: bottom and surface longlining, drop or dahn lining, and trot lining” (note [5](#DLM62925)) and “Other lining methods: handlining, trolling, and pole and lining” (note [6](#DLM62925)), these columns should be completed in the manner indicated in notes [5(c)](#DLM62925) and [6(d)](#DLM62925) below. For all other methods, catch data should be recorded as greenweight kilograms for all species excluding scallops (to be recorded in meatweight) and Foveaux Strait dredge oysters (to be recorded as the number of individual oysters taken).
+**B Catch data**: The information to be entered under the heading “For each change of day, method, or stat area, enter estimated greenweight catch by species in order of quantity” will vary according to the fishing method involved. For “Lining methods: bottom and surface longlining, drop or dahn lining, and trot lining” ([note 5](#DLM62925)) and “Other lining methods: handlining, trolling, and pole and lining” ([note 6](#DLM62925)), these columns should be completed in the manner indicated in [notes 5(c)](#DLM62925) and [6(d)](#DLM62925) below. For all other methods, catch data should be recorded as greenweight kilograms for all species excluding scallops (to be recorded in meatweight) and Foveaux Strait dredge oysters (to be recorded as the number of individual oysters taken).
 
 **Trawling**
 
@@ -1525,9 +1543,10 @@ Any columns not specified should be left blank.
 
 <details><summary>Amendment history</summary>
 
-- The notes to Form 1 were amended, as from 14 January 2005, by regulation [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438) by inserting the heading and notes relating to “B Catch data”.
-- Note 5(c) of Form 1 was inserted, as from 14 January 2005, by regulation [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
-- Note 6(d) of Form 1 was inserted, as from 14 January 2005, by regulation [6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
+- Schedule 2 form 1: substituted, on 1 October 2008, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
+- Schedule 2 form 1 note 1: amended, on 14 January 2005, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
+- Schedule 2 form 1 note 5(c): added, on 14 January 2005, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
+- Schedule 2 form 1 note 6(d): added, on 14 January 2005, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
 
 </details>
 
@@ -1551,19 +1570,25 @@ Any columns not specified should be left blank.
 
 <a id="DLM62936"></a>
 
-### 5
+### 5 Trawl, Catch, Effort and Processing Return
 
-![Image](188-fisheries-reporting-regulations-2001/reg_nzl_pub.2001_188_end_sch.2_frm.5_gph.73_v1.jpg)
-
-<a id="DLM62938"></a>
-
-### 5A Lining catch effort return
-
-![Image](188-fisheries-reporting-regulations-2001/reg_nzl_pub.2003_380_end_sch_gph.4_v6.jpg)
+![Form 5 Trawl, Catch, Effort and Processing Return](188-fisheries-reporting-regulations-2001/fisheriessch2form5.jpg)
 
 <details><summary>Amendment history</summary>
 
-- Form 5A was inserted, as from 15 January 2004, by regulation [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/380-fisheries-reporting-amendment-regulations-no-3-2003.md) Fisheries (Reporting) Amendment Regulations (No 3) 2003 (SR 2003/380).
+- Schedule 2 form 5: substituted, on 1 October 2008, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
+
+</details>
+
+<a id="DLM62938"></a>
+
+### 5A Lining catch, effort return
+
+![Form 5A Lining catch, effort return](188-fisheries-reporting-regulations-2001/fisheriessch2form5a.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 5A: substituted, on 1 October 2008, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
 
 </details>
 
@@ -1577,7 +1602,7 @@ Any columns not specified should be left blank.
 
 <details><summary>Amendment history</summary>
 
-- Form 5B was inserted, as from 1 October 2006, by regulation [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
+- Schedule 2 form 5B: inserted, on 1 October 2006, by [regulation 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
 
 </details>
 
@@ -1585,7 +1610,7 @@ Any columns not specified should be left blank.
 
 ### 5C Lining trip catch effort return
 
-![Form 5C Lining trip catch effort return](188-fisheries-reporting-regulations-2001/fisheriessch2form5c.jpg) Lining trip catch effort return Form number LTC Ministry of Fisheries Te Tautiaki i nga tini a Tangaroa 1. Complete separate returns for each fishing trip and a separate column for each line set. 2. Write the fishing method hook spacing and name of fisher (first letter of first name then first four letters of surname) Set number (since start of trip) and target species Date: start of set (dd/mm/yy) Time: start of set (24-hr clock) Latitude: start of set (degrees minutes) Longitude: start of set (degrees minutes E/W) Bottom depth: start of set (metres) Number of hooks in this set Date: start of haul (dd/mm/yy) Time: start of haul (24-hr clock) Non-fish / Protected species catch? Write the species code and estimated greenweight of each quota and non-quota species caught during each shot For example, if you catch 40 kg of blue maomao, write: B M A 4 0 .0kg More than 8 species? List the eight species that you caught most of (by greenweight) Weight of all other species caught this shot Shot Target no. species All other species 3. Permit holder and vessel details Name of permit holder Client number of permit holder Name of vessel Registration number of vessel Do not forget that you need to complete a landing return. Send completed returns to PO Box 297, Wellington (NZ) I declare that the information I have given on this return is correct and complete, and that I have read and understood the explanatory notes supplied with this return. Signature of permit holder or authorised person Date signed
+![Form 5C Lining trip catch effort return](188-fisheries-reporting-regulations-2001/fisheriessch2form5c.jpg)
 
 <details><summary>Amendment history</summary>
 
@@ -1597,7 +1622,7 @@ Any columns not specified should be left blank.
 
 ### 5D Trawl catch effort return
 
-![Form 5D Trawl catch effort return](188-fisheries-reporting-regulations-2001/fisheriessch2form5d.jpg) Trawl catch effort return Form number TCE Ministry of Fisheries Te Tautiaki i nga tini a Tangaroa 1. Complete separate returns for each fishing trip and a separate column for each shot. Start a new return if you change gear during a trip. 2. Write the gear code design wingspread and design headline height of gear used for these shots. Shot number (since start of trip) and target species Date: start of shot (dd/mm/yy) Time: start of shot (24-hr clock) Latitude: start of shot (degrees minutes) Longitude: start of shot (degrees minutes E/W) Depths at start of shot Groundrope / Bottom Average trawling speed (knots) Time: end of shot (24 hr clock) Non-fish / Protected species catch? Write the species code and estimated greenweight of each quota and non-quota species caught during each shot For example, if you catch 1100 kg of snapper, write S N A 1 1 0 0 .0kg More than 8 species? List the 8 species that you caught most of (by greenweight) Weight of all other species caught this shot Shot Target no. species All other species 3. Permit holder and vessel details Name of permit holder Client number of permit holder Name of fisher (first letter of first name then first four letters of surname) Name of vessel Registration number of vessel Registration number of other vessel (paired fishing) I declare that the information I have given on this return is correct and complete, and that I have read and understood the explanatory notes supplied with this return. Signature of permit holder or authorised person Date signed Do not forget that you need to complete a landing return. Send completed returns to PO Box 297, Wellington (NZ)
+![Form 5D Trawl catch effort return](188-fisheries-reporting-regulations-2001/fisheriessch2form5d.jpg)
 
 <details><summary>Amendment history</summary>
 
@@ -1607,19 +1632,25 @@ Any columns not specified should be left blank.
 
 <a id="DLM62945"></a>
 
-### 6
+### 6 Squid jigging catch effort return
 
-![Image](188-fisheries-reporting-regulations-2001/reg_nzl_pub.2001_188_end_sch.2_frm.6_gph.74_v1.jpg)
-
-<a id="DLM62947"></a>
-
-### 7 Tuna Longlining Catch Effort Return
-
-![Image](188-fisheries-reporting-regulations-2001/reg_nzl_pub.2003_025_bdy_reg.4_gph.5_v3.jpg)
+![Form 6 Squid jigging catch effort return](188-fisheries-reporting-regulations-2001/fisheriessch2form6.jpg)
 
 <details><summary>Amendment history</summary>
 
-- Form 7 was substituted, as from 31 March 2003, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/25-fisheries-reporting-amendment-regulations-2003.md) Fisheries (Reporting) Amendment Regulations 2003 (SR 2003/25).
+- Schedule 2 form 6: substituted, on 1 October 2008, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
+
+</details>
+
+<a id="DLM62947"></a>
+
+### 7 Tuna longlining catch effort return
+
+![Form 7 Tuna longlining catch effort return](188-fisheries-reporting-regulations-2001/fisheriessch2form7.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 7: substituted, on 1 October 2008, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
 
 </details>
 
@@ -1653,6 +1684,18 @@ Any columns not specified should be left blank.
 
 ![Image](188-fisheries-reporting-regulations-2001/reg_nzl_pub.2001_188_end_sch.2_frm.12_gph.80_v1.jpg)
 
+<a id="DLM1650383"></a>
+
+### 13 Non-fish/Protected Species Catch Return
+
+![Form 13 Non-fish/Protected Species Catch Return](188-fisheries-reporting-regulations-2001/fisheriessch2form13.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 13: added, on 1 October 2008, by [regulation 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
+
+</details>
+
 <a id="DLM62960"></a>
 
 ## Schedule 3 Codes used in completing returns
@@ -1670,8 +1713,8 @@ In this Part of this schedule,—
 
 <details><summary>Amendment history</summary>
 
-- Part 1: paragraph (b) was amended, as from 1 October 2002, by regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272) by substituting the words “tables 3 to 13” for the words “tables 3 to 10”.
-- Part 1: paragraph (b) was amended, as from 1 October 2006, by regulation [14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240) by substituting the words “the other tables” for the words “tables 3 to 13”.
+- Schedule 3 Part 1 paragraph (b): amended, on 1 October 2002, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272).
+- Schedule 3 Part 1 paragraph (b): amended, on 1 October 2006, by [regulation 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
 
 </details>
 
@@ -2218,27 +2261,27 @@ In this Part of this schedule,—
 |  | 9 |  | WWA9 |
 |  | 10 |  | WWA10 |
 | Yellowfin tuna | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  | YFN 1 |
-| All other species or classes of fish not already specified in this table | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  | Code formed by combining the species or class code set out in Part [2](#DLM63866) of this schedule with the relevant quota management area reference number set out in the second column of this item. |
+| All other species or classes of fish not already specified in this table | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  | Code formed by combining the species or class code set out in Part 2 of this schedule with the relevant quota management area reference number set out in the second column of this item. |
 
 <details><summary>Amendment history</summary>
 
-- Table 1 was amended, as from 1 October 2002, by regulation [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272) by substituting in the heading to column 3 the words “tables 3 to 13” for the words “tables 3 to 10”.
+- Schedule 3 Part 1 table 1 column 3 heading: amended, on 1 October 2006, by [regulation 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
+- Schedule 3 Part 1 table 1 column 3 heading: amended, on 1 October 2005, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 1 table 1 column 3 heading: amended, on 1 October 2004, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277)
+- Schedule 3 Part 1 table 1 column 3 heading: amended, on 1 April 2004, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) of the Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
+- Schedule 3 Part 1 table 1 column 3 heading: amended, on 1 October 2002, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272).
 - Table 1 was amended, as from 1 October 2002, by regulation [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272) by inserting the items “Anchovy”, “Blue (English) mackerel”, “Butterfish, greenbone”, “Cockle”, “Garfish”, “Paddle crab”, “Pilchard”, “Queen scallop”, “Sea urchin, kina, sea egg” and “Sprat”.
 - Table 1 was amended, as from 2 October 2003, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221) by inserting the items “Kingfish”, “Leatherjacket”, “Rough skate”, “Smooth skate” and further items relating to “Sea urchin, kina, sea egg”.
-- Table 1 was amended, as from 1 April 2004, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71) by substituting in the heading to column 3 the expression “15” for the expression “13”.
 - Table 1 was amended, as from 1 April 2004, by regulation [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71) by inserting the items “Giant spider crab”, “Horse mussel”, “King crab”, “Red crab”, “Sea cucumber”, “Surf clam—deepwater tuatua”, “Surf clam—frilled venus shell”, “Surf clam—large trough shell”, “Surf clam—ringed dosinia”, “Surf clam—silky dosinia”, “Surf clam—triangle shell”, and “Surf clam—trough shell”.
-- Table 1 was amended, as from 1 October 2004, by regulation [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277) by substituting in the heading to column 3 the expression “18” for the expression “15”.
 - Table 1 was amended, as from 1 October 2004, by regulation [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277) by substituting the items relating to “kahawai” and “southern bluefin tuna”..
 - Table 1 was amended, as from 1 October 2004, by regulation [6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277) by inserting the items relating to “Blue shark”, “Lookdown dory”, “Mako shark”, “Moonfish”, “Pacific bluefin tuna”, “Parore”, “Pipi”, “Porae”, “Porbeagle shark”, “Ray's bream”, “Red snapper”, “Scampi”, “Spiny dogfish” and “Swordfish”..
 - Table 1 was amended, as from 14 January 2005, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438) by substituting the item relating to “Scampi”.
-- Table 1 was amended, as from 1 October 2005, by regulation [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting in the heading to column 3 the expression “19” for the expression “18”.
 - Table 1 was amended, as from 1 October 2005, by regulation [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting the item relating to “cockle”.
 - Table 1 was amended, as from 1 October 2005, by regulation [6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting the item relating to “dredge oysters:-except Foveaux Strait dredge oysters”.
 - Table 1 was amended, as from 1 October 2005, by regulation [6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting the item relating to “oreo dories”.
 - Table 1 was amended, as from 1 October 2005, by regulation [6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting the item relating to “pipi”.
 - Table 1 was amended, as from 1 October 2005, by regulation [6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting the item relating to “scallop”.
 - Table 1 was amended, as from 1 October 2005, by regulation [6(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by inserting the item relating to “tuatua” after the item relating to “trevally”.
-- Table 1 the heading to the third column was amended, as from 1 October 2006, by regulation [14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240) by substituting the words “any other table” for the words “tables 3 to 19 of this Part”.
 - Table 1 was amended, as from 1 October 2006, by regulation [14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240) by inserting the items relating to “Deepwater clam” and “Knobbled whelk”.
 - Table 1 was amended, as from 1 April 2007, by regulation [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) Fisheries (Reporting) Amendment Regulations 2007 (SR 2007/34) by omitting the items relating to “oreo”.
 - Schedule 3 Part 1 table 1 Prawn killer: inserted, on 1 October 2007, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2007 (SR 2007/247).
@@ -2832,13 +2875,13 @@ In this Part of this schedule,—
 | Emperor |  | EMP | Lethrinidae (Family) |
 | Escolar |  | LEP | *Lepidocybium flavobrunneum* |
 | Flatfish: |  |  |  |
-|  | Black flounder\* | BFL | *Rhonbosolea retiaria* |
+|  | Black flounder\* | BFL | *Rhombosolea retiaria* |
 |  | Brill\* | BRI | *Colistium guntheri* |
 |  | Greenback flounder\* | GFL | *Rhombosolea tapirina* |
 |  | Lemon sole\* | LSO | *Pelotretis flavilatus* |
 |  | NZ sole\* | ESO | *Peltorhamphus novaezeelandiae* |
 |  | Sand flounder\* | SFL | *Rhombosolea plebeia* |
-|  | Turbot\* | TUR | *Colistiurn nudipinnis* |
+|  | Turbot\* | TUR | *Colistium nudipinnis* |
 |  | Yellowbelly flounder\* | YBF | *Rhombosolea leporina* |
 | Flying fish |  | FLY | Exocoetidae (Family) |
 | Frostfish |  | FRO | *Lepidopus caudatus* |
@@ -3061,6 +3104,133 @@ In this Part of this schedule,—
 - Part 2 was amended, as from 1 April 2007, by regulation [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) Fisheries (Reporting) Amendment Regulations 2007 (SR 2007/34) by adding the footnote “\*\*\*\*”.
 
 </details>
+
+<a id="DLM1650368"></a>
+
+### Part 2A Individual non-fish species
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 2A: inserted, on 1 October 2008, by [regulation 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
+
+</details>
+
+| **Species code** | **Group or individual** | **Type** | **Common name** | **Scientific name** |
+| --- | --- | --- | --- | --- |
+| XAF | Individual | Birds | Antarctic fulmar | *Fulmarus glacialoides* |
+| XAP | Individual | Birds | Antarctic petrel | *Thalassoica antarctica* |
+| XPR | Individual | Birds | Antarctic prion | *Pachyptila desolata* |
+| XAG | Individual | Birds | Antipodean and Gibson's albatross | *Diomedea antipodensis* |
+| XGT | Individual | Birds | Australasian gannet | *Morus serrator* |
+| XBP | Individual | Birds | Black petrel | *Procellaria parkinsoni* |
+| XBG | Individual | Birds | Black-backed gull | *Larus dominicanus* |
+| XFT | Individual | Birds | Black-bellied storm petrel | *Fregetta tropica* |
+| XPV | Individual | Birds | Broad-billed prion | *Pachyptila vittata* |
+| XPB | Individual | Birds | Buller's and Pacific albatross | *Thalassarche bulleri* |
+| XBS | Individual | Birds | Buller's shearwater | *Puffinus bulleri* |
+| XCM | Individual | Birds | Campbell albatross | *Thalassarche impavida* |
+| XCC | Individual | Birds | Cape petrel | *Daption capense* |
+| XCI | Individual | Birds | Chatham Island albatross | *Thalassarche eremita* |
+| XDP | Individual | Birds | Common diving petrel | *Pelecanoides urinatrix* |
+| XFP | Individual | Birds | Fairy prion | *Pachyptila turtur* |
+| XFS | Individual | Birds | Flesh-footed shearwater | *Puffinus carneipes* |
+| XFL | Individual | Birds | Fluttering shearwater | *Puffinus gavia* |
+| XGF | Individual | Birds | Great-winged petrel | *Pterodroma macroptera* |
+| XGP | Individual | Birds | Grey petrel | *Procellaria cinerea* |
+| XGB | Individual | Birds | Grey-backed storm petrel | *Garrodia nereis* |
+| XGM | Individual | Birds | Grey-headed albatross | *Thalassarche chrysostoma* |
+| XLM | Individual | Birds | Light-mantled sooty albatross | *Phoebetria palpebrata* |
+| XLB | Individual | Birds | Little blue penguin | *Eudyptula minor* |
+| XMB | Individual | Birds | Masked booby | *Sula dactylatra fullageri* |
+| XNP | Individual | Birds | Northern giant petrel | *Macronectes halli* |
+| XNR | Individual | Birds | Northern royal albatross | *Diomedea sanfordi* |
+| XPS | Individual | Birds | Pied shag | *Phalacrocorax varius* |
+| XRB | Individual | Birds | Red-billed gull | *Larus novaehollandiae scopulinus* |
+| XSA | Individual | Birds | Salvin's albatross | *Thalassarche salvini* |
+| XTS | Individual | Birds | Short-tailed shearwater | *Puffinus tenuirostris* |
+| XSY | Individual | Birds | Shy albatross | *Thalassarche cauta* |
+| XSH | Individual | Birds | Sooty shearwater | *Puffinus griseus* |
+| XSM | Individual | Birds | Southern black-browed albatross | *Thalassarche melanophris* |
+| XSP | Individual | Birds | Southern giant petrel | *Macronectes giganteus* |
+| XRA | Individual | Birds | Southern royal albatross | *Diomedea epomophora* |
+| XPP | Individual | Birds | Spotted shag | *Phalacrocorax punctatus* |
+| XAS | Individual | Birds | Wandering albatross | *Diomedea exulans* |
+| XWP | Individual | Birds | Westland petrel | *Procellaria westlandica* |
+| XWB | Individual | Birds | White-bellied storm petrel | *Fregetta grallaria grallaria* |
+| XWM | Individual | Birds | White-capped albatross | *Thalassarche steadi* |
+| XWC | Individual | Birds | White-chinned petrel | *Procellaria aequinoctialis* |
+| XWF | Individual | Birds | White-faced storm petrel | *Pelagodroma marina* |
+| XWH | Individual | Birds | White-headed petrel | *Pterodroma lessonii* |
+| XYP | Individual | Birds | Yellow-eyed penguin | *Megadytes antipodes* |
+| BDO | Individual | Mammals | Bottlenose dolphin | *Tursiops truncatus* |
+| CDD | Individual | Mammals | Common dolphin | *Delphinus delphis* |
+| DDO | Individual | Mammals | Dusky dolphin | *Lagenorhynchus obscurus* |
+| EPH | Individual | Mammals | Elephant seal | *Mirounga leonina* |
+| FIW | Individual | Mammals | Fin whale | *Balaenoptera physalus* |
+| HDO | Individual | Mammals | Hector's dolphin | *Cephalorhynchus hectori* |
+| HBW | Individual | Mammals | Humpback whale | *Megaptera novaeangliae* |
+| LEO | Individual | Mammals | Leopard seal | *Hydrurga leptonyx* |
+| HDM | Individual | Mammals | Maui's dolphin | *Cephalorhynchus hectori maui* |
+| MIW | Individual | Mammals | Minke whale | *Balaenoptera acutorostrata* |
+| FUR | Individual | Mammals | New Zealand fur seal | *Arctocephalus forsteri* |
+| HSL | Individual | Mammals | New Zealand sea lion | *Phocarctos hookeri* |
+| ORC | Individual | Mammals | Orca | *Orcinus orca* |
+| PIW | Individual | Mammals | Pilot whale | *Globicephala melas* |
+| SEW | Individual | Mammals | Sei whale | *Balaenoptera borealis* |
+| SRW | Individual | Mammals | Southern right whale | *Eubalaena australis* |
+| PHD | Individual | Mammals | Spectacled porpoise | *Phocoena dioptrica* |
+| BSS | Individual | Reptiles | Banded sea snake | *Laticauda colubrina* |
+| GNT | Individual | Reptiles | Green turtle | *Chelonia mydas* |
+| HBT | Individual | Reptiles | Hawksbill turtle | *Eretmochelys imbricata* |
+| LBT | Individual | Reptiles | Leatherback turtle | *Dermochelys coriacea* |
+| LHT | Individual | Reptiles | Loggerhead turtle | *Caretta caretta* |
+| YSS | Individual | Reptiles | Yellow-bellied sea snake | *Pelamis platurus* |
+
+<a id="DLM1650370"></a>
+
+### Part 2B Non-fish species groups
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 2B: inserted, on 1 October 2008, by [regulation 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
+
+</details>
+
+| **Species code** | **Type** | **Common name** | **Scientific name** |
+| --- | --- | --- | --- |
+| XAL | Birds | Albatrosses (Unidentified) | Diomedeidae (Family) |
+| XXP | Birds | Petrels, prions, and shearwaters | Hydrobatidae, Procellariidae, and Pelecanoididae (Families) |
+| XLA | Birds | Gulls and terns | Laridae (Family) |
+| XHG | Birds | Shags | Phalacrocoracidae (Family) |
+| XSU | Birds | Boobies and gannets | Sulidae (Family) |
+| XPG | Birds | Penguins | Spheniscidae (Family) |
+| WHT | Mammals | Dolphins and toothed whales | Odontoceti (Suborder) |
+| WHB | Mammals | Baleen whales | Mysticeti (Suborder) |
+| SEA | Mammals | Seals and sealions | Phocidae and Otariidae (Families) |
+| TLE | Reptiles | Marine turtles | Chelonioidea (Superfamily) |
+| SSN | Reptiles | Sea snakes | Hydrophiidae (Family) |
+| CSB | Corals, sponges, and bryozoans | Corals, sponges, and bryozoans | Porifera (Phylum), Bryozoa (Phylum), Alcyonacea (Order), Gorgonacea (Order), Scleractinia (Order), Antipatharia (Order), Stylasteridae (Family) |
+| COU | Corals, sponges, and bryozoans | Coral (Unidentified) | Alcyonacea (Order), Gorgonacea (Order), Scleractinia (Order), Antipatharia (Order), Stylasteridae (Family) |
+| ONG | Corals, sponges, and bryozoans | Sponges | Porifera (Phylum) |
+| COZ | Corals, sponges, and bryozoans | Bryozoan | Bryozoa (Phylum) |
+
+<a id="DLM1650372"></a>
+
+### Part 2C Protected fish species
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 2C: inserted, on 1 October 2008, by [regulation 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
+
+</details>
+
+|  |  |  |
+| --- | --- | --- |
+| **Species code** | **Common name** | **Scientific name** |
+| WPS | White pointer shark | *Carcharodon carcharias* |
+| SBG | Spotted black grouper | *Epinephelus daemelii* |
+| COB | Black corals | Antipatharia (Order) |
+| ERR | Red hydrocorals | *Errina* spp. |
 
 <a id="DLM64807"></a>
 
@@ -3372,13 +3542,15 @@ Date of notification in *Gazette*: 26 July 2001.
 
 ### 1 General
 
-This is an eprint of the Fisheries (Reporting) Regulations 2001. It incorporates all the amendments to the Fisheries (Reporting) Regulations 2001 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries (Reporting) Regulations 2001. It incorporates all the amendments to the Fisheries (Reporting) Regulations 2001 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Reporting) Amendment Regulations (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/274-fisheries-reporting-amendment-regulations-no-2-2008.md) (SR 2008/274)
 
 [Fisheries (Reporting) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) (SR 2008/28)
 
