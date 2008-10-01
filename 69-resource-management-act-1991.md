@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2008-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 22 July 1991
 
@@ -311,7 +311,7 @@ and includes a licence within the meaning of section 121A of the [Land Transfer 
 
 **Consent notice** means a notice issued under section [221](#DLM237203)
 
-**Constable** means any member of the Police
+**constable** has the meaning given in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
 **Contaminant** includes any substance (including gases, odorous compounds, liquids, solids, and micro-organisms) or energy (excluding noise) or heat, that either by itself or in combination with the same, similar, or other substances, energy, or heat—
 
@@ -645,7 +645,7 @@ but does not include any production land
 
 **infrastructure**, in section [30](#DLM232560), means—
 
-- (a) pipelines that distribute or transmit natural or manufactured gas, petroleum, or geothermal energy:
+- (a) pipelines that distribute or transmit natural or manufactured gas, petroleum, biofuel, or geothermal energy:
 - (b) a network for the purpose of telecommunication as defined in section [5](../2001/103-telecommunications-act-2001.md#DLM124974) of the [Telecommunications Act 2001](../2001/103-telecommunications-act-2001.md#DLM124960):
 - (c) a network for the purpose of radiocommunication as defined in section [2(1)](../1989/148-radiocommunications-act-1989.md#DLM195581) of the [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575):
 - (d) facilities for the generation of electricity, lines used or intended to be used to convey electricity, and support structures for lines used or intended to be used to convey electricity, excluding facilities, lines, and support structures if a person—
@@ -659,12 +659,6 @@ but does not include any production land
 - (j) a navigation installation as defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md):
 - (k) facilities for the loading or unloading of cargo or passengers carried by sea, including a port related commercial undertaking as defined in section [2(1)](../1988/91-port-companies-act-1988.md#DLM131688) of the [Port Companies Act 1988](../1988/91-port-companies-act-1988.md#DLM131682):
 - (l) anything described as a network utility operation in regulations made for the purposes of the definition of **network utility operator** in section [166](#DLM236206)
-
-<details><summary>Amendment history</summary>
-
-- infrastructure: this definition was inserted, as from 10 August 2005, by section [4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) Resource Management Amendment Act 2005 (2005 No 87). *See* sections [131 to 135](../2005/87-resource-management-amendment-act-2005.md#DLM360638) of that Act as to the transitional provisions.
-
-</details>
 
 **Interim enforcement order** means an order made under section [320](#DLM238555)
 
@@ -1282,6 +1276,9 @@ and **production** has a corresponding meaning
 - Section 2(1) **aquaculture management area**: substituted, on 28 September 2008, by [section 4](../2008/95-resource-management-amendment-act-2008.md#DLM1629416) of the Resource Management Amendment Act 2008 (2008 No 95).
 - aquaculture management area: this definition was inserted, as from 26 March 2002, by section [4](../2002/5-resource-management-aquaculture-moratorium-amendment-act-2002.md#DLM131360) Resource Management (Aquaculture Moratorium) Amendment Act 2002 (2002 No 5).
 - aquaculture management area: this definition was substituted, as from 1 January 2005, by section [4(2)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) Resource Management Amendment Act (No 2) 2004 (2004 No 103).
+- Section 2(1) **constable**: substituted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- infrastructure: this definition was inserted, as from 10 August 2005, by section [4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) Resource Management Amendment Act 2005 (2005 No 87). *See* sections [131 to 135](../2005/87-resource-management-amendment-act-2005.md#DLM360638) of that Act as to the transitional provisions.
+- Section 2(1) **infrastructure** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 2(1) **road**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Road: this definition was amended, as from 7 July 1993, by section [2(17)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) Resource Management Amendment Act 1993 (1993 No 65) by adding the words “; and includes a motorway as defined in section 2(1) of the Transit New Zealand Act 1989”.
 - Section 2(1) **State highway**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -9039,7 +9036,7 @@ In this Act—
 
 **Network utility operator** means a person who—
 
-- (a) Undertakes or proposes to undertake the distribution or transmission by pipeline of natural or manufactured gas, petroleum, or geothermal energy; or
+- (a) Undertakes or proposes to undertake the distribution or transmission by pipeline of natural or manufactured gas, petroleum, biofuel, or geothermal energy; or
 - (b) operates or proposes to operate a network for the purpose of—
   - (i) telecommunication as defined in section [5](../2001/103-telecommunications-act-2001.md#DLM124974) of the [Telecommunications Act 2001](../2001/103-telecommunications-act-2001.md#DLM124960); or
   - (ii) radiocommunication as defined in section [2(1)](../1989/148-radiocommunications-act-1989.md#DLM195581) of the [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575); or
@@ -9053,20 +9050,21 @@ In this Act—
 
 and the words **network utility operation** have a corresponding meaning
 
+**Requiring authority** means—
+
+- (a) A Minister of the Crown; or
+- (b) A local authority; or
+- (c) A network utility operator approved as a requiring authority under section [167](#DLM236219).
+
 <details><summary>Amendment history</summary>
 
+- Section 166 **network utility operator** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Network utility operator: paragraph (b) was substituted, as from 7 July 1993, by section [83(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303505) Resource Management Amendment Act 1993 (1993 No 65).
 - Network utility operator: paragraph (b) was substituted, as from 20 December 2001 by section [158](../2001/103-telecommunications-act-2001.md#DLM127740) Telecommunications Act 2001 (2001 No 103).
 - Network utility operator: paragraph (c) was substituted, as from 1 April 1993, by section [173(2)](../1992/122-electricity-act-1992.md#DLM284137) Electricity Act 1992 (1992 No 122).
 - Network utility operator: paragraph (c) was substituted, as from 7 July 1993, by section [83(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303505) Resource Management Amendment Act 1993 (1993 No 65).
 
 </details>
-
-**Requiring authority** means—
-
-- (a) A Minister of the Crown; or
-- (b) A local authority; or
-- (c) A network utility operator approved as a requiring authority under section [167](#DLM236219).
 
 <a id="DLM236219"></a>
 
@@ -19163,7 +19161,7 @@ The Minister of Conservation may—
 
 ### 1 General
 
-This is an eprint of the Resource Management Act 1991. It incorporates all the amendments to the Resource Management Act 1991 as at 30 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Resource Management Act 1991. It incorporates all the amendments to the Resource Management Act 1991 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -19174,6 +19172,10 @@ This eprint has not been officialised. For more information about officialisatio
 Te Roroa Claims Settlement Act 2008 (2008 No 100): [section 81](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132566)
 
 [Resource Management Amendment Act 2008](../2008/95-resource-management-amendment-act-2008.md#DLM1629437) (2008 No 95)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+
+Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
