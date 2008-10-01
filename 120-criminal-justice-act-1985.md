@@ -9,9 +9,15 @@ assent: "1985-08-20"
 
 # Criminal Justice Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/120-criminal-justice-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/120-criminal-justice-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/120/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/120-criminal-justice-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/120-criminal-justice-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/120/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2008
 
 **Assent:** 20 August 1985
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice
 
@@ -2942,7 +2948,7 @@ An Act to reform and revise the law relating to criminal justice, and to repeal 
   - (i) The evidence adduced; or
   - (ii) The submissions made:
 - (b) An order forbidding the publication of the name of any witness or witnesses, or any name or particulars likely to lead to the identification of the witness or witnesses:
-- (c) Subject to subsection [(3)](#DLM78862) of this section, an order excluding all or any persons other than the informant, any member of the Police, the defendant, any counsel engaged in the proceedings, and any officer of the court from the whole or any part of the proceedings.
+- (c) Subject to subsection [(3)](#DLM78862) of this section, an order excluding all or any persons other than the informant, any Police employee, the defendant, any counsel engaged in the proceedings, and any officer of the court from the whole or any part of the proceedings.
 
 (3) The power conferred by paragraph [(c)](#DLM78862) of subsection (2) of this section shall not, except where the interests of security or defence so require, be exercised so as to exclude any accredited news media reporter.
 
@@ -2963,6 +2969,12 @@ An Act to reform and revise the law relating to criminal justice, and to repeal 
 (9) Nothing in this section shall limit the powers of the court under sections [139](#DLM78863) and [140](#DLM78869) of this Act to prohibit the publication of any name.
 
 [1957 No 87](../1957/87-summary-proceedings-act-1957.md#DLM310742) ss [35](../1957/87-summary-proceedings-act-1957.md#DLM311626), [156](../1957/87-summary-proceedings-act-1957.md#DLM313179); [1961 No 43](../1961/43-crimes-act-1961.md#DLM327381) s [375](../1961/43-crimes-act-1961.md#DLM331774); 1973 No 117 s 20; [1976 No 169](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442136) s [5](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442146); 1980 No 84 s 24; 1982 No 157 s 4(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 138(2)(c): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM78863"></a>
 
@@ -3058,15 +3070,17 @@ An Act to reform and revise the law relating to criminal justice, and to repeal 
 
 Nothing in sections [138 to 140](#DLM78862) of this Act shall prevent—
 
-- (a) The publication by or at the request of any member of the Police of the name, address, or occupation of any person who has escaped from lawful custody or has failed to attend any court when lawfully required to do so, or of any particulars likely to lead to that person's identification, if that publication is made for the purpose of facilitating that person's recapture or arrest:
+- (a) The publication by or at the request of any Police employee of the name, address, or occupation of any person who has escaped from lawful custody or has failed to attend any court when lawfully required to do so, or of any particulars likely to lead to that person's identification, if that publication is made for the purpose of facilitating that person's recapture or arrest:
 - (b) The publication of the name, address, or occupation of any person, or any particulars likely to lead to the identification of any person, or any details of the offences charged to—
   - (i) Any person assisting with the administration of the sentence imposed on the person or with the rehabilitation of the person; or
-  - (ii) Any member of the Police, or any officer or employee of the Department of Corrections or of the Department for Courts, who requires the information for the purposes of his or her official duties.
+  - (ii) Any Police employee, or any officer or employee of the Department of Corrections or of the Department for Courts, who requires the information for the purposes of his or her official duties.
 
 1954 No 50 s 45D; 1975 No 47 s 17(1); 1976 No 4 s 2(3)
 
 <details><summary>Amendment history</summary>
 
+- Section 141(a): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 141(b)(ii): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - The original paragraph (b)(ii) was amended, as from 1 March 1995, by section 29(7) Penal Institutions Amendment Act 1994 (1994 No 120) by inserting the words “or any staff member of a penal institution,”. *See* clause [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/3-penal-institutions-amendment-act-commencement-order-1995.md) [Penal Institutions Amendment Act Commencement Order 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/3-penal-institutions-amendment-act-commencement-order-1995.md) (SR 1995/3).
 - Paragraph (b)(ii) was substituted, as from 1 October 1995, by section [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
@@ -3479,8 +3493,8 @@ Section [150(1)](#DLM79129)
 
 <details><summary>Amendment history</summary>
 
-- Section 42(1)(c) of the Electoral Act 1956: this item was omitted, as from 26 August 1993, by section 8(4) Electoral Amendment Act 1993 (1993 No 98).
-- Electoral Act 1956: this item was omitted, as from 1 July 1994, by section [284](../1993/87-electoral-act-1993.md#DLM310833) Electoral Act 1993 (1993 No 87).
+- Item Electoral Act 1956: repealed, on 26 August 1993, by section 8(4) of the Electoral Amendment Act 1993 (1993 No 98).
+- Item Electoral Act 1956: repealed, on 1 July 1994, by [section 284](../1993/87-electoral-act-1993.md#DLM310833) of the Electoral Act 1993 (1993 No 87).
 - Sections 46, 100, 102, 104, and 105 of the Summary Proceedings Act 1957: omitted, as from 1 November 1987, by section [18](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122240) Summary Proceedings Amendment Act 1987 (1987 No 165) and section 8(3)(g) Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172).
 - Sections 125 and 127 Summary Proceedings Act 1957: omitted, as from 1 January 2001, by section [74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* section [75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
 - Sections 137 to 137C of the Summary Proceedings Act 1957: omitted, as from 1 September 1993, by section [23(2)(d)](../1993/47-summary-proceedings-amendment-act-1993.md#DLM302507) Summary Proceedings Amendment Act 1993 (1993 No 47).
@@ -3505,3 +3519,17 @@ Section [150(2)](#DLM79129)
 - Schedule 2 was repealed, as from 30 June 2002, by section [166(d)](../2002/9-sentencing-act-2002.md#DLM137223) Sentencing Act 2002 (2002 No 9). *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Criminal Justice Act 1985. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
