@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Road User Charges Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/124-road-user-charges-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/124-road-user-charges-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/124/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/124-road-user-charges-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/124-road-user-charges-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/124/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 October 2008
 
 **Assent:** 23 December 1977
 
@@ -42,6 +42,8 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 #### 2 Interpretation
 
 (1) In this Act, unless the context otherwise requires,—
+
+**biofuel** has the meaning given by [section 1B](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM1660100) of the Energy (Fuels, Levies, and References) Act 1989
 
 **Chief executive** means the chief executive of the Ministry of Transport; and, in relation to any particular function, duty, or power of the chief executive under this Act, includes any person for the time being authorised to exercise or perform that function, duty, or power
 
@@ -158,16 +160,10 @@ Provided that—
 
 **Petrol** means—
 
-- (a) Any motor spirits on which motor spirits duty is imposed; and
+- (a) Any motor spirits on which motor spirits duty is imposed, including motor spirits that are blended with a biofuel; and
 - (b) Compressed natural gas and liquefied petroleum gas on which sales tax is imposed;—
 
 but does not include diesel or electricity
-
-<details><summary>Amendment history</summary>
-
-- Petrol: this definition was inserted, as from 23 November 1979, by section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/65-road-user-charges-amendment-act-1979.md) Road User Charges Amendment Act 1979 (1979 No 65). It was substituted, as from 1 April 1982, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/29-road-user-charges-amendment-act-1981.md) Road User Charges Amendment Act 1981 (1981 No 29) and further substituted, as from 1 October 1982, by section 4(1) Transport Amendment Act (No 2) 1982 (1982 No 10).
-
-</details>
 
 **Prescribed** means prescribed by regulations made under this Act
 
@@ -275,6 +271,9 @@ but does not include diesel or electricity
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **biofuel**: inserted, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Petrol: this definition was inserted, as from 23 November 1979, by section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/65-road-user-charges-amendment-act-1979.md) Road User Charges Amendment Act 1979 (1979 No 65). It was substituted, as from 1 April 1982, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/29-road-user-charges-amendment-act-1981.md) Road User Charges Amendment Act 1981 (1981 No 29) and further substituted, as from 1 October 1982, by section 4(1) Transport Amendment Act (No 2) 1982 (1982 No 10).
+- Section 2(1) **petrol** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Subsection (3) was amended, as from 22 December 1980, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/71-road-user-charges-amendment-act-1980.md) Road User Charges Amendment Act 1980 (1980 No 71).
 - Subsection (3) was repealed, as from 1 October 1989, by section 3(1) Road User Charges Amendment Act 1989 (1989 No 79).
 
@@ -1803,13 +1802,15 @@ In calculating the road user charges payable in respect of a time licence for a 
 
 ### 1 General
 
-This is an eprint of the Road User Charges Act 1977. It incorporates all the amendments to the Road User Charges Act 1977 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Road User Charges Act 1977. It incorporates all the amendments to the Road User Charges Act 1977 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
