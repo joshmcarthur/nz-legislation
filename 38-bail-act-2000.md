@@ -9,9 +9,9 @@ assent: "2000-10-10"
 
 # Bail Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 1 October 2008
 
 **Assent:** 10 October 2000
 
@@ -364,9 +364,9 @@ A court may make an order prohibiting the publication of any report or descripti
 
 <a id="DLM68931"></a>
 
-#### 21 Defendant admitted to bail by member of police
+#### 21 Defendant admitted to bail by Police employee
 
-(1) Any member of the police may, if he or she considers it prudent to do so, take the bail bond of a person who—
+(1) Any Police employee may, if he or she considers it prudent to do so, take the bail bond of a person who—
 
 - (a) is charged with an offence for which that person may be proceeded against summarily; and
 - (b) has been arrested without warrant; and
@@ -378,11 +378,11 @@ A court may make an order prohibiting the publication of any report or descripti
 
 (3) Any bail bond taken under this section—
 
-- (a) may be either with or without sureties as the member of the police thinks fit; and
-- (b) must be in such sum or sums as the member of the police thinks sufficient; and
+- (a) may be either with or without sureties as the Police employee thinks fit; and
+- (b) must be in such sum or sums as the Police employee thinks sufficient; and
 - (c) is subject to the condition that, at a time and place to be specified in the bond, being a time not later than 7 days from the date of the bond, the person bailed attend personally before a court.
 
-(4) If a person is granted bail under this section, the member of the police who takes the bail bond of the person may, in addition to the conditions that may be imposed under subsection [(3)](#DLM68931), also impose any condition that might be imposed by a District Court or Registrar under subsection [(2)](#DLM68947) or subsection [(3)](#DLM68947) of section 31.
+(4) If a person is granted bail under this section, the Police employee who takes the bail bond of the person may, in addition to the conditions that may be imposed under subsection [(3)](#DLM68931), also impose any condition that might be imposed by a District Court or Registrar under subsection [(2)](#DLM68947) or subsection [(3)](#DLM68947) of section 31.
 
 (5) A bail bond taken under this section has the same effect as if it had been taken before a Justice.
 
@@ -390,15 +390,20 @@ A court may make an order prohibiting the publication of any report or descripti
 
 <details><summary>Amendment history</summary>
 
+- Section 21 heading: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 21(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Subsection (2A) was inserted, as from 19 December 2002, by section [4](../2002/57-bail-amendment-act-2002.md#DLM167838) Bail Amendment Act 2002 (2002 No 57).
+- Section 21(3)(a): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 21(3)(b): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 21(4): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
 <a id="DLM68933"></a>
 
-#### 22 Mode of taking bail bond by member of police
+#### 22 Mode of taking bail bond by Police employee
 
-(1) The member of the police taking a bail bond under section [21](#DLM68931) must enter in it—
+(1) The Police employee taking a bail bond under section [21](#DLM68931) must enter in it—
 
 - (a) the names, residence, and occupation of the defendant; and
 - (b) the names, residence, and occupation of the defendant's surety or sureties (if any) entering into the bond; and
@@ -407,30 +412,47 @@ A court may make an order prohibiting the publication of any report or descripti
 
 (2) The bond must be signed by the defendant and the defendant's surety or sureties (if any).
 
-(3) If the member of the police taking the bail bond thinks fit, the defendant may be required to deposit a sum of money equal to the sum acknowledged by the defendant.
+(3) If the Police employee taking the bail bond thinks fit, the defendant may be required to deposit a sum of money equal to the sum acknowledged by the defendant.
 
 (4) If at the time and place specified in the bond the defendant does not attend personally, and after hearing the charge in the defendant's absence the court convicts the defendant, the sum deposited may be applied in payment or part payment of any amount payable under the conviction.
 
 (5) In a case referred to in subsection [(4)](#DLM68933), if the sum deposited is applied in payment or part payment of any amount payable under the conviction,—
 
 - (a) section [25(2)](#DLM68936) does not apply; and
-- (b) if the defendant is entitled to a refund of the sum deposited or any part of it and does not claim it, the member of the police must pay the amount into court.
+- (b) if the defendant is entitled to a refund of the sum deposited or any part of it and does not claim it, the Police employee must pay the amount into court.
 
 [1957 No 87](../1957/87-summary-proceedings-act-1957.md#DLM310742) s [52](../1957/87-summary-proceedings-act-1957.md#DLM311732)
+
+<details><summary>Amendment history</summary>
+
+- Section 22 heading: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 22(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 22(3): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 22(5)(b): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM68934"></a>
 
 #### 23 Bail and breach of protection order
 
-(1) If a person is arrested under section [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) and charged with an offence against section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of that Act, the person must not be released on bail by a member of the police under section [21](#DLM68931) during the 24 hours immediately following the arrest.
+(1) If a person is arrested under section [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) and charged with an offence against section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of that Act, the person must not be released on bail by a Police employee under section [21](#DLM68931) during the 24 hours immediately following the arrest.
 
 (2) Nothing in subsection [(1)](#DLM68934) limits or affects the obligation of the police to bring a person who is charged with an offence before a court as soon as possible.
 
-(3) If a person to whom subsection [(1)](#DLM68934) applies is not brought before a court during the 24 hours immediately following the arrest, the person may, at the expiry of that period, be released on bail by a member of the police under section [21](#DLM68931).
+(3) If a person to whom subsection [(1)](#DLM68934) applies is not brought before a court during the 24 hours immediately following the arrest, the person may, at the expiry of that period, be released on bail by a Police employee under section [21](#DLM68931).
 
-(4) If a person to whom subsection [(1)](#DLM68934) applies has also been charged with 1 or more other offences arising out of the same incident, the person must not be released on bail by a member of the police under section [21](#DLM68931) in respect of any of those offences during the 24 hours immediately following the arrest for an offence against subsection [(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or subsection [(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of section 49 of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md).
+(4) If a person to whom subsection [(1)](#DLM68934) applies has also been charged with 1 or more other offences arising out of the same incident, the person must not be released on bail by a Police employee under section [21](#DLM68931) in respect of any of those offences during the 24 hours immediately following the arrest for an offence against subsection [(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) or subsection [(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of section 49 of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md).
 
 [1995 No 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) s [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 23(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 23(3): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 23(4): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM68935"></a>
 
@@ -2000,12 +2022,14 @@ Repeal sections [13 to 16](../1998/77-summary-proceedings-amendment-act-no-2-199
 
 ### 1 General
 
-This is an eprint of the Bail Act 2000. It incorporates all the amendments to the Bail Act 2000 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Bail Act 2000. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 [Bail Amendment Act 2007 (2007 No 26)](../2007/26-bail-amendment-act-2007.md#DLM410214)
