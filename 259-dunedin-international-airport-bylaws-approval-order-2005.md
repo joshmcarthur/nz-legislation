@@ -2,6 +2,7 @@
 title: "Dunedin International Airport Bylaws Approval Order 2005"
 work: "secondary-legislation/pco-drafted/2005/259"
 number: "SR 2005/259"
+made: "2005-08-29"
 gazetted: "2005-09-01"
 ---
 
@@ -9,11 +10,27 @@ gazetted: "2005-09-01"
 
 # Dunedin International Airport Bylaws Approval Order 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/259-dunedin-international-airport-bylaws-approval-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/259-dunedin-international-airport-bylaws-approval-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/259-dunedin-international-airport-bylaws-approval-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/259/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/259-dunedin-international-airport-bylaws-approval-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/259-dunedin-international-airport-bylaws-approval-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/259-dunedin-international-airport-bylaws-approval-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/259/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This order is administered in the Ministry of Transport.
+**Version as at:** 1 October 2008
 
-Pursuant to section [9](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM380054) of the [Airport Authorities Act 1966](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM379823), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+Silvia Cartwright, Governor-General
+
+**Order in Council**
+
+At Wellington this 29th day of August 2005
+
+Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This order is administered by the Ministry of Transport.
+
+Pursuant to [section 9](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM380054) of the Airport Authorities Act 1966, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+
+**Order**
 
 <a id="DLM348653"></a>
 
@@ -25,23 +42,21 @@ This order is the Dunedin International Airport Bylaws Approval Order 2005.
 
 #### 2 Approval of bylaws of Dunedin International Airport
 
-The bylaws made on 29 April 2005 by Dunedin International Airport Limited and set out in the Schedule are approved.
+The bylaws made on 29 April 2005 by Dunedin International Airport Limited and set out in the [Schedule](#DLM348655) are approved.
 
 <a id="DLM348655"></a>
 
 ## Schedule Dunedin International Airport Bylaws
 
-c1 2
-
-<a id="DLM348658"></a>
-
-## Preamble
-
-Pursuant to section [9](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM380054) of the [Airport Authorities Act 1966](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM379823), Dunedin International Airport Limited makes the following bylaws.
+[c1 2](#DLM348654)
 
 |  |
 | --- |
-| *Bylaws* |
+| Pursuant to [section 9](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM380054) of the Airport Authorities Act 1966, Dunedin International Airport Limited makes the following bylaws. |
+
+<a id="DLM1865400"></a>
+
+##### *Bylaws*
 
 <a id="DLM348662"></a>
 
@@ -69,7 +84,7 @@ In these bylaws, unless the context otherwise requires,—
 
 **airport official** means the chief executive and any person appointed or authorised by the company or the chief executive to assist in the management or control of persons and property at the airport
 
-**airport road** means any area within the airport made available by the company for the movement, standing, or parking of vehicles; and includes a road as defined in section [2](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) that is within the airport
+**airport road** means any area within the airport made available by the company for the movement, standing, or parking of vehicles; and includes a road as defined in [section 2](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998 that is within the airport
 
 **animal** means, at any stage of life, any member of the animal kingdom except human beings; and, in the case of any mammal, bird, fish, or reptile, includes the egg, semen, or carcass
 
@@ -104,17 +119,17 @@ In these bylaws, unless the context otherwise requires,—
 
 **person** includes a body corporate and an unincorporate body
 
-**publicly notified** means publicly notified as defined by section [2](../../../act/public/1974/66-local-government-act-1974.md#DLM415539) of the [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531)
+**publicly notified** means publicly notified as defined by [section 2](../../../act/public/1974/66-local-government-act-1974.md#DLM415539) of the Local Government Act 1974
 
 **restricted area** means the movement area and any other part of the airport to which entry by members of the public is prohibited or restricted by or under these bylaws; but does not include any area (other than the movement area) to which entry by members of the public is subject to payment of a fee or charge
 
 **smoking** or **smoke** includes carrying a lighted cigarette, cigar, or pipe
 
-**vehicle** means a vehicle as defined in section [2](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612); and includes a large passenger service vehicle and a small passenger service vehicle.
+**vehicle** means a vehicle as defined in [section 2](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998; and includes a large passenger service vehicle and a small passenger service vehicle.
 
 <a id="DLM349211"></a>
 
-### 1 General
+### Part 1 General
 
 <a id="DLM349212"></a>
 
@@ -137,9 +152,9 @@ In these bylaws, unless the context otherwise requires,—
 
 #### 5 Area control
 
-(1) For all or any of the purposes described in subclause [(2)](#DLM349213), the company may from time to time designate areas or places at the airport to which entry by members of the public is prohibited or restricted and may impose conditions of entry.
+(1) For all or any of the purposes described in subclause (2), the company may from time to time designate areas or places at the airport to which entry by members of the public is prohibited or restricted and may impose conditions of entry.
 
-(2) The purposes referred to in subclause [(1)](#DLM349213) are to—
+(2) The purposes referred to in subclause (1) are to—
 
 - (a) ensure the safety of the public within the airport:
 - (b) maintain airport security:
@@ -160,9 +175,9 @@ In these bylaws, unless the context otherwise requires,—
 
 (1) The company may from time to time restrict the speed at which vehicles may be driven on the movement area.
 
-(2) The company must notify any restrictions imposed under subclause [(1)](#DLM349214) by appropriate and conspicuous signs.
+(2) The company must notify any restrictions imposed under subclause (1) by appropriate and conspicuous signs.
 
-(3) No person may drive a vehicle on the movement area in excess of any speed prescribed under subclause [(1)](#DLM349214).
+(3) No person may drive a vehicle on the movement area in excess of any speed prescribed under subclause (1).
 
 <a id="DLM349215"></a>
 
@@ -182,7 +197,7 @@ In these bylaws, unless the context otherwise requires,—
 
 (1) The manager may direct any person or persons participating within the airport in any reception, parade, exhibition, display, demonstration, protest march, or organised assembly to leave the airport or move to an area designated by the manager.
 
-(2) The manager may only give a direction under subclause [(1)](#DLM349216) if he or she is satisfied that the direction is reasonably necessary in order to—
+(2) The manager may only give a direction under subclause (1) if he or she is satisfied that the direction is reasonably necessary in order to—
 
 - (a) ensure the safety of the public within the airport; or
 - (b) maintain airport security; or
@@ -190,7 +205,7 @@ In these bylaws, unless the context otherwise requires,—
 
 <a id="DLM349217"></a>
 
-### 2 Roads and vehicles
+### Part 2 Roads and vehicles
 
 <a id="DLM349218"></a>
 
@@ -223,14 +238,20 @@ In these bylaws, unless the context otherwise requires,—
 
 #### 10 Compliance with directions and signs
 
-(1) Every driver and every person who is in charge of a vehicle must comply with any lawful direction for the regulation of traffic given by a member of the police, or airport official, and with every traffic sign, directional indicator, line, dome, zone, or marking laid down, placed, or made at the airport.
+(1) Every driver and every person who is in charge of a vehicle must comply with any lawful direction for the regulation of traffic given by a constable, or airport official, and with every traffic sign, directional indicator, line, dome, zone, or marking laid down, placed, or made at the airport.
 
 (2) No driver or person in charge of a vehicle may—
 
 - (a) drive or attempt to drive the vehicle across, or leave it on, any part of the airport that is not marked out for the passage or standing of vehicles:
 - (b) enter or leave, or attempt to enter or leave, a vehicle parked by a route that is not marked out for the purpose.
 
-(3) Nothing in subclause [(2)](#DLM349219) applies to authorised vehicles.
+(3) Nothing in subclause (2) applies to authorised vehicles.
+
+<details><summary>Amendment history</summary>
+
+- Clause 10(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM349220"></a>
 
@@ -246,7 +267,7 @@ The driver, or person in charge, of a vehicle that is involved in an accident th
 
 <a id="DLM349222"></a>
 
-### 3 Aircraft operation and gate position
+### Part 3 Aircraft operation and gate position
 
 <a id="DLM349223"></a>
 
@@ -254,7 +275,7 @@ The driver, or person in charge, of a vehicle that is involved in an accident th
 
 (1) Except with the prior permission of an airport official, no person may clean down or carry out maintenance or repair work on an aircraft or a vehicle used in connection with aircraft operations except in a hangar or an area designated by the company for the purpose.
 
-(2) Any permission under subclause [(1)](#DLM349223) may be amended or revoked at any time.
+(2) Any permission under subclause (1) may be amended or revoked at any time.
 
 <a id="DLM349224"></a>
 
@@ -289,11 +310,11 @@ No person may cause or permit an aircraft to be stationed on the apron except at
 - (a) that person is authorised to do so by the chief executive; and
 - (b) the use of the apron conforms with the parking pattern approved by the chief executive and all guidance lines, apron markings, and signage.
 
-(2) Every person operating, or in charge of, an aircraft using an apron in contravention of subclause [(1)](#DLM349227) must, when required to do so by an airport official, remove the aircraft in accordance with the directions of that airport official.
+(2) Every person operating, or in charge of, an aircraft using an apron in contravention of subclause (1) must, when required to do so by an airport official, remove the aircraft in accordance with the directions of that airport official.
 
 <a id="DLM349228"></a>
 
-#### 18 Servicineg vehicles
+#### 18 Servicing vehicles
 
 No person may use any vehicle or equipment, or allow any vehicle or equipment to be used, in the servicing or maintenance of aircraft if its condition is, or its contents are, likely to create a hazard by fire, flash, or otherwise to aircraft, refuelling facilities, or persons.
 
@@ -307,7 +328,7 @@ No person may use any vehicle or equipment, or allow any vehicle or equipment to
 - (b) injure or endanger any person; or
 - (c) create an environmental hazard or breach any environmental standard specified by the company or regulatory body.
 
-(2) Any person who spills, drops, throws, or deposits in any area or place any substance or thing to which subclause [(1)](#DLM349229) applies must, at that person's own expense and in accordance with any requirement of the chief executive and any applicable statute or regulation,—
+(2) Any person who spills, drops, throws, or deposits in any area or place any substance or thing to which subclause (1) applies must, at that person's own expense and in accordance with any requirement of the chief executive and any applicable statute or regulation,—
 
 - (a) immediately advise an airport official; and
 - (b) have the substance or thing, and any hazard created by it, removed; and
@@ -315,7 +336,7 @@ No person may use any vehicle or equipment, or allow any vehicle or equipment to
 
 <a id="DLM349230"></a>
 
-### 4 Fire prevention
+### Part 4 Fire prevention
 
 <a id="DLM349231"></a>
 
@@ -347,28 +368,57 @@ No person may, in any part of the airport, place, store, or accumulate any infla
 
 The above bylaws were made by Dunedin International Airport Limited by a resolution of its Board of Directors passed at a duly constituted meeting held on 29 April 2005.
 
-F J McCall,
+F J McCall,<br>Chief Executive.
 
-Chief Executive.
-
-Diane Morcom,
-
-Clerk of the Executive Council.
-
-<a id="DLM349235"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order approves bylaws made by Dunedin International Airport Limited. The bylaws are set out in the Schedule of the order.
-
-Section [9(5)](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM380054) of the [Airport Authorities Act 1966](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM379823) (the Act) provides that bylaws made by an airport authority that is not a local authority have no force or effect until approved by the Governor-General by Order in Council.
-
-This order, which is made under section [9(5)](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM380054) of the Act, approves the bylaws made under that Act by Dunedin International Airport Limited for Dunedin International Airport.
-
-By virtue of section [9(6)(b)](../../../act/public/1966/51-airport-authorities-act-1966.md#DLM380054) of the Act, the order is deemed to be a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) and the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Diane Morcom,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 1 September 2005.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Dunedin International Airport Bylaws Approval Order 2005. The reprint incorporates all the amendments to the order as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349)
