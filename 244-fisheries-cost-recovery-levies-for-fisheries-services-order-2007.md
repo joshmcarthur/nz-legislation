@@ -10,9 +10,9 @@ gazetted: "2007-08-30"
 
 # Fisheries (Cost Recovery Levies for Fisheries Services) Order 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/244-fisheries-cost-recovery-levies-for-fisheries-services-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/244-fisheries-cost-recovery-levies-for-fisheries-services-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/244-fisheries-cost-recovery-levies-for-fisheries-services-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/244/en/2008-05-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/244-fisheries-cost-recovery-levies-for-fisheries-services-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/244-fisheries-cost-recovery-levies-for-fisheries-services-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/244-fisheries-cost-recovery-levies-for-fisheries-services-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/244/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 May 2008
+**Version as at:** 1 October 2008
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 The Fisheries (Cost Recovery Levies for Fisheries Services) Order 2007 is administered by the Ministry of Fisheries.
+
+<details><summary>Amendment history</summary>
+
+- Fisheries (Cost Recovery Levies for Fisheries Services) Order 2007: revoked, on 1 October 2008, by[clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/286-fisheries-cost-recovery-levies-for-fisheries-services-order-2008.md) of the Fisheries (Cost Recovery Levies for Fisheries Services) Order 2008 (SR 2008/286).
+
+</details>
 
 Pursuant to [section 264](../../../act/public/1996/88-fisheries-act-1996.md#DLM399335) of the Fisheries Act 1996, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -497,16 +503,6 @@ The Fisheries (Cost Recovery Levies for Fisheries Services) Order 2006 (SR 2006/
 
 Martin Bell,<br>for Clerk of the Executive Council.
 
-<a id="DLM1304700"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 1 October 2007, sets levies in respect of the fishing year commencing on 1 October 2007 to recover the costs of fisheries services (but not conservation services) in accordance with the [Fisheries (Cost Recovery) Rules 2001](../2001/229-fisheries-cost-recovery-rules-2001.md#DLM68473).
-
-The levies take into account, and are reduced or increased by, the relevant settlement sums provided for under the new [section 265A](../../../act/public/1996/88-fisheries-act-1996.md#DLM399341) and [Schedule 9A](../../../act/public/1996/88-fisheries-act-1996.md#DLM402055) of the Fisheries Act 1996 that were enacted by the Fisheries Amendment Act 2004.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 30 August 2007.
@@ -515,7 +511,7 @@ Date of notification in *Gazette*: 30 August 2007.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Cost Recovery Levies for Fisheries Services) Order 2007. The reprint incorporates all the amendments to the Fisheries (Cost Recovery Levies for Fisheries Services) Order 2007 as at 5 May 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Cost Recovery Levies for Fisheries Services) Order 2007. The reprint incorporates all the amendments to the Fisheries (Cost Recovery Levies for Fisheries Services) Order 2007 as at 1 October 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -555,3 +551,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Fisheries (Cost Recovery Levies for Fisheries Services) Order 2008 (SR 2008/286): [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/286-fisheries-cost-recovery-levies-for-fisheries-services-order-2008.md)
