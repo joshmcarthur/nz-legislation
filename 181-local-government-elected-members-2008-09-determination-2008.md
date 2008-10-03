@@ -10,7 +10,13 @@ gazetted: "2008-07-03"
 
 # Local Government Elected Members (2008/09) Determination 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/181/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/181/en/2008-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 October 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 Pursuant to clause 6 of [Schedule 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175643) of the Local Government Act 2002 and to the Remuneration Authority Act 1977, the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
 
@@ -666,7 +672,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 |  |  |
 | --- | --- |
 | **Office** | **Annual salary ($)** |
-| Mayor | 153,710 |
+| Mayor | 148,908 |
 | Deputy Mayor | 96,400 |
 | Councillor | 83,500 |
 
@@ -847,7 +853,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 |  |  |
 | --- | --- |
 | **Office** | **Annual salary ($)** |
-| Mayor | 57,347 |
+| Mayor | 52,507 |
 | Deputy Mayor | 19,013 |
 | Committee Chair (3) | 19,013 |
 | Councillor | 10,486 |
@@ -857,7 +863,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 | **Meeting fees** |
 | N/A |
 | **Mayoral car** |
-| N/A |
+| Full private use |
 
 |  |
 | --- |
@@ -2107,7 +2113,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 |  |  |
 | --- | --- |
 | **Office** | **Annual salary ($)** |
-| Mayor | 114,074 |
+| Mayor | 114,345 |
 | Deputy Mayor | 86,351 |
 | Committee Chair (2) | 79,973 |
 | Project Steering Group Chair (3) | 74,575 |
@@ -2367,7 +2373,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 |  |  |
 | --- | --- |
 | **Office** | **Annual salary ($)** |
-| Mayor | 134,917 |
+| Mayor | 135,105 |
 | Deputy Mayor | 77,434 |
 | Committee Chair (5) | 68,000 |
 | Committee Chair, LTCCP & AP | 65,000 |
@@ -2616,9 +2622,9 @@ The Council salary and any meeting fees allocated to councillors who have been a
 | --- | --- |
 | **Office** | **Annual salary ($)** |
 | Mayor | 99,351 |
-| Deputy Mayor | 47,155 |
-| Committee Chair (4) | 47,155 |
-| Councillor | 37,725 |
+| Deputy Mayor | 47,997 |
+| Committee Chair (3) | 47,997 |
+| Councillor | 38,398 |
 
 |  |
 | --- |
@@ -2626,6 +2632,17 @@ The Council salary and any meeting fees allocated to councillors who have been a
 | N/A |
 | **Mayoral car** |
 | N/A |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 **Christchurch City Council**: amended (with effect from 4 September 2008), on 3 October 2008, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/361-local-government-elected-members-2008-09-determination-2008-amendment.md) of the Local Government Elected Members (2008/09) Determination 2008 Amendment Determination 2008 (SR 2008/361).
+- Schedule 2 **Gore District Council**: amended (with effect from 1 July 2008), on 3 October 2008, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/361-local-government-elected-members-2008-09-determination-2008-amendment.md) of the Local Government Elected Members (2008/09) Determination 2008 Amendment Determination 2008 (SR 2008/361).
+- Schedule 2 **Gore District Council**: amended (with effect from 1 July 2008), on 3 October 2008, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/361-local-government-elected-members-2008-09-determination-2008-amendment.md) of the Local Government Elected Members (2008/09) Determination 2008 Amendment Determination 2008 (SR 2008/361).
+- Schedule 2 **Tauranga City Council**: amended (with effect from 1 July 2008), on 3 October 2008, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/361-local-government-elected-members-2008-09-determination-2008-amendment.md) of the Local Government Elected Members (2008/09) Determination 2008 Amendment Determination 2008 (SR 2008/361).
+- Schedule 2 **Waitakere City Council**: amended (with effect from 9 July 2008), on 3 October 2008, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/361-local-government-elected-members-2008-09-determination-2008-amendment.md) of the Local Government Elected Members (2008/09) Determination 2008 Amendment Determination 2008 (SR 2008/361).
+- Schedule 2 **Whangarei District Council**: substituted (with effect from 27 August 2008), on 3 October 2008, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/361-local-government-elected-members-2008-09-determination-2008-amendment.md) of the Local Government Elected Members (2008/09) Determination 2008 Amendment Determination 2008 (SR 2008/361).
+
+</details>
 
 Dated at Wellington this 1st day of July 2008.
 
@@ -2665,7 +2682,7 @@ The Authority also determines allowances and expenses. The rules governing these
 
 #### Vehicle mileage allowance
 
-The Authority has retained the vehicle mileage allowance, in *clause 14* of this determination, at the rate of $0.70 per kilometre. There were 2 main reasons for retaining the allowance at this rate, notwithstanding the considerable increases in the retail price of motor fuel over the last year.
+The Authority has retained the vehicle mileage allowance, in *[clause 14](#DLM1402642)* of this determination, at the rate of $0.70 per kilometre. There were 2 main reasons for retaining the allowance at this rate, notwithstanding the considerable increases in the retail price of motor fuel over the last year.
 
 First, according to the most recent information published by the New Zealand Automobile Association, at $0.70 per kilometre the allowance more than covers the running cost of a mid-size motor car.
 
@@ -2676,3 +2693,50 @@ The Authority intends to review the basis and application of the motor vehicle a
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 3 July 2008.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Local Government Elected Members (2008/09) Determination 2008. The reprint incorporates all the amendments to the determination as at 3 October 2008, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Government Elected Members (2008/09) Determination 2008 Amendment Determination 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/361-local-government-elected-members-2008-09-determination-2008-amendment.md) (SR 2008/361)
