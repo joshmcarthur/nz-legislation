@@ -9,9 +9,9 @@ assent: "1992-12-17"
 
 # Electricity Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2008-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2008-10-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2008
+**Version as at:** 14 October 2008
 
 **Assent:** 17 December 1992
 
@@ -122,7 +122,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 **Consumer**—
 
 - (a) Means any person who is supplied, or who applies to be supplied, with electricity; but
-- (b) Does not include the Corporation or any electricity distributor or electricity retailer, except where the Corporation or, as the case may be, the electricity distributor or electricity retailer is supplied, or applies to be supplied, with electricity for its own consumption and not for the purposes of resupply to any other person:
+- (b) Does not include any electricity generator or any electricity distributor or electricity retailer, except where the electricity generator or, as the case may be, the electricity distributor or electricity retailer is supplied, or applies to be supplied, with electricity for its own consumption and not for the purposes of resupply to any other person:
 
 **Corporation** means a State enterprise within the meaning of section 2 of the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) that is a generator of electricity and includes any subsidiary of any such State enterprise
 
@@ -640,6 +640,8 @@ and, in this definition,—
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **consumer** paragraph (b): amended, on 14 October 2008, by [section 29(2)(a)](../2008/70-commerce-amendment-act-2008.md#DLM1194779) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 2(1) **consumer** paragraph (b): amended, on 14 October 2008, by [section 29(2)(b)](../2008/70-commerce-amendment-act-2008.md#DLM1194779) of the Commerce Amendment Act 2008 (2008 No 70).
 - Section 2(1) **road**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Road: this definition was amended, as from 28 July 1997, by section [2(2)](../1997/42-electricity-amendment-act-1997.md#DLM410329) Electricity Amendment Act 1997 (1997 No 42) by inserting the words “and also includes a public footpath;”.
 - Road: paragraph (a) of this definition was substituted, as from 28 July 1997, by section [2(3)](../1997/42-electricity-amendment-act-1997.md#DLM410329) Electricity Amendment Act 1997 (1997 No 42).
@@ -678,21 +680,25 @@ This Act binds the Crown.
 
 <a id="DLM282418"></a>
 
-#### 4A Declaration of electricity supply businesses as electricity operators
+#### 4A Declaration of electricity generators as electricity operators
 
-(1) The Minister may, by notice in the *Gazette*, declare an electricity supply business to be an electricity operator for the purposes of this Act or any provision or provisions of this Act if the Minister is satisfied—
+(1) The Minister may, by notice in the *Gazette*, declare an electricity generator to be an electricity operator for the purposes of this Act, or any provision or provisions of this Act, if the Minister is satisfied—
 
-- (a) that a declaration is necessary to enable the person to carry on all or any of the activities referred to in section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) of the [Electricity Industry Reform Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md); and
-- (b) that the electricity distribution business interests of the electricity supply business in respect of which the declaration is made are confined to any or all of the activities set out in that subsection.
+- (a) that the declaration is necessary to enable the person to commence or carry on an activity as an electricity generator; and
+- (b) that the business interests in respect of which the declaration is made are confined to any or all of the works necessary to convey the electricity generated to an electricity installation owned by an electricity generator, electricity distributor, or a consumer.
 
-(2) The Minister must, as soon as reasonably practicable, by notice in the *Gazette*, declare that a person ceases to be an electricity operator on a date stated in the notice if the Minister is satisfied that the person is no longer carrying out any of the activities referred to in section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) of the [Electricity Industry Reform Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md).
+(2) The Minister must, as soon as is reasonably practicable, by notice in the *Gazette*, declare that a person ceases to be an electricity operator on a date stated in the notice if the Minister is satisfied that the person is no longer carrying out any of the activities referred to in subsection (1).
 
-(3) For the purposes of this section, electricity supply business has the meaning set out in section [5(1)(a)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) of the [Electricity Industry Reform Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md).
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 4A was inserted, as from 9 July 1998, by section [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) Electricity Industry Reform Act 1998 (1998 No 88).
 - Sections 4 and 4A were substituted, as from 8 August 2001, by section [8](../2001/40-electricity-amendment-act-2001.md#DLM97425) Electricity Amendment Act 2001 (2001 No 40). *See* section [19](../2001/40-electricity-amendment-act-2001.md#DLM97741) of that Act (for the transitional provision for Transpower's pricing methodology on and after 26 July 2001); section [20](../2001/40-electricity-amendment-act-2001.md#DLM97746) (for the savings provision for Transpower's pricing methodology before 26 July 2001); and section [21](../2001/40-electricity-amendment-act-2001.md#DLM97747) (for validations of actions by persons without electricity operator status).
+- Section 4A heading: substituted, on 14 October 2008, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/71-electricity-industry-reform-amendment-act-2008.md) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 4A(1): substituted, on 14 October 2008, by [section 30(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/71-electricity-industry-reform-amendment-act-2008.md) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 4A(2): substituted, on 14 October 2008, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/71-electricity-industry-reform-amendment-act-2008.md) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 4A(3): repealed, on 14 October 2008, by [section 30(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/71-electricity-industry-reform-amendment-act-2008.md) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
 
 </details>
 
@@ -4832,7 +4838,9 @@ shall, until the contrary is proved, and without proof of the signature appended
   - (iii) give those persons the opportunity to make submissions; and
   - (iv) consider those submissions; and
 - (c) no later than 10 working days after making a recommendation, the Commission must publicise the recommendation and the assessment completed under section [172F](#DLM283736); and
-- (d) section [57MA(l)](../1986/5-commerce-act-1986.md#DLM88750) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) (which requires the Commission to advise the Commerce Commission of any recommendation that is likely to affect certain of the powers of the Commerce Commission under that Act) applies.
+- (d) section 54V of the Commerce Act 1986 (which requires the Commission to advise the Commerce Commission of any recommendation that is likely to affect certain of the powers of the Commerce Commission under that Act) applies.
+
+Not linked as new s 54V not inserted yet (SH). Due to be inserted 1 April 2009 (CW)
 
 (3) Subsection [(2)(b)](#DLM283733) and section [172F](#DLM283736) (which relate to consultation and assessments) do not apply if the Commission considers that it is necessary or desirable in the public interest that the proposed regulations be made urgently, and, in this case, the recommendation must state that it is made in reliance on this subsection and then, within 6 months of those regulations being made,—
 
@@ -4852,6 +4860,7 @@ and then within a further 6 months, the Minister must make that recommendation.
 
 - Subpart 2 (comprising sections 172A to 172K) was inserted, as from 8 August 2001, by section [16](../2001/40-electricity-amendment-act-2001.md#DLM97453) Electricity Amendment Act 2001 (2001 No 40). *See* section [19](../2001/40-electricity-amendment-act-2001.md#DLM97741) of that Act (for the transitional provision for Transpower's pricing methodology on and after 26 July 2001); section [20](../2001/40-electricity-amendment-act-2001.md#DLM97746) (for the savings provision for Transpower's pricing methodology before 26 July 2001); and section [21](../2001/40-electricity-amendment-act-2001.md#DLM97747) (for validations of actions by persons without electricity operator status).
 - Sections 172D to 172F were substituted, as from 18 October 2004, by section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/80-electricity-amendment-act-2004.md) Electricity Amendment Act 2004 (2004 No 80).
+- Section 172E(2)(d): amended, on 14 October 2008, by [section 29(3)](../2008/70-commerce-amendment-act-2008.md#DLM1194779) of the Commerce Amendment Act 2008 (2008 No 70).
 
 </details>
 
@@ -6569,13 +6578,17 @@ Section [174(1)](#DLM284138)
 
 ### 1 General
 
-This is an eprint of the Electricity Act 1992. It incorporates all the amendments to the Electricity Act 1992 as at 26 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Electricity Act 1992. It incorporates all the amendments to the Act as at 14 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Electricity Industry Reform Amendment Act 2008 (2008 No 71): [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/71-electricity-industry-reform-amendment-act-2008.md)
+
+Commerce Amendment Act 2008 (2008 No 70): [section 29](../2008/70-commerce-amendment-act-2008.md#DLM1194779)
 
 [Electricity (Renewable Preference) Amendment Act 2008](../2008/86-electricity-renewable-preference-amendment-act-2008.md#DLM1582904) (2008 No 86)
 
