@@ -9,9 +9,15 @@ assent: "1966-10-19"
 
 # Airport Authorities Act 1966
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/51-airport-authorities-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/51-airport-authorities-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/51-airport-authorities-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/51/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/51-airport-authorities-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/51-airport-authorities-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/51-airport-authorities-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/51/en/2008-10-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 14 October 2008
 
 **Assent:** 19 October 1966
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Transport
 
@@ -423,9 +429,12 @@ An airport operated or managed by an airport authority which is not a local auth
 
 (3) Nothing in section [43](../1986/5-commerce-act-1986.md#DLM88405) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) applies in relation to the setting and charging of charges by an airport company.
 
+(4) This section does not limit the application of regulation under [Part 4](../1986/5-commerce-act-1986.md#DLM88433) of the Commerce Act 1986.
+
 <details><summary>Amendment history</summary>
 
 - Section 4 was substituted, and sections 4A to 4C were inserted, as from 26 November 1998, by section [4](../1997/90-airport-authorities-amendment-act-1997.md#DLM417062) Airport Authorities Amendment Act 1997 (1997 No 90). *See* section [7](../1997/90-airport-authorities-amendment-act-1997.md#DLM417065) of that Act as to the transitional provisions.
+- Section 4A(4): added, on 14 October 2008, by [section 32(2)](../2008/70-commerce-amendment-act-2008.md#DLM1194784) of the Commerce Amendment Act 2008 (2008 No 70).
 
 </details>
 
@@ -640,6 +649,14 @@ Subject to the provisions of this section, any local authority may, for the purp
 
 #### 9A Regulations requiring disclosure of information by airport companies
 
+(1AAA) This section applies to each of the following airport companies until the end of the last day of the financial year that is referred to in [section 56F](../1986/5-commerce-act-1986.md#DLM1685746) of the Commerce Act 1986 in relation to that company:
+
+- (a) the company (as defined in [section 2](../1987/195-auckland-airport-act-1987.md#DLM125376) of the Auckland Airport Act 1987) that operates Auckland International Airport (including any subsidiary of, or successor to, that company that operates all or part of the airport):
+- (b) the company (as defined in [section 2](../1990/56-wellington-airport-act-1990.md#DLM211896) of the Wellington Airport Act 1990) that operates Wellington International Airport (including any subsidiary of, or successor to, that company that operates all or part of the airport):
+- (c) the airport company (as defined in [section 2](#DLM379829) of the Airport Authorities Act 1966) that operates Christchurch International Airport (including any subsidiary of, or successor to, that company that operates all or part of the airport).
+
+(1AAB) After the end of that day, this section does not apply to that company, and references in this section to every airport company are references to every company other than that company.
+
 (1) The Governor-General may from time to time, by Order in Council, make regulations for any or all of the following purposes:
 
 - (a) Requiring every airport company, or every airport company of a specified class or classes (and, in particular, every specified airport company), to make publicly available information in relation to its identified airport activities or any of them, or any class or classes of its identified airport activities:
@@ -666,6 +683,8 @@ Subject to the provisions of this section, any local authority may, for the purp
 <details><summary>Amendment history</summary>
 
 - Sections 9A to 9D were inserted, as from 26 November 1998, by section [6](../1997/90-airport-authorities-amendment-act-1997.md#DLM417064) Airport Authorities Amendment Act 1997 (1997 No 90).
+- Section 9A(1AAA): inserted, on 14 October 2008, by [section 32(3)](../2008/70-commerce-amendment-act-2008.md#DLM1194784) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 9A(1AAB): inserted, on 14 October 2008, by [section 32(3)](../2008/70-commerce-amendment-act-2008.md#DLM1194784) of the Commerce Amendment Act 2008 (2008 No 70).
 
 </details>
 
@@ -737,3 +756,17 @@ Section [10](#DLM380075)
 - 1936, No 58 - The [Statutes Amendment Act 1936](../1936/58-statutes-amendment-act-1936.md#DLM221336): Sections 45 and 46. (1957 Reprint, Vol 8, p 441)
 - 1960, No 35 - The Local Authorities Empowering (Aviation Encouragement) Amendment Act 1960
 - 1965, No 93 - The Local Authorities Empowering (Aviation Encouragement) Amendment Act 1965.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Airport Authorities Act 1966. It incorporates all the amendments to the Act as at 14 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Commerce Amendment Act 2008 (2008 No 70): [section 32](../2008/70-commerce-amendment-act-2008.md#DLM1194784)
