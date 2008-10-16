@@ -9,9 +9,9 @@ assent: "1956-10-25"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2008-10-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 16 October 2008
 
 **Assent:** 25 October 1956
 
@@ -7633,7 +7633,7 @@ Section [2](#DLM305845)
 
 <a id="DLM308730"></a>
 
-### 1 Notifiable infectious diseases
+### Part 1 Notifiable infectious diseases
 
 <a id="DLM308731"></a>
 
@@ -7670,6 +7670,7 @@ Section [2](#DLM305845)
 - Hepatitis (viral) not otherwise specified.
 - Highly Pathogenic Avian Influenza (including HPAI subtype H5N1).
 - Hydatid disease.
+- Invasive pneumococcal disease
 - Leprosy.
 - Leptospirosis.
 - Malaria.
@@ -7692,18 +7693,19 @@ Section [2](#DLM305845)
 
 - This Schedule was substituted, as from 26 November 1982, by section 5 Health Amendment Act 1982 (1982 No 34).
 - Section A of Part 1 was amended, as from 6 June 1996, by clause [2](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209668) Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
-- Section B of Part 1 was amended, as from 1 September 1983, by the Infectious Diseases Order 1983 (SR 1983/146) by inserting the words “Acquired Immune Deficiency Syndrome”.
-- Section B of Part 1 was amended, as from 4 September 1986, by clause 2 Infectious Diseases Order 1986 (SR 1986/195) by inserting the words “Rheumatic fever”.
 - Section B of Part 1 was amended, as from 6 June 1996, by clause [3](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209671) Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
-- Section B of Part 1 was amended, as from 1 April 2003, by clause [3](../../../secondary-legislation/pco-drafted/2003/70-infectious-and-notifiable-disease-sars-order-2003.md#DLM187799) Infections and Notifiable Disease (SARS) Order 2003 (SR 2003/70) by inserting the words “Severe Acute Respiratory Syndrome”.
-- Section B of Part 1 was amended, as from 12 February 2004, by clause [3](../../../secondary-legislation/pco-drafted/2004/8-infectious-and-notifiable-disease-highly-pathogenic-avian-influenza-order-2004.md#DLM240437) Infections and Notifiable Disease (Highly Pathogenic Avian Influenza) Order 2004 (SR 2004/8) by inserting the words “Highly Pathogenic Avian Influenza (including HPAI subtype H5N1)”.
+- Section B of Part 1 was amended, as from 1 September 1983, by the Infectious Diseases Order 1983 (SR 1983/146) by inserting the words “Acquired Immune Deficiency Syndrome”.
 - Section B of Part 1 was amended, as from 21 July 2005, by clause [3](../../../secondary-legislation/pco-drafted/2005/168-infectious-and-notifiable-disease-enterobacter-sakazakii-invasive-disease-order.md#DLM334341) Infectious and Notifiable Disease (Enterobacter sakazakii Invasive Disease) Order 2005 (SR 2005/168), by inserting the words “Enterobacter sakazakii invasive disease”.
+- Section B of Part 1 was amended, as from 12 February 2004, by clause [3](../../../secondary-legislation/pco-drafted/2004/8-infectious-and-notifiable-disease-highly-pathogenic-avian-influenza-order-2004.md#DLM240437) Infections and Notifiable Disease (Highly Pathogenic Avian Influenza) Order 2004 (SR 2004/8) by inserting the words “Highly Pathogenic Avian Influenza (including HPAI subtype H5N1)”.
+- Schedule 1 Part 1 section B Invasive pneumococcal disease: inserted, on 16 October 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/312-infectious-and-notifiable-disease-invasive-pneumococcal-disease-order-2008.md#DLM1588106) of the Infectious and Notifiable Disease (Invasive Pneumococcal Disease) Order 2008 (SR 2008/312).
+- Section B of Part 1 was amended, as from 4 September 1986, by clause 2 Infectious Diseases Order 1986 (SR 1986/195) by inserting the words “Rheumatic fever”.
+- Section B of Part 1 was amended, as from 1 April 2003, by clause [3](../../../secondary-legislation/pco-drafted/2003/70-infectious-and-notifiable-disease-sars-order-2003.md#DLM187799) Infections and Notifiable Disease (SARS) Order 2003 (SR 2003/70) by inserting the words “Severe Acute Respiratory Syndrome”.
 
 </details>
 
 <a id="DLM308741"></a>
 
-### 2 Other infectious diseases
+### Part 2 Other infectious diseases
 
 - Chancroid.
 - Gonorrhoeal infection.
@@ -7727,7 +7729,7 @@ Section [2](#DLM305845)
 
 <a id="DLM308744"></a>
 
-### 3 Quarantinable infectious diseases
+### Part 3 Quarantinable infectious diseases
 
 - (1) avian influenza (capable of being transmitted between human beings)
 - (2) cholera
@@ -7986,13 +7988,15 @@ Every person or agency who is entered on the Ministry's register of accredited d
 
 ### 1 General
 
-This is an eprint of the Health Act 1956. It incorporates all the amendments to the Health Act 1956 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Health Act 1956. It incorporates all the amendments to the Act as at 16 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Infectious and Notifiable Disease (Invasive Pneumococcal Disease) Order 2008](../../../secondary-legislation/pco-drafted/2008/312-infectious-and-notifiable-disease-invasive-pneumococcal-disease-order-2008.md#DLM1588100) (SR 2008/312)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
