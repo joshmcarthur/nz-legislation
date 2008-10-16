@@ -9,9 +9,9 @@ assent: "1981-10-23"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2008-10-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 16 October 2008
 
 **Assent:** 23 October 1981
 
@@ -2452,19 +2452,19 @@ In this Part of this Act, unless the context otherwise requires,—
 
 #### 58 Further restrictions on advertisements
 
-(1) Subject to section [60](#DLM56048) of this Act, no person shall publish, or cause or permit to be published, any medical advertisement that—
+(1) Subject to [section 60](#DLM56048) of this Act, no person shall publish, or cause or permit to be published, any medical advertisement that—
 
-- (a) Directly or by implication claims, indicates, or suggests that medicines of the description, or medical devices of the kind, or the method of treatment, advertised will prevent, alleviate, or cure any disease, or prevent, reduce, or terminate any physiological condition specified, or belonging to a class of disease or physiological condition specified, in Part [1](#DLM55011) of Schedule 1 to this Act; or
-- (b) Directly or by implication claims, indicates, or suggests that medicines of the description, or medical devices of the kind, or the method of treatment, advertised will prevent or cure any disease, or prevent or terminate any physiological condition specified, or belonging to a class of disease or physiological condition specified, in Part [2](#DLM55033) of Schedule 1 to this Act; or
+- (a) Directly or by implication claims, indicates, or suggests that medicines of the description, or medical devices of the kind, or the method of treatment, advertised will prevent, alleviate, or cure any disease, or prevent, reduce, or terminate any physiological condition specified, or belonging to a class of disease or physiological condition specified, in [Part 1](#DLM57001) of Schedule 1 to this Act; or
+- (b) Directly or by implication claims, indicates, or suggests that medicines of the description, or medical devices of the kind, or the method of treatment, advertised will prevent or cure any disease, or prevent or terminate any physiological condition specified, or belonging to a class of disease or physiological condition specified, in [Part 2](#DLM57001) of Schedule 1 to this Act; or
 - (c) Directly or by implication claims, indicates, or suggests that a medicine of the description, or a medical device of the kind, or the method of treatment, advertised—
   - (i) Is a panacea or infallible; or
   - (ii) Is or has been used or recommended by a practitioner, nurse, or pharmacist, or by any other person qualified to provide therapeutic treatment in the course of a profession or occupation and registered under any enactment as a person so qualified, or by a person who is engaged in study or research in relation to any of those professions or occupations or the work performed by persons employed therein; or
   - (iii) Has beneficially affected the health of a particular person or class of persons, whether named or unnamed, and whether real or fictitious, referred to in the advertisement; or
 - (d) Invites correspondence or the sending of hair, blood, urine, or other bodily specimens or photographs for the purposes of diagnosis or treatment concerning any disease or physiological condition.
 
-(2) Every person commits an offence against this Act who contravenes any of the provisions of subsection [(1)](#DLM56046) of this section.
+(2) Every person commits an offence against this Act who contravenes any of the provisions of subsection (1) of this section.
 
-(3) It shall be a good defence in a prosecution for an offence against paragraph [(a)](#DLM56046) or paragraph [(b)](#DLM56046) of subsection (1) of this section if the defendant proves that the matter claimed, indicated, or suggested in the advertisement is true.
+(3) It shall be a good defence in a prosecution for an offence against paragraph (a) or paragraph (b) of subsection (1) of this section if the defendant proves that the matter claimed, indicated, or suggested in the advertisement is true.
 
 1969 No 7 ss 10, 39(3)
 
@@ -3447,15 +3447,20 @@ No compensation is payable by the Crown to any person for any loss or damage ari
 
 #### 96J Expiry of Part
 
-(1) This Part expires on the close of 31 December 2008.
+(1) This Part expires on the close of 30 September 2011.
 
 (2) The Governor-General may, by Order in Council, before the date specified in subsection [(1)](#DLM56547), on the recommendation of the Minister, specify a later date in substitution for that date.
 
 (3) An Order in Council made under this section is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
+2011-10-01
+
+[Part 7A of this Act](#DLM53789)
+
 <details><summary>Amendment history</summary>
 
 - Part 7A (comprising sections 96A to 96J) was inserted, as from 28 May 2002, by section 6 Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
+- Section 96J(1): amended, on 16 October 2008, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/313-medicines-deferral-of-expiry-of-part-7a-order-2008.md) of the Medicines (Deferral of Expiry of Part 7A) Order 2008 (SR 2008/313).
 - Subsection (1) was amended, as from 24 May 2005, by section [3(1)](../2005/73-medicines-specified-biotechnical-procedures-amendment-act-2005.md#DLM350817) Medicines (Specified Biotechnical Procedures) Amendment Act 2005 (2005 No 73) by substituting the words “31 December 2006” for the words “30 June 2003”.
 - Subsection (1) was amended, as from 21 December 2006, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/348-medicines-deferral-of-expiry-of-part-7a-order-2006.md) Medicines (Deferral of Expiry of Part 7A) Order 2006 (SR 2006/348) by substituting the words “31 December 2008” for the words “31 December 2006”.
 - Subsection (2) was amended, as from 24 May 2005, by section [3(2)](../2005/73-medicines-specified-biotechnical-procedures-amendment-act-2005.md#DLM350817) Medicines (Specified Biotechnical Procedures) Amendment Act 2005 (2005 No 73) by omitting the words “, but that substituted date may not be later than 30 June 2005”.
@@ -3558,9 +3563,9 @@ No person who does any act in pursuance or intended pursuance of any of the func
 
 <a id="DLM56563"></a>
 
-#### 104 Amendment of Schedule [1](#DLM57001)
+#### 104 Amendment of Schedule 1
 
-The Governor-General may from time to time, by Order in Council, add to or omit from Part [1](#DLM55011) or Part [2](#DLM55033) of Schedule 1 to this Act any disease or physiological condition or class of disease or physiological condition, or otherwise amend that Schedule, and every such Order in Council shall have effect according to its terms.
+The Governor-General may from time to time, by Order in Council, add to or omit from [Part 1](#DLM57001) or [Part 2](#DLM57001) of Schedule 1 to this Act any disease or physiological condition or class of disease or physiological condition, or otherwise amend that Schedule, and every such Order in Council shall have effect according to its terms.
 
 1969 No 7 s 45
 
@@ -3968,7 +3973,7 @@ Section [115](#DLM57000)
 
 ### 1 General
 
-This is an eprint of the Medicines Act 1981. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Medicines Act 1981. It incorporates all the amendments to the Act as at 16 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -3977,6 +3982,8 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+
+[Medicines (Deferral of Expiry of Part 7A) Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/313-medicines-deferral-of-expiry-of-part-7a-order-2008.md) (SR 2008/313)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
