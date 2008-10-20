@@ -10,7 +10,7 @@ gazetted: "2008-10-23"
 
 # United Nations Sanctions (Côte d'Ivoire) Amendment Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/389-united-nations-sanctions-cote-divoire-amendment-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/389-united-nations-sanctions-cote-divoire-amendment-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/389-united-nations-sanctions-cote-divoire-amendment-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/389/en/2008-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/389-united-nations-sanctions-cote-divoire-amendment-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/389-united-nations-sanctions-cote-divoire-amendment-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/389-united-nations-sanctions-cote-divoire-amendment-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/389/en/2008-10-20B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +20,7 @@ At Wellington this 20th day of October 2008
 
 Present:<br>The Right Hon Helen Clark presiding in Council
 
-Pursuant to section 2 of the United Nations Act 1946, His Excellency the Governor-General, acting—
+Pursuant to [section 2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the United Nations Act 1946, His Excellency the Governor-General, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) for the purpose of giving effect to resolution 1643 (2005) of the Security Council of the United Nations, adopted pursuant to the United Nations Charter on 15 December 2005, calling upon the Government of New Zealand and all other member States of the United Nations to apply in respect of Côte d'Ivoire the measures set out in that resolution,—
@@ -45,13 +45,17 @@ These regulations come into force on the 28th day after the date of their notifi
 
 #### 3 Principal regulations amended
 
-These regulations amend the United Nations Sanctions (Côte d'Ivoire) Regulations 2005.
+These regulations amend the [United Nations Sanctions (Côte d'Ivoire) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md).
+
+2008-11-20
+
+[United Nations Sanctions (Côte d'Ivoire) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
 
 <a id="DLM1688107"></a>
 
 #### 4 Interpretation
 
-Regulation 3(1) is amended by inserting the following definitions in their appropriate alphabetical order:
+[Regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md) is amended by inserting the following definitions in their appropriate alphabetical order:
 
 > **committee** means the committee established under paragraph 14 of resolution 1572 of the Security Council of the United Nations
 >
@@ -63,7 +67,7 @@ Regulation 3(1) is amended by inserting the following definitions in their appro
 
 #### 5 Exportation of arms to Côte d'Ivoire prohibited
 
-Regulation 4 is amended by adding the following subclause:
+[Regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md) is amended by adding the following subclause:
 
 > (3) Subclause (1) does not apply to—
 >
@@ -87,7 +91,7 @@ Regulation 4 is amended by adding the following subclause:
 
 #### 6 New heading and new regulations 12A to 12C inserted
 
-The following heading and regulations are inserted after regulation 12:
+The following heading and regulations are inserted after [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md):
 
 > ### Prohibition on importing of diamonds from Côte d'Ivoire
 >
@@ -127,9 +131,9 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 *This note is not part of the regulations, but is intended to indicate their general effect.*
 
-These regulations, which come into force 28 days after the date of their notification in the  *Gazette*, amend the United Nations Sanctions (Côte d'Ivoire) Regulations 2005 to introduce a ban on the importation of diamonds from that country required by resolution 1643 of the Security Council of the United Nations and to set out the exceptions to the prohibition on the exportation of arms to that country permitted by resolution 1572 of the Security Council of the United Nations.
+These regulations, which come into force 28 days after the date of their notification in the  *Gazette*, amend the [United Nations Sanctions (Côte d'Ivoire) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md) to introduce a ban on the importation of diamonds from that country required by resolution 1643 of the Security Council of the United Nations and to set out the exceptions to the prohibition on the exportation of arms to that country permitted by resolution 1572 of the Security Council of the United Nations.
 
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 23 October 2008.
 
