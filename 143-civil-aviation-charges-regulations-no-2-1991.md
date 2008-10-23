@@ -10,9 +10,9 @@ gazetted: "1991-08-01"
 
 # Civil Aviation Charges Regulations (No 2) 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2008-05-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2008-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 May 2008
+**Version as at:** 23 October 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -914,25 +914,41 @@ A charge of $133 per person hour is payable in respect of the monitoring of the 
 
 <a id="DLM148687"></a>
 
-### Section F: Air traffic services and navigation installation charges
-
-<a id="DLM148688"></a>
-
-#### 1 Telecommunication service certificate, air traffic service certificate, and aeronautical information service certificate
-
-A charge of $133 per person hour is payable in respect of the assessment of an application for the grant or renewal of, or any amendment to, a telecommunication service certificate, an air traffic service certificate, or an aeronautical information service certificate.
+### Section F: Air traffic services, navigation installation, and instrument flight procedure service and registration charges
 
 <details><summary>Amendment history</summary>
 
+- Schedule section F heading: substituted, on 23 October 2008, by [regulation 4(1)](../2008/322-civil-aviation-charges-regulations-no-2-amendment-regulations-no-2-2008.md#DLM1626607) of the Civil Aviation Charges Regulations (No 2) Amendment Regulations (No 2) 2008 (SR 2008/322).
+
+</details>
+
+<a id="DLM148688"></a>
+
+#### 1 Telecommunication service certificate, air traffic service certificate, aeronautical information service certificate, and instrument flight procedure service certificate
+
+A charge of $133 per person hour is payable in respect of—
+
+- (a) the assessment of an application; or
+- (b) the grant or renewal of, or any amendment to, a telecommunication service certificate, an air traffic service certificate, an aeronautical information service certificate, or an instrument flight procedure service certificate.
+
+<details><summary>Amendment history</summary>
+
+- Schedule section F item 1: substituted, on 23 October 2008, by [regulation 4(2)](../2008/322-civil-aviation-charges-regulations-no-2-amendment-regulations-no-2-2008.md#DLM1626607) of the Civil Aviation Charges Regulations (No 2) Amendment Regulations (No 2) 2008 (SR 2008/322).
 - Schedule, Section F Item 1 was substituted, as from 11 July 1997, by clause [5(3)](../1997/106-civil-aviation-charges-amendment-regulations-1997.md#DLM233251) Civil Aviation Charges Amendment Regulations 1997 (SR 1997/106).
 
 </details>
 
 <a id="DLM148690"></a>
 
-#### 2 Monitoring of providers of air traffic services or navigation installations
+#### 2 Monitoring of providers of air traffic services, navigation installations, or instrument flight procedure services
 
-A charge of $133 per person hour is payable in respect of the monitoring of an air traffic services provider or an air navigation installation provider.
+A charge of $133 per person hour is payable in respect of the monitoring of an air traffic services provider, an air navigation installation provider, or an instrument flight procedure service provider.
+
+<details><summary>Amendment history</summary>
+
+- Schedule section F item 2: substituted, on 23 October 2008, by [regulation 4(3)](../2008/322-civil-aviation-charges-regulations-no-2-amendment-regulations-no-2-2008.md#DLM1626607) of the Civil Aviation Charges Regulations (No 2) Amendment Regulations (No 2) 2008 (SR 2008/322).
+
+</details>
 
 <a id="DLM148691"></a>
 
@@ -948,35 +964,15 @@ A charge of $133 per person hour is payable in respect of the allocation of an I
 
 <a id="DLM148693"></a>
 
-#### 5 Approval of instrument flight rules procedures
+#### 5 Instrument flight procedure registration
 
-A charge of $133 per person hour is payable in respect of the approval of instrument flight rules procedures.
+A charge of $133 per person hour is payable in respect of the registration of instrument flight procedures.
 
-| Spectrum | (MHz) | Allocation |
-| --- | --- | --- |
-| 0.19 | 0.415 | Radio navigation (non-directional beacon) |
-| 1.6065 | 1.632 | Radio navigation (non-directional beacon) |
-| 2.85 | 3.155 | Aeronautical mobile communications |
-| 3.4 | 3.5 | Aeronautical mobile communications |
-| 3.9 | 3.95 | Aeronautical fixed communications |
-| 4.65 | 4.75 | Aeronautical mobile communications |
-| 5.48 | 5.73 | Aeronautical mobile communications |
-| 6.525 | 6.765 | Aeronautical mobile communications |
-| 8.815 | 9.04 | Aeronautical mobile communications |
-| 10.005 | 10.1 | Aeronautical mobile communications |
-| 11.175 | 11.4 | Aeronautical mobile communications |
-| 13.2 | 13.36 | Aeronautical mobile communications |
-| 15.01 | 15.1 | Aeronautical mobile communications |
-| 17.9 | 18.03 | Aeronautical mobile communications |
-| 21.87 | 21.924 | Aeronautical fixed communications |
-| 21.924 | 22 | Aeronautical mobile communications |
-| 23.2 | 23.35 | Aeronautical fixed and mobile communications |
-| 74.8 | 75.2 | Radio navigation (Marker beacon) |
-| 108 | 118 | Radio navigation (ILS localizer,VOR) |
-| 118 | 137 | Aeronautical communications |
-| 328.6 | 335.4 | Radio navigation (ILS glidepath) |
-| 960 | 1215 | Radio navigation (DME, SSR) |
-| 5000 | 5250 | Radio navigation (MLS) |
+<details><summary>Amendment history</summary>
+
+- Schedule section F item 5: substituted, on 23 October 2008, by [regulation 4(4)](../2008/322-civil-aviation-charges-regulations-no-2-amendment-regulations-no-2-2008.md#DLM1626607) of the Civil Aviation Charges Regulations (No 2) Amendment Regulations (No 2) 2008 (SR 2008/322).
+
+</details>
 
 <a id="DLM148695"></a>
 
@@ -1124,13 +1120,15 @@ Date of notification in *Gazette*: 1 August 1991.
 
 ### 1 General
 
-This is an eprint of the Civil Aviation Charges Regulations (No 2) 1991. It incorporates all the amendments to the Civil Aviation Charges Regulations (No 2) 1991 as at 8 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Civil Aviation Charges Regulations (No 2) 1991. It incorporates all the amendments to the regulations as at 23 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Civil Aviation Charges Regulations (No 2) Amendment Regulations (No 2) 2008](../2008/322-civil-aviation-charges-regulations-no-2-amendment-regulations-no-2-2008.md#DLM1626600) (SR 2008/322)
 
 [Civil Aviation Charges Amendment Regulations 2008](../2008/99-civil-aviation-charges-amendment-regulations-2008.md#DLM1249000) (SR 2008/99)
 
