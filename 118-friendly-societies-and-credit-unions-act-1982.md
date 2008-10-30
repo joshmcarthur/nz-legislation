@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies And Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2008-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 30 October 2008
 
 **Assent:** 1 December 1982
 
@@ -767,7 +767,7 @@ Friendly Societies Act 1974, s 61 (UK)
 
 #### 42 Maximum gross sum for contracts of insurance
 
-(1) No member or person claiming through a member shall receive from any registered society or branch or from any registered society including its branches taken together more than $60,000 by way of gross sum together with any bonuses or additions declared upon assurances not exceeding that sum, or more than $5,000 a year by way of annuity together with any bonus or addition declared upon that annuity.
+(1) No member or person claiming through a member shall receive from any registered society or branch or from any registered society including its branches taken together more than $100,000 by way of gross sum together with any bonuses or additions declared upon assurances not exceeding that sum, or more than $5,000 a year by way of annuity together with any bonus or addition declared upon that annuity.
 
 (2) The Governor-General may, from time to time by Order in Council, amend any amount specified in subsection [(1)](#DLM59866) of this section as being a maximum gross sum of assurances or annuity.
 
@@ -777,6 +777,7 @@ Friendly Societies Act 1974, s 61 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 42(1): amended, on 30 October 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/353-friendly-societies-and-credit-unions-maximum-gross-sum-order-2008.md#DLM1611406) of the Friendly Societies and Credit Unions (Maximum Gross Sum) Order 2008 (SR 2008/353).
 - Subsection (1) was amended by clause 2 Friendly Societies and Credit Unions Order 1987 (SR 1987/30) by substituting the expression “$30,000” for the expression “$15,000”. This amount was further increased, as from 29 June 1990, by clause 2 Friendly Societies and Credit Unions Order 1990 (SR 1990/144) by substituting the expression “$45,000” for the expression “$30,000”.
 - Subsection (1) was amended, as from 9 April 1998, by clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/41-domestic-violence-amendment-act-1998.md) Friendly Societies and Credit Unions Order 1998 (SR 1998/41) by substituting the expression “$60,000” for the expression “$45,000”.
 - Subsection (1) was amended, as from 5 August 2004, by clause [3](../../../secondary-legislation/pco-drafted/2004/210-friendly-societies-and-credit-unions-maximum-annuity-order-2004.md#DLM272598) Friendly Societies and Credit Unions (Maximum Annuity) Order 2004 (SR 2004/210) by substituting the expression “$5,000” for the expression “$750”.
@@ -850,7 +851,7 @@ Friendly Societies Act 1974, s 61 (UK)
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(a) was substituted, as from 28 July 1997, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
-- Subsection (2) was amended, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38) by omitting “inquest or”.
+- Section 45(2): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 
 </details>
 
@@ -3781,12 +3782,14 @@ Section [161(2)](#DLM61310)
 
 ### 1 General
 
-This is an eprint of the Friendly Societies And Credit Unions Act 1982. It incorporates all the amendments to the Friendly Societies And Credit Unions Act 1982 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Friendly Societies And Credit Unions Act 1982. It incorporates all the amendments to the Act as at 30 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Friendly Societies and Credit Unions (Maximum Gross Sum) Order 2008 (SR 2008/353): [clause 3](../../../secondary-legislation/pco-drafted/2008/353-friendly-societies-and-credit-unions-maximum-gross-sum-order-2008.md#DLM1611406)
 
 [Friendly Societies and Credit Unions Amendment Act 2007](../2007/59-friendly-societies-and-credit-unions-amendment-act-2007.md#DLM968292) (2007 No 59)
