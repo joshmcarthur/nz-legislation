@@ -10,9 +10,9 @@ gazetted: "1992-06-11"
 
 # Building Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/150/en/2008-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/150/en/2008-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2008
+**Version as at:** 31 October 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -135,7 +135,7 @@ Applies to a *building* or use where groups of people live as one large extended
 
 **3.0.2 Community Service**
 
-Applies to a residential *building* or use where limited assistance or care is extended to the *principal users*. Examples: a boarding house, hall of residence, holiday cabin, hostel, hotel, motel, nurses' home, retirement village, time-share accommodation, a work camp, or camping ground.
+Applies to a residential *building* or use where limited assistance or care is extended to the *principal users*. Examples: a boarding house, hall of residence, holiday cabin, *backcountry hut*, hostel, hotel, motel, nurses' home, retirement village, time-share accommodation, a work camp, or camping ground.
 
 **3.0.3 Community Care**
 
@@ -181,6 +181,12 @@ Examples: an agricultural building, agricultural processing facility, aircraft h
 
 **8.0.1** Applies to a *building* or use not for human habitation and which may be exempted from some amenity provisions, but which are required to comply with structural and safety-related aspects of the *building code*. Examples: a bridge, derrick, fence, free standing outdoor fireplace, jetty, mast, path, platform, pylon, retaining wall, tank, tunnel or dam.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause A1 3.0.2: amended, on 31 October 2008, by [regulation 4](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644735) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
+
+</details>
+
 <a id="DLM162580"></a>
 
 ###### CLAUSE A2—INTERPRETATION
@@ -212,6 +218,33 @@ In this building code unless the context otherwise requires, words shall have th
 **Amenity** means an attribute of a *building* which contributes to the health, physical independence, and well being of the *building's* users but which is not associated with disease or a specific illness.
 
 **approved temperature data** means the temperature data contained in A I Tomlinson and J Sansom, *Temperature Normals for New Zealand for the period 1961 to 1990* (NIWA, ISBN 0478083343)
+
+**backcountry hut** means a *building* that—
+
+- (a) is located on land that is administered by the *Department of Conservation* for conservation, recreational, scientific, or other related purposes, including any land administered under any of the following:
+  - (i) the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609):
+  - (ii) the [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md#DLM36962):
+  - (iii) the [Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md#DLM444304); and
+- (b) is intended to provide overnight shelter to any person who may visit and who carries his or her own food, bedding, clothing, and outdoor equipment; and
+- (c) contains only basic facilities, which may include (but are not limited to) any or all of the following:
+  - (i) sleeping platforms or bunks:
+  - (ii) mattresses:
+  - (iii) food preparation surfaces:
+  - (iv) appliances for heating:
+  - (v) appliances for cooking:
+  - (vi) toilets; and
+- (d) has been certified by the *Director-General* as being in a location that wheelchair users are unlikely to be able to visit; and
+- (e) is intended to be able to sleep—
+  - (i) no more than 20 people in its *backcountry hut sleeping area*; and
+  - (ii) no more than 40 people in total; and
+- (f) does not contain any connection, except by *radiocommunications*, to a *network utility operator*
+
+**backcountry hut sleeping area**  means the area of a *backcountry hut* that contains sleeping platforms, bunks, or beds that are—
+
+- (a) within the same room as a food preparation or eating area; or
+- (b) in a fully enclosed room that is separate from any food preparation or eating area and has—
+  - (i) internal walls that limit the spread of fire; and
+  - (ii) the means of direct egress to outside the hut
 
 **Building** has the meaning ascribed to it by section 3 of the Act as follows
 
@@ -277,6 +310,10 @@ meaning of *building*—
 **Construct** In relation to a *building*, includes to build, erect, prefabricate, and relocate; and **construction** has a corresponding meaning.
 
 **Contaminant** has the meaning ascribed to it by the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264).
+
+**Department of Conservation** means the department of State established by [section 5](../../../act/public/1987/65-conservation-act-1987.md#DLM104080) of the Conservation Act 1987
+
+**Director-General** has the same meaning as in [section 2(1)](../../../act/public/1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987
 
 **Drain** A pipe normally laid below ground level including fittings and equipment and intended to convey *foul water* or *surface water* to an *outfall*.
 
@@ -409,6 +446,8 @@ and includes any road.
 
 **Purpose group** The classification of spaces within a *building* according to the activity for which the spaces are used.
 
+**radiocommunications** has the same meaning as in [section 2(1)](../../../act/public/1989/148-radiocommunications-act-1989.md#DLM195581) of the Radiocommunications Act 1989
+
 **reasonably visible**, in relation to a *specified feature*, and for the purposes of Clause [F6](#DLM162576), means that the *specified feature* is visible to a person who—
 
 - (a) is 10 metres from it, or the greatest distance from it that it is possible to go in the open space surrounding it, whichever is the lesser; and
@@ -528,6 +567,8 @@ and includes any road.
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause A2 **approved temperature data**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **backcountry hut**: inserted, on 31 October 2008, by [regulation 5](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644736) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
+- Schedule 1 clause A2 **backcountry hut sleeping area** : inserted, on 31 October 2008, by [regulation 5](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644736) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
 - Schedule 1 clause A2 **building performance index**: revoked, on 31 October 2007, by [regulation 4(1)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **building performance index (BPI)**: inserted, on 31 October 2007, by [regulation 4(1)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **climate zone 1**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
@@ -536,12 +577,15 @@ and includes any road.
 - Schedule 1 clause A2 **cool location**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **degree-day**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **degree-day total**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **Department of Conservation**: inserted, on 31 October 2008, by [regulation 5](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644736) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
+- Schedule 1 clause A2 **Director-General**: inserted, on 31 October 2008, by [regulation 5](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644736) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
 - Schedule 1 clause A2 **floor area**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **heating degrees**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **heating degrees total**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **heating energy**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **heating month**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **old measure building performance index**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
+- Schedule 1 clause A2 **radiocommunications**: inserted, on 31 October 2008, by [regulation 5](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644736) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
 - Schedule 1 clause A2 **total wall area**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **wall area**: inserted, on 31 October 2007, by [regulation 4(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445330) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
 - Schedule 1 clause A2 **warm location**: revoked, on 30 September 2008, by [regulation 7(2)](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445363) of the Building Amendment Regulations (No 2) 2007 (SR 2007/226).
@@ -730,7 +774,7 @@ and includes any road.
 | **C3.3.8** Where an automatic smoke control system is installed, it shall be constructed to: |  |
 | (a) Avoid the spread of *fire* and smoke between *firecells*, and |  |
 | (b) Protect *escape routes* from smoke until the occupants have reached a *safe place*. |  |
-| **C3.3.9** The *fire safety systems* installed shall facilitate the specific needs of fire service personnel to: |  |
+| **C3.3.9** The *fire safety systems* installed shall facilitate the specific needs of fire service personnel to: | Performance C3.3.9 does not apply to *backcountry huts*. |
 | (a) Carry out rescue operations, and |  |
 | (b) Control the spread of *fire*. |  |
 | **C3.3.10** Environmental protection systems shall ensure a low probability of *hazardous substances* being released to: | Performance C3.3.10 applies only to *buildings* where significant quantities of *hazardous substances* are stored or processed. |
@@ -744,6 +788,7 @@ and includes any road.
 - Clause C3.2(c) was amended, as from 3 January 2002, by regulation 3(4) Building Amendment Regulations 2001 (SR 2001/374), by inserting after the words “household units”, the words “, other residential units,”.
 - Clause C3.3.2 was amended, as from 3 January 2002, by regulation 3(5) Building Amendment Regulations 2001 (SR 2001/374), by adding the following paragraph: “(d) *other property*.” and repealing, adjacent to clause C3.3.2 in the column headed “**Limits on application**”, the words “Performance C3.3.2 shall not apply to *Detached Dwellings*, or within *household units of Multi-unit Dwellings*.” and inserting, adjacent to clause C3.3.2(b) in the column headed “**Limits on application**”, the words “Performance C3.3.2(b) does not apply to *Detached Dwellings* or within *household units of Multi-unit Dwellings*.”
 - Clause C3.3.5 was amended, as from 3 January 2002, by regulation 3(6) Building Amendment Regulations 2001 (SR 2001/374), by inserting after the words “household units”, the words “, other residential units,”.
+- Schedule 1 clause C3.3.9: amended, on 31 October 2008, by [regulation 6](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644747) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
 
 </details>
 
@@ -788,7 +833,7 @@ and includes any road.
 | (c) Move into spaces within *buildings* by such means as corridors, doors, stairs, ramps and lifts, |  |
 | (d) Manoeuvre and park cars, and |  |
 | (e) Manoeuvre and park delivery vehicles required to use the loading space. |  |
-| **D1.3.2** At least one *access route* shall have features to enable *people with disabilities* to: | Performance D1.3.2 shall not apply to *Housing, Outbuildings Ancillary buildings*, and to *Industrial buildings* where no more than 10 people are employed. |
+| **D1.3.2** At least one *access route* shall have features to enable *people with disabilities* to: | Performance D1.3.2 shall not apply to *Housing, Outbuildings, backcountry huts, Ancillary buildings*, and to *Industrial buildings* where no more than 10 people are employed. |
 | (a) Approach the *building* from the street boundary or, where required to be provided, the *building* car park, |  |
 | (b) Have access to the internal space served by the principal access, and |  |
 | (c) Have access to and within those spaces where they may be expected to work or visit, or which contain facilities for personal hygiene as required by Clause G1 **Personal Hygiene**. |  |
@@ -836,6 +881,7 @@ and includes any road.
 <details><summary>Amendment history</summary>
 
 - The limits on application to clause D1.1(c) were amended consequential on the Health Reforms (Transitional Provisions) Act 1993, as from 29 December 2000, by regulation 4(1) Building Amendment Regulations 2000 (SR 2000/119), by substituting the expression “section 47A of the Act” for the expression “section 25 of the Disabled Persons Community Welfare Act 1975”.
+- Schedule 1 clause D1.3.2: amended, on 31 October 2008, by [regulation 7](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644748) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
 
 </details>
 
@@ -1117,7 +1163,7 @@ and includes any road.
 | **Objective** |  |
 | **F6.1** The objective of this provision is to help safeguard people from injury in *escape routes* during failure of the main lighting. |  |
 | **Functional requirement** |  |
-| **F6.2** *Specified features* in *escape routes* must be made *reasonably visible* by lighting systems, other systems, or both, during failure of the main lighting. | Requirement F6.2 does not apply to *Detached Dwellings, household units* within *Multi-unit Dwellings, Outbuildings*, or *Ancillary buildings*. |
+| **F6.2** *Specified features* in *escape routes* must be made *reasonably visible* by lighting systems, other systems, or both, during failure of the main lighting. | Requirement F6.2 does not apply to *Detached Dwellings, household units* within *Multi-unit Dwellings, Outbuildings*, *backcountry huts*, or *Ancillary buildings*. |
 | **Performance** |  |
 | **F6.3.1** *Specified features* in *escape routes* must, when the systems for visibility are at their design level, be *reasonably visible*. | Performance F6.3.1 does not apply to *specified features* in the initial 20 metres of an *escape route* if the risk of injury, or impediment to movement of people, due to the *specified features* not being visible is low for example, because people are familiar with the *escape route*, the *escape route* is level, and people do not require assistance to escape). |
 | **F6.3.2** The systems for visibility must operate to the following percentages of their design levels within the following times after failure of the main lighting: |  |
@@ -1139,6 +1185,7 @@ and includes any road.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause F6.2: amended, on 31 October 2008, by [regulation 8](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644749) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
 - Clause F6.2 was amended, as from 22 December 1994, by regulation 7(1) Buildings Regulations 1992, Amendment No 1 (SR 1994/263) by substituting the word “Ancillary” for the word “Ancilliary”.
 - Clause F6.3.1 was amended, as from 22 December 1994, by regulation 7(2) Buildings Regulations 1992, Amendment No 1 (SR 1994/263) by inserting the words “or 30 minutes, whichever is the greater”.
 - Clause F6 was substituted, as from 21 June 2007, by regulation [6(1)](../2007/124-building-amendment-regulations-2007.md#DLM436835) Building Amendment Regulations 2007 (SR 2007/124).
@@ -1156,7 +1203,7 @@ and includes any road.
 | **FUNCTIONAL REQUIREMENT** |  |
 | **F7.2** *Buildings* shall be provided with appropriate means of warning people to escape to a *safe place* in an emergency. |  |
 | **PERFORMANCE** |  |
-| **F7.3.1** A means of warning must alert people to the emergency in *adequate* time for them to reach a *safe place*. | Performance F7.3 does not apply to *Out-buildings* or *Ancillary buildings*. |
+| **F7.3.1** A means of warning must alert people to the emergency in *adequate* time for them to reach a *safe place*. | Performance F7.3 does not apply to *Out-buildings* , *backcountry huts*, or *Ancillary buildings*. |
 | **F7.3.2** Appropriate means of detection and warning for fire must be provided within each *household unit*. |  |
 | **F7.3.3** Appropriate means of warning for fire and other emergencies must be provided in *buildings* as necessary to satisfy the other performance requirements of this code. |  |
 
@@ -1165,6 +1212,7 @@ and includes any road.
 - Clause F7.2 was amended, as from 24 April 2003, by regulation 3(1) Buildings Amendment Regulations (SR 2003/61) by adding the words “in an emergency”.
 - Clause F7.3 was amended, as from 22 December 1994, by regulation 8 Buildings Regulations 1992, Amendment No 1 (SR 1994/263) by substituting the word “Ancillary” for the word “Ancilliary”.
 - Clause F7.3 was substituted, as from 24 April 2003, by regulation 3(2) Buildings Amendment Regulations (SR 2003/61).
+- Schedule 1 clause F7.3.1: amended, on 31 October 2008, by [regulation 9](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644750) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
 
 </details>
 
@@ -1225,11 +1273,12 @@ and includes any road.
 | (g) Discharge to a plumbing and drainage system as required by clause G13 **Foul Water** when water-borne disposal is used, and |  |
 | (h) Provide a healthy safe disposal system when non-water-borne disposal is used. |  |
 | **G1.3.3** Facilities for personal hygiene shall be provided in convenient locations. |  |
-| **G1.3.4** Personal hygiene facilities provided for *people with disabilities* shall be *accessible*. | Performance G1.3.4 shall not apply to *Housing, Outbuildings, Ancillary buildings*, and to *Industrial buildings* where no more than 10 people are employed. |
+| **G1.3.4** Personal hygiene facilities provided for *people with disabilities* shall be *accessible*. | Performance G1.3.4 shall not apply to *Housing, Outbuildings, backcountry huts, Ancillary buildings*, and to *Industrial buildings* where no more than 10 people are employed. |
 
 <details><summary>Amendment history</summary>
 
 - The limits on application to clause G1.1(c) were amended consequential on the Health Reforms (Transitional Provisions) Act 1993, as from 29 December 2000, by regulation 4(1) Building Amendment Regulations 2000 (SR 2000/119), by substituting the expression “section 47A of the Act” for the expression “section 25 of the Disabled Persons Community Welfare Act 1975”.
+- Schedule 1 clause G1.3.4: amended, on 31 October 2008, by [regulation 10](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644751) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
 
 </details>
 
@@ -1397,12 +1446,15 @@ and includes any road.
 | **OBJECTIVE** |  |
 | **G8.1** The objective of this provision is to safeguard people from injury due to lack of *adequate* lighting. |  |
 | **FUNCTIONAL REQUIREMENT** |  |
-| **G8.2** Spaces within *buildings* used by people, shall be provided with *adequate* artificial lighting which, when activated in the absence of sufficient natural light, will enable safe movement. | Requirement G8.2 shall apply to:<br>- (a) All exitways in *Multi-unit Dwellings, Group Dwellings and Communal Residential, Communal Non-residential, Commercial* and *Industrial buildings*,<br>- (b) All access routes except those in Outbuildings and Ancillary buildings, and<br>- (c) All common spaces within *Multi-unit Dwellings, Group Dwellings*, and *Communal Residential* and *Communal Non- residential buildings*. |
+| **G8.2** Spaces within *buildings* used by people, shall be provided with *adequate* artificial lighting which, when activated in the absence of sufficient natural light, will enable safe movement. | Requirement G8.2 shall apply to:<br>- (a) All exitways in *Multi-unit Dwellings, Group Dwellings and Communal Residential,* (except *backcountry huts*) *Communal Non-residential, Commercial* and *Industrial buildings*,<br>- (b) All access routes except those in *Outbuildings* , *backcountry huts*, and *Ancillary buildings*, and<br>- (c) All common spaces within *Multi-unit Dwellings, Group Dwellings*, and *Communal Residential* (except *backcountry huts*) and *Communal Non- residential buildings*. |
 | **PERFORMANCE** |  |
 | **G8.3** *Illuminance* at floor level shall be no less than 20 lux. | Performance G8.3 does not apply during a failure of the main lighting, when the requirements in Clause [F6](#DLM162576) “Visibility in escape routes” apply. |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause G8.2 paragraph (a): amended, on 31 October 2008, by [regulation 11(1)](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644752) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
+- Schedule 1 clause G8.2 paragraph (b): amended, on 31 October 2008, by [regulation 11(2)](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644752) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
+- Schedule 1 clause G8.2 paragraph (c): amended, on 31 October 2008, by [regulation 11(3)](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644752) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
 - Clause G8.3 was amended, as from 21 June 2007, by regulation [6(5)](../2007/124-building-amendment-regulations-2007.md#DLM436835) Building Amendment Regulations 2007 (SR 2007/124) by substituting the limit on application.
 
 </details>
@@ -1503,7 +1555,7 @@ and includes any road.
 | **FUNCTIONAL REQUIREMENT** |  |
 | **G12.2** *Buildings* provided with water outlets, *sanitary fixtures*, or *sanitary appliances* must have safe and *adequate* water supplies. |  |
 | **PERFORMANCE** |  |
-| **G12.3.1** Water intended for human consumption, food preparation, utensil washing, or oral hygiene must be potable |  |
+| **G12.3.1** Water intended for human consumption, food preparation, utensil washing, or oral hygiene must be potable | Performance G12.3.1 does not apply to *backcountry huts*. |
 | **G12.3.2** A potable water supply system must be— |  |
 | (a) protected from contamination; and |  |
 | (b) installed in a manner that avoids the likelihood of contamination within the system and the *water main*; and |  |
@@ -1530,6 +1582,7 @@ and includes any road.
 - The limits on application to clause G12.1(d) were amended consequential on the Health Reforms (Transitional Provisions) Act 1993, as from 29 December 2000, by regulation 4(1) Building Amendment Regulations 2000 (SR 2000/119), by substituting the expression “section 47A of the Act” for the expression “section 25 of the Disabled Persons Community Welfare Act 1975”.
 - Clause G12.3.7 was amended, as from 22 December 1994, by regulation 11 Buildings Regulations 1992, Amendment No 1 (SR 1994/263) by substituting the word “legionella” for the word “legionalla”.
 - Clause G12 was substituted, as from 3 January 2002, by regulation 3(10) Building Amendment Regulations 2001 (SR 2001/374).
+- Schedule 1 clause G12.3.1: amended, on 31 October 2008, by [regulation 12](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644753) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
 
 </details>
 
@@ -1768,12 +1821,14 @@ Date of notification in *Gazette*: 16 August 2007.
 
 ### 1 General
 
-This is an eprint of the Building Regulations 1992. It incorporates all the amendments to the Building Regulations 1992 as at 30 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Building Regulations 1992. It incorporates all the amendments to the regulations as at 31 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Building (Building Code: Backcountry Huts) Amendment Regulations 2008](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644728) (SR 2008/358)
 
 [Building Amendment Regulations (No 2) 2007](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445321) (SR 2007/226)
