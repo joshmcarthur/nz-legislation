@@ -10,15 +10,15 @@ gazetted: "2007-09-20"
 
 # Financial Reporting Act (Overseas Companies) Exemption Notice 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/275-financial-reporting-act-overseas-companies-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/275-financial-reporting-act-overseas-companies-exemption-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/275-financial-reporting-act-overseas-companies-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/275/en/2008-05-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/275-financial-reporting-act-overseas-companies-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/275-financial-reporting-act-overseas-companies-exemption-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/275-financial-reporting-act-overseas-companies-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/275/en/2008-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 May 2008
+**Version as at:** 31 October 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Financial Reporting Act (Overseas Companies) Exemption Notice 2007 is administered by the Securities Commission.
+This notice is administered by the Securities Commission.
 
 Pursuant to [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -80,6 +80,11 @@ An exemption granted by this notice applies to the following accounting periods 
   - (viii) the [Securities Act (Overseas Companies) Exemption Notice 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/299-securities-act-overseas-companies-exemption-notice-2002.md) (or a notice that, with or without modification, replaces or corresponds to that notice); and
 - (d) has not offered and does not offer securities to the public in New Zealand otherwise than in reliance on 1 or more of the notices referred to in paragraph (c)
 
+**International Financial Reporting Standards** means—
+
+- (a) International Financial Reporting Standards and International Accounting Standards that have been issued or adopted by the International Accounting Standards Board in accordance with the constitution of the International Accounting Standards Committee Foundation; and
+- (b) final interpretations by the International Financial Reporting Interpretations Committee approved by the International Accounting Standards Board in accordance with that constitution
+
 **overseas GAAP**, in relation to an exempt issuer, means the accounting practice, principles, and standards of the specified jurisdiction in which the exempt issuer is incorporated, as specified in the third column of the [Schedule](#DLM973036)
 
 **overseas legislation**, in relation to an exempt issuer, means the legislation of the specified jurisdiction in which the exempt issuer is incorporated, as specified in the second column of the [Schedule](#DLM973036)
@@ -89,6 +94,12 @@ An exemption granted by this notice applies to the following accounting periods 
 **specified jurisdiction** means a jurisdiction specified in the first column of the [Schedule](#DLM973036).
 
 (2) Any term or expression that is defined in the Act and used, but not defined, in this notice has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(1) **International Financial Reporting Standards**: inserted, on 31 October 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/420-financial-reporting-act-overseas-companies-exemption-amendment-notice-2008.md) of the Financial Reporting Act (Overseas Companies) Exemption Amendment Notice 2008 (SR 2008/420).
+
+</details>
 
 <a id="DLM973034"></a>
 
@@ -116,6 +127,13 @@ The exemptions in [clause 6](#DLM973034) are subject to the conditions that—
 | --- | --- | --- |
 | United States of America | the Securities Exchange Act of 1934 (US) and the Code of Federal Regulations (US) | Generally accepted accounting practice in the United States of America |
 | United Kingdom | the Companies Act 1985 (UK) and the Companies Act 2006 (UK) | Generally accepted accounting principles in the United Kingdom or international accounting standards (within the meaning of Regulation (EC) No 1606/2002) |
+| Australia | the Corporations Act 2001 (Aust) | Australian equivalents to International Financial Reporting Standards |
+
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 31 October 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/420-financial-reporting-act-overseas-companies-exemption-amendment-notice-2008.md) of the Financial Reporting Act (Overseas Companies) Exemption Amendment Notice 2008 (SR 2008/420).
+
+</details>
 
 Dated at Wellington this 18th day of September 2007.
 
@@ -129,6 +147,10 @@ J Diplock,<br>Chairperson.
 
 ## Statement of reasons
 
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **[Financial Reporting Act (Overseas Companies) Exemption Amendment Notice 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/420-financial-reporting-act-overseas-companies-exemption-amendment-notice-2008.md)**.
+
 This notice, which comes into force on the day after the date of its notification in the *Gazette* and expires on 30 June 2012, exempts the directors of certain issuers incorporated in the United States of America and the United Kingdom from various provisions of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) (the **Act**).
 
 The effect of the exemptions is to provide relief to the directors of issuers incorporated in those jurisdictions that have offered or offer securities in New Zealand under the [Securities Act (Overseas Companies) Exemption Notice 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/299-securities-act-overseas-companies-exemption-notice-2002.md) or other overseas companies notices that correspond to that notice (the **overseas companies securities notices**) from the preparation, content, auditing, and filing requirements of the Act. These exemptions are granted on the conditions that the issuer prepares and publicly files financial statements that they are required to prepare under the financial reporting requirements of their respective jurisdictions.
@@ -141,6 +163,10 @@ The Securities Commission considers that it is appropriate to grant the exemptio
 - the exemptions address the particular circumstances of offers made under the overseas companies securities notices, which involves only transitory contact by overseas companies as issuers with New Zealand and provides relief from the ongoing financial reporting requirements triggered by the allotment of securities under those notices. The application of the exemptions is limited to overseas companies that are issuers by reason only of reliance on the overseas companies securities notices, and so it is not broader than is reasonably necessary to address the difficulties identified:
 - the Securities Commission has named the United States of America and the United Kingdom as specified jurisdictions in the [Schedule](#DLM973036) of this notice, taking into account the financial reporting obligations on listed companies (under law and any applicable stock exchange rules), the legal standing and enforcement of these obligations, and whether these financial reporting obligations provide New Zealand securities holders with adequate financial information about companies in which they invest, including public availability of financial reports prepared under the rules and laws of the relevant jurisdiction.
 
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **[Financial Reporting Act (Overseas Companies) Exemption Amendment Notice 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/420-financial-reporting-act-overseas-companies-exemption-amendment-notice-2008.md)**.
+
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 20 September 2007.
@@ -149,7 +175,7 @@ Date of notification in *Gazette*: 20 September 2007.
 
 ### 1 General
 
-This is a reprint of the Financial Reporting Act (Overseas Companies) Exemption Notice 2007. The reprint incorporates all the amendments to the Financial Reporting Act (Overseas Companies) Exemption Notice 2007 as at 5 May 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Reporting Act (Overseas Companies) Exemption Notice 2007. The reprint incorporates all the amendments to the notice as at 31 October 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -189,3 +215,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Financial Reporting Act (Overseas Companies) Exemption Amendment Notice 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/420-financial-reporting-act-overseas-companies-exemption-amendment-notice-2008.md) (SR 2008/420)
