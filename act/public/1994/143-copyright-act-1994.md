@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2008-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 31 October 2008
 
 **Assent:** 15 December 1994
 
@@ -71,13 +71,6 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 - (a) By or with the licence of the copyright owner; or
 - (b) Pursuant to section [62](#DLM346202) of this Act:
 
-**Broadcast** means a transmission, whether or not encrypted, of a programme by wireless communication, where the transmission is—
-
-- (a) Capable of being lawfully received, in New Zealand or elsewhere, by members of the public; or
-- (b) For presentation to members of the public in New Zealand or elsewhere;—
-
-and **broadcasting** has a corresponding meaning
-
 **Building** includes—
 
 - (a) Any fixed structure; and
@@ -85,10 +78,16 @@ and **broadcasting** has a corresponding meaning
 
 **Business** includes a trade or profession
 
+**CMI** or **copyright management information** has the meaning given to it in [section 226F](#DLM1706102)
+
 **Collective work** means—
 
 - (a) A work of joint authorship; or
 - (b) A work in which there are distinct contributions by different authors or in which works, or parts of works, of different authors are incorporated:
+
+**communicate** means to transmit or make available by means of a communication technology, including by means of a telecommunications system or electronic retrieval system, and **communication** has a corresponding meaning
+
+**communication work** means a transmission of sounds, visual images, or other information, or a combination of any of those, for reception by members of the public, and includes a broadcast or a cable programme
 
 **Compilation** includes—
 
@@ -108,10 +107,10 @@ and **broadcasting** has a corresponding meaning
 
 **Copying**—
 
-- (a) Means, in relation to any description of work, reproducing or recording the work in any material form; and
-- (b) Includes, in relation to a literary, dramatic, musical, or artistic work, storing the work in any medium by any means; and
+- (a) means, in relation to any description of work, reproducing, recording, or storing the work in any material form (including any digital format), in any medium and by any means; and
+- (b) *\[Repealed\]*
 - (c) Includes, in relation to an artistic work, the making of a copy in 3 dimensions of a two-dimensional work and the making of a copy in 2 dimensions of a three-dimensional work; and
-- (d) Includes, in relation to a film, television broadcast, or cable programme, the making of a photograph of the whole or any substantial part of any image forming part of the film, broadcast, or cable programme;—
+- (d) includes, in relation to a film or communication work, the making of a photograph of the whole or any substantial part of any image forming part of the film or communication work—
 
 and **copy** and **copies** have corresponding meanings
 
@@ -164,6 +163,12 @@ and **copy** and **copies** have corresponding meanings
 
 - (f) Any body, or class of body, that is not conducted for profit and that is approved by the Minister of Education as an educational establishment for the purposes of this Act by a notice published in the *Gazette*:
 
+**educational resource supplier** means any person—
+
+- (a) whose principal function is the copying of communication works and the supply of the copies it makes to educational establishments for educational purposes; and
+- (b) who does not conduct its business for profit; and
+- (c) who has been approved by the Minister of Education as an educational resource supplier for the purpose of this Act by a notice published in the *Gazette* and whose approval has not been revoked
+
 **Electronic** means actuated by electric, magnetic, electro-magnetic, electro-chemical, or electro-mechanical energy; and **in electronic form** means in a form usable only by electronic means
 
 **Employed** means employed under a contract of service or a contract of apprenticeship; and **employee**, **employer**, and **employment** have corresponding meanings
@@ -211,6 +216,11 @@ and **copy** and **copies** have corresponding meanings
 
 **International organisation** means an organisation the members of which include one or more states
 
+**Internet service provider** means a person who does either or both of the following things:
+
+- (a) offers the transmission, routing, or providing of connections for digital online communications, between or among points specified by a user, of material of the user’s choosing:
+- (b) hosts material on websites or other electronic retrieval systems that can be accessed by a user
+
 **Judicial proceedings** includes—
 
 - (a) Proceedings before any court, tribunal, or person having authority to decide any matter affecting a person's legal rights or liabilities; and
@@ -241,9 +251,9 @@ and for the purpose of this definition a **scheme** includes anything in the nat
   - (i) In the case of an unpublished work, when the work is made or, if the making of the work extends over a period, a substantial part of that period; and
   - (ii) In the case of a published work, when the work is first published or, if the author has died before that time, immediately before his or her death; and
 - (b) In relation to a sound recording or film, means when the work is made or, if the making of the work extends over a period, a substantial part of that period; and
-- (c) In relation to a broadcast, means when the broadcast is made; and
-- (d) In relation to a cable programme, means when the programme is included in a cable programme service; and
-- (e) In relation to a typographical arrangement of a published edition, means when the edition is first published:
+- (c) in relation to a communication work, means when the work is made or received in New Zealand; and
+- (d) in relation to a typographical arrangement of a published edition, means when the edition is first published
+- (e) *\[Repealed\]*
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -283,7 +293,7 @@ and for the purpose of this definition a **scheme** includes anything in the nat
 **Performance**, except in Part [9](#DLM346804) of this Act,—
 
 - (a) In the case of a literary work that is a lecture, address, speech, or sermon, includes delivery of that work; and
-- (b) In general, includes any mode of visual or acoustic presentation of a literary, dramatic, musical, or artistic work, including presentation of the work by means of a sound recording, film, broadcast, or cable programme:
+- (b) In general, includes any mode of visual or acoustic presentation of a literary, dramatic, musical, or artistic work, including presentation of the work by means of a sound recording, film, or communication work:
 
 **Photograph** means a recording of light or other radiation on any medium on which an image is produced or from which an image may by any means be produced; but does not include a film or part of a film
 
@@ -341,6 +351,12 @@ regardless of the medium on which the recording is made or the method by which t
 
 **Telecommunications system** means a system for conveying visual images, sounds, or other information by electronic means
 
+**TPM** or **technological protection measure** has the meaning given to it in [section 226](#DLM346899)
+
+**TPM work** has the meaning given to it in [section 226](#DLM346899)
+
+**TPM circumvention device** has the meaning given to it in [section 226](#DLM346899).
+
 **Transcript** means a written record of words spoken on a recording
 
 **Tribunal** means the Copyright Tribunal continued by section [205](#DLM346873) of this Act
@@ -363,82 +379,58 @@ regardless of the medium on which the recording is made or the method by which t
 
 Copyright, Designs and Patents Act 1988, ss 1(2), 3(1), 3(2), 4, 5(1), 6(1), 8(1), 16(1), 19(2), 21(3), 21(4), 92(1), 178 (UK); 1962 No 33 ss 2(1), 3(6), 3(8), 17(1), 24(5), 26(9), 36(1); [1989 No 44](../1989/44-public-finance-act-1989.md#DLM160808) s [2](../1989/44-public-finance-act-1989.md#DLM160819)
 
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **broadcast**: repealed, on 31 October 2008, by [section 4(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 2(1) **CMI** or **copyright management information**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 2(1) **communicate**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 2(1) **communication work**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 2(1) **copying** paragraph (a): substituted, on 31 October 2008, by [section 4(3)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 2(1) **copying** paragraph (b): repealed, on 31 October 2008, by [section 4(3)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 2(1) **copying** paragraph (d): substituted, on 31 October 2008, by [section 4(4)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 2(1) **educational resource supplier**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 2(1) **Internet service provider**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 2(1) **material time** paragraph (c): substituted, on 31 October 2008, by [section 4(5)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 2(1) **material time** paragraph (d): substituted, on 31 October 2008, by [section 4(5)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 2(1) **material time** paragraph (e): repealed, on 31 October 2008, by [section 4(5)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 2(1) **performance** paragraph (b): amended, on 31 October 2008, by [section 4(6)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 2(1) **TPM** or **technological protection measure**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 2(1) **TPM work**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 2(1) **TPM circumvention device**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
 <a id="DLM345891"></a>
 
-#### 3 Associated definitions for purposes of broadcasting
+#### 3 Associated definitions for communication works
 
-(1) For the purposes of this Act, an encrypted transmission shall be regarded as capable of being lawfully received by members of the public only if decoding equipment has been made available to members of the public by or with the authority of the person making the transmission or the person providing the contents of the transmission.
+(1) References in this Act to a person making a communication work are—
 
-(2) References in this Act to a programme, in relation to broadcasting, are to the visual images, sounds, or other information transmitted.
+- (a) to the person transmitting the communication work or making it available by means of a communication technology, if that person has responsibility to any extent for its contents; and
+- (b) any person who provides the contents of the work and who makes with the person communicating the work the arrangements necessary for its communication.
 
-(3) References in this Act to the person making a broadcast, broadcasting a work, or including a work in a broadcast are—
+(2) For the purposes of this Act, in the case of communicating a work by satellite transmission,—
 
-- (a) To the person transmitting the programme, if he or she has responsibility to any extent for its contents; and
-- (b) To any person providing the programme, when that person makes with the person transmitting it the arrangements necessary for its transmission.
+- (a) the place from which the work is communicated is the place from which the signals carrying the work are transmitted to the satellite; and
+- (b) the person communicating the work is the person who transmits those signals to the satellite.
 
-(4) For the purposes of this Act, in the case of a broadcast by satellite transmission,—
+<details><summary>Amendment history</summary>
 
-- (a) The place from which the broadcast is made is the place from which the signals carrying the broadcast are transmitted to the satellite; and
-- (b) The person making the broadcast is the person who transmits those signals to the satellite.
+- Section 3: substituted, on 31 October 2008, by [section 5](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122536) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 
-(5) References in this Act to the reception of a broadcast include reception of a broadcast relayed by means of a telecommunications system.
-
-Copyright, Designs and Patents Act 1988, s 6(2)-(5) (UK); Copyright Act 1968, s 22(6) (Aust).
+</details>
 
 <a id="DLM345892"></a>
 
 #### 4 Meaning of **cable programme service**, and associated definitions
 
-(1) In this Act, unless the context otherwise requires,—
+<details><summary>Amendment history</summary>
 
-**Cable programme** means any item included in a cable programme service
+- Section 4: repealed, on 31 October 2008, by [section 6](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122538) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 
-**Cable programme service** means a transmission service where the transmission is—
+</details>
 
-- (a) For reception at 2 or more places, either simultaneously or at different times, in response to requests by different users; or
-- (b) For presentation to members of the public;—
-
-but does not include a transmission service that is, or so far as it is, excepted by or under any provision of subsections [(2) to (4)](#DLM345892) of this section
-
-**Transmission service** means a service that consists wholly or mainly in sending visual images, sounds, or other information by means of a telecommunications system, otherwise than by wireless communication.
-
-(2) A cable programme service does not include—
-
-- (a) A transmission service or part of a transmission service of which it is an essential feature that while visual images, sounds, or other information are being transmitted, by means of a telecommunications system, by the person providing the service, there will or may be transmitted from each place of reception, by means of the same system or, as the case may be, the same part of the system, visual images, sounds, or other information (other than signals sent for the operation or control of the service) for reception by the person providing the service or other persons receiving it:
-- (b) A transmission service run for the purposes of a business where—
-  - (i) No person except the person carrying on the business is concerned in the control of the equipment used for the purposes of the telecommunications system through which the service operates; and
-  - (ii) Visual images, sounds, or other information are transmitted by the system solely for purposes internal to the running of the business and not by way of rendering a service or providing amenities for others; and
-  - (iii) The system is not connected to any other telecommunications system:
-- (c) A transmission service run by a single individual where—
-  - (i) All the equipment used for the purposes of the telecommunications system through which the service operates is under his or her control; and
-  - (ii) The visual images, sounds, or other information transmitted by the system are conveyed solely for his or her private and domestic purposes; and
-  - (iii) The system is not connected to any other telecommunications system:
-- (d) A transmission service where—
-  - (i) All the equipment used for the purposes of the telecommunications system through which the service operates is situated in, or connects, premises that are in the occupation of a single occupier; and
-  - (ii) The system is not connected to any other telecommunications system,—
-
-  except where the service operates as part of the amenities provided for residents or inmates of premises run as a business:
-
-- (e) A transmission service that is, or to the extent that it is, run for persons providing broadcasting or cable programme services or providing programmes for such services.
-
-(3) The Governor-General may, from time to time, by Order in Council, amend subsection [(2)](#DLM345892) of this section by—
-
-- (a) Varying any exclusion and making such transitional provisions in relation to the variation as appear to the Governor-General to be necessary; or
-- (b) Repealing any exclusion and making such transitional provisions in relation to the repeal as appear to the Governor-General to be necessary; or
-- (c) Adding a new exclusion.
-
-(4) Where any amendment is made to subsection [(2)](#DLM345892) of this section by an Order in Council made under subsection [(3)](#DLM345892) of this section, the amendment shall expire—
-
-- (a) On the date specified in the Order in Council for the expiry of the Order in Council; or
-- (b) At the end of a period of 5 years commencing with the day on which the amendment comes into force,—
-
-whichever is the earlier.
-
-(5) References in this Act to the inclusion of a cable programme in a cable programme service are to the transmission of the programme as part of the service.
-
-(6) References in this Act to the person including a work in a cable programme, including a work in a cable programme service, or including a cable programme in a cable programme service, are to the person providing the cable programme service.
-
-Copyright, Designs and Patents Act 1988 (UK), s 7(1) to (3), (5); 1962 No 33 s 2(4)
+*\[Repealed\]*
 
 <a id="DLM345899"></a>
 
@@ -450,13 +442,21 @@ Copyright, Designs and Patents Act 1988 (UK), s 7(1) to (3), (5); 1962 No 33 s 2
 
 - (a) In the case of a literary, dramatic, musical, or artistic work that is computer-generated, the person by whom the arrangements necessary for the creation of the work are undertaken:
 - (b) In the case of a sound recording or film, the person by whom the arrangements necessary for the making of the recording or film are undertaken:
-- (c) In the case of a broadcast, the person making the broadcast or, in the case of a broadcast that relays another broadcast by reception and immediate retransmission, the person making that other broadcast:
-- (d) In the case of a cable programme, the person providing the cable programme service in which the programme is included:
-- (e) In the case of a typographical arrangement of a published edition, the publisher.
+- (c) in the case of a communication work, the person who makes the communication work:
+- (d) in the case of a typographical arrangement of a published edition, the publisher.
+- (e) *\[Repealed\]*
 
 (3) The author of a work of any of the descriptions referred to in subsection [(2)](#DLM345899) of this section may be a natural person or a body corporate.
 
 Copyright, Designs and Patents Act 1988, s 9(1)-(3) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 5(2)(c): substituted, on 31 October 2008, by [section 7](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122539) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 5(2)(d): substituted, on 31 October 2008, by [section 7](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122539) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 5(2)(e): repealed, on 31 October 2008, by [section 7](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122539) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM345900"></a>
 
@@ -464,13 +464,19 @@ Copyright, Designs and Patents Act 1988, s 9(1)-(3) (UK)
 
 (1) In this Act, the term **work of joint authorship** means a work produced by the collaboration of 2 or more authors in which the contribution of each author is not distinct from that of the other author or authors.
 
-(2) A broadcast shall be treated as a work of joint authorship in any case where more than one person is to be taken as making the broadcast.
+(2) A communication work must be treated as a work of joint authorship in any case where more than 1 person is to be taken as making the communication work.
 
 (3) References in this Act to the author of a work shall be construed in relation to a work of joint authorship as a reference to all the authors of the work.
 
 (4) Where, in relation to a work of joint authorship, copyright would not exist in the work if one or more of the authors were the sole author or sole joint authors, the work shall be treated as if the other author or authors were the sole author or sole joint authors of the work.
 
 Copyright, Designs and Patents Act 1988, s 10 (UK); 1962 No 33 ss 12(3), (4), (6)
+
+<details><summary>Amendment history</summary>
+
+- Section 6(2): substituted, on 31 October 2008, by [section 8](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122540) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM345902"></a>
 
@@ -543,11 +549,11 @@ and **publish** has a corresponding meaning.
 
 - (a) In the case of a literary, dramatic, or musical work,—
   - (i) The performance of the work; or
-  - (ii) The broadcasting of the work or its inclusion in a cable programme service (otherwise than for the purposes of an electronic retrieval system):
+  - (ii) the communication of the work to the public (otherwise than for the purposes of an electronic retrieval system):
 - (b) In the case of any artistic work,—
   - (i) The exhibition of the work; or
   - (ii) The issue to the public of copies of a film including the work; or
-  - (iii) The broadcasting of the work or its inclusion in a cable programme service (otherwise than for the purposes of an electronic retrieval system):
+  - (iii) the communication of the work to the public (otherwise than for the purposes of an electronic retrieval system):
 - (c) In the case of an artistic work being—
   - (i) A sculpture; or
   - (ii) A work of architecture in the form of a building or a model for a building; or
@@ -557,11 +563,19 @@ and **publish** has a corresponding meaning.
 
 - (d) In the case of a sound recording or film,—
   - (i) The playing or showing of the work in public; or
-  - (ii) The broadcasting of the work or its inclusion in a cable programme service.
+  - (ii) the communication of the work to the public.
 
 (5) No account shall be taken for the purposes of this section of any unauthorised act.
 
 Copyright, Designs and Patents Act 1988, s 175(1), (3)-(6) (UK); 1962 No 33 s 3(1), (2), (5), (6)
+
+<details><summary>Amendment history</summary>
+
+- Section 10(4)(a)(ii): amended, on 31 October 2008, by [section 9(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122541) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 10(4)(b)(iii): amended, on 31 October 2008, by [section 9(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122541) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 10(4)(d)(ii): substituted, on 31 October 2008, by [section 9(3)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122541) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM345912"></a>
 
@@ -598,7 +612,7 @@ it shall be presumed until the contrary is proved that the object was made at a 
 
 (5) In this Act, an infringing copy includes a copy falling to be treated as an infringing copy under any of the following provisions of this Act:
 
-- (a) Section [85(4)](#DLM346230) (which relates to incidental recording for the purposes of a broadcast or cable programme):
+- (a) [section 85(4)](#DLM346230) (which relates to incidental recording for the purposes of a communication work):
 - (b) Section [93(1)](#DLM346242) (which relates to subsequent dealings with copies made under Part [3](#DLM345958) of this Act).
 
 (5A) An object that a person imports or proposes to import into New Zealand is not an infringing copy under subsection [(3)(b)](#DLM345914) if—
@@ -620,6 +634,7 @@ Copyright, Designs and Patents Act 1988 (UK), s 27; 1962 No 33 s 10(5); 1990 No 
 <details><summary>Amendment history</summary>
 
 - Subsection (3) was substituted, as from 19 May 1998, by section [5(1)](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426049) Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20). *See* section [9](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426053) of that Act as to there being no compensation for diminution in rights attaching to copyright.
+- Section 12(5)(a): substituted, on 31 October 2008, by [section 10](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122542) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Subsection (5A) was inserted, as from 19 May 1998, by section [5(2)](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426049) Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20). *See* section [9](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426053) of that Act as to there being no compensation for diminution in rights attaching to copyright.
 
 </details>
@@ -642,21 +657,27 @@ This Act binds the Crown.
 
 (1) Copyright is a property right that exists, in accordance with this Act, in original works of the following descriptions:
 
-- (a) Literary, dramatic, musical, or artistic works:
-- (b) Sound recordings:
-- (c) Films:
-- (d) Broadcasts:
-- (e) Cable programmes:
-- (f) Typographical arrangements of published editions.
+- (a) literary, dramatic, musical, or artistic works:
+- (b) sound recordings:
+- (c) films:
+- (d) communication works:
+- (e) typographical arrangements of published editions.
 
 (2) A work is not original if—
 
 - (a) It is, or to the extent that it is, a copy of another work; or
 - (b) It infringes the copyright in, or to the extent that it infringes the copyright in, another work.
 
-(3) A cable programme is not an original work if its inclusion in a cable programme service is by way of reception and immediate retransmission of a broadcast.
+(3) *\[Repealed\]*
 
 Copyright, Designs and Patents Act 1988, ss 1(1), 5(2), 6(6), 7(6), 8(2) (UK); 1962 No 33 ss 7(1), 13(1), 14(1), 15(1), 17(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 14(1): substituted, on 31 October 2008, by [section 11(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122543) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 14(3): repealed, on 31 October 2008, by [section 11(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122543) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM345922"></a>
 
@@ -681,7 +702,7 @@ Copyright, Designs and Patents Act 1988, s 3(2), (3) (UK)
 - (c) To perform the work in public:
 - (d) To play the work in public:
 - (e) To show the work in public:
-- (f) To broadcast the work or include the work in a cable programme service:
+- (f) to communicate the work to the public:
 - (g) To make an adaptation of the work:
 - (h) To do any of the acts referred to in any of paragraphs [(a) to (f)](#DLM345923) of this subsection in relation to an adaptation of the work:
 - (i) To authorise another person to do any of the acts referred to in any of paragraphs [(a) to (h)](#DLM345923) of this subsection.
@@ -689,6 +710,12 @@ Copyright, Designs and Patents Act 1988, s 3(2), (3) (UK)
 (2) Subsection [(1)](#DLM345923) of this section applies subject to Parts [3](#DLM345958) and [8](#DLM346670) of this Act.
 
 Copyright, Designs and Patents Act 1988, s 16(1), (4) (UK); 1962 No 33 ss 6(1), 7(3), 7(4), 13(5), 14(5), 17(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 16(1)(f): substituted, on 31 October 2008, by [section 12](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122544) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 ### Qualification for copyright
 
@@ -747,19 +774,18 @@ Copyright, Designs and Patents Act 1988 (UK), s 155; 1962 No 33 ss 7(2), 13(2), 
 
 <a id="DLM345928"></a>
 
-#### 20 Qualification by reference to place of transmission
+#### 20 Qualification by reference to origin of communication work
 
-(1) A broadcast qualifies for copyright if it is made from—
+A communication work qualifies for copyright if it is made from—
 
-- (a) A place in New Zealand; or
-- (b) A place in a prescribed foreign country.
+- (a) a place in New Zealand; or
+- (b) a place in a prescribed foreign country.
 
-(2) A cable programme qualifies for copyright if it is sent from—
+<details><summary>Amendment history</summary>
 
-- (a) A place in New Zealand; or
-- (b) A place in a prescribed foreign country.
+- Section 20: substituted, on 31 October 2008, by [section 13](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122545) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 
-Copyright, Designs and Patents Act 1988 (UK), s 156
+</details>
 
 ### Ownership of copyright
 
@@ -796,17 +822,15 @@ Copyright, Designs and Patents Act 1988, s 11 (UK); 1962 No 33 ss 9, 13(4), 14(4
 
 (3) If the work is of unknown authorship, copyright expires at the end of the period of 50 years from the end of the calendar year in which it is first made available to the public by an authorised act.
 
-(4) For the purposes of subsection [(3)](#DLM345932) of this section, the circumstances in which a work may be made available to the public include,—
+(4) For the purposes of subsection (3), the circumstances in which a work may be made available to the public include,—
 
-- (a) In the case of a literary, dramatic, or musical work,—
-  - (i) Performance in public:
-  - (ii) Being broadcast:
-  - (iii) Inclusion in a cable programme service:
-- (b) In the case of an artistic work,—
-  - (i) Exhibition in public:
-  - (ii) The playing or showing in public of a film that includes the work:
-  - (iii) Inclusion in a broadcast:
-  - (iv) Inclusion in a cable programme service.
+- (a) in the case of a literary, dramatic, or musical work,—
+  - (i) performance in public:
+  - (ii) communication to the public:
+- (b) in the case of an artistic work,—
+  - (i) exhibition in public:
+  - (ii) the playing or showing in public of a film that includes the work:
+  - (iii) communication to the public.
 
 (5) If—
 
@@ -827,6 +851,12 @@ subsection [(1)](#DLM345932) of this section does not apply to revive copyright 
 
 Copyright, Designs and Patents Act 1988, s 12 (UK); 1962 No 33 s 8(1)
 
+<details><summary>Amendment history</summary>
+
+- Section 22(4): substituted, on 31 October 2008, by [section 14](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122547) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
 <a id="DLM345933"></a>
 
 #### 23 Duration of copyright in sound recordings and films
@@ -838,31 +868,38 @@ Copyright, Designs and Patents Act 1988, s 12 (UK); 1962 No 33 s 8(1)
 
 whichever is the later.
 
-(2) For the purposes of subsection [(1)](#DLM345933) of this section, a sound recording or film is made available to the public when—
+(2) For the purposes of subsection (1), a sound recording or film is made available to the public when—
 
-- (a) The work is first—
-  - (i) Published; or
-  - (ii) Broadcast; or
-  - (iii) Included in a cable programme service; or
-- (b) In the case of a film or film sound track,—
-  - (i) The work is first shown in public; or
-  - (ii) The work is first played in public.
+- (a) the work is first—
+  - (i) published; or
+  - (ii) communicated to the public; or
+- (b) in the case of a film or film sound track,—
+  - (i) the work is first shown in public; or
+  - (ii) the work is first played in public.
 
 Copyright, Designs and Patents Act 1988, s 13 (UK); 1962 No 33 ss 13(3), 14(3)
 
+<details><summary>Amendment history</summary>
+
+- Section 23(2): substituted, on 31 October 2008, by [section 15](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122548) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
 <a id="DLM345934"></a>
 
-#### 24 Duration of copyright in broadcasts and cable programmes
+#### 24 Duration of copyright in communication works
 
-(1) Copyright in a broadcast or a cable programme expires at the end of the period of 50 years from the end of the calendar year in which the broadcast is made or the cable programme is included in a cable programme service.
+(1) Copyright in a communication work expires at the end of the period of 50 years from the end of the calendar year in which the communication work is first communicated to the public.
 
-(2) Copyright in a repeated broadcast or repeated cable programme expires at the same time as copyright in the initial broadcast or initial cable programme expires; and accordingly no copyright arises in respect of a repeated broadcast or repeated cable programme that is broadcast or, as the case requires, included in a cable programme service after the expiry of the copyright in the initial broadcast or, as the case requires, the initial cable programme.
+(2) Copyright in a repeated communication work expires at the same time as copyright in the initial communication work expires.
 
-(3) A repeated broadcast means a broadcast that is a repeat of a broadcast previously made.
+(3) There is no copyright in a repeated communication work that is communicated to the public after copyright in the initial communication work has expired.
 
-(4) A repeated cable programme means a cable programme previously included in a cable programme service.
+<details><summary>Amendment history</summary>
 
-Copyright, Designs and Patents Act 1988 (UK), s 14; 1962 No 33 ss 15(2), (3)
+- Section 24: substituted, on 31 October 2008, by [section 16](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122549) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM345935"></a>
 
@@ -1000,7 +1037,7 @@ Copyright, Designs and Patents Act 1988, s 18(1) (UK)
 
 (1) The performance of a work in public is a restricted act only in relation to a literary, dramatic, or musical work.
 
-(2) The playing or showing of a work in public is a restricted act only in relation to a sound recording, film, broadcast, or cable programme.
+(2) The playing or showing of a work in public is a restricted act only in relation to a sound recording, film, or communication work.
 
 (3) Where copyright in a work is infringed by the performance, playing, or showing of the work in public by means of apparatus for receiving visual images or sounds conveyed by electronic or other means,—
 
@@ -1013,17 +1050,23 @@ shall not be regarded as responsible for the infringement.
 
 Copyright, Designs and Patents Acts 1988, s 19(1), (3), (4) (UK)
 
+<details><summary>Amendment history</summary>
+
+- Section 32(2): amended, on 31 October 2008, by [section 17](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122551) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
 <a id="DLM345948"></a>
 
-#### 33 Infringement by broadcasting or inclusion in cable programme service
+#### 33 Infringement by communicating to public
 
-The broadcasting of a work or its inclusion in a cable programme service is a restricted act only in relation to—
+Communicating a work to the public is a restricted act in relation to every description of copyright work.
 
-- (a) A literary, dramatic, musical, or artistic work:
-- (b) A sound recording or film:
-- (c) A broadcast or cable programme.
+<details><summary>Amendment history</summary>
 
-Copyright, Designs and Patents Act 1988 (UK), s 20
+- Section 33: substituted, on 31 October 2008, by [section 18](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122552) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM345949"></a>
 
@@ -1051,7 +1094,7 @@ Copyright, Designs and Patents Act 1988, s 21(1), (2) (UK)
   - (i) in the case of a work that is a sound recording, film, or computer program to which subsection [(6)](#DLM345951) applies, that person knows or ought reasonably to know that the object is an infringing copy; or
   - (ii) in the case of other works, that person knows or has reason to believe that the object is an infringing copy; and
 - (b) the object was imported into New Zealand without a copyright licence; and
-- (c) the object was imported into New Zealand other than for that person's private or domestic use.
+- (c) the object was imported into New Zealand other than for that person's private and domestic use.
 
 (2) In civil proceedings for infringement of copyright under subsection [(1)](#DLM345951), in the case of a work that is a sound recording, film, or computer program to which subsection [(6)](#DLM345951) applies,—
 
@@ -1084,6 +1127,7 @@ Copyright, Designs and Patents Act 1988, s 22 (UK); 1962 No 33 ss 10(2), 18(2)
 <details><summary>Amendment history</summary>
 
 - Section 35 was substituted, as from 31 October 2003, by section [4](../2003/111-copyright-parallel-importation-of-films-and-onus-of-proof-amendment-act-2003.md#DLM220357) Copyright (Parallel Importation of Films and Onus of Proof) Amendment Act 2003 (2003 No 111).
+- Section 35(1)(c): amended, on 31 October 2008, by [section 19(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122554) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 35(3): substituted, on 12 April 2008, by [section 19(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122554) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 35(4): substituted, on 12 April 2008, by [section 19(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122554) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 35(5): substituted, on 12 April 2008, by [section 19(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122554) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
@@ -1120,9 +1164,15 @@ Copyright, Designs and Patents Act 1988, s 23 (UK); 1962 No 33 ss 10(3)-(4), 18(
 
 an object specifically designed or adapted for making copies of that work, knowing or having reason to believe that the object is to be used to make such infringing copies.
 
-(2) Copyright in a work is infringed by a person who, other than pursuant to a copyright licence, transmits the work by means of a telecommunications system (otherwise than by broadcasting or inclusion in a cable programme service), knowing or having reason to believe that infringing copies of the work will be made by means of the reception of the transmission in New Zealand or elsewhere.
+(2) Copyright in a work is infringed by a person who, other than under a copyright licence, communicates a work to 1 or more persons, knowing or having reason to believe that infringing copies will be made by means of the reception of the communication in New Zealand or elsewhere.
 
 Copyright, Designs and Patents Act 1988, s 24 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 37(2): substituted, on 31 October 2008, by [section 20](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122555) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM345955"></a>
 
@@ -1175,13 +1225,17 @@ Copyright, Designs and Patents Act 1988, s 28(4) (UK)
 
 (1) Copyright in a work is not infringed by—
 
-- (a) The incidental copying of the work in an artistic work, a sound recording, a film, a broadcast, or a cable programme; or
-- (b) The issue to the public of copies of an artistic work, the playing of a sound recording, the showing of a film, the making of a broadcast, or the inclusion of a cable programme in a cable programme service, in which a copyright work has been incidentally copied; or
-- (c) The issue to the public of copies of a sound recording, film, broadcast, or cable programme to which paragraph [(a)](#DLM345960) or paragraph [(b)](#DLM345960) of this subsection applies.
+- (a) the incidental copying of the work in an artistic work, a sound recording, a film, or a communication work; or
+- (b) the issue to the public of copies of an artistic work, the playing of a sound recording, the showing of a film, or the communication of a work to the public, in which a copyright work has been incidentally copied; or
+- (c) the issue to the public of copies of a sound recording, film, or communication work to which paragraph (a) or (b) applies.
 
-(2) For the purposes of subsection [(1)](#DLM345960) of this section, a musical work, words spoken or sung with music, or so much of a sound recording, broadcast, or cable programme as includes a musical work or such words, shall not be regarded as incidentally copied in another work if the musical work or, as the case requires, such words or that sound recording, broadcast, or cable programme is deliberately copied.
+(2) For the purposes of subsection (1), a musical work, words spoken or sung with music, or so much of a sound recording or communication work as includes a musical work or those words, must not be regarded as incidentally copied in another work if the musical work or the words, sound recording, or communication work is deliberately copied.
 
-Copyright, Designs and Patents Act 1988, s 31 (UK); 1962 No 33 s 20(3)
+<details><summary>Amendment history</summary>
+
+- Section 41: substituted, on 31 October 2008, by [section 21](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122556) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM345961"></a>
 
@@ -1189,11 +1243,17 @@ Copyright, Designs and Patents Act 1988, s 31 (UK); 1962 No 33 s 20(3)
 
 (1) Fair dealing with a work for the purposes of criticism or review, of that or another work or of a performance of a work, does not infringe copyright in the work if such fair dealing is accompanied by a sufficient acknowledgement.
 
-(2) Fair dealing with a work for the purposes of reporting current events by means of a sound recording, film, broadcast, or cable programme does not infringe copyright in the work.
+(2) Fair dealing with a work for the purpose of reporting current events by means of a sound recording, film, or communication work does not infringe copyright in the work.
 
 (3) Fair dealing with a work (other than a photograph) for the purposes of reporting current events by any means other than those referred to in subsection [(2)](#DLM345961) of this section does not infringe copyright in the work if such fair dealing is accompanied by a sufficient acknowledgement.
 
 Copyright, Designs and Patents Act 1988, s 30 (UK); 1962 No 33 ss 19(2), (3), 20(2), (3)
+
+<details><summary>Amendment history</summary>
+
+- Section 42(2): substituted, on 31 October 2008, by [section 22](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122558) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM345962"></a>
 
@@ -1211,9 +1271,33 @@ Copyright, Designs and Patents Act 1988, s 30 (UK); 1962 No 33 ss 19(2), (3), 20
 - (d) The effect of the copying on the potential market for, or value of, the work; and
 - (e) Where part of a work is copied, the amount and substantiality of the part copied taken in relation to the whole work.
 
-(4) Nothing in this section authorises the making of more than one copy of the same work, or the same part of a work, on any one occasion.
+(4) This section does not authorise the making of more than 1 copy of the same work, or the same part of a work, on any 1 occasion, but in this subsection **copy** does not include a non-infringing transient reproduction to which [section 43A](#DLM1704604) applies.
 
 Copyright, Designs and Patents Act 1988, s 29(1), (2) (UK); Copyright Act 1968, s 40(1), (2) (Aust); 1962 No 33 ss 19(1), (5), 20(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 43(4): substituted, on 31 October 2008, by [section 23](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122559) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+<a id="DLM1704604"></a>
+
+#### 43A Transient reproduction of work
+
+A reproduction of a work does not infringe copyright in the work if the reproduction—
+
+- (a) is transient or incidental; and
+- (b) is an integral and essential part of a technological process for—
+  - (i) making or receiving a communication that does not infringe copyright; or
+  - (ii) enabling the lawful use of, or lawful dealing in, the work; and
+- (c) has no independent economic significance.
+
+<details><summary>Amendment history</summary>
+
+- Section 43A: inserted, on 31 October 2008, by [section 24](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122561) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 ### Education
 
@@ -1255,6 +1339,8 @@ Copyright, Designs and Patents Act 1988, s 29(1), (2) (UK); Copyright Act 1968, 
 
 (4) If the effect of subparagraph [(i)](#DLM345964) or subparagraph [(ii)](#DLM345964) of subsection (3)(f) of this section would be that the whole of a work or edition is copied, those subparagraphs shall not apply and the copying that is permitted under subsection [(3)](#DLM345964) of this section shall be of no more than 50 percent of the whole work or edition.
 
+(4A) A copy of a work made in accordance with subsections (3) and (4) may be communicated to a person who is a student or other person who is to receive, is receiving, or has received, a lesson that relates to the work.
+
 (5) Copyright in an artistic work is not infringed by the copying, by means of a reprographic process or by any other means, of the whole or a part of that work if the artistic work is included within the part of any work or edition copied under subsection (3) of this section.
 
 (6) Where any part of a work or edition is copied under subsection [(3)](#DLM345964) of this section by or on behalf of an educational establishment,—
@@ -1270,16 +1356,43 @@ Copyright, Designs and Patents Act 1988, s 29(1), (2) (UK); Copyright Act 1968, 
 
 Copyright, Designs and Patents Act 1988, ss 32(1), 36(1) (UK)
 
+<details><summary>Amendment history</summary>
+
+- Section 44(4A): inserted, on 31 October 2008, by [section 25](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122563) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+<a id="DLM1704607"></a>
+
+#### 44A Storing copies for educational purposes
+
+(1) An educational establishment does not infringe copyright in a work that is made available on a website or other electronic retrieval system by storing a copy of the page or pages in which the work appears if—
+
+- (a) the material is stored for an educational purpose; and
+- (b) the material—
+  - (i) is displayed under a separate frame or identifier; and
+  - (ii) identifies the author (if known) and source of the work; and
+  - (iii) states the name of the educational establishment and the date on which the work was stored; and
+- (c) the material is restricted to use by authenticated users.
+
+(2) Subsection (1) does not apply, and the educational establishment does infringe copyright in the work, if the educational establishment knowingly fails to delete the stored material within a reasonable time after the material becomes no longer relevant to the course of instruction for which it was stored.
+
+(3) In subsection (1), **authenticated user** means a person who—
+
+- (a) is a participant in the course of instruction for which the material is stored; and
+- (b) can access the stored material only through a verification process that verifies that he or she is entitled to access the stored material.
+
+<details><summary>Amendment history</summary>
+
+- Section 44A: inserted, on 31 October 2008, by [section 26](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122565) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
 <a id="DLM345970"></a>
 
 #### 45 Copying for educational purposes of films and sound recordings
 
-(1) Copyright in—
-
-- (a) Any work that is a sound recording, film, broadcast, or cable programme; or
-- (b) Any work included in a sound recording, film, broadcast, or cable programme—
-
-is not infringed by the copying of that work in the circumstances set out in subsection [(2)](#DLM345970) of this section.
+(1) Copyright in any work that is a film, sound recording, or communication work, or any work included in a film, sound recording, or communication work, is not infringed by the copying of that work in the circumstances set out in subsection (2).
 
 (2) The circumstances referred to in subsection [(1)](#DLM345970) of this section are—
 
@@ -1320,6 +1433,12 @@ is not infringed by the copying of that work in the circumstances set out in sub
 
 Copyright, Designs and Patents Act 1988, s 32(2) (UK)
 
+<details><summary>Amendment history</summary>
+
+- Section 45(1): substituted, on 31 October 2008, by [section 27](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122568) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
 <a id="DLM345971"></a>
 
 #### 46 Anthologies for educational use
@@ -1358,21 +1477,48 @@ Copyright, Designs and Patents Act 1988, s 33 (UK); 1962 No 33 s 19(6)
 
 is not a performance in public for the purposes of section [32(1)](#DLM345947) of this Act.
 
-(2) The playing or showing, for the purposes of instruction, of a sound recording, film, broadcast, or cable programme before such an audience at an educational establishment is not a playing or showing of the work in public for the purposes of section [32(2)](#DLM345947) of this Act.
+(2) The playing or showing, for the purposes of instruction, of a sound recording, film, or communication work to the audience described in subsection (1) at an educational establishment is not a playing or showing of the work in public for the purposes of [section 32(2)](#DLM345947).
 
 (3) For the purposes of this section, a person shall not be treated as a person directly connected with the activities of an educational establishment by reason only that the person is a parent or guardian of a student at that educational establishment.
 
 Copyright, Designs and Patents Act 1988, s 34 (UK); 1962 No 33 s 21(5)
 
+<details><summary>Amendment history</summary>
+
+- Section 47(2): substituted, on 31 October 2008, by [section 28](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122569) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
 <a id="DLM345973"></a>
 
-#### 48 Recording by educational establishments of broadcasts and cable programmes
+#### 48 Copying and communication of communication work for educational purposes
 
-(1) A recording of a broadcast or cable programme, or a copy of such a recording, may be made by or on behalf of an educational establishment for the educational purposes of that establishment without infringing copyright in the broadcast or cable programme, or in any work included in it.
+(1) This section applies when a copy of a communication work is—
 
-(2) This section does not apply if or to the extent that licences authorising the recording of a broadcast or cable programme by or on behalf of an educational establishment are available under a licensing scheme and the educational establishment knew that fact.
+- (a) made or communicated by or on behalf of an educational establishment; or
+- (b) made and supplied by an educational resource supplier to an educational establishment.
 
-Copyright, Designs and Patents Act 1988, s 35(1), (2) (UK)
+(2) In any case to which subsection (1)(a) applies, the making or communication of a copy of the communication work by or on behalf of an educational establishment, and the subsequent communication of the copy within the educational establishment, does not infringe copyright in the communication work or in any work included in it if the copy is made or communicated for the educational establishment’s educational purposes.
+
+(3) In any case to which subsection (1)(b) applies, the making and supply of a copy of the communication work by an educational resource supplier does not infringe copyright in the communication work or in any work included in it if the copy is made and supplied for the educational purposes of the educational establishment to which it is supplied.
+
+(4) However, the exclusions from infringement of copyright in subsections (2) and (3) do not apply to—
+
+- (a) the copying of a communication work if or to the extent that—
+  - (i) licences authorising the copying of the communication work by or on behalf of educational establishments or by educational resource suppliers are available under a licensing scheme; and
+  - (ii) the educational establishment or the educational resource supplier, as the case may be, knew that fact; or
+- (b) the communication of a communication work if or to the extent that—
+  - (i) licences authorising the communication of the copy by or on behalf of educational establishments are available under a licensing scheme; and
+  - (ii) the educational establishment knew that fact; or
+- (c) the supply of a communication work by an educational resource supplier if or to the extent that—
+  - (i) licences authorising the supply of the communication work are available under a licensing scheme; and
+  - (ii) the educational resource supplier knew that fact.
+
+<details><summary>Amendment history</summary>
+
+- Section 48: substituted, on 31 October 2008, by [section 29](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122570) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM345974"></a>
 
@@ -1388,7 +1534,7 @@ Copyright, Designs and Patents Act 1988, s 32(3) (UK); 1962 No 33 s 21(4)(b)
 
 #### 50 Interpretation
 
-(1) In sections [51 to 56](#DLM345983) of this Act, unless the context otherwise requires,—
+(1) In sections [51 to 56C](#DLM345983), unless the context otherwise requires,—
 
 **Archive**—
 
@@ -1416,13 +1562,15 @@ Copyright, Designs and Patents Act 1988, s 32(3) (UK); 1962 No 33 s 21(4)(b)
 - (d) A library maintained by an educational establishment, government department, or local authority; or
 - (e) A library of any other class of library prescribed by regulations made under this Act, not being a library conducted for profit.
 
-(2) In sections [51 to 56](#DLM345983) of this Act, every reference to the librarian of a prescribed library or the archivist of an archive shall be read as including a person acting on behalf of the librarian or archivist.
+(2) In sections [51 to 56C](#DLM345983), every reference to the librarian of a prescribed library or the archivist of an archive shall be read as including a person acting on behalf of the librarian or archivist.
 
 Copyright, Designs and Patents Act 1988, s 37(6) (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 50(1): amended, on 31 October 2008, by [section 30](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122572) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 50(1) **prescribed library** paragraph (c): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 50(2): amended, on 31 October 2008, by [section 30](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122572) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 
 </details>
 
@@ -1441,7 +1589,15 @@ Copyright, Designs and Patents Act 1988, s 37(6) (UK)
 
 (4) This section does not apply to a literary work that is a computer program.
 
+(5) In this section, **copy** includes a digital copy, but in that case [section 56B](#DLM1704634) applies as well.
+
 Copyright, Designs and Patents Act 1988, s 39 (UK); 1962 No 33 s 21(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 51(5): added, on 31 October 2008, by [section 31](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122573) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM345984"></a>
 
@@ -1462,7 +1618,15 @@ without infringing copyright in the literary, dramatic, musical, or artistic wor
 
 (3) Where any person is supplied with, or otherwise comes into possession of, a copy made in accordance with this section, that person may use the copy only for the purposes of research or private study.
 
+(4) In this section, **copy** includes a digital copy, but in that case [section 56B](#DLM1704634) applies as well.
+
 Copyright, Designs and Patents Act 1988, s 38 (UK); 1962 No 33 s 21(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 52(4): added, on 31 October 2008, by [section 32](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122575) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM345985"></a>
 
@@ -1482,6 +1646,14 @@ without infringing copyright in the literary, dramatic, musical, or artistic wor
 (3) Where any person is supplied with, or otherwise comes into possession of, a copy made in accordance with this section, that person may use the copy only for the purposes of research or private study.
 
 (4) This section does not apply to a literary work that is a computer program.
+
+(5) In this section, **copy** includes a digital copy, but in that case [section 56C](#DLM1704636) applies as well.
+
+<details><summary>Amendment history</summary>
+
+- Section 53(5): added, on 31 October 2008, by [section 33](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122577) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM345986"></a>
 
@@ -1505,13 +1677,21 @@ without infringing copyright in the literary, dramatic, musical, or artistic wor
 
 (4) This section does not apply to a literary work that is a computer program.
 
+(5) In this section, **copy** includes a digital copy, but in that case [section 56C](#DLM1704636) applies as well.
+
 Copyright, Designs and Patents Act 1988, s 41 (UK); 1962 No 33 s 21(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 54(5): added, on 31 October 2008, by [section 34](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122579) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM345988"></a>
 
 #### 55 Copying by librarians or archivists to replace copies of works
 
-(1) The librarian of a prescribed library or the archivist of an archive may make a copy of any item in the collection of the library or archive for the purposes of—
+(1) The librarian of a prescribed library or the archivist of an archive may make a copy (other than a digital copy) of any item in the collection of the library or archive for the purposes of—
 
 - (a) Preserving or replacing that item by placing the copy in the collection of the library or archive in addition to or in place of the item; or
 - (b) Replacing in the collection of another prescribed library or archive an item that has been lost, destroyed, or damaged,—
@@ -1520,7 +1700,27 @@ without infringing copyright in any work included in the item.
 
 (2) Subsection [(1)](#DLM345988) of this section applies only where it is not reasonably practicable to purchase a copy of the item in question to fulfil the purpose.
 
+(3) The librarian of a prescribed library or the archivist of an archive may make a digital copy of any item (the **original item**) in the collection of the library or archive without infringing copyright in any work included in the item if—
+
+- (a) the original item is at risk of loss, damage, or destruction; and
+- (b) the digital copy replaces the original item; and
+- (c) the original item is not accessible by members of the public after replacement by the digital copy except for purposes of research the nature of which requires or may benefit from access to the original item; and
+- (d) it is not reasonably practicable to purchase a copy of the original item.
+
+(4) The librarian of a prescribed library or the archivist of an archive may make a digital copy of any item (the **original item**) in the collection of the library or archive without infringing copyright in any work included in the item if—
+
+- (a) the digital copy is used to replace an item in the collection of another prescribed library or archive that has been lost, damaged, or destroyed; and
+- (b) it is not reasonably practicable to purchase a copy of the original item.
+
 Copyright, Designs and Patents Act 1988, s 42 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 55(1): amended, on 31 October 2008, by [section 35(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122581) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 55(3): added, on 31 October 2008, by [section 35(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122581) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 55(4): added, on 31 October 2008, by [section 35(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122581) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM345989"></a>
 
@@ -1539,7 +1739,66 @@ Copyright, Designs and Patents Act 1988, s 42 (UK)
 
 (5) The provisions of this section do not apply to the sound archive maintained by Radio New Zealand Limited, the film archive maintained by Television New Zealand Limited, or the film archive maintained by the New Zealand Film Archive Incorporated.
 
+(6) In this section, **copy** includes a digital copy, but in that case [section 56B](#DLM1704634) applies as well.
+
 Copyright, Designs and Patents Act 1988, s 43 (UK); 1962 No 33 s 21(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 56(6): added, on 31 October 2008, by [section 36](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122584) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+<a id="DLM1704632"></a>
+
+#### 56A Library or archive may communicate digital copy to authenticated users
+
+(1) The librarian of a prescribed library or the archivist of an archive does not infringe copyright in a work by communicating a digital copy of the work to an authenticated user if the following conditions are met:
+
+- (a) the librarian or archivist has obtained the digital copy lawfully; and
+- (b) the librarian or archivist ensures that each user is informed in writing about the limits of copying and communication allowed by this Act, including that a digital copy of a work may only be copied or communicated by the user in accordance with the provisions of this Act; and
+- (c) the digital copy is communicated to the user in a form that cannot be altered or modified; and
+- (d) the number of users who access the digital copy at any one time is not more than the aggregate number of digital copies of the work that—
+  - (i) the library or the archive has purchased; or
+  - (ii) for which it is licensed.
+
+(2) In subsection (1), **authenticated user** means a person who—
+
+- (a) has a legitimate right to use the services of the library or archive; and
+- (b) can access the digital copy only through a verification process that verifies that the person is entitled to access the digital copy.
+
+<details><summary>Amendment history</summary>
+
+- Section 56A: inserted, on 31 October 2008, by [section 37](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122586) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+<a id="DLM1704634"></a>
+
+#### 56B Additional conditions for supply of copy of work in digital format by librarian or archivist under section 51, 52, or 56
+
+A copy of a work to which [section 51](#DLM345983), [52](#DLM345984), or [56](#DLM345989) applies must not be supplied in a digital format, by the librarian of a prescribed library or the archivist of an archive, to a person (**A**) unless the following conditions are also complied with:
+
+- (a) the librarian or archivist must give A, when the copy is supplied, a written notice that sets out the terms of use of the copy; and
+- (b) the librarian or archivist must, as soon as is reasonably practicable, destroy any additional copy made in the process of making the copy that is supplied to A.
+
+<details><summary>Amendment history</summary>
+
+- Section 56B: inserted, on 31 October 2008, by [section 37](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122586) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+<a id="DLM1704636"></a>
+
+#### 56C Additional condition for making digital copies under section 53 or 54
+
+A copy of a work to which [section 53](#DLM345985) or [54](#DLM345986) applies must not be supplied in a digital format to a library unless the librarian supplying the digital copy destroys, as soon as is reasonably practicable, any additional copy made in the process of making the copy that is supplied.
+
+<details><summary>Amendment history</summary>
+
+- Section 56C: inserted, on 31 October 2008, by [section 37](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122586) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM345990"></a>
 
@@ -1566,12 +1825,18 @@ the payment required is no more than a reasonable contribution towards the maint
 
 (1) An officer of the Parliamentary Library may, if the conditions contained in subsection [(3)](#DLM345992) of this section are complied with, supply to any member of Parliament a copy of a literary or dramatic work, and any artistic work included in that work, without infringing copyright in that literary, dramatic, or artistic work or the typographical arrangement of a published edition.
 
-(2) An officer of the Parliamentary Library may, if the conditions contained in subsection [(3)](#DLM345992) of this section are complied with, supply to any member of Parliament a recording of a broadcast or cable programme or a transcript of a recording of the broadcast or cable programme, without infringing copyright in the broadcast or cable programme or any work included in that broadcast or cable programme.
+(2) An officer of the Parliamentary Library may, if the conditions contained in subsection [(3)](#DLM345992) of this section are complied with, supply to any member of Parliament a recording of a communication work or a transcript of a recording of the communication work, without infringing copyright in the communication work or any work included in that communication work.
 
 (3) The conditions referred to in subsections [(1)](#DLM345992) and [(2)](#DLM345992) of this section are—
 
 - (a) That no member of Parliament is supplied on the same occasion with more than one copy or recording or transcript, as the case may be, of the same material; and
 - (b) That the copy or recording or transcript is required by that member of Parliament for the purposes of performing his or her duties as such a member.
+
+<details><summary>Amendment history</summary>
+
+- Section 58(2): amended, on 31 October 2008, by [section 38](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122599) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM345993"></a>
 
@@ -1744,24 +2009,31 @@ Copyright, Designs and Patents Act 1988, s 57 (UK)
 (1) Where a recording of spoken words is made, in writing or otherwise, for the purpose of—
 
 - (a) Reporting current events; or
-- (b) Broadcasting or including in a cable programme service the whole or part of the work,—
+- (b) communicating to the public the whole or part of the work,—
 
 it is not an infringement of copyright in the words as a literary work to use the recording or material taken from it (or to copy the recording, or any such material, and use the copy) for that purpose, if the conditions in subsection [(2)](#DLM346210) of this section are complied with.
 
 (2) The conditions referred to in subsection [(1)](#DLM346210) of this section are that—
 
-- (a) The recording is a direct record of the spoken words and is not taken from a previous recording or from a broadcast or cable programme; and
+- (a) The recording is a direct record of the spoken words and is not taken from a previous recording or from a communication work; and
 - (b) The making of the recording was not prohibited by the speaker and, where copyright already existed in the work, did not infringe copyright; and
 - (c) The use made of the recording or material taken from it is not of a kind prohibited by or on behalf of the speaker or copyright owner before the recording was made; and
 - (d) The use is by or with the authority of a person who is lawfully in possession of the recording.
 
 Copyright, Designs and Patents Act 1988, s 58 (UK)
 
+<details><summary>Amendment history</summary>
+
+- Section 68(1)(b): amended, on 31 October 2008, by [section 39(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122600) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 68(2)(a): amended, on 31 October 2008, by [section 39(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122600) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
 <a id="DLM346211"></a>
 
 #### 69 Provision of Braille copies of literary or dramatic works
 
-(1) A body prescribed by regulations made under this Act may, if the conditions contained in subsection [(2)](#DLM346211) of this section are complied with, make copies or adaptations of published literary or dramatic works for the purpose of providing persons who have a print disability with copies that are in Braille or otherwise modified for their special needs, without infringing copyright in those literary or dramatic works.
+(1) A body prescribed by regulations made under this Act may, if the conditions contained in subsection [(2)](#DLM346211) of this section are complied with, make or communicate copies or adaptations of published literary or dramatic works for the purpose of providing persons who have a print disability with copies that are in Braille or otherwise modified for their special needs, without infringing copyright in those literary or dramatic works.
 
 (2) The conditions referred to in subsection [(1)](#DLM346211) of this section are—
 
@@ -1780,15 +2052,27 @@ Copyright, Designs and Patents Act 1988, s 58 (UK)
 - (d) Is unable to focus or move his or her eyes; or
 - (e) Suffers a handicap with respect to visual perception.
 
+<details><summary>Amendment history</summary>
+
+- Section 69(1): amended, on 31 October 2008, by [section 40](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122601) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
 <a id="DLM346212"></a>
 
 #### 70 Public reading or recitation
 
 (1) The reading in public or recitation in public by one person of a reasonable extract from a published literary or dramatic work shall not be treated as a performance in public for the purposes of section [32(1)](#DLM345947) of this Act, if that reading or recitation is accompanied by a sufficient acknowledgement.
 
-(2) Copyright in a work is not infringed by the making of a sound recording, or the broadcasting or inclusion in a cable programme, of a reading or recitation that pursuant to subsection [(1)](#DLM346212) of this section is not treated as a performance in public, if the recording, broadcast, or cable programme consists mainly of material in relation to which it is not necessary to rely on that subsection.
+(2) Copyright in a work is not infringed by the making of a sound recording, or the communication to the public, of a reading or recitation that under subsection (1) is not treated as a performance in public, if the recording or communication work consists mainly of material in relation to which it is not necessary to rely on that subsection.
 
 Copyright, Designs and Patents Act 1988, s 59 (UK); 1962 No 33 s 19(8)
+
+<details><summary>Amendment history</summary>
+
+- Section 70(2): substituted, on 31 October 2008, by [section 41](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122602) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346213"></a>
 
@@ -1829,11 +2113,18 @@ Copyright, Designs and Patents Act 1988, s 61 (UK)
 
 - (a) Copying the work by making a graphic work representing it; or
 - (b) Copying the work by making a photograph or film of it; or
-- (c) Broadcasting, or including in a cable programme, a visual image of the work.
+- (c) communicating to the public a visual image of the work.
 
-(3) Copyright is not infringed by the issue to the public of copies, or the broadcasting or inclusion in a cable programme, of anything whose making was, under this section, not an infringement of copyright.
+(3) Copyright is not infringed by the issue to the public of copies, or the communication to the public, of anything the making of which was, under this section, not an infringement of copyright.
 
 Copyright, Designs and Patents Act 1988, s 62 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 73(2)(c): substituted, on 31 October 2008, by [section 42(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122603) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 73(3): substituted, on 31 October 2008, by [section 42(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122603) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346216"></a>
 
@@ -1963,6 +2254,77 @@ Copyright in a work (being a computer program, sound recording, or film) is not 
 
 Copyright Act 1968, s 43A (Aust)
 
+<a id="DLM1704652"></a>
+
+#### 80A Decompilation of computer program
+
+(1) The lawful user of a copy of a computer program expressed in a low level language does not infringe copyright in the program by decompiling it, if the conditions in subsection (2) are met.
+
+(2) The conditions referred to in subsection (1) are that—
+
+- (a) decompilation is necessary to obtain information necessary for the objective of creating an independent program that can be operated with the program decompiled or with another program; and
+- (b) the information obtained from the decompilation is not used for any purpose other than the objective referred to in paragraph (a).
+
+(3) In particular, the conditions in subsection (2) are not met if—
+
+- (a) the information necessary to create the independent program is readily available to the lawful user without decompiling the computer program; or
+- (b) the lawful user does not confine decompilation of the computer program strictly to the steps that are necessary to create an independent program; or
+- (c) the lawful user gives the information obtained from decompiling the computer program to any person when it is not necessary for creating an independent program to do so; or
+- (d) the lawful user uses the information obtained from decompiling the computer program to create a program that is substantially similar in its expression to the program that has been decompiled; or
+- (e) the lawful user uses the information obtained from decompiling the computer program to do any act that is restricted by copyright.
+
+(4) In this section, **decompile** means—
+
+- (a) to convert a computer program expressed in a low level language into a version expressed in a higher level language; or
+- (b) to copy the program as a necessary incident of converting it into that version.
+
+<details><summary>Amendment history</summary>
+
+- Section 80A: inserted, on 31 October 2008, by [section 43](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122604) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+<a id="DLM1704654"></a>
+
+#### 80B Copying or adapting computer program if necessary for lawful use
+
+(1) The lawful user of a computer program (**A**) does not infringe copyright in it by copying or adapting it, if—
+
+- (a) copying or adapting it is necessary for A’s lawful use of the program (for example, to correct an error in the program); and
+- (b) a properly functioning and error-free copy of the program is not available to A within a reasonable time at an ordinary commercial price.
+
+(2) This section does not apply to copying or adapting that is permitted under [section 80A](#DLM1704652) or [80C](#DLM1704656).
+
+<details><summary>Amendment history</summary>
+
+- Section 80B: inserted, on 31 October 2008, by [section 43](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122604) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+<a id="DLM1704656"></a>
+
+#### 80C Observing, studying, or testing of computer program
+
+The lawful user of a computer program (**A**) does not infringe copyright in it by observing, studying, or testing the functioning of the program in order to determine the ideas and principles that underlie any element of the program if A does so while performing the acts of loading, displaying, running, transmitting, or storing the program that A is entitled to do.
+
+<details><summary>Amendment history</summary>
+
+- Section 80C: inserted, on 31 October 2008, by [section 43](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122604) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+<a id="DLM1704658"></a>
+
+#### 80D Certain contractual terms relating to use of computer programs have no effect
+
+A term or condition in an agreement for the use of a computer program has no effect in so far as it prohibits or restricts any activity undertaken in accordance with [section 80A(2)](#DLM1704652) or [80B(1)](#DLM1704654).
+
+<details><summary>Amendment history</summary>
+
+- Section 80D: inserted, on 31 October 2008, by [section 43](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122604) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
 <a id="DLM346225"></a>
 
 #### 81 Playing of sound recordings for purposes of club, society, etc
@@ -1977,55 +2339,110 @@ Copyright Act 1968, s 43A (Aust)
 
 Copyright, Designs and Patents Act 1988, s 67 (UK); 1962 No 33 s 13(6)
 
-### Broadcasts and cable programmes
+<a id="DLM1704667"></a>
+
+#### 81A Copying sound recording for personal use
+
+(1) Copyright in a sound recording and in a literary or musical work contained in it is not infringed by copying the sound recording, if the following conditions are met:
+
+- (a) the sound recording is not a communication work or part of a communication work; and
+- (b) the copy is made from a sound recording that is not an infringing copy; and
+- (c) the sound recording is not borrowed or hired; and
+- (d) the copy is made by the owner of the sound recording; and
+- (e) that owner acquired the sound recording legitimately; and
+- (f) the copy is used only for that owner’s personal use or the personal use of a member of the household in which the owner lives or both; and
+- (g) no more than 1 copy is made for each device for playing sound recordings that is owned by the owner of the sound recording; and
+- (h) the owner of the sound recording retains the ownership of both the sound recording and of any copy that is made under this section.
+
+(2) For the avoidance of doubt, subsection (1) does not apply if the owner of the sound recording is bound by a contract that specifies the circumstances in which the sound recording may be copied.
+
+<details><summary>Amendment history</summary>
+
+- Section 81A: inserted, on 31 October 2008, by [section 44](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122619) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+### Communication works
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 31 October 2008, by [section 45](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122621) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346227"></a>
 
-#### 82 Recording for purposes of maintaining standards in broadcasts and cable programmes
+#### 82 Recording for purposes of maintaining standards in programmes
 
-The making of a recording of a broadcast or cable programme does not infringe copyright in the broadcast or cable programme, or in any work included in the broadcast or cable programme, if the recording is made by the author of the broadcast or cable programme solely for the purpose of checking on the maintenance of standards in programmes broadcast by the author or, as the case may be, cable programmes transmitted by the author.
+The author of a communication work does not infringe copyright in it, or in any work included in it, by recording it, if the recording is made and used solely for the purpose of checking on the maintenance of standards in communication works made by the author.
+
+<details><summary>Amendment history</summary>
+
+- Section 82: substituted, on 31 October 2008, by [section 45](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122621) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346228"></a>
 
 #### 83 Recording for purposes of complaining
 
-(1) The making of a recording of a broadcast or cable programme solely for the purpose of enabling the person who made the recording to prepare and despatch a complaint, including the recording, to any person or body having responsibility for dealing with complaints about the content of broadcasts or cable programmes or advertising contained in broadcasts or cable programmes does not infringe copyright in the broadcast or cable programme or in any work included in the broadcast or cable programme.
+(1) A person (**A**) does not infringe copyright in a communication work, or in any work included in it, by recording it or communicating it or both to a complaint authority, if the recording or the communication or both are done solely for the purpose of complaining to a complaint authority.
 
-(2) A recording that is—
+(2) However, subsection (1) does not apply, and A does infringe copyright in the communication work recorded and in any work included in the recording, if A retains the recording for any longer than is reasonably necessary to prepare and despatch the complaint.
 
-- (a) Made under subsection [(1)](#DLM346228) of this section; and
-- (b) Retained for any longer than is reasonably necessary to enable the person who made the recording to prepare and despatch the complaint—
+(3) If a person infringes copyright under subsection (2), the recording is treated as an infringing copy.
 
-infringes copyright in the broadcast or cable programme recorded and in any work included in the recording, and shall be treated as an infringing copy.
+(4) In this section and in [section 84](#DLM346229), **complaint authority** means any person or body that is responsible for dealing with complaints about the content of communication works, including the content of advertisements in communication works.
+
+<details><summary>Amendment history</summary>
+
+- Section 83: substituted, on 31 October 2008, by [section 45](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122621) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346229"></a>
 
 #### 84 Recording for purposes of time shifting
 
-(1) The making for private and domestic use of a recording of a broadcast or cable programme solely for the purpose of enabling the recording to be viewed or listened to at a more convenient time does not infringe copyright in the broadcast or cable programme or in any work included in the broadcast or cable programme.
+(1) A person (**A**) does not infringe copyright in a programme included in a communication work, or in any work included in it, by recording it, if—
 
-(2) A recording that is—
+- (a) A makes the recording solely for A’s personal use or the personal use of a member of the household in which A lives or both; and
+- (b) A makes the recording solely for the purpose of viewing or listening to the recording at a more convenient time; and
+- (c) the recording is not made from an on-demand service; and
+- (d) A has lawful access to the communication work at the time of making the recording.
 
-- (a) Made under subsection [(1)](#DLM346229) of this section; and
-- (b) Retained for any longer than is necessary—
-  - (i) To enable the recording to be viewed or listened to at a more convenient time; and
-  - (ii) If the person who viewed or listened to the recording wishes to make a complaint, to enable that person to prepare and despatch a complaint, including the recording, to any person or body having responsibility for dealing with complaints about the content of broadcasts or cable programmes or advertising contained in broadcasts or cable programmes—
+(2) However, subsection (1) does not apply, and A does infringe copyright in the communication work recorded and in any work included in the communication work, if—
 
-infringes copyright in the broadcast or cable programme recorded and in any work included in the recording, and shall be treated as an infringing copy.
+- (a) A retains the recording for any longer than is reasonably necessary for viewing or listening to the recording at a more convenient time; or
+- (b) in the event that the person who views or listens to the recording wishes to make a complaint to a complaint authority, A retains the recording for any longer than is reasonably necessary to prepare and despatch the complaint.
 
-Copyright, Designs and Patents Act 1988, s 70 (UK); 1962 No 33 s 15(4)(a), (b)
+(3) If a person infringes copyright under subsection (2), the recording is treated as an infringing copy.
+
+**Example**
+
+**Example**
+
+A records a movie to be screened on television because she will be at work when it screens. She watches the movie on the weekend and then later tapes over it. Provided the conditions in s 84(1) are met, the copy that A makes is not an infringing copy.
+
+B copies music from a streamed Internet audio service and keeps the copy as part of B’s music collection, in order to listen to it multiple times on demand. Copies made for the home library or collection in this way are infringing copies.
+
+<details><summary>Amendment history</summary>
+
+- Section 84: substituted, on 31 October 2008, by [section 45](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122621) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346230"></a>
 
-#### 85 Incidental recording for purposes of broadcast or cable programme
+#### 85 Incidental recording for purposes of communication
 
-(1) This section applies where, under an assignment or licence, a person is authorised to broadcast or include in a cable programme service—
+(1) This section applies where, under an assignment or a licence, a person is authorised to communicate the following works to the public:
 
-- (a) A literary, dramatic, or musical work, or an adaptation of such a work; or
-- (b) An artistic work; or
-- (c) A sound recording or film.
+- (a) a literary, dramatic, or musical work, or an adaptation of that work; or
+- (b) an artistic work; or
+- (c) a sound recording or film.
 
-(2) Where this section applies, the person so authorised may, without the consent of the copyright owner but only if the conditions contained in subsection [(3)](#DLM346230) of this section are complied with, do or authorise the doing of any of the following acts for the purposes of the broadcast or cable programme:
+(2) Where this section applies, the person so authorised may, without the consent of the copyright owner but only if the conditions contained in subsection [(3)](#DLM346230) of this section are complied with, do or authorise the doing of any of the following acts for the purposes of the communication work:
 
 - (a) In the case of a literary, dramatic, or musical work, or an adaptation of such a work, copy the work or adaptation by making a sound recording or film of the work or adaptation:
 - (b) In the case of an artistic work, copy the work by taking a photograph or making a film of the work:
@@ -2034,7 +2451,7 @@ Copyright, Designs and Patents Act 1988, s 70 (UK); 1962 No 33 s 15(4)(a), (b)
 (3) The conditions referred to in subsection [(2)](#DLM346230) of this section are—
 
 - (a) That the recording, film, photograph, or copy is not used for any other purpose; and
-- (b) That the recording, film, photograph, or copy is destroyed within 6 months of being first used for broadcasting the work or, as the case may be, including the work in a cable programme, unless the Minister has authorised the preservation of any recording, film, photograph, or copy in the records of a government department or in Archives New Zealand (Te Rua Mahara o te Kawanatanga) because of its documentary character or exceptional importance.
+- (b) That the recording, film, photograph, or copy is destroyed within 6 months of being first used for communicating the work to the public, unless the Minister has authorised the preservation of any recording, film, photograph, or copy in the records of a government department or in Archives New Zealand (Te Rua Mahara o te Kawanatanga) because of its documentary character or exceptional importance.
 
 (4) A recording, film, photograph, or copy made in accordance with this section shall be treated as an infringing copy—
 
@@ -2045,6 +2462,10 @@ Copyright, Designs and Patents Act 1988, s 68 (UK); 1962 No 33 s 19(9)-(10)
 
 <details><summary>Amendment history</summary>
 
+- Section 85 heading: amended, on 31 October 2008, by [section 46(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122629) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 85(1): substituted, on 31 October 2008, by [section 46(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122629) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 85(2): amended, on 31 October 2008, by [section 46(3)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122629) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 85(3)(b): amended, on 31 October 2008, by [section 46(4)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122629) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Subsection (3)(b) was amended, as from 21 April 2005, by section [67(1)](../2005/40-public-records-act-2005.md#DLM346105) Public Records Act 2005 (2005 No 40) by substituting “Archives New Zealand (Te Rua Mahara o te Kawanatanga)” for “the National Archives”.
 
 </details>
@@ -2053,17 +2474,13 @@ Copyright, Designs and Patents Act 1988, s 68 (UK); 1962 No 33 s 19(9)-(10)
 
 #### 86 Photographs of television broadcasts or cable programmes
 
-Copyright in—
+<details><summary>Amendment history</summary>
 
-- (a) A television broadcast or cable programme; or
-- (b) Any film included in that broadcast or programme—
+- Section 86: repealed, on 31 October 2008, by [section 47](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122630) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 
-is not infringed by the copying for private and domestic use of the whole or any part of an image forming part of the television broadcast or cable programme by—
+</details>
 
-- (c) The taking of a photograph of the image; or
-- (d) The making of a copy of such a photograph.
-
-Copyright, Designs and Patents Act 1988, s 71 (UK); 1962 No 33 s 15(4)(a)
+*\[Repealed\]*
 
 <a id="DLM346233"></a>
 
@@ -2130,40 +2547,61 @@ Copyright, Designs and Patents Act 1988, s 72 (UK)
 
 (3) This section does not apply if or to the extent that licences authorising the reception and immediate retransmission of a broadcast and any work included in the broadcast are available to the person providing the cable programme service under a licensing scheme and the person providing the cable programme service knew that fact.
 
+(4) For the purposes of this section only,—
+
+- (a) sections 3 and 4 of this Act before repeal by the [Copyright (New Technologies) Amendment Act 2008](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122500) continue to apply as if they had not been repealed and as if references in those provisions to ‘this Act’ were references to this section; and
+- (b) the definition of broadcast in section 2(1) of this Act before repeal by the [Copyright (New Technologies) Amendment Act 2008](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122500) continues to apply as if that definition had not been repealed.
+
 Copyright, Designs and Patents Act 1988, s 73 (UK); 1962 No 33 s 60
+
+<details><summary>Amendment history</summary>
+
+- Section 88(4): added, on 31 October 2008, by [section 49](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122637) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346235"></a>
 
-#### 89 Provision of subtitled copies of broadcast or cable programme
+#### 89 Provision of subtitled copies of communication work
 
-(1) A body prescribed by regulations made under this Act may, for the purpose of providing people who are deaf or hard of hearing, or physically or mentally handicapped in any other way, with copies that are subtitled or otherwise modified for their special needs, make copies of television broadcasts or cable programmes and issue copies to the public, without infringing any copyright in the broadcasts or programmes or works included in those broadcasts or programmes.
+(1) A body prescribed by regulation made under this Act may, for the purpose of providing people who are deaf or hard of hearing, or physically or mentally disabled in any other way, with copies that are subtitled or otherwise modified for their special needs, make copies of a communication work and issue copies to the public, without infringing any copyright in the communication work or in any work included in the communication work.
 
-(2) A body shall not be prescribed for the purposes of subsection [(1)](#DLM346235) of this section if it is established or conducted for profit.
+(2) A body must not be prescribed for the purposes of subsection (1) if it is established or conducted for profit.
 
-Copyright, Designs and Patents Act 1988, s 74 (UK)
+<details><summary>Amendment history</summary>
+
+- Section 89: substituted, on 31 October 2008, by [section 50](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122638) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346236"></a>
 
 #### 90 Recording for archival purposes
 
-(1) A recording of a broadcast or cable programme of a class prescribed by regulations made under this Act, or a copy of such a recording, may be made for the purpose of being placed in an archive maintained by a body prescribed by regulations made under this Act, without infringing copyright in the broadcast or programme or in any work included in the broadcast or programme.
+(1) A person (**A**) does not infringe copyright in a communication work, or in any work included in it, by recording it or making a copy of a recording of it, if—
+
+- (a) the communication work is in a class of communication work prescribed by regulations made under this Act; and
+- (b) A makes the recording or the copy for the purpose of placing it in an archive maintained by a body prescribed by regulations made under this Act.
 
 (2) A body shall not be prescribed for the purposes of subsection [(1)](#DLM346236) of this section if it is established or conducted for profit.
 
 Copyright, Designs and Patents Act 1988, s 75 (UK)
 
+<details><summary>Amendment history</summary>
+
+- Section 90(1): substituted, on 31 October 2008, by [section 51](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122640) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
 <a id="DLM346237"></a>
 
 #### 91 Recording by media monitors
 
-(1) A person who—
+(1) This section applies to a recording, or a transcript of a recording, of a communication work that consists wholly or substantially of news or reports or discussions of current events.
 
-- (a) Makes a recording of a broadcast or cable programme, being a broadcast or cable programme that consists wholly or substantially of news or reports or discussions of current events; or
-- (b) Makes a transcript of such a recording—
+(1A) The person who makes the recording or transcript does not infringe copyright in the communication work, or in any work included in the communication work, if the conditions in subsection (2) are complied with.
 
-does not infringe copyright in the broadcast or cable programme or in any work included in the broadcast or cable programme, if the conditions contained in subsection [(2)](#DLM346237) of this section are complied with.
-
-(2) The conditions referred to in subsection [(1)](#DLM346237) of this section are—
+(2) The conditions referred to in subsection (1A) of this section are—
 
 - (a) That the recording—
   - (i) Is played solely to enable the making of a transcript of it; and
@@ -2178,7 +2616,16 @@ does not infringe copyright in the broadcast or cable programme or in any work i
 
 (3) In subsection [(2)(d)](#DLM346237) of this section, the term **equitable remuneration** means a sum agreed by the person who makes the recording and the copyright owner or, in the absence of agreement, a sum determined by the Tribunal on an application under section [168](#DLM346803) of this Act.
 
-(4) This section does not apply if or to the extent that licences authorising the recording of broadcasts or cable programmes and the making of transcripts of the recordings are available under a licensing scheme and the person making the recording knew that fact.
+(4) This section does not apply if or to the extent that licences authorising the recording of the communication work and the making of transcripts of the recordings are available under a licensing scheme and the person making the recording knew that fact.
+
+<details><summary>Amendment history</summary>
+
+- Section 91(1): substituted, on 31 October 2008, by [section 52(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122642) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 91(1A): inserted, on 31 October 2008, by [section 52(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122642) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 91(2): amended, on 31 October 2008, by [section 52(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122642) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 91(4): amended, on 31 October 2008, by [section 52(3)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122642) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 ### Adaptations
 
@@ -2189,6 +2636,114 @@ does not infringe copyright in the broadcast or cable programme or in any work i
 An act that under this Act may be done without infringing copyright in a literary, dramatic, or musical work does not, where that work is an adaptation, infringe any copyright in the work from which the adaptation was made.
 
 Copyright, Designs and Patents Act 1988, s 76 (UK)
+
+### Internet service provider liability
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 October 2008, by [section 53](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122643) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+<a id="DLM1704696"></a>
+
+#### 92B Internet service provider liability if user infringes copyright
+
+(1) This section applies if a person (**A**) infringes the copyright in a work by using 1 or more of the Internet services of an Internet service provider to do a restricted act without the consent of the copyright owner.
+
+(2) Merely because A uses the Internet services of the Internet service provider in infringing the copyright, the Internet service provider, without more,—
+
+- (a) does not infringe the copyright in the work:
+- (b) must not be taken to have authorised A’s infringement of copyright in the work:
+- (c) subject to subsection (3), must not be subject to any civil remedy or criminal sanction.
+
+(3) However, nothing in this section limits the right of the copyright owner to injunctive relief in relation to A’s infringement or any infringement by the Internet service provider.
+
+(4) In subsections (1) and (2), **Internet services** means the services referred to in the definition of Internet service provider in [section 2(1)](#DLM345639).
+
+<details><summary>Amendment history</summary>
+
+- Section 92B: inserted, on 31 October 2008, by [section 53](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122643) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+<a id="DLM1704699"></a>
+
+#### 92C Internet service provider liability for storing infringing material
+
+(1) This section applies if—
+
+- (a) an Internet service provider stores material provided by a user of the service; and
+- (b) the material infringes copyright in a work (other than as a result of any modification by the Internet service provider).
+
+(2) The Internet service provider does not infringe copyright in the work by storing the material unless—
+
+- (a) the Internet service provider—
+  - (i) knows or has reason to believe that the material infringes copyright in the work; and
+  - (ii) does not, as soon as possible after becoming aware of the infringing material, delete the material or prevent access to it; or
+- (b) the user of the service who provided the material is acting on behalf of, or at the direction of, the Internet service provider.
+
+(3) A court, in determining whether, for the purposes of subsection (2), an Internet service provider knows or has reason to believe that material infringes copyright in a work, must take account of all relevant matters, including whether the Internet service provider has received a notice of infringement in relation to the infringement.
+
+(4) An Internet service provider who deletes a user’s material or prevents access to it because the Internet service provider knows or has reason to believe that it infringes copyright in a work must, as soon as possible, give notice to the user that the material has been deleted or access to it prevented.
+
+(5) Nothing in this section limits the right of the copyright owner to injunctive relief in relation to a user’s infringement or any infringement by the Internet service provider.
+
+<details><summary>Amendment history</summary>
+
+- Section 92C: inserted, on 31 October 2008, by [section 53](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122643) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+<a id="DLM1705000"></a>
+
+#### 92D Requirements for notice of infringement
+
+A notice referred to in [section 92C(3)](#DLM1704699) must—
+
+- (a) contain the information prescribed by regulations made under this Act; and
+- (b) be signed by the copyright owner or the copyright owner’s duly authorised agent.
+
+<details><summary>Amendment history</summary>
+
+- Section 92D: inserted, on 31 October 2008, by [section 53](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122643) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+<a id="DLM1705001"></a>
+
+#### 92E Internet service provider does not infringe copyright by caching infringing material
+
+(1) An Internet service provider does not infringe copyright in a work by caching material if the Internet service provider—
+
+- (a) does not modify the material; and
+- (b) complies with any conditions imposed by the copyright owner of the material for access to that material; and
+- (c) does not interfere with the lawful use of technology to obtain data on the use of the material; and
+- (d) updates the material in accordance with reasonable industry practice.
+
+(2) However, an Internet service provider does infringe copyright in a work by caching material if the Internet service provider does not delete the material or prevent access to it by users as soon as possible after the Internet service provider became aware that—
+
+- (a) the material has been deleted from its original source; or
+- (b) access to the material at its original source has been prevented; or
+- (c) a court has ordered that the material be deleted from its original source or that access to the material at its original source be prevented.
+
+(3) Nothing in this section limits the right of the copyright owner to injunctive relief in relation to a user’s infringement or any infringement by the Internet service provider.
+
+(4) In this section,—
+
+**cache** means the storage of material by an Internet service provider that is—
+
+- (a) controlled through an automated process; and
+- (b) temporary; and
+- (c) for the sole purpose of enabling the Internet service provider to transmit the material more efficiently to other users of the service on their request
+
+**original source** means the source from which the Internet service provider copied the material that is cached.
+
+<details><summary>Amendment history</summary>
+
+- Section 92E: inserted, on 31 October 2008, by [section 53](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122643) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 ### Subsequent dealings
 
@@ -2208,22 +2763,30 @@ it shall be treated as an infringing copy—
 - (c) For the purposes of the dealing referred to in paragraph [(b)](#DLM346242) of this subsection, unless that dealing is an authorised dealing; and
 - (d) For the purposes of any dealing that is subsequent to the dealing referred to in paragraph [(b)](#DLM346242) of this subsection, unless the first-mentioned dealing is an authorised dealing.
 
-(2) The provisions referred to in subsection [(1)](#DLM346242) of this section are as follows:
+(2) The provisions referred to in subsection (1) are as follows:
 
-- (a) Section [44](#DLM345964) (which relates to copying for educational purposes of literary, dramatic, musical, or artistic works or typographical arrangements):
-- (b) Section [45](#DLM345970) (which relates to copying for educational purposes of films and sound recordings):
-- (c) Section [48](#DLM345973) (which relates to recording by educational establishments of broadcasts and cable programmes):
-- (d) Section [49](#DLM345974) (which relates to things done for the purposes of an examination):
-- (e) Section [51](#DLM345983) (which relates to copying by librarians of parts of published works):
-- (f) Section [52](#DLM345984) (which relates to copying by librarians of articles in periodicals):
-- (g) Section [53](#DLM345985) (which relates to copying by librarians for users of other libraries):
-- (h) Section [55](#DLM345988) (which relates to copying by librarians or archivists to replace copies of works):
-- (i) Section [56](#DLM345989) (which relates to copying by librarians or archivists of certain unpublished works):
-- (j) Section [58](#DLM345992) (which relates to copying by the Parliamentary Library for members of Parliament):
-- (k) Section [69](#DLM346211) (which relates to the provision of Braille copies of literary or dramatic works):
-- (l) Section [83](#DLM346228) (which relates to recording for the purposes of complaining):
-- (m) Section [84](#DLM346229) (which relates to recording for the purposes of time shifting):
-- (n) Section [90](#DLM346236) (which relates to recording for archival purposes).
+- (a) [section 43A](#DLM1704604) (which relates to transient reproduction of work):
+- (b) [section 44](#DLM345964) (which relates to copying for educational purposes of literary, dramatic, musical, or artistic works or typographical arrangements):
+- (c) [section 44A](#DLM1704607) (which relates to storing for educational purposes):
+- (d) [section 45](#DLM345970) (which relates to copying for educational purposes of films and sound recordings):
+- (e) [section 48](#DLM345973) (which relates to recording by educational establishments of communication works):
+- (f) [section 49](#DLM345974) (which relates to things done for the purposes of an examination):
+- (g) [section 51](#DLM345983) (which relates to copying by librarians of parts of published works):
+- (h) [section 52](#DLM345984) (which relates to copying by librarians of articles in periodicals):
+- (i) [section 53](#DLM345985) (which relates to copying by librarians for users of other libraries):
+- (j) [section 55](#DLM345988) (which relates to copying by librarians or archivists to replace copies of works):
+- (k) [section 56](#DLM345989) (which relates to copying by librarians or archivists of certain unpublished works):
+- (l) [sections 56A to 56C](#DLM1704632) (which relate to access to and copying of works in digital format):
+- (m) [section 58](#DLM345992) (which relates to copying by the Parliamentary Library for members of Parliament):
+- (n) [section 69](#DLM346211) (which relates to the provision of Braille copies of literary or dramatic works):
+- (o) [section 80A](#DLM1704652) (which relates to the decompilation of computer programs):
+- (p) [section 80B](#DLM1704654) (which relates to copying or adapting computer programs if necessary for lawful use):
+- (q) [section 81A](#DLM1704667) (which relates to copying sound recordings for private and domestic use):
+- (r) [section 83](#DLM346228) (which relates to recording for the purposes of complaining):
+- (s) [section 84](#DLM346229) (which relates to recording for the purposes of time shifting):
+- (t) [section 90](#DLM346236) (which relates to recording for archival purposes):
+- (u) [section 92C](#DLM1704699) (which relates to Internet service provider liability for storing infringing material):
+- (v) [section 92E](#DLM1705001) (which relates to Internet service provider liability for caching infringing material).
 
 (3) In subsection [(1)](#DLM346242) of this section, the term **dealt with** means—
 
@@ -2231,6 +2794,12 @@ it shall be treated as an infringing copy—
 - (b) Offered or exposed for sale or hire in the course of a business.
 
 Copyright, Designs and Patents Act 1988, ss 32(5), 35(3), 36(5) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 93(2): substituted, on 31 October 2008, by [section 54](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122659) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346244"></a>
 
@@ -2251,7 +2820,7 @@ in the circumstances described in this section, but the right is not infringed u
 
 (2) The author of a literary work (other than words intended to be sung or spoken with music) or a dramatic work has the right to be identified as the author of the work whenever—
 
-- (a) The work is published commercially, performed in public, broadcast, or included in a cable programme; or
+- (a) The work is published commercially, performed in public, or communicated to the public; or
 - (b) Copies of a film or sound recording including the work are issued to the public.
 
 (3) The author of—
@@ -2278,7 +2847,7 @@ from which an adaptation is made has the right to be identified as the author of
 (6) The author of an artistic work has the right to be identified as the author of the work whenever—
 
 - (a) The work is published commercially or exhibited in public; or
-- (b) A visual image of the work is broadcast or included in a cable programme; or
+- (b) A visual image of the work is communicated to the public; or
 - (c) A film including a visual image of the work is shown in public; or
 - (d) Copies of such a film are issued to the public; or
 - (e) In the case of a sculpture, a work of architecture in the form of a building or a model for a building, or a work of artistic craftsmanship, copies of a graphic work representing the work, or of a photograph of the work, are issued to the public.
@@ -2287,10 +2856,18 @@ from which an adaptation is made has the right to be identified as the author of
 
 (8) The director of a film has the right to be identified as the director of the film whenever—
 
-- (a) The film is shown in public, broadcast, or included in a cable programme; or
+- (a) the film is shown in public or communicated to the public; or
 - (b) Copies of the film are issued to the public.
 
 Copyright, Designs and Patents Act 1988, s 77(1)-(6), (9) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 94(2)(a): amended, on 31 October 2008, by [section 55(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122660) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 94(6)(b): amended, on 31 October 2008, by [section 55(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122660) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 94(8)(a): substituted, on 31 October 2008, by [section 55(3)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122660) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346247"></a>
 
@@ -2302,11 +2879,17 @@ Copyright, Designs and Patents Act 1988, s 77(1)-(6), (9) (UK)
   - (i) In or on each copy published commercially or issued, as the case may be; or
   - (ii) If identification in or on each copy is not appropriate, in some other manner likely to bring his or her identity to the attention of a person acquiring a copy:
 - (b) In the case of identification on a building, to be identified by appropriate means visible to persons entering or approaching the building:
-- (c) In any other case, to be identified clearly and reasonably prominently in a manner likely to bring his or her identity to the attention of a person seeing or hearing the performance, exhibition, showing, broadcast, cable programme, graphic work, or photograph.
+- (c) In any other case, to be identified clearly and reasonably prominently in a manner likely to bring his or her identity to the attention of a person seeing or hearing the performance, exhibition, showing, communication work, graphic work, or photograph.
 
 (2) For the purposes of subsection [(1)](#DLM346247) of this section, if the author or director, in asserting his or her right to be identified, specifies a pseudonym, initials, or some other particular form of identification, that form shall be used, but, in any other case, any reasonable form of identification may be used.
 
 Copyright, Designs and Patents Act 1988, s 77(7)-(8) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 95(1)(c): amended, on 31 October 2008, by [section 56](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122661) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346248"></a>
 
@@ -2349,12 +2932,14 @@ Copyright, Designs and Patents Act 1988, s 78 (UK)
 
 (3) The right is not infringed by an act that, under any of the following provisions of this Act, would not infringe copyright in the work:
 
-- (a) Section [41](#DLM345960) (which relates to the incidental copying of a work in an artistic work, sound recording, film, broadcast, or cable programme):
-- (b) Section [42](#DLM345961) (which relates to criticism, review, and news reporting):
-- (c) Section [49](#DLM345974) (which relates to things done for the purposes of an examination):
-- (d) Section [59](#DLM345993) (which relates to parliamentary and judicial proceedings):
-- (e) Section [60](#DLM345994) (which relates to Royal commissions and statutory inquiries):
-- (f) Section [67](#DLM346209) (which relates to acts permitted on assumptions as to expiry of copyright or death of author in relation to anonymous or pseudonymous works).
+- (a) [section 41](#DLM345960) (which relates to incidental copying of a work):
+- (b) [section 42](#DLM345961) (which relates to criticism, review, and news reporting):
+- (c) [section 43A](#DLM1704604) (which relates to transient reproduction of work):
+- (d) [section 49](#DLM345974) (which relates to things done for the purposes of an examination):
+- (e) [section 59](#DLM345993) (which relates to parliamentary and judicial proceedings):
+- (f) [section 60](#DLM345994) (which relates to Royal commissions and statutory inquiries):
+- (g) [section 67](#DLM346209) (which relates to acts permitted on assumptions as to expiry of copyright or death of author in relation to anonymous or pseudonymous works):
+- (h) [section 81A](#DLM1704667) (which relates to copying sound recordings for private and domestic use).
 
 (4) The right does not apply in relation to any work made for the purpose of reporting current events.
 
@@ -2382,14 +2967,18 @@ unless the author or director has previously been identified as such in or on pu
 (8) The right does not apply in relation to—
 
 - (a) A film that is an advertisement; or
-- (b) A part of a film, where that part—
-  - (i) Appears incidentally in another film; or
-  - (ii) Is broadcast on television; or
-  - (iii) Is included in a cable programme,—
-
-  if that part is not a substantial part of the film.
+- (b) a part of a film, if that part—
+  - (i) appears incidentally in another film, or is included in a communication work; and
+  - (ii) is not a substantial part of the film.
 
 Copyright, Designs and Patents Act 1988, s 79 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 97(3): substituted, on 31 October 2008, by [section 57(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122662) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 97(8)(b): substituted, on 31 October 2008, by [section 57(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122662) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 ### Right to object to derogatory treatment of work
 
@@ -2421,7 +3010,7 @@ Copyright, Designs and Patents Act 1988, s 80(1)-(2), (8) (UK)
 
 (1) In the case of a literary, dramatic, or musical work, the right conferred by section [98(2)](#DLM346251) of this Act is infringed by a person who—
 
-- (a) Publishes commercially, performs in public, broadcasts, or includes in a cable programme a derogatory treatment of the work; or
+- (a) Publishes commercially, performs in public, or communicates to the public a derogatory treatment of the work; or
 - (b) Issues to the public copies of—
   - (i) A film or sound recording of; or
   - (ii) A film or sound recording that includes—
@@ -2430,7 +3019,7 @@ a derogatory treatment of the work.
 
 (2) In the case of an artistic work, the right conferred by section [98(2)](#DLM346251) of this Act is infringed by a person who—
 
-- (a) Publishes commercially or exhibits in public a derogatory treatment of the work, or broadcasts or includes in a cable programme a visual image of a derogatory treatment of the work; or
+- (a) Publishes commercially or exhibits in public a derogatory treatment of the work, or communicates to the public a visual image of a derogatory treatment of the work; or
 - (b) Shows in public a film that includes a visual image of a derogatory treatment of the work or issues to the public copies of such a film; or
 - (c) In the case of—
   - (i) A sculpture; or
@@ -2443,10 +3032,10 @@ a derogatory treatment of the work.
 
 (4) In the case of a film, the right conferred by section [98(2)](#DLM346251) of this Act is infringed by a person who—
 
-- (a) Shows in public, broadcasts, or includes in a cable programme a derogatory treatment of the film; or
+- (a) shows in public, or communicates to the public, a derogatory treatment of the film; or
 - (b) Issues to the public copies of a derogatory treatment of the film; or
 - (c) Along with the film,—
-  - (i) Plays in public, broadcasts, or includes in a cable programme; or
+  - (i) plays in public or communicates to the public; or
   - (ii) Issues to the public copies of—
 
   a derogatory treatment of the film sound-track.
@@ -2468,6 +3057,15 @@ an object that is, and that the person knows or has reason to believe is, a work
 (7) The right conferred by section [98(2)](#DLM346251) of this Act is infringed by a person who does an act described in subsection [(1)](#DLM346253) or subsection [(2)](#DLM346253) or subsection [(4)](#DLM346253) or subsection [(6)](#DLM346253) of this section or who authorises another person to do such an act.
 
 Copyright, Designs and Patents Act 1988, ss 80(3)-(7), 83 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 99(1)(a): amended, on 31 October 2008, by [section 58(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122663) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 99(2)(a): amended, on 31 October 2008, by [section 58(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122663) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 99(4)(a): substituted, on 31 October 2008, by [section 58(3)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122663) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 99(4)(c)(i): substituted, on 31 October 2008, by [section 58(4)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122663) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346254"></a>
 
@@ -2530,14 +3128,12 @@ unless the author—
 
 (3) The right is not infringed by any act done for the purpose of,—
 
-- (a) In relation to the broadcast of a film,—
-  - (i) Complying with a duty imposed under section [4](../1989/25-broadcasting-act-1989.md#DLM157413) of the [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364); or
-  - (ii) Avoiding the commission of an offence; or
-  - (iii) Complying with a duty imposed by or under any enactment; or
-- (b) In relation to the inclusion of a film in a cable programme service,—
-  - (i) Maintaining standards that are consistent with the observance of good taste and decency and the maintenance of law and order; or
-  - (ii) Avoiding the commission of an offence; or
-  - (iii) Complying with a duty imposed by or under any enactment—
+- (a) in relation to the communication of a film,—
+  - (i) complying with a duty imposed under [section 4](../1989/25-broadcasting-act-1989.md#DLM157413) of the Broadcasting Act 1989; or
+  - (ii) maintaining standards that are consistent with the observance of good taste and decency and the maintenance of law and order; or
+  - (iii) avoiding the commission of an offence; or
+  - (iv) complying with a duty imposed by or under any enactment—
+- (b) *\[Repealed\]*
 
 if,—
 
@@ -2560,15 +3156,23 @@ unless the director—
 - (a) Where the director is identified at the time of the act, there is a clear and reasonably prominent indication, given at the time of the act and appearing with the identification, that the film has been subjected to treatment to which the director has not consented; or
 - (b) Where the director has previously been identified in or on published copies of the work, there is a clear and reasonably prominent indication, given at the time of the act, that the film has been subjected to treatment to which the director has not consented.
 
-(6) The right is not infringed, in relation to the broadcast of a film or the inclusion of a film in a cable programme service, where the person making the broadcast or including the film in a cable programme service—
+(6) The right is not infringed, in relation to the communication of a film to the public, if the person (**A**) communicating the film—
 
-- (a) Makes such deletion or deletions from the film as is or are reasonably required to enable that person to—
-  - (i) Comply with guidelines followed by that person as to the programmes that may be shown in particular time periods; or
-  - (ii) Fit the film into the time scheduled to show it; or
-- (b) Broadcasts or transmits the film in separate parts because of its length; or
-- (c) Uses a clip of a film in an advertisement for the showing of a film.
+- (a) makes a deletion or any deletions from the film that is or are reasonably required to enable A to—
+  - (i) follow guidelines as to the programmes that may be shown in particular time periods; or
+  - (ii) fit the film into the time scheduled to show it; or
+- (b) communicates the film in separate parts because of its length; or
+- (c) uses a clip of a film in an advertisement for the showing of the film.
 
 Copyright, Designs and Patents Act 1988, ss 81, 82 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 101(3)(a): substituted, on 31 October 2008, by [section 59(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122664) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 101(3)(b): repealed, on 31 October 2008, by [section 59(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122664) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 101(6): substituted, on 31 October 2008, by [section 59(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122664) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 ### False attribution
 
@@ -2599,23 +3203,11 @@ Copyright, Designs and Patents Act 1988, ss 81, 82 (UK)
 
 knowing, or having reason to believe, that the attribution is false.
 
-(4) The right conferred by subsection [(2)](#DLM346257) of this section is infringed by a person who,—
+(4) A person (**A**) infringes a right under subsection (2) if—
 
-- (a) In the case of a literary, dramatic, or musical work,—
-  - (i) Performs the work in public; or
-  - (ii) Broadcasts the work; or
-  - (iii) Includes the work in a cable programme,—
-
-  accompanied by a false attribution; or
-
-- (b) In the case of a film,—
-  - (i) Shows the film in public; or
-  - (ii) Broadcasts the film; or
-  - (iii) Includes the film in a cable programme,—
-
-  accompanied by a false attribution,—
-
-knowing, or having reason to believe, that the attribution is false.
+- (a) A performs a literary, dramatic, or musical work in public, or shows a film to the public, or communicates the work or film to the public; and
+- (b) the work or film is accompanied by a false attribution; and
+- (c) A knows or has reason to believe that the attribution is false.
 
 (5) The right conferred by subsection [(2)](#DLM346257) of this section is infringed by—
 
@@ -2647,6 +3239,12 @@ knowing, or having reason to believe, that there is such an attribution and that
 
 Copyright, Designs and Patents Act 1988, s 84(1)-(5), (7) (UK); 1962 No 33 s 62(1), (2)
 
+<details><summary>Amendment history</summary>
+
+- Section 102(4): substituted, on 31 October 2008, by [section 60](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122666) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
 <a id="DLM346259"></a>
 
 #### 103 False representation as to literary, dramatic, or musical work
@@ -2657,7 +3255,7 @@ Copyright, Designs and Patents Act 1988, s 84(1)-(5), (7) (UK); 1962 No 33 s 62(
 
 (3) The right conferred by subsection [(2)](#DLM346259) of this section is infringed by a person who issues to the public copies of a literary, dramatic, or musical work in or on which there is a false representation, knowing or having reason to believe that the representation is false.
 
-(4) The right conferred by subsection [(2)](#DLM346259) of this section is infringed by a person who performs in public, broadcasts, or includes in a cable programme a literary, dramatic, or musical work, accompanied by a false representation, knowing or having reason to believe that the representation is false.
+(4) A person (**A**) infringes the right conferred by subsection (2) if A performs in public, or communicates to the public, a literary, dramatic, or musical work, accompanied by a false representation, and A knows or has reason to believe that the representation is false.
 
 (5) The right conferred by subsection [(2)](#DLM346259) of this section is infringed by—
 
@@ -2676,6 +3274,12 @@ knowing, or having reason to believe, that there is such a representation and th
 (7) The right conferred by subsection [(2)](#DLM346259) of this section is infringed by a person who does an act described in this section or who authorises another person to do such an act.
 
 Copyright, Designs and Patents Act 1988, s 84(8)(a) (UK); 1962 No 33 s 62(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 103(4): substituted, on 31 October 2008, by [section 61](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122668) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346261"></a>
 
@@ -2719,13 +3323,13 @@ Copyright, Designs and Patents Act 1988, s 84(6), (8)(b) (UK); 1962 No 33 s 62(4
 
 - (a) Not to have copies of the work issued to the public; and
 - (b) Not to have the work exhibited or shown in public; and
-- (c) Not to have the work broadcast or included in a cable programme.
+- (c) not to have the work communicated to the public.
 
 (2) Subject to subsection [(3)](#DLM346264) of this section, the right conferred by subsection [(1)](#DLM346264) of this section is infringed by a person who does an act of the kind described in paragraph [(a)](#DLM346264) or paragraph [(b)](#DLM346264) or paragraph [(c)](#DLM346264) of subsection (1) of this section.
 
 (3) The right conferred by subsection [(1)](#DLM346264) of this section is not infringed by an act that, under any of the following provisions of this Act, would not infringe copyright in the work:
 
-- (a) Section [41](#DLM345960) (which relates to the incidental copying of a work in an artistic work, film, broadcast or cable programme):
+- (a) Section [41](#DLM345960) (which relates to the incidental copying of a work in an artistic work, film, or communication work):
 - (b) Section [59](#DLM345993) (which relates to parliamentary and judicial proceedings):
 - (c) Section [60](#DLM345994) (which relates to Royal commissions and statutory inquiries):
 - (d) Section [66](#DLM346207) (which relates to acts done under statutory authority):
@@ -2734,6 +3338,13 @@ Copyright, Designs and Patents Act 1988, s 84(6), (8)(b) (UK); 1962 No 33 s 62(4
 (4) The right conferred by subsection [(1)](#DLM346264) of this section is infringed by a person who does an act described in subsection [(2)](#DLM346264) of this section or who authorises another person to do such an act.
 
 Copyright, Designs and Patents Act 1988, s 85 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 105(1)(c): substituted, on 31 October 2008, by [section 62(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122670) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 105(3)(a): amended, on 31 October 2008, by [section 62(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122670) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 ### Supplementary provisions
 
@@ -2866,28 +3477,55 @@ Copyright, Designs and Patents Act 1988, s 90(4), 92(2) (UK); 1962 No 33 s 56(4)
 
 #### 112 Warranty implied in certain licences
 
-(1) Where any person grants a licence for—
+(1) This section applies to a licence that has been granted for—
 
-- (a) The performance, broadcast, or inclusion in a cable programme of a copyright work that is a literary, dramatic, or musical work or a sound recording or film; or
-- (b) The inclusion of a copyright work that is an artistic work in a performance, broadcast, or cable programme,—
+- (a) the performance or communication to the public of a copyright work that is a literary, dramatic, or musical work or a sound recording or film; or
+- (b) the inclusion of a copyright work that is an artistic work in a performance or a communication work.
 
-there shall be implied a warranty in the licence either—
+(2) A warranty is implied in the licence that the person by whom or on whose behalf the licence is granted is—
 
-- (c) That the person by whom or on whose behalf the licence is granted is the owner of the copyright in the work, sound recording, or film that is the subject of the licence; or
-- (d) That the person by whom or on whose behalf the licence is granted is authorised to grant such a licence by the owner of the copyright in the work, sound recording, or film that is the subject of the licence.
+- (a) the owner of the copyright in the work, sound recording, or film that is the subject of the licence; or
+- (b) authorised to grant the licence by the copyright owner.
 
-(2) Where a court is satisfied that—
+<details><summary>Amendment history</summary>
 
-- (a) A person falsely claiming to be, or to have the licence of, the owner of the copyright in a literary, dramatic, musical, or artistic work or a sound recording or film has threatened or commenced proceedings designed to—
-  - (i) Prohibit a performance or broadcast of that work, sound recording, or film, or the inclusion of that work, sound recording, or film in a cable programme; or
-  - (ii) Claim damages in respect of a performance or broadcast of that work, recording, or film, or the inclusion of that work, recording, or film in a cable programme; and
-- (b) As a result of the threat or commencement of proceedings, the work, recording, or film has not been so performed, broadcast, or included in a cable programme,—
+- Section 112: substituted, on 31 October 2008, by [section 63](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122671) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 
-the court may award damages sufficient to recompense the person threatened or the defendant in such proceedings, as the case may be, or any other person interested in the proposed performance, broadcast, or cable programme, for any loss sustained because the performance, broadcast, or cable programme did not proceed.
+</details>
 
-(3) The provisions of this section shall have effect notwithstanding any provision to the contrary in any licence, and shall extend to all licences whether granted before or after the commencement of this Act.
+<a id="DLM1705812"></a>
 
-1962 No 33 s 63
+#### 112A Damages for falsely claiming copyright ownership or licence
+
+(1) This section applies if—
+
+- (a) a person (**A**) falsely claims to be, or to have been granted a licence by or on behalf of, the owner of the copyright in a literary, dramatic, musical, or an artistic work or a sound recording or film; and
+- (b) A has threatened or commenced proceedings for preventing, or claiming damages in respect of, a performance or communication to the public of the work, sound recording, or film (which in this section is called the **event**); and
+- (c) as a result of the threat or commencement of proceedings, the event has not taken place.
+
+(2) A court may award damages to compensate any of the following persons for any loss sustained because the event did not take place:
+
+- (a) in the case of a threat of proceedings, the person to whom A made the threat:
+- (b) in the case of the commencement of proceedings, a defendant:
+- (c) any other person interested in the event.
+
+<details><summary>Amendment history</summary>
+
+- Section 112A: inserted, on 31 October 2008, by [section 63](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122671) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+<a id="DLM1705815"></a>
+
+#### 112B Provisions of sections 112 and 112A to have effect no matter what licence says
+
+The provisions of [sections 112](#DLM346274) and [112A](#DLM1705812) have effect no matter what any licence may say, and extend to all licences whether granted before or after the commencement of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 112B: inserted, on 31 October 2008, by [section 63](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122671) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 ### Transmission of copyright
 
@@ -3202,16 +3840,23 @@ the statement shall be admissible as evidence of the facts stated and shall be p
 
 (4) The presumptions created in subsections [(1) to (3)](#DLM346298) of this section apply in proceedings relating to an infringement alleged to have occurred before the date on which the copies were issued to the public in the same manner as they apply in proceedings relating to an infringement alleged to have occurred after the date on which the copies were issued to the public.
 
-(5) In proceedings brought under this Act with respect to a film, where the film as shown in public, broadcast, or included in a cable programme bears a statement—
+(5) In proceedings brought under this Act with respect to a film, where the film as shown in public or communicated to the public bears a statement—
 
 - (a) That a named person was the author or director of the film; or
 - (b) That a named person was the owner of copyright in the film immediately after it was made,—
 
 the statement shall be admissible as evidence of the facts stated and shall be presumed to be correct until the contrary is proved.
 
-(6) The presumption created by subsection [(5)](#DLM346298) of this section applies in proceedings relating to an infringement alleged to have occurred before the date on which the film was shown in public, broadcast, or included in a cable programme in the same manner as it applies in proceedings relating to an infringement alleged to have occurred after the date on which the film was shown in public, broadcast, or included in a cable programme.
+(6) The presumption created by subsection [(5)](#DLM346298) of this section applies in proceedings relating to an infringement alleged to have occurred before the date on which the film was shown in public or communicated to the public in the same manner as it applies in proceedings relating to an infringement alleged to have occurred after the date on which the film was shown in public or communicated to the public.
 
 Copyright, Designs and Patents Act 1988, s 105 (UK); 1962 No 33 s 27(7)
+
+<details><summary>Amendment history</summary>
+
+- Section 128(5): amended, on 31 October 2008, by [section 64(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122678) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 128(6): amended, on 31 October 2008, by [section 64(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122678) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346299"></a>
 
@@ -3225,7 +3870,7 @@ Copyright, Designs and Patents Act 1988, s 106 (UK)
 
 #### 130 Unjustified proceedings
 
-(1) Where a person brings proceedings alleging an infringement of copyright, a court may, on the application of any person against whom the proceedings are brought,—
+(1) Where a person brings proceedings alleging an infringement of copyright or a contravention of [section 226A](#DLM1705876), a court may, on the application of any person against whom the proceedings are brought,—
 
 - (a) Make a declaration that the bringing of proceedings was unjustified:
 - (b) Make an order for the payment of damages for any loss suffered by the person against whom the proceedings are brought.
@@ -3235,6 +3880,12 @@ Copyright, Designs and Patents Act 1988, s 106 (UK)
 (3) Nothing in this section makes a barrister or solicitor of the High Court of New Zealand liable to any proceedings under this section in respect of any act done in his or her professional capacity on behalf of a client.
 
 [1994 No 116](116-layout-designs-act-1994.md#DLM341480) s [40](116-layout-designs-act-1994.md#DLM342181); Copyright, Designs and Patents Act 1988, s 253 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 130(1): amended, on 31 October 2008, by [section 65](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122679) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 ### Offences
 
@@ -3270,7 +3921,7 @@ knowing that the object is to be used to make infringing copies for sale or hire
 
 knowing that copyright in the work or, as the case requires, the sound recording or film would be infringed by that performance or, as the case requires, that playing or that showing.
 
-(4) Nothing in subsection [(3)](#DLM346602) of this section applies in respect of infringement of copyright by the reception of a broadcast or cable programme.
+(4) Nothing in subsection [(3)](#DLM346602) of this section applies in respect of infringement of copyright by the reception of a communication work.
 
 (5) Every person who commits an offence against this section is liable on conviction—
 
@@ -3287,6 +3938,7 @@ Copyright, Designs and Patents Act 1988, s 107 (UK); 1962 No 33 s 28(1)-(3), (5)
 
 <details><summary>Amendment history</summary>
 
+- Section 131(4): amended, on 31 October 2008, by [section 66](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122680) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Subsection (5) was substituted, as from 19 May 1998, by section [6(1)](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426050) Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20). *See* section [9](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426053) of that Act as to there being no compensation for diminution in rights attaching to copyright.
 - Subsection (5) was amended, as from 20 August 2003, by section [201](../2002/49-trade-marks-act-2002.md#DLM165256) Trade Marks Act 2002 (2002 No 49) by omitting “summary”. *See* clause [2](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202864) [Trade Marks Act 2002 Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202859) (SR 2003/188).
 - Subsection (5)(a) and (5)(b) was amended, as from 20 August 2003, by section [201](../2002/49-trade-marks-act-2002.md#DLM165256) Trade Marks Act 2002 (2002 No 49) by substituting “5 years” for “3 months”. *See* clause [2](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202864) [Trade Marks Act 2002 Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202859) (SR 2003/188).
@@ -3757,7 +4409,13 @@ Neither the Crown nor the Chief Executive nor any Customs officer shall be liabl
 - (a) A single collective work or collective works of which the authors are the same; or
 - (b) Works made by or by employees of, or commissioned by, a single individual, firm, company, or group of companies.
 
-(2) For the purposes of subsection [(1)](#DLM346671) of this section, a group of companies means a holding company and its subsidiaries within the meaning of sections 158 and 158A of the Companies Act 1955 or sections [5](../1993/105-companies-act-1993.md#DLM319999) and [6](../1993/105-companies-act-1993.md#DLM320101) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), as the case may be.
+(2) In subsection (1), **group of companies** means a holding company and its subsidiaries as defined in [sections 5](../1993/105-companies-act-1993.md#DLM319999) and [6](../1993/105-companies-act-1993.md#DLM320101) of the Companies Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 147(2): substituted, on 31 October 2008, by [section 67](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122681) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 ### References and applications with respect to licensing schemes
 
@@ -3771,20 +4429,29 @@ Sections [149 to 155](#DLM346676) of this Act apply to—
   - (i) Are operated by licensing bodies; and
   - (ii) Relate to copyright in literary, dramatic, musical, or artistic works, or films, or film sound-tracks when accompanying a film; and
   - (iii) Cover works of more than one author; and
-  - (iv) Relate to licences for copying the work or performing, showing, or playing the work in public or broadcasting the work or including the work in a cable programme:
-- (b) All licensing schemes in relation to copyright in sound recordings (other than film sound-tracks when accompanying a film), broadcasts, or cable programmes, or the typographical arrangement of published editions:
+  - (iv) relate to licences for copying the work or performing, showing, or playing the work in public or communicating the work to the public:
+- (b) All licensing schemes in relation to copyright in sound recordings (other than film sound-tracks when accompanying a film), communication works, or the typographical arrangement of published editions:
 - (c) All licensing schemes that—
   - (i) Relate to copyright in computer programs, sound recordings, or films; and
   - (ii) Relate to licences for the rental of copies of works of those descriptions to the public:
 - (d) All licensing schemes that authorise—
   - (i) Copying of literary, dramatic, musical, or artistic works or the typographical arrangements of published editions by or on behalf of educational establishments; or
   - (ii) Copying in the circumstances set out in section [45(4)](#DLM345970) of this Act; or
-  - (iii) Recording in the circumstances set out in sections [48(1)](#DLM345973) and [91(2)](#DLM346237) of this Act; or
-  - (iv) The inclusion in a cable programme service of a broadcast made from a place in New Zealand by reception and immediate retransmission;—
+  - (iii) recording in the circumstances set out in [sections 48(1)](#DLM345973) and [91(2)](#DLM346237);—
+  - (iv) *\[Repealed\]*
 
 and in those sections the term **licensing scheme** means a licensing scheme of any of those descriptions.
 
 Copyright, Designs and Patents Act 1988, s 117 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 148(a)(iv): substituted, on 31 October 2008, by [section 68(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122683) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 148(b): amended, on 31 October 2008, by [section 68(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122683) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 148(d)(iii): substituted, on 31 October 2008, by [section 68(3)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122683) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 148(d)(iv): repealed, on 31 October 2008, by [section 68(3)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122683) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 ### References with respect to licensing schemes
 
@@ -3945,14 +4612,21 @@ Sections [157 to 160](#DLM346687) of this Act apply to the following description
 - (a) Licences that—
   - (i) Relate to copyright in literary, dramatic, musical, or artistic works, or films, or film sound-tracks when accompanying a film; and
   - (ii) Cover works of more than one author; and
-  - (iii) Authorise the copying of the work or the performance, showing, or playing of the work in public or the broadcasting of the work or the inclusion of the work in a cable programme:
-- (b) Any licence relating to copyright in a sound recording (other than a film sound-track when accompanying a film), broadcast, or cable programme, or the typographical arrangement of a published edition:
+  - (iii) authorise the copying of the work or the performance, showing, or playing of the work in public or the communication of the work to the public:
+- (b) Any licence relating to copyright in a sound recording (other than a film sound-track when accompanying a film), communication work, or the typographical arrangement of a published edition:
 - (c) All licences relating to copyright in computer programs, sound recordings, or films, so far as the licences relate to the rental of copies to the public:
 - (d) Licences that authorise the copying of literary, dramatic, musical, or artistic works or the typographical arrangements of published editions by or on behalf of educational establishments;—
 
 and in those sections the term **licence** means a licence of any of those descriptions.
 
 Copyright, Designs and Patents Act 1988, s 124 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 156(a)(iii): substituted, on 31 October 2008, by [section 69(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122684) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 156(b): amended, on 31 October 2008, by [section 69(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122684) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346687"></a>
 
@@ -4055,24 +4729,26 @@ Copyright, Designs and Patents Act 1988, s 130 (UK)
 
 <a id="DLM346694"></a>
 
-#### 163 Licences for educational establishments in respect of works included in broadcasts or cable programmes
+#### 163 Licences for educational establishments in respect of works included in communication works
 
-(1) This section applies to references or applications made under this Part of this Act in relation to licences for—
+(1) This section applies to references or applications made under this Part in relation to licences for—
 
-- (a) The recording, by or on behalf of educational establishments, of broadcasts or cable programmes that include copyright works; or
-- (b) The making of copies of such recordings,—
+- (a) the recording, for educational purposes, by or on behalf of educational establishments, of communication works that include copyright works; or
+- (b) making copies of those recordings for educational purposes.
 
-for educational purposes.
+(2) When this section applies, the Tribunal must, in considering what charges (if any) should be paid for a licence, have regard to the extent to which the owners of the copyright in the works included in the communication work have already received, or are entitled to receive, payment in respect of their inclusion.
 
-(2) Where this section applies, the Tribunal shall, in considering what charges (if any) should be paid for a licence, have regard to the extent to which the owners of copyright in the works included in the broadcast or cable programme have already received, or are entitled to receive, payment in respect of their inclusion.
+<details><summary>Amendment history</summary>
 
-Copyright, Designs and Patents Act 1988, s 131 (UK)
+- Section 163: substituted, on 31 October 2008, by [section 70](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122685) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346695"></a>
 
 #### 164 Licences to reflect conditions imposed by promoters of events
 
-(1) Where a reference or application is made under this Part of this Act in respect of a licence relating to a sound recording, film, broadcast, or cable programme that includes, or is to include, any entertainment or other event, the Tribunal—
+(1) Where a reference or application is made under this Part of this Act in respect of a licence relating to a sound recording, film, or communication work that includes, or is to include, any entertainment or other event, the Tribunal—
 
 - (a) Shall have regard to any conditions imposed by the promoters of the entertainment or other event; and
 - (b) Shall not hold a refusal or failure to grant a licence to be unreasonable if the licence could not have been granted consistently with any such conditions.
@@ -4080,9 +4756,16 @@ Copyright, Designs and Patents Act 1988, s 131 (UK)
 (2) Nothing in this section shall require the Tribunal to have regard to any such conditions in so far as they—
 
 - (a) Purport to regulate the charges to be imposed in respect of the grant of licences; or
-- (b) Relate to payments to be made to the promoters of any entertainment or other event in consideration of the grant of facilities for making the recording, film, broadcast, or cable programme.
+- (b) Relate to payments to be made to the promoters of any entertainment or other event in consideration of the grant of facilities for making the recording, film, or communication work.
 
 Copyright, Designs and Patents Act 1988, s 132 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 164(1): amended, on 31 October 2008, by [section 71(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122687) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 164(2)(b): amended, on 31 October 2008, by [section 71(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122687) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346696"></a>
 
@@ -4090,26 +4773,34 @@ Copyright, Designs and Patents Act 1988, s 132 (UK)
 
 (1) In considering what charges (if any) should be paid for a licence on a reference or application made under this Part of this Act in relation to licences for the rental to the public of copies of computer programs, sound recordings, or films, the Tribunal shall take into account any reasonable payments that the owner of copyright in the computer program, sound recording, or film is liable to make, in consequence of the granting of the licence or of the acts authorised by the licence, to owners of copyright in works included in the program, recording, or film.
 
-(2) On any reference or application made under this Part of this Act in relation to licensing in respect of copyright in sound recordings, films, broadcasts, or cable programmes, the Tribunal shall take into account, in considering what charges (if any) should be paid for a licence, any reasonable payments that the copyright owner is liable to make, in consequence of the granting of the licence or of the acts authorised by the licence, in respect of any performance included in the recording, film, broadcast, or cable programme.
+(2) On any reference or application made under this Part of this Act in relation to licensing in respect of copyright in sound recordings, films, or communication works, the Tribunal shall take into account, in considering what charges (if any) should be paid for a licence, any reasonable payments that the copyright owner is liable to make, in consequence of the granting of the licence or of the acts authorised by the licence, in respect of any performance included in the recording, film, or communication work.
 
 Copyright, Designs and Patents Act 1988, s 133 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 165(2): amended, on 31 October 2008, by [section 72(a)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122688) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 165(2): amended, on 31 October 2008, by [section 72(b)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122688) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346697"></a>
 
 #### 166 Licences in respect of works included in retransmissions
 
-(1) This section applies to references or applications made under this Part of this Act in relation to licences to include in a broadcast or cable programme—
-
-- (a) Literary, dramatic, musical, or artistic works; or
-- (b) Sound recordings or films,—
-
-where one broadcast or cable programme (in this section referred to as **the first transmission**) is, by reception and immediate retransmission, to be further broadcast or included in a cable programme (in this section referred to as **the further transmission**).
+(1) This section applies to applications under this Part in relation to licences to include literary, dramatic, musical, or artistic works or sound recordings or films in a communication work when one communication work (in this section referred to as the **first transmission**) is, by reception and immediate retransmission, to be further communicated to the public (in this section referred to as the **further transmission**).
 
 (2) So far as the further transmission is to the same area as the first transmission, the Tribunal shall, in considering what charges (if any) should be paid for licences for either transmission, have regard to the extent to which the copyright owner has already received, or is entitled to receive, payment for the other transmission that adequately remunerates the copyright owner in respect of transmissions to that area.
 
 (3) So far as the further transmission is to an area outside that to which the first transmission is made, the Tribunal shall not take the further transmission into account in considering what charges (if any) should be paid for licences for the first transmission.
 
 Copyright, Designs and Patents Act 1988, s 134 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 166(1): substituted, on 31 October 2008, by [section 73](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122689) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 ### Implied indemnity in schemes or licences for reprographic copying
 
@@ -4155,7 +4846,7 @@ Copyright, Designs and Patents Act 1988, s 136 (UK)
 - (b) A copyright owner and the Crown cannot agree as to the remuneration to be paid to the copyright owner under section [63(2)](#DLM346204) of this Act; or
 - (c) An exclusive licensee and the Crown cannot agree as to the remuneration to be paid to the exclusive licensee under section [64(2)](#DLM346205) of this Act; or
 - (d) A licensee and the copyright owner or the exclusive licensee, as the case may be, cannot agree on the part of the payment to be paid to the licensee under section [64(3)](#DLM346205) of this Act; or
-- (e) A copyright owner and a person who makes a recording of a broadcast or cable programme cannot agree as to the remuneration to be paid to the copyright owner under section [91(2)(d)](#DLM346237) of this Act,—
+- (e) A copyright owner and a person who makes a recording of a communication work cannot agree as to the remuneration to be paid to the copyright owner under section [91(2)(d)](#DLM346237) of this Act,—
 
 either party may apply to the Tribunal to determine the remuneration to be paid.
 
@@ -4168,6 +4859,12 @@ either party may apply to the Tribunal to determine the remuneration to be paid.
 (5) The Tribunal shall on an application for review under this section confirm or vary its original order as the Tribunal may determine to be reasonable in the circumstances of the case.
 
 (6) An order under subsection [(5)](#DLM346803) of this section has effect from the date on which it is made or such later date as may be specified by the Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Section 168(1)(e): amended, on 31 October 2008, by [section 74](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122692) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346804"></a>
 
@@ -4184,7 +4881,7 @@ In this Part of this Act, unless the context otherwise requires,—
 - (a) Issuing recordings or copies of recordings to the public; or
 - (b) Playing recordings or copies of recordings in public; or
 - (c) Showing recordings or copies of recordings in public; or
-- (d) Broadcasting recordings or copies of recordings, or including recordings or copies of recordings in a cable programme service:
+- (d) communicating recordings or copies of recordings to the public
 
 **Convention country** means an entity (whether a state, part of a state, a territory for whose international relations a state is responsible, a political union, an international organisation, or any other entity) that is a party to an international agreement or arrangement relating to performers' rights
 
@@ -4237,9 +4934,16 @@ In this Part of this Act, unless the context otherwise requires,—
 **Recording**, in relation to a performance, means a sound recording or film—
 
 - (a) Made directly from the performance; or
-- (b) Made from a broadcast of, or a cable programme that includes, the performance.
+- (b) Made from a communication work that includes the performance.
 
 Copyright, Designs and Patents Act 1988 (UK), s 180(2); Copyright Act 1968 (Aust), s 248A(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 169 **commercial exploitation** paragraph (d): substituted, on 31 October 2008, by [section 75(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122693) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 169 **recording** paragraph (b): amended, on 31 October 2008, by [section 75(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122693) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346823"></a>
 
@@ -4266,12 +4970,18 @@ this Part of this Act also applies in relation to a performance given before the
 
 (4) The rights conferred by this Part of this Act are independent of—
 
-- (a) Any copyright in, or moral rights relating to, any work performed or any sound recording or film of, or broadcast or cable programme that includes, the performance; and
+- (a) Any copyright in, or moral rights relating to, any work performed or any sound recording or film of, or communication work that includes, the performance; and
 - (b) Any other right or obligation arising otherwise than under this Part of this Act.
 
 (5) The rights conferred by this Part of this Act on a performer are conferred only in relation to performances by that performer, whether alone or with others.
 
 Copyright, Designs and Patents Act 1988, s 180(3), (4) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 170(4)(a): amended, on 31 October 2008, by [section 76](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122696) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 ### Performers' rights
 
@@ -4282,24 +4992,33 @@ Copyright, Designs and Patents Act 1988, s 180(3), (4) (UK)
 (1) A performer's rights are infringed by a person who, without the performer's consent,—
 
 - (a) Makes, otherwise than for his or her private and domestic use, a recording of the whole or any substantial part of a performance; or
-- (b) Broadcasts live, or includes live in a cable programme, the whole or any substantial part of a performance.
+- (b) communicates live to the public the whole or any substantial part of a performance.
 
 (2) In proceedings for infringement of a performer's rights brought under this section, damages shall not be awarded against a defendant who shows that at the time of the infringement the defendant believed on reasonable grounds that the performer's consent had been given.
 
 Copyright, Designs and Patents Act 1988 (UK), s 182
 
+<details><summary>Amendment history</summary>
+
+- Section 171(b): substituted, on 31 October 2008, by [section 77](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122697) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
 <a id="DLM346826"></a>
 
-#### 172 Infringement by use of illicit recording
+#### 172 Infringement by use of recording made without performer’s consent
 
-A performer's rights are infringed by a person who, without the performer's consent,—
+A person (**A**) infringes a performer’s rights if—
 
-- (a) Shows in public or plays in public the whole or any substantial part of a performance; or
-- (b) Broadcasts or includes in a cable programme the whole or any substantial part of a performance—
+- (a) without the performer’s consent and by means of a recording, A shows in public, plays in public, or communicates to the public the whole or a substantial part of a performance; and
+- (b) the recording was made without the performer’s consent; and
+- (c) A knows or has reason to believe that the recording was made without the performer’s consent.
 
-by means of a recording that is, and that the person knows or has reason to believe is, an illicit recording.
+<details><summary>Amendment history</summary>
 
-Copyright, Designs and Patents Act 1988 (UK), s 183
+- Section 172: substituted, on 31 October 2008, by [section 78](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122698) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346827"></a>
 
@@ -4339,11 +5058,11 @@ Copyright, Designs and Patents Act 1988, s 184 (UK)
 
 #### 175 Incidental copying of performance or recording
 
-(1) The rights conferred by this Part of this Act are not infringed by—
+(1) The rights conferred by this Part are not infringed by—
 
-- (a) The incidental copying of a performance or recording in a sound recording, film, broadcast, or cable programme; or
-- (b) The playing of a sound recording, the showing of a film, the making of a broadcast, or the inclusion of a cable programme in a cable programme service, where the performance or recording has been incidentally copied in that sound recording, film, broadcast, or programme; or
-- (c) The issue to the public of copies of such a sound recording, film, broadcast, or cable programme.
+- (a) the incidental inclusion of a performance or recording in a sound recording, film, or communication work; or
+- (b) the playing of a sound recording, the showing of a film, or the making of a communication work, where the performance or sound recording has been incidentally included in that sound recording, film, or communication work; or
+- (c) the issue to the public of copies of a sound recording, film, or communication work in which a performance or recording has been incidentally included.
 
 (2) For the purposes of this section, a performance or recording, so far as it consists of—
 
@@ -4353,6 +5072,28 @@ Copyright, Designs and Patents Act 1988, s 184 (UK)
 shall not be regarded as incidentally copied in another work if the performance or recording is deliberately copied.
 
 Copyright, Designs and Patents Act 1988, Schedule 2, para 3 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 175(1): substituted, on 31 October 2008, by [section 79](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122701) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+<a id="DLM1705852"></a>
+
+#### 175A Transient reproduction of recording of performance
+
+A reproduction of a recording of a performance of a work does not infringe the rights conferred by this Part in the recording if the reproduction—
+
+- (a) is transient or incidental; and
+- (b) is a necessary part of a technological process for the viewing of, or listening to, the recording by a member of the public to whom the recording is lawfully made available; and
+- (c) has no independent economic significance.
+
+<details><summary>Amendment history</summary>
+
+- Section 175A: inserted, on 31 October 2008, by [section 80](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122702) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346832"></a>
 
@@ -4393,21 +5134,35 @@ Copyright, Designs and Patents Act 1988, Schedule 2, para 4(1)-(2) (UK)
 
 <a id="DLM346834"></a>
 
-#### 178 Playing or showing sound recording, film, broadcast, or cable programme at educational establishment
+#### 178 Playing or showing sound recording, film, or communication work at educational establishment
 
-(1) The playing or showing of a sound recording, film, broadcast, or cable programme at an educational establishment for the purposes of instruction before an audience consisting of persons who are students or staff members at the establishment or persons directly connected with the activities of the establishment does not infringe any of the rights conferred by this Part of this Act.
+(1) The playing or showing of a sound recording, film, or communication work at an educational establishment for the purposes of instruction before an audience consisting of persons who are students or staff members at the establishment or persons directly connected with the activities of the establishment does not infringe any of the rights conferred by this Part of this Act.
 
 (2) For the purposes of this section, a person shall not be treated as a person directly connected with the activities of an educational establishment by reason only that the person is a parent or guardian of a student at that educational establishment.
 
 Copyright, Designs and Patents Act 1988, Schedule 2, para 5 (UK)
 
+<details><summary>Amendment history</summary>
+
+- Section 178 heading: amended, on 31 October 2008, by [section 81(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122704) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 178(1): amended, on 31 October 2008, by [section 81(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122704) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
 <a id="DLM346835"></a>
 
-#### 179 Recording of broadcasts and cable programmes by educational establishment
+#### 179 Recording of communication works by educational establishment
 
-A recording of a broadcast or cable programme, or a copy of such a recording, may be made by or on behalf of an educational establishment for the educational purposes of that establishment without infringing any of the rights conferred by this Part of this Act in relation to any performance or recording included in the recording or copy.
+A recording of a communication work, or a copy of such a recording, may be made by or on behalf of an educational establishment for the educational purposes of that establishment without infringing any of the rights conferred by this Part of this Act in relation to any performance or recording included in the recording or copy.
 
 Copyright, Designs and Patents Act 1988, Schedule 2, para 6(1) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 179 heading: amended, on 31 October 2008, by [section 82(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122705) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 179: amended, on 31 October 2008, by [section 82(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122705) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346836"></a>
 
@@ -4457,21 +5212,28 @@ Copyright, Designs and Patents Act 1988, Schedule 2, para 11 (UK)
 
 #### 184 Use of recordings of spoken works in certain cases
 
-(1) Where a recording of the reading or recitation of a literary work is made—
+(1) It is not an infringement of the rights conferred by this Part to use a recording of a reading or recitation of a literary work (or to copy the recording and use the copy) if—
 
-- (a) For the purpose of reporting current events; or
-- (b) For the purpose of broadcasting, or including in a cable programme, the whole or part of the reading or recitation,—
-
-it is not an infringement of the rights conferred by this Part of this Act to use the recording (or to copy the recording and use the copy) for that purpose, if the conditions contained in subsection [(2)](#DLM346841) of this section are complied with.
+- (a) it was made for the purpose of—
+  - (i) reporting current events; or
+  - (ii) communicating all or part of the reading or recitation to the public; and
+- (b) the conditions in subsection (2) are complied with.
 
 (2) The conditions referred to in subsection [(1)](#DLM346841) of this section are that—
 
-- (a) The recording is a direct recording of the reading or recitation and is not taken from a previous recording or from a broadcast or cable programme; and
+- (a) The recording is a direct recording of the reading or recitation and is not taken from a previous recording or from a communication work; and
 - (b) The making of the recording was not prohibited by or on behalf of the person giving the reading or recitation; and
 - (c) The use made of the recording is not of a kind prohibited by or on behalf of that person before the recording was made; and
 - (d) The use is by or with the authority of a person who is lawfully in possession of the recording.
 
 Copyright, Designs and Patents Act 1988, Schedule 2, para 13 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 184(1): substituted, on 31 October 2008, by [section 83(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122706) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 184(2)(a): amended, on 31 October 2008, by [section 83(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122706) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346842"></a>
 
@@ -4507,29 +5269,23 @@ Copyright, Designs and Patents Act 1988, Schedule 2, para 15 (UK)
 
 <a id="DLM346844"></a>
 
-#### 187 Incidental recording for purposes of broadcast or cable programme
+#### 187 Incidental recording for purposes of communication work
 
-(1) A person who proposes to—
+(1) A person who proposes to communicate a recording of a performance to the public in circumstances not infringing rights under this Part does not require consent for the purposes of this Part to the making of the further recording if the conditions in subsection (2) are complied with.
 
-- (a) Broadcast a recording of a performance; or
-- (b) Include a recording of a performance in a cable programme,—
+(2) The conditions referred to in subsection (1) are that the further recording—
 
-in circumstances not infringing the rights conferred by this Part of this Act, shall be treated as having obtained consent for the purposes of this Part of this Act to the making of a recording for the purposes of the broadcast or cable programme.
+- (a) must only be used for communicating it to the public in circumstances not infringing rights under this Part; and
+- (b) must be destroyed within 6 months after first being communicated to the public, unless the Minister has authorised the preservation of the recording in the records of a government department or in the national archives because of its documentary character or exceptional importance.
 
-(2) The consent referred to in subsection [(1)](#DLM346844) of this section is subject to the conditions that the recording—
+(3) A recording made in accordance with this section is treated as an illicit recording—
 
-- (a) Shall not be used for any other purpose; and
-- (b) Shall be destroyed within 6 months of being first used for broadcasting the performance or, as the case may be, including the performance in a cable programme, unless the Minister has authorised the preservation of the recording in the records of a government department or in Archives New Zealand (Te Rua Mahara o te Kawanatanga) because of its documentary character or exceptional importance.
-
-(3) A recording made in accordance with this section shall be treated as an illicit recording—
-
-- (a) For the purposes of any use in breach of the condition contained in subsection [(2)(a)](#DLM346844) of this section; and
-- (b) For all purposes after either of the conditions contained in subsection [(2)](#DLM346844) of this section is broken.
-
-Copyright, Designs and Patents Act 1988, Schedule 2, para 16 (UK)
+- (a) for the purposes of any use in breach of the condition in subsection (2)(a); and
+- (b) for all purposes after either of the conditions in subsection (2) is broken.
 
 <details><summary>Amendment history</summary>
 
+- Section 187: substituted, on 31 October 2008, by [section 84](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122707) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Subsection (2)(b) was amended, as from 21 April 2005, by section [67(1)](../2005/40-public-records-act-2005.md#DLM346105) Public Records Act 2005 (2005 No 40) by substituting “Archives New Zealand (Te Rua Mahara o te Kawanatanga)” for “the National Archives”.
 
 </details>
@@ -4587,34 +5343,44 @@ Copyright, Designs and Patents Act 1988, Schedule 2, para 18 (UK)
 
 #### 189 Reception and retransmission of broadcast in cable programme service
 
-(1) This section applies where a broadcast made from a place in New Zealand is, by reception and immediate retransmission, included in a cable programme service.
+<details><summary>Amendment history</summary>
 
-(2) Where this section applies,—
+- Section 189: repealed, on 31 October 2008, by [section 86](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122715) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 
-- (a) The rights conferred by this Part of this Act in relation to a performance or recording included in the broadcast are not infringed if and to the extent that the broadcast is made for reception in the area in which the cable programme service is provided; and
-- (b) Where the making of the broadcast was an infringement of any right conferred by this Part of this Act, the fact that the broadcast was retransmitted as a programme in a cable programme service shall be taken into account in assessing the damages for that infringement.
+</details>
 
-Copyright, Designs and Patents Act 1988, Schedule 2, para 19 (UK)
+*\[Repealed\]*
 
 <a id="DLM346848"></a>
 
-#### 190 Provision of subtitled copies of broadcast or cable programme
+#### 190 Provision of subtitled copies of communication work
 
-(1) A body prescribed by regulations made under this Act may, for the purpose of providing people who are deaf or hard of hearing, or physically or mentally handicapped in any other way, with copies that are subtitled or otherwise modified for their special needs, make recordings of television broadcasts or cable programmes without infringing any right conferred by this Part of this Act in relation to a performance or recording included in the broadcast or cable programme.
+(1) A prescribed body that makes a recording of a communication work for the purpose of providing people who are deaf or hard of hearing or physically or mentally disabled in any other way with copies that are subtitled or otherwise modified for their special needs, does not infringe any right under this Part in relation to a performance or recording included in that communication work.
 
-(2) A body shall not be prescribed for the purposes of subsection [(1)](#DLM346848) of this section if it is established or conducted for profit.
+(2) A body must not be prescribed for the purposes of subsection (1) if it is established or conducted for profit.
 
-Copyright, Designs and Patents Act 1988, Schedule 2, para 20 (UK)
+<details><summary>Amendment history</summary>
+
+- Section 190: substituted, on 31 October 2008, by [section 87](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122716) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346849"></a>
 
-#### 191 Recording of broadcast or cable programme for archival purposes
+#### 191 Recording of communication work for archival purposes
 
-(1) A recording of a broadcast or cable programme of a class prescribed by regulations made under this Act, or a copy of such a recording, may be made for the purpose of being placed in an archive maintained by a body prescribed by regulations made under this Act, without infringing any right conferred by this Part of this Act in relation to a performance or recording included in the broadcast or cable programme.
+(1) Any person (**A**) who records, or makes a copy of a recording of, a communication work does not infringe any right under this Part in relation to a performance or recording included in the communication work if—
 
-(2) A body shall not be prescribed for the purposes of subsection [(1)](#DLM346849) of this section if it is established or conducted for profit.
+- (a) the communication work falls within a prescribed class; and
+- (b) A makes the recording or the copy for the purpose of it being placed in an archive maintained by a prescribed body.
 
-Copyright, Designs and Patents Act 1988, Schedule 2, para 21 (UK)
+(2) A body must not be prescribed for the purposes of subsection (1) if it is established or conducted for profit.
+
+<details><summary>Amendment history</summary>
+
+- Section 191: substituted, on 31 October 2008, by [section 88](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122718) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346850"></a>
 
@@ -4754,7 +5520,7 @@ a recording that is, and that the person knows is, an illicit recording.
 (2) Every person commits an offence against this section who causes a recording that is, and that the person knows is, an illicit recording, to be—
 
 - (a) Played in public or shown in public; or
-- (b) Broadcast or included in a cable programme.
+- (b) communicated to the public.
 
 (3) Every person commits an offence against this section who, otherwise than for that person's private and domestic use, copies a recording—
 
@@ -4773,6 +5539,7 @@ Copyright, Designs and Patents Act 1988 (UK), s 198(1), (2), (3)(a), (5), (6)
 
 <details><summary>Amendment history</summary>
 
+- Section 198(2)(b): substituted, on 31 October 2008, by [section 89](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122721) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Subsection (5) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9), by substituting “section 32(1)(a) of the Sentencing Act 2002” for “section 22(1)(b) of the Criminal Justice Act 1985”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
 
 </details>
@@ -5220,37 +5987,258 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 Copyright, Designs and Patents Act 1988, s 171 (UK); 1962 No 33 ss 5, 67
 
-### Devices designed to circumvent copy-protection
+### Technological protection measures
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 31 October 2008, by [section 90](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122722) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM346899"></a>
 
-#### 226 Devices designed to circumvent copy-protection
+#### 226 Definitions of TPM terms
 
-(1) Where copies of a copyright work are issued to the public, by or with the licence of the copyright owner, in an electronic form that is copy-protected,—
+In [sections 226A to 226E](#DLM1705876), unless the context otherwise requires,—
 
-- (a) The person issuing the copies to the public has the same rights against a person specified in subsection [(2)](#DLM346899) of this section as a copyright owner has in respect of an infringement of copyright; and
-- (b) The person issuing the copies to the public has the same rights under section [122](#DLM346289) or section [132](#DLM346610) of this Act in relation to any device or means (of the kind referred to in subsection [(2)(a)](#DLM346899) of this section) that a person has in his or her possession, custody, or control with the intention that it should be used to make infringing copies of copyright works, as a copyright owner has in relation to an infringing copy.
+**TPM** or **technological protection measure**—
 
-(2) The person referred to in subsection [(1)](#DLM346899) of this section is a person who—
+- (a) means any process, treatment, mechanism, device, or system that in the normal course of its operation prevents or inhibits the infringement of copyright in a TPM work; but
+- (b) for the avoidance of doubt, does not include a process, treatment, mechanism, device, or system to the extent that, in the normal course of operation, it only controls any access to a work for non-infringing purposes (for example, it does not include a process, treatment, mechanism, device, or system to the extent that it controls geographic market segmentation by preventing the playback in New Zealand of a non-infringing copy of a work)
 
-- (a) Makes, imports, sells, lets for hire, offers or exposes for sale or hire, or advertises for sale or hire, any device or means specifically designed or adapted to circumvent the form of copy-protection employed; or
-- (b) Publishes information intended to enable or assist persons to circumvent that form of copy-protection,—
+**TPM circumvention device** means a device or means that—
 
-knowing or having reason to believe that the devices, means, or information will be used to make infringing copies.
+- (a) is primarily designed, produced, or adapted for the purpose of enabling or facilitating the circumvention of a technological protection measure; and
+- (b) has only limited commercially significant application except for its use in circumventing a technological protection measure
 
-(3) References in this section to copy-protection include any device or means intended to prevent or restrict copying of a work or to impair the quality of copies made.
+**TPM work** means a copyright work that is protected by a technological protection measure.
 
-(4) Sections [126 to 129](#DLM346296) of this Act apply in relation to proceedings under this section.
+<details><summary>Amendment history</summary>
 
-(5) Section [134](#DLM346615) of this Act applies, with all necessary modifications, in relation to the disposal of anything delivered up under subsection [(1)(b)](#DLM346899) of this section.
+- Section 226: substituted, on 31 October 2008, by [section 90](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122722) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 
-Copyright, Designs and Patents Act 1988, s 296 (UK)
+</details>
+
+<a id="DLM1705876"></a>
+
+#### 226A Prohibited conduct in relation to technological protection measure
+
+(1) A person (**A**) must not make, import, sell, distribute, let for hire, offer or expose for sale or hire, or advertise for sale or hire, a TPM circumvention device that applies to a technological protection measure if A knows or has reason to believe that it will, or is likely to, be used to infringe copyright in a TPM work.
+
+(2) A person (**A**) must not provide a service to another person (**B**) if—
+
+- (a) A intends the service to enable or assist B to circumvent a technological protection measure; and
+- (b) A knows or has reason to believe that the service will, or is likely to, be used to infringe copyright in a TPM work.
+
+(3) A person (**A**) must not publish information enabling or assisting another person to circumvent a technological protection measure if A intends that the information will be used to infringe copyright in a TPM work.
+
+<details><summary>Amendment history</summary>
+
+- Section 226A: inserted, on 31 October 2008, by [section 90](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122722) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+<a id="DLM1705881"></a>
+
+#### 226B Rights of issuer of TPM work
+
+(1) This section applies if a TPM work is issued to the public by, or under licence from, the copyright owner.
+
+(2) The issuer of the TPM work has the same rights against a person who contravenes [section 226A](#DLM1705876) as a copyright owner has in respect of an infringement of copyright.
+
+(3) The issuer of the TPM work has the same rights under [section 122](#DLM346289) (order for delivery up in civil proceedings) or [132](#DLM346610) (order for delivery up in criminal proceedings) in relation to a TPM circumvention device as a copyright owner has in relation to an infringing copy.
+
+(4) [Sections 126 to 129](#DLM346296) (which relate to certain presumptions) apply in relation to proceedings under this section.
+
+(5) [Section 134](#DLM346615) (order as to disposal of infringing copy or other object) applies, with all necessary modifications, in relation to the disposal of anything that is delivered up under subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 226B: inserted, on 31 October 2008, by [section 90](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122722) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+<a id="DLM1705882"></a>
+
+#### 226C Offence of contravening section 226A
+
+(1) A person (**A**) commits an offence who, in the course of business, makes, imports, sells, distributes, lets for hire, offers or exposes for sale or hire, or advertises for sale or hire, a TPM circumvention device that applies to a technological protection measure if A knows that it will, or is likely to, be used to infringe copyright in a TPM work.
+
+(2) A person (**A**) commits an offence who, in the course of business, provides a service to another person (**B**) if—
+
+- (a) A intends the service to enable or assist B to circumvent a technological protection measure; and
+- (b) A knows that the service will, or is likely to, be used to infringe copyright in a TPM work.
+
+(3) A person (**A**) commits an offence who, in the course of business, publishes information enabling or assisting another person to circumvent a technological protection measure if A intends that the information will be used to infringe copyright in a TPM work.
+
+(4) A person who commits an offence under this section is liable on conviction on indictment to a fine not exceeding $150,000 or a term of imprisonment not exceeding 5 years or both.
+
+<details><summary>Amendment history</summary>
+
+- Section 226C: inserted, on 31 October 2008, by [section 90](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122722) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+<a id="DLM1705887"></a>
+
+#### 226D When rights of issuer of TPM work do not apply
+
+(1) The rights that the issuer of a TPM work has under [section 226B](#DLM1705881) do not prevent or restrict the exercise of a permitted act.
+
+(2) The rights that the issuer of a TPM work has under [section 226B](#DLM1705881) do not prevent or restrict the making, importation, sale, or letting for hire of a TPM circumvention device to enable—
+
+- (a) a qualified person to exercise a permitted act under [Part 3](#DLM345958) using a TPM circumvention device on behalf of the user of a TPM work; or
+- (b) a person referred to in [section 226E(3)](#DLM1706100) to undertake encryption research.
+
+(3) In this section and in [section 226E](#DLM1706100), **qualified person** means—
+
+- (a) the librarian of a prescribed library; or
+- (b) the archivist of an archive; or
+- (c) an educational establishment; or
+- (d) any other person specified by the Governor-General by Order in Council on the recommendation of the Minister.
+
+(4) A qualified person must not be supplied with a TPM circumvention device on behalf of a user unless the qualified person has first made a declaration to the supplier in the prescribed form.
+
+(5) In this section,—
+
+**archive** has the same meaning as in [section 50(1)](#DLM345976)
+
+**archivist** includes a person acting on behalf of the archivist
+
+**encryption technology** means the scrambling and descrambling of information using mathematical formulae or algorithms
+
+**librarian** includes a person acting on behalf of the librarian
+
+**prescribed library** has the same meaning as in [section 50(1)](#DLM345976).
+
+(6) In this section and in [section 226E](#DLM1706100), **encryption research** means identifying and analysing flaws and vulnerabilities of encryption technology.
+
+<details><summary>Amendment history</summary>
+
+- Section 226D: inserted, on 31 October 2008, by [section 90](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122722) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+<a id="DLM1706100"></a>
+
+#### 226E User’s options if prevented from exercising permitted act by TPM
+
+(1) Nothing in this Act prevents any person from using a TPM circumvention device to exercise a permitted act under [Part 3](#DLM345958).
+
+(2) The user of a TPM work who wishes to exercise a permitted act under [Part 3](#DLM345958) but cannot practically do so because of a TPM may do either or both of the following:
+
+- (a) apply to the copyright owner or the exclusive licensee for assistance enabling the user to exercise the permitted act:
+- (b) engage a qualified person (*see* [section 226D(3)](#DLM1705887)) to exercise the permitted act on the user’s behalf using a TPM circumvention device, but only if the copyright owner or the exclusive licensee has refused the user’s request for assistance or has failed to respond to it within a reasonable time.
+
+(3) Nothing in this Act prevents any person from using a TPM circumvention device to undertake encryption research if that person—
+
+- (a) is either—
+  - (i) engaged in a course of study at an educational establishment in the field of encryption technology; or
+  - (ii) employed, trained, or experienced in the field of encryption technology; and
+- (b) has either—
+  - (i) obtained permission from the copyright owner or exclusive licensee of the copyright to the use of a TPM circumvention device for the purpose of the research; or
+  - (ii) has taken, or will take, all reasonable steps to obtain that permission.
+
+(4) A qualified person who exercises a permitted act on behalf of the user of a TPM work must not charge the user more than a sum consisting of the total of the cost of the provision of the service and a reasonable contribution to the qualified person’s general expenses.
+
+<details><summary>Amendment history</summary>
+
+- Section 226E: inserted, on 31 October 2008, by [section 90](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122722) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+### Copyright management information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 October 2008, by [section 90](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122722) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+<a id="DLM1706102"></a>
+
+#### 226F Meaning of copyright management information
+
+In [sections 226G](#DLM1706105), [226H](#DLM1706107), and [226J](#DLM1706110) **CMI** or **copyright management information** means information attached to, or embodied in, a copy of a work that—
+
+- (a) identifies the work, and its author or copyright owner; or
+- (b) identifies or indicates some or all of the terms and conditions for using the work, or indicates that the use of the work is subject to terms and conditions.
+
+<details><summary>Amendment history</summary>
+
+- Section 226F: inserted, on 31 October 2008, by [section 90](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122722) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+<a id="DLM1706105"></a>
+
+#### 226G Interference with CMI prohibited
+
+(1) A person (**A**) must not remove or modify any copyright management information attached to, or embodied in, a copy of a work.
+
+(2) However, subsection (1) does not apply if—
+
+- (a) A has the authority of the copyright owner or the exclusive licensee to remove or modify the copyright management information; or
+- (b) A does not know, and has no reason to believe, that the removal or modification will induce, enable, facilitate, or conceal an infringement of the copyright in the work.
+
+<details><summary>Amendment history</summary>
+
+- Section 226G: inserted, on 31 October 2008, by [section 90](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122722) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+<a id="DLM1706107"></a>
+
+#### 226H Commercial dealing in work subject to CMI interference
+
+(1) A person (**A**) must not, in the course of business, make, import, sell, let for hire, offer or expose for sale or hire, or advertise for sale or hire, a copy of a work if any copyright management information attached to, or embodied in, the copy has been removed or modified without the authority of the copyright owner or the exclusive licensee.
+
+(2) However, subsection (1) does not apply if—
+
+- (a) A has the authority of the copyright owner or the exclusive licensee to remove or modify the copyright management information; or
+- (b) A does not know, and has no reason to believe, that the removal or modification will induce, enable, facilitate, or conceal an infringement of the copyright in the work; or
+- (c) A does not know, and has no reason to believe, that any copyright management information attached to, or embodied in, the copy has been removed or modified without the authority of the copyright owner or the exclusive licensee.
+
+<details><summary>Amendment history</summary>
+
+- Section 226H: inserted, on 31 October 2008, by [section 90](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122722) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+<a id="DLM1706109"></a>
+
+#### 226I Contravention of section 226G or 226H
+
+A copyright owner or licensee of a work has the same rights in relation to a contravention of [section 226G](#DLM1706105) or [226H](#DLM1706107) as a copyright owner has in respect of an infringement of copyright.
+
+<details><summary>Amendment history</summary>
+
+- Section 226I: inserted, on 31 October 2008, by [section 90](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122722) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
+
+<a id="DLM1706110"></a>
+
+#### 226J Offence of dealing in work subject to CMI interference
+
+(1) A person (**A**) who contravenes [section 226H](#DLM1706107) commits an offence if—
+
+- (a) A knows that the copyright management information has been removed or modified without the authority of the copyright owner or exclusive licensee; and
+- (b) A knows that dealing in the work will induce, enable, facilitate, or conceal an infringement of the copyright in the work.
+
+(2) A person who commits an offence under subsection (1) is liable on conviction on indictment to a fine not exceeding $150,000 or a term of imprisonment not exceeding 5 years or both.
+
+<details><summary>Amendment history</summary>
+
+- Section 226J: inserted, on 31 October 2008, by [section 90](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122722) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM347100"></a>
 
 #### 227 Offence of fraudulently receiving programmes
 
-(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $5000 who, with intent to avoid payment of any charge applicable to the reception of a programme included in a broadcasting service or cable programme service provided from a place in New Zealand, receives such a programme.
+(1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $5000 who, with intent to avoid payment of any charge applicable to the reception of a programme included in a communication work provided from a place in New Zealand, receives such a programme.
 
 (2) Where any body corporate is convicted of an offence against this section, every director and every person concerned in the management of the body corporate shall be guilty of the offence if it is proved—
 
@@ -5260,6 +6248,12 @@ Copyright, Designs and Patents Act 1988, s 296 (UK)
   - (ii) Failed to take all reasonable steps to prevent or stop it.
 
 Copyright, Designs and Patents Act 1988, s 297 (UK); [1991 No 69](../1991/69-resource-management-act-1991.md#DLM230264) s [340](../1991/69-resource-management-act-1991.md#DLM239053)
+
+<details><summary>Amendment history</summary>
+
+- Section 227(1): amended, on 31 October 2008, by [section 91](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122777) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM347101"></a>
 
@@ -5271,6 +6265,8 @@ Copyright, Designs and Patents Act 1988, s 297 (UK); [1991 No 69](../1991/69-res
 - (b) Sends encrypted transmissions of any other description from a place in New Zealand—
 
 is entitled to the rights and remedies in subsections [(2)](#DLM347101) and [(3)](#DLM347101) of this section.
+
+Change to section 228(1)(b) not made as the words to be amended are actually in 228 (1)(a). Added to queries database — CW
 
 (2) A person to whom subsection [(1)](#DLM347101) of this section applies—
 
@@ -5299,11 +6295,18 @@ Copyright, Designs and Patents Act 1988, s 298 (UK)
 - (a) Provide that section [227](#DLM347100) of this Act applies in relation to programmes included in services provided from a country or territory outside New Zealand; and
 - (b) Provide that section [228](#DLM347101) of this Act applies in relation to such programmes and to encrypted transmissions sent from such a country or territory.
 
-(2) No such order shall be made unless it appears to the Governor-General that provision has been or will be made under the laws of that country or territory giving adequate protection to persons making charges for programmes included in broadcasting services or cable programme services provided from New Zealand or, as the case may be, for encrypted transmissions sent from New Zealand.
+(2) No such order shall be made unless it appears to the Governor-General that provision has been or will be made under the laws of that country or territory giving adequate protection to persons making charges for programmes included in communication works provided from New Zealand or, as the case may be, for encrypted transmissions sent from New Zealand.
 
-(3) Where sections [227](#DLM347100) and [228](#DLM347101) of this Act apply in relation to a broadcasting service or cable programme service, they also apply to any service run for the person providing that service, or a person providing programmes for that service, where the service so run consists wholly or mainly in the sending by means of a telecommunications system of sounds or visual images, or both.
+(3) Where sections [227](#DLM347100) and [228](#DLM347101) of this Act apply in relation to a communication work, they also apply to any service run for the person providing that service, or a person providing programmes for that service, where the service so run consists wholly or mainly in the sending by means of a telecommunications system of sounds or visual images, or both.
 
 Copyright, Designs and Patents Act 1988, s 299 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 229(2): amended, on 31 October 2008, by [section 93(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122779) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 229(3): amended, on 31 October 2008, by [section 93(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122779) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM347104"></a>
 
@@ -5314,7 +6317,7 @@ Copyright, Designs and Patents Act 1988, s 299 (UK)
 - (a) Apply in relation to persons who are citizens or subjects of any Convention country or are domiciled or resident there, as they apply in relation to persons who are New Zealand citizens or are domiciled or resident in New Zealand:
 - (b) Apply in relation to bodies incorporated under the law of any Convention country as they apply in relation to bodies incorporated under the law of New Zealand:
 - (c) Apply in relation to works first published in any Convention country as they apply in relation to works first published in New Zealand:
-- (d) Apply in relation to broadcasts made from, or cable programmes sent from, any Convention country as they apply in relation to broadcasts made from, or cable programmes sent from, New Zealand,—
+- (d) apply in relation to communication works communicated from any Convention country as they apply in relation to communication works communicated from New Zealand,—
 
 until the close of the 31st day of December 1995 or, in relation to any particular Convention country, the coming into force in respect of that Convention country of an Order in Council made under section [232](#DLM347106) of this Act, whichever is the earlier.
 
@@ -5325,6 +6328,12 @@ until the close of the 31st day of December 1995 or, in relation to any particul
 - (a) Copyright existed in the work under the Copyright Act 1962 immediately before the commencement of this Act; or
 - (b) The work enjoyed protection in the nature of copyright in any Convention country and, at the commencement of this Act, the term of that protection had not expired; or
 - (c) The work was first published in a Convention country.
+
+<details><summary>Amendment history</summary>
+
+- Section 230(1)(d): substituted, on 31 October 2008, by [section 94](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122780) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+
+</details>
 
 <a id="DLM347105"></a>
 
@@ -5351,7 +6360,7 @@ until the close of the 31st day of December 1995 or, in relation to any particul
 - (a) It applies to persons who are citizens or subjects of, or domiciled or resident in, the entity as it applies to persons who are citizens or subjects of, or domiciled or resident in, New Zealand:
 - (b) It applies to bodies incorporated under the law of the entity as it applies to bodies incorporated under the law of New Zealand:
 - (c) It applies to works first published in the entity as it applies to works first published in New Zealand:
-- (d) It applies to broadcasts or cable programmes made or sent from the entity as it applies to broadcasts or cable programmes made or sent from New Zealand.
+- (d) it applies to communication works communicated from any Convention country as it applies to communication works communicated from New Zealand.
 
 (3) An order—
 
@@ -5382,6 +6391,7 @@ Copyright, Designs and Patents Act 1988 (UK), ss 159, 208; Copyright Act 1968 (A
 <details><summary>Amendment history</summary>
 
 - Section 232 was substituted, as from 14 October 1999, by section [3(1)](../1999/124-copyright-amendment-act-1999.md#DLM45503) Copyright Amendment Act 1999 (1999 No 124). *See* section [3(3)](../1999/124-copyright-amendment-act-1999.md#DLM45503) of that Act as to this substitution not affecting any order made under the original section 232.
+- Section 232(2)(d): substituted, on 31 October 2008, by [section 95](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122781) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 
 </details>
 
@@ -5418,7 +6428,8 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (b) Prescribing classes of libraries for the purposes of section [50](#DLM345976) of this Act:
 - (c) Prescribing institutions for the purposes of section [117](#DLM346280) of this Act:
 - (d) Prescribing bodies for the purposes of section [69](#DLM346211) or section [72](#DLM346214) or section [89](#DLM346235) or section [90](#DLM346236) or section [185](#DLM346842) or section [190](#DLM346848) or section [191](#DLM346849) of this Act:
-- (e) Prescribing classes of broadcasts or cable programmes for the purposes of section [90](#DLM346236) or section [191](#DLM346849) of this Act:
+- (e) Prescribing classes of communication works for the purposes of section [90](#DLM346236) or section [191](#DLM346849) of this Act:
+- (ea) prescribing the form of a notice of infringement for the purposes of [section 92D](#DLM1705000):
 - (f) Prescribing the form in which a notice is to be given under section [136(1)](#DLM346644) of this Act:
 - (g) Prescribing the particulars to be contained in a notice given under section [136(1)](#DLM346644) of this Act:
 - (h) Requiring a person giving a notice under section [136(1)](#DLM346644) of this Act, either at the time of giving the notice or subsequently, to furnish evidence in support of the claim that an item is a work in which the person owns the copyright:
@@ -5454,6 +6465,8 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
+- Section 234(e): amended, on 31 October 2008, by [section 96(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122782) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 234(ea): inserted, on 31 October 2008, by [section 96(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122782) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Paragraph (i) was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27), by substituting “Chief Executive of the New Zealand Customs Service” for “Comptroller”.
 
 </details>
@@ -6299,7 +7312,7 @@ Section [236(3)](#DLM347117)
 
 ### 1 General
 
-This is an eprint of the Copyright Act 1994. It incorporates all the amendments to the Copyright Act 1994 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Copyright Act 1994. It incorporates all the amendments to the Act as at 31 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
