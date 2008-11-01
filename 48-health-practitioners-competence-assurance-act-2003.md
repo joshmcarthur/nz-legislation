@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Health Practitioners Competence Assurance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 1 November 2008
 
 **Assent:** 18 September 2003
 
@@ -1347,7 +1347,7 @@ A registrar of a court in New Zealand who knows that a person convicted in the c
   - (iv) the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056); or
   - (v) the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839); or
   - (vi) the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974); or
-  - (vii) the [Human Tissue Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md); or
+  - (vii) the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935); or
   - (viii) the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
   - (ix) the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789); or
   - (x) the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
@@ -1358,7 +1358,8 @@ A registrar of a court in New Zealand who knows that a person convicted in the c
 
 <details><summary>Amendment history</summary>
 
-- Subsection (b)(iv) was amended, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38) by substituting “Coroners Act 2006” for “Coroners Act 1988”.
+- Section 67(b)(iv): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 67(b)(vii): amended, on 1 November 2008, by [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
 
 </details>
 
@@ -1978,7 +1979,7 @@ The provisions set out in Schedule [1](#DLM205210) apply to the Tribunal and its
   - (iv) the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056); or
   - (v) the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839); or
   - (vi) the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974); or
-  - (vii) the [Human Tissue Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md); or
+  - (vii) the [Human Tissue Act 2008](#DLM204310); or
   - (viii) the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
   - (ix) the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789); or
   - (x) the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
@@ -1993,9 +1994,12 @@ The provisions set out in Schedule [1](#DLM205210) apply to the Tribunal and its
 
 1995 No 95 s 109
 
+Amendment doesn't quite get the section reference right, so I've amended it pursuant to (SH)
+
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(a)(iv) was amended, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38) by substituting “Coroners Act 2006” for “Coroners Act 1988”.
+- Section 100(2)(a)(iv): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 100(2)(a)(vii): amended, on 1 November 2008, pursuant to [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
 
 </details>
 
@@ -4520,12 +4524,6 @@ Repeal section [46(4)](../1977/112-contraception-sterilisation-and-abortion-act-
 
 *\[Repealed\]*
 
-<details><summary>Amendment history</summary>
-
-- Coroners Act 1988: this item was repealed, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38).
-
-</details>
-
 <a id="DLM205710"></a>
 
 ###### [Courts Martial Appeals Act 1953](../1953/100-courts-martial-appeals-act-1953.md#DLM282966) (1953 No 100)
@@ -4809,13 +4807,9 @@ Omit from section 139(1) and (2) the word “registered”.
 
 <a id="DLM205797"></a>
 
-###### [Human Tissue Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md) (1964 No 19)
+###### Human Tissue Act 1964 (1964 No 19)
 
-Repeal the definition of **medical practitioner** in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md) and substitute:
-
-> **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003.
-
-Repeal section [4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md).
+*\[Repealed\]*
 
 <a id="DLM205900"></a>
 
@@ -5422,6 +5416,13 @@ Insert in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 > **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
 
 Omit from sections [5A(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), [5E(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), [8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), and [10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) the word “registered” wherever it occurs.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 **Coroners Act 1988**:  item repealed, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Schedule 4 **Human Tissue Act 1964**: items repealed, on 1 November 2008, by [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
+
+</details>
 
 <a id="DLM206171"></a>
 
@@ -6424,12 +6425,14 @@ s [175(4)](#DLM205009)
 
 ### 1 General
 
-This is an eprint of the Health Practitioners Competence Assurance Act 2003. It incorporates all the amendments to the Health Practitioners Competence Assurance Act 2003 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Health Practitioners Competence Assurance Act 2003. It incorporates all the amendments to the Act as at 1 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Human Tissue Act 2008 (2008 No 28): [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
