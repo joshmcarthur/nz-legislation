@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Reserves Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 November 2008
 
 **Assent:** 23 December 1977
 
@@ -844,6 +844,8 @@ and, subject to this Act, the land shall thereafter be so held.
 
 Provided that the Minister shall not change the name of a reserve that is controlled and managed by an administering body without consulting that administering body.
 
+(10A) Before the Minister gives notice in the *Gazette* under subsection (10), the Minister must refer the proposed name to the New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa under [section 27(2)](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065508) or [30](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065512) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008, as the case may be.
+
 (11) Notwithstanding anything in subsections [(1) to (10)](#DLM444492) of this section,—
 
 - (a) All reserves which immediately before the commencement of this Act were set apart as racecourse reserves or for racecourse purposes under the Reserves and Domains Act 1953 shall, after the commencement of this Act, and without further notice or gazetting, be held and administered as recreation reserves under section [17](#DLM444605) of this Act, subject to sections [65 to 70](#DLM444778) of this Act:
@@ -869,6 +871,7 @@ Provided that the Minister shall not change the name of a reserve that is contro
 - Subsection (8) was amended, as from 27 December 1983, by section 3(2) Reserves Amendment Act 1983 (1983 No 43) by omitting the words “subsection (1) or subsection (2) of”.
 - Subsection (10) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by substituting the words “or regional council in the case of a reserve vested in a territorial authority or regional council” for the words “in the case of a reserve vested in that authority”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 - Subsection (10) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by inserting the words “or the regional council” after the words “or the territorial authority” in the second place where they occur. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
+- Section 16(10A): inserted, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
 - Subsection (11)(b) was amended, as from 27 December 1983, by section 3(3) Reserves Amendment Act 1983 (1983 No 43) by inserting the words “Part 28 of the Municipal Corporations Act 1933,”.
 
 </details>
@@ -1836,9 +1839,17 @@ the Minister may from time to time, by writing under his hand, authorise the adm
 
 Provided that where there is an administering body or bodies of one or more of those reserves, the consent of the administering body or bodies shall first be obtained.
 
+(1A) Before the Minister gives notice in the *Gazette* under subsection (1), the Minister must refer the proposed name to the New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa under [section 27(2)](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065508) or [30](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065512) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008, as the case may be.
+
 (2) Where 2 or more reserves, or parts of 2 or more reserves, or parts of one or more reserves and the whole of one or more other reserves, have been so declared to be united as one reserve, the Minister may appoint an administering body to control the reserve, and thereupon the previous administering body or bodies (if any) shall cease to hold office as such, and the new administering body shall have in respect of the united reserve all the rights and liabilities of the several former administering bodies of the several reserves.
 
 1953 No 69 ss 46, 48; 1970 No 101 s 2(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 52(1A): inserted, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
+
+</details>
 
 ### Particular powers of Minister and administering body
 
@@ -3920,7 +3931,7 @@ Section [125(1)](#DLM445092)
 
 ### 1 General
 
-This is an eprint of the Reserves Act 1977. It incorporates all the amendments to the Reserves Act 1977 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Reserves Act 1977. It incorporates all the amendments to the Act as at 1 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -3929,5 +3940,7 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846)
+
+New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30): [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526)
 
 [Reserves Amendment Act 2008](../2008/17-reserves-amendment-act-2008.md#DLM1209230) (2008 No 17)
