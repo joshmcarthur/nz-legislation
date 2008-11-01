@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Human Assisted Reproductive Technology Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 1 November 2008
 
 **Assent:** 21 November 2004
 
@@ -1390,7 +1390,21 @@ No authorised person, or a person requested to assist an authorised person, or a
 - (c) prescribing the fees to be paid in relation to the taking of any action under Part [3](#DLM319359) by the Registrar-General:
 - (d) providing for any other matters that are contemplated by, or necessary for giving full effect to, this Act, and for its due administration.
 
+(1A) Regulations under subsection (1)(a)(i) may prescribe requirements (not inconsistent with this Act, the [Health and Disability Commissioner (Code of Health and Disability Services Consumers’ Rights) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/78-health-and-disability-commissioner-code-of-health-and-disability-services.md#DLM209079), or the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935)) for informed consent for collection of gametes, embryos, or both—
+
+- (a) from dead individuals; and
+- (b) in connection with, or for the purposes of, the performance of assisted reproductive procedures, the conduct of human reproductive research, or any other lawful use or uses of the gametes, embryos, or both.
+
+(1B) Subsection (1A) does not limit subsection (1)(a)(i) or the power under [section 6](#DLM319306) to declare procedures or treatments not to be established procedures if they involve the use of gametes or embryos collected from a person, who has since died, who did not consent to the specific use of the gametes or embryos before that person’s death.
+
 (2) Regulations under subsection [(1)(a)](#DLM319807) may be made only on the recommendation of the Minister after the Minister has consulted and received advice from the advisory committee and consulted any other person the Minister thinks fit to consult.
+
+<details><summary>Amendment history</summary>
+
+- Section 76(1A): inserted, on 1 November 2008, by [section 91(2)](../2008/28-human-tissue-act-2008.md#DLM1154309) of the Human Tissue Act 2008 (2008 No 28).
+- Section 76(1B): inserted, on 1 November 2008, by [section 91(2)](../2008/28-human-tissue-act-2008.md#DLM1154309) of the Human Tissue Act 2008 (2008 No 28).
+
+</details>
 
 <a id="DLM319808"></a>
 
@@ -1581,12 +1595,14 @@ s [69(2)](#DLM319399)
 
 ### 1 General
 
-This is an eprint of the Human Assisted Reproductive Technology Act 2004. It incorporates all the amendments to the Human Assisted Reproductive Technology Act 2004 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Human Assisted Reproductive Technology Act 2004. It incorporates all the amendments to the Act as at 1 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Human Tissue Act 2008 (2008 No 28): [section 91(2)](../2008/28-human-tissue-act-2008.md#DLM1154309)
 
 [Human Assisted Reproductive Technology Amendment Act 2007](../2007/63-human-assisted-reproductive-technology-amendment-act-2007.md#DLM968336) (2007 No 63)
