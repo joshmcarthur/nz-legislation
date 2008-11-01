@@ -9,9 +9,9 @@ assent: "1956-10-25"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2008-10-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 October 2008
+**Version as at:** 1 November 2008
 
 **Assent:** 25 October 1956
 
@@ -1048,7 +1048,7 @@ In this section and sections [22C to 22H](#DLM306636) of this Act, unless the co
 
 #### 22E Duty to provide information for purposes of blood collection
 
-The Minister may, at any time, by notice in writing, require a district health board to provide to an entity appointed under section [92H](#DLM307436), in such manner as the Minister specifies in the notice, such information as is specified in the notice, being health information of the kind referred to in paragraph (d) or paragraph (e) of the definition of that term in section 22B.
+The Minister may, at any time, by notice in writing, require a district health board to provide to an entity appointed under [section 63](../2008/28-human-tissue-act-2008.md#DLM1154253) of the Human Tissue Act 2008, in such manner as the Minister specifies in the notice, such information as is specified in the notice, being health information of the kind referred to in paragraph (d) or paragraph (e) of the definition of that term in section 22B.
 
 <details><summary>Amendment history</summary>
 
@@ -1056,6 +1056,7 @@ The Minister may, at any time, by notice in writing, require a district health b
 - Sections 22B to 22F were substituted, as from 1 July 1993, by section 2 Health Amendment Act (No 2) 1993 (1993 No 32).
 - Section 22E was amended, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74) by substituting the words “hospital and health service” for the words “Crown health enterprise”.
 - Section 22E was substituted, as from 4 July 1998, by section [3](../1998/86-health-amendment-act-1998.md#DLM428184) Health Amendment Act 1998 (1998 No 86).
+- Section 22E: amended, on 1 November 2008, by [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
 - Section 22E was amended, as from 1 January 2001, by section [111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting the words “district health board” for the words “hospital and health service”.
 
 </details>
@@ -4977,9 +4978,7 @@ Every person who knowingly infects any other person with a venereal disease, or 
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3A (comprising sections 92A to 92F) was inserted, as from 30 November 1979, by section 5 Health Amendment Act 1979 (1979 No 64).
-- Part 3A (comprising sections 92A to 92K) was substituted, as from 1 July 1993, by section [27(1)](../1993/24-health-amendment-act-1993.md#DLM296623) Health Amendment Act 1993 (1993 No 24).
-- A new Part 3A (comprising sections 92A to 92J) was substituted for the previous Part 3A (comprising sections 92A to 92L), as from 4 July 1998, by section [3](../1998/86-health-amendment-act-1998.md#DLM428184) Health Amendment Act 1998 (1998 No 86).
+- Part 3A: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
 
 </details>
 
@@ -4987,233 +4986,121 @@ Every person who knowingly infects any other person with a venereal disease, or 
 
 #### 92A Interpretation
 
-In this Part, unless the context otherwise requires,—
-
-**Appointed entity** means an entity appointed under section [92H](#DLM307436)
-
-**Blood** means human blood; and—
-
-- (a) Includes the following:
-  - (i) A substance derived from blood:
-  - (ii) A human organ, or human bone marrow, or human tissue, including the placenta, of a kind that is suitable as a source from which to derive a constituent of blood that may be used therapeutically or in the preparation of a substance for therapeutic use:
-  - (iii) A constituent of an organ, bone marrow, or tissue described in subparagraph (ii):
-  - (iv) Human haematopoietic stem cells, or a constituent of human haematopoietic stem cells, that may be used therapeutically or in the preparation of a substance for therapeutic use; but
-- (b) Does not include the following:
-  - (i) Any substance derived from blood, a human organ, human bone marrow, human tissue, or human haematopoietic stem cells that is intended for use in quality control or as a diagnostic product:
-  - (ii) Any substance containing a fraction of blood, a human organ, human bone marrow, human tissue, or human haematopoietic stem cells that the Governor-General by Order in Council declares not to be blood for the purposes of this Part:
-
-**Controlled human substance**—
-
-- (a) Means—
-  - (i) Human bone marrow (other than human bone marrow referred to in paragraph (a)(ii) of the definition of the term **blood** in this section) that may be used therapeutically or in the preparation of a substance for therapeutic use; or
-  - (ii) A constituent of human bone marrow described in subparagraph (i); or
-  - (iii) Any other substance of the human body that may be used therapeutically or in the preparation of a substance for therapeutic use and that the Governor-General by Order in Council declares to be included in this definition; but
-- (b) Does not include—
-  - (i) A product derived from any controlled human substance that is intended for use in quality control or as a diagnostic product; or
-  - (ii) A substance containing a fraction of any controlled human substance that the Governor-General by Order in Council declares not to be a controlled human substance for the purposes of this Part.
-
 <details><summary>Amendment history</summary>
 
-- The original Part 3A (comprising sections 92A to 92F) was inserted, as from 30 November 1979, by section 5 Health Amendment Act 1979 (1979 No 64).
-- Part 3A (comprising sections 92A to 92K) was substituted, as from 1 July 1993, by section [27(1)](../1993/24-health-amendment-act-1993.md#DLM296623) Health Amendment Act 1993 (1993 No 24).
-- A new Part 3A (comprising sections 92A to 92J) was substituted for the previous Part 3A (comprising sections 92A to 92L), as from 4 July 1998, by section [3](../1998/86-health-amendment-act-1998.md#DLM428184) Health Amendment Act 1998 (1998 No 86).
+- Section 92A: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM307410"></a>
 
 #### 92B Trading in own blood or controlled human substance prohibited
 
-(1) No person may require or accept financial or other consideration for the blood or any controlled human substance of that person.
-
-(2) No person may provide financial or other consideration for the taking of blood or any controlled human substance from the body of a person for administration to another person.
-
-(3) Every person commits an offence and is liable to a fine not exceeding $1,000 who contravenes subsection [(1)](#DLM307410).
-
-(4) Every person commits an offence and is liable to imprisonment for a term not exceeding 6 months or a fine not exceeding $5,000 who contravenes subsection [(2)](#DLM307410).
-
 <details><summary>Amendment history</summary>
 
-- The original Part 3A (comprising sections 92A to 92F) was inserted, as from 30 November 1979, by section 5 Health Amendment Act 1979 (1979 No 64).
-- Part 3A (comprising sections 92A to 92K) was substituted, as from 1 July 1993, by section [27(1)](../1993/24-health-amendment-act-1993.md#DLM296623) Health Amendment Act 1993 (1993 No 24).
-- A new Part 3A (comprising sections 92A to 92J) was substituted for the previous Part 3A (comprising sections 92A to 92L), as from 4 July 1998, by section [3](../1998/86-health-amendment-act-1998.md#DLM428184) Health Amendment Act 1998 (1998 No 86).
+- Section 92B: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM307414"></a>
 
 #### 92C Collection of blood or controlled human substance
 
-(1) No person may take blood or any controlled human substance from the body of a person for the purpose of obtaining that blood or that substance for administration to another person.
-
-(2) Every person commits an offence and is liable to imprisonment for a term not exceeding 6 months or a fine not exceeding $5,000 who contravenes subsection [(1)](#DLM307414).
-
-(3) Subsection [(1)](#DLM307414) does not apply to—
-
-- (a) An appointed entity that is authorised to take blood and controlled human substances from persons; or
-- (b) An employee or agent of an appointed entity who is authorised by the entity to take blood or controlled human substances on behalf of the entity, if the entity has the power to authorise employees or agents to do so.
-
-(4) For the purposes of subsection [(3)](#DLM307414), an appointed entity is authorised to take blood and controlled human substances, and has the power to authorise employees and agents of the entity to do so, unless the notice by which the entity is appointed provides otherwise.
-
-(5) Every appointed entity described in subsection [(3)(a)](#DLM307414) and every employee or agent described in subsection [(3)(b)](#DLM307414) who takes blood or any controlled human substance must give due recognition to the fact that the blood or controlled human substance has been donated.
-
 <details><summary>Amendment history</summary>
 
-- The original Part 3A (comprising sections 92A to 92F) was inserted, as from 30 November 1979, by section 5 Health Amendment Act 1979 (1979 No 64).
-- Part 3A (comprising sections 92A to 92K) was substituted, as from 1 July 1993, by section [27(1)](../1993/24-health-amendment-act-1993.md#DLM296623) Health Amendment Act 1993 (1993 No 24).
-- A new Part 3A (comprising sections 92A to 92J) was substituted for the previous Part 3A (comprising sections 92A to 92L), as from 4 July 1998, by section [3](../1998/86-health-amendment-act-1998.md#DLM428184) Health Amendment Act 1998 (1998 No 86).
+- Section 92C: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM307418"></a>
 
 #### 92D Charging for administered blood or controlled human substance
 
-(1) No person who administers blood or any controlled human substance to another person may require or accept financial or other consideration for that blood or that substance from the person to whom it is administered.
-
-(2) Every person commits an offence and is liable to imprisonment for a term not exceeding 6 months or a fine not exceeding $5,000 who contravenes subsection [(1)](#DLM307418).
-
 <details><summary>Amendment history</summary>
 
-- The original Part 3A (comprising sections 92A to 92F) was inserted, as from 30 November 1979, by section 5 Health Amendment Act 1979 (1979 No 64).
-- Part 3A (comprising sections 92A to 92K) was substituted, as from 1 July 1993, by section [27(1)](../1993/24-health-amendment-act-1993.md#DLM296623) Health Amendment Act 1993 (1993 No 24).
-- A new Part 3A (comprising sections 92A to 92J) was substituted for the previous Part 3A (comprising sections 92A to 92L), as from 4 July 1998, by section [3](../1998/86-health-amendment-act-1998.md#DLM428184) Health Amendment Act 1998 (1998 No 86).
+- Section 92D: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM307422"></a>
 
 #### 92E Exemptions
 
-(1) The Minister may, in his or her discretion and on such terms and conditions (if any) as the Minister thinks fit, by notice in writing, exempt a person or persons or class of persons from compliance with any or all of the provisions of sections [92B(1)](#DLM307410), [92B(2)](#DLM307410), and [92D(1)](#DLM307418), and may in the same manner vary or revoke any such exemption.
-
-(2) Where a notice is given under subsection [(1)](#DLM307422), the Minister must as soon as practicable after giving the notice, publish in the *Gazette* and present to the House of Representatives a copy of the notice.
-
 <details><summary>Amendment history</summary>
 
-- The original Part 3A (comprising sections 92A to 92F) was inserted, as from 30 November 1979, by section 5 Health Amendment Act 1979 (1979 No 64).
-- Part 3A (comprising sections 92A to 92K) was substituted, as from 1 July 1993, by section [27(1)](../1993/24-health-amendment-act-1993.md#DLM296623) Health Amendment Act 1993 (1993 No 24).
-- A new Part 3A (comprising sections 92A to 92J) was substituted for the previous Part 3A (comprising sections 92A to 92L), as from 4 July 1998, by section [3](../1998/86-health-amendment-act-1998.md#DLM428184) Health Amendment Act 1998 (1998 No 86).
+- Section 92E: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM307426"></a>
 
 #### 92F Unauthorised advertising prohibited
 
-(1) No person may distribute an advertisement relating to the purchase or sale in New Zealand of blood or a controlled human substance.
-
-(2) For the purposes of subsection [(1)](#DLM307426), **distribute** means—
-
-- (a) To publish or otherwise disseminate, by newspaper, magazine, periodical, book, billboard, radio, television, cinematograph film, or any other means whatever; or
-- (b) To exhibit to public view in any premises or place; or
-- (c) To deposit in any area, yard, garden, or enclosure comprising part of or appurtenant to any premises.
-
-(3) Every person commits an offence and is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,500 who contravenes subsection [(1)](#DLM307426).
-
 <details><summary>Amendment history</summary>
 
-- The original Part 3A (comprising sections 92A to 92F) was inserted, as from 30 November 1979, by section 5 Health Amendment Act 1979 (1979 No 64).
-- Part 3A (comprising sections 92A to 92K) was substituted, as from 1 July 1993, by section [27(1)](../1993/24-health-amendment-act-1993.md#DLM296623) Health Amendment Act 1993 (1993 No 24).
-- A new Part 3A (comprising sections 92A to 92J) was substituted for the previous Part 3A (comprising sections 92A to 92L), as from 4 July 1998, by section [3](../1998/86-health-amendment-act-1998.md#DLM428184) Health Amendment Act 1998 (1998 No 86).
+- Section 92F: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM307431"></a>
 
 #### 92G Liability of employers, principals, and directors
 
-(1) An act done by a person as the employee (**the employee**) of another person (**the employer**) is for the purposes of an offence against this Part to be treated as done by the employer as well as by the employee, if—
-
-- (a) The employer approved of the act; or
-- (b) The employer knew that the act was to be done or was being done and failed to take all reasonable steps to prevent it.
-
-(2) An act done by a person as the agent (**the agent**) of another person (**the principal**) is for the purposes of an offence against this Part to be treated as done by the principal as well as by the agent, if—
-
-- (a) The principal approved of the act; or
-- (b) The principal knew that the act was to be done or was being done and failed to take all reasonable steps to prevent it.
-
-(3) Where a body corporate is convicted of an offence against this Part, a director of the body corporate is to be treated as having committed the same offence if—
-
-- (a) The director approved of the act that constituted the offence; or
-- (b) The director knew the offence was to be or was being committed and failed to take all reasonable steps to prevent it.
-
-(4) In subsection [(3)](#DLM307431), the term **director** includes a person who is concerned in the management of a body corporate.
-
 <details><summary>Amendment history</summary>
 
-- The original Part 3A (comprising sections 92A to 92F) was inserted, as from 30 November 1979, by section 5 Health Amendment Act 1979 (1979 No 64).
-- Part 3A (comprising sections 92A to 92K) was substituted, as from 1 July 1993, by section [27(1)](../1993/24-health-amendment-act-1993.md#DLM296623) Health Amendment Act 1993 (1993 No 24).
-- A new Part 3A (comprising sections 92A to 92J) was substituted for the previous Part 3A (comprising sections 92A to 92L), as from 4 July 1998, by section [3](../1998/86-health-amendment-act-1998.md#DLM428184) Health Amendment Act 1998 (1998 No 86).
+- Section 92G: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM307436"></a>
 
 #### 92H Appointed entities to collect and distribute blood and controlled human substances
 
-(1) The Minister may from time to time, by notice in writing, appoint 1 or more entities to be responsible for the performance of such functions in relation to blood and controlled human substances as are specified in the notice.
-
-(2) An appointment under subsection [(1)](#DLM307436) may be subject to such terms and conditions as are specified in the notice appointing the appointee.
-
-(3) The Minister may from time to time, by notice in writing, revoke, vary, or add to—
-
-- (a) Any of the functions for which an appointee is responsible:
-- (b) Any of the terms or conditions of the appointment.
-
-(4) The Minister may, at any time, by notice in writing, revoke an appointment made under subsection [(1)](#DLM307436).
-
-(5) A notice given under this section takes effect on the date specified for the purpose in the notice or, if no date is specified for that purpose, on the day after the date on which it is issued.
-
-(6) An appointed entity that performs, in accordance with a notice given under this section, any function in relation to blood or a controlled human substance, is entitled to do anything, or refrain from doing anything, that is necessary or desirable for the purpose of performing that function, unless a notice given under this section provides otherwise.
-
-(7) As soon as practicable after the Minister gives a notice under subsection [(1)](#DLM307436) or subsection [(3)(a)](#DLM307436) or subsection [(4)](#DLM307436), the Minister must—
-
-- (a) Publish a copy of it in the *Gazette*; and
-- (b) Present a copy of it to the House of Representatives.
-
 <details><summary>Amendment history</summary>
 
-- The original Part 3A (comprising sections 92A to 92F) was inserted, as from 30 November 1979, by section 5 Health Amendment Act 1979 (1979 No 64).
-- Part 3A (comprising sections 92A to 92K) was substituted, as from 1 July 1993, by section [27(1)](../1993/24-health-amendment-act-1993.md#DLM296623) Health Amendment Act 1993 (1993 No 24).
-- A new Part 3A (comprising sections 92A to 92J) was substituted for the previous Part 3A (comprising sections 92A to 92L), as from 4 July 1998, by section [3](../1998/86-health-amendment-act-1998.md#DLM428184) Health Amendment Act 1998 (1998 No 86).
+- Section 92H: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM307440"></a>
 
-#### 92I Exemption from Part [2](../1986/5-commerce-act-1986.md#DLM88261) of [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622)
-
-Nothing in Part [2](../1986/5-commerce-act-1986.md#DLM88261) of the [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) applies to—
-
-- (a) Any contract, arrangement, understanding, or covenant in relation to blood or controlled human substances that—
-  - (i) At the time it is entered into is, or is of a class that is, approved for the purposes of this section by the Governor-General by Order in Council; or
-  - (ii) Is entered into by a person who (at the time it is entered into) is, or is of a class that is, approved for the purposes of this section by the Governor-General by Order in Council; or
-- (b) Any act done to give effect to a provision of any contract, arrangement, understanding, or covenant to which paragraph [(a)](#DLM307440) applies.
+#### 92I Exemption from Part 2 of Commerce Act 1986
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3A (comprising sections 92A to 92F) was inserted, as from 30 November 1979, by section 5 Health Amendment Act 1979 (1979 No 64).
-- Part 3A (comprising sections 92A to 92K) was substituted, as from 1 July 1993, by section [27(1)](../1993/24-health-amendment-act-1993.md#DLM296623) Health Amendment Act 1993 (1993 No 24).
-- A new Part 3A (comprising sections 92A to 92J) was substituted for the previous Part 3A (comprising sections 92A to 92L), as from 4 July 1998, by section [3](../1998/86-health-amendment-act-1998.md#DLM428184) Health Amendment Act 1998 (1998 No 86).
+- Section 92I: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM307444"></a>
 
 #### 92J Protection of appointed entities
 
-(1) Section [129](#DLM308498) applies to any appointed entity, and to any employee or agent of an appointed entity, who, in pursuance or intended pursuance of a provision in a notice given under section [92H](#DLM307436), does any act, or fails or refuses to do any act, in relation to blood or a controlled human substance.
-
-(2) For the purpose of applying section [129](#DLM308498) in accordance with subsection [(1)](#DLM307444), a provision in a notice given under section [92H](#DLM307436) is to be regarded as a provision of this Act.
-
 <details><summary>Amendment history</summary>
 
-- The original Part 3A (comprising sections 92A to 92F) was inserted, as from 30 November 1979, by section 5 Health Amendment Act 1979 (1979 No 64).
-- Part 3A (comprising sections 92A to 92K) was substituted, as from 1 July 1993, by section [27(1)](../1993/24-health-amendment-act-1993.md#DLM296625) Health Amendment Act 1993 (1993 No 24).
-- A new Part 3A (comprising sections 92A to 92J) was substituted for the previous Part 3A (comprising sections 92A to 92L), as from 4 July 1998, by section [3](../1998/86-health-amendment-act-1998.md#DLM428184) Health Amendment Act 1998 (1998 No 86). *See* section [4](../1998/86-health-amendment-act-1998.md#DLM428186) of that Act as to the vesting of the assets of the blood transfusion trust.
+- Section 92J: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM307448"></a>
 
@@ -5221,9 +5108,7 @@ Nothing in Part [2](../1986/5-commerce-act-1986.md#DLM88261) of the [Commerce Ac
 
 <details><summary>Amendment history</summary>
 
-- The original Part 3A (comprising sections 92A to 92F) was inserted, as from 30 November 1979, by section 5 Health Amendment Act 1979 (1979 No 64).
-- Part 3A (comprising sections 92A to 92K) was substituted, as from 1 July 1993, by section [27(1)](../1993/24-health-amendment-act-1993.md#DLM296625) Health Amendment Act 1993 (1993 No 24).
-- A new Part 3A (comprising sections 92A to 92J) was substituted for the previous Part 3A (comprising sections 92A to 92L), as from 4 July 1998, by section [3](../1998/86-health-amendment-act-1998.md#DLM428184) Health Amendment Act 1998 (1998 No 86).
+- Section 92K: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
 
 </details>
 
@@ -5235,8 +5120,7 @@ Nothing in Part [2](../1986/5-commerce-act-1986.md#DLM88261) of the [Commerce Ac
 
 <details><summary>Amendment history</summary>
 
-- Section 92L was inserted, as from 9 December 1994, by section 2 Health Amendment Act (No 3) 1994 (1994 No 137).
-- A new Part 3A (comprising sections 92A to 92J) was substituted for the previous Part 3A (comprising sections 92A to 92L), as from 4 July 1998, by section [3](../1998/86-health-amendment-act-1998.md#DLM428184) Health Amendment Act 1998 (1998 No 86).
+- Section 92L: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
 
 </details>
 
@@ -7984,11 +7868,59 @@ Every person or agency who is entered on the Ministry's register of accredited d
 
 (6) In this section, **specified period** means a period beginning with the commencement of this section and ending on 31 December 2014.
 
+**Human Tissue Act 2008**
+
+2008-04-18
+
+see section 2
+
+<a id="DLM1704978"></a>
+
+#### 1 Title
+
+This Act is the Human Tissue Act 2008.
+
+<a id="DLM1704979"></a>
+
+#### 2 Commencement
+
+(1) [Sections 1](#DLM1704978), [2](#DLM1704979), and [89](../2008/28-human-tissue-act-2008.md#DLM1154302) come into force on the day after the date on which this Act receives the Royal assent.
+
+(2) [Sections 87](../2008/28-human-tissue-act-2008.md#DLM1154299) and [88](../2008/28-human-tissue-act-2008.md#DLM1154301), and the heading above section 87, come into force as provided by [section 89](../2008/28-human-tissue-act-2008.md#DLM1154302).
+
+(3) The rest of this Act comes into force on a date to be appointed by the Governor-General by Order in Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(3): Human Tissue Act 2008 (except sections 1, 2, 87, 88, 89, and the heading above section 87) brought into force, on 1 November 2008, by the [Human Tissue Act 2008 Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/311-human-tissue-act-2008-commencement-order-2008.md#DLM1608000) (SR 2008/311).
+
+</details>
+
+## Part 3 Technical and miscellaneous provisions
+
+### Savings and transitional provisions
+
+<a id="DLM1704964"></a>
+
+#### 94 Exemptions under section 92E(1) of Health Act 1956
+
+(1) This section applies to notices given under [section 92E(1)](#DLM307422) of the Health Act 1956 if those notices were in force immediately before the repeal of [Part 3A](#DLM307296) of that Act.
+
+(2) On and after that repeal, those notices must be treated as if they were given under [section 60](../2008/28-human-tissue-act-2008.md#DLM1154244) (exemptions), and may be revoked, varied, or added to, under that section accordingly.
+
+<a id="DLM1704965"></a>
+
+#### 95 Entities appointed under Health Act 1956 to collect and distribute blood and controlled human substances
+
+(1) This section applies to appointments under [section 92H](#DLM307436) of the Health Act 1956 if those appointments were in force immediately before the repeal of [Part 3A](#DLM307296) of that Act.
+
+(2) On and after that repeal, those appointments must be treated as if they were made under [section 63](../2008/28-human-tissue-act-2008.md#DLM1154253) (appointed entities to collect and distribute blood and controlled human substances), and may be revoked, varied, or added to, under that section accordingly.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Health Act 1956. It incorporates all the amendments to the Act as at 16 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Health Act 1956. It incorporates all the amendments to the Act as at 1 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -7999,6 +7931,8 @@ This eprint has not been officialised. For more information about officialisatio
 [Infectious and Notifiable Disease (Invasive Pneumococcal Disease) Order 2008](../../../secondary-legislation/pco-drafted/2008/312-infectious-and-notifiable-disease-invasive-pneumococcal-disease-order-2008.md#DLM1588100) (SR 2008/312)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
+
+Human Tissue Act 2008 (2008 No 28): [sections 92](../2008/28-human-tissue-act-2008.md#DLM1154311) and [93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312)
 
 [Health (Drinking Water) Amendment Act 2007](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969834) (2007 No 92)
 
