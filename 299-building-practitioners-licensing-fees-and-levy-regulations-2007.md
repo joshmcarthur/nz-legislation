@@ -10,9 +10,9 @@ gazetted: "2007-09-27"
 
 # Building Practitioners (Licensing Fees and Levy) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/299-building-practitioners-licensing-fees-and-levy-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/299-building-practitioners-licensing-fees-and-levy-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/299-building-practitioners-licensing-fees-and-levy-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/299/en/2008-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/299-building-practitioners-licensing-fees-and-levy-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/299-building-practitioners-licensing-fees-and-levy-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/299-building-practitioners-licensing-fees-and-levy-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/299/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2008
+**Version as at:** 1 November 2008
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Building Practitioners (Licensing Fees and Levy) Regulations 2007 are administered by the Department of Building and Housing.
+These regulations are administered by the Department of Building and Housing.
 
 Pursuant to [section 402(1)(d) and (e)](../../../act/public/2004/72-building-act-2004.md#DLM309069) of the Building Act 2004, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister for Building and Construction, makes the following regulations.
 
@@ -48,9 +48,19 @@ These regulations come into force on 1 November 2007.
 
 #### 3 Interpretation
 
-(1) In these regulations, **Act** means the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035).
+(1) In these regulations,—
+
+**Act** means the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035)
+
+**area of practice**, in relation to bricklaying and blocklaying, external plastering, or roofing, means a category of building work of that kind (for example, in relation to roofing, metal-tile roofing and torch-on-membrane roofing are areas of practice).
 
 (2) Terms or expressions used and not defined in these regulations but defined in the Act have, in these regulations, the same meanings as they have in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1): substituted, on 1 November 2008, by [regulation 4](../2008/359-building-practitioners-licensing-fees-and-levy-amendment-regulations-2008.md#DLM1645007) of the Building Practitioners (Licensing Fees and Levy) Amendment Regulations 2008 (SR 2008/359).
+
+</details>
 
 <a id="DLM973518"></a>
 
@@ -72,17 +82,50 @@ These regulations come into force on 1 November 2007.
   - (ii) $305, in the case of a site licence—class 2:
   - (iii) $315, in the case of a site licence—class 3:
   - (iv) $275, in the case of a carpentry licence:
-  - (v) $330, in the case of an application for both a carpentry licence and a site licence—class 1; and
+  - (v) $330, in the case of an application for both a carpentry licence and a site licence—class 1:
+  - (vi) in the case of an application for a bricklaying and blocklaying licence,—
+    - (A) $275, if the application is in respect of one area of practice only:
+    - (B) $330, if the application is in respect of 2 or more areas of practice:
+  - (vii) $275, in the case of an application for a concrete structure licence:
+  - (viii) in the case of an application for an external plastering licence,—
+    - (A) $275, if the application is in respect of one area of practice only:
+    - (B) $330, if the application is in respect of 2 or more areas of practice:
+  - (ix) in the case of an application for a roofing licence,—
+    - (A) $275, if the application is in respect of one area of practice only:
+    - (B) $330, if the application is in respect of 2 or more areas of practice:
+  - (x) $275, in the case of an application for a steel structure licence; and
 - (c) an interview fee of—
   - (i) $470, in the case of a site licence—class 1:
   - (ii) $485, in the case of a site licence—class 2:
   - (iii) $500, in the case of a site licence—class 3:
   - (iv) $470, in the case of a carpentry licence:
-  - (v) $470, in the case of an application for both a carpentry licence and a site licence—class 1.
+  - (v) $470, in the case of an application for both a carpentry licence and a site licence—class 1:
+  - (vi) $470, in the case of an application for a bricklaying and blocklaying licence:
+  - (vii) $470, in the case of an application for a concrete structure licence:
+  - (viii) $470, in the case of an application for an external plastering licence:
+  - (ix) $470, in the case of an application for a roofing licence:
+  - (x) $470, in the case of an application for a steel structure licence.
 
 (3) The fees prescribed in subclauses (1) and (2)(a) and (b) must be paid by an applicant at the time of making an application to be licensed as a building practitioner.
 
 (4) The fees prescribed in subclause (2)(c) must be paid by an applicant if the applicant is notified that he or she is required to attend an interview for the purpose of determining whether he or she meets the applicable minimum standards for licensing.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(2)(b)(v): substituted, on 1 November 2008, by [regulation 5(1)](../2008/359-building-practitioners-licensing-fees-and-levy-amendment-regulations-2008.md#DLM1645012) of the Building Practitioners (Licensing Fees and Levy) Amendment Regulations 2008 (SR 2008/359).
+- Regulation 4(2)(b)(vi): added, on 1 November 2008, by [regulation 5(1)](../2008/359-building-practitioners-licensing-fees-and-levy-amendment-regulations-2008.md#DLM1645012) of the Building Practitioners (Licensing Fees and Levy) Amendment Regulations 2008 (SR 2008/359).
+- Regulation 4(2)(b)(vii): added, on 1 November 2008, by [regulation 5(1)](../2008/359-building-practitioners-licensing-fees-and-levy-amendment-regulations-2008.md#DLM1645012) of the Building Practitioners (Licensing Fees and Levy) Amendment Regulations 2008 (SR 2008/359).
+- Regulation 4(2)(b)(viii): added, on 1 November 2008, by [regulation 5(1)](../2008/359-building-practitioners-licensing-fees-and-levy-amendment-regulations-2008.md#DLM1645012) of the Building Practitioners (Licensing Fees and Levy) Amendment Regulations 2008 (SR 2008/359).
+- Regulation 4(2)(b)(ix): added, on 1 November 2008, by [regulation 5(1)](../2008/359-building-practitioners-licensing-fees-and-levy-amendment-regulations-2008.md#DLM1645012) of the Building Practitioners (Licensing Fees and Levy) Amendment Regulations 2008 (SR 2008/359).
+- Regulation 4(2)(b)(x): added, on 1 November 2008, by [regulation 5(1)](../2008/359-building-practitioners-licensing-fees-and-levy-amendment-regulations-2008.md#DLM1645012) of the Building Practitioners (Licensing Fees and Levy) Amendment Regulations 2008 (SR 2008/359).
+- Regulation 4(2)(c)(v): substituted, on 1 November 2008, by [regulation 5(2)](../2008/359-building-practitioners-licensing-fees-and-levy-amendment-regulations-2008.md#DLM1645012) of the Building Practitioners (Licensing Fees and Levy) Amendment Regulations 2008 (SR 2008/359).
+- Regulation 4(2)(c)(vi): added, on 1 November 2008, by [regulation 5(2)](../2008/359-building-practitioners-licensing-fees-and-levy-amendment-regulations-2008.md#DLM1645012) of the Building Practitioners (Licensing Fees and Levy) Amendment Regulations 2008 (SR 2008/359).
+- Regulation 4(2)(c)(vii): added, on 1 November 2008, by [regulation 5(2)](../2008/359-building-practitioners-licensing-fees-and-levy-amendment-regulations-2008.md#DLM1645012) of the Building Practitioners (Licensing Fees and Levy) Amendment Regulations 2008 (SR 2008/359).
+- Regulation 4(2)(c)(viii): added, on 1 November 2008, by [regulation 5(2)](../2008/359-building-practitioners-licensing-fees-and-levy-amendment-regulations-2008.md#DLM1645012) of the Building Practitioners (Licensing Fees and Levy) Amendment Regulations 2008 (SR 2008/359).
+- Regulation 4(2)(c)(ix): added, on 1 November 2008, by [regulation 5(2)](../2008/359-building-practitioners-licensing-fees-and-levy-amendment-regulations-2008.md#DLM1645012) of the Building Practitioners (Licensing Fees and Levy) Amendment Regulations 2008 (SR 2008/359).
+- Regulation 4(2)(c)(x): added, on 1 November 2008, by [regulation 5(2)](../2008/359-building-practitioners-licensing-fees-and-levy-amendment-regulations-2008.md#DLM1645012) of the Building Practitioners (Licensing Fees and Levy) Amendment Regulations 2008 (SR 2008/359).
+
+</details>
 
 <a id="DLM973519"></a>
 
@@ -125,14 +168,6 @@ The fees and levy prescribed by these regulations are inclusive of goods and ser
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM1278457"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 November 2007, prescribe the fees and levy payable under the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) for matters relating to the licensing of building practitioners. The fees and levy are inclusive of goods and services tax.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 27 September 2007.
@@ -141,7 +176,7 @@ Date of notification in *Gazette*: 27 September 2007.
 
 ### 1 General
 
-This is a reprint of the Building Practitioners (Licensing Fees and Levy) Regulations 2007. The reprint incorporates all the amendments to the Building Practitioners (Licensing Fees and Levy) Regulations 2007 as at 20 May 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Building Practitioners (Licensing Fees and Levy) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 November 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -181,3 +216,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Building Practitioners (Licensing Fees and Levy) Amendment Regulations 2008](../2008/359-building-practitioners-licensing-fees-and-levy-amendment-regulations-2008.md#DLM1645000) (SR 2008/359)
