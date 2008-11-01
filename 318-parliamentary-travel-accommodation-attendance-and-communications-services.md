@@ -10,15 +10,21 @@ gazetted: "2007-10-25"
 
 # Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/318-parliamentary-travel-accommodation-attendance-and-communications-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/318-parliamentary-travel-accommodation-attendance-and-communications-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/318-parliamentary-travel-accommodation-attendance-and-communications-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/318/en/2008-05-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/318-parliamentary-travel-accommodation-attendance-and-communications-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/318-parliamentary-travel-accommodation-attendance-and-communications-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/318-parliamentary-travel-accommodation-attendance-and-communications-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/318/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 May 2008
+**Version as at:** 1 November 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2007 is administered by the Parliamentary Service.
+This determination is administered by the Parliamentary Service.
+
+<details><summary>Amendment history</summary>
+
+- Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2007: revoked, on 1 November 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/421-parliamentary-travel-accommodation-attendance-and-communications-services.md) of the Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2008 (SR 2008/421).
+
+</details>
 
 Pursuant to [section 20A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of the Civil List Act 1979, the Speaker of the House of Representatives, after taking into account advice and recommendations made by the Parliamentary Service Commission and after consultation with the Commissioner of Inland Revenue and the Minister responsible for Ministerial Services, makes the following determination.
 
@@ -58,19 +64,6 @@ Dated at Wellington this 18th day of October 2007.
 
 Hon Margaret Wilson,<br>Speaker of the House of Representatives.
 
-<a id="DLM1195561"></a>
-
-## Explanatory memorandum
-
-*This memorandum is not part of the determination, but is intended to indicate its general effect.*
-
-This determination, which comes into force on 1 December 2007, determines that the travel and accommodation services set out in the document entitled “Directions and Specifications for Services and Funding Entitlements for the House of Representatives, its Members, and Former Members” and dated 18 October 2007 are travel and accommodation services in respect of members of Parliament. These services are in addition to the travel, accommodation, and communications services determined in the [Parliamentary (Official Inter-Parliamentary Travel Programme) Travel and Accommodation Determination 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/117-parliamentary-official-inter-parliamentary-travel-programme-travel-and.md).
-
-The Speaker of the House of Representative is required, by [section 20B(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of the Civil List Act 1979, to ensure that a copy of Parts 1 to 3 of the document entitled “Directions and Specifications for Services and Funding Entitlements for the House of Representatives, its Members, and Former Members”—
-
-- is available for inspection free of charge, or for purchase at a reasonable price, at Parliament House in Wellington and at any other place or places that he or she appoints:
-- is available on the Internet.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 25 October 2007.
@@ -79,7 +72,7 @@ Date of notification in *Gazette*: 25 October 2007.
 
 ### 1 General
 
-This is a reprint of the Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2007. The reprint incorporates all the amendments to the Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2007 as at 6 May 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2007. The reprint incorporates all the amendments to the determination as at 1 November 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -119,3 +112,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2008 (SR 2008/421): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/421-parliamentary-travel-accommodation-attendance-and-communications-services.md)
