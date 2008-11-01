@@ -9,9 +9,21 @@ assent: "1964-10-16"
 
 # Human Tissue Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/19-human-tissue-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/19-human-tissue-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/19/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/19-human-tissue-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/19-human-tissue-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/19/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2008
 
 **Assent:** 16 October 1964
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- Human Tissue Act 1964: repealed, on 1 November 2008, by [section 93(1)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
+
+</details>
 
 An Act to consolidate certain enactments of the General Assembly relating to post-mortem examinations, the practice of anatomy, and the removal of human tissue for therapeutic purposes and for purposes of medical education and research
 
@@ -115,7 +127,7 @@ An Act to consolidate certain enactments of the General Assembly relating to pos
 - Subsection (1A) was inserted by section 3 Human Tissue Amendment Act 1989 (1989 No 121).
 - Subsection (2)(b) was amended, as from 1 January 2002, by section [53](../2001/96-human-rights-amendment-act-2001.md#DLM122537) Human Rights Amendment Act 2001 (2001 No 96), by inserting the words “, surviving de facto partner of the same or different sex,” after the words “surviving spouse”.
 - Subsection (2)(b) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “civil union partner, de facto partner” for the words “surviving de facto partner of the same or different sex”.
-- Subsection (5) was substituted, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38).
+- Section 3(5): substituted, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 
 </details>
 
@@ -133,7 +145,7 @@ An Act to consolidate certain enactments of the General Assembly relating to pos
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was inserted, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38).
+- Section 4(3): inserted, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 
 </details>
 
@@ -299,3 +311,81 @@ The following enactments are hereby repealed:
 - (a) The Medical Act 1908:
 - (b) Section [53](../1946/40-statutes-amendment-act-1946.md#DLM242414) of the [Statutes Amendment Act 1946](../1946/40-statutes-amendment-act-1946.md#DLM242153):
 - (c) The Medical Amendment Act 1954.
+
+**Human Tissue Act 2008**
+
+2008-04-18
+
+see section 2
+
+<a id="DLM1706003"></a>
+
+#### 1 Title
+
+This Act is the Human Tissue Act 2008.
+
+<a id="DLM1706004"></a>
+
+#### 2 Commencement
+
+(1) [Sections 1](#DLM1706003), [2](#DLM1706004), and [89](../2008/28-human-tissue-act-2008.md#DLM1154302) come into force on the day after the date on which this Act receives the Royal assent.
+
+(2) [Sections 87](../2008/28-human-tissue-act-2008.md#DLM1154299) and [88](../2008/28-human-tissue-act-2008.md#DLM1154301), and the heading above section 87, come into force as provided by [section 89](../2008/28-human-tissue-act-2008.md#DLM1154302).
+
+(3) The rest of this Act comes into force on a date to be appointed by the Governor-General by Order in Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(3): Human Tissue Act 2008 (except sections 1, 2, 87, 88, 89, and the heading above section 87) brought into force, on 1 November 2008, by the [Human Tissue Act 2008 Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/311-human-tissue-act-2008-commencement-order-2008.md#DLM1608000) (SR 2008/311).
+
+</details>
+
+## Part 3 Technical and miscellaneous provisions
+
+### Savings and transitional provisions
+
+<a id="DLM1706015"></a>
+
+#### 96 Schools of anatomy and inspectors of them
+
+(1) Orders authorising the establishment of schools of anatomy and in force on the repeal of the Human Tissue Act 1964 must after that repeal be treated as orders under [section 77](../2008/28-human-tissue-act-2008.md#DLM1154283), and may be amended, revoked, or revoked and replaced under that section accordingly.
+
+(2) **Orders authorising the establishment of schools of anatomy** means the following orders under section 3 of the Anatomy Act 1875 or [section 7](#DLM351208) of the Human Tissue Act 1964:
+
+- (a) Order in Council Authorising the Establishment of a School of Anatomy in connection with the University of Otago, 15 June 1876 *New Zealand Gazette* No 34 page 407:
+- (b) Order in Council Authorising the Establishment of a School of Anatomy in connection with Auckland University College, 5 March 1888 *New Zealand Gazette* No 14 page 298:
+- (c) [University of Otago School of Anatomy Order 1969](../../../secondary-legislation/pco-drafted/1969/278-university-of-otago-school-of-anatomy-order-1969.md#DLM31779) (SR 1969/278) (Wellington Hospital):
+- (d) [University of Otago School of Anatomy Order 1988](../../../secondary-legislation/pco-drafted/1988/206-university-of-otago-school-of-anatomy-order-1988.md#DLM126167) (SR 1988/206) (Christchurch Hospital).
+
+(3) Every inspector of a school of anatomy who was in office immediately before the repeal of the Human Tissue Act 1964 continues in office after that repeal as if appointed by the Director-General—
+
+- (a) under [section 80(1)](../2008/28-human-tissue-act-2008.md#DLM1154286) and (2)(a), if the inspector is a member of the police; and
+- (b) under [section 80(1)](../2008/28-human-tissue-act-2008.md#DLM1154286) and (2)(b), in every other case.
+
+(4) Every direction by the Minister to an inspector of a school of anatomy under [section 8(1)](#DLM351209) of the Human Tissue Act 1964 and in force on the repeal of that Act must after that repeal be treated as a direction by the Director-General under [section 83](../2008/28-human-tissue-act-2008.md#DLM1154289), and may be amended, revoked, or revoked and replaced under that section accordingly.
+
+<a id="DLM1706017"></a>
+
+#### 97 Existing holdings of human tissue
+
+(1) This section applies to human tissue that, immediately before the repeal of the Human Tissue Act 1964, had been collected, or was being used (**existing holdings**).
+
+(2) Collection, use, exportation, and importation of existing holdings must comply with all relevant requirements and quality, safety, and other standards prescribed or approved by regulations under [section 74](../2008/28-human-tissue-act-2008.md#DLM1154280) or [75](../2008/28-human-tissue-act-2008.md#DLM1154281).
+
+(3) However, no other requirements in this Act apply to existing holdings, and the Human Tissue Act 1964 continues to apply to existing holdings as if that Act had not been repealed.
+
+(4) To avoid doubt **requirements**, in subsection (3), includes requirements that are, or are part of, offences or prohibitions.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Human Tissue Act 1964. It incorporates all the amendments to the Act as at 1 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Human Tissue Act 2008 (2008 No 28): [section 93(1)](../2008/28-human-tissue-act-2008.md#DLM1154312)
