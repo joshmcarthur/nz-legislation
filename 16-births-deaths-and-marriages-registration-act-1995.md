@@ -9,9 +9,9 @@ assent: "1995-03-31"
 
 # Births, Deaths, and Marriages Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 November 2008
 
 **Assent:** 31 March 1995
 
@@ -994,8 +994,14 @@ Subject to any enactment to the contrary, a person having charge of a body shall
 - (b) Cause it to be disposed of; or
 - (c) Transfer charge of it to another person for—
   - (i) Disposal; or
-  - (ii) Removal for anatomical examination under the [Human Tissue Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md); or
+  - (ii) Removal for anatomical examination under the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935); or
   - (iii) Removal from New Zealand for disposal outside New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 39(c)(ii): amended, on 1 November 2008, by [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
+
+</details>
 
 <a id="DLM364172"></a>
 
@@ -1004,7 +1010,7 @@ Subject to any enactment to the contrary, a person having charge of a body shall
 (1) Except as provided in subsection [(2)](#DLM364172) of this section, no person having charge of a body shall transfer charge of it to another person without first—
 
 - (a) Giving the other person a doctor's certificate or coroner's order; and
-- (b) Getting from the other person a notice in the prescribed form, signed by the other person, taking responsibility for notifying a Registrar under section [42](#DLM364176) of this Act of the death of the person whose body it is, and (except where the body is being removed by the other person for anatomical examination under the [Human Tissue Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md))—
+- (b) Getting from the other person a notice in the prescribed form, signed by the other person, taking responsibility for notifying a Registrar under section [42](#DLM364176) of this Act of the death of the person whose body it is, and (except where the body is being removed by the other person for anatomical examination under the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935))—
   - (i) Taking responsibility for disposing of the body; and
   - (ii) Describing (with enough detail to enable it to be identified) the place where the other person intends to dispose of the body.
 
@@ -1020,15 +1026,17 @@ without complying with subsection [(1)](#DLM364172) of this section.
 
 (3) A person who, at the time the person transfers charge of a body to another person, has a doctor's certificate or coroner's order shall then give the other person the certificate or order.
 
-(4) No person shall take charge of a body for anatomical examination under the [Human Tissue Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md), or removal from New Zealand for disposal outside New Zealand, without first obtaining a doctor's certificate or coroner's order.
+(4) No person shall take charge of a body for anatomical examination under the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935), or removal from New Zealand for disposal outside New Zealand, without first obtaining a doctor's certificate or coroner's order.
 
 1951 No 22 s 26
 
 <details><summary>Amendment history</summary>
 
+- Section 40(1)(b): amended, on 1 November 2008, by [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
 - Section 40(2)(b)(i): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 40(2)(b)(ii): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 - Subsection (2)(b)(iii) was substituted, as from 28 July 1997, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
+- Section 40(4): amended, on 1 November 2008, by [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
 
 </details>
 
@@ -1049,11 +1057,17 @@ No person shall dispose of a body, or cause or permit a body to be disposed of, 
 (2) Before removing a body—
 
 - (a) From New Zealand for disposal outside New Zealand; or
-- (b) For anatomical examination under the [Human Tissue Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md),—
+- (b) For anatomical examination under the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935),—
 
 the person proposing to remove it shall notify a Registrar of the death of the person concerned.
 
 1964 No 22 ss 29, 30, 32
+
+<details><summary>Amendment history</summary>
+
+- Section 42(2)(b): amended, on 1 November 2008, by [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
+
+</details>
 
 <a id="DLM364177"></a>
 
@@ -1229,7 +1243,7 @@ all the information (so far as it is known) described in subsection [(2)](#DLM36
 (2) A person who removes—
 
 - (a) From New Zealand for disposal outside New Zealand; or
-- (b) For anatomical examination under the [Human Tissue Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md),—
+- (b) For anatomical examination under the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935),—
 
 a body that has been disinterred shall notify a Registrar of the removal.
 
@@ -1237,7 +1251,14 @@ a body that has been disinterred shall notify a Registrar of the removal.
 
 - (a) Where the body has been disposed of; or
 - (b) That the body has been removed from New Zealand for disposal outside New Zealand; or
-- (c) That the body has been removed for anatomical examination under the [Human Tissue Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md).
+- (c) That the body has been removed for anatomical examination under the [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935).
+
+<details><summary>Amendment history</summary>
+
+- Section 51(2)(b): amended, on 1 November 2008, by [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
+- Section 51(3)(c): amended, on 1 November 2008, by [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
+
+</details>
 
 <a id="DLM364188"></a>
 
@@ -2371,7 +2392,7 @@ Section [96](#DLM364791)
 
 ### 1 General
 
-This is an eprint of the Births, Deaths, and Marriages Registration Act 1995. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Births, Deaths, and Marriages Registration Act 1995. It incorporates all the amendments to the Act as at 1 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -2382,3 +2403,5 @@ This eprint has not been officialised. For more information about officialisatio
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
+
+Human Tissue Act 2008 (2008 No 28): [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311)
