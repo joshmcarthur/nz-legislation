@@ -9,9 +9,21 @@ assent: "1946-08-09"
 
 # New Zealand Geographic Board Act 1946
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/3-new-zealand-geographic-board-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/3-new-zealand-geographic-board-act-1946.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1946/3-new-zealand-geographic-board-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/3/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/3-new-zealand-geographic-board-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/3-new-zealand-geographic-board-act-1946.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1946/3-new-zealand-geographic-board-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/3/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2008
 
 **Assent:** 9 August 1946
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+<details><summary>Amendment history</summary>
+
+- New Zealand Geographic Board Act 1946: repealed, on 1 November 2008, by [section 37](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065525) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
+
+</details>
 
 An Act to make better provision for the naming of places in New Zealand, and to establish the New Zealand Geographic Board
 
@@ -364,3 +376,17 @@ Provided that nothing in this section shall apply with respect to the printing o
 (1) The Designation of Districts Act 1908 and the Designation of Districts Amendment Act 1909 are hereby repealed.
 
 (2) All Proclamations and generally all acts of authority that originated under any of the enactments hereby repealed and are subsisting or in force at the passing of this Act shall enure for the purposes of this Act as fully and effectually as if they had originated under this Act, and accordingly shall, where necessary, be deemed to have so originated.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the New Zealand Geographic Board Act 1946. It incorporates all the amendments to the Act as at 1 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30): [section 37](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065525)
