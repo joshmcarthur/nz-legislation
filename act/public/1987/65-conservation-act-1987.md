@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 November 2008
 
 **Assent:** 31 March 1987
 
@@ -2491,7 +2491,11 @@ Without limiting any other provision in this Part of this Act, upon application 
 
 (2) The Minister shall give public notice of intention to give a notice under subsection [(1)](#DLM104682) of this section; and section [49](#DLM106907) of this Act shall apply accordingly.
 
-(3) Every notice under subsection [(1)](#DLM104682) of this section shall specify a name for the area concerned; and it shall thereafter be known by the name.
+(3) The public notice referred to in subsection (2) must specify the proposed name for the proposed park or area.
+
+(3A) After considering any submissions received in response to the public notice given under subsection (2), the Minister must refer the proposed name to the New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa for review under [section 27(3)](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065508) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008; and the provisions of [sections 28 to 31](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065509) of that Act apply.
+
+(3B) The area for which a name is specified and determined under subsections (3) and (3A) must be known by its official geographic name.
 
 (4) Where any land or interest is declared to be held for the purpose of an ecological area under subsection [(1)](#DLM104682) of this section, the notice concerned shall specify the particular scientific value for which it is held.
 
@@ -2502,6 +2506,14 @@ Without limiting any other provision in this Part of this Act, upon application 
 (7) Subject to subsection [(8)](#DLM104682) of this section, the Minister may, by notice in the *Gazette*, vary or revoke the purpose, or all or any of the purposes, for which any land or interest held under subsection [(1)](#DLM104682) of this section is held; and it shall thereafter be held accordingly.
 
 (8) Before varying or revoking any purpose under subsection [(7)](#DLM104682) of this section, the Minister shall give public notice of intention to do so; and section [49](#DLM106907) of this Act shall apply accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(3): substituted, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
+- Section 18(3A): inserted, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
+- Section 18(3B): inserted, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
+
+</details>
 
 <a id="DLM104683"></a>
 
@@ -6515,7 +6527,7 @@ Section [46](#DLM106681)
 
 ### 1 General
 
-This is an eprint of the Conservation Act 1987. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Conservation Act 1987. It incorporates all the amendments to the Act as at 1 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -6526,3 +6538,5 @@ This eprint has not been officialised. For more information about officialisatio
 Walking Access Act 2008 (2008 No 101): [section 82](../2008/101-walking-access-act-2008.md#DLM1244216)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+
+New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30): [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526)
