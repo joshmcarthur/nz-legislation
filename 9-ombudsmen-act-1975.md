@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2008-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2008
+**Version as at:** 1 November 2008
 
 **Assent:** 26 June 1975
 
@@ -1096,6 +1096,7 @@ Section [13](#DLM431123)
 - The New Zealand Fire Service Commission
 - The New Zealand Fish and Game Council
 - The New Zealand Game Bird Habitat Trust Board
+- New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa
 - The New Zealand Historic Places Trust (Pouhere Taonga)
 - New Zealand Horticulture Export Authority
 - New Zealand Lotteries Commission
@@ -1142,6 +1143,7 @@ Section [13](#DLM431123)
 - Timberlands West Coast Limited
 - The Transitional New Zealand Fish and Game Council
 - The Transport Accident Investigation Commission
+- Transpower New Zealand Limited
 - Veterans' Affairs New Zealand
 - The Vice-Chancellors Committee.
 - Te Waka Toi
@@ -1320,6 +1322,7 @@ Section [13](#DLM431123)
 - New Zealand Forestry Corporation Limited: this item was inserted, as from 1 April 1987, by section [32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) State-Owned Enterprises Act 1986 (1986 No 114), and omitted, as from 31 May 1996, by section [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) and [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) and section [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) Finance Act (No 2) 1988 (1988 No 128). *See* clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) [State-Owned Enterprises (Crown Forestry Management Limited) Order 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) (SR 1996/122).
 - New Zealand Forestry Council: this item was inserted, as from 16 December 1983, by section 34(1) New Zealand Forestry Council Act 1983 (1983 No 137) and repealed, as from 1 April 1987, by section [33](../1986/124-state-owned-enterprises-act-1986.md#DLM98443) State-Owned Enterprises Act 1986 (1986 No 114).
 - New Zealand Game Bird Habitat Trust Board: this item was inserted, as from 17 May 1993, by section 6 Wildlife Amendment Act 1993 (1993 No 39).
+- Schedule 1 Part 2 New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa: inserted, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
 - New Zealand Historic Places Trust (Pouhere Taonga): this item was inserted, as from 25 January 2005, by section [131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) Crown Entities Act 2004 (2004 No 115). This replaced the existing item “New Zealand Historic Places Trust”.
 - New Zealand Horticulture Export Authority: this item was inserted, as from 16 July 1987, by section [64(4)](../1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM118177) New Zealand Horticulture Export Authority Act 1987 (1987 No 93).
 - New Zealand Liquid Fuels Investment Limited: this item was inserted, as from 19 December 1989, by section 4 State-Owned Enterprises Amendment Act (No 3) 1989, and omitted, as from 20 July 1990, by section [4(1)](../1990/49-state-owned-enterprises-amendment-act-no-2-1990.md#DLM210987) State-Owned Enterprises Amendment Act (No 2) 1990 (1990 No 49).
@@ -1596,7 +1599,7 @@ Section [33(1)](#DLM431202)
 
 ### 1 General
 
-This is an eprint of the Ombudsmen Act 1975. It incorporates all the amendments to the Ombudsmen Act 1975 as at 30 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Ombudsmen Act 1975. It incorporates all the amendments to the Act as at 1 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -1609,6 +1612,8 @@ Walking Access Act 2008 (2008 No 101): [section 82](../2008/101-walking-access-a
 [Ombudsmen Act (Schedule 1) Order 2008](../../../secondary-legislation/pco-drafted/2008/264-ombudsmen-act-schedule-1-order-2008.md#DLM1493200) (SR 2008/264)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
+
+New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30): [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526)
 
 Health (Drinking Water) Amendment Act 2007 (2007 No 92): [section 19](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970058)
 
