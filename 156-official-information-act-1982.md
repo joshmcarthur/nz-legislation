@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2007
+**Version as at:** 1 November 2008
 
 **Assent:** 17 December 1982
 
@@ -1488,6 +1488,77 @@ As from the close of the 30th day of June 1988—
 
 Section [2(1)](#DLM64790)
 
+- Abortion Supervisory Committee
+- Accounting Standards Review Board
+- Airport Companies (as defined in section 2 of the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823)) in which more than 50% of the ordinary shares are owned by, or by any combination of, the Crown, any local authority (as defined in section 2 of that Act), or any council-controlled organisation (as defined in section [6](../2002/84-local-government-act-2002.md#DLM171482) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872))
+- Airways Corporation of New Zealand Limited
+- Alcohol Advisory Council of New Zealand
+- Animal Control Products Limited
+- Armed Forces Canteen Council
+- Boards of Trustees constituted under Part [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+- Broadcasting Commission
+- Broadcasting Standards Authority
+- Commerce Commission
+- Conservation Boards
+- Deer Industry New Zealand
+- Education Authorities (as defined in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md))
+- Electricity Corporation of New Zealand Limited
+- Energy Efficiency and Conservation Authority
+- Fiordland Marine Guardians
+- Fish and Game Councils
+- Fisheries Authority
+- Government Communications Security Bureau
+- Health Research Council of New Zealand
+- Housing New Zealand Limited
+- Kordia Group Limited
+- Landcorp Farming Limited
+- Law Commission
+- Maori Television Service and every subsidiary of the Maori Television Service (if any)
+- Mental Health Commission
+- Meteorological Service of New Zealand Limited
+- National Library of New Zealand
+- New Zealand Council for Educational Research
+- New Zealand Film Commission
+- New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa
+- New Zealand Government Property Corporation
+- New Zealand Kiwifruit Board
+- New Zealand Lottery Grants Board
+- New Zealand Meat Producers Board
+- New Zealand Parole Board
+- New Zealand Pork Industry Board
+- New Zealand Post Limited
+- New Zealand Racing Board
+- New Zealand Security Intelligence Service
+- New Zealand Symphony Orchestra and any subsidiary of the New Zealand Symphony Orchestra
+- Parliamentary Commissioner for the Environment
+- Privacy Commissioner
+- Provincial Patriotic Councils
+- Public Advisory Committee on Disarmament and Arms Control
+- Public Trust
+- Queen Elizabeth the Second National Trust
+- Radiation Protection Advisory Council
+- Radio New Zealand Limited
+- Related companies of State enterprises (within the meaning of section [2(1A)](#DLM64790) of this Act)
+- Remuneration Authority
+- Representation Commission
+- Reserve Bank of New Zealand
+- Rural Electrical Reticulation Council
+- Securities Commission
+- Sentencing Council
+- Solid Energy New Zealand Limited
+- Survey Board of New Zealand
+- Takeovers Panel
+- Television New Zealand Limited
+- Temporary Safeguard Authorities appointed under the [Temporary Safeguard Authorities Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/88-temporary-safeguard-authorities-act-1987.md)
+- Testing Laboratory Registration Council
+- Timberlands West Coast Limited
+- Tourist Hotel Corporation of New Zealand Limited
+- Transitional Fish and Game Councils
+- Veterinary Services Council
+- Waitaki Catchment Water Allocation Board
+- Waitangi National Trust Board
+- Winston Churchill Memorial Trust Board
+
 <details><summary>Amendment history</summary>
 
 - Schedule 1 was substituted, as from 1 April 1987, by section [23(1)](../1987/8-official-information-amendment-act-1987.md#DLM101350) of the Official Information Amendment Act 1987 (1987 No 8).
@@ -1581,6 +1652,8 @@ Section [2(1)](#DLM64790)
 - New Zealand Fishing Industry Board: this item was omitted, as from 1 October 2002, by section [5(3)](../2001/34-fishing-industry-board-repeal-act-2001.md#DLM92784) Fishing Industry Board Repeal Act 2001 (2001 No 34)
 - New Zealand Forestry Corporation Limited: this item was omitted, as from 1 January 2003, by section [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) Finance Act (No 2) 1988 (1988 No 128). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/386-finance-act-commencement-order-2002.md) [Finance Act Commencement Order 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/386-finance-act-commencement-order-2002.md) (SR 2002/386).
 - New Zealand Forestry Management Limited: this item was omitted, as from 31 May 1996, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
+- Schedule 1 New Zealand Geographic Board: repealed, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
+- Schedule 1 New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa: inserted, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
 - New Zealand Hop Marketing Board: this item was inserted, as from 15 August 1991, by clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/130-official-information-order-1991.md) Official Information Order 1991 (SR 1991/130).
 - New Zealand Hop Marketing Board: this item was omitted, as from 1 August 2003, by section [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/16-hop-industry-restructuring-act-2003.md) Hop Industry Restructuring Act 2003 (2003 No 16).
 - New Zealand Kiwifruit Authority: this item was omitted, as from 1 April 2000, by section [28(2)](../1999/95-kiwifruit-industry-restructuring-act-1999.md#DLM38644) Kiwifruit Industry Restructuring Act 1999 (1999 No 95).
@@ -1674,77 +1747,6 @@ Section [2(1)](#DLM64790)
 
 </details>
 
-- Abortion Supervisory Committee
-- Accounting Standards Review Board
-- Airport Companies (as defined in section 2 of the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823)) in which more than 50% of the ordinary shares are owned by, or by any combination of, the Crown, any local authority (as defined in section 2 of that Act), or any council-controlled organisation (as defined in section [6](../2002/84-local-government-act-2002.md#DLM171482) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872))
-- Airways Corporation of New Zealand Limited
-- Alcohol Advisory Council of New Zealand
-- Animal Control Products Limited
-- Armed Forces Canteen Council
-- Boards of Trustees constituted under Part [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
-- Broadcasting Commission
-- Broadcasting Standards Authority
-- Commerce Commission
-- Conservation Boards
-- Deer Industry New Zealand
-- Education Authorities (as defined in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md))
-- Electricity Corporation of New Zealand Limited
-- Energy Efficiency and Conservation Authority
-- Fiordland Marine Guardians
-- Fish and Game Councils
-- Fisheries Authority
-- Government Communications Security Bureau
-- Health Research Council of New Zealand
-- Housing New Zealand Limited
-- Kordia Group Limited
-- Landcorp Farming Limited
-- Law Commission
-- Maori Television Service and every subsidiary of the Maori Television Service (if any)
-- Mental Health Commission
-- Meteorological Service of New Zealand Limited
-- National Library of New Zealand
-- New Zealand Council for Educational Research
-- New Zealand Film Commission
-- New Zealand Geographic Board
-- New Zealand Government Property Corporation
-- New Zealand Kiwifruit Board
-- New Zealand Lottery Grants Board
-- New Zealand Meat Producers Board
-- New Zealand Parole Board
-- New Zealand Pork Industry Board
-- New Zealand Post Limited
-- New Zealand Racing Board
-- New Zealand Security Intelligence Service
-- New Zealand Symphony Orchestra and any subsidiary of the New Zealand Symphony Orchestra
-- Parliamentary Commissioner for the Environment
-- Privacy Commissioner
-- Provincial Patriotic Councils
-- Public Advisory Committee on Disarmament and Arms Control
-- Public Trust
-- Queen Elizabeth the Second National Trust
-- Radiation Protection Advisory Council
-- Radio New Zealand Limited
-- Related companies of State enterprises (within the meaning of section [2(1A)](#DLM64790) of this Act)
-- Remuneration Authority
-- Representation Commission
-- Reserve Bank of New Zealand
-- Rural Electrical Reticulation Council
-- Securities Commission
-- Sentencing Council
-- Solid Energy New Zealand Limited
-- Survey Board of New Zealand
-- Takeovers Panel
-- Television New Zealand Limited
-- Temporary Safeguard Authorities appointed under the [Temporary Safeguard Authorities Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/88-temporary-safeguard-authorities-act-1987.md)
-- Testing Laboratory Registration Council
-- Timberlands West Coast Limited
-- Tourist Hotel Corporation of New Zealand Limited
-- Transitional Fish and Game Councils
-- Veterinary Services Council
-- Waitaki Catchment Water Allocation Board
-- Waitangi National Trust Board
-- Winston Churchill Memorial Trust Board
-
 <a id="DLM66502"></a>
 
 ## Schedule 2 Provisions relating to information authority
@@ -1783,12 +1785,14 @@ Section [50](#DLM65915)
 
 ### 1 General
 
-This is an eprint of the Official Information Act 1982. It incorporates all the amendments to the Official Information Act 1982 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Official Information Act 1982. It incorporates all the amendments to the Act as at 1 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30): [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526)
 
 Sentencing Council Act 207 (2007 No 25): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/25-sentencing-council-act-2007.md)
