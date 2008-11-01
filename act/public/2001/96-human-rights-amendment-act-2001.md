@@ -9,9 +9,15 @@ assent: "2001-12-14"
 
 # Human Rights Amendment Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/96-human-rights-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/96-human-rights-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/96-human-rights-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/96/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/96-human-rights-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/96-human-rights-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/96-human-rights-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/96/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 November 2008
 
 **Assent:** 14 December 2001
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice.
 
@@ -1779,20 +1785,35 @@ Section [109(2)(b)](../1993/87-electoral-act-1993.md#DLM309145) of the [Electora
 
 ### Amendments to Human Tissue Act 1964
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 November 2008, by [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
+
+</details>
+
 <a id="DLM122537"></a>
 
 #### 53 Removal of human tissue for therapeutic purposes, etc
 
-Section [3(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md) of the [Human Tissue Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md) (1964 No 19) is amended by inserting, after the words “surviving spouse”, the words “, surviving de facto partner of the same or different sex,”.
+<details><summary>Amendment history</summary>
+
+- Section 53: repealed, on 1 November 2008, by [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM122538"></a>
 
 #### 54 Anatomical examinations
 
-Section [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md) of the [Human Tissue Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md) is amended—
+<details><summary>Amendment history</summary>
 
-- (a) by inserting in paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md), after the words “surviving spouse”, the words “or surviving de facto partner (whether of the same or different sex)”; and
-- (b) by inserting in paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md), after the words “surviving spouse”, the words “or surviving de facto partner (whether of the same or different sex)”.
+- Section 54: repealed, on 1 November 2008, by [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendment to Immigration Act 1987
 
@@ -2956,18 +2977,16 @@ Revoke the definition of **Tribunal** in regulation [2(1)](https://github.com/jo
 
 > **Tribunal** means the Human Rights Review Tribunal continued by section 93 of the Human Rights Act 1993.
 
-**Legislative history**
+**Notes**
 
-13 August 2001 Introduction (Bill 152-1)
+### 1 General
 
-16 August 2001 First reading and referral to Justice and Electoral Committee
+This is an eprint of the Human Rights Amendment Act 2001. It incorporates all the amendments to the Act as at 1 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-30 October 2001 Reported from Justice and Electoral Committee (Bill 152-2)
+### 2 About this eprint
 
-13 November 2001 Second reading
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
-5 December 2001 Committee of the whole House (Bill 152-3)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-11 December 2001 Third reading
-
-14 December 2001 Royal assent
+Human Tissue Act 2008 (2008 No 28): [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311)
