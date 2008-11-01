@@ -10,9 +10,9 @@ gazetted: "2006-07-06"
 
 # Legal Services Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/180-legal-services-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/180-legal-services-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/180-legal-services-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/180/en/2007-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/180-legal-services-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/180-legal-services-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/180-legal-services-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/180/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2007
+**Version as at:** 1 November 2008
 
 Silvia Cartwright, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Legal Services Regulations 2006 are administered by the Ministry of Justice.
+These regulations are administered by the Ministry of Justice.
 
 Pursuant to [section 113](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -66,26 +66,32 @@ These regulations apply to applications for legal aid made on or after 1 March 2
 
 #### 5 Legal aid for civil matters: maximum levels of income
 
-(1) The maximum levels of income for the purposes of determining an applicant’s eligibility for legal aid in respect of a civil matter are—
+(1) The maximum levels of income for the purposes of determining an applicant's eligibility for legal aid in respect of a civil matter are—
 
-- (a) $19,741 per year for a single applicant:
-- (b) $31,225 per year for an applicant with—
+- (a) $22,366 per year for a single applicant:
+- (b) $35,420 per year for an applicant with—
   - (i) a spouse or partner; or
   - (ii) 1 dependent child:
-- (c) $36,371 per year for an applicant with—
+- (c) $50,934 per year for an applicant with—
   - (i) a spouse or partner, and 1 dependent child; or
   - (ii) 2 dependent children:
-- (d) $41,517 per year for an applicant with—
+- (d) $57,880 per year for an applicant with—
   - (i) a spouse or partner, and 2 dependent children; or
   - (ii) 3 dependent children:
-- (e) $46,665 per year for an applicant with—
+- (e) $64,678 per year for an applicant with—
   - (i) a spouse or partner, and 3 dependent children; or
   - (ii) 4 dependent children:
-- (f) $51,813 per year for an applicant with—
+- (f) $72,302 per year for an applicant with—
   - (i) a spouse or partner, and 4 dependent children; or
   - (ii) 5 dependent children.
 
-(2) If an applicant has more than 5 dependent children, or has a spouse or partner and more than 4 dependent children, the maximum level of income for that applicant is calculated by adding to the amount specified in subclause (1)(f) a further $4,840 for each additional child.
+(2) If an applicant has more than 5 dependent children, or has a spouse or partner and more than 4 dependent children, the maximum level of income for that applicant is calculated by adding to the amount specified in subclause (1)(f) a further $6,689 for each additional child.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: substituted, on 1 November 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/345-legal-services-amendment-regulations-2008.md) of the Legal Services Amendment Regulations 2008 (SR 2008/345).
+
+</details>
 
 <a id="DLM395645"></a>
 
@@ -283,69 +289,43 @@ An application for legal aid in respect of a civil matter for a person who, by r
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: substituted, on 1 March 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/355-legal-services-amendment-regulations-2006.md) of the Legal Services Amendment Regulations 2006 (SR 2006/355).
+- Schedule 2: substituted, on 1 November 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/345-legal-services-amendment-regulations-2008.md) of the Legal Services Amendment Regulations 2008 (SR 2008/345).
 
 </details>
 
-<a id="DLM1596713"></a>
+<a id="DLM1708949"></a>
 
-##### Table 1
-
-<a id="DLM1596714"></a>
-
-##### Maximum amount payable by applicant with spouse or partner
+### Table 1 Maximum amount payable by applicant with spouse or partner
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 | **Maximum amount payable based on income**<br>**($)** | **Income thresholds** |  |  |  |  |
-|  | **No children**<br>**($)** | **1 child** <br>**($)** | **2 children**<br>**($)** | **3 children**<br>**($)** | **4+ children**<br>**($)** |
-| 0 | 0–21,300 | 0–24,800 | 0–26,800 | 0–28,800 | 0–30,700 |
-| 1,300 | 21,301–26,600 | 24,801–31,000 | 26,801–33,500 | 28,801–36,000 | 30,701–38,400 |
-| 2,860 | 26,601–28,800 | 31,001–33,100 | 33,501–35,600 | 36,001–38,100 | 38,401–40,500 |
-| 4,420 | 28,801–30,900 | 33,101–35,300 | 35,601–37,700 | 38,101–40,200 | 40,501–42,600 |
-| 5,980 | 30,901–33,100 | 35,301–37,400 | 37,701–39,800 | 40,201–42,300 | 42,601–44,700 |
-| 7,540 | 33,101–35,200 | 37,401–39,500 | 39,801–41,900 | 42,301–44,400 | 44,701–46,800 |
-| 10,000 | 35,201–36,500 | 39,501–40,200 | 41,901–45,900 | 44,401–51,500 | 46,801–57,200 |
+|  | **No children**<br>**($)** | **1 child**<br>**($)** | **2 children**<br>**($)** | **3 children**<br>**($)** | **4+ children**<br>**($)** |
+| 0 | 0–23,004 | 0–26,784 | 0–28,944 | 0–31,104 | 0–33,156 |
+| 1,300 | 23,005–28,728 | 26,785–33,480 | 28,945–36,180 | 31,105–38,880 | 33,157–41,472 |
+| 2,860 | 28,729–31,104 | 33,481–35,748 | 36,181–38,448 | 38,881–41,148 | 41,473–43,740 |
+| 4,420 | 31,105–33,372 | 35,749–38,124 | 38,449–40,716 | 41,149–43,416 | 43,741–46,008 |
+| 5,980 | 33,373–35,748 | 38,125–40,392 | 40,717–42,984 | 43,417–45,684 | 46,009–48,276 |
+| 7,540 | 35,749–38,016 | 40,393–42,660 | 42,985–45,252 | 45,685–47,952 | 48,277–50,544 |
+| 10,000 | 38,017–39,420 | 42,661–43,416 | 45,253–49,572 | 47,953–55,620 | 50,545–61,776 |
 
-<a id="DLM1596716"></a>
+<a id="DLM1708951"></a>
 
-##### Table 2
-
-<a id="DLM1596717"></a>
-
-##### Maximum amount payable by single applicant
+### Table 2 Maximum amount payable by single applicant
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 | **Maximum amount payable based on income**<br>**($)** | **Income thresholds** |  |  |  |  |
-|  | **No children**<br>**($)** | **1 child** <br>**($)** | **2 children**<br>**($)** | **3 children**<br>**($)** | **4+ children**<br>**($)** |
-| 0 | 0–13,300 | 0–24,700 | 0–26,800 | 0–28,800 | 0–30,700 |
-| 1,300 | 13,301–16,600 | 24,701–30,900 | 26,801–33,400 | 28,801–35,900 | 30,701–38,300 |
-| 2,860 | 16,601–18,500 | 30,901–31,600 | 33,401–34,100 | 35,901–36,500 | 38,301–39,000 |
-| 4,420 | 18,501–20,300 | 31,601–32,300 | 34,101–34,700 | 36,501–37,200 | 39,001–39,600 |
-| 5,980 | 20,301–22,200 | 32,301–32,900 | 34,701–35,400 | 37,201–37,800 | 39,601–40,300 |
-| 7,540 | 22,201–24,100 | 32,901–33,600 | 35,401–36,000 | 37,801–38,500 | 40,301–40,900 |
-| 10,000 | 24,101–25,500 | 33,601–34,500 | 36,001–40,200 | 38,501–45,900 | 40,901–51,500 |
+|  | **No children**<br>**($)** | **1 child**<br>**($)** | **2 children**<br>**($)** | **3 children**<br>**($)** | **4+ children**<br>**($)** |
+| 0 | 0–14,364 | 0–26,676 | 0–28,944 | 0–31,104 | 0–33,156 |
+| 1,300 | 14,365–17,928 | 26,677–33,372 | 28,945–36,072 | 31,105–38,772 | 33,157–41,364 |
+| 2,860 | 17,929–19,980 | 33,373–34,128 | 36,073–36,828 | 38,773–39,420 | 41,365–42,120 |
+| 4,420 | 19,981–21,924 | 34,129–34,884 | 36,829–37,476 | 39,421–40,176 | 42,121–42,768 |
+| 5,980 | 21,925–23,976 | 34,885–35,532 | 37,477–38,232 | 40,177–40,824 | 42,769–43,524 |
+| 7,540 | 23,977–26,028 | 35,533–36,288 | 38,233–38,880 | 40,825–41,580 | 43,525–44,172 |
+| 10,000 | 26,029–27,540 | 36,289–37,260 | 38,881–43,416 | 41,581–49,572 | 44,173–55,620 |
 
 Diane Morcom,<br>Clerk of the Executive Council.
-
-<a id="DLM395673"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 March 2007, revoke and replace the Legal Services Regulations 2000. The changes made by these regulations result from changes made to the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) by the [Legal Services Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/5-legal-services-amendment-act-2006.md).
-
-These regulations—
-
-- prescribe maximum levels of income and disposable capital for the purposes of determining an applicant’s eligibility for legal aid in respect of a civil matter:
-- prescribe the allowances applicable for determining an applicant’s disposable capital:
-- provide for the valuation of assets for the purposes of determining an applicant’s capital and disposable capital:
-- allow the Legal Services Agency to include in an applicant’s resources any resources that the applicant has disposed of in order to become eligible for legal aid or decrease or avoid legal aid repayments:
-- set out the prescribed repayment amount for the purposes of determining the repayment payable by the aided person:
-- prescribe the rate of interest for unpaid legal aid debt:
-- carry forward certain provisions of the Legal Services Regulations 2000 and provide for transitional matters.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -355,7 +335,7 @@ Date of notification in *Gazette*: 6 July 2006.
 
 ### 1 General
 
-This is a reprint of the Legal Services Regulations 2006. The reprint incorporates all the amendments to the Legal Services Regulations 2006 as at 1 March 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Legal Services Regulations 2006. The reprint incorporates all the amendments to the regulations as at 1 November 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -396,4 +376,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Legal Services Amendment Regulations 2006 (SR 2006/355)
+[Legal Services Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/345-legal-services-amendment-regulations-2008.md) (SR 2008/345)
