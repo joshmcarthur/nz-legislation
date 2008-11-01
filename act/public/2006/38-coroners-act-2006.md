@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 November 2008
 
 **Assent:** 29 August 2006
 
@@ -2723,16 +2723,7 @@ Insert after [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 #### Human Tissue Act 1964 (1964 No 19)
 
-[Section 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md): repeal and substitute:
-
-> (5) A person who believes on reasonable grounds that a coroner may require a post-mortem examination of a body or may, in relation to a body, open an inquiry into the death concerned, must not, except with the coroner's consent,—
->
-> - (a) give an authority under this section in respect of the body; or
-> - (b) act on such an authority given by any other person.
-
-[Section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md): add:
-
-> (3) A reference in this section to a post-mortem examination directed to be made, or requested, by a coroner includes any receipt or removal of body parts, taking of bodily samples, or retention, return, or disposal of body parts or bodily samples under sections 47 to 56 of the Coroners Act 2006.
+*\[Item(s) repealed\]*
 
 <a id="DLM1434228"></a>
 
@@ -2794,11 +2785,17 @@ Heading to [section 19](../2004/59-visiting-forces-act-2004.md#DLM302835): omit 
 
 [Schedule 2](../2004/59-visiting-forces-act-2004.md#DLM302863): repeal so much as relates to the Coroners Act 1988.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 5 **Human Tissue Act 1964**: item(s) repealed, on 1 November 2008, by [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
+
+</details>
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Coroners Act 2006. The reprint incorporates all the amendments to the Coroners Act 2006 as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Coroners Act 2006. The reprint incorporates all the amendments to the Act as at 1 November 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2842,6 +2839,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
+
+Human Tissue Act 2008 (2008 No 28): [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311)
 
 Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
 
