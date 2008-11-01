@@ -10,9 +10,9 @@ gazetted: "2007-11-01"
 
 # Climate Change (Unit Register) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/335-climate-change-unit-register-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/335-climate-change-unit-register-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/335-climate-change-unit-register-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/335/en/2008-05-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/335-climate-change-unit-register-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/335-climate-change-unit-register-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/335-climate-change-unit-register-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/335/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 May 2008
+**Version as at:** 1 November 2008
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Climate Change (Unit Register) Regulations 2007 are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Climate Change (Unit Register) Regulations 2007: revoked, on 1 November 2008, by [regulation 22](../2008/357-climate-change-unit-register-regulations-2008.md#DLM1634245) of the Climate Change (Unit Register) Regulations 2008 (SR 2008/357).
+
+</details>
 
 Pursuant to [section 50](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM160003) of the Climate Change Response Act 2002, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -367,23 +373,61 @@ A holding account with units in it may only be closed if the Minister responsibl
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM1278413"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 19 November 2007, set out the various requirements in relation to the Registry established under [section 10](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM159530) of the Climate Change Response Act 2002. The purpose of the Registry is to ensure the accurate accounting of the issue, holding, acquisition, transfer, retirement, and cancellation of all the unit types specified in the Protocol to the United Nations Framework Convention on Climate Change done at Kyoto on 11 December 1997 (namely, assigned amount units, certified emission reduction units, emission reduction units, long-term certified emission reduction units, removal units, and temporary certified emission reduction units).
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 1 November 2007.
+
+**Climate Change (Unit Register) Regulations 2008**
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 29th day of September 2008
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [section 30G](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1661794) of the Climate Change Response Act 2002, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM1709711"></a>
+
+#### 1 Title
+
+These regulations are the Climate Change (Unit Register) Regulations 2008.
+
+<a id="DLM1709712"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 1 November 2008.
+
+<a id="DLM1709713"></a>
+
+#### 23 Transitional provisions
+
+(1) Despite [regulation 22](../2008/357-climate-change-unit-register-regulations-2008.md#DLM1634245),—
+
+- (a) a holding account opened under the Climate Change (Unit Register) Regulations 2007 is to be treated as a holding account opened under these regulations; and
+- (b) a person who became an account holder under the Climate Change (Unit Register) Regulations 2007 is to be treated as having become an account holder under these regulations; and
+- (c) a representative appointed under the Climate Change (Unit Register) Regulations 2007 is to be treated as a primary representative appointed under these regulations.
+
+(2) The Registrar may require any person who became an account holder or was appointed as a representative under the Climate Change (Unit Register) Regulations 2007 to provide any particulars or information required to comply fully with the requirements of these regulations.
+
+(3) A person who is to provide any particulars or information under subclause (2) must provide the particulars or information within 90 days of the date on which the Registrar notifies the person that the person is required to provide the particulars or information.
+
+(4) To avoid doubt, these regulations replace the Climate Change (Unit Register) Regulations 2007 (SR 2007/335).
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 2 October 2008.
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Climate Change (Unit Register) Regulations 2007. The reprint incorporates all the amendments to the Climate Change (Unit Register) Regulations 2007 as at 6 May 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Unit Register) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 November 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -423,3 +467,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Climate Change (Unit Register) Regulations 2008 (SR 2008/357): [regulation 22](../2008/357-climate-change-unit-register-regulations-2008.md#DLM1634245)
