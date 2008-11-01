@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 November 2008
 
 **Assent:** 24 December 2002
 
@@ -5245,11 +5245,19 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 (1) This section applies if—
 
 - (a) a local authority named or specified in Part [1](#DLM174259) or Part [2](#DLM174261) of Schedule 2 is abolished, its name is altered, or a new local authority is created; or
-- (b) a district or region of a local authority described in Part [1](#DLM174259) or Part [2](#DLM174261) of Schedule 2 is altered.
+- (b) a district or region of a local authority described in Part [1](#DLM174259) or Part [2](#DLM174261) of Schedule 2 is altered; or
+- (c) the name of a district or region of a local authority described in [Part 1](#DLM174259) or [Part 2](#DLM174261) of Schedule 2 is altered under [section 11(2)](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065479) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008.
 
 (2) The Governor-General may, by Order in Council, make any amendments to Schedule [2](#DLM174258) that may be necessary to give effect to the abolition or alteration, or may include the name of the new local authority and a description of its district or region in Schedule [2](#DLM174258).
 
 (3) Without limiting subsection [(2)](#DLM174084), an Order in Council under that subsection may be combined with an Order in Council that gives effect to any reorganisation scheme, or any other matter, under this or any other Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 260(1)(b): amended, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
+- Section 260(1)(c): added, on 1 November 2008, by [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
+
+</details>
 
 <a id="DLM174085"></a>
 
@@ -5335,7 +5343,7 @@ The enactments specified in Schedule [19](#DLM178629) are repealed.
 
 Sections [619](../1974/66-local-government-act-1974.md#DLM422994) and [619C to 619I](../1974/66-local-government-act-1974.md#DLM423109) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) (which relate to the regional parks and reserves of the Wellington Regional Council) are repealed as from the close of the period of 60 months beginning with the date of commencement of this section.
 
-Sections 619 and 619C to 619I are to be repealed as from the close of the period of 60 months beginning with the date of commencement of this section. 2008-07-02
+Sections 619 and 619C to 619I are to be repealed as from the close of the period of 60 months beginning with the date of commencement of this section.
 
 [s 619](../1974/66-local-government-act-1974.md#DLM422994) of the Local Government Act 1974 [s 619C](../1974/66-local-government-act-1974.md#DLM423109) of the Local Government Act 1974 [s 619D](../1974/66-local-government-act-1974.md#DLM423111) of the Local Government Act 1974 [s 619E](../1974/66-local-government-act-1974.md#DLM423114) of the Local Government Act 1974 [s 619F](../1974/66-local-government-act-1974.md#DLM423116) of the Local Government Act 1974 [s 619G](../1974/66-local-government-act-1974.md#DLM423118) of the Local Government Act 1974 [s 619H](../1974/66-local-government-act-1974.md#DLM423120) of the Local Government Act 1974 [s 619I](../1974/66-local-government-act-1974.md#DLM423122) of the Local Government Act 1974
 
@@ -16797,7 +16805,7 @@ s [272](#DLM174098)
 
 ### 1 General
 
-This is an eprint of the Local Government Act 2002. It incorporates all the amendments to the Local Government Act 2002 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Local Government Act 2002. It incorporates all the amendments to the Act as at 1 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -16814,6 +16822,8 @@ Disability (United Nations Convention on the Rights of Persons with Disabilities
 Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
+
+New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30): [section 38](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065526)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
