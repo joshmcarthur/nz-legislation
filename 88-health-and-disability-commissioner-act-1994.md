@@ -9,9 +9,9 @@ assent: "1994-10-20"
 
 # Health and Disability Commissioner Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2007-09-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 September 2007
+**Version as at:** 1 November 2008
 
 **Assent:** 20 October 1994
 
@@ -202,6 +202,11 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
   - (iii) Fertility services:
   - (iv) Sterilisation services:
 
+**health treatment**, to avoid doubt, includes treatment of a person (**A**) that is, or is related to, the taking of human tissue from A for all or any of the following purposes:
+
+- (a) transplantation, or another therapeutic purpose, for the benefit of 1 or more persons other than A:
+- (b) educational purposes or research purposes
+
 **Human Rights Commission** means the Human Rights Commission continued by section [4](../1993/82-human-rights-act-1993.md#DLM304269) of the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211)
 
 **Human Rights Review Tribunal or Tribunal** means the Human Rights Review Tribunal continued by section [93](../1993/82-human-rights-act-1993.md#DLM304983) of the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211).
@@ -248,6 +253,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **health treatment**: inserted, on 1 November 2008, by [section 90(2)](../2008/28-human-tissue-act-2008.md#DLM1154304) of the Human Tissue Act 2008 (2008 No 28).
 - Subsection (2) was inserted, as from 1 October 2002, by section [58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) Health and Disability Services (Safety) Act 2001 (2001 No 93). *See* section [11](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120540) of that Act for transitional provisions.
 
 </details>
@@ -2118,12 +2124,14 @@ The income of the Commissioner shall be exempt from income tax.
 
 ### 1 General
 
-This is an eprint of the Health and Disability Commissioner Act 1994. It incorporates all the amendments to the Health and Disability Commissioner Act 1994 as at 19 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Health and Disability Commissioner Act 1994. It incorporates all the amendments to the Act as at 1 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Human Tissue Act 2008 (2008 No 28): [section 90(2)](../2008/28-human-tissue-act-2008.md#DLM1154304)
 
 Health and Disability Commissioner Amendment Act 2007 (2007 No 62)
