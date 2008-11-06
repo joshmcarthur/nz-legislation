@@ -10,9 +10,9 @@ gazetted: "2007-01-25"
 
 # Takeovers Code (Pen Investments Limited) Exemption Notice 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/2-takeovers-code-pen-investments-limited-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/2-takeovers-code-pen-investments-limited-exemption-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/2-takeovers-code-pen-investments-limited-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/2/en/2008-01-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/2-takeovers-code-pen-investments-limited-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/2-takeovers-code-pen-investments-limited-exemption-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/2-takeovers-code-pen-investments-limited-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/2/en/2008-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 January 2008
+**Version as at:** 6 November 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -22,6 +22,7 @@ This notice is administered by the Takeovers Panel.
 
 <details><summary>Amendment history</summary>
 
+- Takeovers Code (Pen Investments Limited) Exemption Notice 2007: revoked (after expiring on 18 January 2008), on 6 November 2008, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/367-regulations-revocation-order-2008.md) of the Regulations Revocation Order 2008 (SR 2008/367).
 - Takeovers Code (Pen Investments Limited) Exemption Notice 2007: expired, on 18 January 2008, by [clause 3](#DLM425151).
 
 </details>
@@ -111,10 +112,14 @@ Date of notification in *Gazette*: 25 January 2007.
 
 ### 1 General
 
-This is an eprint of the Takeovers Code (Pen Investments Limited) Exemption Notice 2007. It incorporates all the amendments to the Takeovers Code (Pen Investments Limited) Exemption Notice 2007 as at 18 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Takeovers Code (Pen Investments Limited) Exemption Notice 2007. It incorporates all the amendments to the notice as at 6 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Regulations Revocation Order 2008 (SR 2008/367): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/367-regulations-revocation-order-2008.md)
+
+Takeovers Code (Pen Investments Limited) Exemption Notice 2007 (SR 2007/2): [clause 3](#DLM425151)
