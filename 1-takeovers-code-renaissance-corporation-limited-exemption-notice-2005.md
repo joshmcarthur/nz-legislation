@@ -10,15 +10,21 @@ gazetted: "2006-01-12"
 
 # Takeovers Code (Renaissance Corporation Limited) Exemption Notice 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/1-takeovers-code-renaissance-corporation-limited-exemption-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/1-takeovers-code-renaissance-corporation-limited-exemption-notice-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/1-takeovers-code-renaissance-corporation-limited-exemption-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/1/en/2008-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/1-takeovers-code-renaissance-corporation-limited-exemption-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/1-takeovers-code-renaissance-corporation-limited-exemption-notice-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/1-takeovers-code-renaissance-corporation-limited-exemption-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/1/en/2008-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 June 2008
+**Version as at:** 6 November 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 The Takeovers Code (Renaissance Corporation Limited) Exemption Notice 2005 is administered by the Takeovers Panel.
+
+<details><summary>Amendment history</summary>
+
+- Takeovers Code (Renaissance Corporation Limited) Exemption Notice 2005: revoked, on 6 November 2008, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/367-regulations-revocation-order-2008.md) of the Regulations Revocation Order 2008 (SR 2008/367).
+
+</details>
 
 Pursuant to [section 45](../../../act/public/1993/107-takeovers-act-1993.md#DLM326754) of the Takeovers Act 1993, the Takeovers Panel gives the following notice (to which is appended a statement of reasons of the Takeovers Panel).
 
@@ -62,7 +68,7 @@ This notice applies to acts or omissions occurring on or after 14 December 2005.
 
 (2) In this notice, any reference to a person increasing voting control is a reference to the person becoming the holder or controller of an increased percentage of the voting rights in Renaissance.
 
-(3) Any term or expression that is defined in the [Act](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508) or the [Code](../2000/210-takeovers-code-approval-order-2000.md#DLM10100) (SR 2000/210) and used, but not defined, in this notice has the same meaning as in the Act or the Code.
+(3) Any term or expression that is defined in the [Act](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508) or the [Code](../2000/210-takeovers-code-approval-order-2000.md#DLM10100)  and used, but not defined, in this notice has the same meaning as in the Act or the Code.
 
 <a id="DLM366404"></a>
 
@@ -114,7 +120,7 @@ Date of notification in *Gazette*: 12 January 2006.
 
 ### 1 General
 
-This is a reprint of the Takeovers Code (Renaissance Corporation Limited) Exemption Notice 2005. The reprint incorporates all the amendments to the Takeovers Code (Renaissance Corporation Limited) Exemption Notice 2005 as at 23 June 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Takeovers Code (Renaissance Corporation Limited) Exemption Notice 2005. The reprint incorporates all the amendments to the notice as at 6 November 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -154,3 +160,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Regulations Revocation Order 2008 (SR 2008/367): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/367-regulations-revocation-order-2008.md)
