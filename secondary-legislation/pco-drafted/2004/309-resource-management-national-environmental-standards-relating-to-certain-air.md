@@ -2,6 +2,7 @@
 title: "Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Regulations 2004"
 work: "secondary-legislation/pco-drafted/2004/309"
 number: "SR 2004/309"
+made: "2004-09-06"
 gazetted: "2004-09-09"
 ---
 
@@ -9,11 +10,27 @@ gazetted: "2004-09-09"
 
 # Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/309-resource-management-national-environmental-standards-relating-to-certain-air.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/309-resource-management-national-environmental-standards-relating-to-certain-air.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/309-resource-management-national-environmental-standards-relating-to-certain-air.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/309/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/309-resource-management-national-environmental-standards-relating-to-certain-air.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/309-resource-management-national-environmental-standards-relating-to-certain-air.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/309-resource-management-national-environmental-standards-relating-to-certain-air.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/309/en/2008-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry for the Environment
+**Version as at:** 6 November 2008
 
-Pursuant to section [43](../../../act/public/1991/69-resource-management-act-1991.md#DLM233303) of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council (given on the recommendation of the Minister for the Environment after consultation in accordance with section [44](../../../act/public/1991/69-resource-management-act-1991.md#DLM233335) of that Act), makes the following regulations.
+Silvia Cartwright, Governor-General
+
+**Order in Council**
+
+At Wellington this 6th day of September 2004
+
+Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry for the Environment.
+
+Pursuant to [section 43](../../../act/public/1991/69-resource-management-act-1991.md#DLM233303) of the Resource Management Act 1991, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council (given on the recommendation of the Minister for the Environment after consultation in accordance with [section 44](../../../act/public/1991/69-resource-management-act-1991.md#DLM233335) of that Act), makes the following regulations.
+
+**Regulations**
 
 <a id="DLM286838"></a>
 
@@ -25,9 +42,9 @@ These regulations are the Resource Management (National Environmental Standards 
 
 #### 2 Commencement
 
-(1) Regulation [11](#DLM286889) comes into force on 1 October 2006.
+(1) [Regulation 11](#DLM286889) comes into force on 1 October 2006.
 
-(2) Regulations [13 to 24](#DLM286892) come into force on 1 September 2005.
+(2) [Regulations 13 to 24](#DLM286892) come into force on 1 September 2005.
 
 (3) The rest of these regulations come into force on 8 October 2004.
 
@@ -44,23 +61,11 @@ These regulations are the Resource Management (National Environmental Standards 
 - (a) the region of a regional council excluding any area specified in a notice under paragraph (b):
 - (b) a part of the region of a regional council specified by the Minister by notice in the *Gazette* to be a separate airshed
 
-<details><summary>Amendment history</summary>
-
-- airshed: this definition was substituted, as from 25 August 2005, by regulation 3(1) Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
-
-</details>
-
-**ambient air quality standard** means the standard prescribed by regulation [13(1)](#DLM286892)
+**ambient air quality standard** means the standard prescribed by [regulation 13(1)](#DLM286892)
 
 **backup flare** means a flare that is designed to burn only when the principal flare to which it relates is not operating
 
 **Basel Convention** means the Convention on the Control of Transboundary Movements of Hazardous Wastes and Their Disposal, done at Basel on 22 March 1989
-
-<details><summary>Amendment history</summary>
-
-- Basel Convention: this definition was amended, as from 25 August 2005, by regulation 3(2) Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214) by substituting the words “Convention on” for the words “Convention of”.
-
-</details>
 
 **cleanfill**—
 
@@ -74,18 +79,14 @@ These regulations are the Resource Management (National Environmental Standards 
   - (i) anything that was not created primarily for showing at a cinema, broadcasting on television, or using for educational purposes; and
   - (ii) home movies
 
+**firefighter** means a member of a fire brigade to which the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) applies, including a member of a defence fire brigade or an industrial fire brigade, within the meaning of that Act
+
 **hazardous waste** means waste that—
 
 - (a) belongs to 1 or more of the categories in Annex I of the Basel Convention; and
 - (b) has 1 or more of the characteristics in Annex III of that Convention
 
-<details><summary>Amendment history</summary>
-
-- hazardous waste: this definition was substituted, as from 25 August 2005, by regulation 3(3) Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
-
-</details>
-
-**health care institution** has the same meaning as in section [2(1)](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md#DLM333589) of the [Health and Disability Commissioner Act 1994](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md#DLM333583)
+**health care institution** has the same meaning as in [section 2(1)](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md#DLM333589) of the Health and Disability Commissioner Act 1994
 
 **high temperature hazardous waste incinerator** means an incinerator that is designed and operated principally for burning hazardous waste at a temperature greater than 850°C as measured—
 
@@ -94,18 +95,12 @@ These regulations are the Resource Management (National Environmental Standards 
 
 **landfill** means a site where waste is disposed of by burying it, or placing it upon land or other waste
 
-**multifuel heater** means a domestic heating appliance designed to burn more than one type of solid fuel
+**multifuel heater** means a domestic heating appliance designed to burn more than 1 type of solid fuel
 
 **oil**—
 
 - (a) means petroleum in any form other than gas; and
 - (b) includes crude oil, fuel oil sludge, oil refuse, and refined oil products (for example, diesel fuel, kerosene, and motor gasoline)
-
-<details><summary>Amendment history</summary>
-
-- oil: paragraph (a) of this definition was amended, as from 13 January 2005, by regulation [3](433-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM304145) Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2004 (SR 2004/433) by inserting the words “other than gas” after the word “form”.
-
-</details>
 
 **PM****<sub>10</sub>** means particulate matter that is—
 
@@ -128,21 +123,29 @@ These regulations are the Resource Management (National Environmental Standards 
 
 (2) A term or expression that is defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
 
-<a id="DLM286879"></a>
+<details><summary>Amendment history</summary>
 
-## Part Prohibitions and restrictions on discharges from certain activities
+- Regulation 3(1) **airshed**: substituted, on 25 August 2005, by [regulation 3(1)](../2005/214-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1847107) of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
+- Regulation 3(1) **Basel Convention**: amended, on 25 August 2005, by [regulation 3(2)](../2005/214-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1847107) of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
+- Regulation 3(1) **firefighter**: inserted, on 6 November 2008, by [regulation 4](../2008/375-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1658307) of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2008 (SR 2008/375).
+- Regulation 3(1) **hazardous waste**: substituted, on 25 August 2005, by [regulation 3(3)](../2005/214-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1847107) of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
+- Regulation 3(1) **oil** paragraph (a): amended, on 13 January 2005, by [regulation 3](433-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM304145) of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2004 (SR 2004/433).
+
+</details>
+
+### Prohibitions and restrictions on discharges from certain activities
 
 <a id="DLM286880"></a>
 
 #### 4 Prohibition on discharges from certain activities
 
-A discharge of a contaminant to air from an activity specified in any of regulations [6 to 12](#DLM286882) is prohibited, except to the extent that the regulation provides otherwise.
+A discharge of a contaminant to air from an activity specified in any of [regulations 6 to 12](#DLM286882) is prohibited, except to the extent that the regulation provides otherwise.
 
 <a id="DLM286881"></a>
 
 #### 5 Prohibition on granting of resource consents for certain activities
 
-(1) A resource consent may not be granted for a discharge of a contaminant to air from an activity specified in any of regulations [6 to 12](#DLM286882), except to the extent that the regulation provides otherwise.
+(1) A resource consent may not be granted for a discharge of a contaminant to air from an activity specified in any of [regulations 6 to 12](#DLM286882), except to the extent that the regulation provides otherwise.
 
 (2) If a resource consent is granted for an activity, the activity is a discretionary activity for the purposes of the Act.
 
@@ -152,10 +155,10 @@ A discharge of a contaminant to air from an activity specified in any of regulat
 
 (1) The lighting of fires and the burning of waste at a landfill are prohibited.
 
-(2) Subclause [(1)](#DLM286882) does not apply if—
+(2) Subclause (1) does not apply if—
 
 - (a) the lighting of a fire is to control gas formed at the landfill; and
-- (b) the landfill complies with the requirements of regulations [25 to 27](#DLM287033).
+- (b) the landfill complies with the requirements of [regulations 25 to 27](#DLM287033).
 
 <a id="DLM286883"></a>
 
@@ -163,7 +166,7 @@ A discharge of a contaminant to air from an activity specified in any of regulat
 
 (1) The burning of tyres is prohibited.
 
-(2) Subclause [(1)](#DLM286883) does not apply if the tyres are burnt at industrial and trade premises that have—
+(2) Subclause (1) does not apply if the tyres are burnt at industrial and trade premises that have—
 
 - (a) a resource consent for the discharge produced; and
 - (b) emission control equipment that is designed and operated to minimise emissions of dioxins and other toxics from the process.
@@ -180,10 +183,18 @@ The burning of bitumen on a road is prohibited.
 
 (1) The burning of wire coated with any material is prohibited.
 
-(2) Subclause [(1)](#DLM286885) does not apply if the wire is burnt at industrial and trade premises that have—
+(2) Subclause (1) does not apply if the wire is—
 
-- (a) a resource consent for the discharge produced; and
-- (b) emission control equipment that is designed and operated to minimise emissions of dioxins and other toxics from the process.
+- (a) burnt at industrial and trade premises that have—
+  - (i) a resource consent for the discharge produced; and
+  - (ii) emission control equipment that is designed and operated to minimise emissions of dioxins and other toxics from the process; or
+- (b) part of a building that is burnt for the purpose of training firefighters.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(2): substituted, on 6 November 2008, by [regulation 5](../2008/375-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1658310) of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2008 (SR 2008/375).
+
+</details>
 
 <a id="DLM286886"></a>
 
@@ -194,19 +205,20 @@ The burning of bitumen on a road is prohibited.
 (2) Subclause [(1)](#DLM286886) does not apply if—
 
 - (a) the burning is for creating special smoke and fire effects for the purposes of producing films; or
-- (b) the burning is for the purpose of training people to put out fires; or
+- (b) the burning is for the purpose of training firefighters; or
 - (c) *\[Revoked\]*
 - (d) the burning is—
   - (i) done by means of a flare; and
   - (ii) for the purpose of undertaking health and safety procedures in the petroleum exploration and production industry or the petrochemical industry; and
   - (iii) permitted by a resource consent.
 
-(3) For the avoidance of doubt, subclause [(1)](#DLM286886) does not apply if a discharge from the burning of oil is directed to the open air by a stack, chimney, or exhaust pipe (for example, emissions from a motor vehicle).
+(3) For the avoidance of doubt, subclause (1) does not apply if a discharge from the burning of oil is directed to the open air by a stack, chimney, or exhaust pipe (for example, emissions from a motor vehicle).
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2)(c) was revoked, as from 25 August 2005, by regulation 4(1) Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
-- Subclause (2)(d) was inserted, as from 25 August 2005, by regulation 4(2) Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
+- Regulation 10(2)(b): substituted, on 6 November 2008, by [regulation 6](../2008/375-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1658311) of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2008 (SR 2008/375).
+- Regulation (2)(c): revoked, on 25 August 2005, by [regulation 4(1)](../2005/214-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1847112) of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
+- Regulation (2)(d): added, on 25 August 2005, by [regulation 4(2)](../2005/214-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1847112) of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
 
 </details>
 
@@ -222,7 +234,7 @@ The operation of an incinerator at a school or a healthcare institution is prohi
 
 (1) The operation of a high-temperature hazardous waste incinerator is prohibited.
 
-(2) Subclause [(1)](#DLM286890) does not apply if the incinerator—
+(2) Subclause (1) does not apply if the incinerator—
 
 - (a) is a crematorium; or
 - (b) is operating at the following places:
@@ -230,19 +242,17 @@ The operation of an incinerator at a school or a healthcare institution is prohi
   - (ii) 816 Wairakei Road, Christchurch:
   - (iii) Hape Drive (perimeter road), Auckland International Airport, Auckland.
 
-<a id="DLM286891"></a>
-
-## Part Ambient air quality standards for contaminants
+### Ambient air quality standards for contaminants
 
 <a id="DLM286892"></a>
 
 #### 13 Ambient air quality standards
 
-(1) The ambient air quality standard for a contaminant listed in the first column of the table in Schedule [1](#DLM287036) is that the concentration of the contaminant must not exceed its threshold concentration except to the extent and in the circumstances (if any) listed in the third column of that table.
+(1) The ambient air quality standard for a contaminant listed in the first column of the table in [Schedule 1](#DLM287036) is that the concentration of the contaminant must not exceed its threshold concentration except to the extent and in the circumstances (if any) listed in the third column of that table.
 
-(2) For the purposes of these regulations, an ambient air quality standard is breached if the concentration of the contaminant concerned exceeds its threshold concentration otherwise than to the extent and in the circumstances (if any) listed in the third column of the table in Schedule [1](#DLM287036).
+(2) For the purposes of these regulations, an ambient air quality standard is breached if the concentration of the contaminant concerned exceeds its threshold concentration otherwise than to the extent and in the circumstances (if any) listed in the third column of the table in [Schedule 1](#DLM287036).
 
-(3) For the purposes of this regulation and Schedule [1](#DLM287036), **threshold concentration** means the concentration of the contaminant listed in the second column of the table in Schedule [1](#DLM287036) calculated over the time interval specified in that column.
+(3) For the purposes of this regulation and [Schedule 1](#DLM287036), **threshold concentration** means the concentration of the contaminant listed in the second column of the table in Schedule 1 calculated over the time interval specified in that column.
 
 <a id="DLM286894"></a>
 
@@ -258,8 +268,8 @@ The operation of an incinerator at a school or a healthcare institution is prohi
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(a) was substituted, as from 25 August 2005, by regulation 5(1) Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
-- Subclause (2) was inserted, as from 25 August 2005, by regulation 5(2) Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
+- Regulation 14(1)(a): substituted, on 25 August 2005, by [regulation 5(1)](../2005/214-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1847113) of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
+- Regulation 14(2): added, on 25 August 2005, by [regulation 5(2)](../2005/214-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1847113) of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
 
 </details>
 
@@ -274,7 +284,7 @@ If it is likely that the ambient air quality standard for a contaminant will be 
   - (i) in that part of the airshed where—
     - (A) there are one or more people; and
     - (B) the standard is breached by the greatest margin or the standard is breached the most frequently, whichever is the most likely; and
-  - (ii) in accordance with the relevant method listed in Schedule [2](#DLM287044).
+  - (ii) in accordance with the relevant method listed in [Schedule 2](#DLM287044).
 
 <a id="DLM286898"></a>
 
@@ -291,32 +301,30 @@ If it is likely that the ambient air quality standard for a contaminant will be 
   - (ii) the time and place at which the standard was breached; and
   - (iii) the extent to which the standard was breached.
 
-<a id="DLM286899"></a>
-
-## Part Resource consents for discharges of PM<sub>10</sub>
+### Resource consents for discharges of PM<sub>10</sub>
 
 <a id="DLM287000"></a>
 
-#### 17 Application of regulations [17A to 17C](#DLM287010)
+#### 17 Application of regulations 17A to 17C
 
-(1) Regulations [17A to 17C](#DLM287010) apply to an application for a resource consent to discharge PM<sub>10</sub> into an airshed before 1 September 2013, if—
+(1) [Regulations 17A to 17C](#DLM287010) apply to an application for a resource consent to discharge PM<sub>10</sub> into an airshed before 1 September 2013, if—
 
 - (a) the concentration of PM<sub>10</sub> in the airshed already breaches its ambient air quality standard; and
 - (b) the discharge to be permitted by the resource consent is likely to increase significantly the concentration of PM<sub>10</sub> in the airshed.
 
-(2) Regulation [17A](#DLM287010) applies to an application if—
+(2) [Regulation 17A](#DLM287010) applies to an application if—
 
 - (a) there is no regional plan that applies to the airshed; or
 - (b) there is a regional plan that applies to the airshed, but the plan does not comply with regulation [17B(2)](#DLM287012).
 
-(3) Regulation [17B](#DLM287012) applies to an application if there is a regional plan that applies to the airshed and the plan complies with regulation [17B(2)](#DLM287012).
+(3) [Regulation 17B](#DLM287012) applies to an application if there is a regional plan that applies to the airshed and the plan complies with regulation 17B(2).
 
-(4) Regulation [17C](#DLM287014) applies to an application if the application cannot be granted under regulation [17A](#DLM287010) or regulation [17B](#DLM287012) and either—
+(4) [Regulation 17C](#DLM287014) applies to an application if the application cannot be granted under [regulation 17A](#DLM287010) or [regulation 17B](#DLM287012) and either—
 
 - (a) the concentration of PM<sub>10</sub> in the airshed, at the time the application is decided, is on or below the straight line path or the curved line path; or
-- (b) the application has been made in circumstances to which section [124](../../../act/public/1991/69-resource-management-act-1991.md#DLM235206) applies and the concentration of PM<sub>10</sub> in the airshed, at the time the application is decided, is above the straight line path or the curved line path.
+- (b) the application has been made in circumstances to which [section 124](../../../act/public/1991/69-resource-management-act-1991.md#DLM235206) applies and the concentration of PM<sub>10</sub> in the airshed, at the time the application is decided, is above the straight line path or the curved line path.
 
-(5) In this regulation and regulations [17A to 17C](#DLM287010)—
+(5) In this regulation and [regulations 17A to 17C](#DLM287010)—
 
 **curved line path** means a curved line that—
 
@@ -337,7 +345,7 @@ If it is likely that the ambient air quality standard for a contaminant will be 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 17 was substituted, as from 25 August 2005, by regulation 6 Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
+- Regulation 17: substituted, on 25 August 2005, by [regulation 6](../2005/214-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1847114) of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
 
 </details>
 
@@ -345,13 +353,13 @@ If it is likely that the ambient air quality standard for a contaminant will be 
 
 #### 17A Application must be declined if discharges likely to cause concentration of PM<sub>10</sub> in airshed to be above straight line path
 
-(1) A consent authority must decline an application for a resource consent to which regulation [17(2)](#DLM287000) applies if the discharge to be permitted by the resource consent is likely to cause, at any time, the concentration of PM<sub>10</sub> in the airshed to be above the straight line path.
+(1) A consent authority must decline an application for a resource consent to which [regulation 17(2)](#DLM287000) applies if the discharge to be permitted by the resource consent is likely to cause, at any time, the concentration of PM<sub>10</sub> in the airshed to be above the straight line path.
 
-(2) This regulation does not prevent an application declined under this regulation being decided under regulation [17C](#DLM287014) if that regulation applies to the application.
+(2) This regulation does not prevent an application declined under this regulation being decided under [regulation 17C](#DLM287014) if that regulation applies to the application.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 17A was inserted, as from 25 August 2005, by regulation 6 Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
+- Regulation 17A: inserted, on 25 August 2005, by [regulation 6](../2005/214-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1847114) of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
 
 </details>
 
@@ -359,18 +367,18 @@ If it is likely that the ambient air quality standard for a contaminant will be 
 
 #### 17B Application must be decided in accordance with regional plan if regional plan provides for curved line path
 
-(1) An application to which regulation [17(3)](#DLM287000) applies must be granted or declined in accordance with the regional plan applying to the airshed if the regional plan complies with subclause [(2)](#DLM287000).
+(1) An application to which [regulation 17(3)](#DLM287000) applies must be granted or declined in accordance with the regional plan applying to the airshed if the regional plan complies with subclause (2).
 
 (2) The regional plan must contain—
 
 - (a) a curved line path that shows how the ambient air quality standard for PM<sub>10</sub> will be achieved in the airshed on or before 1 September 2013; and
 - (b) rules that ensure that an application for a resource consent is declined if the grant of the resource consent is likely to cause, at any time, the concentration of PM<sub>10</sub> in the airshed to be above the curved line path.
 
-(3) This regulation does not prevent an application declined under this regulation being decided under regulation [17C](#DLM287014) if that regulation applies to the application.
+(3) This regulation does not prevent an application declined under this regulation being decided under [regulation 17C](#DLM287014) if that regulation applies to the application.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 17B was inserted, as from 25 August 2005, by regulation 6 Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
+- Regulation 17B: inserted, on 25 August 2005, by [regulation 6](../2005/214-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1847114) of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
 
 </details>
 
@@ -378,7 +386,7 @@ If it is likely that the ambient air quality standard for a contaminant will be 
 
 #### 17C Other applications must be declined unless discharges offset
 
-(1) The consent authority must decline an application for a resource consent to which regulation [17(4)](#DLM287000) applies unless the applicant reduces the amount of PM<sub>10</sub> discharged from another source into the same airshed.
+(1) The consent authority must decline an application for a resource consent to which [regulation 17(4)](#DLM287000) applies unless the applicant reduces the amount of PM<sub>10</sub> discharged from another source into the same airshed.
 
 (2) If, at the time the application is decided, the concentration of PM<sub>10</sub> in the airshed—
 
@@ -392,7 +400,7 @@ If it is likely that the ambient air quality standard for a contaminant will be 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 17C was inserted, as from 25 August 2005, by regulation 6 Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
+- Regulation 17C: inserted, on 25 August 2005, by [regulation 6](../2005/214-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1847114) of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
 
 </details>
 
@@ -405,7 +413,7 @@ If it is likely that the ambient air quality standard for a contaminant will be 
 - (a) where the concentration of PM<sub>10</sub> in the airshed does not breach its ambient air quality standard; and
 - (b) if the application is made before 1 September 2013.
 
-(2) A consent authority must decline an application for a resource consent to which subclause [(1)](#DLM287016) applies if the discharge to be permitted by the resource consent is likely, at any time, to cause the airshed to exceed the ambient air quality standard for PM<sub>10</sub>.
+(2) A consent authority must decline an application for a resource consent to which subclause (1) applies if the discharge to be permitted by the resource consent is likely, at any time, to cause the airshed to exceed the ambient air quality standard for PM<sub>10</sub>.
 
 <a id="DLM287017"></a>
 
@@ -416,9 +424,7 @@ After 31 August 2013, no resource consent to discharge PM<sub>10</sub> into an a
 - (a) the concentration of PM<sub>10</sub> in the airshed breaches its ambient air quality standard; or
 - (b) the granting of the resource consent is likely, at any time, to cause the concentration of PM<sub>10</sub> in the airshed to breach its ambient air quality standard.
 
-<a id="DLM287018"></a>
-
-## Part Resource consents for discharges of other contaminants
+### Resource consents for discharges of other contaminants
 
 <a id="DLM287019"></a>
 
@@ -434,18 +440,17 @@ After 31 August 2013, no resource consent to discharge PM<sub>10</sub> into an a
 - (a) is likely, at any time, to cause the concentration of nitrogen dioxide or ozone in the airshed to breach its ambient air quality standard; and
 - (b) is likely to be a principal source of oxides of nitrogen or volatile organic compounds in the airshed.
 
-(3) In this regulation, **volatile organic compound** —
+(3) In this regulation, **volatile organic compound**—
 
 - (a) means a hydrocarbon based compound with a vapour pressure greater than 2 millimetres of mercury (0.27 kilopascals) at a temperature of 25°C; but
 - (b) does not include methane.
 
 <details><summary>Amendment history</summary>
 
-- The heading to regulation 20 was amended, as from 13 January 2005, by regulation [4(1)](433-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM304146) Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2004 (SR 2004/433) by substituting the word “dioxide” for the word “oxide”.
-- The heading to regulation 20 was amended, as from 25 August 2005, by regulation 7(1) Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214) by substituting the words “oxides of nitrogen, and volatile organic compounds” for the words “nitrogen dioxide, and ozone”.
-- Regulation 20 was amended, as from 13 January 2005, by regulation [4(2)](433-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM304146) Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2004 (SR 2004/433) by substituting the word “dioxide” for the word “oxide”.
-- Subclause (1) was amended, as from 25 August 2005, by regulation 7(2) Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214) by omitting the words “, nitrogen dioxide, or ozone”.
-- Subclauses (2) and (3) were inserted, as from 25 August 2005, by regulation 7(3) Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
+- Regulation 20 heading: amended, on 25 August 2005, by [regulation 7(1)](../2005/214-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1847127) of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
+- Regulation 20(1): amended, on 25 August 2005, by [regulation 7(2)](../2005/214-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1847127) of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
+- Regulation 20(2): added, on 25 August 2005, by [regulation 7(3)](../2005/214-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1847127) of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
+- Regulation 20(3): added, on 25 August 2005, by [regulation 7(3)](../2005/214-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1847127) of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005 (SR 2005/214).
 
 </details>
 
@@ -455,9 +460,7 @@ After 31 August 2013, no resource consent to discharge PM<sub>10</sub> into an a
 
 A consent authority must decline an application for a resource consent to discharge sulphur dioxide into air if the discharge to be permitted by the resource consent is likely, at any time, to cause the concentration of sulphur dioxide in the airshed to breach its ambient air quality standard.
 
-<a id="DLM287027"></a>
-
-## Part Wood burners
+### Wood burners
 
 <a id="DLM287028"></a>
 
@@ -465,10 +468,10 @@ A consent authority must decline an application for a resource consent to discha
 
 (1) The discharge of particles to air from a woodburner installed after 1 September 2005 in a building on a property with an allotment size of less than 2 hectares is prohibited.
 
-(2) Subclause [(1)](#DLM287028) does not apply if the discharge from the wood-burner complies with—
+(2) Subclause (1) does not apply if the discharge from the wood-burner complies with—
 
-- (a) the design standard in regulation [23](#DLM287029); and
-- (b) the thermal efficiency standard in regulation [24](#DLM287030).
+- (a) the design standard in [regulation 23](#DLM287029); and
+- (b) the thermal efficiency standard in [regulation 24](#DLM287030).
 
 <a id="DLM287029"></a>
 
@@ -489,31 +492,29 @@ A consent authority must decline an application for a resource consent to discha
 
 (2) The thermal efficiency must be calculated in accordance with the method specified in Australian/New Zealand Standard AS/NZS 4012:1999, Domestic solid fuel burning appliances—Method for determination of power output and efficiency.
 
-<a id="DLM287032"></a>
-
-## Part Control of greenhouse gas emissions at landfills
+### Control of greenhouse gas emissions at landfills
 
 <a id="DLM287033"></a>
 
-#### 25 Application of regulations [26](#DLM287034) and [27](#DLM287035)
+#### 25 Application of regulations 26 and 27
 
-(1) Regulations [26](#DLM287034) and [27](#DLM287035) apply to a landfill if—
+(1) [Regulations 26](#DLM287034) and [27](#DLM287035) apply to a landfill if—
 
 - (a) the landfill—
   - (i) has a total capacity of not less than 1 million tonnes; and
-  - (ii) contains not less than 200000 tonnes of waste; and
+  - (ii) contains not less than 200 000 tonnes of waste; and
   - (iii) is or is likely to be accepting waste; and
 - (b) the waste in or to be included in the landfill is likely to consist of 5% or more (by weight) of matter that is putrescible or biodegradable.
 
-(2) However, regulations [26](#DLM287034) and [27](#DLM287035) do not apply to a landfill until 8 October 2007 if the landfill—
+(2) However, [regulations 26](#DLM287034) and [27](#DLM287035) do not apply to a landfill until 8 October 2007 if the landfill—
 
 - (a) has a total capacity of not less than 1 million tonnes of waste; and
-- (b) on 8 October 2004
-  - (i) contains not less than 200000 tonnes of waste; and
+- (b) on 8 October 2004—
+  - (i) contains not less than 200 000 tonnes of waste; and
   - (ii) is accepting waste; and
 - (c) does not operate a gas collection system.
 
-(3) Regulations [26](#DLM287034) and [27](#DLM287035) do not apply to a cleanfill.
+(3) [Regulations 26](#DLM287034) and [27](#DLM287035) do not apply to a cleanfill.
 
 <a id="DLM287034"></a>
 
@@ -521,12 +522,12 @@ A consent authority must decline an application for a resource consent to discha
 
 (1) No person may allow the discharge of gas to air from a landfill.
 
-(2) Subclause [(1)](#DLM287034) does not apply if the landfill has a system for the collection of gas from the landfill—
+(2) Subclause (1) does not apply if the landfill has a system for the collection of gas from the landfill—
 
-- (a) that is designed and operated to ensure that any discharge of gas from the surface of the landfill does not exceed 5000 parts of methane per million parts of air; and
+- (a) that is designed and operated to ensure that any discharge of gas from the surface of the landfill does not exceed 5 000 parts of methane per million parts of air; and
 - (b) in which the gas is—
-- (i) flared in accordance with regulation [27](#DLM287035); or
-- (ii) used as a fuel or for generating electricity.
+  - (i) flared in accordance with [regulation 27](#DLM287035); or
+  - (ii) used as a fuel or for generating electricity.
 
 <a id="DLM287035"></a>
 
@@ -535,11 +536,11 @@ A consent authority must decline an application for a resource consent to discha
 (1) If gas collected at a landfill is destroyed by flaring,—
 
 - (a) the system for the principal flare or flares must—
-  - (i) comply with the requirements in subclause [(2)](#DLM287035); or
-  - (ii) achieve at least the same effect as the system in subclause [(2)](#DLM287035); and
+  - (i) comply with the requirements in subclause (2); or
+  - (ii) achieve at least the same effect as the system in subclause (2); and
 - (b) the system for the backup flare must—
-  - (i) comply with the requirements in subclause [(3)](#DLM287035); or
-  - (ii) achieve at least the same effect as the system in subclause [(3)](#DLM287035).
+  - (i) comply with the requirements in subclause (3); or
+  - (ii) achieve at least the same effect as the system in subclause (3).
 
 (2) The system for a principal flare must—
 
@@ -550,7 +551,7 @@ A consent authority must decline an application for a resource consent to discha
 - (e) have a design that achieves a minimum flue gas retention time of 0.5 seconds; and
 - (f) be designed and operated so that gas is burned at a temperature of at least 750°C; and
 - (g) have a permanent temperature indicator; and
-- (h) have adequate sampling ports to enable emission testing to be undertaken; and—
+- (h) have adequate sampling ports to enable emission testing to be undertaken; and
 - (i) provide for safe access to sampling ports while any emission tests are being undertaken.
 
 (3) The system for a backup flare must have—
@@ -568,16 +569,16 @@ A consent authority must decline an application for a resource consent to discha
 
 ## Schedule 1 Ambient air quality standards for contaminants
 
-r [13](#DLM286892)
+[r 13](#DLM286892)
 
 In the following table,—
 
-**1-hour mean—**
+**1-hour mean**—
 
 - (a) means a mean calculated every hour on the hour for the preceding hour; and
 - (b) in relation to a contaminant at a particular location for a particular hour, means the mean of not more than 10-minute means, collected not less than once every 10 seconds, for the contaminant at that location during that hour
 
-**24-hour mean—**
+**24-hour mean**—
 
 - (a) means a mean calculated every 24 hours at midnight for the preceding 24 hours; and
 - (b) in relation to a contaminant at a particular location for a particular 24-hour period, means—
@@ -602,55 +603,70 @@ In the following table,—
 
 ## Schedule 2 Monitoring methods for ambient air quality standards
 
-r [15](#DLM286897)
+[r 15](#DLM286897)
 
 | **Contaminant** | **Monitoring method** |
 | --- | --- |
-| Carbon monoxide | Australian Standard AS 3580.7.1:1992, Methods for sampling and analysis of ambient air-Determination of carbon monoxide-Direct-reading instrumental method |
-| Nitrogen dioxide | Australian Standard AS 3580.5.1:1993, Methods for sampling and analysis of ambient air-Determination of oxides of nitrogen-Chemiluminescence method |
-| Ozone | Australian Standard AS 3580.6.1:1990, Methods for sampling and analysis of ambient air-Determination of ozone-Direct-reading instrumental method. |
-| PM<sub>10</sub> | United States Code of Federal Regulations, Title 40-Protection of Environment, Volume 2, Part 50, Appendix J-Reference method for the determination of particulate matter as PM<sub>10</sub> in the atmosphere; or |
-|  | Australian/New Zealand Standard AS/NZS 3580.9.6:2003, Methods for sampling and analysis of ambient air-Determination of suspended particulate matter-PM<sub>10</sub> high volume sampler with size-selective inlet-Gravimetric method |
-| Sulphur dioxide | Australian Standard AS 3580.4.1:1990, Methods for sampling and analysis of ambient air-Determination of sulphur dioxide-Direct-reading instrumental method |
+| Carbon monoxide | Australian Standard AS 3580.7.1:1992, Methods for sampling and analysis of ambient air—Determination of carbon monoxide—Direct-reading instrumental method |
+| Nitrogen dioxide | Australian Standard AS 3580.5.1:1993, Methods for sampling and analysis of ambient air—Determination of oxides of nitrogen—Chemiluminescence method |
+| Ozone | Australian Standard AS 3580.6.1:1990, Methods for sampling and analysis of ambient air—Determination of ozone—Direct-reading instrumental method |
+| PM<sub>10</sub> | United States Code of Federal Regulations, Title 40—Protection of Environment, Volume 2, Part 50, Appendix J—Reference method for the determination of particulate matter as PM<sub>10</sub> in the atmosphere; or |
+|  | Australian/New Zealand Standard AS/NZS 3580.9.6:2003, Methods for sampling and analysis of ambient air—Determination of suspended particulate matter—PM<sub>10</sub> high volume sampler with size-selective inlet—Gravimetric method |
+| Sulphur dioxide | Australian Standard AS 3580.4.1:1990, Methods for sampling and analysis of ambient air—Determination of sulphur dioxide—Direct-reading instrumental method |
 
-Martin Bell,
-
-Acting for Clerk of the Executive Council.
-
-<a id="DLM287047"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations are the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Regulations 2004. The purpose of the regulations is to provide a guaranteed level of protection to people in New Zealand from certain contaminants in the air. The regulations prescribe
-
-- • standards and prohibitions for various activities that discharge dioxins and other toxics into the air; and
-- • standards for air quality in relation to certain contaminants; and
-- • standards and controls on emissions from domestic wood-burners (including a minimum thermal efficiency requirement); and
-- • controls on greenhouse gas emissions from landfills.
-
-Regulation [11](#DLM286889), which relates to the use of incinerators at schools and healthcare institutions, comes into force on 1 October 2006. Regulations [13 to 24](#DLM286892), which relate to the contaminants listed in the first column of the table in Schedule [1](#DLM287036), and emissions from woodburners, come into force on 1 September 2005. The rest of the regulations come into force on 8 October 2004.
-
-Regulation [4](#DLM286880) prohibits a discharge to air from any activity specified in regulations [6 to 12](#DLM286882) except to the extent that the regulation provides otherwise. Regulation [5](#DLM286881) prohibits the granting of a resource consent for a discharge of a contaminant to air from any activity specified in regulations [6 to 12](#DLM286882), except to the extent that the regulation provides otherwise. Under regulation [5(2)](#DLM286881), if a resource consent is granted for an activity, the activity is a discretionary activity for the purposes of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264).
-
-Regulations [13 to 21](#DLM286892) deal with ambient air quality standards for carbon monoxide, nitrogen dioxide, ozone, particulate matter that is less than 10 microns in aerodynamic diameter (PM<sub>10</sub>), and sulphur dioxide. The air quality standards are prescribed in regulation [13(1)](#DLM286892) by reference to the permissible concentrations of the contaminants in the second column of the table in Schedule [1](#DLM287036), calculated over the time interval specified in that column, and the permissible excesses of the contaminants in the third column of that table. The standards apply in any airshed, being a place—
-
-- • that is in a region or part of a region specified by the Minister by notice in the Gazette; and
-- • that is in the open air; and
-- • where people are likely to be exposed to the contaminant.
-
-If the standard for a contaminant is likely to be breached in an airshed, the regional council must—
-
-- • monitor the airshed in relation to the contaminant; and
-- • give public notice of the breach.
-
-Regulations [17 to 19](#DLM287000) relate to discharges of PM<sub>10</sub>. The regulations provide for a staged implementation until 1 September 2013.
-
-Regulations [22 to 24](#DLM287028) relate to the discharge of particles to air from woodburners. After 1 September 2005, for woodburners installed in buildings on properties with an allotment size of less than 2 hectares, such discharges are prohibited unless certain design and thermal efficiency standards are met.
-
-Regulations [25 to 27](#DLM287033) relate to the control of greenhouse gas emissions at landfills, including the use of flaring systems to destroy the emissions.
+Martin Bell,<br>Acting for Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 9 September 2004.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 6 November 2008, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2008](../2008/375-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1658300) (SR 2008/375)
+
+[Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005](../2005/214-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1847100) (SR 2005/214)
+
+[Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2004](433-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM304138) (SR 2004/433)
