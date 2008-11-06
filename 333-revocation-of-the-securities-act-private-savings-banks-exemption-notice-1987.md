@@ -10,7 +10,7 @@ gazetted: "1993-10-14"
 
 # Revocation of the Securities Act (Private Savings Banks) Exemption Notice 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/333-revocation-of-the-securities-act-private-savings-banks-exemption-notice-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/333-revocation-of-the-securities-act-private-savings-banks-exemption-notice-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/333-revocation-of-the-securities-act-private-savings-banks-exemption-notice-1987.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/333/en/2008-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/333-revocation-of-the-securities-act-private-savings-banks-exemption-notice-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/333-revocation-of-the-securities-act-private-savings-banks-exemption-notice-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/333-revocation-of-the-securities-act-private-savings-banks-exemption-notice-1987.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/333/en/2008-11-06B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Version as at:** 6 November 2008
 
