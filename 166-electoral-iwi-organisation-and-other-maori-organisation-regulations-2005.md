@@ -2,6 +2,7 @@
 title: "Electoral (Iwi Organisation and Other Maori Organisation) Regulations 2005"
 work: "secondary-legislation/pco-drafted/2005/166"
 number: "SR 2005/166"
+made: "2005-06-20"
 gazetted: "2005-06-23"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "2005-06-23"
 
 # Electoral (Iwi Organisation and Other Maori Organisation) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/166-electoral-iwi-organisation-and-other-maori-organisation-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/166-electoral-iwi-organisation-and-other-maori-organisation-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/166-electoral-iwi-organisation-and-other-maori-organisation-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/166/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/166-electoral-iwi-organisation-and-other-maori-organisation-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/166-electoral-iwi-organisation-and-other-maori-organisation-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/166-electoral-iwi-organisation-and-other-maori-organisation-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/166/en/2008-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 6 November 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Electoral (Iwi Organisation and Other Maori Organisation) Regulations 2005: revoked, on 6 November 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/372-electoral-iwi-organisation-and-other-maori-organisation-regulations-2008.md) of the Electoral (Iwi Organisation and Other Maori Organisation) Regulations 2008 (SR 2008/372).
+
+</details>
 
 Pursuant to section [267(ca)](../../../act/public/1993/87-electoral-act-1993.md#DLM310486) of the [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md#DLM307518), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -152,3 +165,17 @@ These regulations, which commence on the day after the date of their notificatio
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 23 June 2005.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Electoral (Iwi Organisation and Other Maori Organisation) Regulations 2005. It incorporates all the amendments to the regulations as at 6 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Electoral (Iwi Organisation and Other Maori Organisation) Regulations 2008 (SR 2008/372): [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/372-electoral-iwi-organisation-and-other-maori-organisation-regulations-2008.md)
