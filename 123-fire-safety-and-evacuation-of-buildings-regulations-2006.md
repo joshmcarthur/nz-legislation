@@ -10,9 +10,9 @@ gazetted: "2006-05-18"
 
 # Fire Safety and Evacuation of Buildings Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/123/en/2008-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/123/en/2008-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2008
+**Version as at:** 6 November 2008
 
 Silvia Cartwright, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Fire Safety and Evacuation of Buildings Regulations 2006 are administered by the Department of Internal Affairs.
+These regulations are administered by the Department of Internal Affairs.
 
 Pursuant to [section 92(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -279,9 +279,15 @@ The quantities of hazardous substances specified in [Schedule 2](#DLM382086) are
 
 (2) A sprinkler system must comply, at the time that it was installed, with one of the following standards:
 
-- (a) NZS 4541:2003—Automatic fire sprinkler systems:
+- (a) NZS 4541:2007—Automatic fire sprinkler systems:
 - (b) NZS 4515:2003—Fire sprinkler systems for residential occupancies:
 - (c) NZS 4517:2002—Fire sprinkler systems for houses.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(2)(a): amended, on 6 November 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/382-fire-safety-and-evacuation-of-buildings-amendment-regulations-2008.md) of the Fire Safety and Evacuation of Buildings Amendment Regulations 2008 (SR 2008/382).
+
+</details>
 
 ### Evacuation schemes
 
@@ -485,8 +491,12 @@ The buildings in respect of which [Part 1](#DLM382087) applies are, without limi
 | Corrosive (substance) | 8.2B | 100 kg or 100 L |
 | Corrosive (gas) | 8.2B | 5 kg or 2.5 m<sup>3</sup> |
 | Corrosive (substance) | 8.2C or 8.3A | 1 000 kg or 1 000 L |
-| Ecotoxic | 9.1A | 10 kg or 10 L |
-| 9.2B | 100 kg or 100 L |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 Ecotoxic: item revoked, on 6 November 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/382-fire-safety-and-evacuation-of-buildings-amendment-regulations-2008.md) of the Fire Safety and Evacuation of Buildings Amendment Regulations 2008 (SR 2008/382).
+
+</details>
 
 <a id="DLM382089"></a>
 
@@ -670,7 +680,7 @@ The owner of a building which has an approved evacuation scheme under [section 2
 | 9 | The building does\*/does not\* store or process 1 or more hazardous substances in an amount or amounts exceeding the minimum amounts prescribed in [Schedule 2](#DLM382086) of the Fire Safety and Evacuation of Buildings Regulations 2006: |
 | \*Delete one. |  |
 | \[Note: *If the building does not store or process hazardous substances exceeding the minimum amounts, go to question 11*.\] |  |
-| 10 | The following hazardous substances exceeding the minimum amounts are stored or processed in the building: <br>\[*List each hazardous substance and approximate quantities of each substance*.\] |
+| 10 | The following hazardous substances exceeding the minimum amounts are stored or processed in the building: <br>\[*List the approximate aggregate quantity of hazardous substances with each relevant hazard classification against that classification*.\] |
 | 11 | The building is\*/is not\* required to have an emergency plan under the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221). |
 | \*Delete one. |  |
 | \[Note: *Completing this paragraph is optional*.\] |  |
@@ -709,6 +719,12 @@ The owner of a building which has an approved evacuation scheme under [section 2
 |  | \_\_\_\_ <br>Date |
 |  |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 form 1: amended, on 6 November 2008, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/382-fire-safety-and-evacuation-of-buildings-amendment-regulations-2008.md) of the Fire Safety and Evacuation of Buildings Amendment Regulations 2008 (SR 2008/382).
+
+</details>
+
 <a id="DLM382415"></a>
 
 ### 2 Notice that building does not require an evacuation scheme
@@ -733,23 +749,6 @@ The owner of a building which has an approved evacuation scheme under [section 2
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-<a id="DLM382419"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 October 2006, revoke and replace the Fire Safety and Evacuation of Buildings Regulations 1992.
-
-*[Part 1](#DLM382087)* of the regulations prescribes standards of fire safety, including evacuation procedures, for buildings of the type described in *[Schedule 1](#DLM382085)*.
-
-*[Part 2](#DLM382089)* of the regulations prescribes the matters to be included in an evacuation scheme for a building for which its owner is required to provide and maintain an evacuation scheme under [section 21B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975 (the **Act**). This Part also prescribes—
-
-- the minimum amounts of hazardous substances for the purposes of [section 21A(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Act:
-- the minimum standards for automatic sprinkler systems for the purposes of [section 21B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Act:
-- process requirements and forms in relation to applications for approval (by the National Commander) of evacuation schemes under [section 21C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Act:
-- forms for matters relating to [sections 21A to 21I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Act.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 18 May 2006.
@@ -758,7 +757,7 @@ Date of notification in *Gazette*: 18 May 2006.
 
 ### 1 General
 
-This is a reprint of the Fire Safety and Evacuation of Buildings Regulations 2006. The reprint incorporates all the amendments to the Fire Safety and Evacuation of Buildings Regulations 2006 as at 4 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fire Safety and Evacuation of Buildings Regulations 2006. The reprint incorporates all the amendments to the regulations as at 6 November 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -798,3 +797,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fire Safety and Evacuation of Buildings Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/382-fire-safety-and-evacuation-of-buildings-amendment-regulations-2008.md) (SR 2008/382)
