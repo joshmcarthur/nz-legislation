@@ -10,9 +10,9 @@ gazetted: "2002-09-30"
 
 # Securities Act (HCM Global Asset Fund Limited) Exemption Notice 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/325-securities-act-hcm-global-asset-fund-limited-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/325-securities-act-hcm-global-asset-fund-limited-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/325-securities-act-hcm-global-asset-fund-limited-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/325/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/325-securities-act-hcm-global-asset-fund-limited-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/325-securities-act-hcm-global-asset-fund-limited-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/325-securities-act-hcm-global-asset-fund-limited-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/325/en/2008-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 6 November 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -22,6 +22,7 @@ This notice is administered in the Securities Commission.
 
 <details><summary>Amendment history</summary>
 
+- Securities Act (HCM Global Asset Fund Limited) Exemption Notice 2002: revoked (after expiring on 1 October 2007), on 6 November 2008, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/367-regulations-revocation-order-2008.md) of the Regulations Revocation Order 2008 (SR 2008/367).
 - Securities Act (HCM Global Asset Fund Limited) Exemption Notice 2002: expired, on 1 October 2007, by [clause 3](#DLM163399).
 
 </details>
@@ -123,10 +124,14 @@ Date of notification in *Gazette*: 30 September 2002.
 
 ### 1 General
 
-This is an eprint of the Securities Act (HCM Global Asset Fund Limited) Exemption Notice 2002. It incorporates all the amendments to the Securities Act (HCM Global Asset Fund Limited) Exemption Notice 2002 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Act (HCM Global Asset Fund Limited) Exemption Notice 2002. It incorporates all the amendments to the notice as at 6 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Regulations Revocation Order 2008 (SR 2008/367): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/367-regulations-revocation-order-2008.md)
+
+Securities Act (HCM Global Asset Fund Limited) Exemption Notice 2002 (SR 2002/325): [clause 3](#DLM163399)
