@@ -10,9 +10,9 @@ gazetted: "2002-09-30"
 
 # Securities Act (Overseas Employee Share Purchase Schemes) Exemption Notice 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/329/en/2008-09-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/329-securities-act-overseas-employee-share-purchase-schemes-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/329/en/2008-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 September 2008
+**Version as at:** 7 November 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -228,12 +228,9 @@ The exemptions in clauses [5](#DLM164346) and [6](#DLM164348) are subject to the
 
 <a id="DLM164354"></a>
 
-#### 9 Condition of exemption for specified securities that they are offered in overseas jurisdiction
+#### 9 Condition of exemptions for specified securities that they are offered in overseas jurisdiction
 
-(1) The exemption in [clause 5](#DLM164346) is subject to the further condition that, at the time of the offer, specified securities—
-
-- (a) are also offered, or have previously been offered, under the employee share purchase scheme in the jurisdiction in which the scheme is established; or
-- (b) are also offered under a parallel scheme in the jurisdiction in which the employee share purchase scheme is established.
+(1) The exemptions in [clause 5](#DLM164346) are subject to the further condition that, at the time of the offer, specified securities are also offered, or have previously been offered, under the employee share purchase scheme, or a parallel scheme, in the jurisdiction in which the exempt overseas issuer is incorporated or listed.
 
 (2) In this clause, **parallel scheme** means a scheme—
 
@@ -244,6 +241,8 @@ The exemptions in clauses [5](#DLM164346) and [6](#DLM164348) are subject to the
 <details><summary>Amendment history</summary>
 
 - Clause 9: substituted, on 29 February 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/46-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) of the Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice 2008 (SR 2008/46).
+- Clause 9 heading: amended, on 7 November 2008, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/428-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) of the Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice (No 3) 2008 (SR 2008/428).
+- Clause 9(1): substituted, on 7 November 2008, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/428-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) of the Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice (No 3) 2008 (SR 2008/428).
 
 </details>
 
@@ -385,13 +384,15 @@ Date of notification in *Gazette*: 30 September 2002.
 
 ### 1 General
 
-This is an eprint of the Securities Act (Overseas Employee Share Purchase Schemes) Exemption Notice 2002. It incorporates all the amendments to the Securities Act (Overseas Employee Share Purchase Schemes) Exemption Notice 2002 as at 12 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Act (Overseas Employee Share Purchase Schemes) Exemption Notice 2002. It incorporates all the amendments to the notice as at 7 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice (No 3) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/428-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) (SR 2008/428)
 
 [Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/306-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) (SR 2008/306)
 
