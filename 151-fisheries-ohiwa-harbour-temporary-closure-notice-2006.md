@@ -10,9 +10,9 @@ gazetted: "2006-06-22"
 
 # Fisheries (Ohiwa Harbour Temporary Closure) Notice 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/151-fisheries-ohiwa-harbour-temporary-closure-notice-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/151-fisheries-ohiwa-harbour-temporary-closure-notice-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/151-fisheries-ohiwa-harbour-temporary-closure-notice-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/151/en/2008-07-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/151-fisheries-ohiwa-harbour-temporary-closure-notice-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/151-fisheries-ohiwa-harbour-temporary-closure-notice-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/151-fisheries-ohiwa-harbour-temporary-closure-notice-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/151/en/2008-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 July 2008
+**Version as at:** 7 November 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -22,6 +22,7 @@ This notice is administered by the Ministry of Fisheries.
 
 <details><summary>Amendment history</summary>
 
+- Fisheries (Ohiwa Harbour Temporary Closure) Notice 2006: revoked (after expiring on 21 July 2008), on 7 November 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/417-fisheries-ohiwa-harbour-temporary-closure-notice-2008.md) of the Fisheries (Ohiwa Harbour Temporary Closure) Notice 2008 (SR 2008/417).
 - Fisheries (Ohiwa Harbour Temporary Closure) Notice 2006: expired, on 21 July 2008, by [clause 3](#DLM386125).
 
 </details>
@@ -90,10 +91,14 @@ Date of notification in *Gazette*: 22 June 2006.
 
 ### 1 General
 
-This is an eprint of the Fisheries (Ohiwa Harbour Temporary Closure) Notice 2006. It incorporates all the amendments to the Fisheries (Ohiwa Harbour Temporary Closure) Notice 2006 as at 21 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries (Ohiwa Harbour Temporary Closure) Notice 2006. It incorporates all the amendments to the notice as at 7 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Fisheries (Ohiwa Harbour Temporary Closure) Notice 2008 (SR 2008/417): [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/417-fisheries-ohiwa-harbour-temporary-closure-notice-2008.md)
+
+Fisheries (Ohiwa Harbour Temporary Closure) Notice 2006 (SR 2006/151): [clause 3](#DLM386125)
