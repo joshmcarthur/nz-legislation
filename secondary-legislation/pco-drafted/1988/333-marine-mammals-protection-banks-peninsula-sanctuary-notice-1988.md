@@ -10,17 +10,19 @@ gazetted: "1988-12-21"
 
 # Marine Mammals Protection (Banks Peninsula Sanctuary) Notice 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/333-marine-mammals-protection-banks-peninsula-sanctuary-notice-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1988/333-marine-mammals-protection-banks-peninsula-sanctuary-notice-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1988/333-marine-mammals-protection-banks-peninsula-sanctuary-notice-1988.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1988/333/en/2008-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/333-marine-mammals-protection-banks-peninsula-sanctuary-notice-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1988/333-marine-mammals-protection-banks-peninsula-sanctuary-notice-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1988/333-marine-mammals-protection-banks-peninsula-sanctuary-notice-1988.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1988/333/en/2008-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 October 2008
+**Version as at:** 7 November 2008
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This notice is administered in the Department of Conservation.
+This notice is administered by the Department of Conservation.
 
-PURSUANT to section [22](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#DLM25372) of the [Marine Mammals Protection Act 1978](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#DLM25110), the Minister of Conservation hereby gives the following notice; and the Minister of Energy, the Minister of Fisheries, and the Minister of Transport hereby notify their respective consents to the declaration contained in clause [3(2)](#DLM127960) of the notice.
+Pursuant to [section 22](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#DLM25372) of the Marine Mammals Protection Act 1978, the Minister of Conservation hereby gives the following notice; and the Minister of Energy, the Minister of Fisheries, and the Minister of Transport hereby notify their respective consents to the declaration contained in [clause 3(2)](#DLM127960).
+
+**Notice**
 
 <a id="DLM127949"></a>
 
@@ -54,10 +56,6 @@ PURSUANT to section [22](../../../act/public/1978/80-marine-mammals-protection-a
 - (a) means a sudden release of energy (whether chemical or mechanical); but
 - (b) does not include the release of energy by an airgun or boomer
 
-**flounder area** means the area described in [Schedule 2](#DLM127969)
-
-**flounder net** means a set net designed or intended to catch flounder
-
 **internal waters** has the meaning given by [section 4](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442667) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
 **low-water line** has the meaning given by [section 2(1)](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442587) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
@@ -71,11 +69,6 @@ PURSUANT to section [22](../../../act/public/1978/80-marine-mammals-protection-a
 **sanctuary** means the place declared by [clause 3(2)](#DLM127960) to be a marine mammal sanctuary
 
 **seismic survey** means a survey of the geology of the seabed, the structures beneath it, or both, carried out by projecting pressure waves into the layers beneath the seabed, and detecting and measuring the reflected signals
-
-**set net** includes—
-
-- (a) a gill net, a drift net, and a trammel net; and
-- (b) any other net (other than a drag net) that acts or is intended to act by entangling or enmeshing fish
 
 **soft start**, in relation to an acoustic source, means the gradual increase of the source's power over a period of at least 20 minutes and no more than 40 minutes
 
@@ -95,7 +88,9 @@ PURSUANT to section [22](../../../act/public/1978/80-marine-mammals-protection-a
 <details><summary>Amendment history</summary>
 
 - Clause 2: substituted, on 23 October 2008, by [clause 4](../2008/332-marine-mammals-protection-banks-peninsula-sanctuary-amendment-notice-2008.md#DLM1629507) of the Marine Mammals Protection (Banks Peninsula Sanctuary) Amendment Notice 2008 (SR 2008/332).
-- Regulation 2 was substituted by regulation 2(1) Marine Mammals Protection (Banks Peninsula Sanctuary) Notice 1988, Amendment No 2 (SR 1990/44).
+- Clause 2(1) **flounder area**: revoked, on 7 November 2008, by [clause 4](../2008/429-marine-mammals-protection-banks-peninsula-sanctuary-amendment-notice-no-2-2008.md#DLM1707306) of the Marine Mammals Protection (Banks Peninsula Sanctuary) Amendment Notice (No 2) 2008 (SR 2008/429).
+- Clause 2(1) **flounder net**: revoked, on 7 November 2008, by [clause 4](../2008/429-marine-mammals-protection-banks-peninsula-sanctuary-amendment-notice-no-2-2008.md#DLM1707306) of the Marine Mammals Protection (Banks Peninsula Sanctuary) Amendment Notice (No 2) 2008 (SR 2008/429).
+- Clause 2(1) **set net**: revoked, on 7 November 2008, by [clause 4](../2008/429-marine-mammals-protection-banks-peninsula-sanctuary-amendment-notice-no-2-2008.md#DLM1707306) of the Marine Mammals Protection (Banks Peninsula Sanctuary) Amendment Notice (No 2) 2008 (SR 2008/429).
 
 </details>
 
@@ -103,7 +98,7 @@ PURSUANT to section [22](../../../act/public/1978/80-marine-mammals-protection-a
 
 #### 3 Definition and declaration of marine mammal sanctuary
 
-(1) There is hereby defined the place described in Schedule [1](#DLM127966) to this notice.
+(1) There is hereby defined the place described in [Schedule 1](#DLM127966).
 
 (2) The sanctuary is hereby declared to be a marine mammal sanctuary, to be called the Banks Peninsula Marine Mammal Sanctuary.
 
@@ -114,7 +109,7 @@ PURSUANT to section [22](../../../act/public/1978/80-marine-mammals-protection-a
 <details><summary>Amendment history</summary>
 
 - Clause 3(1): amended, on 23 October 2008, by [clause 5(1)](../2008/332-marine-mammals-protection-banks-peninsula-sanctuary-amendment-notice-2008.md#DLM1629551) of the Marine Mammals Protection (Banks Peninsula Sanctuary) Amendment Notice 2008 (SR 2008/332).
-- Regulation 3(1) was amended by regulation 4(2)(a) Marine Mammals Protection (Banks Peninsula Sanctuary) Notice 1988, Amendment No 2 (SR 1990/44) by inserting the word “First”.
+- Clause 3(1): amended, on 5 April 1990, by regulation 4(2)(a) of the Marine Mammals Protection (Banks Peninsula Sanctuary) Notice 1988, Amendment No 2 (SR 1990/44).
 - Clause 3(2): amended, on 23 October 2008, by [clause 5(2)](../2008/332-marine-mammals-protection-banks-peninsula-sanctuary-amendment-notice-2008.md#DLM1629551) of the Marine Mammals Protection (Banks Peninsula Sanctuary) Amendment Notice 2008 (SR 2008/332).
 - Clause 3(3): added, on 23 October 2008, by [clause 5(3)](../2008/332-marine-mammals-protection-banks-peninsula-sanctuary-amendment-notice-2008.md#DLM1629551) of the Marine Mammals Protection (Banks Peninsula Sanctuary) Amendment Notice 2008 (SR 2008/332).
 - Clause 3(4): added, on 23 October 2008, by [clause 5(3)](../2008/332-marine-mammals-protection-banks-peninsula-sanctuary-amendment-notice-2008.md#DLM1629551) of the Marine Mammals Protection (Banks Peninsula Sanctuary) Amendment Notice 2008 (SR 2008/332).
@@ -125,39 +120,43 @@ PURSUANT to section [22](../../../act/public/1978/80-marine-mammals-protection-a
 
 #### 4 Prohibited activities
 
-The activity of setting or otherwise using a set net may not be engaged in within the sanctuary during any period commencing on the 1st day of November and ending with the last day of the following February.
+<details><summary>Amendment history</summary>
+
+- Clause 4: revoked, on 7 November 2008, by [clause 5(1)](../2008/429-marine-mammals-protection-banks-peninsula-sanctuary-amendment-notice-no-2-2008.md#DLM1707310) of the Marine Mammals Protection (Banks Peninsula Sanctuary) Amendment Notice (No 2) 2008 (SR 2008/429).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM127963"></a>
 
 #### 5 Permitted activities
 
-Subject to clause [6](#DLM127964) of this notice, the activity of setting or otherwise using a set net may be engaged in within the sanctuary during any period commencing on the 1st day of March and ending with the 31st day of the following October.
+<details><summary>Amendment history</summary>
+
+- Clause 5: revoked, on 7 November 2008, by [clause 5(1)](../2008/429-marine-mammals-protection-banks-peninsula-sanctuary-amendment-notice-no-2-2008.md#DLM1707310) of the Marine Mammals Protection (Banks Peninsula Sanctuary) Amendment Notice (No 2) 2008 (SR 2008/429).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM127964"></a>
 
 #### 6 Restrictions on use of set nets
 
-The following restrictions are hereby imposed in respect of the sanctuary:
-
-- (a) Except in the case of a flounder net set or used within the flounder area, no person shall set or otherwise use a set net, or allow a set net that has been set to remain in place, within the sanctuary at any time during the period commencing 1 hour before sunset and ending 1 hour after sunrise the following day:
-- (b) No person shall set or use within the flounder area—
-  - (i) A flounder net more than 60 metres long; or
-  - (ii) Any other set net more than 30 metres long:
-- (c) No person shall set or use within any part of the sanctuary outside the flounder area a set net more than 30 metres long:
-- (d) A person who within the sanctuary sets 1 set net from a boat shall not set or otherwise use another from the boat for so long as the first net has not been brought back on board or lost:
-- (e) A person who within the sanctuary sets from a boat a set net (other than a flounder net set in the flounder area) shall take all reasonable steps to ensure that the boat is crewed, and in sight of and not more than 50 metres from the net, while the net remains set.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 6 was substituted by regulation 3 Marine Mammals Protection (Banks Peninsula Sanctuary) Notice 1988, Amendment No 2 (SR 1990/44).
+- Clause 6: revoked, on 7 November 2008, by [clause 5(1)](../2008/429-marine-mammals-protection-banks-peninsula-sanctuary-amendment-notice-no-2-2008.md#DLM1707310) of the Marine Mammals Protection (Banks Peninsula Sanctuary) Amendment Notice (No 2) 2008 (SR 2008/429).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM1694555"></a>
 
 #### 7 Restrictions on seismic surveying
 
-(1) No person may carry out a seismic survey from a vessel in the sanctuary unless he or she has, at least one month before doing so,—
+(1) No person may carry out a seismic survey from a vessel in the sanctuary unless he or she has, at least 1 month before doing so,—
 
 - (a) notified the Head Office of the Department of Conservation in Wellington in writing of his or her intention to carry it out; and
 - (b) given the Director-General a written undertaking, in a form satisfactory to the Director-General, to give the Director-General, within 2 months of the completion of the survey, a written report on all interactions between cetaceans and—
@@ -172,8 +171,8 @@ The following restrictions are hereby imposed in respect of the sanctuary:
 **Qualified observers**
 
 - (a) at all times,—
-  - (i) there must be one qualified observer on board the source vessel; and
-  - (ii) there must be on board either the source vessel or a support or scouting vessel escorting it at least one further qualified observer in addition to the observer required by subparagraph (i):
+  - (i) there must be 1 qualified observer on board the source vessel; and
+  - (ii) there must be on board either the source vessel or a support or scouting vessel escorting it at least 1 further qualified observer in addition to the observer required by subparagraph (i):
 - (b) at all times while the acoustic source is operating otherwise than during poor visibility, a source vessel observer must maintain a watch for cetaceans:
 - (c) at all times while the acoustic source is operating during poor visibility, a source vessel observer must conduct passive acoustic monitoring:
 
@@ -265,13 +264,11 @@ The following restrictions are hereby imposed in respect of the sanctuary:
 
 ## Schedule 1 Banks Peninsula Marine Mammal Sanctuary
 
-cl [3(1)](#DLM127960)
+[cl 3(1)](#DLM127960)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1: substituted, on 23 October 2008, by [clause 7](../2008/332-marine-mammals-protection-banks-peninsula-sanctuary-amendment-notice-2008.md#DLM1629555) of the Marine Mammals Protection (Banks Peninsula Sanctuary) Amendment Notice 2008 (SR 2008/332).
-- Schedule 1 was amended by regulation 2 Marine Mammals Protection (Banks Peninsula Sanctuary) Notice 1988, Amendment No 1 (SR 1988/222) by inserting the words “All areas of . . . intersects that baseline”.
-- This Schedule was further amended by regulations 4(2)(b) and (c) Marine Mammals Protection (Banks Peninsula Sanctuary) Notice 1988, Amendment No 2 (SR 1990/44) by inserting the words “First” and “Schedules” in the heading.
 
 </details>
 
@@ -294,36 +291,25 @@ including all the areas of the sea contained in the internal waters (other than 
 
 </details>
 
-![Map of Banks Peninsula Marine Mammal Sanctuary](333-marine-mammals-protection-banks-peninsula-sanctuary-notice-1988/marinesch1amap1v1.jpg) Waipara River Christchurch Lyttelton Harbour/Wakaraupo Akaroa Harbour Rakaia River Marine Mammal Sanctuary Banks Peninsula Sanctuary Territorial Sea boundary limit 12 nautical mile Territorial Sea
+![Image](333-marine-mammals-protection-banks-peninsula-sanctuary-notice-1988/map.jpg)
 
 <a id="DLM127969"></a>
 
 ## Schedule 2 Flounder area
 
-Clause 4(1)
+[cl 4(1)](#DLM127962)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 was inserted by regulation 4(1) Marine Mammals Protection (Banks Peninsula Sanctuary) Notice 1988, Amendment No 2 (SR 1990/44).
+- Schedule 2: revoked, on 7 November 2008, by [clause 5(2)](../2008/429-marine-mammals-protection-banks-peninsula-sanctuary-amendment-notice-no-2-2008.md#DLM1707310) of the Marine Mammals Protection (Banks Peninsula Sanctuary) Amendment Notice (No 2) 2008 (SR 2008/429).
 
 </details>
 
-The areas of the sea that are on the landward side of the following lines:
+Dated at Wellington this 19th day of December 1988.
 
-- (a) A line in Akaroa Harbour between grid 059103 (Green Point) and grid 038118 (Ohae) on map N36 (NZMS 260):
-- (b) A line in Port Levy between grid 968289 (jetty) and 955289 (wharf) on that map:
-- (c) A line in Pigeon Bay between grid 024268 (Teopopaka Point) and grid 013268 on that map:
-- (d) A line in Lyttelton Harbour between grid 867302 (Hays Bay) and grid 831325 on map M36 (NZMS 260).
+Helen Clark, Minister of Conservation.<br>David Butcher, Minister of Energy.<br>Colin Moyle, Minister of Fisheries.<br>W P Jeffries, Minister of Transport.
 
-<a id="DLM127972"></a>
-
-## Explanatory note
-
-*This note is not part of the notice, but is intended to indicate its general effect*.
-
-This notice creates a marine mammal sanctuary round Banks Peninsula, for the purpose of protecting Hector's dolphins. Between 1 November and the end of February, no set nets may be used within the sanctuary. For the rest of the year, set nets may be used; but they must be set between an hour after sunrise and an hour before sunset, they must be no more than 30 metres long, only one net be set from a boat, and the boat must remain tied to the net while it is set.
-
-Issued under the authority of the Regulations Act 1936.
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 21 December 1988.
 
@@ -331,12 +317,49 @@ Date of notification in *Gazette*: 21 December 1988.
 
 ### 1 General
 
-This is an eprint of the Marine Mammals Protection (Banks Peninsula Sanctuary) Notice 1988. It incorporates all the amendments to the notice as at 23 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Marine Mammals Protection (Banks Peninsula Sanctuary) Notice 1988. The reprint incorporates all the amendments to the notice as at 7 November 2008, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Marine Mammals Protection (Banks Peninsula Sanctuary) Amendment Notice (No 2) 2008](../2008/429-marine-mammals-protection-banks-peninsula-sanctuary-amendment-notice-no-2-2008.md#DLM1707300) (SR 2008/429)
 
 [Marine Mammals Protection (Banks Peninsula Sanctuary) Amendment Notice 2008](../2008/332-marine-mammals-protection-banks-peninsula-sanctuary-amendment-notice-2008.md#DLM1629500) (SR 2008/332)
+
+Marine Mammals Protection (Banks Peninsula Sanctuary) Notice 1988, Amendment No 2 (SR 1990/44)
