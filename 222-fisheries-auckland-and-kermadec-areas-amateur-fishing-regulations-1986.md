@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/222/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/222/en/2008-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 20 November 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -747,7 +747,7 @@ No person shall take or be in possession of any spotted black groper taken from 
 
 #### 11 Offences and penalties
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of regulations [3A(8)](#DLM114477), [3AB(2)](#DLM114486), [3B](#DLM114491), [3C](#DLM114497), [3D](#DLM114608), [4 to 6F](#DLM114610) (other than regulation [5(5)(c)](#DLM114612), [6C(1)(l)(iii)](#DLM114621)), [7(1)](#DLM114638), [8](#DLM114642), [9](#DLM114644), or [10](#DLM114645).
+(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of regulations [3A(8)](#DLM114477), [3AB(2)](#DLM114486), [3B](#DLM114491), [3C](#DLM114497), [3D](#DLM114608), [4 to 6F](#DLM114610) (other than regulation [5(5)(c)](#DLM114612), [6C(1)(l)(iii)](#DLM114621), [6CA](#DLM1650508)), [7(1)](#DLM114638), [8](#DLM114642), [9](#DLM114644), or [10](#DLM114645).
 
 (2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of regulations [3A(9)](#DLM114477), [3AB(3)](#DLM114486), or [5(5)(c)](#DLM114612), or regulation [6C(1)(l)(iii)](#DLM114621) or [6CA](#DLM1650508).
 
@@ -757,6 +757,7 @@ No person shall take or be in possession of any spotted black groper taken from 
 
 - Subclauses (2) and (3) were inserted, as from 15 July 1999, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/179-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-1999.md) Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations 1999 (SR 1999/179).
 - Regulation 11 was substituted, as from 1 October 2001, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/265-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-2001.md) Fisheries (Auckland And Kermadec Areas Amateur Fishing) Amendment Regulations 2001 (SR 2001/265).
+- Regulation 11(1): amended, on 20 November 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/402-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 3) 2008 (SR 2008/402).
 - Regulation 11(1): amended, on 1 October 2008, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/266-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/266).
 - Subclause (1) was amended, as from 2 October 2003, by regulation [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/224-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 2) 2003 (SR 2003/224) by substituting “6F (other than regulation 6C(1)(iv))” for “6E”.
 - Subclause (1) was amended, as from 2 October 2003, by regulation [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/224-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 2) 2003 (SR 2003/224) by omitting “8,”.
@@ -829,13 +830,15 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is an eprint of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986. It incorporates all the amendments to the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986. It incorporates all the amendments to the regulations as at 20 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 3) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/402-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) (SR 2008/402)
 
 [Fisheries (Auckland and Kermadec Areas Amateur Fishing) Amendment Regulations (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/266-fisheries-auckland-and-kermadec-areas-amateur-fishing-amendment-regulations-no.md) (SR 2008/266)
 
