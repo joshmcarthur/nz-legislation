@@ -10,9 +10,9 @@ gazetted: "1973-06-01"
 
 # Cremation Regulations 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1973/154/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1973/154/en/2008-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 20 November 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -51,6 +51,8 @@ In these regulations, unless the context otherwise requires—
 
 </details>
 
+**coroner** includes the chief coroner, an acting chief coroner, or a relief coroner under the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056)
+
 **Crematorium authority** means any person or body of persons for the time being having the control and management of a crematorium
 
 **Medical Officer of Health** and **Inspector of Health** have the same meanings as in the [Health Act 1956](../../../act/public/1956/65-health-act-1956.md#DLM305839)
@@ -75,6 +77,12 @@ In these regulations, unless the context otherwise requires—
 <details><summary>Amendment history</summary>
 
 - Near relative: this definition was substituted, as from 26 April 2005, by section [12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) Relationships (Statutory References) Act 2005 (2005 No 3).
+
+</details>
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2 **coroner**: inserted, on 20 November 2008, by [regulation 4](../2008/410-cremation-amendment-regulations-2008.md#DLM1689116) of the Cremation Amendment Regulations 2008 (SR 2008/410).
 
 </details>
 
@@ -107,11 +115,18 @@ In these regulations, unless the context otherwise requires—
 
 (3) In relation to cremation elsewhere than in an approved crematorium, a Medical Officer of Health shall in respect of the cremation have all the powers, duties, and discretions conferred on a Medical Referee by regulation [7](#DLM39806) of these regulations so far as the same are applicable.
 
-(4) In the case of a body that has been buried for not less than 1 year, the Minister, or any person to whom the powers conferred on the Minister by section [51](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM355861) of the Act have been delegated under section [9](../../../act/public/1956/65-health-act-1956.md#DLM306526) of the [Health Act 1956](../../../act/public/1956/65-health-act-1956.md#DLM305839), may, in any licence authorising the disinterment of the body, authorise the cremation of the body without the permission of the Medical Referee or the Medical Officer of Health and may impose such conditions as he sees fit with respect to that cremation, and, in any such case, the provisions of these regulations shall be read subject to any such authority or conditions.
+(4) In the case of a body that has been buried for not less than 1 year, the Minister, or any person to whom the powers conferred on the Minister by section [51](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM355861) of the Act have been delegated under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, may, in any licence authorising the disinterment of the body, authorise the cremation of the body without the permission of the Medical Referee or the Medical Officer of Health and may impose such conditions as he sees fit with respect to that cremation, and, in any such case, the provisions of these regulations shall be read subject to any such authority or conditions.
 
 (5) Except as provided in subclause [(4)](#DLM39802) of this regulation, nothing in these regulations shall affect or derogate from the provisions of section [51](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM355861) of the Act.
 
-(6) Notwithstanding anything in subclause [(2)](#DLM39802) of this regulation, the body of a still-born child may be cremated without the permission of the Medical Referee if there is delivered to the crematorium authority either a written certificate or a statutory declaration in accordance with and containing the particulars required by subsection (2) of section 35 of the Births and Deaths Registration Act 1951.
+(6) Notwithstanding anything in subclause [(2)](#DLM39802) of this regulation, the body of a still-born child may be cremated without the permission of the Medical Referee if there is delivered to the crematorium authority either a written certificate or a statutory declaration in accordance with and containing the particulars required by [section 46A(a)](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM355846) or (b) of the Burial and Cremation Act 1964.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(4): amended, on 20 November 2008, by [regulation 5(1)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689119) of the Cremation Amendment Regulations 2008 (SR 2008/410).
+- Regulation 4(6): amended, on 20 November 2008, by [regulation 5(2)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689119) of the Cremation Amendment Regulations 2008 (SR 2008/410).
+
+</details>
 
 <a id="DLM39803"></a>
 
@@ -167,11 +182,10 @@ Provided that it shall not be necessary for any such approval to be obtained in 
 
 #### 7 Duties of Medical Referee
 
-(1) A Medical Referee shall not permit any cremation unless a certificate in form [AB](#DLM39822) in Schedule 1 to these regulations has been given by a medical practitioner and unless—
+(1) A Medical Referee must not permit any cremation unless a certificate in [form AB](#DLM39822) of Schedule 1 has been given by a medical practitioner, and unless—
 
-- (a) A certificate in form [B](#DLM39825) in Schedule 1 to these regulations has been given by a medical practitioner who has attended the deceased during his last illness, and who can certify definitely as to the cause of death; or
-- (b) A certificate has been given by a Coroner in form [C](#DLM39826) in Schedule 1 to these regulations; or
-- (c) A certificate has been given by a Justice, and countersigned by a member of the Police above the level of position of constable, in form [D](#DLM39828) in Schedule 1 to these regulations.
+- (a) the death has not been, and is not required to be, reported under the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056) to a coroner, and a certificate in [form B](#DLM39825) of Schedule 1 has been given by a medical practitioner who is required or permitted by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) or [38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995 to give a doctor’s certificate (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of that Act) for the death; or
+- (b) the death has been reported under the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056) to a coroner, and a certificate in [form C](#DLM39826) of Schedule 1 has been given by a coroner.
 
 (2) The Medical Referee shall, in every case where he considers it necessary, requite to be delivered to him a statutory declaration or other evidence as to the identity of the deceased.
 
@@ -181,17 +195,17 @@ Provided that it shall not be necessary for any such approval to be obtained in 
 
 - (a) He shall, before permitting a cremation, examine the application and certificates and ascertain that they are in conformity with these regulations and that the inquiry made by any person giving a certificate in the said form B has been adequate. The Medical Referee may make any inquiry with regard to the application and any certificate that he may think necessary:
 - (b) In any case in which a Coroner has not given a certificate in the said form C, the Medical Referee shall not permit the cremation unless he is satisfied that the fact and cause of death have been definitely ascertained:
-- (c) If it appears that death was due to poison, to violence, to any illegal operation, or to privation or neglect, or if there is any suspicious circumstance whatsoever, whether revealed in the certificates or otherwise coming to his knowledge, or if for any other reason the death has been or ought to be reported to a Coroner pursuant to the Coroners Act 1951 or any other enactment, he shall not permit the cremation until a certificate has been given in the said form C or the said form D or the Coroner has otherwise notified the Medical Referee that he does not intend to open an inquest.
+- (c) If it appears that death was due to poison, to violence, to any illegal operation, or to privation or neglect, or if there is any suspicious circumstance whatsoever, whether revealed in the certificates or otherwise coming to his knowledge, or if for any other reason the death has been or ought to be reported to a Coroner under the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056) or any other enactment, he shall not permit the cremation until a certificate has been given in the said form C or the Coroner has otherwise notified the Medical Referee that he does not intend to open an inquiry.
 
 (5) If in any case—
 
 - (a) To which paragraph [(c)](#DLM39806) of subclause (4) of this regulation does not apply; or
-- (b) To which the said paragraph [(c)](#DLM39806) applies and in which the Coroner has notified the Medical Referee that he does not intend to give a certificate in the said form C; or
-- (c) To which the said paragraph [(c)](#DLM39806) applies and in which a certificate has been given in the said form D;
+- (b) To which the said paragraph [(c)](#DLM39806) applies and in which the Coroner has notified the Medical Referee that he does not intend to give a certificate in the said form C—
+- (c) *\[Revoked\]*
 
 the Medical Referee is not satisfied that the cause of death has been definitely ascertained, the Medical Referee shall not permit the cremation unless a post-mortem examination has been made by a medical practitioner expert in pathology appointed by a crematorium authority, or, in case of emergency or in case of cremations taking place elsewhere than in an approved crematorium, by a medical practitioner expert in pathology appointed by the Medical Referee, and a certificate as to the cause of death has been given by such medical practitioner in form E in Schedule [1](#DLM39815) to these regulations.
 
-(6) The Medical Referee may, unless he attended the deceased as a medical practitioner during the deceased's last illness, give a certificate in the said form C, if he is a Coroner, or a certificate in the said form D, if he is a Justice, or a certificate in the said form E, if he has made a post-mortem examination of the body pursuant to subclause [(5)](#DLM39806) of this regulation.
+(6) The Medical Referee may, unless he attended the deceased as a medical practitioner during the deceased's last illness, give a certificate in the said form C, if he is a Coroner, or a certificate in the said form E, if he has made a post-mortem examination of the body pursuant to subclause [(5)](#DLM39806) of this regulation.
 
 (7) In the case of a person who has died in any place outside New Zealand, the Medical Referee may accept a declaration containing the particulars required by form A in Schedule [1](#DLM39815) to these regulations, if it purports to have been made before any person having authority in that place to administer an oath or take a declaration, and he may accept certificates in the said form B or the said form E or certificates which, in his opinion, are substantially equivalent thereto, signed by any person shown to his satisfaction to possess qualifications substantially equivalent to those required by these regulations to be possessed by any person giving any such certificate in New Zealand.
 
@@ -201,9 +215,16 @@ the Medical Referee is not satisfied that the cause of death has been definitely
 
 <details><summary>Amendment history</summary>
 
+- Regulation 7(1): substituted, on 20 November 2008, by [regulation 6(1)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689120) of the Cremation Amendment Regulations 2008 (SR 2008/410).
 - Subclause (1) was substituted, as from 1 November 1980, by regulation [4](#DLM39802) Cremation Regulations 1973, Amendment No 1 (SR 1980/208).
 - Regulation 7(1)(c): amended, on 1 October 2008, by [section 130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Subclause (3) was amended, as from 1 January 2001, by section [111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting the words “a district health board established by or under section 19 of the New Zealand Public Health and Disability Act 2000” for the words “the Crown or by a Hospital Board”.
+- Regulation 7(4)(c): amended, on 20 November 2008, by [regulation 6(3)(a)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689120) of the Cremation Amendment Regulations 2008 (SR 2008/410).
+- Regulation 7(4)(c): amended, on 20 November 2008, by [regulation 6(3)(b)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689120) of the Cremation Amendment Regulations 2008 (SR 2008/410).
+- Regulation 7(4)(c): amended, on 20 November 2008, by [regulation 6(3)(c)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689120) of the Cremation Amendment Regulations 2008 (SR 2008/410).
+- Regulation 7(5)(b): amended, on 20 November 2008, by [regulation 6(4)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689120) of the Cremation Amendment Regulations 2008 (SR 2008/410).
+- Regulation 7(5)(c): revoked, on 20 November 2008, by [regulation 6(5)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689120) of the Cremation Amendment Regulations 2008 (SR 2008/410).
+- Regulation 7(6): amended, on 20 November 2008, by [regulation 6(6)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689120) of the Cremation Amendment Regulations 2008 (SR 2008/410).
 
 </details>
 
@@ -298,7 +319,7 @@ reg [5(1)](#DLM39803) and [(4)](#DLM39803)
 
 ### AB The Cremation Regulations 1973
 
-Reg 7A
+[r 7(1)](#DLM39806)
 
 ###### Certificate in relation to Pacemakers and Other Biomechanical Aids
 
@@ -307,6 +328,7 @@ Reg 7A
 <details><summary>Amendment history</summary>
 
 - Schedule 1, Form AB was inserted, as from 1 November 1980, by regulation 6 Cremation Regulations 1973, Amendment No 1 (SR 1980/208).
+- Schedule 1 Form AB heading: amended, on 20 November 2008, by [regulation 7](../2008/410-cremation-amendment-regulations-2008.md#DLM1689121) of the Cremation Amendment Regulations 2008 (SR 2008/410).
 
 </details>
 
@@ -320,7 +342,7 @@ Reg [7(1)(a)](#DLM39806)
 
 I AM informed that application is about to be made for the cremation of the body of \[*Full name of deceased*\], \[*Address*\], \[*Occupation*\].
 
-Having attended the deceased before, and seen and identified the body after, death, I give the following answers to the questions set out below:
+As a medical practitioner who is required or permitted by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) or [38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995 to give a doctor’s certificate (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of that Act) for the death, and who has seen and identified the body after death, I give the following answers to the questions set out below:
 
 - (1.) On what date and at what hour did he (*or* she) die?  \_\_\_\_
 - (2.) Where did the deceased die? \[*Give address and say whether own residence, lodgings, hotel, hospital, nursing-home, etc*\]
@@ -328,7 +350,7 @@ Having attended the deceased before, and seen and identified the body after, dea
 - (4.) Have you, so far as you are aware, any pecuniary interest in the death of the deceased?  \_\_\_\_
 - (5.) Were you the ordinary medical attendant of the deceased?  \_\_\_\_  If so, for how long? \[*State how many weeks, months, or years.*\]
 - (6.) Did you attend the deceased during his (or her) last illness?  \_\_\_\_  If so, for how long? \[*State how many hours, days, weeks, or months.*\]
-- (7.) When did you last see the deceased alive? \[*Say how many hours or days before death.*\]
+- (7.) If you attended the deceased during his or her last illness, when did you last see the deceased alive? \[*Say how many hours or days before death.*\]
 - (8.)
   - (a) How soon after death did you see the body?  \_\_\_\_
   - (b) What steps did you take to satisfy yourself as to the fact of death?  \_\_\_\_
@@ -347,7 +369,7 @@ State how far your answers as to the causes of death and the duration of such ca
 - (10.) What was the mode of death? \[*Say whether syncope, coma, exhaustion, convulsions, etc*\]  \_\_\_\_  What was its duration? \[*State number of days, hours, or minutes; and state how far your answer as to the mode of death is founded on your own observations or on statements made by others. If on statements made by others, give their names and their relationship to the deceased.*\]
 - (11.) Did the deceased undergo any operation during the final illness or within a year before death; if so, what was its nature, and who performed it?  \_\_\_\_
 - (12.) By whom was the deceased nursed during his (*or* her) last illness? \[*If the death occurred in a hospital, this question may be answered by referring generally to the nursing staff in a specified ward, but otherwise give names and say whether professional nurse, relative, etc. If the illness was a long one, this question should be answered with reference to the period of four weeks before death.*\]
-- (13.) With the deceased attended during his (or her) last illness by any medical attendant besides yourself?  \_\_\_\_
+- (13.) By what medical attendants (besides yourself, if applicable) was the deceased attended during his (or her) last illness?  \_\_\_\_
 - (14.) In view of the knowledge of the deceased's habits and constitution, do you feel any doubt whatever as to the character of the disease or the cause of death?  \_\_\_\_
 - (15.) Do you know, or have you any reason to suspect, that the death of the deceased was due, directly or indirectly, to—
   - (a) Violence:  \_\_\_\_
@@ -355,7 +377,7 @@ State how far your answers as to the causes of death and the duration of such ca
   - (c) Privation or neglect:  \_\_\_\_
   - (d) Illegal operation:  \_\_\_\_
 - (16.) Have you any reason whatever to suppose a further examination of the body to be desirable?  \_\_\_\_
-- (17.) Have you given the certificate required for the registration of death?  \_\_\_\_
+- (17.) Have you given the doctor’s certificate (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995) for the death?  \_\_\_\_
 
 I hereby certify that the answers given above are true and accurate to the best of my knowledge and belief, and that there is no circumstance known to me which can give rise to any suspicion that the death was due wholly or in part to any other cause than disease (or accident) or which makes it desirable that the body should not be cremated.
 
@@ -368,15 +390,51 @@ I hereby certify that the answers given above are true and accurate to the best 
 
 NOTE—This certificate must be handed or sent in a closed envelope by the medical practitioner who signs it to a Medical Referee.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Form B: amended, on 20 November 2008, by [regulation 8(1)(a)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689122) of the Cremation Amendment Regulations 2008 (SR 2008/410).
+- Schedule 1 Form B: amended, on 20 November 2008, by [regulation 8(1)(b)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689122) of the Cremation Amendment Regulations 2008 (SR 2008/410).
+- Schedule 1 Form B: amended, on 20 November 2008, by [regulation 8(1)(c)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689122) of the Cremation Amendment Regulations 2008 (SR 2008/410).
+- Schedule 1 Form B: amended, on 20 November 2008, by [regulation 8(1)(d)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689122) of the Cremation Amendment Regulations 2008 (SR 2008/410).
+- Schedule 1 Form B: amended, on 20 November 2008, by [regulation 8(1)(e)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689122) of the Cremation Amendment Regulations 2008 (SR 2008/410).
+
+</details>
+
 <a id="DLM39826"></a>
 
-### C The Cremation Regulations 1973
+### C Coroner’s certificate
 
-Reg [7(1)(b)](#DLM39806)
+[r 7(1)(b)](#DLM39806)
 
-###### Coroner's Certificate
+[Regulation 7(1)(b)](#DLM39806), Cremation Regulations 1973
 
-![Image](154-cremation-regulations-1973/reg_nzl_pub.1973_154_end_sch.first_frm.c_gph.17_v1.jpg) I HEREBY certify that— \*(a) An inquest has been opened in respect of the death of the under-mentioned deceased person. \*(b) A post-mortem examination of the body of the under-mentioned deceased person has been made under (my authority or the authority of, a coroner) (or the authority of , a Justice of the Peace, pursuant to section 7 of the CoronersAct 1951) and as a result thereof I am satisfied that an inquest is unnecessary. I am satisfied that the cause of death has been definitely ascertained and that there are no circumstances likely to call for a further examination of the body. Particulars of Deceased Person Full name (if known): Sex: Age: Date of death: Place of death: Date: Signature: .............................. Coroner \* Delete whichever is inapplicable.
+###### I certify that—
+
+- (a) a death has been reported under the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056) to a coroner, and the details of the death are as follows:
+- Full name of deceased:
+- Late of: \[*full residential address*\]
+- Occupation:
+- Sex: \[*male or female*\]
+- Date of birth:
+- Date of death:
+- Place of death:
+- (b) I am satisfied that there are no circumstances likely to call for an examination or, as the case may be, a further examination, of the body.
+
+**Signed**
+
+Signed at \[*location*\] on \[*date*\]
+
+Signature:
+
+Name:
+
+(Coroner)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Form C: substituted, on 20 November 2008, by [regulation 9](../2008/410-cremation-amendment-regulations-2008.md#DLM1689123) of the Cremation Amendment Regulations 2008 (SR 2008/410).
+
+</details>
 
 <a id="DLM39828"></a>
 
@@ -384,20 +442,9 @@ Reg [7(1)(b)](#DLM39806)
 
 Reg [7(1)(c)](#DLM39806)
 
-###### Justice's certificate
-
-I HEREBY certify that—
-
-- (a) A post-mortem examination of the body of the under-mentioned deceased person has been made by*Name*; and
-- (b) This examination was authorised by me pursuant to section 7 of the Coroners Act 1951; and
-- (c) The cause of death is stated in the post-mortem report to be  \_\_\_\_ ; and
-- (d) I have authorised, pursuant to the said section 7, the burial of the body.
-
-![Cremation Regulations 1973](154-cremation-regulations-1973/cremationsch1formd.jpg) Particulars of Deceased Person Full name (if known): Sex: Age: Date: Signature: Justice of the Peace I have no reason to believe that circumstances exist which are likely to call for a further examination of the body of the above-mentioned deceased person. Date: Signature: Member of the Police Level of position NOTE—The member of the police countersigning this form must hold a rank above that of constable.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form D: amended, on 1 October 2008, by [section 130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Schedule 1 Form D: revoked, on 20 November 2008, by [regulation 10](../2008/410-cremation-amendment-regulations-2008.md#DLM1689124) of the Cremation Amendment Regulations 2008 (SR 2008/410).
 
 </details>
 
@@ -565,12 +612,14 @@ Date of notification in *Gazette*: 21 June 1973.
 
 ### 1 General
 
-This is an eprint of the Cremation Regulations 1973. It incorporates all the amendments to the regulations as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Cremation Regulations 1973. It incorporates all the amendments to the regulations as at 20 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Cremation Amendment Regulations 2008](../2008/410-cremation-amendment-regulations-2008.md#DLM1689109) (SR 2008/410)
 
 Policing Act 2008 (2008 No 72): [section 130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383)
