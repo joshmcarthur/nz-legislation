@@ -2,6 +2,7 @@
 title: "United Nations Sanctions (Democratic People's Republic of Korea) Regulations 2006"
 work: "secondary-legislation/pco-drafted/2006/382"
 number: "SR 2006/382"
+made: "2006-12-11"
 gazetted: "2006-12-14"
 ---
 
@@ -9,28 +10,38 @@ gazetted: "2006-12-14"
 
 # United Nations Sanctions (Democratic People's Republic of Korea) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/382-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/382-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/382-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/382/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/382-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/382-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/382-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/382/en/2008-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered by the Ministry of Foreign Affairs and Trade.
+**Version as at:** 20 November 2008
 
-<a id="DLM421681"></a>
+Anand Satyanand, Governor-General
 
-## Preamble
+**Order in Council**
 
 At Wellington this 11th day of December 2006
 
-Pursuant to section [2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the [United Nations Act 1946](../../../act/public/1946/7-united-nations-act-1946.md#DLM240501), His Excellency the Governor-General, acting—
+Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Foreign Affairs and Trade.
+
+Pursuant to [section 2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the United Nations Act 1946, His Excellency the Governor-General, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
-- (b) for the purpose of giving effect to resolution 1718 (2006) of the Security Council of the United Nations, adopted pursuant to the United Nations Charter on 14 October 2006, calling upon the Government of New Zealand and all other member States of the United Nations to apply in respect of the Democratic People's Republic of Korea the measures set out in that resolution,—
+- (b) for the purpose of giving effect to resolution 1718 (2006) of the Security Council of the United Nations, adopted pursuant to the United Nations Charter on 14 October 2006, calling upon the Government of New Zealand and all other member States of the United Nations to apply in respect of the Democratic People’s Republic of Korea the measures set out in that resolution,—
 
 makes the following regulations.
+
+**Regulations**
 
 <a id="DLM421684"></a>
 
 #### 1 Title
 
-These regulations are the United Nations Sanctions (Democratic People's Republic of Korea) Regulations 2006.
+These regulations are the United Nations Sanctions (Democratic People’s Republic of Korea) Regulations 2006.
 
 <a id="DLM421685"></a>
 
@@ -50,16 +61,16 @@ These regulations come into force on 15 December 2006.
 
 **designated person** means,—
 
-- (a) for the measures (which relate to funds, etc) in regulations [15](#DLM422035) and [16](#DLM422036), persons or entities designated by the Security Council of the United Nations or the Committee, under paragraph 8(d) of the resolution, as being engaged in or providing support for, including through other illicit means, DPRK's nuclear-related, ballistic missile-related, and other weapons of mass destruction-related programmes; and
-- (b) for the measures (which relate to entry to, or transit through, New Zealand) in regulation [17](#DLM422038), persons designated by the Security Council of the United Nations or the Committee, under paragraph 8(e) of the resolution, as being responsible for, including through supporting or promoting, DPRK policies in relation to DPRK's nuclear-related, ballistic missile-related, and other weapons of mass destruction-related programmes
+- (a) for the measures (which relate to funds, etc) in [regulations 15](#DLM422035) and [16](#DLM422036), persons or entities designated by the Security Council of the United Nations or the Committee, under paragraph 8(d) of the resolution, as being engaged in or providing support for, including through other illicit means, DPRK’s nuclear-related, ballistic missile-related, and other weapons of mass destruction-related programmes; and
+- (b) for the measures (which relate to entry to, or transit through, New Zealand) in [regulation 17](#DLM422038), persons designated by the Security Council of the United Nations or the Committee, under paragraph 8(e) of the resolution, as being responsible for, including through supporting or promoting, DPRK policies in relation to DPRK’s nuclear-related, ballistic missile-related, and other weapons of mass destruction-related programmes
 
-**DPRK** means the Democratic People's Republic of Korea
+**DPRK** means the Democratic People’s Republic of Korea
 
 **luxury goods** means the goods listed in the [Schedule](#DLM422045)
 
-**military equipment** means goods that are all or any of the following
+**military equipment** means goods that are all or any of the following:
 
-- (a) battle tanks, armoured combat vehicles, large calibre artillery systems, combat aircraft, attack helicopters, warships, or missiles or missile systems (which have the same meanings as they have for the purposes of reports by member States to the United Nations Register of Conventional Arms (established on 1 January 1992 under United Nations General Assembly resolution A/RES/46/36L of 6 December 1991)):
+- (a) battle tanks, armoured combat vehicles, large calibre artillery systems, combat aircraft, attack helicopters, warships, or missiles or missile systems (which have the same meanings as they have for the purposes of reports by member States to the United Nations Register of Conventional Arms (established on 1 January 1992 under United Nations General Assembly resolution A/RES/46/36 L of 6 December 1991)):
 - (b) related materiel (including spare parts):
 - (c) items that are the subject of a determination—
   - (i) made by the Security Council of the United Nations or the Committee; and
@@ -97,7 +108,7 @@ These regulations come into force on 15 December 2006.
 **WMD and ballistic missile-related goods** means goods that are items, materials, equipment, goods, or technology—
 
 - (a) set out in the provisions of the lists in documents S/2006/814, S/2006/815, and S/2006/853; or
-- (b) that could contribute to DPRK's nuclear-related, ballistic missile-related, or other weapons of mass destruction-related programmes and are the subject of a determination—
+- (b) that could contribute to DPRK’s nuclear-related, ballistic missile-related, or other weapons of mass destruction-related programmes and are the subject of a determination—
   - (i) made by the Security Council of the United Nations or the Committee; and
   - (ii) made under paragraph 8(a)(ii) of the resolution; and
   - (iii) that has not ceased to have effect.
@@ -107,20 +118,18 @@ These regulations come into force on 15 December 2006.
 (3) The Minister may, by notice in the *Gazette*, or by publication via the Internet or in any other manner the Minister thinks fit, give public notice of all or any of the following, or of details of websites that (at the date of the public notice) provided all or any of the following:
 
 - (a) a list of the names, descriptions, or other identifying details of all or any of the following:
-  - (i) any persons or entities who are designated persons (as that term is defined in subclause [(1)](#DLM421686)):
-  - (ii) any persons or entities acting on behalf, or at the direction, of persons or entities of the kind specified in subparagraph [(i)](#DLM421686):
+  - (i) any persons or entities who are designated persons (as that term is defined in subclause (1)):
+  - (ii) any persons or entities acting on behalf, or at the direction, of persons or entities of the kind specified in subparagraph (i):
 - (b) a list of the names, descriptions, or other identifying details of all or any of the following:
   - (i) any entities owned or controlled by DPRK:
   - (ii) any persons or entities acting on behalf, or at the direction, of DPRK or an entity owned or controlled by DPRK:
-- (c) any additions to, or deletions from, either or both of the lists referred to in paragraphs [(a)](#DLM421686) and [(b)](#DLM421686):
-- (d) any determinations of the kind referred to in paragraph [(c)](#DLM421686) of the definition (in subclause [(1)](#DLM421686)) of military equipment:
-- (e) any determinations of the kind referred to in paragraph [(b)](#DLM421686) of the definition (in subclause [(1)](#DLM421686)) of WMD and ballistic missile-related goods.
+- (c) any additions to, or deletions from, either or both of the lists referred to in paragraphs (a) and (b):
+- (d) any determinations of the kind referred to in paragraph (c) of the definition (in subclause (1)) of military equipment:
+- (e) any determinations of the kind referred to in paragraph (b) of the definition (in subclause (1)) of WMD and ballistic missile-related goods.
 
-[SR 2005/339](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md) r [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+SR 2005/339 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
 
-<a id="DLM422017"></a>
-
-## Part Importation and exportation of specified goods
+### Importation and exportation of specified goods
 
 <a id="DLM422018"></a>
 
@@ -131,9 +140,9 @@ These regulations come into force on 15 December 2006.
 - (a) military equipment; or
 - (b) WMD and ballistic missile-related goods.
 
-(2) Subclause [(1)](#DLM422018) does not apply to particular goods or to goods of a particular class if the Minister has consented to that importation of those goods.
+(2) Subclause (1) does not apply to particular goods or to goods of a particular class if the Minister has consented to that importation of those goods.
 
-[SR 2005/339](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md) r [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+SR 2005/339 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
 
 <a id="DLM422019"></a>
 
@@ -141,19 +150,19 @@ These regulations come into force on 15 December 2006.
 
 (1) No person may directly or indirectly export specified goods from New Zealand to DPRK.
 
-(2) Subclause [(1)](#DLM422019) does not apply to particular goods or to goods of a particular class if the Minister has consented to that exportation of those goods.
+(2) Subclause (1) does not apply to particular goods or to goods of a particular class if the Minister has consented to that exportation of those goods.
 
-[SR 2005/339](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md) r [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+SR 2005/339 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
 
 <a id="DLM422020"></a>
 
-#### 6 [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) to apply to prohibited imports and prohibited exports
+#### 6 Customs and Excise Act 1996 to apply to prohibited imports and prohibited exports
 
-(1) All provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) with respect to prohibited imports (except section [209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply with respect to goods whose importation is prohibited by regulation [4](#DLM422018) in all respects as if the importation of the goods were prohibited by or under section [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
+(1) All provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) with respect to prohibited imports (except [section 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply with respect to goods whose importation is prohibited by [regulation 4](#DLM422018) in all respects as if the importation of the goods were prohibited by or under [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
 
-(2) All provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) with respect to prohibited exports (except section [209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply with respect to goods whose exportation is prohibited by regulation [5](#DLM422019) in all respects as if the exportation of the goods were prohibited by or under section [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
+(2) All provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) with respect to prohibited exports (except [section 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply with respect to goods whose exportation is prohibited by [regulation 5](#DLM422019) in all respects as if the exportation of the goods were prohibited by or under [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
 
-[SR 2005/339](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md) r [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+SR 2005/339 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
 
 <a id="DLM422021"></a>
 
@@ -161,30 +170,28 @@ These regulations come into force on 15 December 2006.
 
 A Customs officer may detain any goods he or she suspects on reasonable grounds to be—
 
-- (a) goods whose importation is prohibited by regulation [4](#DLM422018); or
-- (b) goods whose exportation is prohibited by regulation [5](#DLM422019).
+- (a) goods whose importation is prohibited by [regulation 4](#DLM422018); or
+- (b) goods whose exportation is prohibited by [regulation 5](#DLM422019).
 
-[SR 2005/339](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md) r [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+SR 2005/339 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
 
 <a id="DLM422022"></a>
 
 #### 8 Prohibited exports not to be loaded onto ships or aircraft
 
-The master of a ship or the pilot in command of an aircraft must not permit to be laden in the ship or aircraft any goods whose exportation is prohibited by regulation [5](#DLM422019), knowing that the goods are intended to be exported in contravention of that regulation.
+The master of a ship or the pilot in command of an aircraft must not permit to be laden in the ship or aircraft any goods whose exportation is prohibited by [regulation 5](#DLM422019), knowing that the goods are intended to be exported in contravention of that regulation.
 
-[SR 2005/339](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md) r [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+SR 2005/339 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
 
 <a id="DLM422023"></a>
 
 #### 9 Power to withhold clearance of ship or aircraft
 
-The Customs may withhold the clearance of any ship or aircraft so long as there are on board the ship or aircraft any goods any Customs officer knows to be goods whose exportation is prohibited by regulation [5](#DLM422019).
+The Customs may withhold the clearance of any ship or aircraft so long as there are on board the ship or aircraft any goods any Customs officer knows to be goods whose exportation is prohibited by [regulation 5](#DLM422019).
 
-[SR 2005/339](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md) r [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+SR 2005/339 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
 
-<a id="DLM422024"></a>
-
-## Part Dealings with specified goods
+### Dealings with specified goods
 
 <a id="DLM422025"></a>
 
@@ -195,9 +202,9 @@ The Customs may withhold the clearance of any ship or aircraft so long as there 
 - (a) are intended to be imported by a person in DPRK; or
 - (b) are to be supplied or delivered to, or to the order of, a person in DPRK.
 
-(2) Subclause [(1)](#DLM422025) does not apply to particular goods or to goods of a particular class if the Minister has consented to that sale, transfer, carriage, or delivery of, or other dealing with, those goods.
+(2) Subclause (1) does not apply to particular goods or to goods of a particular class if the Minister has consented to that sale, transfer, carriage, or delivery of, or other dealing with, those goods.
 
-[SR 2005/339](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md) r [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+SR 2005/339 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
 
 <a id="DLM422026"></a>
 
@@ -210,61 +217,57 @@ The Customs may withhold the clearance of any ship or aircraft so long as there 
 
 (2) No person in New Zealand, and no New Zealand citizen in any place outside New Zealand, may enter into, or be concerned in, any sale, transfer, carriage, or delivery of, or other dealing with, any goods to which this regulation applies, knowing that they (whether or not they originated in DPRK) are to be supplied or delivered from DPRK.
 
-(3) Subclause [(2)](#DLM422026) does not apply to particular goods or to goods of a particular class if the Minister has consented to that sale, transfer, carriage, or delivery of, or other dealing with, those goods.
+(3) Subclause (2) does not apply to particular goods or to goods of a particular class if the Minister has consented to that sale, transfer, carriage, or delivery of, or other dealing with, those goods.
 
-[SR 2005/339](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md) r [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+SR 2005/339 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
 
-<a id="DLM422027"></a>
-
-## Part Carriage of specified goods
+### Carriage of specified goods
 
 <a id="DLM422028"></a>
 
 #### 12 Carriage of specified goods to or from DPRK prohibited
 
-(1) No ship or aircraft to which subclause [(3)](#DLM422028) applies may be used for—
+(1) No ship or aircraft to which subclause (3) applies may be used for—
 
 - (a) the carriage of any specified goods if the carriage is, or forms part of, the carriage of those goods from any place to DPRK; or
 - (b) the carriage of specified goods that are military equipment or WMD and ballistic missile-related goods if the carriage is, or forms part of, the carriage of those goods (whether or not they originated in DPRK) to any place from DPRK.
 
-(2) Subclause [(1)](#DLM422028) does not apply if the Minister has consented to that carriage of goods under regulation [4(2)](#DLM422018), [5(2)](#DLM422019), [10(2)](#DLM422025), or [11(3)](#DLM422026).
+(2) Subclause (1) does not apply if the Minister has consented to that carriage of goods under [regulation 4(2)](#DLM422018), [5(2)](#DLM422019), [10(2)](#DLM422025), or [11(3)](#DLM422026).
 
 (3) This subclause applies to the following ships and aircraft:
 
-- (a) any New Zealand ship or New Zealand aircraft (as those terms are defined in regulation [3(1)](#DLM421686)); and
+- (a) any New Zealand ship or New Zealand aircraft (as those terms are defined in [regulation 3(1)](#DLM421686)); and
 - (b) any other ship or aircraft that is, for the time being, chartered to—
   - (i) any New Zealand citizen; or
   - (ii) any body incorporated or constituted under the law of New Zealand.
 
-(4) Subclause [(1)](#DLM422028) does not limit regulations [4](#DLM422018), [5](#DLM422019), [10](#DLM422025), and [11](#DLM422026).
+(4) Subclause (1) does not limit [regulations 4](#DLM422018), [5](#DLM422019), [10](#DLM422025), and [11](#DLM422026).
 
-[SR 2005/339](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md) r [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+SR 2005/339 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
 
 <a id="DLM422029"></a>
 
 #### 13 Liability of owner, charterer, master, or pilot in command
 
-(1) If any ship or aircraft is used in contravention of regulation [12](#DLM422028), each of the following persons is guilty of an offence against these regulations:
+(1) If any ship or aircraft is used in contravention of [regulation 12](#DLM422028), each of the following persons is guilty of an offence against these regulations:
 
-- (a) in the case of a New Zealand ship or New Zealand aircraft (as those terms are defined in regulation [3(1)](#DLM421686)), the owner and the master of the ship or, as the case requires, the owner and the pilot in command of the aircraft:
+- (a) in the case of a New Zealand ship or New Zealand aircraft (as those terms are defined in [regulation 3(1)](#DLM421686)), the owner and the master of the ship or, as the case requires, the owner and the pilot in command of the aircraft:
 - (b) in the case of any other ship or aircraft, the charterer of the ship or aircraft and, if the master of the ship or pilot in command of the aircraft is a New Zealand citizen, the master or pilot in command.
 
 (2) However, it is a defence to any offence of that kind if the person concerned proves that he or she did not know and had no reason to suppose—
 
 - (a) that the goods carried on the ship or aircraft were or included goods (as the case may be)—
-  - (i) to which regulation [12(1)(a)](#DLM422028) applies; or
-  - (ii) to which regulation [12(1)(b)](#DLM422028) applies; or
+  - (i) to which [regulation 12(1)(a)](#DLM422028) applies; or
+  - (ii) to which [regulation 12(1)(b)](#DLM422028) applies; or
 - (b) that the carriage of the goods was, or formed part of, the carriage of goods (as the case may be)—
   - (i) from any place to DPRK; or
   - (ii) to any place from DPRK.
 
 (3) In this regulation, **owner** and **charterer**, in relation to a ship, include any person acting as the agent of the owner or, as the case requires, the agent of the charterer.
 
-[SR 2005/339](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md) r [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+SR 2005/339 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
 
-<a id="DLM422032"></a>
-
-## Part Provision or transfer of advice, assistance, services, etc
+### Provision or transfer of advice, assistance, services, etc
 
 <a id="DLM422033"></a>
 
@@ -282,18 +285,16 @@ The Customs may withhold the clearance of any ship or aircraft so long as there 
 - (a) any person in DPRK; or
 - (b) a national of DPRK outside DPRK.
 
-(3) Subclauses [(1)](#DLM422033) and [(2)](#DLM422033) do not apply if the Minister has consented to that provision or transfer of advice, assistance, services, or technical training of the specified kind.
+(3) Subclauses (1) and (2) do not apply if the Minister has consented to that provision or transfer of advice, assistance, services, or technical training of the specified kind.
 
-(4) Advice, assistance, services, or technical training are of the specified kind for the purposes of subclauses [(1) to (3)](#DLM422033) if they are related to the provision, manufacture, maintenance, or use of specified goods that are—
+(4) Advice, assistance, services, or technical training are of the specified kind for the purposes of subclauses (1) to (3) if they are related to the provision, manufacture, maintenance, or use of specified goods that are—
 
 - (a) military equipment; or
 - (b) WMD and ballistic missile-related goods.
 
-[SR 2005/339](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md) r [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+SR 2005/339 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
 
-<a id="DLM422034"></a>
-
-## Part Funds, etc, of or for designated persons, etc
+### Funds, etc, of or for designated persons, etc
 
 <a id="DLM422035"></a>
 
@@ -304,11 +305,17 @@ The Customs may withhold the clearance of any ship or aircraft so long as there 
 - (a) that is owned or controlled, directly or indirectly, by a designated person or a person or entity acting on behalf, or at the direction, of a designated person; and
 - (b) that is located in New Zealand.
 
-(2) Subclause [(1)](#DLM422035) does not apply if the Minister has consented to that transfer, sale, assignment, or disposal of, payment for, or other dealing with, the asset, money, or security.
+(2) *\[Revoked\]*
 
-(3) It is a defence to a prosecution under this regulation in respect of any asset, money, or security derived or generated from any asset, money, or security of the kind specified in subclause [(1)(a)](#DLM422035) (a **restricted item**) if the defendant proves that he or she received the asset, money, or security in good faith, at a time when he or she did not know that it was a restricted item or derived or generated from a restricted item.
+(3) It is a defence to a prosecution under this regulation in respect of any asset, money, or security derived or generated from any asset, money, or security of the kind specified in subclause (1)(a) (a **restricted item**) if the defendant proves that he or she received the asset, money, or security in good faith, at a time when he or she did not know that it was a restricted item or derived or generated from a restricted item.
 
-[SR 2005/339](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md) r [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+SR 2005/339 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(2): revoked, on 20 November 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/390-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2008 (SR 2008/390).
+
+</details>
 
 <a id="DLM422036"></a>
 
@@ -319,13 +326,35 @@ The Customs may withhold the clearance of any ship or aircraft so long as there 
 - (a) to a designated person or a person or entity acting on behalf, or at the direction, of a designated person; or
 - (b) for the benefit of a designated person or a person or entity acting on behalf, or at the direction, of a designated person.
 
-(2) Subclause [(1)](#DLM422036) does not apply if the Minister has consented to that sending, transfer, or delivery of the asset, money, or security.
+(2) *\[Revoked\]*
 
-[SR 2005/339](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md) r [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+SR 2005/339 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
 
-<a id="DLM422037"></a>
+<details><summary>Amendment history</summary>
 
-## Part Entry and transit of designated persons and members of their immediate families
+- Regulation 16(2): revoked, on 20 November 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/390-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2008 (SR 2008/390).
+
+</details>
+
+<a id="DLM1742951"></a>
+
+#### 16A Exceptions to regulations 15 and 16
+
+(1) Nothing in [regulation 15(1)](#DLM422035) or [16(1)](#DLM422036) applies to any dealing authorised by a consent under subclause (2).
+
+(2) The Minister may consent to any dealing with any asset, money, or security if the Minister is satisfied that the dealing—
+
+- (a) is necessary for basic expenses within the meaning of paragraph 9(a) of the resolution and is authorised under that paragraph; or
+- (b) is necessary for extraordinary expenses within the meaning of paragraph 9(b) of the resolution and is authorised under that paragraph; or
+- (c) is authorised under paragraph 9(c) of the resolution (which relates to assets, money, or securities subject to judicial, administrative, or arbitral liens or judgments).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16A: inserted, on 20 November 2008, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/390-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2008 (SR 2008/390).
+
+</details>
+
+### Entry and transit of designated persons and members of their immediate families
 
 <a id="DLM422038"></a>
 
@@ -333,130 +362,169 @@ The Customs may withhold the clearance of any ship or aircraft so long as there 
 
 (1) No person who is, or is a member of the immediate family of, a designated person may enter New Zealand, or transit through New Zealand, if the entry or transit would be contrary to a determination of the Security Council made under Article 41 of the Charter of the United Nations.
 
-(2) Subclause [(1)](#DLM422038) does not apply to a designated person or a member of that designated person's immediate family who is a New Zealand citizen.
+(2) Subclause (1) does not apply to a designated person or a member of that designated person’s immediate family who is a New Zealand citizen.
 
-(3) A permit or visa may be granted or issued, under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), to a designated person only on the advice of the Secretary of Foreign Affairs and Trade that the permit or visa is consistent with subclause [(1)](#DLM422038).
+(3) A permit or visa may be granted or issued, under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), to a designated person only on the advice of the Secretary of Foreign Affairs and Trade that the permit or visa is consistent with subclause (1).
 
 (4) This regulation operates in addition to the requirements of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) and of any regulations made under that Act.
 
-[SR 2005/339](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md) r [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+SR 2005/339 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
 
-<a id="DLM422039"></a>
-
-## Part Minister's consent
+### Minister’s consent
 
 <a id="DLM422040"></a>
 
 #### 18 Preconditions to consent
 
-Before consenting to an activity under regulation [4(2)](#DLM422018), [5(2)](#DLM422019), [10(2)](#DLM422025), [11(3)](#DLM422026), [14(3)](#DLM422033), [15(2)](#DLM422035), or [16(2)](#DLM422036), the Minister must be satisfied that the activity—
+Before consenting to an activity under [regulation 4(2)](#DLM422018), [5(2)](#DLM422019), [10(2)](#DLM422025), [11(3)](#DLM422026), [14(3)](#DLM422033), [15(2)](#DLM422035), or [16(2)](#DLM422036), the Minister must be satisfied that the activity—
 
 - (a) is not inconsistent with the measures set out in paragraph 8 of the resolution; or
 - (b) is, under paragraph 9 of the resolution, an activity to which those measures do not apply.
 
-[SR 2004/466](../2004/466-united-nations-sanctions-sudan-regulations-2004.md#DLM308964) r [13](../2004/466-united-nations-sanctions-sudan-regulations-2004.md#DLM309203)
+SR 2004/466 [r 13](../2004/466-united-nations-sanctions-sudan-regulations-2004.md#DLM309203)
 
-<a id="DLM422041"></a>
-
-## Part Miscellaneous provisions
+### Miscellaneous provisions
 
 <a id="DLM422042"></a>
 
 #### 19 Offences
 
-Every person commits an offence against these regulations, and is liable accordingly under section [3](../../../act/public/1946/7-united-nations-act-1946.md#DLM240511) of the [United Nations Act 1946](../../../act/public/1946/7-united-nations-act-1946.md#DLM240501), who acts in contravention of or fails to comply in any respect with any of the provisions of these regulations.
+Every person commits an offence against these regulations, and is liable accordingly under [section 3](../../../act/public/1946/7-united-nations-act-1946.md#DLM240511) of the United Nations Act 1946, who acts in contravention of or fails to comply in any respect with any of the provisions of these regulations.
 
-[SR 2005/339](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md) r [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+SR 2005/339 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
 
 <a id="DLM422043"></a>
 
-#### 20 Attorney-General's consent and certificate in certain cases
+#### 20 Attorney-General’s consent and certificate in certain cases
 
 If an offence against these regulations is alleged to have been committed outside New Zealand, a prosecution for the offence may not be commenced without—
 
-- (a) the Attorney-General's consent; and
-- (b) the Attorney-General's certificate that it is expedient that the proceedings be commenced.
+- (a) the Attorney-General’s consent; and
+- (b) the Attorney-General’s certificate that it is expedient that the proceedings be commenced.
 
-[SR 2005/339](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md) r [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+SR 2005/339 [r 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
 
 <a id="DLM422044"></a>
 
-#### 21 [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) not affected
+#### 21 Customs and Excise Act 1996 not affected
 
 These regulations do not affect the operation of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
 
-[SR 2005/339](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md) r [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+SR 2005/339 [r 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
 
 <a id="DLM422045"></a>
 
 ## Schedule Luxury goods
 
-r [3(1)](#DLM421686)
+[r 3(1)](#DLM421686)
 
-- Alcoholic beverages
-- Bone china
-- Cameras and movie equipment
-- Carpets and tapestries
-- Cars, motorcycles, snowmobiles, motorboats, yachts, aircraft, and their parts and accessories
-- Caviar and its substitutes
-- Chocolate
-- Computers, audiovisual equipment (for example, CD players and DVD players), data or software (for example, films, music, or both, recorded or stored on CDs or DVDs), and things on which data or software is or may be recorded or stored
-- Cosmetics
-- Crustaceans, molluscs, aquatic invertebrates, and goods containing these species
-- Crystal glassware
-- Deer velvet
-- Designer clothing
-- Designer furniture
-- Fountain pens
-- Fur products and artificial fur products
-- Honey and its derivatives
-- Jewellery
-- Leather bags and clothes
-- Mobile telephones
-- Musical instruments
-- Perfumes
-- Portable information and media devices (for example, personal digital assistants (PDAs) and MP3 players or other digital audio players)
-- Precious metals, precious and semi-precious stones, and articles made from them
-- Sporting goods and equipment
-- Tobacco
-- Tuna, toothfish, salmon, and goods containing these species
-- Works of art, collector's pieces, and antiques
-- Wristwatches
+Alcoholic beverages
 
-Rebecca Kitteridge,
+Bone china
 
-for Clerk of the Executive Council.
+Cameras and movie equipment
 
-<a id="DLM422047"></a>
+Carpets and tapestries
 
-## Explanatory note
+Cars, motorcycles, snowmobiles, motorboats, yachts, aircraft, and their parts and accessories
 
-*This note is not part of the regulations, but is intended to indicate their general effect.*
+Caviar and its substitutes
 
-These regulations, which come into force on 15 December 2006, give effect to resolution 1718 (2006) of the Security Council of the United Nations adopted on 14 October 2006 calling for the imposition of sanctions in respect of the Democratic People's Republic of Korea (**DPRK**).
+Chocolate
 
-These regulations—
+Computers, audiovisual equipment (for example, CD players and DVD players), data or software (for example, films, music, or both, recorded or stored on CDs or DVDs), and things on which data or software is or may be recorded or stored
 
-- • prohibit the exportation from New Zealand to DPRK of the following goods (**specified goods**):
-  - • military equipment; and
-  - • WMD and ballistic missile-related goods; and
-  - • luxury goods:
-- • prohibit the importation into New Zealand from DPRK of specified goods that are military equipment or WMD and ballistic missile-related goods:
-- • prohibit a person in New Zealand, or a New Zealand citizen outside New Zealand, from—
-  - • entering into, or being concerned in, any sale, transfer, carriage, or delivery of, or other dealing with any specified goods if the person knows that the goods are destined for DPRK, or are military equipment or WMD and ballistic missile-related goods and are to be supplied or delivered from DPRK; and
-  - • engaging in conduct that assists, or results in, the provision or transfer of advice, assistance, services, or technical training related to military equipment or WMD and ballistic missile-related goods to DPRK, a recipient in DPRK, an entity owned or controlled by DPRK, or a person acting on behalf or at the direction of DPRK or an entity owned or controlled by DPRK; and
-  - • receiving, or being concerned in the provision or transfer of, any advice, assistance, services, or technical training of that kind and provided or transferred by, or at the request of, any person in DPRK, or a national of DPRK outside DPRK:
-- • prohibit the carriage of specified goods on any New Zealand ship or New Zealand aircraft if the carriage is, or forms part of, the carriage of—
-  - • any specified goods to any destination in DPRK; or
-  - • any military equipment or WMD and ballistic missile-related goods to any place from DPRK:
-- • freeze assets, money, and securities (**funds**) owned or controlled by a designated person or a person or entity acting on behalf, or at the direction, of a designated person:
-- • freeze funds derived or generated from those funds:
-- • prohibit people in New Zealand, and New Zealand citizens outside New Zealand, from sending funds to, or for the benefit of, a designated person or a person or entity acting on behalf, or at the direction, of a designated person.
+Cosmetics
 
-The prohibitions and freezes do not apply to an activity if the Minister of Foreign Affairs consents to that activity. Before giving consent to the activity, however, the Minister must be satisfied the activity is not inconsistent with, or falls within an exception provided for in, the resolution.
+Crustaceans, molluscs, aquatic invertebrates, and goods containing these species
 
-The resolution also requires member States to prevent the entry into, or transit through, their territories of persons (other than their own nationals) who are, or are members of the immediate families of, persons designated by the Security Council or by the Committee established under the resolution. The persons who may be designated in that way are individuals responsible for, including through supporting or promoting, DPRK policies in relation to DPRK's nuclear-related, ballistic missile-related, and other weapons of mass destruction-related programmes. The Committee may waive the entry and transit restrictions on a case-by-case basis on the grounds of humanitarian need, including religious obligations, or to otherwise further the resolution's objectives. These regulations provide that a person who is, or is a member of the immediate family of, a designated person (other than one who is a New Zealand citizen) may not enter or pass through New Zealand if that would breach New Zealand's obligations under a determination of the Security Council made under Article 41 of the Charter of the United Nations.
+Crystal glassware
+
+Deer velvet
+
+Designer clothing
+
+Designer furniture
+
+Fountain pens
+
+Fur products and artificial fur products
+
+Honey and its derivatives
+
+Jewellery
+
+Leather bags and clothes
+
+Mobile telephones
+
+Musical instruments
+
+Perfumes
+
+Portable information and media devices (for example, personal digital assistants (PDAs) and MP3 players or other digital audio players)
+
+Precious metals, precious and semi-precious stones, and articles made from them
+
+Sporting goods and equipment
+
+Tobacco
+
+Tuna, toothfish, salmon, and goods containing these species
+
+Works of art, collector’s pieces, and antiques
+
+Wristwatches
+
+Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 14 December 2006.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the United Nations Sanctions (Democratic People’s Republic of Korea) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 20 November 2008, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/390-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) (SR 2008/390)
