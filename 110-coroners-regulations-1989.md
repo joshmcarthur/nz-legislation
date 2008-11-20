@@ -2,6 +2,7 @@
 title: "Coroners Regulations 1989"
 work: "secondary-legislation/pco-drafted/1989/110"
 number: "SR 1989/110"
+made: "1989-05-29"
 gazetted: "1989-06-01"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "1989-06-01"
 
 # Coroners Regulations 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/110-coroners-regulations-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/110-coroners-regulations-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/110-coroners-regulations-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/110/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/110-coroners-regulations-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/110-coroners-regulations-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/110-coroners-regulations-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/110/en/2008-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 November 2008
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Coroners Regulations 1989: revoked, on 20 November 2008, by [regulation 11(1)](../2008/416-coroners-forms-regulations-2008.md#DLM1659315) of the Coroners (Forms) Regulations 2008 (SR 2008/416).
+
+</details>
 
 PURSUANT to section [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md) of the [Coroners Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -245,3 +258,55 @@ These regulations, which come into force on 1 July 1989, prescribe forms and oth
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in Gazette: 1 June 1989.
+
+**Coroners (Forms) Regulations 2008**
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 20th day of October 2008
+
+Present:<br>The Right Hon Helen Clark presiding in Council
+
+Pursuant to [section 140](../../../act/public/2006/38-coroners-act-2006.md#DLM377897) of the Coroners Act 2006, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM1742968"></a>
+
+#### 1 Title
+
+These regulations are the Coroners (Forms) Regulations 2008.
+
+<a id="DLM1742969"></a>
+
+#### 2 Commencement
+
+These regulations come into force on the 28th day after the date of their notification in the *Gazette*.
+
+<a id="DLM1742970"></a>
+
+#### 11 Revocation
+
+(1) *Amendment incorporated in the principal regulations.*
+
+(2) The revocation effected by subclause (1) is subject to [clause 4](../../../act/public/2006/38-coroners-act-2006.md#DLM378312) of Schedule 3 of the Act.
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 23 October 2008.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Coroners Regulations 1989. It incorporates all the amendments to the regulations as at 20 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Coroners (Forms) Regulations 2008 (SR 2008/416): [regulation 11(1)](../2008/416-coroners-forms-regulations-2008.md#DLM1659315)
