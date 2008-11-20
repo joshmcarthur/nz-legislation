@@ -10,18 +10,19 @@ gazetted: "2007-11-22"
 
 # Parliamentary Salaries and Allowances Determination 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/352-parliamentary-salaries-and-allowances-determination-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/352-parliamentary-salaries-and-allowances-determination-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/352-parliamentary-salaries-and-allowances-determination-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/352/en/2008-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/352-parliamentary-salaries-and-allowances-determination-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/352-parliamentary-salaries-and-allowances-determination-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/352-parliamentary-salaries-and-allowances-determination-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/352/en/2008-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2008
+**Version as at:** 20 November 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Parliamentary Salaries and Allowances Determination 2007 is administered by the Remuneration Authority.
+This determination is administered by the Remuneration Authority.
 
 <details><summary>Amendment history</summary>
 
+- Parliamentary Salaries and Allowances Determination 2007: revoked (with effect from 1 July 2008), on 20 November 2008, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/435-parliamentary-salaries-and-allowances-determination-2008.md) of the Parliamentary Salaries and Allowances Determination 2008 (SR 2008/435).
 - Parliamentary Salaries and Allowances Determination 2007: expired, on 30 June 2008, by [clause 3](#DLM1034963).
 
 </details>
@@ -179,37 +180,6 @@ A Foulkes,<br>Member.
 
 M Wintringham,<br>Member.
 
-<a id="DLM1217714"></a>
-
-## Explanatory memorandum
-
-*This memorandum is not part of the determination, but is intended to indicate its general effect.*
-
-- (1) **General**
-- (1.1) The Authority has reviewed the remuneration of members of Parliament having regard to the value of other benefits payable and to salary movements in the State sector and comparable roles in other parliamentary jurisdictions.
-- (1.2) It has long been accepted that it would not be appropriate for political remuneration to be closely tied to the private sector. However, it has also been recognised that there is a need to maintain some relativity across the salaries paid to parliamentarians and the Executive, the judiciary, and the public service.
-- (1.3) In its 2005 determination, the Authority significantly increased remuneration for senior political posts to recognise slippage in this area.
-- (1.4) In the view of the Authority no issues have arisen, apart from those relating to the Party Whips mentioned below, to warrant further major adjustment in relativities this year.
-- (1.5) The Authority has therefore applied increases between 3% and 4.1%, reflecting the base movement in the public and private sectors, with modest recognition of the movement in senior public and private sector positions.
-- (2) **Party Whips**
-- (2.1) Standing Order 144 deals with the procedure for a party vote. The effect of Standing Order 144(4) is that a party with 4 or more members may have votes cast on its behalf only if it has a member in the House of Representatives at the time of the vote. The onus for this falls on the Party Whip.
-- (2.2) To date the minimum number of members that a party must have to qualify for a remunerated Party Whip has been set at 6 or more.
-- (2.3) After representations from the Members' Services Committee, the Authority has decided to reduce the minimum qualifying number of members to 4.
-- (3) **Allowance**
-- (3.1) The basic expense allowance has been moved to reflect the 2% CPI movement since it was last adjusted.
-- (3.2) The basic expense allowance is intended to cover out-of-pocket expenses incurred in the pursuit of parliamentary business and may include—
-  - (a) the entertainment of visitors, staff, constituents, and officials; and
-  - (b) memberships, sponsorships, and fees; and
-  - (c) koha; and
-  - (d) donations and raffle tickets; and
-  - (e) gifts and prizes; and
-  - (f) flowers (including wreaths); and
-  - (g) passport photos; and
-  - (h) clothing and grooming (Prime Minister only); and
-  - (i) briefcases and luggage; and
-  - (j) meals.
-- (3.3) The list in clause 3.2 is indicative, not definitive, and will be reviewed by the Authority from time to time in consultation with the Commissioner of Inland Revenue.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 22 November 2007.
@@ -218,7 +188,7 @@ Date of notification in *Gazette*: 22 November 2007.
 
 ### 1 General
 
-This is a reprint of the Parliamentary Salaries and Allowances Determination 2007. The reprint incorporates all the amendments to the Parliamentary Salaries and Allowances Determination 2007 as at 30 June 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Parliamentary Salaries and Allowances Determination 2007. The reprint incorporates all the amendments to the determination as at 20 November 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -258,3 +228,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Parliamentary Salaries and Allowances Determination 2008 (SR 2008/435): [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/435-parliamentary-salaries-and-allowances-determination-2008.md)
+
+Parliamentary Salaries and Allowances Determination 2007 (SR 2007/352): [clause 3](#DLM1034963)
