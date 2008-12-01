@@ -10,17 +10,27 @@ gazetted: "2001-05-31"
 
 # Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/116/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/116/en/2008-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 December 2008
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Silvia Cartwright, Governor-General
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+**Order in Council**
 
-These regulations are administered in the Ministry for the Environment.
+At Wellington this 28th day of May 2001
 
-Pursuant to sections [75](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384464) and [76](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384466) of the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council (given on the recommendation of the Minister for the Environment made in compliance with section [141(1)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385119) of that Act), makes the following regulations.
+Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry for the Environment.
+
+Pursuant to [sections 75](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384464) and [76](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384466) of the Hazardous Substances and New Organisms Act 1996, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council (given on the recommendation of the Minister for the Environment made in compliance with [section 141(1)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385119) of that Act), makes the following regulations.
+
+**Regulations**
 
 <a id="DLM35398"></a>
 
@@ -61,20 +71,20 @@ In these regulations, unless the context otherwise requires,—
 - (a) within the zone, the adverse effects of a hazardous substance are reduced or prevented; and
 - (b) beyond the zone, members of the public are provided with reasonable protection from those adverse effects
 
-**desensitising agent** has the same meaning as in regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of the [Hazardous Substances (Classification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md)
+**desensitising agent** has the same meaning as in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of the Hazardous Substances (Classification) Regulations 2001
 
-**fire resistance rating**, in relation to an object or item, means that the object or item is able to maintain its stability, insulation, and integrity, and is able to offer protection against heat radiation for the time specified by the relevant rating in minutes, where **stability**, **insulation**, and **integrity**, respectively, have the meanings ascribed to them in clause A2 of Schedule 1 of the Building Regulations 1992
+**fire resistance rating**, in relation to an object or item, means that the object or item is able to maintain its stability, insulation, and integrity, and is able to offer protection against heat radiation for the time specified by the relevant rating in minutes, where **stability**, **insulation**, and **integrity**, respectively, have the meanings ascribed to them in clause A2 of [Schedule 1](../1992/150-building-regulations-1992.md#DLM162576) of the Building Regulations 1992
 
-**gas** has the same meaning as in regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) of the [Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md)
+**gas** has the same meaning as in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) of the Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001
 
 **hazardous substance location**—
 
 - (a) in relation to a class 1 substance—
-  - (i) means an area where an amount of the substance that is in excess of the relevant quantity specified in table 5 in Schedule [2](#DLM38860) is manufactured, or is located for more than 2 hours:
-  - (ii) does not include any designated use zone or designated transfer zone (as defined in regulation [11](#DLM36382)) or any means of transport within a transfer zone for the purposes of transfer:
+  - (i) means an area where an amount of the substance that is in excess of the relevant quantity specified in table 5 of [Schedule 2](#DLM38860) is manufactured, or is located for more than 2 hours:
+  - (ii) does not include any designated use zone or designated transfer zone (as defined in [regulation 11](#DLM36382)) or any means of transport within a transfer zone for the purposes of transfer:
   - (iii) does not include a vehicle, ship, or aircraft while it remains under the direct control of its driver, master, or pilot and under the jurisdiction of the Land Transport Rules, the Maritime Rules, or the Civil Aviation Rules, as the case may be:
 - (b) in relation to a class 2, 3, 4, or 5 substance—
-  - (i) means an area where an amount of the substance that is in excess of the relevant amount specified in table 4 in Schedule [3](#DLM38876), table 1 or table 2 in Schedule [4](#DLM38890), or table 1 of Schedule [5](#DLM38899) is located for more than—
+  - (i) means an area where an amount of the substance that is in excess of the relevant amount specified in table 4 of [Schedule 3](#DLM38876), table 1 or table 2 of [Schedule 4](#DLM38890), or table 1 of [Schedule 5](#DLM38899) is located for more than—
     - (A) 18 hours, in the case of a substance that is not subject to the tracking provisions of the [Hazardous Substances (Tracking) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/120-hazardous-substances-tracking-regulations-2001.md):
     - (B) 2 hours, in the case of a substance subject to the tracking provisions of those regulations:
   - (ii) does not include a vehicle, ship, or aircraft while it remains under the direct control of its driver, master, or pilot and under the jurisdiction of the Land Transport Rules, the Maritime Rules, or the Civil Aviation Rules, as the case may be
@@ -86,9 +96,9 @@ In these regulations, unless the context otherwise requires,—
 - (a) means any agency or agent (including any item, product, part of a facility structure, or piece of equipment) capable of igniting a flammable gas, vapour, or other form of combustible substance; and
 - (b) includes a fire, flame, or spark, or anything capable of producing a fire, flame, or spark
 
-**inspection** means inspection under Part [7](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384647) of the Act
+**inspection** means inspection under [Part 7](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384647) of the Act
 
-**liquid** has the same meaning as in regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) of the [Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md)
+**liquid** has the same meaning as in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) of the Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001
 
 **low density**, in relation to a public traffic route, means up to an average per 24 hours of—
 
@@ -113,25 +123,11 @@ In these regulations, unless the context otherwise requires,—
 
 **place** includes any vehicle, ship, aircraft, or other means of transport
 
-**rail service vehicle**
-
-<details><summary>Amendment history</summary>
-
-- rail service vehicle: this definition was revoked, as from 20 July 2005, by section [103(4)](../../../act/public/2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37). *See* sections [105](../../../act/public/2005/37-railways-act-2005.md#DLM343103) to [111](../../../act/public/2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
-
-</details>
-
-**SADT** (self-accelerating decomposition temperature) has the same meaning as in Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) of the [Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md)
+**SADT** (self-accelerating decomposition temperature) has the same meaning as in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) of the Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001
 
 **safety ammunition** means ammunition consisting of a cartridge case fitted with a centre or rim fire primer and containing both a propelling charge and a solid projectile, designed to be fired in weapons of a calibre not larger than 19.1 mm; and includes shotgun cartridges of any calibre
 
-<details><summary>Amendment history</summary>
-
-- safety ammunition: this definition was inserted, as from 28 August 2003, by regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
-
-</details>
-
-**solid** has the same meaning as in regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) of the [Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md)
+**solid** has the same meaning as in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) of the Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001
 
 **transit depot** means a permanent place (excluding a means of transport, and excluding any place where the substances are held for sale or supply) used as a transport depot that is designed to hold hazardous substances in containers that remain unopened during the time that they are present at the depot for periods that—
 
@@ -140,25 +136,28 @@ In these regulations, unless the context otherwise requires,—
   - (ii) 2 hours, in the case of a substance subject to the tracking provisions of those regulations; but
 - (b) are in no case more than 3 days
 
-**UN Manual of Tests and Criteria** has the same meaning as in regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) of the [Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md)
+**UN Manual of Tests and Criteria** has the same meaning as in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) of the Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001
 
-**UN Model Regulations** has the same meaning as in regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) of the [Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md)
+**UN Model Regulations** has the same meaning as in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) of the Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001
 
-**vehicle** means a motorised land transport vehicle.
+**vehicle** means a motorised land transport vehicle
 
-**vulnerable facility** means any of the following facilities
+**vulnerable facility** means any of the following facilities:
 
 - (a) buildings of 4 storeys or more, of curtain wall construction with panels greater than 1 500 mm square:
 - (b) buildings of 4 storeys or more with more than 50% of the wall area glazed:
-- (c) any hospital (as defined in the Hospitals Act 1957), early childhood centre (as defined in section [308](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)), or school (as defined in section [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)):
+- (c) any hospital (as defined in the Hospitals Act 1957), early childhood education and care centre (as defined in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989), or school (as defined in [section 145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989):
 - (d) public buildings or structures of historic value:
-- (e) major traffic terminals such as railway stations and air ports handling more than 1 800 people in 24 hours:
+- (e) major traffic terminals such as railway stations and airports handling more than 1 800 people in 24 hours:
 - (f) major public utilities whose service could be disrupted by a blast of 5 kPa:
 - (g) any similar facilities.
 
 <details><summary>Amendment history</summary>
 
-- vulnerable facility: this definition was inserted, as from 28 August 2003, by regulation [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 3 **rail service vehicle**: revoked, on 20 July 2005, by [section 103(4)](../../../act/public/2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
+- Regulation 3 **safety ammunition**: inserted, on 28 August 2003, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 3 **vulnerable facility**: added, on 28 August 2003, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 3 **vulnerable facility** paragraph (c): amended, on 1 December 2008, by [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -168,11 +167,11 @@ In these regulations, unless the context otherwise requires,—
 
 Where these regulations refer to a substance or group of substances by reference to any 1 or more numerals and letters, then, unless the context otherwise requires, the combination of numbers and letters constitutes the hazard classification of the substance as follows:
 
-- (a) the first (or only) numeral refers to the class of the substance, indicating the intrinsic hazardous properties of the substance as described in regulation [4(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of the [Hazardous Substances (Classification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md); and
-- (b) the second and any subsequent numerals (if any) refer to the subclass of the substance within that class, indicating the type of hazard of the substance as described in regulation [4(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of those regulations; and
+- (a) the first (or only) numeral refers to the class of the substance, indicating the intrinsic hazardous properties of the substance as described in [regulation 4(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of the Hazardous Substances (Classification) Regulations 2001; and
+- (b) the second and any subsequent numerals (if any) refer to the subclass of the substance within that class, indicating the type of hazard of the substance as described in [regulation 4(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of those regulations; and
 - (c) the letter (if any) refers to the category of the substance indicating—
-  - (i) for class 2, 3, 4, 5, 8, and 9 substances, the degree of hazard of the substance as described in regulation [4(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of those regulations:
-  - (ii) for class 1 and 6 substances, the classification described in regulation [4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) and [(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of those regulations.
+  - (i) for class 2, 3, 4, 5, 8, and 9 substances, the degree of hazard of the substance as described in [regulation 4(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of those regulations:
+  - (ii) for class 1 and 6 substances, the classification described in [regulation 4(6) and (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/113-hazardous-substances-classification-regulations-2001.md) of those regulations.
 
 <a id="DLM36368"></a>
 
@@ -184,24 +183,24 @@ Any distances referred to in these regulations are to be read so that the shorte
 
 #### 6 Quantities
 
-(1) In determining whether the requirements for an approved handler, a hazardous substance location, a transit zone, a hazardous atmosphere zone, or a test certificate are activated, the relevant quantity has been exceeded if the quantity-ratio sum is greater than 1 when determined in accordance with the following formula:
+(1) In determining whether the requirements for an approved handler, a hazardous substance location, a transit zone, a hazardous atmosphere zone, or a test certificate are activated, the relevant quantity has been exceeded if the quantity–ratio sum is greater than 1 when determined in accordance with the following formula:
 
-quantity-ratio sum =Σ\[qp<sub>i</sub>/qa<sub>i</sub>\]
+quantity–ratio sum = Σ \[qp<sub>i</sub>/qa<sub>i</sub>\]
 
 where—
 
-|  |  |
-| --- | --- |
-| Σ | is the symbol for summation (summation of the calculated ratios for all the hazard classifications present) |
-| qp<sub>i</sub> | is the quantity of substance with a particular hazard classification present |
-| qa<sub>i</sub> | is the quantity of substance of that hazard classification that activates the relevant requirement. |
+*Σ* is the symbol for summation (summation of the calculated ratios for all the hazard classifications present)
 
-(2) Where a requirement in any of regulations [31](#DLM36655), [79](#DLM38034), [97](#DLM38086), and [119](#DLM38839) is activated by or is based on a quantity of a particular hazard classification, and where the substances present are of different hazard classifications, the quantity must be determined as if the total quantity of substances present is of the most hazardous classification of any of the substances present.
+*qp<sub>i</sub>* is the quantity of substance with a particular hazard classification present
 
-(3) For the purposes of subclause [(2)](#DLM36369)—
+*qa<sub>i</sub>* is the quantity of substance of that hazard classification that activates the relevant requirement.
+
+(2) Where a requirement in any of [regulations 31](#DLM36655), [79](#DLM38034), [97](#DLM38086), and [119](#DLM38839) is activated by or is based on a quantity of a particular hazard classification, and where the substances present are of different hazard classifications, the quantity must be determined as if the total quantity of substances present is of the most hazardous classification of any of the substances present.
+
+(3) For the purposes of subclause (2)—
 
 - (a) the most hazardous classification is determined as the most hazardous category in any class (where category A has the highest degree of hazard); and
-- (b) where different compatible subclasses are present, the most hazardous subclass is that indicated by the greatest separation distance in tables 7 and 8 in Schedule [3](#DLM38876), table 4 in Schedule [4](#DLM38890), tables 5 and 6 in Schedule [5](#DLM38899) or, in the case of class 1 substances, as given by the appropriate quantity-distance formula.
+- (b) where different compatible subclasses are present, the most hazardous subclass is that indicated by the greatest separation distance in tables 7 and 8 of [Schedule 3](#DLM38876), table 4 of [Schedule 4](#DLM38890), tables 5 and 6 of [Schedule 5](#DLM38899) or, in the case of class 1 substances, as given by the appropriate quantity-distance formula.
 
 (4) Unless otherwise specified, the quantity of an organic peroxide must be determined by mass.
 
@@ -217,7 +216,7 @@ where—
 
 #### 7 Test certification
 
-(1) Where a test certificate is required for a hazardous substance location under any of these regulations other than regulation [40](#DLM36688), that test certificate must be renewed at intervals of not more than 12 months, unless on request of the person or persons required to obtain the test certificate the Authority specifies a longer time limit for which the test certificate is valid.
+(1) Where a test certificate is required for a hazardous substance location under any of these regulations other than [regulation 40](#DLM36688), that test certificate must be renewed at intervals of not more than 12 months, unless on request of the person or persons required to obtain the test certificate the Authority specifies a longer time limit for which the test certificate is valid.
 
 (2) The longer time limit specified by the Authority may not exceed 36 months.
 
@@ -239,10 +238,10 @@ where—
 
 (1) Substances with the following hazard classifications may not be carried or conveyed on any passenger service vehicle:
 
-- (a) all class 1 substances, except as allowed under Schedule [1](#DLM38857):
+- (a) all class 1 substances, except as allowed under [Schedule 1](#DLM38857):
 - (b) class 3.1A, 4.1.2A, 4.1.3A, 4.1.3B, 4.1.3C, 4.2A, 4.3A, 5.1.1A, and 5.2A substances.
 
-(2) A person must not carry or convey any class 1, 2, 3, 4, or 5 substance on any passenger service vehicle, unless the quantities of substances per package within each hazard classification are less than or equal to those specified for the relevant classification in Schedule [1](#DLM38857).
+(2) A person must not carry or convey any class 1, 2, 3, 4, or 5 substance on any passenger service vehicle, unless the quantities of substances per package within each hazard classification are less than or equal to those specified for the relevant classification in [Schedule 1](#DLM38857).
 
 (3) In this regulation, **passenger service vehicle** has the same meaning as in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998.
 
@@ -268,7 +267,7 @@ Nothing in these regulations applies to class 1 to 5 substances when used in com
 
 <details><summary>Amendment history</summary>
 
-- Regulation 9A was inserted, as from 28 August 2003, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 9A: inserted, on 28 August 2003, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -294,17 +293,17 @@ Nothing in these regulations applies to class 1 to 5 substances when used—
 
 <a id="DLM36381"></a>
 
-#### 10 General outline of part [3](#DLM36380)
+#### 10 General outline of Part 3
 
 The controls on class 1 hazardous substances comprise—
 
-- (a) general controls on class 1 substances, as set out in regulations [13 to 25](#DLM36609):
-- (b) controls on hazardous substance locations where class 1 substances are present, as set out in regulations [26 to 31](#DLM36642):
-- (c) controls on specific activities involving class 1 substances such as detonation, pyrotechnic displays, and transfer, as set out in regulations [32 to 52](#DLM36667).
+- (a) general controls on class 1 substances, as set out in [regulations 13 to 25](#DLM36609):
+- (b) controls on hazardous substance locations where class 1 substances are present, as set out in [regulations 26 to 31](#DLM36642):
+- (c) controls on specific activities involving class 1 substances such as detonation, pyrotechnic displays, and transfer, as set out in [regulations 32 to 52](#DLM36667).
 
 <a id="DLM36382"></a>
 
-#### 11 Definitions specific to Part [3](#DLM36380)
+#### 11 Definitions specific to Part 3
 
 In this Part, unless the context otherwise requires,—
 
@@ -315,7 +314,7 @@ In this Part, unless the context otherwise requires,—
 
 **designated transfer zone**—
 
-- (a) means a place used (and required to be designated as such under regulation [46](#DLM36699)) for the movement of a class 1 substance from one type of transport to another where the movement requires handling of packages or containers; but
+- (a) means a place used (and required to be designated as such under [regulation 46](#DLM36699)) for the movement of a class 1 substance from one type of transport to another where the movement requires handling of packages or containers; but
 - (b) does not include—
   - (i) roll-on roll-off operations in which a vehicle or trailer with its load drives or is driven on to or into another means of transport for the duration of a journey; or
   - (ii) a hazardous substance location; or
@@ -323,20 +322,20 @@ In this Part, unless the context otherwise requires,—
 
 **designated use zone**—
 
-- (a) means a place used (and required to be designated as such under regulation [32](#DLM36667)) for the detonation or deflagration of class 1 substances or articles; but
+- (a) means a place used (and required to be designated as such under [regulation 32](#DLM36667)) for the detonation or deflagration of class 1 substances or articles; but
 - (b) does not include a hazardous substance location, a designated transfer zone, or a discharge area
 
 **discharge area** means a place from which class 1 category G substances are to be fired in an outdoor pyrotechnics display or indoor special effects display
 
 **electro-explosive device** means a device designed to initiate a detonation or deflagration with an electrical impulse; and includes an electrical detonator, an electric initiator, and an electric blasting initiator
 
-**exclusion zone** means a place that receives debris from an outdoor pyrotechnics display or indoor special effects display, and that requires establishment as an exclusion zone under regulation [36](#DLM36684)
+**exclusion zone** means a place that receives debris from an outdoor pyrotechnics display or indoor special effects display, and that requires establishment as an exclusion zone under [regulation 36](#DLM36684)
 
 **hazardous fragment** means a projectile produced as the result of a detonation or deflagration which has a kinetic energy of more than 79 J
 
 **lightning interceptor** means any permanently located object, including a landscape feature, that is exposed to the atmosphere and is capable of intercepting lightning discharges in the vicinity of any hazardous substance location in which class 1 substances are present
 
-**manufacture**, in relation to a class 1 substance or article, includes the following processes
+**manufacture**, in relation to a class 1 substance or article, includes the following processes:
 
 - (a) making an explosive substance or article:
 - (b) adapting an explosive substance or article to make any other explosive substance or article:
@@ -356,11 +355,11 @@ In this Part, unless the context otherwise requires,—
 
 #### 12 Exclusion for substances for use in training explosive detector dogs
 
-Nothing in regulations [22 to 31](#DLM36633) applies to class 1 substances when used by the New Zealand Customs Service, the New Zealand Police, or the Aviation Security Service for training explosives detector dogs, provided the training is carried out in compliance with a code of practice approved by the Authority.
+Nothing in [regulations 22 to 31](#DLM36633) applies to class 1 substances when used by the New Zealand Customs Service, the New Zealand Police, or the Aviation Security Service for training explosives detector dogs, provided the training is carried out in compliance with a code of practice approved by the Authority.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 12 and 13 were substituted, as from 28 August 2003, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 12: substituted, on 28 August 2003, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -368,7 +367,7 @@ Nothing in regulations [22 to 31](#DLM36633) applies to class 1 substances when 
 
 #### 13 Class 1 substances generally to be under control of approved handlers
 
-(1) Except as provided in subclauses [(2) to (6)](#DLM36609), all class 1 substances in any quantity must be under the personal control of an approved handler.
+(1) Except as provided in subclauses (2) to (6), all class 1 substances in any quantity must be under the personal control of an approved handler.
 
 (2) The following class 1 substances are not required to be under the personal control of an approved handler:
 
@@ -391,25 +390,25 @@ Nothing in regulations [22 to 31](#DLM36633) applies to class 1 substances when 
 
 (4) The following class 1 substances are not required to be under the personal control of an approved handler beyond the point of their sale to the public:
 
-- (a) fireworks in hazard classifications 13G, 1.4G, and 1.4S that are controlled under the [Hazardous Substances (Fireworks) Regulations 2001](121-hazardous-substances-fireworks-regulations-2001.md#DLM42470):
-- (b) emergency flares and signalling devices in hazard classifications 13G, 1.4G, and 1.4S:
-- (c) model rocket motors of hazard classifications 1.4G and 1.4S
+- (a) fireworks in hazard classifications 13G, 1.4G, and 1.4S that are controlled under the Hazardous Substances (Fireworks) Regulations 2001:
+- (b) emergency flares and signalling devices in hazard classifications 1.3G, 1.4G, and 1.4S:
+- (c) model rocket motors of hazard classifications 1.4G and 1.4S:
 - (d) propellants of hazard classifications 1.3C (UN 0161 and 0499) and 1.1C (UN 0160), in amounts less than 15 kg:
 - (e) gunpowder of hazard classification 1.1D (UN 0027), in amounts less than 15 kg:
 - (f) igniting fuzes of hazard classification 1.4G (UN 0317):
 - (g) igniters of hazard classification 1.4S (UN 0454).
 
-(5) Despite subclause [(1)](#DLM36609), a class 1 substance may be handled by a person who is not an approved handler if—
+(5) Despite subclause (1), a class 1 substance may be handled by a person who is not an approved handler if—
 
 - (a) an approved handler is present at the location where the substance is being handled; and
 - (b) the approved handler has provided guidance to the person in respect of the handling; and
 - (c) the approved handler is available at all times to provide assistance, if necessary, to the person while the substance is being handled by the person.
 
-(6) Despite subclause [(1)](#DLM36609), a class 1 substance is not required to be under the personal control of an approved handler where it is secured at a hazardous substance location or designated use zone in a container that meets the requirements of either regulations [23](#DLM36635) and [24](#DLM36637), or regulation [25](#DLM36639).
+(6) Despite subclause (1), a class 1 substance is not required to be under the personal control of an approved handler where it is secured at a hazardous substance location or designated use zone in a container that meets the requirements of either [regulations 23](#DLM36635) and [24](#DLM36637), or [regulation 25](#DLM36639).
 
 <details><summary>Amendment history</summary>
 
-- Regulations 12 and 13 were substituted, as from 28 August 2003, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 13: substituted, on 28 August 2003, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -421,7 +420,7 @@ Except for fireworks in hazard classifications 1.3G, 1.4G, and 1.4S that are con
 
 <details><summary>Amendment history</summary>
 
-- Regulation 13A was inserted, as from 28 August 2003, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 13A: inserted, on 28 August 2003, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -445,7 +444,7 @@ Except for fireworks in hazard classifications 1.3G, 1.4G, and 1.4S that are con
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2)(b) was substituted, as from 28 August 2003, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 14(2)(b): substituted, on 28 August 2003, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -459,7 +458,7 @@ Except where initiation of the substance is intended, a class 1 substance must n
 
 <details><summary>Amendment history</summary>
 
-- Regulations 15 to 19 were substituted, as from 28 August 2003, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 15: substituted, on 28 August 2003, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -471,7 +470,7 @@ Except where the initiation of the substance is intended, no class 1 substance m
 
 <details><summary>Amendment history</summary>
 
-- Regulations 15 to 19 were substituted, as from 28 August 2003, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 16: substituted, on 28 August 2003, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -483,7 +482,7 @@ Except where the initiation of the substance is intended, no class 1 substance m
 
 <details><summary>Amendment history</summary>
 
-- Regulations 15 to 19 were substituted, as from 28 August 2003, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 17: substituted, on 28 August 2003, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -495,7 +494,7 @@ No class 1 substance may be exposed to the build-up of static electrical charges
 
 <details><summary>Amendment history</summary>
 
-- Regulations 15 to 19 were substituted, as from 28 August 2003, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 18: substituted, on 28 August 2003, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -507,7 +506,7 @@ Where any class 1 substance is to be fired using an electrical system other than
 
 <details><summary>Amendment history</summary>
 
-- Regulations 15 to 19 were substituted, as from 28 August 2003, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 19: substituted, on 28 August 2003, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -517,19 +516,19 @@ Where any class 1 substance is to be fired using an electrical system other than
 
 (1) Any electro-explosive device or electrical lead set out for firing a class 1 substance must comply with at least 1 of the following 3 paragraphs:
 
-- (a) it must be protected from a power density of more than—
-  - (i) for continuous wave and pulsed electromagnetic radiation transmission sources of more than 666 pulses per second, that given in Figure 6-II, Part I, Chapter 6 of the NATO Manual of NATO Safety Principles for the Storage of Ammunition and Explosives, edition 1, revised 1998; or
+- (a) it must be protected from a power density of more than,—
+  - (i) for continuous wave and pulsed electromagnetic radiation transmission sources of more than 666 pulses per second, that given in Figure 6-II, Part I, Chapter 6 of the NATO *Manual of NATO Safety Principles for the Storage of Ammunition and Explosives*, edition 1, revised 1998; or
   - (ii) for pulsed electromagnetic radiation transmission sources of 666 pulses per second or less, that given by the following formula:
 
-    Sp = (3 ×10<sup>-6</sup>)pps/0.13λ<sup>2</sup>
+    Sp = (3 ×10<sup>–6</sup>)pps/0.13λ<sup>2</sup>
 
     where—
 
-    |  |  |
-    | --- | --- |
-    | Sp | is the safe power density in watts per square metre |
-    | pps | is the number of pulses per second |
-    | λ | is the wavelength of the electromagnetic source; or |
+    *Sp* is the safe power density in watts per square metre
+
+    *pps* is the number of pulses per second
+
+    *λ* is the wavelength of the electromagnetic source; or
 
 - (b) it must be located at a distance from an electromagnetic radiation source of not less than the safety distance in metres given by the following formula:
 
@@ -537,15 +536,19 @@ Where any class 1 substance is to be fired using an electrical system other than
 
   where—
 
-  - (G) is the power ratio gain of the transmitter antennae
-  - (P) is the mean power in watts fed to the transmitting antenna calculated from the product of peak power × pps × pulse width
-  - (pps) is the number of pulses per second
-  - (Sp) is the safe power density given by paragraph [(a)(i)](#DLM36626) or paragraph [(a)(ii)](#DLM36626); or
+  *G* is the power ratio gain of the transmitter antennae
+
+  *P* is the mean power in watts fed to the transmitting antenna calculated from the product of peak power × pps × pulse width
+
+  *pps* is the number of pulses per second
+
+  *Sp* is the safe power density given by paragraph (a)(i) or paragraph (a)(ii); or
+
 - (c) in the case of an electro-explosive device, it must be of a type for which either a pre-test or specifications in the electro-explosive device design show that the device would be unable to be initiated by induced current.
 
 (2) Any equipment for holding or handling an unprotected electro-explosive device during the manufacture of that device must have an earthing system with a resistance of less than 10 Ω.
 
-(3) Where the safe power density given in subclause [(1)(a)(i)](#DLM36626) or subclause [(1)(a)(ii)](#DLM36626) is less than 10<sup>-4</sup>W/m<sup>2</sup>, it is sufficient to protect the electro-explosive device or electrical lead from a power density of more than 10<sup>-4</sup>W/m<sup>2</sup>.
+(3) Where the safe power density given in subclause (1)(a)(i) or subclause (1)(a)(ii) is less than 10<sup>–4</sup>W/m<sup>2</sup>, it is sufficient to protect the electro-explosive device or electrical lead from a power density of more than 10<sup>–4</sup>W/m<sup>2</sup>.
 
 ### Segregation of incompatible substances
 
@@ -553,7 +556,7 @@ Where any class 1 substance is to be fired using an electrical system other than
 
 #### 21 Segregation requirements for incompatible substances and materials
 
-Except as provided in table 1 in Schedule [2](#DLM38860),—
+Except as provided in table 1 of [Schedule 2](#DLM38860),—
 
 - (a) a class 1 substance must not be present in the same hazardous substance location, designated transfer zone, or means of transportation as another class 1 substance that is of the same subclass but within a different category classification:
 - (b) a class 1 substance of a given subclass that has a category K classification must not be present in the same hazardous substance location, designated transfer zone, or means of transportation as another class 1 substance that also has a category K classification but a different subclass:
@@ -565,17 +568,17 @@ Except as provided in table 1 in Schedule [2](#DLM38860),—
 
 #### 22 Securing class 1 substances
 
-(1) Except as provided in subclauses [(2) to (4)](#DLM36633), class 1 substances specified in table 7 in Schedule [2](#DLM38860) must be secured at a hazardous substance location or designated use zone in a container that meets the requirements of either regulations [23](#DLM36635) and [24](#DLM36637), or regulation [25](#DLM36639).
+(1) Except as provided in subclauses (2) to (4), class 1 substances specified in table 7 of [Schedule 2](#DLM38860) must be secured at a hazardous substance location or designated use zone in a container that meets the requirements of either [regulations 23](#DLM36635) and [24](#DLM36637), or [regulation 25](#DLM36639).
 
-(2) Despite subclause [(1)](#DLM36633), when a class 1 category G substance at a discharge area is required to be secured, that substance may merely be secured so that a person cannot gain access to the substance without tools, keys, or any other device for operating locks.
+(2) Despite subclause (1), when a class 1 category G substance at a discharge area is required to be secured, that substance may merely be secured so that a person cannot gain access to the substance without tools, keys, or any other device for operating locks.
 
-(3) Despite subclause [(1)](#DLM36633), when substances described in regulation [13(2)](#DLM36609) are left unattended, those substances may merely be secured so that a person cannot gain access to the substance without tools, keys, or any other device used for operating locks.
+(3) Despite subclause (1), when substances described in [regulation 13(2)](#DLM36609) are left unattended, those substances may merely be secured so that a person cannot gain access to the substance without tools, keys, or any other device used for operating locks.
 
-(4) Despite subclause [(1)](#DLM36633), a class 1 substance is not required to be secured if it is under the personal control of an approved handler.
+(4) Despite subclause (1), a class 1 substance is not required to be secured if it is under the personal control of an approved handler.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 22 to 25 were substituted, as from 28 August 2003, by regulation [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 22: substituted, on 28 August 2003, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -583,27 +586,27 @@ Except as provided in table 1 in Schedule [2](#DLM38860),—
 
 #### 23 Requirements for containers securing class 1 substances
 
-(1) Where table 7 in Schedule [2](#DLM38860) requires a substance to be secured in a container that is a magazine, that container, if its construction is started after the commencement of the [Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md),—
+(1) Where table 7 of [Schedule 2](#DLM38860) requires a substance to be secured in a container that is a magazine, that container, if its construction is started after the commencement of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003,—
 
 - (a) must have the following:
-  - (i) an outer case with a compressive strength of at least 500 kN/m2 and a shear strength of at least 750 Mm2; and
-  - (ii) locking arrangements, for any entry into the container or for those parts of the container through which access is gained to the contents, that have a tensile strength of at least 1250 kN/m2; and
-- (b) must also be built to a design that complies with regulation [24](#DLM36637).
+  - (i) an outer case with a compressive strength of at least 500 kN/m<sup>2</sup> and a shear strength of at least 750 kN/m<sup>2</sup>; and
+  - (ii) locking arrangements, for any entry into the container or for those parts of the container through which access is gained to the contents, that have a tensile strength of at least 1250 kN/m<sup>2</sup>; and
+- (b) must also be built to a design that complies with [regulation 24](#DLM36637).
 
-(2) Where table 7 in Schedule [2](#DLM38860) requires a substance to be secured in a readily moveable container, that container (not being packaging) must—
+(2) Where table 7 of [Schedule 2](#DLM38860) requires a substance to be secured in a readily moveable container, that container (not being packaging) must—
 
 - (a) have an interior that is unable to generate a spark; and
 - (b) have an exterior completely sheathed in fire resistant material; and
 - (c) be secured so that a person cannot gain access to the substance without tools, keys, or any other device used for operating locks, and have a close fitting lid; and
 - (d) be designed and constructed so that it can be readily moved by 1 person in the event of a fire or similar emergency that could put the explosives at a risk of unintended detonation.
 
-(3) Where table 7 in Schedule [2](#DLM38860) requires a substance to be secured under lock and key, that substance may merely be secured in a container used only to secure class 1 substances so that a person cannot gain access to the substance without tools, keys, or any other device used for operating locks, provided that the container is located separate from any dwelling.
+(3) Where table 7 of [Schedule 2](#DLM38860) requires a substance to be secured under lock and key, that substance may merely be secured in a container used only to secure class 1 substances so that a person cannot gain access to the substance without tools, keys, or any other device used for operating locks, provided that the container is located separate from any dwelling.
 
-(4) This regulation does not apply to containers that, under regulation [25](#DLM36639), continue to be subject to an existing licence under the Explosives Act 1957.
+(4) This regulation does not apply to containers that, under [regulation 25](#DLM36639), continue to be subject to an existing licence under the Explosives Act 1957.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 22 to 25 were substituted, as from 28 August 2003, by regulation [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 23: substituted, on 28 August 2003, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -611,22 +614,22 @@ Except as provided in table 1 in Schedule [2](#DLM38860),—
 
 #### 24 Design of container securing class 1 substances
 
-(1) The design of any container to which regulation [23(1)](#DLM36635) applies whose construction is started after the commencement of these regulations must—
+(1) The design of any container to which [regulation 23(1)](#DLM36635) applies whose construction is started after the commencement of these regulations must—
 
 - (a) specify the material type to be used in making the container, its dimensions, and its components, including any part of the container through which access is gained to the contents, the locking arrangements for any such entry, and the arrangements for securing the container against removal; and
-- (b) have a test certificate certifying that the design meets either the requirements for compressive, shear, and tensile strength specified in regulation [23(1)(a)](#DLM36635) or the requirements of a code of practice approved by the Authority for the construction of magazines.
+- (b) have a test certificate certifying that the design meets either the requirements for compressive, shear, and tensile strength specified in [regulation 23(1)(a)](#DLM36635) or the requirements of a code of practice approved by the Authority for the construction of magazines.
 
-(2) Before being used to secure a class 1 substance, any container to which regulation [23(1)](#DLM36635) applies must have a test certificate certifying that the container is constructed according to either the design specifications of subclause [(1)](#DLM36637) or a code of practice approved by the Authority for the construction of magazines.
+(2) Before being used to secure a class 1 substance, any container to which [regulation 23(1)](#DLM36635) applies must have a test certificate certifying that the container is constructed according to either the design specifications of subclause (1) or a code of practice approved by the Authority for the construction of magazines.
 
-(3) A test certificate under subclause [(2)](#DLM36637) must be obtained at intervals not exceeding 5 years, certifying that the container continues to meet either the design specifications of subclause [(1)](#DLM36637) or a code of practice approved by the Authority for the construction of magazines.
+(3) A test certificate under subclause (2) must be obtained at intervals not exceeding 5 years, certifying that the container continues to meet either the design specifications of subclause (1) or a code of practice approved by the Authority for the construction of magazines.
 
-(4) Before being used to secure a class 1 substance, any container specified in regulation [23(2)](#DLM36635) must have a test certificate certifying that the container is constructed according to either the design specifications of regulation [23(2)](#DLM36635) or a code of practice approved by the Authority for the construction of readily moveable containers.
+(4) Before being used to secure a class 1 substance, any container specified in [regulation 23(2)](#DLM36635) must have a test certificate certifying that the container is constructed according to either the design specifications of regulation 23(2) or a code of practice approved by the Authority for the construction of readily moveable containers.
 
-(5) A test certificate under subclause [(4)](#DLM36637) must be obtained at intervals not exceeding 5 years, certifying that the container continues to meet either the design specifications of regulation [23(2)](#DLM36635) or a code of practice approved by the Authority for the construction of readily moveable containers.
+(5) A test certificate under subclause (4) must be obtained at intervals not exceeding 5 years, certifying that the container continues to meet either the design specifications of [regulation 23(2)](#DLM36635) or a code of practice approved by the Authority for the construction of readily moveable containers.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 22 to 25 were substituted, as from 28 August 2003, by regulation [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 24: substituted, on 28 August 2003, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -634,19 +637,19 @@ Except as provided in table 1 in Schedule [2](#DLM38860),—
 
 #### 25 Continuation of existing container requirements
 
-(1) The requirements in regulation [23(1)](#DLM36635) do not apply for a period of 10 years from the commencement of these regulations where any container to which that provision applies was, immediately before the commencement of these regulations,—
+(1) The requirements in [regulation 23(1)](#DLM36635) do not apply for a period of 10 years from the commencement of these regulations where any container to which that provision applies was, immediately before the commencement of these regulations,—
 
 - (a) approved by the Chief Inspector of Explosives to store explosives under a storage licence controlled by Part 5 of the Explosives Regulations 1959; or
-- (b) approved by the Authority under Part [15](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385663) of the Act.
+- (b) approved by the Authority under [Part 15](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385663) of the Act.
 
-(2) The requirements in regulation [23(2)](#DLM36635) do not apply for a period of 10 years from the commencement of the [Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) where any container to which regulation [23(2)](#DLM36635) applies was, immediately before the commencement of those regulations,—
+(2) The requirements in [regulation 23(2)](#DLM36635) do not apply for a period of 10 years from the commencement of the [Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) where any container to which [regulation 23(2)](#DLM36635) applies was, immediately before the commencement of those regulations,—
 
 - (a) a container as specified by regulation 38 of the Explosives Regulations 1959 to hold explosives for sale, approved by the Chief Inspector of Explosives under a licence to sell under Part 6 of the Explosives Regulations 1959; or
-- (b) a container as specified by regulation 38 of the Explosives Regulations 1959 to hold the explosives for sale, approved by the Authority under Part [15](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385663) of the Act.
+- (b) a container as specified by regulation 38 of the Explosives Regulations 1959 to hold the explosives for sale, approved by the Authority under [Part 15](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385663) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 22 to 25 were substituted, as from 28 August 2003, by regulation [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 25: substituted, on 28 August 2003, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -656,9 +659,9 @@ Except as provided in table 1 in Schedule [2](#DLM38860),—
 
 #### 26 Requirements to establish a hazardous substance location
 
-(1) The person in charge of a place (other than a designated use zone or a designated transfer zone) where any class 1 substance is present for more than 2 hours in an amount equal to or more than the quantity specified for the relevant classification in table 5 in Schedule [2](#DLM38860) must establish in that place 1 or more hazardous substance locations within which such substances are to be located.
+(1) The person in charge of a place (other than a designated use zone or a designated transfer zone) where any class 1 substance is present for more than 2 hours in an amount equal to or more than the quantity specified for the relevant classification in table 5 of [Schedule 2](#DLM38860) must establish in that place 1 or more hazardous substance locations within which such substances are to be located.
 
-(1A) Despite subclause [(1)](#DLM36642), a hazardous substance location is not required to be established for the following class 1 substances in quantities below 10 000 kg (gross weight):
+(1A) Despite subclause (1), a hazardous substance location is not required to be established for the following class 1 substances in quantities below 10 000 kg (gross weight):
 
 - (a) safety ammunition, including pre-primed cartridges and primers, of class 1.4S:
 - (b) airbag initiators and seatbelt pretensioners of class 1.4G or 1.4S:
@@ -674,12 +677,12 @@ Except as provided in table 1 in Schedule [2](#DLM38860),—
 
 (3) The person in charge of the hazardous substance location must ensure that—
 
-- (a) they personally are an approved handler for the relevant substances, or can demonstrate that a person is available who is an approved handler for the substances (where regulation [13](#DLM36609) requires the class 1 substance to be under the control of an approved handler); and
-- (b) any container or building used to hold the substance is secured as required by regulation [22](#DLM36633).
+- (a) they personally are an approved handler for the relevant substances, or can demonstrate that a person is available who is an approved handler for the substances (where [regulation 13](#DLM36609) requires the class 1 substance to be under the control of an approved handler); and
+- (b) any container or building used to hold the substance is secured as required by [regulation 22](#DLM36633).
 
 (4) The person in charge of the hazardous substance location must ensure that—
 
-- (a) where a test certificate is required under regulation [30](#DLM36652), a test certificate is obtained that certifies that the requirements of that regulation are met; and
+- (a) where a test certificate is required under [regulation 30](#DLM36652), a test certificate is obtained that certifies that the requirements of that regulation are met; and
 - (b) a site plan is available for inspection showing, in relation to the legal boundary of the site where the hazardous substance location is situated, the physical position of—
   - (i) all hazardous substance locations within the place that contain class 1 substances; and
   - (ii) all controlled zones within the place.
@@ -688,9 +691,9 @@ Except as provided in table 1 in Schedule [2](#DLM38860),—
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1A) was inserted, as from 28 August 2003, by regulation [9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
-- Subclause (3) was substituted, as from 28 August 2003, by regulation [9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
-- Subclause (5) was revoked, as from 28 August 2003, by regulation [9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 26(1A): inserted, on 28 August 2003, by [regulation 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 26(3): substituted, on 28 August 2003, by [regulation 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 26(5): revoked, on 28 August 2003, by [regulation 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -698,24 +701,24 @@ Except as provided in table 1 in Schedule [2](#DLM38860),—
 
 #### 27 Requirements to reduce likelihood of unintended initiation at hazardous substance location
 
-(1) The person in charge of a hazardous substance location required to be established by regulation [26](#DLM36642) must ensure that—
+(1) The person in charge of a hazardous substance location required to be established by [regulation 26](#DLM36642) must ensure that—
 
-- (a) all handling systems and equipment used in relation to class 1 substances meet the requirements of regulation [15](#DLM36616); and
-- (b) any piece of fixed equipment or part of the facility structure that is capable of producing a spark or transferring spark energy to any class 1 substance meets the requirements of regulation [16](#DLM36618); and
-- (c) any piece of equipment or part of the facility structure that is capable of generating heat or fire meets the provisions of regulation [17](#DLM36620); and
+- (a) all handling systems and equipment used in relation to class 1 substances meet the requirements of [regulation 15](#DLM36616); and
+- (b) any piece of fixed equipment or part of the facility structure that is capable of producing a spark or transferring spark energy to any class 1 substance meets the requirements of [regulation 16](#DLM36618); and
+- (c) any piece of equipment or part of the facility structure that is capable of generating heat or fire meets the provisions of [regulation 17](#DLM36620); and
 - (d) no readily combustible material is present within 5 m of the outside of the hazardous substance location; and
-- (e) any equipment or part of the facility structure that is capable of accumulating a static electrical charge meets the requirements of regulation [18](#DLM36622); and
-- (f) where the quantity of class 1 substance requires, there is a lightning conducting system in place that meets the requirements of regulations [28](#DLM36650) and 29; and
+- (e) any equipment or part of the facility structure that is capable of accumulating a static electrical charge meets the requirements of [regulation 18](#DLM36622); and
+- (f) where the quantity of class 1 substance requires, there is a lightning conducting system in place that meets the requirements of [regulations 28](#DLM36650) and [29](#DLM36651); and
 - (g) where an electro-explosive device or class 1 category A substance is being manufactured or is unprotected, or where a class 1 category B substance is being manufactured,—
   - (i) every entrance to the immediate area where the device or substance is present is equipped with a means of grounding any person who enters, and every person who enters must be grounded; and
-  - (ii) any person handling the substance in that area wears clothing and footwear or has earthing systems that meet the requirements of subclause [(2)](#DLM36646); and
+  - (ii) any person handling the substance in that area wears clothing and footwear or has earthing systems that meet the requirements of subclause (2); and
 - (h) where there are unprotected electro-explosive devices,—
-  - (i) the hazardous substance location meets the requirements for limits on power density specified in regulation [20](#DLM36626), and has in place documented procedures to exclude devices that are sources of electromagnetic radiation unless the requirements specified in regulation [20](#DLM36626) continue to be met when the device is operating; and
-  - (ii) any equipment for holding or handling an unprotected electro-explosive device meets the requirements of regulation [20(2)](#DLM36626).
+  - (i) the hazardous substance location meets the requirements for limits on power density specified in [regulation 20](#DLM36626), and has in place documented procedures to exclude devices that are sources of electromagnetic radiation unless the requirements specified in regulation 20 continue to be met when the device is operating; and
+  - (ii) any equipment for holding or handling an unprotected electro-explosive device meets the requirements of [regulation 20(2)](#DLM36626).
 
-(2) The earthing systems referred to in paragraph [(g)(ii)](#DLM36646) must either—
+(2) The earthing systems referred to in paragraph (g)(ii) must either—
 
-- (a) have a resistance of between 10<sup>5</sup>Ω and 10<sup>6</sup>Ω; or
+- (a) have a resistance of between 10<sup>5</sup> Ω and 10<sup>6</sup> Ω; or
 - (b) be unable to accumulate a static charge capable of producing a discharge of greater than—
   - (i) 0.001 J to a class 1 category A substance; and
   - (ii) 0.2 J to a class 1 category B article or to an electro-explosive device.
@@ -730,22 +733,27 @@ Except as provided in table 1 in Schedule [2](#DLM38860),—
 
   where—
 
-  - (D) is the distance in metres
-  - (NEQ) (net quantity of class 1 substance) is the gross weight of the article less the weight of any construction materials of the article, in kilograms.
+  *D* is the distance in metres
+
+  *NEQ* (net quantity of class 1 substance) is the gross weight of the article less the weight of any construction materials of the article, in kilograms.
 
 (4) The person in charge of the hazardous substance location must ensure that no class 2, 3, 4, 5, 6, 8, or 9 substance is present in the hazardous substance location, other than a substance used to manufacture a class 1 substance.
 
-(5) Despite subclause [(3)](#DLM36646), inspecting and packaging may continue for any—
+(5) Despite subclause (3), inspecting and packaging may continue for any—
 
-- (a) fireworks in hazard classifications 1.3G, 1.4G, and 1.4S that are controlled under the [Hazardous Substances (Fireworks) Regulations 2001](121-hazardous-substances-fireworks-regulations-2001.md#DLM42470); and
+- (a) fireworks in hazard classifications 1.3G, 1.4G, and 1.4S that are controlled under the Hazardous Substances (Fireworks) Regulations 2001; and
 - (b) class 1.4 substances.
 
-(6) Subclause [(3)(c)](#DLM36646) does not apply to class 1.4S substances.
+(6) Subclause (3)(c) does not apply to class 1.4S substances.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(b) to (1)(e) were substituted, as from 28 August 2003, by regulation [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
-- Subclauses (5) and 6 were inserted, as from 28 August 2003, by regulation [10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 27(1)(b): substituted, on 28 August 2003, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 27(1)(c): substituted, on 28 August 2003, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 27(1)(d): substituted, on 28 August 2003, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 27(1)(e): substituted, on 28 August 2003, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 27(5): added, on 28 August 2003, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 27(6): added, on 28 August 2003, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -753,12 +761,12 @@ Except as provided in table 1 in Schedule [2](#DLM38860),—
 
 #### 28 Protection from lightning strike
 
-(1) At any hazardous substance location in which class 1 substances are present otherwise than as provided in subclause [(2)](#DLM36650), there must be—
+(1) At any hazardous substance location in which class 1 substances are present otherwise than as provided in subclause (2), there must be—
 
 - (a) an earthing system between the atmosphere above the hazardous substance location and earth that—
   - (i) has a resistance to earth of less than 10 Ω prior to any bonding of any metallic structures and service conduits to the earthing system; and
   - (ii) is separated from any class 1 substance so that any build up of electrostatic charge along the earthing system cannot produce a discharge from the earthing system to the substance; and
-- (b) lightning interceptors as provided in regulation [29](#DLM36651).
+- (b) lightning interceptors as provided in [regulation 29](#DLM36651).
 
 (2) Unless the quantity of class 1 substances present exceeds the following quantity limits, the requirements of this regulation do not apply:
 
@@ -770,10 +778,10 @@ Except as provided in table 1 in Schedule [2](#DLM38860),—
 
 #### 29 Requirements for lightning interceptors
 
-(1) If a hazardous substance location requires lightning protection then, subject to subclause [(2)](#DLM36651), it must have lightning interceptors that comply with the following requirements:
+(1) If a hazardous substance location requires lightning protection then, subject to subclause (2), it must have lightning interceptors that comply with the following requirements:
 
 - (a) the hazardous substance location must fall completely within the space of a cone or plane projected at 30° from the vertical from the top of the lightning interceptors; or
-- (b) the lightning interceptors must be positioned so as to ensure that the hazardous substance location completely falls outside an arc generated by a 20 m radius sphere rolled over the hazardous substance location and the lightning interceptors, as illustrated by figures 4.1 and 4.2 of section 4 in Joint Australian and New Zealand Standard AS/NZS 1768: 1991 Lightning Protection.
+- (b) the lightning interceptors must be positioned so as to ensure that the hazardous substance location completely falls outside an arc generated by a 20 m radius sphere rolled over the hazardous substance location and the lightning interceptors, as illustrated by figures 4.1 and 4.2 of section 4 in Joint Australian and New Zealand Standard AS/NZS 1768: 1991 *Lightning Protection*.
 
 (2) A hazardous substance location does not require separate lightning interceptors if the complete outer shell of the location acts as the lightning earthing system.
 
@@ -781,11 +789,11 @@ Except as provided in table 1 in Schedule [2](#DLM38860),—
 
 #### 30 Test certificate requirement for hazardous substance location
 
-(1) Except as provided in subclauses [(2)](#DLM36652) and [(3)](#DLM36652), the person in charge of a hazardous substance location where a class 1 substance is present must ensure that the hazardous substance location has a current test certificate certifying that the location complies with the requirements of regulations [21](#DLM36631), [22](#DLM36633), [26(2)](#DLM36642), [26(3)](#DLM36642), and [27](#DLM36646).
+(1) Except as provided in subclauses (2) and (3), the person in charge of a hazardous substance location where a class 1 substance is present must ensure that the hazardous substance location has a current test certificate certifying that the location complies with the requirements of regulations [21](#DLM36631), [22](#DLM36633), [26(2)](#DLM36642), [26(3)](#DLM36642), and [27](#DLM36646).
 
-(2) The requirements of subclause [(1)](#DLM36652) do not apply to a hazardous substance location where the only class 1 substances present are present in amounts less than the quantity specified for the relevant classification in table 6 in Schedule [2](#DLM38860).
+(2) The requirements of subclause (1) do not apply to a hazardous substance location where the only class 1 substances present are present in amounts less than the quantity specified for the relevant classification in table 6 of [Schedule 2](#DLM38860).
 
-(3) The requirements of subclause [(1)](#DLM36652) do not apply to the following substances:
+(3) The requirements of subclause (1) do not apply to the following substances:
 
 - (a) safety ammunition, including pre-primed cartridges and primers, of class 1.4S:
 - (b) airbag initiators and seatbelt pretensioners of class 1.4G or 1.4S:
@@ -796,8 +804,8 @@ Except as provided in table 1 in Schedule [2](#DLM38860),—
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 28 August 2003, by regulation [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177) by substituting the words “subclauses (2) and (3)” for the expression “subclause (2)”.
-- Subclause (3) was inserted, as from 28 August 2003, by regulation [11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 30(1): amended, on 28 August 2003, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 30(3): added, on 28 August 2003, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -805,7 +813,7 @@ Except as provided in table 1 in Schedule [2](#DLM38860),—
 
 #### 31 Requirements to control adverse effects of unintended initiation at hazardous substance location
 
-(1) Except as provided in subclause [(4)](#DLM36655), the person in charge of a hazardous substance location must—
+(1) Except as provided in subclause (4), the person in charge of a hazardous substance location must—
 
 - (a) authorise to be in the hazardous substance location or its abutting controlled zone only—
   - (i) those persons necessary for the handling of class 1 substances; and
@@ -818,59 +826,61 @@ Except as provided in table 1 in Schedule [2](#DLM38860),—
   - (i) a blast overpressure of 13 kPa; or
   - (ii) 80% of the heat radiation described by the following formula:
 
-    Q = 1.7 + 60 *t*<sup>-0.9</sup>
+    Q = 1.7 + 60*t* <sup>–0.9</sup>
 
     where—
 
-    - (Q) is the heat of radiation measured in kilowatts per square metre
+    - (Q) is the heat radiation measured in kilowatts per square metre
     - (t) is the time of exposure to the heat radiation measured in seconds; or
-  - (iii) 2 hazardous fragments per 60 m<sup>2</sup>; of surface area; and
+  - (iii) 2 hazardous fragments per 60 m<sup>2</sup> of surface area; and
 - (b) public traffic routes of medium density, places where people may occasionally be present in numbers up to 900 persons on average in any 24-hour period, and the interior of any proximate building within the boundary of the place where people not directly handling explosive substances are present, are not subject to more than any of the following:
   - (i) a blast overpressure of 9 kPa; or
   - (ii) 80% of the heat radiation described by the following formula:
 
-    Q = 1.7 + 60 *t*<sup>-0.9</sup>
+    Q = 1.7 + 60*t* <sup>–0.9</sup>
 
     where—
 
     - (Q) is the heat radiation measured in kilowatts per square metre
     - (t) is the time of exposure to the heat radiation measured in seconds; or
-  - (iii) 2 hazardous fragments per 60 m<sup>2</sup>; of surface area; and
+  - (iii) 2 hazardous fragments per 60 m<sup>2</sup> of surface area; and
 - (c) public traffic routes of high density, areas of high intensity land use, or any area where a person may be legally present inside the boundary of the place where the hazardous substance location is located are not subject to more than any of the following:
   - (i) a blast overpressure of 5 kPa; or
   - (ii) 80% of the heat radiation described by the following formula:
 
-    Q = 1.7 + 60 *t*<sup>-0.9</sup>
+    Q = 1.7 + 60*t* <sup>–0.9</sup>
 
     where—
 
-    - (Q) is the heat radiation measured in kilowatts per square metre
-    - (t) is the time of exposure to the heat radiation measured in seconds; or
-  - (iii) 1 hazardous fragment per 60 m<sup>2</sup>; of surface area.
+    *Q* is the heat radiation measured in kilowatts per square metre
+
+    *t* is the time of exposure to the heat radiation measured in seconds; or
+
+  - (iii) 1 hazardous fragment per 60 m<sup>2</sup> of surface area.
 - (d) vulnerable facilities are not subject to more than a blast overpressure of 2 kPa, in the case of a hazardous substance location established after the commencement of the [Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md).
 
-(2A) A hazardous substance location complies with subclause [(2)](#DLM36655) if—
+(2A) A hazardous substance location complies with subclause (2) if—
 
-- (a) the total quantity and type of class 1 substances are limited to meet the prescribed blast overpressure, heat radiation, and hazardous fragment limits of subclause [(2)](#DLM36655) at the boundary of the hazardous substance location; or
-- (b) the distances between the class 1 substances and the boundary of the hazardous substance location are set to meet the prescribed blast overpressure, heat radiation, and hazardous fragment limits of subclause [(2)](#DLM36655); or
-- (c) the person in charge complies with a code of practice approved by the Authority as meeting the requirements of subclause [(2)](#DLM36655).
+- (a) the total quantity and type of class 1 substances are limited to meet the prescribed blast overpressure, heat radiation, and hazardous fragment limits of subclause (2) at the boundary of the hazardous substance location; or
+- (b) the distances between the class 1 substances and the boundary of the hazardous substance location are set to meet the prescribed blast overpressure, heat radiation, and hazardous fragment limits of subclause (2); or
+- (c) the person in charge complies with a code of practice approved by the Authority as meeting the requirements of subclause (2).
 
 (3) The person in charge of a hazardous substance location that is used solely for securing and holding a class 1 substance must limit the quantities of any class 1 substance at the location to ensure that, in the event of an unintended initiation occurring,—
 
 - (a) the interior of any proximate building where class 1 substances are manufactured would not be subject to a blast overpressure of more than 24 kPa; and
-- (b) the exterior of any proximate building where a class 1 substance is manufactured would not be subject to more than 3 hazardous fragments per 60 m<sup>2</sup>; of exterior surface area.
+- (b) the exterior of any proximate building where a class 1 substance is manufactured would not be subject to more than 3 hazardous fragments per 60 m<sup>2</sup> of exterior surface area.
 
-(4) The requirements of this regulation do not apply to a hazardous substance location if the amounts of class 1 substances present do not exceed the quantities for the relevant classifications specified in table 5 in Schedule [2](#DLM38860).
+(4) The requirements of this regulation do not apply to a hazardous substance location if the amounts of class 1 substances present do not exceed the quantities for the relevant classifications specified in table 5 of [Schedule 2](#DLM38860).
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was amended, as from 28 August 2003, by regulation [12(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177) by substituting the words “manage all class 1 substances present within the location” for the words “limit the quantity of class 1 substances present at that location”.
-- Subclause (2)(a) was amended, as from 28 August 2003, by regulation [12(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177) by substituting the words “than any of the following:” for the expression “than—”.
-- Subclause (2)(a)(i) was amended, as from 28 August 2003, by regulation [12(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177) by substituting the expression “13 kPa” for the expression “11 kPa”.
-- Subclause (2)(b) was amended, as from 28 August 2003, by regulation [12(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177) by substituting the words “than any of the following:” for the expression “than—”.
-- Subclause (2)(c) was amended, as from 28 August 2003, by regulation [12(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177) by substituting the words “than any of the following:” for the expression “than—”.
-- Subclause (2)(d) was inserted, as from 28 August 2003, by regulation [12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
-- Subclause (2A) was inserted, as from 28 August 2003, by regulation [12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 31(2): amended, on 28 August 2003, by [regulation 12(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 31(2)(a): amended, on 28 August 2003, by [regulation 12(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 31(2)(a)(i): amended, on 28 August 2003, by [regulation 12(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 31(2)(b): amended, on 28 August 2003, by [regulation 12(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 31(2)(c): amended, on 28 August 2003, by [regulation 12(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 31(2)(d): added, on 28 August 2003, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 31(2A): inserted, on 28 August 2003, by [regulation 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -880,11 +890,11 @@ Except as provided in table 1 in Schedule [2](#DLM38860),—
 
 #### 32 Requirements to be met by person in charge of detonation or deflagration of class 1 substances
 
-(1) At any place where a class 1 substance, other than those substances described in regulation [13(2)](#DLM36609) is to be intentionally detonated or deflagrated, the person in charge of the detonation or deflagration must—
+(1) At any place where a class 1 substance, other than those substances described in [regulation 13(2)](#DLM36609) is to be intentionally detonated or deflagrated, the person in charge of the detonation or deflagration must—
 
-- (a) where regulation [13](#DLM36609) requires the substance to be under the personal control of an approved handler, ensure that there is an approved handler personally in control of the substance, or that the substance is secured as specified in regulation [22](#DLM36633); and
+- (a) where [regulation 13](#DLM36609) requires the substance to be under the personal control of an approved handler, ensure that there is an approved handler personally in control of the substance, or that the substance is secured as specified in [regulation 22](#DLM36633); and
 - (b) establish a designated use zone within which such substances are to be detonated; and
-- (c) ensure that regulations [33](#DLM36671) and 34 are complied with.
+- (c) ensure that [regulations 33](#DLM36671) and [34](#DLM36676) are complied with.
 
 (2) At least 3 working days before the first firing occurs at the place, the person in charge of the detonation or deflagration must—
 
@@ -897,24 +907,24 @@ Except as provided in table 1 in Schedule [2](#DLM38860),—
 - (a) information must be displayed that—
   - (i) warns that a substance is being detonated and that entry is prohibited; and
   - (ii) is visible from all points that are 5 m from the outer side of the perimeter of the designated use zone; and
-  - (iii) meets the level of comprehensibility and clarity required for signage in Part [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md); and
+  - (iii) meets the level of comprehensibility and clarity required for signage in [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the Hazardous Substances (Identification) Regulations 2001; and
 - (b) 1 minute before firing, a distinctive warning sound must be generated that is of sufficient volume to be heard throughout the zone, and at all points that are 5 m from the outer side of the perimeter of the zone, by a person with normal hearing; and
 - (c) a visual check must be made of the zone immediately before firing to ensure that all people not directly involved with the firing have been excluded.
 
-(4) The requirements of subclauses [(1)(b)](#DLM36667), [(2)](#DLM36667), and [(3)](#DLM36667) do not apply—
+(4) The requirements of subclauses (1)(b), (2), and (3) do not apply—
 
-- (a) to any place if the amounts of class 1 substances being detonated or deflagrated in any 1 firing do not exceed the quantities for the relevant classifications specified in table 6 in Schedule [2](#DLM38860):
+- (a) to any place if the amounts of class 1 substances being detonated or deflagrated in any one firing do not exceed the quantities for the relevant classifications specified in table 6 of [Schedule 2](#DLM38860):
 - (b) to the use of a class 1 category G substance in a pyrotechnic or special effects display.
 
-(5) For substances of hazard classification 1.1 or 1.5, and for other class 1 substances in amounts exceeding the quantities for the relevant classifications specified in table 6 in Schedule [2](#DLM38860), the person in charge of the detonation or deflagration must not detonate or deflagrate a class 1 substance during the hours of darkness unless that person has obtained a test certificate to certify that the documented procedures for the detonation or deflagration meet the requirements of this regulation without natural lighting.
+(5) For substances of hazard classification 1.1 or 1.5, and for other class 1 substances in amounts exceeding the quantities for the relevant classifications specified in table 6 of [Schedule 2](#DLM38860), the person in charge of the detonation or deflagration must not detonate or deflagrate a class 1 substance during the hours of darkness unless that person has obtained a test certificate to certify that the documented procedures for the detonation or deflagration meet the requirements of this regulation without natural lighting.
 
-(6) Where persons not specifically authorised are excluded from any designated use zone under the provisions of the [Government Roading Powers Act 1989](../../../act/public/1989/75-transit-new-zealand-act-1989.md#DLM173368), and the procedures of the New Zealand Transport Agency's *Active Control Procedures for Avalanche Control* are complied with, those procedures meet the requirements of subclauses [(2)](#DLM36667) and [(3)](#DLM36667).
+(6) Where persons not specifically authorised are excluded from any designated use zone under the provisions of the [Government Roading Powers Act 1989](../../../act/public/1989/75-transit-new-zealand-act-1989.md#DLM173368), and the procedures of the New Zealand Transport Agency's *Active Control Procedures for Avalanche Control* are complied with, those procedures meet the requirements of subclauses (2) and (3).
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 28 August 2003, by regulation [13(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177) by inserting the words “, other than those substances described in regulation 13(2)” after the words “class 1 substance”.
-- Subclause (1)(a) was amended, as from 28 August 2003, by regulation [13(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177) by inserting the words “where regulation 13 requires the substance to be under the personal control of an approved handler,” at the beginning of the subclause.
-- Subclause (5) was amended, as from 28 August 2003, by regulation [13(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177) by substituting the words “For substances of hazard classification 1.1 or 1.5, and for other class 1 substances in amounts exceeding the quantities for the relevant classifications specified in table 6 in Schedule 2, the person” for the words “The person”.
+- Regulation 32(1): amended, on 28 August 2003, by [regulation 13(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 32(1)(a): amended, on 28 August 2003, by [regulation 13(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 32(5): amended, on 28 August 2003, by [regulation 13(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 - Regulation 32(6): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -929,13 +939,13 @@ Except as provided in table 1 in Schedule [2](#DLM38860),—
 - (b) any class 1 substance is kept packaged until the point where the explosive charge is to be made up; and
 - (c) any container from which any class 1 substance is being taken is closed as soon as the quantity needed to make up the explosive charge or charges for immediate use has been removed; and
 - (d) the making up of any explosive charge is sufficiently segregated from any container holding class 1 substances so that unintended initiation of the charge could not cause a blast overpressure on the container exceeding 180 kPa; and
-- (e) the system for firing an explosive charge is not readied to the point that only the 1 final action needs to be taken to fire the charge until the requirements of regulation [32(3)](#DLM36667) have been complied with; and
+- (e) the system for firing an explosive charge is not readied to the point that only the one final action needs to be taken to fire the charge until the requirements of [regulation 32(3)](#DLM36667) have been complied with; and
 - (f) the firing is monitored, and any misfired charge is identified.
 
-(1A) If a misfired charge is identified under subclause [(1)](#DLM36671), the approved handler must—
+(1A) If a misfired charge is identified under subclause (1), the approved handler must—
 
 - (a) ensure that no person approaches the misfired charge for 10 minutes in the case of an electrically fired charge or 60 minutes in the case of a charge fired by a fuse; and
-- (b) then safely dispose of the malfunctioning charge with out undue delay in accordance with the [Hazardous Substances (Disposal) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/119-hazardous-substances-disposal-regulations-2001.md), and advise the person in charge to maintain the requirements of regulation [32(3)](#DLM36667) until this has been completed.
+- (b) then safely dispose of the malfunctioning charge without undue delay in accordance with the [Hazardous Substances (Disposal) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/119-hazardous-substances-disposal-regulations-2001.md), and advise the person in charge to maintain the requirements of [regulation 32(3)](#DLM36667) until this has been completed.
 
 (2) If a thunderstorm approaches a place where a class 1 substance is being detonated or deflagrated,—
 
@@ -946,14 +956,15 @@ Except as provided in table 1 in Schedule [2](#DLM38860),—
 
   where—
 
-  - (D) is the distance in metres
-  - (NEQ) (net quantity of class 1 substance) is the gross weight of the article less the weight of any construction materials of the article, in kilograms.
+  *D* is the distance in metres
+
+  *NEQ* (net quantity of class 1 substance) is the gross weight of the article less the weight of any construction materials of the article, in kilograms.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(e) was amended, as from 28 August 2003, by regulation [14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177) by inserting the expression “; and”.
-- Subclause (1)(f) was inserted, as from 28 August 2003, by regulation [14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
-- Subclause (1A) was inserted, as from 28 August 2003, by regulation [14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 33(1)(e): amended, on 28 August 2003, by [regulation 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 33(1)(f): added, on 28 August 2003, by [regulation 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 33(1A): inserted, on 28 August 2003, by [regulation 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -963,25 +974,27 @@ Except as provided in table 1 in Schedule [2](#DLM38860),—
 
 (1) The approved handler must limit the quantity of class 1 substances to be detonated or deflagrated at any place, so as to ensure that—
 
-- (a) No place where a person may legally be present is subject to—
+- (a) no place where a person may legally be present is subject to—
   - (i) a blast overpressure of more than 0.2 kPa; or
   - (ii) more than 30% of the heat radiation described by the following formula:
 
-    Q = 1.7 + 60 *t*<sup>-0.9</sup>
+    Q = 1.7 + 60*t* <sup>–0.9</sup>
 
     where—
 
-    - (Q) is the heat radiation measured in kilowatts per square metre
-    - (t) is the time of exposure to the heat radiation measured in seconds; or
+    *Q* is the heat radiation measured in kilowatts per square metre
+
+    *t* is the time of exposure to the heat radiation measured in seconds; or
+
   - (iii) any hazardous fragment; and
-- (b) No low-rise residential building outside the designated use zone is subject to a ground vibration leading to more than 10 mm per second peak particle velocity; and
-- (c) No commercial or industrial building outside the designated use zone is subject to a ground vibration leading to more than 25 mm per second peak particle velocity; and
-- (d) No other building for which the Authority has specified a lesser peak particle velocity limit is subject to a ground vibration of more than that peak particle velocity; and
-- (e) No person authorised by the approved handler to be present in the place is subject to—
+- (b) no low-rise residential building outside the designated use zone is subject to a ground vibration leading to more than 10 mm per second peak particle velocity; and
+- (c) no commercial or industrial building outside the designated use zone is subject to a ground vibration leading to more than 25 mm per second peak particle velocity; and
+- (d) no other building for which the Authority has specified a lesser peak particle velocity limit is subject to a ground vibration of more than that peak particle velocity; and
+- (e) no person authorised by the approved handler to be present in the place is subject to—
   - (i) a blast overpressure of more than 9 kPa; or
   - (ii) more than 30% of the heat radiation described by the following formula:
 
-    Q = 1.7 + 60 *t*<sup>-0.9</sup>
+    Q = 1.7 + 60*t* <sup>–0.9</sup>
 
     where—
 
@@ -989,14 +1002,14 @@ Except as provided in table 1 in Schedule [2](#DLM38860),—
     - (t) is the time of exposure to the heat radiation measured in seconds; or
   - (iii) any hazardous fragment.
 
-(1A) Despite specific limits in subclause [(1)(b)](#DLM36676), [(c)](#DLM36676), and [(d)](#DLM36676), an approved handler in charge of a detonation may calculate a variation to the specified limit that takes account of the frequency of ground vibration expected to result from the blast in accordance with Appendix J of AS 2187.2 1993, and undertake detonations in accordance with that limit provided the requirements of Appendix J5 of AS 2187.2 1993 for operating practice are complied with.
+(1A) Despite specific limits in subclause (1)(b), (c), and (d), an approved handler in charge of a detonation may calculate a variation to the specified limit that takes account of the frequency of ground vibration expected to result from the blast in accordance with Appendix J of AS 2187.2 1993, and undertake detonations in accordance with that limit provided the requirements of Appendix J5 of AS 2187.2 1993 for operating practice are complied with.
 
-(2) Despite subclause [(1)(e)](#DLM36676), an authorised person who is directly involved with the detonation or deflagration of a class 1 substance may be subject to a blast overpressure up to 24 kPa, and up to 80% of the heat radiation described by the formula Q = 1.7 + 60 *t*<sup>-0.9</sup>, if—
+(2) Despite subclause (1)(e), an authorised person who is directly involved with the detonation or deflagration of a class 1 substance may be subject to a blast overpressure up to 24 kPa, and up to 80% of the heat radiation described by the formula Q = 1.7 + 60*t* <sup>–0.9</sup>, if—
 
 - (a) the approved handler has obtained a test certificate to certify that, if the documented procedures are followed, those figures represent the highest levels of blast overpressure and heat radiation to which the person could be subject; and
 - (b) the person has accepted those figures in writing.
 
-(3) For the purposes of this regulation, **peak particle velocity** means the maximum velocity of ground particles resulting from a detonation and measured as described in Appendix J of Australian Standard AS 2187.2: 1993 Explosives—Storage, transport and use. The particle velocity is measured as the sum of the instantaneous components of particle velocity on the x, y, and z axes given by the following equation:
+(3) For the purposes of this regulation, **peak particle velocity** means the maximum velocity of ground particles resulting from a detonation and measured as described in Appendix J of Australian Standard AS 2187.2: 1993 *Explosives—Storage, transport and use*. The particle velocity is measured as the sum of the instantaneous components of particle velocity on the x, y, and z axes given by the following equation:
 
 v<sub>p</sub> = (v<sub>x</sub><sup>2</sup> + v<sub>y</sub><sup>2</sup> + v<sub>z</sub><sup>2</sup>)<sup>½</sup>
 
@@ -1004,11 +1017,11 @@ where v equals velocity.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1A) was inserted, as from 28 August 2003, by regulation [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 34(1A): inserted, on 28 August 2003, by [regulation 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
-### Controls on outdoor pyrotechnic displays using class 1 category g substances
+### Controls on outdoor pyrotechnic displays using class 1 category G substances
 
 <a id="DLM36683"></a>
 
@@ -1017,8 +1030,8 @@ where v equals velocity.
 Before commencing an outdoor pyrotechnic display that uses class 1 category G substances (other than those approved for sale to the public under the [Hazardous Substances (Fireworks) Regulations 2001](121-hazardous-substances-fireworks-regulations-2001.md#DLM42470)), the person in charge of the display must ensure that—
 
 - (a) there is an approved handler personally in control of the substances whose competency is certified for the height of display planned; and
-- (b) the requirements for outdoor pyrotechnic displays included in regulations [36 to 42](#DLM36684) are complied with; and
-- (c) if the display involves firings over 60 m in height, the specific requirements for aerial outdoor pyrotechnic displays in regulation [43](#DLM36692) are complied with.
+- (b) the requirements for outdoor pyrotechnic displays included in [regulations 36 to 42](#DLM36684) are complied with; and
+- (c) if the display involves firings over 60 m in height, the specific requirements for aerial outdoor pyrotechnic displays in [regulation 43](#DLM36692) are complied with.
 
 <a id="DLM36684"></a>
 
@@ -1033,12 +1046,12 @@ The person in charge of an outdoor display involving firings of class 1 category
 
 #### 37 Discharge area requirements
 
-A discharge area required by regulation [36](#DLM36684) must have a boundary that is at least—
+A discharge area required by [regulation 36](#DLM36684) must have a boundary that is at least—
 
 - (a) 30 m from any building, temporary structure, vehicle, ship, or aircraft, other than one that is—
   - (i) used for staging the display; or
   - (ii) of a construction that prevents or is protected from being ignited by contact with a 100 g burning object for 30 seconds; and
-- (b) 250 m from any place where class 1 substances that are not part of the display or any class 2, 3, 4, and 5 substances are present in quantities greater than those specified in table 2 in Schedule [2](#DLM38860); and
+- (b) 250 m from any place where class 1 substances that are not part of the display or any class 2, 3, 4, and 5 substances are present in quantities greater than those specified in table 2 of [Schedule 2](#DLM38860); and
 - (c) 200 m from any place used for the purposes of housing people if the people cannot be evacuated without external assistance; and
 - (d) 200 m from any place containing captive animals; and
 - (e) 25 m from the outermost firing point for a class 1 category G substance.
@@ -1047,17 +1060,17 @@ A discharge area required by regulation [36](#DLM36684) must have a boundary tha
 
 #### 38 Exclusion zone requirements
 
-(1) An exclusion zone required by regulation [36](#DLM36684) must as a minimum have a boundary that—
+(1) An exclusion zone required by [regulation 36](#DLM36684) must as a minimum have a boundary that—
 
 - (a) encompasses the discharge area for ground level displays; and
 - (b) for low-level displays, is 50 m from the outermost firing point in the discharge area; and
 - (c) for high-level displays over 60 m,—
-  - (i) has a horizontal width, measured at right angles to the intended line of flight from either side of the most lateral points of firing for aerial shells from the discharge area, of at least the distance specified in table 3 in Schedule [2](#DLM38860); and
-  - (ii) has a horizontal length, measured along the intended line of flight from the point of firing for aerial shells from the discharge area, of at least the distance specified in table 4 in Schedule [2](#DLM38860).
+  - (i) has a horizontal width, measured at right angles to the intended line of flight from either side of the most lateral points of firing for aerial shells from the discharge area, of at least the distance specified in table 3 of [Schedule 2](#DLM38860); and
+  - (ii) has a horizontal length, measured along the intended line of flight from the point of firing for aerial shells from the discharge area, of at least the distance specified in table 4 of [Schedule 2](#DLM38860).
 
-(2) If a shell with a diameter of 300 mm or more is to be used in such an outdoor display, and if the Authority has specified distances greater than those in tables 3 and 4 in Schedule [2](#DLM38860) as sufficient to ensure that any debris or malfunctioning shells fall within the exclusion zone so defined, the person in charge of the display must establish an exclusion zone using those dimensions accordingly.
+(2) If a shell with a diameter of 300 mm or more is to be used in such an outdoor display, and if the Authority has specified distances greater than those in tables 3 and 4 of [Schedule 2](#DLM38860) as sufficient to ensure that any debris or malfunctioning shells fall within the exclusion zone so defined, the person in charge of the display must establish an exclusion zone using those dimensions accordingly.
 
-(3) Despite subclause [(1)](#DLM36686), where a shell to be used in the outdoor display has a diameter of less than 300 mm and a restricted burst pattern radius, and where the Authority has reduced the distances specified in tables 3 and 4 in Schedule [2](#DLM38860) for shells of that diameter to a distance that is not less than twice the burst radius, the exclusion zone may have those dimensions accordingly.
+(3) Despite subclause (1), where a shell to be used in the outdoor display has a diameter of less than 300 mm and a restricted burst pattern radius, and where the Authority has reduced the distances specified in tables 3 and 4 of [Schedule 2](#DLM38860) for shells of that diameter to a distance that is not less than twice the burst radius, the exclusion zone may have those dimensions accordingly.
 
 (4) The person in charge of the display must have documented arrangements for excluding from the exclusion zone people, vehicles, boats, and aircraft not associated with the display.
 
@@ -1065,7 +1078,7 @@ A discharge area required by regulation [36](#DLM36684) must have a boundary tha
 
 - (a) exclude persons, vehicles, boats, or aircraft not associated with the display; and
 - (b) exclude class 2, 3, 4, and 5 substances unless they are protected so that they cannot be ignited by a 100 g burning objective contacting that protection for 30 seconds; and
-- (c) treat or safeguard the ground and any vegetation so that a fire cannot spread more than 5 metres from the point of ignition; and
+- (c) treat or safeguard the ground and any vegetation so that a fire cannot spread more than 5 m from the point of ignition; and
 - (d) provide the fire-fighting capability specified by a Chief Fire Officer.
 
 <a id="DLM36687"></a>
@@ -1082,7 +1095,7 @@ A discharge area required by regulation [36](#DLM36684) must have a boundary tha
 - (a) the New Zealand Fire Service or the New Zealand Rural Fire Authority; and
 - (b) if the firing involves heights over 60 m, the agency responsible for air safety in the vicinity of the display.
 
-(3) If the firing involves heights over 60 m, the agreement of the Fire Service must record that the documented procedures for the display will enable the person in charge of the display to comply with the requirements of regulation [38(5)(c)](#DLM36686) and (d).
+(3) If the firing involves heights over 60 m, the agreement of the Fire Service must record that the documented procedures for the display will enable the person in charge of the display to comply with the requirements of [regulation 38(5)(c) and (d)](#DLM36686).
 
 (4) The person in charge of the display must prepare a record of the outdoor pyrotechnic display that includes—
 
@@ -1093,7 +1106,7 @@ A discharge area required by regulation [36](#DLM36684) must have a boundary tha
 - (e) the names and responsibilities of all authorised persons operating the display; and
 - (f) any incidents that occurred during the display.
 
-(5) The record must be available for inspection by an enforcement officer not less than 3 days before the display insofar as it relates to the matters specified in subclause [(4)(a) to (e)](#DLM36687).
+(5) The record must be available for inspection by an enforcement officer not less than 3 days before the display insofar as it relates to the matters specified in subclause (4)(a) to (e).
 
 (6) The record must be retained by the person in charge of the display for a period of not less than 12 months following the display.
 
@@ -1104,11 +1117,11 @@ A discharge area required by regulation [36](#DLM36684) must have a boundary tha
 The person in charge of any outdoor pyrotechnic display involving class 1 category G substances must obtain a test certificate not less than 3 days before the display to certify that the planning for the proposed display specifies—
 
 - (a) that the approved handler has an appropriate certificate of competency for conducting the height of display planned:
-- (b) that the boundary of a discharge area is as specified in regulation [37](#DLM36685), and the boundary of the exclusion zone is as specified in regulation [38](#DLM36686):
-- (c) the requirements of regulation [42](#DLM36690):
+- (b) that the boundary of a discharge area is as specified in [regulation 37](#DLM36685), and the boundary of the exclusion zone is as specified in [regulation 38](#DLM36686):
+- (c) the requirements of [regulation 42](#DLM36690):
 - (d) the number and type of pyrotechnics to be used in the display:
-- (e) the requirements of regulation [39(2)](#DLM36687), [(3)](#DLM36301), and [(4)](#DLM36367):
-- (f) in the case of aerial displays over 60 m in height, the requirements of regulation [43(a)](#DLM36692), [(b)](#DLM36692), [(d)](#DLM36692), [(e)](#DLM36692), [(f)](#DLM36692), and [(i)](#DLM36692).
+- (e) the requirements of [regulation 39(2), (3), and (4)](#DLM36687):
+- (f) in the case of aerial displays over 60 m in height, the requirements of [regulation 43(a), (b), (d), (e), (f), and (i)](#DLM36692).
 
 <a id="DLM36689"></a>
 
@@ -1142,7 +1155,7 @@ The person in charge of any outdoor pyrotechnic display involving class 1 catego
 
 #### 42 Requirements to be met by approved handler to reduce likelihood of unintended initiation or ignition at outdoor pyrotechnic displays involving firings of class 1 category G substances
 
-(1) The approved handler in control of the firing of class 1 category G substances at an outdoor firing display must ensure that the requirements in subclauses [(2) to (4)](#DLM36690) are met from the time when any class 1 category G substance is brought into the discharge area until the display has been completed, and any remaining class 1 category G substance has been either removed or disposed of in accordance with the [Hazardous Substances (Disposal) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/119-hazardous-substances-disposal-regulations-2001.md).
+(1) The approved handler in control of the firing of class 1 category G substances at an outdoor firing display must ensure that the requirements in subclauses (2) to (4) are met from the time when any class 1 category G substance is brought into the discharge area until the display has been completed, and any remaining class 1 category G substance has been either removed or disposed of in accordance with the [Hazardous Substances (Disposal) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/119-hazardous-substances-disposal-regulations-2001.md).
 
 (2) The approved handler must ensure that any unfired class 1 category G substance does not come into contact with sparks or hot fragments capable of transferring energy at a rate greater than 0.5 W/m<sup>2</sup>, unless such sparks or fragments are part of an intended ignition system.
 
@@ -1155,7 +1168,7 @@ The person in charge of any outdoor pyrotechnic display involving class 1 catego
 
 - (a) is insulated from earth and has been tested to ensure continuity where the test current is less than 60 mA; and
 - (b) is protected from stray electrical currents of more than 60 mA; and
-- (c) satisfies the requirements for protection from electromagnetic radiation as specified in regulation [20](#DLM36626); and
+- (c) satisfies the requirements for protection from electromagnetic radiation as specified in [regulation 20](#DLM36626); and
 - (d) is arranged so that only the approved handler may initiate firing and so that each firing sequence requires a positive action.
 
 (5) If a thunderstorm approaches a discharge area,—
@@ -1182,25 +1195,25 @@ When an outdoor pyrotechnic display involves the firing to a height greater than
 
   and in no case is the mortar tube to be of metal or PVC; and
 
-- (b) any mortar tube used in the display has the shell size for which the tube is designed marked on the tube in a manner that meets the requirements for clarity and comprehensibility specified in Part [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md); and
+- (b) any mortar tube used in the display has the shell size for which the tube is designed marked on the tube in a manner that meets the requirements for clarity and comprehensibility specified in [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the Hazardous Substances (Identification) Regulations 2001; and
 - (c) neither the aerial shells used in the display nor the inside of their mortar tubes can be contacted with liquid water until the aerial shells are loaded into the mortar tubes; and
 - (d) the pyrotechnic effect of the aerial shells, salutes, or rockets is generated only after the article reaches a height greater than 60 m above the exclusion zone; and
-- (e) the aerial shells, salutes, or rockets follow the line of flight used to set the exclusion zone, and that line of flight is no less than 8 metres from any overhead object; and
-- (f) No rocket, salute, or aerial shell crosses over or bursts above any area occupied by people or buildings; and
+- (e) the aerial shells, salutes, or rockets follow the line of flight used to set the exclusion zone, and that line of flight is no less than 8 m from any overhead object; and
+- (f) no rocket, salute, or aerial shell crosses over or bursts above any area occupied by people or buildings; and
 - (g) any burning fragment greater than 10 g or malfunctioning shell, salute, or rocket falls into the exclusion zone and away from the discharge area; and
 - (h) all firing of class 1 category G substances ceases if—
   - (i) the wind speed within the discharge area exceeds 30 km/h; or
   - (ii) any burning fragment greater than 10 g from the firing falls outside the exclusion zone; and
-- (i) where the reloading of a mortar tube for firing an aerial shell is required, the aerial shell is of the size marked on the mortar
+- (i) where the reloading of a mortar tube for firing an aerial shell is required, the aerial shell is of the size marked on the mortar tube.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a)(ii) was substituted, as from 28 August 2003, by regulation [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
-- Paragraph (a) was amended, as from 28 August 2003, by regulation [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177) by inserting the words “and in no case is the mortar tube to be of metal or PVC; and”.
+- Regulation 43(a): amended, on 28 August 2003, by [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 43(a)(ii): substituted, on 28 August 2003, by [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
-### Controls on indoor pyrotechnic displays using class 1 category g substances
+### Controls on indoor pyrotechnic displays using class 1 category G substances
 
 <a id="DLM36696"></a>
 
@@ -1212,12 +1225,12 @@ When an outdoor pyrotechnic display involves the firing to a height greater than
 - (b) at least 3 working days before the display occurs,—
   - (i) notify an enforcement officer of the location where the display is to occur, the date of the display, and the time and number of firings; and
   - (ii) give the officer sufficient information to enable the officer to contact the person in charge of the display and the approved handler during normal business hours; and
-- (c) ensure that the requirements for indoor pyrotechnic displays included in regulation [45](#DLM36697) are complied with.
+- (c) ensure that the requirements for indoor pyrotechnic displays included in [regulation 45](#DLM36697) are complied with.
 
 (2) The person in charge of the display must also—
 
 - (a) obtain prior written agreement for the holding of the display from the New Zealand Fire Service or the New Zealand Rural Fire Authority; and
-- (b) provide any fire-fighting capability specified by a Chief Fire Officer in addition to that required by regulation [45(4)(c)](#DLM36697).
+- (b) provide any firefighting capability specified by a Chief Fire Officer in addition to that required by regulation [45(4)(c)](#DLM36697).
 
 <a id="DLM36697"></a>
 
@@ -1227,7 +1240,7 @@ When an outdoor pyrotechnic display involves the firing to a height greater than
 
 - (a) authorise the display operators and limit the number of display operators to those necessary to undertake the operation of the display; and
 - (b) personally supervise all such operators; and
-- (c) secure all class 1 category G pyrotechnic substances so as to comply with regulation [22(2)](#DLM36633).
+- (c) secure all class 1 category G pyrotechnic substances so as to comply with [regulation 22(2)](#DLM36633).
 
 (2) In preparing for the display the approved handler must—
 
@@ -1239,7 +1252,7 @@ When an outdoor pyrotechnic display involves the firing to a height greater than
   - (ii) test the firing circuit before firing to ensure electrical continuity by applying a test current of not more than 60 mA; and
   - (iii) arrange the firing circuit so that a positive action is required before firing is initiated, and only the approved handler can initiate firing; and
 - (c) test examples of all the class 1 category G pyrotechnic substances intended to be used in the display with only authorised display operators and performers present at the testing; and
-- (d) establish exclusion zones around the firing points within which any burning material must fall, based on the fallout radius specified in paragraph [(a)(ii)](#DLM36697) and any test firing for the class 1 category G pyrotechnic substances to be fired.
+- (d) establish exclusion zones around the firing points within which any burning material must fall, based on the fallout radius specified in paragraph (a)(ii) and any test firing for the class 1 category G pyrotechnic substances to be fired.
 
 (3) In relation to the planning and recording of the display, the approved handler must—
 
@@ -1248,7 +1261,7 @@ When an outdoor pyrotechnic display involves the firing to a height greater than
   - (ii) has a diagram of the indoor area showing firing points, the exclusion zone, the position of the audience, the location of the secure container holding the class 1 category G pyrotechnic substances, and the location of the area for preparing any class 1 category G pyrotechnic devices; and
   - (iii) specifies the names and responsibilities of the authorised display operators; and
 - (b) record any malfunctioning class 1 category G pyrotechnic substances and any incidents of fire or injury; and
-- (c) retain the display plan and records required by paragraphs [(a)](#DLM36697) and [(b)](#DLM36697) for a period of not less than 12 months after the display.
+- (c) retain the display plan and records required by paragraphs (a) and (b) for a period of not less than 12 months after the display.
 
 (4) During the display, the approved handler must—
 
@@ -1256,7 +1269,7 @@ When an outdoor pyrotechnic display involves the firing to a height greater than
 - (b) ensure that any combustible material in the exclusion zone is sufficiently fire resistant to withstand contact with a burning object with a mass of 10 g and of a type likely to be generated as a result of the display for 30 seconds; and
 - (c) provide a portable fire extinguisher that—
   - (i) is located so that an authorised person is able to obtain the extinguisher and hold it ready for use within 10 seconds; and
-  - (ii) when used by 1 person, is capable of meeting the requirements of the Wood Crib fire test as specified in Joint Australian and New Zealand Standard AS/NZS 1850: 1997 Portable fire extinguishers—classification, rating and performance testing.
+  - (ii) when used by 1 person, is capable of meeting the requirements of the Wood Crib fire test as specified in Joint Australian and New Zealand Standard AS/NZS 1850: 1997 *Portable fire extinguishers—classification, rating and performance testing*.
 
 (5) The approved handler must ensure that all pyrotechnic articles and class 1 category G substances are removed at the end of the display or any performance involving a display.
 
@@ -1269,25 +1282,25 @@ When an outdoor pyrotechnic display involves the firing to a height greater than
 (1) At any place where the transfer of class 1 substances from one type of transport to another occurs, the person in charge of the transfer of the substances must—
 
 - (a) establish a designated transfer zone that fully contains all vehicles, ships, aircraft, or other forms of transport involved in the transfer operation; and
-- (b) where regulation [13](#DLM36609) requires a class 1 substance to be under the personal control of an approved handler, ensure that there is an approved handler personally in control of the substances being transferred; and
-- (c) ensure that the requirements of regulations [47](#DLM37302) and [48](#DLM37303), and either of regulations [49](#DLM37306) and [50](#DLM37308), are met.
+- (b) where [regulation 13](#DLM36609) requires a class 1 substance to be under the personal control of an approved handler, ensure that there is an approved handler personally in control of the substances being transferred; and
+- (c) ensure that the requirements of [regulations 47](#DLM37302) and [48](#DLM37303), and either of [regulations 49](#DLM37306) and [50](#DLM37308), are met.
 
 (2) The person in charge of the transfer must—
 
 - (a) display signage, warning of the danger from the presence of a class 1 substance; and
-- (b) ensure that the signage meets the level of comprehensibility and clarity required for signage in Part [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md); and
+- (b) ensure that the signage meets the level of comprehensibility and clarity required for signage in [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the Hazardous Substances (Identification) Regulations 2001; and
 - (c) ensure that the signage is visible from points of access to the designated transfer zone.
 
 (3) The person in charge of the transfer must not transfer a class 1 substance during the hours of darkness, unless the person has obtained a test certificate to certify that the documented procedures for the transfer meet the requirements of this regulation without natural lighting.
 
-(4) The requirements of this regulation do not apply to the transfer if the amount of class 1 substances present do not exceed the quantities for the relevant classifications specified in table 6 in Schedule [2](#DLM38860).
+(4) The requirements of this regulation do not apply to the transfer if the amount of class 1 substances present do not exceed the quantities for the relevant classifications specified in table 6 of [Schedule 2](#DLM38860).
 
 (5) Containers containing class 1 substances held within a designated transfer zone must be separated from other hazardous substances by a distance of not less than 15 m.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(b) was substituted, as from 28 August 2003, by regulation [17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
-- Subclause (5) was inserted, as from 28 August 2003, by regulation [17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 46(1)(b): substituted, on 28 August 2003, by [regulation 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 46(5): added, on 28 August 2003, by [regulation 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -1295,9 +1308,9 @@ When an outdoor pyrotechnic display involves the firing to a height greater than
 
 #### 47 Emergency management requirements to be met at designated transfer zone
 
-(1) Despite regulation [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) of the [Hazardous Substances (Emergency Management) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md), Level 3 emergency management requirements as set out in Part [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) of those regulations apply to a designated transfer zone.
+(1) Despite [regulation 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) of the Hazardous Substances (Emergency Management) Regulations 2001, Level 3 emergency management requirements as set out in [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) of those regulations apply to a designated transfer zone.
 
-(2) The person in charge of the transfer must ensure that the requirements for Level 3 emergency management planning as required under Part [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) of the [Hazardous Substances (Emergency Management) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) are met in the designated transfer zone during the time that class 1 substances are present in the zone.
+(2) The person in charge of the transfer must ensure that the requirements for Level 3 emergency management planning as required under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) of the Hazardous Substances (Emergency Management) Regulations 2001 are met in the designated transfer zone during the time that class 1 substances are present in the zone.
 
 <a id="DLM37303"></a>
 
@@ -1310,14 +1323,14 @@ When an outdoor pyrotechnic display involves the firing to a height greater than
 
 (2) The approved handler must also—
 
-- (a) establish and have available for inspection documented procedures for the implementation of the requirements of regulations [15](#DLM36616), [16](#DLM36618), [17](#DLM36620), [18](#DLM36622), and [20](#DLM36626); and
-- (b) ensure that the documentation is provided to the level of comprehensibility required by Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md); and
+- (a) establish and have available for inspection documented procedures for the implementation of the requirements of [regulations 15](#DLM36616), [16](#DLM36618), [17](#DLM36620), [18](#DLM36622), and [20](#DLM36626); and
+- (b) ensure that the documentation is provided to the level of comprehensibility required by [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the Hazardous Substances (Identification) Regulations 2001; and
 - (c) ensure that the documentation is able to be located by the people involved in the transfer operation within 10 seconds.
 
 (3) The approved handler must also—
 
 - (a) ensure that the time during which any class 1 substance is present in the designated transfer zone is minimised; and
-- (b) ensure in every case that the time during which any class 1 substance is present in the designated transfer zone is less than 8 hours (or less than 24 hours for substances of class 1.4C, 1.4E, 1.4G, or 1.4S)
+- (b) ensure in every case that the time during which any class 1 substance is present in the designated transfer zone is less than 8 hours (or less than 24 hours for substances of class 1.4C, 1.4E, 1.4G, or 1.4S).
 
 (4) If a thunderstorm approaches the designated transfer zone, the approved handler must ensure that—
 
@@ -1328,12 +1341,13 @@ When an outdoor pyrotechnic display involves the firing to a height greater than
 
   where—
 
-  - (D) is the distance in metres
-  - (NEQ) (net quantity of class 1 substance) is the gross weight of the article less the weight of any construction materials of the article, in kilograms.
+  *D* is the distance in metres
+
+  *NEQ* (net quantity of class 1 substance) is the gross weight of the article less the weight of any construction materials of the article, in kilograms.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (3)(b) was amended, as from 28 August 2003, by regulation [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177) by inserting the words “(or less than 24 hours for substances of class 1.4C, 1.4E, 1.4G, or 1.4S)”.
+- Regulation 48(3)(b): amended, on 28 August 2003, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -1341,38 +1355,40 @@ When an outdoor pyrotechnic display involves the firing to a height greater than
 
 #### 49 Substance quantity limits within designated transfer zones
 
-(1) The approved handler in control of class 1 substances in a designated transfer zone must manage all class 1 substances present within the zone so that, should there be an unintended initiation of any or all of the class 1 substances, any place where a person may legally be present outside the zone could not be subject to more than—
+(1) The approved handler in control of class 1 substances in a designated transfer zone must manage all class 1 substances present within the zone so that, should there be an unintended initiation of any or all of the class 1 substances, any place where a person may legally be present outside the zone could not be subject to more than,—
 
 - (a) where the class 1 substance is held in a special purpose transport container of equivalent strength to a standard ISO transport container of 6 m in length and approximately 2.6 m in height,—
   - (i) a blast overpressure of 24 kPa; or
   - (ii) 80% of the heat radiation described by the following formula:
 
-    Q = 1.7 + 60 *t*<sup>-0.9</sup>
+    Q = 1.7 + 60*t* <sup>–0.9</sup>
 
     where—
 
-    - (Q) is the heat radiation measured in kilowatts per square metre
-    - (t) is the time of exposure to the heat radiation measured in seconds; or
+    *Q* is the heat radiation measured in kilowatts per square metre
+
+    *t* is the time of exposure to the heat radiation measured in seconds; or
+
   - (iii) 3 hazardous fragments per 60 m<sup>2</sup> of surface area; or
 - (b) where the class 1 substance is not held in a special purpose transport container of equivalent strength to a standard ISO transport container of 6 m in length and approximately 2.6 m in height,—
   - (i) a blast overpressure of 9 kPa; or
-  - (ii) 80% of the heat radiation described by the formula set out in paragraph [(a)(ii)](#DLM37306); or
+  - (ii) 80% of the heat radiation described by the formula set out in paragraph (a)(ii); or
   - (iii) 2 hazardous fragments per 60 m<sup>2</sup> of surface area.
 
-(2) The designated transfer zone complies with subclause [(1)](#DLM37306) if—
+(2) The designated transfer zone complies with subclause (1) if—
 
-- (a) the total quantity and type of class 1 substances are limited to meet the prescribed blast overpressure, heat radiation, and hazardous fragment limits of subclause [(1)](#DLM37306) at the boundary of the designated transfer zone; or
-- (b) the distances between the class 1 substances and the boundary of the designated transfer zone are set to meet the prescribed blast overpressure, heat radiation, and hazardous fragment limits of subclause [(1)](#DLM37306); or
-- (c) the approved handler complies with a code of practice approved by the Authority as meeting the requirements of subclause [(1)](#DLM37306).
+- (a) the total quantity and type of class 1 substances are limited to meet the prescribed blast overpressure, heat radiation, and hazardous fragment limits of subclause (1) at the boundary of the designated transfer zone; or
+- (b) the distances between the class 1 substances and the boundary of the designated transfer zone are set to meet the prescribed blast overpressure, heat radiation, and hazardous fragment limits of subclause (1); or
+- (c) the approved handler complies with a code of practice approved by the Authority as meeting the requirements of subclause (1).
 
 <a id="DLM37308"></a>
 
 #### 50 Continuation of existing quantity and distance requirements
 
-Where the designated transfer zone is a port berth that was, immediately before the commencement of these regulations, subject to a requirement given in writing by the Chief Inspector of Explosives, or a requirement in bylaws made under the Harbours Act 1950 (being bylaws of a kind referred to in section [15](../../../act/public/1999/24-local-government-amendment-act-no-2-1999.md#DLM23554) of the [Local Government Amendment Act (No 2) 1999](../../../act/public/1999/24-local-government-amendment-act-no-2-1999.md#DLM23528)) to limit the quantities and classifications of class 1 substances that can be loaded or unloaded, and that requirement also provided for unauthorised persons to be excluded from within a specified distance from the transfer place,—
+Where the designated transfer zone is a port berth that was, immediately before the commencement of these regulations, subject to a requirement given in writing by the Chief Inspector of Explosives, or a requirement in bylaws made under the Harbours Act 1950 (being bylaws of a kind referred to in [section 15](../../../act/public/1999/24-local-government-amendment-act-no-2-1999.md#DLM23554) of the Local Government Amendment Act (No 2) 1999) to limit the quantities and classifications of class 1 substances that can be loaded or unloaded, and that requirement also provided for unauthorised persons to be excluded from within a specified distance from the transfer place,—
 
 - (a) that requirement continues to apply for a period of 5 years from that commencement; and
-- (b) regulation [49](#DLM37306) does not apply for that period.
+- (b) [regulation 49](#DLM37306) does not apply for that period.
 
 ### Transportation of class 1 substances
 
@@ -1380,7 +1396,7 @@ Where the designated transfer zone is a port berth that was, immediately before 
 
 #### 51 Transportation by road or rail of class 1 substances
 
-(1) The person in charge of any transportation on public roads or by rail of a class 1 substance must ensure that an enforcement officer appointed by the New Zealand Transport Agency or the Commissioner of Police for the enforcement functions described in section [97(c)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384649) or [(d)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384649) of the Act—
+(1) The person in charge of any transportation on public roads or by rail of a class 1 substance must ensure that an enforcement officer appointed by the New Zealand Transport Agency or the Commissioner of Police for the enforcement functions described in [section 97(c) or (d)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384649) of the Act—
 
 - (a) is notified, at least 24 hours before departure on the first occasion of transport by a new route, of—
   - (i) the intended time and the intended route of transportation; and
@@ -1389,16 +1405,16 @@ Where the designated transfer zone is a port berth that was, immediately before 
 
 (2) When a class 1 substance is being transported on public roads or by rail, the person in charge of the transportation must ensure that, during transportation,—
 
-- (a) the substance is under the personal control of an approved handler, or secured as required in regulation [22](#DLM36633); and
-- (b) the requirements of regulations [15](#DLM36616), [16](#DLM36618), [17](#DLM36620), and [21](#DLM36631) are met by the vehicle itself and by any arrangements for stowing the explosives in the vehicle; and
-- (ba) in addition to the fire extinguisher requirements of Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) of the [Hazardous Substances (Emergency Management) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md), a 9 l foam fire extinguisher is present on the vehicle; and
+- (a) the substance is under the personal control of an approved handler, or secured as required in [regulation 22](#DLM36633); and
+- (b) the requirements of [regulations 15](#DLM36616), [16](#DLM36618), [17](#DLM36620), and [21](#DLM36631) are met by the vehicle itself and by any arrangements for stowing the explosives in the vehicle; and
+- (ba) in addition to the fire extinguisher requirements of [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) of the Hazardous Substances (Emergency Management) Regulations 2001, a 9 l foam fire extinguisher is present on the vehicle; and
 - (c) only persons necessary for the transportation or implementation of emergency procedures are in the vehicle or the train, provided that when quantities greater than 250 kg (gross weight) of substances in class 1.1, 1.2, 1.3 or 1.5 are carried in a vehicle, a minimum of 2 persons are present; and
 - (d) the maximum quantity of class 1 substances on a vehicle or rail wagon is within the safe load limit for that vehicle or rail wagon, provided that, where the substances are transported in a special purpose transport container, the quantity is not greater than the quantity that can be contained in 1 standard ISO transport container of 6 m in length and approximately 2.6 m in height; and
 - (e) there are separation distances between—
   - (i) vehicles in convoy carrying class 1 substances; or
   - (ii) rail wagons on the same train carrying class 1 substances,—
 
-    so that any unintended detonation or deflagration in one vehicle or rail wagon cannot transmit more than the pressure shock specified in regulation [15](#DLM36616) to any following or preceding vehicle or rail wagon carrying class 1 substances; and
+  so that any unintended detonation or deflagration in one vehicle or rail wagon cannot transmit more than the pressure shock specified in [regulation 15](#DLM36616) to any following or preceding vehicle or rail wagon carrying class 1 substances; and
 
 - (f) each driver of any vehicle in convoy carrying class 1 substances is verbally instructed as to the separation distance and provided with a written copy of the separation distance.
 
@@ -1406,35 +1422,35 @@ Where the designated transfer zone is a port berth that was, immediately before 
 
 (4) In no circumstances may a class 1.1A substance be transported on a public road or by rail.
 
-(5) Nothing in this regulation or regulation [52](#DLM37317) applies to the transportation of any class 1 (other than class 1.1A) substance in amounts equal to or less than the quantities specified for the relevant classification in table 6 in Schedule [2](#DLM38860).
+(5) Nothing in this regulation or [regulation 52](#DLM37317) applies to the transportation of any class 1 (other than class 1.1A) substance in amounts equal to or less than the quantities specified for the relevant classification in table 6 of [Schedule 2](#DLM38860).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 51(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subclause (1) was amended, as from 1 December 2004, by section [19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word “Safety”. *See* sections [20 to 22](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
-- Subclause (2)(b) was substituted, as from 28 August 2003, by regulation [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
-- Subclause (2)(ba) was inserted, as from 28 August 2003, by regulation [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
-- Subclause (2)(c) was substituted, as from 28 August 2003, by regulation [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 51(1): amended, on 1 December 2004, by [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Regulation 51(2)(b): substituted, on 28 August 2003, by [regulation 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 51(2)(ba): inserted, on 28 August 2003, by [regulation 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 51(2)(c): substituted, on 28 August 2003, by [regulation 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
 <a id="DLM37315"></a>
 
-#### 51A Acceptable means of compliance with regulation [51(2)(b)](#DLM37310)
+#### 51A Acceptable means of compliance with regulation 51(2)(b)
 
-An acceptable means of meeting the requirements of regulation [51(2)(b)](#DLM37310) is—
+An acceptable means of meeting the requirements of [regulation 51(2)(b)](#DLM37310) is—
 
 - (a) for vehicles carrying more than 50 kg (gross weight) of substances in classes 1.1B or 1.2B, or more than 250 kg (gross weight) of substances in classes 1.1 (other than 1.1B), 1.2 (other than 1.2B), or 1.3, a vehicle for which—
   - (i) the whole of the exhaust pipe, and the fuel tank containing fuels with a flash point less than 60ºC, is separated from the class 1 substances by a fire-resisting screen; and
   - (ii) the underside of the tray holding the class 1 substances and the area at the front of the tray facing the cab is covered with 1.5 mm iron sheet, or the cab itself is of fire-resisting construction; and
   - (iii) the tray is constructed of material unable to generate a spark and is enclosed:
-- (b) for vehicles carrying more than 250 kg (gross weight) of substances in classes 1.1B or 1.2B, or more than 2 000 kg (gross weight) of substances in classes 1.1 (other than 1.1B), 1.2 (other than 1.2B), or 1.3, a vehicle for which, in addition to the requirements under applicable under paragraph [(a)](#DLM37315):
+- (b) for vehicles carrying more than 250 kg (gross weight) of substances in classes 1.1B or 1.2B, or more than 2 000 kg (gross weight) of substances in classes 1.1 (other than 1.1B), 1.2 (other than 1.2B), or 1.3, a vehicle for which, in addition to the requirements under applicable under paragraph (a):
   - (i) the substances are contained in a standard ISO transport container that is fixed to the vehicle by locked twist locks; or
   - (ii) the substances are enclosed in a solid walled vehicle with a locked door.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 51A was inserted, as from 28 August 2003, by regulation [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 51A: inserted, on 28 August 2003, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -1447,7 +1463,7 @@ An acceptable means of meeting the requirements of regulation [51(2)(b)](#DLM373
 (2) If a road vehicle transporting a class 1 substance is stopped for any reason,—
 
 - (a) the duration of the stop must be minimised; and
-- (b) during the stop, the substance must be managed according to the requirements for Level 3 emergency management planning as required under Part [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) of the [Hazardous Substances (Emergency Management) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md).
+- (b) during the stop, the substance must be managed according to the requirements for Level 3 emergency management planning as required under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) of the Hazardous Substances (Emergency Management) Regulations 2001.
 
 (3) This regulation is subject to the provisions of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) and the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), and regulations and rules made under those Acts.
 
@@ -1455,7 +1471,7 @@ An acceptable means of meeting the requirements of regulation [51(2)(b)](#DLM373
 
 #### 52A Exemptions from transportation requirements for certain substances
 
-Regulations [51](#DLM37310) and [52](#DLM37317) do not apply to the following substances:
+[Regulations 51](#DLM37310) and [52](#DLM37317) do not apply to the following substances:
 
 - (a) safety ammunition, including pre-primed cartridges and primers, of class 1.4S:
 - (b) airbag initiators and seatbelt pretensioners of class 1.4G or 1.4S:
@@ -1466,7 +1482,7 @@ Regulations [51](#DLM37310) and [52](#DLM37317) do not apply to the following su
 
 <details><summary>Amendment history</summary>
 
-- Regulation 52A was inserted, as from 28 August 2003, by regulation [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Regulation 52A: inserted, on 28 August 2003, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -1474,73 +1490,71 @@ Regulations [51](#DLM37310) and [52](#DLM37317) do not apply to the following su
 
 ## Part 4 Controls on class 2, 3, and 4 hazardous substances
 
-### Controls on intended combustion of class 2, 3, and 4 substances
-
 <a id="DLM37322"></a>
 
-#### 53 General outline of Part [4](#DLM37320)
+#### 53 General outline of Part 4
 
 The controls on class 2, 3, and 4 hazardous substances comprise—
 
-- (a) general controls on class 2, 3, and 4 substances, as set out in regulations [54 to 76](#DLM37325); and
-- (b) controls on places where class 2, 3, and 4 substances may be, as set out in regulations [77 to 83](#DLM38029)
+- (a) general controls on class 2, 3, and 4 substances, as set out in [regulations 54 to 76](#DLM37325); and
+- (b) controls on places where class 2, 3, and 4 substances may be, as set out in [regulations 77 to 83](#DLM38029).
 - (c) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (b) was amended, as from 26 March 2004, by regulation [3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by revoking the expression “; and”.
-- Paragraph (c) was revoked, as from 26 March 2004, by regulation [3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 53(b): amended, on 26 March 2004, by [regulation 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 53(c): revoked, on 26 March 2004, by [regulation 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
 <a id="DLM37325"></a>
 
-#### 54 Definitions specific to Part [4](#DLM37320)
+#### 54 Definitions specific to Part 4
 
-(1) In this Part, unless the context otherwise requires,—
+In this Part, unless the context otherwise requires,—
 
 **AS** refers to the Australian standard
 
-**AS 2380.1: 1989** means the Australian standard on Electrical equipment for explosive atmospheres—Explosion protection techniques, Part 1: General requirements
+**AS 2380.1: 1989** means the Australian standard on *Electrical equipment for explosive atmospheres—Explosion protection techniques, Part 1: General requirements*
 
-**AS 2430.1: 1987** means the Australian standard on Classification of hazardous areas Part 1: Explosive gas atmospheres
+**AS 2430.1: 1987** means the Australian standard on *Classification of hazardous areas Part 1: Explosive gas atmospheres*
 
 **AS/NZS** refers to the Joint Australian and New Zealand Standard
 
-**AS/NZS 1020: 1995** means the standard on The control of undesirable static electricity
+**AS/NZS 1020: 1995** means the standard on *The control of undesirable static electricity*
 
-**AS/NZS 2381.1: 1999** means the standard on Electrical equipment for explosive atmospheres—Selection, installation and maintenance, Part 1: General requirements
+**AS/NZS 2381.1: 1999** means the standard on *Electrical equipment for explosive atmospheres—Selection, installation and maintenance, Part 1: General requirements*
 
-**AS/NZS 2430.3** refers to the following
+**AS/NZS 2430.3** refers to the following:
 
-- (a) AS/NZS 2430.3:1 1997 Classification of hazardous areas: examples of area classification: General:
-- (b) AS/NZS 2430.3:2 1997 Classification of hazardous areas: examples of area classification: Vehicle workshops, vehicle parking, fuel dispensing stations and aircraft hangars:
-- (c) AS/NZS 2430.3:3 1997 Classification of hazardous areas: examples of area classification: Flammable liquids:
-- (d) AS/NZS 2430.3:4 1997 Classification of hazardous areas: examples of area classification: Flammable gases:
-- (e) AS/NZS 2430.3:5 1997 Classification of hazardous areas: examples of area classification: Refineries and major installations:
-- (f) AS/NZS 2430.3:6 1997 Classification of hazardous areas: examples of area classification: Laboratories including fume cupboards and flammable medical agents:
-- (g) AS/NZS 2430.3:7 1997 Classification of hazardous areas: examples of area classification: Landfill gas, sewage treatment and sewage pumping plants:
-- (h) AS/NZS 2430.3:8 1997 Classification of hazardous areas: examples of area classification: Surface coatings and adhesives:
-- (i) AS/NZS 2430.3:9 1997 Classification of hazardous areas: examples of area classification: Miscellaneous
+- (a) AS/NZS 2430.3:1 1997 *Classification of hazardous areas: examples of area classification: General*:
+- (b) AS/NZS 2430.3:2 1997 *Classification of hazardous areas: examples of area classification: Vehicle workshops, vehicle parking, fuel dispensing stations and aircraft hangars*:
+- (c) AS/NZS 2430.3:3 1997 *Classification of hazardous areas: examples of area classification: Flammable liquids*:
+- (d) AS/NZS 2430.3:4 1997 *Classification of hazardous areas: examples of area classification: Flammable gases*:
+- (e) AS/NZS 2430.3:5 1997 *Classification of hazardous areas: examples of area classification: Refineries and major installations*:
+- (f) AS/NZS 2430.3:6 1997 *Classification of hazardous areas: examples of area classification: Laboratories including fume cupboards and flammable medical agents*:
+- (g) AS/NZS 2430.3:7 1997 *Classification of hazardous areas: examples of area classification: Landfill gas, sewage treatment and sewage pumping plants*:
+- (h) AS/NZS 2430.3:8 1997 *Classification of hazardous areas: examples of area classification: Surface coatings and adhesives*:
+- (i) AS/NZS 2430.3:9 1997 *Classification of hazardous areas: examples of area classification: Miscellaneous*
 
-**AS/NZS 4360: 1999** means the standard on Risk Management
+**AS/NZS 4360: 1999** means the standard on *Risk Management*
 
-**AS/NZS Draft Standard 9832.CDR** refers to the draft standard on The storage and handling of class 4 dangerous goods
+**AS/NZS Draft Standard 9832.CDR** refers to the draft standard on *The storage and handling of class 4 dangerous goods*
 
 **ASTM**, when followed by numbers, means the document identified by those numbers that is published by the American Society of Testing and Materials
 
 **auto-ignition temperature**, in relation to any class 2.1.1, 2.1.2, or 3.1 substances, means the minimum temperature at which a mixture of flammable vapour and air, or gas and air, is marginally self-igniting when tested in accordance with—
 
-- (a) ASTM Standard E 659-78 (1978; reconfirmed 1994) Standard test method for Autoignition Temperature of Liquid Chemicals; or
-- (b) AS 1896 (1976) Gas vapour ignition: Ignition Temperature; or
-- (c) IEC 79-4 (1975) Method of test for ignition temperature
+- (a) ASTM Standard E 659-78 (1978; reconfirmed 1994) *Standard test method for Autoignition Temperature of Liquid Chemicals*; or
+- (b) AS 1896 (1976) *Gas vapour ignition: Ignition Temperature*; or
+- (c) IEC 79-4 (1975) *Method of test for ignition temperature*
 
 **compatible**, in relation to a class 2, 3, or 4 substance or material, means that, in the absence of an ignition source, that substance or material—
 
 - (a) is chemically inert in relation to another class 2, 3, or 4 substance for the range of temperatures and pressures at which the substances are brought into contact; or
 - (b) if the substance or material does react with the other class 2, 3, or 4 substance, it does so in a way that does not cause or contribute to a fire or explosion; or
 - (c) when mixed with another class 2, 3, or 4 substance, does not lead to a substance of a different hazardous property, or type or degree of hazard; or
-- (d) is not listed as incompatible in table 1 in Schedule [3](#DLM38876)
+- (d) is not listed as incompatible in table 1 of [Schedule 3](#DLM38876)
 
 **fuel gas** means any fuel that is supplied through pipes or in containers and is a gas at 15°C and at 101.3 kPa absolute pressure; and includes—
 
@@ -1554,13 +1568,13 @@ The controls on class 2, 3, and 4 hazardous substances comprise—
 
 **modified SADT** means the SADT (self-accelerating decomposition temperature) obtained by performing a modified version of the tests for determining the SADT such that, instead of the prescribed test quantity, the intended larger quantity of the substance is used
 
-**NZS** refers to New Zealand Standard published by the Standards Association of New Zealand; and **NZS 6101.1: 1988** refers to the standard on Classification of Hazardous Areas: Part 1: Flammable Gas and Vapour Atmospheres
+**NFPA** refers to documents published by the National Fire Protection Association, Quincy, Massachusetts, USA; and **NFPA 86 (1999)** refers to the *Standard for ovens and furnaces*
 
-**NFPA** refers to documents published by the National Fire Protection Association, Quincy, Massachusetts, USA; and **NFPA 86 (1999)** refers to the Standard for ovens and furnaces
-
-**revised minimum ignition energy** means the minimum amount of ignition energy required to ignite a mixture of flammable gas, vapour, or mist in an atmosphere containing a different proportion of oxygen than standard air, when that mixture is within a flammable range
+**NZS** refers to New Zealand Standard published by the Standards Association of New Zealand; and **NZS 6101.1: 1988** refers to the standard on *Classification of Hazardous Areas: Part 1: Flammable Gas and Vapour Atmospheres*
 
 **revised auto-ignition temperature** means the minimum temperature required to ignite a mixture of flammable gas, vapour, or mist in an atmosphere containing a different proportion of oxygen than standard air, when that mixture is within a flammable range
+
+**revised minimum ignition energy** means the minimum amount of ignition energy required to ignite a mixture of flammable gas, vapour, or mist in an atmosphere containing a different proportion of oxygen than standard air, when that mixture is within a flammable range
 
 **RLEL****<sub>(O)</sub>** means revised lower explosive limit, being the concentration of flammable gas, vapour, or mist in an atmosphere containing a different proportion of oxygen than standard air, below which an explosive gas atmosphere will not be formed
 
@@ -1574,23 +1588,23 @@ The controls on class 2, 3, and 4 hazardous substances comprise—
 
 #### 55 General limits on class 2, 3, and 4 substances
 
-(1) Where a class 2, 3, or 4 substance is present at a place in a quantity that exceeds that specified for the relevant substance in table 4 in Schedule [3](#DLM38876) for more than—
+Where a class 2, 3, or 4 substance is present at a place in a quantity that exceeds that specified for the relevant substance in table 4 of [Schedule 3](#DLM38876) for more than—
 
 - (a) 18 hours if the substance is not subject to the tracking provisions of the [Hazardous Substances (Tracking) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/120-hazardous-substances-tracking-regulations-2001.md); or
 - (b) 2 hours if the substance is subject to the tracking provisions of those regulations,—
 
-  that substance must be held at a hazardous substance location or, if applicable, at a transit depot.
+that substance must be held at a hazardous substance location or, if applicable, at a transit depot.
 
 <a id="DLM37378"></a>
 
 #### 56 Certain class 2, 3, and 4 substances to be under control of approved handlers
 
-(1) Class 2, 3, and 4 substances that are listed in table 2 in Schedule [3](#DLM38876) must, when in quantities greater than those listed in that table, be—
+(1) Class 2, 3, and 4 substances that are listed in table 2 of [Schedule 3](#DLM38876) must, when in quantities greater than those listed in that table, be—
 
 - (a) under the personal control of an approved handler; or
 - (b) unless otherwise provided in these regulations,—
-  - (i) be secured to the standard of security specified in regulation [74](#DLM38019), in the case of class 4.1.2A, 4.1.213, 4.1.2C, or 4.1.2D substances; or
-  - (ii) be able to be secured so that a person cannot gain access to the substances without tools, keys, or any other device used for operating locks, in the case of any other class 2, 3, or 4 substance
+  - (i) be secured to the standard of security specified in [regulation 74](#DLM38019), in the case of class 4.1.2A, 4.1.2B, 4.1.2C, or 4.1.2D substances; or
+  - (ii) be able to be secured so that a person cannot gain access to the substances without tools, keys, or any other device used for operating locks, in the case of any other class 2, 3, or 4 substance.
 
 (2) Class 2, 3, and 4 substances required to be under the personal control of an approved handler may however be handled by a person who is not an approved handler if—
 
@@ -1600,8 +1614,8 @@ The controls on class 2, 3, and 4 hazardous substances comprise—
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(b) was substituted, as from 26 March 2004, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
-- Subclause (2)(a) was revoked, as from 26 March 2004, by regulation [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 56(1)(b): substituted, on 26 March 2004, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 56(2)(a): revoked, on 26 March 2004, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -1611,7 +1625,7 @@ The controls on class 2, 3, and 4 hazardous substances comprise—
 
 (1) The controls imposed on any fuel gas supplied or used in a distribution system, gas installation, or gas applicance subject to the [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md#DLM285411) are the controls imposed under regulations made under that Act.
 
-(2) For the purposes of subclause [(1)](#DLM37381), the terms **distribution system**, **gas installation**, and **gas appliance** have the same meanings as in the [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md#DLM285411).
+(2) For the purposes of subclause (1), the terms **distribution system**, **gas installation**, and **gas appliance** have the same meanings as in the [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md#DLM285411).
 
 ### Controls on class 2.1.1, 2.1.2, and 3.1 substances
 
@@ -1619,15 +1633,15 @@ The controls on class 2, 3, and 4 hazardous substances comprise—
 
 #### 58 Requirement to establish a hazardous atmosphere zone
 
-At any place containing class 2.1.1A, 2.1.1B, 2.1.2A, 3.1A, 3.1B, or 3.1C substances in quantities in excess of those specified in table 3 in Schedule [3](#DLM38876), the person in charge of the substances must ensure that a hazardous atmosphere zone is established that complies with—
+At any place containing class 2.1.1A, 2.1.1B, 2.1.2A, 3.1A, 3.1B, or 3.1C substances in quantities in excess of those specified in table 3 of [Schedule 3](#DLM38876), the person in charge of the substances must ensure that a hazardous atmosphere zone is established that complies with—
 
 - (a) AS/NZS 2430.3; or
 - (b) AS 2430.1: 1987 and NZS 6101.1: 1988; or
-- (c) a code of practice approved by the Authority that specifies hazardous atmosphere zones equivalent to the requirements specified in paragraphs [(a)](#DLM37386) and [(b)](#DLM37386) and takes into account the risk of the presence of flammable materials.
+- (c) a code of practice approved by the Authority that specifies hazardous atmosphere zones equivalent to the requirements specified in paragraphs (a) and (b) and takes into account the risk of the presence of flammable materials.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 58 was amended, as from 26 March 2004, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by substituting the expression “2.1.1A, 2.1.1B, 2.1.2A” for the expression “2.1.1”.
+- Regulation 58: amended, on 26 March 2004, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -1643,21 +1657,20 @@ At any place containing class 2.1.1A, 2.1.1B, 2.1.2A, 3.1A, 3.1B, or 3.1C substa
 
 (4) If electrical equipment is installed on any train, locomotive, tram, or trolley bus, the controls imposed on that electrical equipment under the Act are the same controls as are included in those parts of the following enactments that relate to hazardous areas:
 
-- (a) the Land Transport Act 1998 or the regulations or the rules made under that Act:
-- (b) the Transport Services Licensing Act 1989 or the regulations or the rules made under that Act.
+- (a) the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612) or the regulations or the rules made under that Act:
+- (b) the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) or the regulations or the rules made under that Act.
 
 (5) Where any electrical equipment is installed on an aircraft that is under the jurisdiction of the Civil Aviation Rules, the controls imposed on that electrical equipment under the Act are the same controls as are included in those parts of the Civil Aviation Rules that relate to hazardous areas.
 
 (6) Where any electrical equipment is used within a hazardous atmosphere zone around an aircraft but is not installed on the aircraft, the controls imposed on that electrical equipment under the Act are the same controls as are included in those parts of the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857), and regulations, codes, and standards made or recognised under that Act, that relate to hazardous areas.
 
-(7) For the purposes of subclause [(1)](#DLM37388), the terms **electrical installation**, **electrical appliance**, and **hazardous area** have the meanings given to them in the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857).
+(7) For the purposes of subclause (1), the terms **electrical installation**, **electrical appliance**, and **hazardous area** have the meanings given to them in the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857).
 
-(8) For the purposes of subclause [(2)](#DLM37388), the terms **electrical system** and **gassy mine** have the meanings given to them in the [Health and Safety in Employment (Mining—Underground) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/331-health-and-safety-in-employment-miningunderground-regulations-1999.md).
+(8) For the purposes of subclause (2), the terms **electrical system** and **gassy mine** have the meanings given to them in the [Health and Safety in Employment (Mining—Underground) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/331-health-and-safety-in-employment-miningunderground-regulations-1999.md).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 59(4): substituted, on 1 October 2007, by [section 95(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Subclause (4) was amended, as from 20 July 2005, by section [103(4)](../../../act/public/2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by inserting the words “or the Railways Act 2005 or rules made under the Land Transport Act 1998” after the expression “Transport Services Licensing Act 1989”. *See* sections [105](../../../act/public/2005/37-railways-act-2005.md#DLM343103) to [111](../../../act/public/2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
 
 </details>
 
@@ -1667,20 +1680,20 @@ At any place containing class 2.1.1A, 2.1.1B, 2.1.2A, 3.1A, 3.1B, or 3.1C substa
 
 (1) Unless a class 2.1.1, 2.1.2, or 3.1 substance is intentionally burned, in circumstances where any air or oxygen is present with such a substance the person in charge of the substance must—
 
-- (a) elect to manage the substance under the sets of conditions specified in any one of regulations [61](#DLM37399), [63](#DLM38002), [65](#DLM38005), [67](#DLM38007), and [69](#DLM38009); and
-- (b) where regulation [61](#DLM37399) is elected, manage the substance under the conditions specified in subclause [(2)](#DLM37399) or subclause [(6)](#DLM37399) of that regulation; and
-- (c) where regulation [63](#DLM38002) is elected, manage the substance under the conditions specified in either subclause [(3)](#DLM38002) or subclause [(4)](#DLM38002) of that regulation; and
-- (d) where regulation [65](#DLM38005) is elected, manage the substance under the conditions specified in either subclause [(3)](#DLM38005) or subclause [(4)](#DLM38005) of that regulation; and
+- (a) elect to manage the substance under the sets of conditions specified in any one of [regulations 61](#DLM37399), [63](#DLM38002), [65](#DLM38005), [67](#DLM38007), and [69](#DLM38009); and
+- (b) where [regulation 61](#DLM37399) is elected, manage the substance under the conditions specified in subclause (2) or subclause (6) of that regulation; and
+- (c) where [regulation 63](#DLM38002) is elected, manage the substance under the conditions specified in either subclause (3) or subclause (4) of that regulation; and
+- (d) where [regulation 65](#DLM38005) is elected, manage the substance under the conditions specified in either subclause (3) or subclause (4) of that regulation; and
 - (e) ensure that the requirements of the chosen regulation are complied with in full; and
 - (f) record which regulation the substance is being managed under, and have that record available for inspection.
 
-(2) Despite the requirements of regulation [56](#DLM37378), any person handling a class 2.1.1, 2.1.2, or 3.1 substance under any of regulations [63(4)](#DLM38002), [65](#DLM38005), [67](#DLM38007), and [69](#DLM38009) must be an approved handler for that substance.
+(2) Despite the requirements of [regulation 56](#DLM37378), any person handling a class 2.1.1, 2.1.2, or 3.1 substance under any of [regulations 63(4)](#DLM38002), [65](#DLM38005), [67](#DLM38007), and [69](#DLM38009) must be an approved handler for that substance.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 26 March 2004, by regulation [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by omitting the words “to be”.
-- Subclause (1)(b) was substituted, as from 26 March 2004, by regulation [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
-- Subclause (2) was amended, as from 26 March 2004, by regulation [6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by omitting the expression “61,”.
+- Regulation 60(1): amended, on 26 March 2004, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 60(1)(b): substituted, on 26 March 2004, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 60(2): amended, on 26 March 2004, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -1688,15 +1701,15 @@ At any place containing class 2.1.1A, 2.1.1B, 2.1.2A, 3.1A, 3.1B, or 3.1C substa
 
 #### 61 Circumstances involving control of ignition sources available to class 2.1.1, 2.1.2, and 3.1 substances
 
-(1) Every person who elects under regulation [60(1)](#DLM37395) to manage under this regulation a class 2.1.1, 2.1.2, or 3.1 substance by controlling ignition sources (but not the proportion of flammable vapour or gas to air) must ensure that in any place the substance is located the requirements of this regulation are met.
+(1) Every person who elects under [regulation 60(1)](#DLM37395) to manage under this regulation a class 2.1.1, 2.1.2, or 3.1 substance by controlling ignition sources (but not the proportion of flammable vapour or gas to air) must ensure that in any place the substance is located the requirements of this regulation are met.
 
 (2) Where a class 2.1.1, 2.1.2, or 3.1 substance is within any hazardous atmosphere zone,—
 
 - (a) the temperature of the substance and the temperature of any surface in contact with the substance must not exceed 80% of the auto-ignition temperature in °C for that substance; and
 - (b) any permanently fixed equipment or part of such equipment or containers must be effectively electrically bonded and earthed so that the maximum resistance to earth is—
   - (i) 1 MΩ, for components that have an electrical resistance greater than or equal to 1 MΩ; and
-  - (ii) 10Ω, for components that have an electrical resistance of between 10Ω and 1 MΩ; and
-- (c) the substance must be managed under 1 of the 3 sets of conditions set out in subclauses [(3)](#DLM37399), [(4)](#DLM37399), and [(5)](#DLM37399) respectively.
+  - (ii) 10 Ω, for components that have an electrical resistance of between 10 Ω and 1 MΩ; and
+- (c) the substance must be managed under one of the 3 sets of conditions set out in subclauses (3), (4), and (5) respectively.
 
 (3) SET OF CONDITIONS 1:
 
@@ -1705,11 +1718,11 @@ There must be no ignition source present, unless it can be shown that any releas
 (4) SET OF CONDITIONS 2:
 
 - (a) there must be no ignition source present, unless it can be shown that any release of spark energy would transfer to the mixture of vapour or gas to air less than 25% of the minimum ignition energy of the substance in air; and
-- (b) persons managing substances with flammable properties in accordance with paragraph [(a)](#DLM37399) must operate in accordance with a code of practice approved under section [78](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384481) of the Act as meeting the requirements of that paragraph for the purposes of this subclause.
+- (b) persons managing substances with flammable properties in accordance with paragraph (a) must operate in accordance with a code of practice approved under [section 78](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384481) of the Act as meeting the requirements of that paragraph for the purposes of this subclause.
 
 (5) SET OF CONDITIONS 3:
 
-In any situation except situations covered by regulation [59](#DLM37388), any ignition source located in a hazardous atmosphere zone must be protected in such a way that, in the circumstances in which it is installed (including the presence of dust and particulate matter), it cannot ignite any gas/air mixture or vapour/air mixture formed from the substances present.
+In any situation except situations covered by [regulation 59](#DLM37388), any ignition source located in a hazardous atmosphere zone must be protected in such a way that, in the circumstances in which it is installed (including the presence of dust and particulate matter), it cannot ignite any gas/air mixture or vapour/air mixture formed from the substances present.
 
 (6) At any place where the quantity of class 2.1.1, 2.1.2, or 3.1 substances present is not sufficient to require the establishment of a hazardous atmosphere zone but where—
 
@@ -1723,20 +1736,20 @@ then the following requirements apply:
 
 <a id="DLM38000"></a>
 
-#### 62 Methods of complying with regulation [61](#DLM37399)
+#### 62 Methods of complying with regulation 61
 
-(1) In the case of an electrical ignition source, compliance with 1 of, or where applicable a combination of, the explosion-protection techniques listed in table 2.1 of AS 2380.1: 1989 meets the requirements of regulation [61(5)](#DLM37399).
+(1) In the case of an electrical ignition source, compliance with 1 of, or where applicable a combination of, the explosion-protection techniques listed in table 2.1 of AS 2380.1: 1989 meets the requirements of [regulation 61(5)](#DLM37399).
 
-(2) The requirements of regulation [61(2)(a)](#DLM37399) are met if either—
+(2) The requirements of [regulation 61(2)(a)](#DLM37399) are met if either—
 
-- (a) there is compliance with section 2.4.3 of AS/NZS 2381.1: 1999 relating to the matters described in regulation [61(2)(a)](#DLM37399); or
-- (b) any equipment and any surface in contact with the substance conform to the temperatures given in table 5 in Schedule [3](#DLM38876), and the temperature of the substance is kept below 40°C.
+- (a) there is compliance with section 2.4.3 of AS/NZS 2381.1: 1999 relating to the matters described in [regulation 61(2)(a)](#DLM37399); or
+- (b) any equipment and any surface in contact with the substance conform to the temperatures given in table 5 of [Schedule 3](#DLM38876), and the temperature of the substance is kept below 40°C.
 
-(3) Compliance with AS/NZS 1020: 1995 meets the requirement of regulation [61(2)(b)](#DLM37399) for the dissipation of static electricity from components that have an electrical resistance of between 10 Ω and 1 MΩ.
+(3) Compliance with AS/NZS 1020: 1995 meets the requirement of [regulation 61(2)(b)](#DLM37399) for the dissipation of static electricity from components that have an electrical resistance of between 10 Ω and 1 MΩ.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 26 March 2004, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by substituting the words “In the case of an electrical ignition source, compliance” for the word “Compliance”.
+- Regulation 62(1): amended, on 26 March 2004, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -1744,49 +1757,49 @@ then the following requirements apply:
 
 #### 63 Circumstances involving control of both proportion of vapour or gas to air and amount of energy available
 
-(1) Every person who elects under regulation [60(1)](#DLM37395) to manage under this regulation a class 2.1.1, 2.1.2, or 3.1 substance by controlling both the proportion of flammable vapour or flammable gas to air, and the amount of energy available, must ensure that in any place the substance is located the requirements of this regulation are met.
+(1) Every person who elects under [regulation 60(1)](#DLM37395) to manage under this regulation a class 2.1.1, 2.1.2, or 3.1 substance by controlling both the proportion of flammable vapour or flammable gas to air, and the amount of energy available, must ensure that in any place the substance is located the requirements of this regulation are met.
 
-(2) A class 2.1.1, 2.1.2, or 3.1 substance must be managed under 1 of the 2 sets of conditions set out in subclauses [(3)](#DLM38002) and [(4)](#DLM38002) respectively.
+(2) A class 2.1.1, 2.1.2, or 3.1 substance must be managed under one of the 2 sets of conditions set out in subclauses (3) and (4) respectively.
 
 (3) SET OF CONDITIONS 1:
 
 - (a) the proportion of flammable vapour or flammable gas to air at all times must be below 25% of the LEL or above 4 times the UEL; and
 - (b) either—
   - (i) there must be no ignition source present, unless it can be shown that any release of spark energy would transfer to the mixture of vapour or gas to air less than 25% of the minimum ignition energy of the substance in air; or
-  - (ii) in any situation except situations covered by regulation [59](#DLM37388), any ignition source located in an area where flammable vapour or gas is present at greater than 10% of the LEL must be protected in such a way that, in the circumstances in which it is installed (including the presence of dust and particulate matter), it cannot ignite any gas/air mixture or vapour/air mixture formed from the substances present.
+  - (ii) in any situation except situations covered by [regulation 59](#DLM37388), any ignition source located in an area where flammable vapour or gas is present at greater than 10% of the LEL must be protected in such a way that, in the circumstances in which it is installed (including the presence of dust and particulate matter), it cannot ignite any gas/air mixture or vapour/air mixture formed from the substances present.
 
 (4) SET OF CONDITIONS 2:
 
 - (a) the proportion of flammable vapour to air must at all times be below 50% of the LEL; and
-- (b) there must be a system in place to continuously monitor and control the concentration of vapour to meet the requirements of paragraph [(a)](#DLM38002); and
-- (c) persons managing substances with flammable properties according to this subclause must operate in accordance with a code of practice approved under section [78](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384481) as the requirements of this subclause; and
+- (b) there must be a system in place to continuously monitor and control the concentration of vapour to meet the requirements of paragraph (a); and
+- (c) persons managing substances with flammable properties according to this subclause must operate in accordance with a code of practice approved under [section 78](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384481) as the requirements of this subclause; and
 - (d) either—
   - (i) there must be no ignition source present, unless it can be shown that any release of spark energy would transfer to the mixture of vapour or gas to air less than 50% of the minimum ignition energy of the substance in air; and there is a system in place to continuously monitor and control the amount of ignition energy present to meet the requirements of this subclause; or
-  - (ii) in any situation except situations covered by regulation [59](#DLM37388), any ignition source located in an area where flammable vapour or gas is present at greater than 10% of the LEL must be protected in such a way that, in the circumstances in which it is installed (including the presence of dust and particulate matter), it cannot ignite any gas/air mixture or vapour/air mixture formed from the substances present.
+  - (ii) in any situation except situations covered by [regulation 59](#DLM37388), any ignition source located in an area where flammable vapour or gas is present at greater than 10% of the LEL must be protected in such a way that, in the circumstances in which it is installed (including the presence of dust and particulate matter), it cannot ignite any gas/air mixture or vapour/air mixture formed from the substances present.
 
 (5) The temperature of the substance and the temperature of any surface in contact with the substance must not exceed 80% of the auto-ignition temperature for that substance.
 
-(6) At any place where a class 2.1.1A, 2.1.2A, 3.1A, 3.1B, or 3.1C substance is present in quantities greater than that specified in table 3 in Schedule [3](#DLM38876) for the relevant substance, any permanently fixed equipment or container or part of any such equipment or container must be electrically bonded and earthed so that the maximum allowable resistance to earth is—
+(6) At any place where a class 2.1.1A, 2.1.2A, 3.1A, 3.1B, or 3.1C substance is present in quantities greater than that specified in table 3 of [Schedule 3](#DLM38876) for the relevant substance, any permanently fixed equipment or container or part of any such equipment or container must be electrically bonded and earthed so that the maximum allowable resistance to earth is—
 
 - (a) 1 MΩ, for dissipation of static electricity from components that have an electrical resistance greater than or equal to 1 MΩ; and
-- (b) 10Ω, for the dissipation of static electricity from components that have an electrical resistance of less than 1 MΩ.
+- (b) 10 Ω, for the dissipation of static electricity from components that have an electrical resistance of less than 1 MΩ.
 
 <a id="DLM38003"></a>
 
-#### 64 Methods of complying with regulation [63](#DLM38002)
+#### 64 Methods of complying with regulation 63
 
-(1) In the case of an electrical ignition source, compliance with 1 of, or where applicable a combination of, the explosion-protection techniques listed in table 2.1 of AS 2380.1: 1989 meets the requirements of regulation [63(3)(b)(ii)](#DLM38002) and [(4)(d)(ii)](#DLM38002).
+(1) In the case of an electrical ignition source, compliance with 1 of, or where applicable a combination of, the explosion-protection techniques listed in table 2.1 of AS 2380.1: 1989 meets the requirements of [regulation 63(3)(b)(ii) and (4)(d)(ii)](#DLM38002).
 
-(2) The requirements of regulation [63(5)](#DLM38002) are met if either—
+(2) The requirements of [regulation 63(5)](#DLM38002) are met if either—
 
-- (a) there is compliance with section 2.4.3 of AS/NZS 2381.1: 1999 relating to the matters described in regulation [63(5)](#DLM38002); or
-- (b) any equipment and any surface in contact with the substance conform to the temperatures given in table 5 in Schedule [3](#DLM38876), and the temperature of the substance is kept below 40°C.
+- (a) there is compliance with section 2.4.3 of AS/NZS 2381.1: 1999 relating to the matters described in [regulation 63(5)](#DLM38002); or
+- (b) any equipment and any surface in contact with the substance conform to the temperatures given in table 5 of [Schedule 3](#DLM38876), and the temperature of the substance is kept below 40°C.
 
-(3) Compliance with AS/NZS 1020: 1995 is a means of meeting the requirements of regulation [63(6)](#DLM38002) for the dissipation of static electricity from components that have an electrical resistance of between 10 Ω and 1 MΩ.
+(3) Compliance with AS/NZS 1020: 1995 is a means of meeting the requirements of [regulation 63(6)](#DLM38002) for the dissipation of static electricity from components that have an electrical resistance of between 10 Ω and 1 MΩ.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 26 March 2004, by regulation [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by substituting the words “In the case of an electrical ignition source, compliance” for the word “Compliance”.
+- Regulation 64(1): amended, on 26 March 2004, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -1794,9 +1807,9 @@ then the following requirements apply:
 
 #### 65 Circumstances involving control of proportion of vapour or gas to air, but not level of energy
 
-(1) Every person who elects under regulation [60(1)](#DLM37395) to manage under this regulation a class 2.1.1, 2.1.2, or 3.1 substance by controlling the proportion of vapour or gas to air (but not the level of energy) must ensure that, in any place such a substance is located, the requirements of this regulation are met.
+(1) Every person who elects under [regulation 60(1)](#DLM37395) to manage under this regulation a class 2.1.1, 2.1.2, or 3.1 substance by controlling the proportion of vapour or gas to air (but not the level of energy) must ensure that, in any place such a substance is located, the requirements of this regulation are met.
 
-(2) A class 2.1.1, 2.1.2, or 3.1 substance must be managed under 1 of the 2 sets of conditions set out in subclauses [(3)](#DLM38005) and [(4)](#DLM38005).
+(2) A class 2.1.1, 2.1.2, or 3.1 substance must be managed under one of the 2 sets of conditions set out in subclauses (3) and (4).
 
 (3) SET OF CONDITIONS 1:
 
@@ -1807,26 +1820,26 @@ The proportion of vapour or gas to air must at all times be kept below 10% of th
 Where the proportion of vapour or gas to air may be greater than 10% of the LEL or less than 10 times the UEL,—
 
 - (a) the proportion of vapour to air must at all times be kept either below 50% of the LEL or above 2 times the UEL; and
-- (b) there must be a system in place to continuously monitor and control the concentration of vapour to meet the requirements of paragraph [(a)](#DLM38005); and
-- (c) persons managing substances with flammable properties according to this subclause must operate in accordance with a code of practice approved under section [78](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384481) of the Act as meeting the requirements of this subclause.
+- (b) there must be a system in place to continuously monitor and control the concentration of vapour to meet the requirements of paragraph (a); and
+- (c) persons managing substances with flammable properties according to this subclause must operate in accordance with a code of practice approved under [section 78](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384481) of the Act as meeting the requirements of this subclause.
 
 <a id="DLM38006"></a>
 
-#### 66 Methods of complying with regulation [65](#DLM38005)
+#### 66 Methods of complying with regulation 65
 
-Compliance with sections 5-2 and 5-4 of NFPA 86, Standard for Ovens and Furnaces, 1999, National Fire Protection Association, USA, relating to the matters described in regulation [65(4)](#DLM38005), is a means of meeting the requirements of regulation [65(4)](#DLM38005).
+Compliance with sections 5–2 and 5–4 of NFPA 86, *Standard for Ovens and Furnaces*, 1999, National Fire Protection Association, USA, relating to the matters described in [regulation 65(4)](#DLM38005), is a means of meeting the requirements of regulation 65(4).
 
 <a id="DLM38007"></a>
 
 #### 67 Circumstances where flammable vapour or gas present in atmosphere where proportion of oxygen in atmosphere (by volume) greater than 20.9%
 
-(1) Every person who elects under regulation [60(1)](#DLM37395) to manage under this regulation a flammable gas of class 2.1.1 or 2.1.2, or the flammable vapour of a class 3.1 substance, within an atmosphere where the proportion of oxygen is greater than 20.9% volume for volume, must ensure that, in any place where such a substance is located, the requirements of this regulation are met.
+(1) Every person who elects under [regulation 60(1)](#DLM37395) to manage under this regulation a flammable gas of class 2.1.1 or 2.1.2, or the flammable vapour of a class 3.1 substance, within an atmosphere where the proportion of oxygen is greater than 20.9% volume for volume, must ensure that, in any place where such a substance is located, the requirements of this regulation are met.
 
 (2) A RLEL<sub>(O)</sub> and a RUEL<sub>(O)</sub> applicable to the proportion of flammable vapour or flammable gas to oxygen present must be established by the person in charge of the substance, and—
 
 - (a) the RLEL<sub>(O)</sub> and the RUEL<sub>(O)</sub> must be available for inspection at any time; and
 - (b) at all times the proportion of vapour or gas of class 2.1.1, 2.1.2, or 3.1 substance to oxygen in the atmosphere must be either below 25% of the RLEL<sub>(O)</sub> or above 4 times the RUEL<sub>(O)</sub>; and
-- (c) to meet the requirements of paragraph [(b)](#DLM38007), there must be a system in place to continuously monitor and control—
+- (c) to meet the requirements of paragraph (b), there must be a system in place to continuously monitor and control—
   - (i) the proportion of oxygen present; and
   - (ii) the proportion of vapour or gas to oxygen present.
 
@@ -1835,32 +1848,32 @@ Compliance with sections 5-2 and 5-4 of NFPA 86, Standard for Ovens and Furnaces
 - (a) the person in charge must establish a revised minimum ignition energy for the maximum proportion of oxygen to air expected within the system, and—
   - (i) where such a revised minimum ignition energy is established, it must be available for inspection at any time; and
   - (ii) there must be no item capable of generating a flame or spark present unless it can be shown that any release of spark energy would transfer to the mixture of vapour or gas to oxygen-enriched air less than 25% of the revised minimum ignition energy; or
-- (b) in any situation except situations covered by regulation [59](#DLM37388), any ignition source located within the area where flammable vapour or gas is present must be protected in such a way that, in the circumstances in which it is installed (including the presence of dust and particulate matter), it cannot ignite any gas/air mixture or vapour/air mixture formed from the substances present.
+- (b) in any situation except situations covered by [regulation 59](#DLM37388), any ignition source located within the area where flammable vapour or gas is present must be protected in such a way that, in the circumstances in which it is installed (including the presence of dust and particulate matter), it cannot ignite any gas/air mixture or vapour/air mixture formed from the substances present.
 
 (4) A revised auto-ignition temperature must be established for the maximum proportion of oxygen to air expected to be experienced within the system, and—
 
 - (a) the revised auto-ignition temperature must be available for inspection at any time; and
 - (b) at all times the temperature of the substance and of any surface in contact with the substance must be below 80% of the revised auto-ignition temperature for that substance and oxygen level; and
-- (c) there must be a system in place to continuously monitor and control the temperature of the substance and of any surface in contact with the substance to meet the requirements of paragraph [(b)](#DLM38007).
+- (c) there must be a system in place to continuously monitor and control the temperature of the substance and of any surface in contact with the substance to meet the requirements of paragraph (b).
 
-(5) At any place where a class 2.1.1A, 2.1.2A, 3.1A, 3.1B, or 3.1C substance is present in quantities greater than that specified in table 3 in Schedule [3](#DLM38876) for the relevant substance, any permanently fixed equipment or container at the place, or part of such equipment or container, must be electrically bonded and earthed so that the maximum allowable resistance to earth is—
+(5) At any place where a class 2.1.1A, 2.1.2A, 3.1A, 3.1B, or 3.1C substance is present in quantities greater than that specified in table 3 of [Schedule 3](#DLM38876) for the relevant substance, any permanently fixed equipment or container at the place, or part of such equipment or container, must be electrically bonded and earthed so that the maximum allowable resistance to earth is—
 
 - (a) 1 MΩ, for gradual dissipation of static electricity from components that have an electrical resistance greater than or equal to 1 MΩ; and
 - (b) 10 Ω, for the dissipation of static electricity from components that have an electrical resistance of less than 1 MΩ.
 
-(6) The substance must be managed in accordance with a code of practice approved under section [78](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384481) of the Act as a method for meeting the requirements specified in subclauses [(3) to (5)](#DLM38007).
+(6) The substance must be managed in accordance with a code of practice approved under [section 78](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384481) of the Act as a method for meeting the requirements specified in subclauses (3) to (5).
 
 <a id="DLM38008"></a>
 
-#### 68 Methods of complying with regulation [67](#DLM38007)
+#### 68 Methods of complying with regulation 67
 
-Compliance with AS/NZS 1020: 1995 is a means of meeting the requirements of regulation [67(5)(b)](#DLM38007).
+Compliance with AS/NZS 1020: 1995 is a means of meeting the requirements of [regulation 67(5)(b)](#DLM38007).
 
 <a id="DLM38009"></a>
 
 #### 69 Circumstances where flammable vapour or flammable gas may be present and proportion of oxygen in atmosphere (by volume) controlled so as to be below 20.9%
 
-(1) Every person who elects under regulation [60(1)](#DLM37395) to manage under this regulation a flammable gas of class 2.1.1 or 2.1.2, or the flammable vapour of a class 3.1 substance, within an atmosphere where the proportion of oxygen present is controlled so as to be below 20.9% (by volume), must ensure that in any place where such a substance is located the requirements of this regulation are met.
+(1) Every person who elects under [regulation 60(1)](#DLM37395) to manage under this regulation a flammable gas of class 2.1.1 or 2.1.2, or the flammable vapour of a class 3.1 substance, within an atmosphere where the proportion of oxygen present is controlled so as to be below 20.9% (by volume), must ensure that in any place where such a substance is located the requirements of this regulation are met.
 
 (2) In the place, the person in charge of the substance must ensure that either—
 
@@ -1868,12 +1881,12 @@ Compliance with AS/NZS 1020: 1995 is a means of meeting the requirements of regu
 - (b) an RLEL<sub>(O)</sub> and RUEL<sub>(O)</sub> is established applicable to the range of proportions of flammable gas of class 2.1.1 or 2.1.2 to oxygen present, or flammable vapour of a class 3.1 substance to oxygen present, in which case—
   - (i) that RLEL<sub>(O)</sub> and RUEL<sub>(O)</sub> must be available for inspection at any time; and
   - (ii) at all times the proportion of vapour or gas to oxygen in the atmosphere must be either below 25% of the RLEL<sub>(O)</sub>, or above 4 times the RUEL<sub>(O)</sub>; and
-  - (iii) there must be a system in place to continuously monitor and control both the proportion of oxygen to air present, and the proportion of vapour or gas to oxygen present, to meet the requirements of subparagraph [(ii)](#DLM38009).
+  - (iii) there must be a system in place to continuously monitor and control both the proportion of oxygen to air present, and the proportion of vapour or gas to oxygen present, to meet the requirements of subparagraph (ii).
 
 (3) In the place, the person in charge of the substance must ensure that—
 
 - (a) there is no ignition source present unless it can be shown that any release of spark energy would transfer to the mixture of vapour or gas to air less than 25% of the minimum ignition energy; or
-- (b) in any situation except situations covered by regulation [59](#DLM37388), any ignition source located in the area where flammable vapour or gas is present is protected in such a way that, in the circumstances in which it is installed (including presence of dust and particulate matter), it cannot ignite any gas/air mixture or vapour/air mixture formed from the substances present.
+- (b) in any situation except situations covered by [regulation 59](#DLM37388), any ignition source located in the area where flammable vapour or gas is present is protected in such a way that, in the circumstances in which it is installed (including presence of dust and particulate matter), it cannot ignite any gas/air mixture or vapour/air mixture formed from the substances present.
 
 (4) In the place, the person in charge of the substance must ensure that either—
 
@@ -1881,29 +1894,29 @@ Compliance with AS/NZS 1020: 1995 is a means of meeting the requirements of regu
 - (b) a revised auto-ignition temperature is established for the range of proportions of oxygen expected to be present, in which case—
   - (i) the revised temperature must be available for inspection at any time; and
   - (ii) at all times the temperature of the substance and of any surface in contact with the substance must be below 80% of the revised auto-ignition temperature; and
-  - (ii) there must be a system in place to continuously monitor and control the proportion of oxygen to air present, and the temperature of the substance and the temperature of any surface in contact with the substance, to meet the requirements of subparagraph [(ii)](#DLM38009).
+  - (ii) there must be a system in place to continuously monitor and control the proportion of oxygen to air present, and the temperature of the substance and the temperature of any surface in contact with the substance, to meet the requirements of subparagraph (ii).
 
-(5) At any place where a class 2.1.1A, 2.1.2A, 3.1A, 3.1B, or 3.1C substance is present in quantities greater than that specified in table 3 in Schedule [3](#DLM38876) for the relevant substance, any permanently fixed equipment or container at the place, or part of any such equipment or container, must be electrically bonded and earthed, so that the maximum allowable resistance to earth is—
+(5) At any place where a class 2.1.1A, 2.1.2A, 3.1A, 3.1B, or 3.1C substance is present in quantities greater than that specified in table 3 of [Schedule 3](#DLM38876) for the relevant substance, any permanently fixed equipment or container at the place, or part of any such equipment or container, must be electrically bonded and earthed, so that the maximum allowable resistance to earth is—
 
 - (a) 1 MΩ, for dissipation of static electricity from components that have an electrical resistance greater than or equal to 1 MΩ; and
 - (b) 10 Ω, for the dissipation of static electricity from components that have an electrical resistance of less than 1 MΩ.
 
 <a id="DLM38010"></a>
 
-#### 70 Methods of complying with regulation [69](#DLM38009)
+#### 70 Methods of complying with regulation 69
 
-(1) In the case of an electrical ignition source, compliance with any 1 of the explosion-protection techniques, or a combination of explosion-protection techniques, listed in table 2.1 of AS 2380.1: 1989 relating to matters described in regulation [69(3)(b)](#DLM38009) are a means of meeting the requirements of regulation [69(3)(b)](#DLM38009).
+(1) In the case of an electrical ignition source, compliance with any one of the explosion-protection techniques, or a combination of explosion-protection techniques, listed in table 2.1 of AS 2380.1: 1989 relating to matters described in [regulation 69(3)(b)](#DLM38009) are a means of meeting the requirements of regulation 69(3)(b).
 
-(2) The requirements of regulation [69(4)](#DLM38009) are met if either—
+(2) The requirements of [regulation 69(4)](#DLM38009) are met if either—
 
-- (a) there is compliance with section 2.4.3 of AS/NZS 2381.1: 1999 relating to the matters described in regulation [69(4)](#DLM38009); or
-- (b) any equipment and any surface in contact with the substance conform to the temperatures given in table 5 in Schedule [3](#DLM38876), and the temperature of the substance is kept below 40°C.
+- (a) there is compliance with section 2.4.3 of AS/NZS 2381.1: 1999 relating to the matters described in [regulation 69(4)](#DLM38009); or
+- (b) any equipment and any surface in contact with the substance conform to the temperatures given in table 5 of [Schedule 3](#DLM38876), and the temperature of the substance is kept below 40°C.
 
-(3) Compliance with AS/NZS 1020: 1995 is a means of meeting the requirements of regulation [69(5)(b)](#DLM38009).
+(3) Compliance with AS/NZS 1020: 1995 is a means of meeting the requirements of [regulation 69(5)(b)](#DLM38009).
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 26 March 2004, by regulation [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by substituting the words “In the case of an electrical ignition source, compliance” for the word “Compliance”.
+- Regulation 70(1): amended, on 26 March 2004, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -1917,7 +1930,7 @@ Except where the ignition of the substance is intended, no class 3.2 or 4 substa
 
 <details><summary>Amendment history</summary>
 
-- Regulation 71 was substituted, as from 26 March 2004, by regulation [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 71: substituted, on 26 March 2004, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -1925,12 +1938,12 @@ Except where the ignition of the substance is intended, no class 3.2 or 4 substa
 
 #### 72 Specific limits on temperature
 
-(1) In any place where a class 3.2, 4.1.1, 4.1.3, 4.2, or 4.3 substance is present, including in or on any motor vehicle, ship, or aircraft, the temperature of the substance must not exceed the control temperature specified in table 6 in Schedule [3](#DLM38876) unless ignition of the substance is intended.
+(1) In any place where a class 3.2, 4.1.1, 4.1.3, 4.2, or 4.3 substance is present, including in or on any motor vehicle, ship, or aircraft, the temperature of the substance must not exceed the control temperature specified in table 6 of [Schedule 3](#DLM38876) unless ignition of the substance is intended.
 
 (2) In any place where a class 4.1.2 substance is present, there must be a temperature control plan and system in place that—
 
 - (a) monitors and controls the temperature of the space in which the substance is located; and
-- (b) for cases where the control temperature specified in table 6 in Schedule [3](#DLM38876) is exceeded, describes the steps and provides the equipment necessary to restore ambient temperature of the substance to below the control temperature in less than the time it would take for the temperature of the substance to reach the emergency temperature specified in that table.
+- (b) for cases where the control temperature specified in table 6 of [Schedule 3](#DLM38876) is exceeded, describes the steps and provides the equipment necessary to restore ambient temperature of the substance to below the control temperature in less than the time it would take for the temperature of the substance to reach the emergency temperature specified in that table.
 
 ### Requirements to reduce likelihood of unintended ignition of class 3.2 and certain class 4 substances
 
@@ -1942,7 +1955,7 @@ Except where the substance is intentionally burned, class 4.1.1 substances that 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 73 was amended, as from 26 March 2004, by regulation [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by substituting the words “Except where the substance is intentionally burned, class” for the word “Class”.
+- Regulation 73: amended, on 26 March 2004, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -1950,22 +1963,22 @@ Except where the substance is intentionally burned, class 4.1.1 substances that 
 
 #### 74 Requirements to reduce likelihood of unintended ignition of class 4.1.2 substances
 
-(1) If a class 4.1.2A, 4.1.213, 4.1.2C, or 4.1.21) substance is required under regulation [56(1)](#DLM37378) to be secured, the substance must be secured in a container (not packaging) that conforms to—
+(1) If a class 4.1.2A, 4.1.2B, 4.1.2C, or 4.1.2D) substance is required under [regulation 56(1)](#DLM37378) to be secured, the substance must be secured in a container (not packaging) that conforms to—
 
 - (a) the appropriate construction requirements for containers set out in section 3 of AS 2714:1993; or
 - (b) a standard approved by the Authority that provides for substantially similar requirements concerning containers in which such a substance must be secured.
 
 (2) Where a class 4.1.2A, 4.1.2B, 4.1.2C, 4.1.2D, 4.1.2E, or 4.1.2F substance is contained in packaging or in a container, the packaging or container must be—
 
-- (a) handled in accordance with the requirements of subclauses [(5)](#DLM38019), [(6)](#DLM38019), and [(7)](#DLM38019), and of regulations [71](#DLM38013), [72](#DLM38015), and [76](#DLM38025); and
+- (a) handled in accordance with the requirements of subclauses (5), (6), and (7), and of [regulations 71](#DLM38013), [72](#DLM38015), and [76](#DLM38025); and
 - (b) the maximum capacity and thermal properties of the packaging or container must be such as will not cause or contribute to a fire or explosion when tested as prescribed in Packaging Instruction P520 and Paragraph 4.1.7.1 Chapter 4.1 of the UN *Model Regulations*.
 
-(3) At any place where the quantity of a substance exceeds the amounts specified in table 4 in Schedule [3](#DLM38876), the capacity of an individual package or container may be increased to greater than that applying under subclause [(2)(b)](#DLM38019) so long as—
+(3) At any place where the quantity of a substance exceeds the amounts specified in table 4 of [Schedule 3](#DLM38876), the capacity of an individual package or container may be increased to greater than that applying under subclause (2)(b) so long as—
 
-- (a) the requirements of subclause [(5)](#DLM38019) are met; and
+- (a) the requirements of subclause (5) are met; and
 - (b) the temperature of the substance is at least 20°C below the modified SADT, where the modified SADT is the SADT obtained by performing the test prescribed in Test Series H, Paragraph 28.2 of the UN *Manual of Tests and Criteria* for determining a SADT but with the intended larger quantity of the substance used.
 
-(4) Where a modified SADT is obtained for the purposes of subclause [(3)](#DLM38019), the test result data from the modified SADT test must be available for inspection.
+(4) Where a modified SADT is obtained for the purposes of subclause (3), the test result data from the modified SADT test must be available for inspection.
 
 (5) Except where the ignition of the substance is intended, no class 4.1.2 substance may be subject to any impact or pressure shock that could result in an explosion or fire.
 
@@ -1980,9 +1993,9 @@ Except where the substance is intentionally burned, class 4.1.1 substances that 
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was substituted, as from 26 March 2004, by regulation [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
-- Subclause (5) was substituted, as from 26 March 2004, by regulation [12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
-- Subclause (6) was revoked, as from 26 March 2004, by regulation [12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 74(1): substituted, on 26 March 2004, by [regulation 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 74(5): substituted, on 26 March 2004, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 74(6): revoked, on 26 March 2004, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -1993,7 +2006,7 @@ Except where the substance is intentionally burned, class 4.1.1 substances that 
 The person in charge of a class 3.2 or 4.1.3 substance must—
 
 - (a) identify the minimum concentration of desensitising agent that, when added to the substance, would be sufficient to ensure that the substance so formed did not show a projection, fire, smoke, heat, or noise effect external to itself when tested as prescribed in Test Series 6 type (c), Paragraph 16.6 of the UN *Manual of Tests and Criteria*; and
-- (b) ensure that the amount of desensitising agent present does not fall below 125% of the minimum concentration calculated in paragraph [(a)](#DLM38023).
+- (b) ensure that the amount of desensitising agent present does not fall below 125% of the minimum concentration calculated in paragraph (a).
 
 ### Segregation of incompatible substances
 
@@ -2006,7 +2019,7 @@ The person in charge of a class 3.2 or 4.1.3 substance must—
 - (a) the substance is not in contact with any substance or material with which it is incompatible; and
 - (b) packages of incompatible substances are held separately.
 
-(2) For the purpose of this regulation, substances or materials specified in table 1 in Schedule [3](#DLM38876) are incompatible with class 2, 3, or 4 substances.
+(2) For the purpose of this regulation, substances or materials specified in table 1 of [Schedule 3](#DLM38876) are incompatible with class 2, 3, or 4 substances.
 
 (3) This regulation does not apply to substances that are—
 
@@ -2015,8 +2028,8 @@ The person in charge of a class 3.2 or 4.1.3 substance must—
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was substituted, as from 26 March 2004, by regulation [13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
-- Subclause (3) was inserted, as from 26 March 2004, by regulation [13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 76(1): substituted, on 26 March 2004, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 76(3): added, on 26 March 2004, by [regulation 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -2028,7 +2041,7 @@ The person in charge of a class 3.2 or 4.1.3 substance must—
 
 (1) The person in charge of a place where any class 2, 3, or 4 substance is located must establish in that place 1 or more hazardous substance locations where such substances are to be situated if the substance is present—
 
-- (a) in a quantity exceeding that specified for in it table 4 in Schedule [3](#DLM38876); and
+- (a) in a quantity exceeding that specified for in it table 4 of [Schedule 3](#DLM38876); and
 - (b) for a period exceeding—
   - (i) 18 hours, in the case of a substance that is not subject to the tracking provisions of the [Hazardous Substances (Tracking) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/120-hazardous-substances-tracking-regulations-2001.md):
   - (ii) 2 hours, in the case of a substance subject to the tracking provisions of those regulations.
@@ -2038,19 +2051,19 @@ The person in charge of a class 3.2 or 4.1.3 substance must—
 - (a) the street address of the place in which the hazardous substance location is located; and
 - (b) the maximum quantity and hazard classification of each class 2, 3, and 4 substance that the hazardous substance location is designed or constructed to accommodate.
 
-(3) The person in charge of the hazardous substance location must ensure that, where regulation [56](#DLM37378) requires the quantity and hazard classification of a class 2, 3, or 4 substance (other than a class 4.1.2A, 213, 2C, or 2D substance) to be under the control of an approved handler, the requirements of regulation [56](#DLM37378) are met.
+(3) The person in charge of the hazardous substance location must ensure that, where [regulation 56](#DLM37378) requires the quantity and hazard classification of a class 2, 3, or 4 substance (other than a class 4.1.2A, 2B, 2C, or 2D substance) to be under the control of an approved handler, the requirements of [regulation 56](#DLM37378) are met.
 
 (4) The person in charge of the hazardous substance location must ensure that—
 
-- (a) where a test certificate is required under regulation [81](#DLM38037) or regulation [82](#DLM38043), a test certificate is obtained that certifies that the requirements of the relevant regulation are met; and
+- (a) where a test certificate is required under [regulation 81](#DLM38037) or [regulation 82](#DLM38043), a test certificate is obtained that certifies that the requirements of the relevant regulation are met; and
 - (b) a site plan is available for inspection that shows the physical position, in relation to the legal boundary of the site in which the hazardous substance location or hazardous substance locations are located, of—
   - (i) all hazardous substance locations within the place that contain class 2, 3, or 4 substances; and
   - (ii) all hazardous atmosphere zones and controlled zones within the place; and
-- (c) where required under regulation [58](#DLM37386), a hazardous atmosphere zone is established and maintained in accordance with that regulation.
+- (c) where required under [regulation 58](#DLM37386), a hazardous atmosphere zone is established and maintained in accordance with that regulation.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (3) was substituted, as from 26 March 2004, by regulation [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 77(3): substituted, on 26 March 2004, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -2058,7 +2071,7 @@ The person in charge of a class 3.2 or 4.1.3 substance must—
 
 #### 78 Requirements to reduce likelihood of unintended ignition of class 3.2 and 4 substances present at hazardous substance location
 
-(1) The person in charge of a hazardous substance location required to be established by regulation [77](#DLM38029) must ensure that,—
+(1) The person in charge of a hazardous substance location required to be established by [regulation 77](#DLM38029) must ensure that,—
 
 - (a) except where the ignition of the substance is intended, all class 3.2 and 4 substances are isolated from any ignition source by—
   - (i) a wall—
@@ -2069,21 +2082,21 @@ The person in charge of a class 3.2 or 4.1.3 substance must—
   - (i) to prevent the ingress of moisture or combustible particulate matter to the electrical equipment; and
   - (ii) so that in the event of failure of the electrical equipment, no resulting ignition source will contact either the substance or its package; and
 - (c) all items of fixed equipment that are at any time in contact with the substance are electrically bonded and earthed so that the maximum allowable resistance to earth is—
-  - (i) 10<sup>6</sup>Ω, for dissipation of static electricity from components that have an electrical resistance greater than or equal to 10<sup>6</sup>Ω; and—
-  - (ii) 10 Ω for the dissipation of static electricity from components that have an electrical resistance of less than 10<sup>6</sup>Ω and
-- (d) the requirements of regulation [76](#DLM38025) are met.
+  - (i) 10<sup>6</sup> Ω, for dissipation of static electricity from components that have an electrical resistance greater than or equal to 10<sup>6</sup> Ω; and
+  - (ii) 10 Ω for the dissipation of static electricity from components that have an electrical resistance of less than 10<sup>6</sup> Ω; and
+- (d) the requirements of [regulation 76](#DLM38025) are met.
 
-(2) Compliance with those parts of the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857) and regulations made under that Act, or of the [Health and Safety in Employment (Mining—Underground) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/331-health-and-safety-in-employment-miningunderground-regulations-1999.md) or the Civil Aviation Rules, that relate to the matters described in subclause [(1)](#DLM38031) are a means of meeting the requirements of subclause [(1)(b)](#DLM38031).
+(2) Compliance with those parts of the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857) and regulations made under that Act, or of the [Health and Safety in Employment (Mining—Underground) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/331-health-and-safety-in-employment-miningunderground-regulations-1999.md) or the Civil Aviation Rules, that relate to the matters described in subclause (1) are a means of meeting the requirements of subclause (1)(b).
 
-(3) One means of meeting the requirements of subclause [(1)(d)](#DLM38031) is by separating the substance from any substance with which it is incompatible by—
+(3) One means of meeting the requirements of subclause (1)(d) is by separating the substance from any substance with which it is incompatible by—
 
 - (a) a wall with a fire resistance rating of 120/120/120 minutes; or
 - (b) a distance of not less than 3 m, unless otherwise provided in these regulations.
 
 <details><summary>Amendment history</summary>
 
-- The heading to regulation 78 was amended, as from 26 March 2004, by regulation [15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by substituting the expression “3.2” for the expression “2, 3,”.
-- Subclause (1)(a) was substituted, as from 26 March 2004, by regulation [15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 78 heading: amended, on 26 March 2004, by [regulation 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 78(1)(a): substituted, on 26 March 2004, by [regulation 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -2093,36 +2106,37 @@ The person in charge of a class 3.2 or 4.1.3 substance must—
 
 (1) The person in charge of a hazardous substance location at which a class 3.2 or 4 substance is present must—
 
-- (a) establish a controlled zone around the location that complies with subclauses [(2)](#DLM38034) and [(3)](#DLM38034); and
-- (b) ensure that regulations [73 to 76](#DLM38017) are complied with within the location; and
+- (a) establish a controlled zone around the location that complies with subclauses (2) and (3); and
+- (b) ensure that [regulations 73 to 76](#DLM38017) are complied with within the location; and
 - (c) exclude all non-authorised personnel from the controlled zone.
 
 (2) Where class 3.2 or class 4 substances are at the location, the controlled zone must be of sufficient size so that, should there be a fire involving those substances, no area beyond the controlled zone is exposed to more than 80% of the heat radiation described by the following formula:
 
-Q = 1.7 + 60 *t*<sup>-0.9</sup>
+Q = 1.7 + 60*t* <sup>–0.9</sup>
 
 where—
 
-- (Q) is the heat radiation measured in kilowatts per square metre
-- (t) is the time of exposure to the heat radiation measured in seconds; or
+*Q* is the heat radiation measured in kilowatts per square metre
 
-(3) In addition to the requirements of subclause [(2)](#DLM38034), where class 4.1.2 substances are present at the location, the controlled zone must be of sufficient size so that, should there be a fire or an explosive decomposition involving those substances, no area beyond the controlled zone is exposed to a blast overpressure of—
+*t* is the time of exposure to the heat radiation measured in seconds.
+
+(3) In addition to the requirements of subclause (2), where class 4.1.2 substances are present at the location, the controlled zone must be of sufficient size so that, should there be a fire or an explosive decomposition involving those substances, no area beyond the controlled zone is exposed to a blast overpressure of—
 
 - (a) more than 9 kPa if the area beyond the controlled zone is an area of low intensity land use; or
 - (b) more than 5 kPa if the area beyond the controlled zone is an area of high intensity land use.
 
-(4) The hazardous substance location complies with subclause [(2)](#DLM38034) if the boundary of the controlled zone is a wall with a fire resistance rating of 240/240/240 minutes where it abuts an area of high intensity land use, and of 120/120/120 minutes where it abuts an area of low intensity land use.
+(4) The hazardous substance location complies with subclause (2) if the boundary of the controlled zone is a wall with a fire resistance rating of 240/240/240 minutes where it abuts an area of high intensity land use, and of 120/120/120 minutes where it abuts an area of low intensity land use.
 
-(5) The hazardous substance location complies with subclauses [(2)](#DLM38034) and [(3)](#DLM38034) if—
+(5) The hazardous substance location complies with subclauses (2) and (3) if—
 
-- (a) the boundary of the controlled zone is at a distance from the substance of not less than the relevant distance specified in table 7 or table 8 in Schedule [3](#DLM38876); or
-- (b) the location complies with a code of practice approved by the Authority as a method of meeting the requirements of subclauses [(2)](#DLM38034) and [(3)](#DLM38034).
+- (a) the boundary of the controlled zone is at a distance from the substance of not less than the relevant distance specified in table 7 or table 8 of [Schedule 3](#DLM38876); or
+- (b) the location complies with a code of practice approved by the Authority as a method of meeting the requirements of subclauses (2) and (3).
 
 <a id="DLM38036"></a>
 
-#### 80 Method of complying with regulation [79](#DLM38034)
+#### 80 Method of complying with regulation 79
 
-For the purposes of regulation [79](#DLM38034),—
+For the purposes of [regulation 79](#DLM38034),—
 
 - (a) a reinforced concrete wall 100 mm thick meets the requirements for a firewall with a fire resistance rating of 120/120/120 minutes:
 - (b) a reinforced concrete wall 150 mm thick meets the requirements for a firewall with a fire resistance rating of 240/240/240 minutes.
@@ -2133,23 +2147,23 @@ For the purposes of regulation [79](#DLM38034),—
 
 The person in charge of a hazardous substance location where class 2.1.1, 2.1.2, or 3.1 substances are present must ensure that the location or place has a current test certificate certifying that—
 
-- (a) the notification requirements of regulation [77](#DLM38029) are complied with; and
-- (b) where regulations [56](#DLM37378) and [60(2)](#DLM37395) require substances to be under the control of an approved handler,—
+- (a) the notification requirements of [regulation 77](#DLM38029) are complied with; and
+- (b) where [regulations 56](#DLM37378) and [60(2)](#DLM37395) require substances to be under the control of an approved handler,—
   - (i) the person in charge of the hazardous substance location is an approved handler for such substances, or can demonstrate that a person is available who is an approved handler for such substances; and
   - (ii) the substances can be secured so that a person cannot gain access to the substances without tools, keys, or any other device used for operating locks; and
-- (c) if a hazardous atmosphere zone is required by regulation [58](#DLM37386), a hazardous atmosphere zone has been established in accordance with that regulation, and the extent of the hazardous atmosphere zone is documented; and
-- (d) the requirements of regulation [76](#DLM38025) are complied with; and
+- (c) if a hazardous atmosphere zone is required by [regulation 58](#DLM37386), a hazardous atmosphere zone has been established in accordance with that regulation, and the extent of the hazardous atmosphere zone is documented; and
+- (d) the requirements of [regulation 76](#DLM38025) are complied with; and
 - (e) the hazardous substance location has signage in place as required by the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md); and
-- (f) where the quantity of substance requires it, regulations [21 to 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) and Part [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) of the [Hazardous Substances (Emergency Management) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) are complied with; and
-- (g) the requirements of regulation [77(4)](#DLM38029) are complied with.
+- (f) where the quantity of substance requires it, [regulations 21 to 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) and Part [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) of the [Hazardous Substances (Emergency Management) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) are complied with; and
+- (g) the requirements of [regulation 77(4)](#DLM38029) are complied with.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 81 was amended, as from 26 March 2004, by regulation [16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by omitting the words “, or of any place where a hazardous atmosphere zone is required under regulation 58,”.
-- Paragraph (b)(ii) was substituted, as from 26 March 2004, by regulation [16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
-- Paragraph (f) was amended, as from 26 March 2004, by regulation [16(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by substituting the expression “21 to 23 and Part 4” for the expression “13, 15, and 17”.
-- Paragraph (f) was amended, as from 26 March 2004, by regulation [16(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by inserting the expression “; and”.
-- Paragraph (g) was inserted, as from 26 March 2004, by regulation [16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 81: amended, on 26 March 2004, by [regulation 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 81(b)(ii): substituted, on 26 March 2004, by [regulation 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 81(f): amended, on 26 March 2004, by [regulation 16(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 81(f): amended, on 26 March 2004, by [regulation 16(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 81(g): added, on 26 March 2004, by [regulation 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -2159,27 +2173,27 @@ The person in charge of a hazardous substance location where class 2.1.1, 2.1.2,
 
 The person in charge of a hazardous substance location where class 3.2 or 4 substances are present must ensure that the hazardous substance location has a current test certificate certifying that—
 
-- (a) the notification requirements of regulation [77](#DLM38029) are complied with; and
-- (b) where regulation [56](#DLM37378) requires substances to be under the control of an approved handler,—
+- (a) the notification requirements of [regulation 77](#DLM38029) are complied with; and
+- (b) where [regulation 56](#DLM37378) requires substances to be under the control of an approved handler,—
   - (i) the person in charge of the hazardous substance location is an approved handler for such substances, or can demonstrate that a person is available who is an approved handler for such substances; and
   - (ii) the substances can be secured so that a person cannot gain access to the substances without tools, keys, or any other device used for operating locks; and
-- (c) where regulation [72](#DLM38015) requires temperature control, there is a temperature control plan and system in place that meets the requirements of that regulation; and
+- (c) where [regulation 72](#DLM38015) requires temperature control, there is a temperature control plan and system in place that meets the requirements of that regulation; and
 - (d) where the boundary of the controlled zone—
-  - (i) is defined by a barrier as required in regulation [79](#DLM38034); or
-  - (ii) is defined by separation distances as specified in table 7 or table 8 in Schedule [3](#DLM38876); or
-  - (iii) meets the requirements of an approved code specified in regulation [79](#DLM38034),—
+  - (i) is defined by a barrier as required in [regulation 79](#DLM38034); or
+  - (ii) is defined by separation distances as specified in table 7 or table 8 of [Schedule 3](#DLM38876); or
+  - (iii) meets the requirements of an approved code specified in [regulation 79](#DLM38034),—
 
   that boundary complies with the barrier, distance, or code requirements; and
 
-- (e) the requirements of regulation [77(4)](#DLM38029) are complied with; and
-- (f) the requirements of regulations [73 to 76](#DLM38017) are complied with; and
+- (e) the requirements of [regulation 77(4)](#DLM38029) are complied with; and
+- (f) the requirements of [regulations 73 to 76](#DLM38017) are complied with; and
 - (g) the hazardous substance location has signage in place as required by the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md); and
-- (h) where the quantity of substance requires it, regulations [21 to 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) and Part [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) of the [Hazardous Substances (Emergency Management) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) are complied with.
+- (h) where the quantity of substance requires it, [regulations 21 to 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) and [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) of the [Hazardous Substances (Emergency Management) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) are complied with.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (b)(ii) was substituted, as from 26 March 2004, by regulation [17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
-- Paragraph (h) was amended, as from 26 March 2004, by regulation [17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by substituting the expression “21 to 23 and Part 4” for the expression “13, 15, and 17”.
+- Regulation 82(b)(ii): substituted, on 26 March 2004, by [regulation 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 82(h): amended, on 26 March 2004, by [regulation 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -2189,12 +2203,12 @@ The person in charge of a hazardous substance location where class 3.2 or 4 subs
 
 #### 83 Requirements to be met by transit depot
 
-(1) At any transit depot where the quantity of class 2, 3, or 4 substances exceeds that specified for the relevant substances in table 4 in Schedule [3](#DLM38876), the person in charge of the transit depot must—
+(1) At any transit depot where the quantity of class 2, 3, or 4 substances exceeds that specified for the relevant substances in table 4 of [Schedule 3](#DLM38876), the person in charge of the transit depot must—
 
 - (a) at least 30 working days before the commissioning of the transit depot as a place for accommodating class 2, 3, or 4 substances, notify an enforcement officer responsible for enforcement of the Act in the area where the transit depot is situated of—
   - (i) the street address of the transit depot; and
   - (ii) the maximum quantity and the hazard classification of each of the class 2, 3, or 4 substances that the depot is designed to accommodate; and
-- (b) ensure that the requirements of regulation [56](#DLM37378) are met; and
+- (b) ensure that the requirements of [regulation 56](#DLM37378) are met; and
 - (c) ensure that any road vehicle loaded with containers of class 2, 3, or 4 substances is—
   - (i) not less than 3 m from any other vehicle that is loaded with compatible substances; and
   - (ii) not less than 5 m from any other vehicle that is loaded with incompatible substances; and
@@ -2203,18 +2217,24 @@ The person in charge of a hazardous substance location where class 3.2 or 4 subs
 - (d) ensure that any containers of class 2, 3, or 4 substances held in the transit depot but not loaded onto a vehicle are not less than 5 m from containers of incompatible substances; and
 - (e) ensure that all class 2, 3, or 4 substances located at the transit depot remain within their containers, and that the containers remain closed; and
 - (f) ensure that any electrical equipment at the transit depot is designed and constructed so that in the event of failure of the electrical equipment no resulting ignition source will contact either the substance or its package; and
-- (g) designate and clearly identify with signs that meet the requirements of Part [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) areas for containment, pending disposal, of any leaked or spilled material or damaged packages.
+- (g) designate and clearly identify with signs that meet the requirements of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) areas for containment, pending disposal, of any leaked or spilled material or damaged packages.
 
-(2) Compliance with those parts of the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857) and regulations made under that Act, the [Health and Safety of Employment (Mining Underground) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/331-health-and-safety-in-employment-miningunderground-regulations-1999.md), or the Civil Aviation Rules that relate to the matter described in subclause [(1)(f)](#DLM38047) are a means of meeting the requirements of subclause [(1)(f)](#DLM38047).
+(2) Compliance with those parts of the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857) and regulations made under that Act, the [Health and Safety of Employment (Mining Underground) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/331-health-and-safety-in-employment-miningunderground-regulations-1999.md), or the Civil Aviation Rules that relate to the matter described in subclause (1)(f) are a means of meeting the requirements of subclause (1)(f).
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(b) was substituted, as from 26 March 2004, by regulation [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
-- Subclause (1)(d) was substituted, as from 26 March 2004, by regulation [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 83(1)(b): substituted, on 26 March 2004, by [regulation 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 83(1)(d): substituted, on 26 March 2004, by [regulation 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
 ### Controls on intended combustion of class 2, 3, and 4 substances
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 26 March 2004, pursuant to [regulation 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+
+</details>
 
 <a id="DLM38051"></a>
 
@@ -2222,7 +2242,7 @@ The person in charge of a hazardous substance location where class 3.2 or 4 subs
 
 <details><summary>Amendment history</summary>
 
-- Regulations 84 and 85 were revoked, as from 26 March 2004, by regulation [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 84: revoked, on 26 March 2004, by [regulation 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -2234,7 +2254,7 @@ The person in charge of a hazardous substance location where class 3.2 or 4 subs
 
 <details><summary>Amendment history</summary>
 
-- Regulations 84 and 85 were revoked, as from 26 March 2004, by regulation [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 85: revoked, on 26 March 2004, by [regulation 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -2246,17 +2266,17 @@ The person in charge of a hazardous substance location where class 3.2 or 4 subs
 
 <a id="DLM38056"></a>
 
-#### 86 General outline of Part [5](#DLM38055)
+#### 86 General outline of Part 5
 
 The controls on class 5.1.1 and 5.1.2 hazardous substances comprise—
 
-- (a) general controls on class 5.1.1 and 5.1.2 substances, as set out in regulations [88 to 93](#DLM38065); and
-- (b) controls on places where class 5.1.1 and 5.1.2 substances may be, as set out in regulations [94 to 101](#DLM38076); and
-- (c) controls on activities involving the use of class 5.1.1 and 5.1.2 substances, such as deliberate exposure, as set out in regulations [102](#DLM38800) and [103](#DLM38802).
+- (a) general controls on class 5.1.1 and 5.1.2 substances, as set out in [regulations 88 to 93](#DLM38065); and
+- (b) controls on places where class 5.1.1 and 5.1.2 substances may be, as set out in [regulations 94 to 101](#DLM38076); and
+- (c) controls on activities involving the use of class 5.1.1 and 5.1.2 substances, such as deliberate exposure, as set out in [regulations 102](#DLM38800) and [103](#DLM38802).
 
 <a id="DLM38057"></a>
 
-#### 87 Definitions specific to Part [5](#DLM38055)
+#### 87 Definitions specific to Part 5
 
 In this Part, unless the context otherwise requires,—
 
@@ -2276,7 +2296,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- incompatible: paragraph (a) of this definition was amended, as from 26 March 2004, by regulation [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by substituting the expression “4, 6.1A to C, or 8” for the expression “or 4”.
+- Regulation 87 **incompatible** paragraph (a): amended, on 26 March 2004, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -2284,25 +2304,25 @@ In this Part, unless the context otherwise requires,—
 
 #### 88 General limits on class 5.1.1 and 5.1.2 substances
 
-(1) Where a class 5.1.1 or 5.1.2 substance is present at a place in a quantity that exceeds that specified for the relevant substance in table 1 or table 2 in Schedule [4](#DLM38890) for more than—
+(1) Where a class 5.1.1 or 5.1.2 substance is present at a place in a quantity that exceeds that specified for the relevant substance in table 1 or table 2 of [Schedule 4](#DLM38890) for more than—
 
 - (a) 18 hours, where the substance is not subject to the tracking provisions of the [Hazardous Substances (Tracking) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/120-hazardous-substances-tracking-regulations-2001.md); or
 - (b) 2 hours, where the substance is subject to the tracking provisions of those regulations,—
 
 that substance must be held at a hazardous substance location or, if applicable, at a transit depot.
 
-(2) Unless the circumstances of regulation [102](#DLM38800) apply, the person in charge of a class 5.1.1 or 5.1.2 substance must ensure that at all times the substance remains in a package or container of a type that—
+(2) Unless the circumstances of [regulation 102](#DLM38800) apply, the person in charge of a class 5.1.1 or 5.1.2 substance must ensure that at all times the substance remains in a package or container of a type that—
 
 - (a) prevents the substance or any gas, vapour, or particular matter emitted from the substance coming into contact with any incompatible substance or ignition source; and
-- (b) enables the requirements of regulation [91](#DLM38070) to be met.
+- (b) enables the requirements of [regulation 91](#DLM38070) to be met.
 
 <a id="DLM38066"></a>
 
 #### 89 Certain class 5.1.1 and 5.1.2 substances to be under control of approved handlers
 
-(1) If a class 5.1.1 or 5.1.2 substance listed in table 3 in Schedule [4](#DLM38890) is present at any place in quantities greater than those listed in that table, it must be under the personal control of an approved handler or secured so that a person cannot gain access to the substance without tools, keys, or any other device used for operating locks.
+(1) If a class 5.1.1 or 5.1.2 substance listed in table 3 of [Schedule 4](#DLM38890) is present at any place in quantities greater than those listed in that table, it must be under the personal control of an approved handler or secured so that a person cannot gain access to the substance without tools, keys, or any other device used for operating locks.
 
-(2) Despite subclause [(1)](#DLM38066), a class 5.1.1 or 5.1.2 substance required to be under the personal control of an approved handler may nevertheless be handled by a person who is not an approved handler if—
+(2) Despite subclause (1), a class 5.1.1 or 5.1.2 substance required to be under the personal control of an approved handler may nevertheless be handled by a person who is not an approved handler if—
 
 - (a) *\[Revoked\]*
 - (b) the approved handler has provided guidance to the person in respect of the handling; and
@@ -2310,7 +2330,7 @@ that substance must be held at a hazardous substance location or, if applicable,
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2)(a) was revoked, as from 26 March 2004, by regulation [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 89(2)(a): revoked, on 26 March 2004, by [regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -2331,21 +2351,21 @@ Where a class 5.1.1 or 5.1.2 substance is present at a hazardous substance locat
 - (a) must be kept separate from any other substance or material with which it is incompatible; and
 - (b) must not come into contact with any ignition source; and
 - (ba) must be stored in a sealed package or container; and
-- (c) can be secured so that a person cannot gain access to the substance without tools, keys, or any other device used for operating locks.
+- (c) can be secured so that a person cannot gain access to the substance without tools, keys, or any other device used for operating locks,—
 
-unless contact with the incompatible substance, material, or ignition source is intended, in which case the effects of this contact must be managed within the limits prescribed in regulation [102](#DLM38800).
+unless contact with the incompatible substance, material, or ignition source is intended, in which case the effects of this contact must be managed within the limits prescribed in [regulation 102](#DLM38800).
 
 (2) The temperature of a class 5.1.1 or 5.1.2 substance must not exceed the lesser of—
 
 - (a) 15°C less than the substance's decomposition temperature; or
 - (b) 50°C,—
 
-unless a higher temperature is intended, in which case the effects of this higher temperature must be managed to within the limits prescribed in regulation [102](#DLM38800).
+unless a higher temperature is intended, in which case the effects of this higher temperature must be managed to within the limits prescribed in [regulation 102](#DLM38800).
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(ba) was inserted, as from 26 March 2004, by regulation [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
-- Subclause (1)(c) was substituted, as from 26 March 2004, by regulation [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 91(1)(ba): inserted, on 26 March 2004, by [regulation 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 91(1)(c): substituted, on 26 March 2004, by [regulation 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -2356,10 +2376,10 @@ unless a higher temperature is intended, in which case the effects of this highe
 (1) The person in charge of a class 5.1.1 or 5.1.2 substance must ensure that any equipment or clothing that is directly used to handle the substance is designed, constructed, and operated in such a way that the substance—
 
 - (a) does not make direct contact with any incompatible substance or material; and
-- (b) does not accumulate in or on the equipment or clothing beyond any accumulation that is directly associated with its intended design and use, as indicated in the documentation provided under subclause [(2)(b)](#DLM38073); and
+- (b) does not accumulate in or on the equipment or clothing beyond any accumulation that is directly associated with its intended design and use, as indicated in the documentation provided under subclause (2)(b); and
 - (c) is not exposed to sufficient energy to cause combustion,—
 
-  unless the contact or exposure is intended or anticipated, in which case the requirements of regulation [102](#DLM38800) apply.
+unless the contact or exposure is intended or anticipated, in which case the requirements of [regulation 102](#DLM38800) apply.
 
 (2) The equipment or clothing must—
 
@@ -2368,9 +2388,9 @@ unless a higher temperature is intended, in which case the effects of this highe
   - (ii) are resistant to such degradation, attack, or combustion for the time specified by the supplier of the equipment or clothing; and
 - (b) be accompanied by documentation that gives sufficient instruction on use and maintenance of the equipment or clothing to enable it to be maintained and used in a manner that meets the requirements of this regulation.
 
-(3) In relation to the circumstances described in subclause [(2)(a)](#DLM38073), relevant matters include the range of temperatures and pressures and the presence of other substances likely to be encountered when used as described in the documentation provided under subclause [(2)(b)](#DLM38073).
+(3) In relation to the circumstances described in subclause (2)(a), relevant matters include the range of temperatures and pressures and the presence of other substances likely to be encountered when used as described in the documentation provided under subclause (2)(b).
 
-(4) The documentation specified in subclause [(2)(b)](#DLM38073) must meet the location and presentation requirements for documentation specified in Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md).
+(4) The documentation specified in subclause (2)(b) must meet the location and presentation requirements for documentation specified in [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md).
 
 <a id="DLM38074"></a>
 
@@ -2400,8 +2420,8 @@ unless a higher temperature is intended, in which case the effects of this highe
   - (i) 18 hours, in the case of substances that are not subject to the tracking provisions of the [Hazardous Substances (Tracking) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/120-hazardous-substances-tracking-regulations-2001.md):
   - (ii) 2 hours, in the case of substances subject to the tracking provisions of those regulations; and
 - (b) the substances are to be present in amounts exceeding the quantities specified for the relevant classifications in—
-  - (i) table 1 in Schedule [4](#DLM38890), where the packages containing the substances are kept closed at all times; or
-  - (ii) table 2 in Schedule [4](#DLM38890), where the substances are being manufactured or used.
+  - (i) table 1 of [Schedule 4](#DLM38890), where the packages containing the substances are kept closed at all times; or
+  - (ii) table 2 of [Schedule 4](#DLM38890), where the substances are being manufactured or used.
 
 (2) Separate hazardous substance locations must be established for—
 
@@ -2413,14 +2433,12 @@ unless a higher temperature is intended, in which case the effects of this highe
 - (a) the street address of the place in which the hazardous substance location is situated; and
 - (b) the maximum quantity and hazard classification of class 5.1.1 or 5.1.2 substance that the hazardous substance location is designed or constructed to accommodate; and
 - (c) any manufacturing or use involving class 5.1.1 or 5.1.2 substances that may occur at the location.
-  - (a) *\[Revoked\]*
-  - (b) *\[Revoked\]*
 
-(4) Despite regulation [89](#DLM38066), the person in charge of a hazardous substance location must ensure that the requirements of regulation [89](#DLM38066) are met.
+(4) Despite [regulation 89](#DLM38066), the person in charge of a hazardous substance location must ensure that the requirements of [regulation 89](#DLM38066) are met.
 
 (5) The person in charge of a hazardous substance location must further ensure that—
 
-- (a) where a test certificate is required under regulation [98](#DLM38087), a test certificate is obtained that certifies that the requirements of that regulation are met; and
+- (a) where a test certificate is required under [regulation 98](#DLM38087), a test certificate is obtained that certifies that the requirements of that regulation are met; and
 - (b) a site plan is available for inspection showing, in relation to the legal boundary of the site in which the hazardous substance location is situated, the physical location of—
   - (i) all hazardous substance locations within the place that contain class 5.1.1 or 5.1.2 substances; and
   - (ii) all controlled zones within the place.
@@ -2429,8 +2447,9 @@ unless a higher temperature is intended, in which case the effects of this highe
 
 <details><summary>Amendment history</summary>
 
-- Subclause (4) was amended, as from 26 March 2004, by regulation [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by substituting the words “that the requirements of regulation 89 are met” for the expression “that—”.
-- Subclause (4)(a) and (4)(b) was revoked, as from 26 March 2004, by regulation [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 94(4): amended, on 26 March 2004, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 94(4)(a): revoked, on 26 March 2004, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 94(4)(b): revoked, on 26 March 2004, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -2438,28 +2457,28 @@ unless a higher temperature is intended, in which case the effects of this highe
 
 #### 95 Requirements to reduce likelihood of unintended ignition where class 5.1.1 and 5.1.2 substances present at hazardous substance location
 
-(1) The person in charge of a hazardous substance location required to be established by regulation [94](#DLM38076) must ensure that—
+(1) The person in charge of a hazardous substance location required to be established by [regulation 94](#DLM38076) must ensure that—
 
-- (a) the temperature of the immediate area around the class 5.1.1 and 5.1.2 substances complies with the relevant requirements of regulation [91(2)](#DLM38070); and
+- (a) the temperature of the immediate area around the class 5.1.1 and 5.1.2 substances complies with the relevant requirements of [regulation 91(2)](#DLM38070); and
 - (b) the area around the class 5.1.1 and 5.1.2 substances is free of incompatible substances and separated from these by—
   - (i) a wall—
-    - (A) with afire resistance rating of 120/120/120 minutes; and
+    - (A) with a fire resistance rating of 120/120/120 minutes; and
     - (B) that is constructed to prevent a fire on one side of the wall from coming into contact with any such substances on the other side of the wall; or
-  - (ii) the applicable distance specified in table 4 in Schedule [4](#DLM38890), or, where the amount of substance is less than the amount specified in the relevant table, not less than 3 m; or
-  - (iii) a set of arrangements that meets the requirements of a code of practice approved under section [78](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384481) of the Act as meeting the requirements of subparagraph [(i)](#DLM38080) or subparagraph [(ii)](#DLM38080) of this paragraph and of regulation [97](#DLM38086); and
-- (c) the substance is separated from ignition sources by the appropriate distance specified in table 5 in Schedule [4](#DLM38890), or by a wall as described in paragraph [(b)(i)](#DLM38080) of this subclause; and
-- (d) any area where particulate matter or vapour from a substance in class 5.1.1 or a gas in class 5.1.2A is likely to form (including any ventilation outlet or aperture) is separated from any ignition source to the degree provided in paragraph [(c)](#DLM38080); and
+  - (ii) the applicable distance specified in table 4 of [Schedule 4](#DLM38890), or, where the amount of substance is less than the amount specified in the relevant table, not less than 3 m; or
+  - (iii) a set of arrangements that meets the requirements of a code of practice approved under [section 78](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384481) of the Act as meeting the requirements of subparagraph (i) or subparagraph (ii) of this paragraph and of [regulation 97](#DLM38086); and
+- (c) the substance is separated from ignition sources by the appropriate distance specified in table 5 of [Schedule 4](#DLM38890), or by a wall as described in paragraph (b)(i); and
+- (d) any area where particulate matter or vapour from a substance in class 5.1.1 or a gas in class 5.1.2A is likely to form (including any ventilation outlet or aperture) is separated from any ignition source to the degree provided in paragraph (c); and
 - (e) arrangements are in place so that—
   - (i) every person entering the location is free of any incompatible material; and
   - (ii) direct contact by any person inside the location with a class 5.1.1 or 5.1.2 substance is prevented; and
   - (iii) accumulation of a class 5.1.1 or 5.1.2 substance on clothing or on or in any equipment inside the location is prevented, unless—
     - (A) the equipment or clothing complies with regulation [92](#DLM38073) or regulation [103](#DLM38802); and
     - (B) any material that has so accumulated is collected and removed from the location immediately; and
-    - (C) the requirements of regulation [93(2)](#DLM38074) and [(3)](#DLM36301) are met; and
+    - (C) the requirements of [regulation 93(2) and (3)](#DLM38074) are met; and
   - (iv) the accumulation of incompatible substances within the location is prevented; and
 - (f) the location is designed and managed so that any moisture or any vapour, gas, or particulate matter of class 5.1.1 or 5.1.2 substances is not able to make contact with any electrical circuit or equipment within the location, or otherwise make contact with an ignition source should the circuit or equipment become faulty.
 
-(2) Except as regulation [96(1)(a)](#DLM38084) otherwise allows, every package or container containing a class 5.1.1 or 5.1.2 substance within a hazardous substance location must be kept closed at all times (except for any permanently open vent in the package or container).
+(2) Except as [regulation 96(1)(a)](#DLM38084) otherwise allows, every package or container containing a class 5.1.1 or 5.1.2 substance within a hazardous substance location must be kept closed at all times (except for any permanently open vent in the package or container).
 
 (3) *\[Revoked\]*
 
@@ -2467,9 +2486,10 @@ unless a higher temperature is intended, in which case the effects of this highe
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 26 March 2004, by regulation [24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by substituting the expression “94” for the expression “96”.
-- Subclause (1)(b)(i) was substituted, as from 26 March 2004, by regulation [24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
-- Subclauses (3) and (4) were revoked, as from 26 March 2004, by regulation [24(3 )](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 95(1): amended, on 26 March 2004, by [regulation 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 95(1)(b)(i): substituted, on 26 March 2004, by [regulation 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 95(3): revoked, on 26 March 2004, by [regulation 24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 95(4): revoked, on 26 March 2004, by [regulation 24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -2477,22 +2497,22 @@ unless a higher temperature is intended, in which case the effects of this highe
 
 #### 96 Extra requirements for hazardous substance location where class 5.1.1 or 5.1.2 substance to be manufactured or used
 
-(1) The person in charge of a hazardous substance location where class 5.1.1 or 5.1.2 substances are manufactured or used must ensure that, in addition to the requirements of regulation [95](#DLM38080), the following requirements are met in relation to the location:
+(1) The person in charge of a hazardous substance location where class 5.1.1 or 5.1.2 substances are manufactured or used must ensure that, in addition to the requirements of [regulation 95](#DLM38080), the following requirements are met in relation to the location:
 
 - (a) within the location, every package or container containing a class 5.1.1 or 5.1.2 substance must be kept closed except for when the substance is being taken from or put into its package or container:
-- (b) No person is exposed to a class 5.1.1 or 5.1.2 substance unless protected by clothing or equipment that meets the requirements of regulation [103](#DLM38802):
+- (b) no person is exposed to a class 5.1.1 or 5.1.2 substance unless protected by clothing or equipment that meets the requirements of [regulation 103](#DLM38802):
 - (c) arrangements are in place that will ensure that every person leaving the hazardous substance location is free of such substances.
 
 (2) The person in charge of a hazardous substance location where class 5.1.1 or 5.1.2 substances are manufactured or used must ensure that it is separated from any other such hazardous substance location by—
 
-- (a) a distance of not less than that specified in table 5 in Schedule 4; or
+- (a) a distance of not less than that specified in table 5 of [Schedule 4](#DLM38890); or
 - (b) a wall—
   - (i) with a fire resistance rating of 120/120/120 minutes; and
   - (ii) that is constructed to prevent a fire on one side of the wall from coming into contact with any such substances on the other side of the wall.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was substituted, as from 26 March 2004, by regulation [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 96(2): substituted, on 26 March 2004, by [regulation 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -2503,35 +2523,35 @@ unless a higher temperature is intended, in which case the effects of this highe
 (1) The person in charge of a hazardous substance location where class 5.1.1 or 5.1.2 substances are present must establish a controlled zone around the location such that—
 
 - (a) any person not personally authorised to be there by the person in charge is excluded from the zone; and
-- (b) within the controlled zone, no person is exposed to more than the heat radiation limit described in regulation [102](#DLM38800), except where the requirements of regulation [103](#DLM38802) are met; and
-- (c) 1 of the following requirements or sets of requirements is met:
-  - (i) the requirements of regulation [95(1)(b)(i)](#DLM38080) and (c); or
-  - (ii) the requirements of regulation [95(1)(b)(ii)](#DLM38080) and [(c)](#DLM38080); or
-  - (iii) No place outside the controlled zone is exposed to more than the level of heat radiation specified in regulation [102](#DLM38800).
+- (b) within the controlled zone, no person is exposed to more than the heat radiation limit described in [regulation 102](#DLM38800), except where the requirements of [regulation 103](#DLM38802) are met; and
+- (c) one of the following requirements or sets of requirements is met:
+  - (i) the requirements of [regulation 95(1)(b)(i) and (c)](#DLM38080); or
+  - (ii) the requirements of [regulation 95(1)(b)(ii) and (c)](#DLM38080); or
+  - (iii) no place outside the controlled zone is exposed to more than the level of heat radiation specified in [regulation 102](#DLM38800).
 
-(2) The person in charge of the hazardous substance location must also ensure that, within the controlled zone, the requirements of regulation [95(1)(d)](#DLM38080), [(e)](#DLM38080), and [(f)](#DLM38080) or, if applicable, regulation [96](#DLM38084), are met.
+(2) The person in charge of the hazardous substance location must also ensure that, within the controlled zone, the requirements of [regulation 95(1)(d), (e), and (f)](#DLM38080) or, if applicable, [regulation 96](#DLM38084), are met.
 
 (3) The person in charge of the hazardous substance location must ensure that the interior of any proximate building that is a place of regular habitation and not dedicated to the use or manufacture of the hazardous substance, or any place where a person may legally be which would otherwise be within the controlled zone, must be separated from the hazardous substance location by—
 
-- (a) a wall that offers the same protection as that required in regulation [95(1)(b)(i)](#DLM38080); or
-- (b) a distance that corresponds to the distance from incompatible substances described in regulation [95(1)(b)(ii)](#DLM38080); or
-- (c) any other set of arrangements that ensures that no person would be exposed to more than the heat radiation limit described in regulation [102](#DLM38800).
+- (a) a wall that offers the same protection as that required in [regulation 95(1)(b)(i)](#DLM38080); or
+- (b) a distance that corresponds to the distance from incompatible substances described in [regulation 95(1)(b)(ii)](#DLM38080); or
+- (c) any other set of arrangements that ensures that no person would be exposed to more than the heat radiation limit described in [regulation 102](#DLM38800).
 
 <a id="DLM38087"></a>
 
 #### 98 Test certification requirements at hazardous substance location
 
-Every hazardous substance location where more than the following quantities of substance in the following hazard classifications are present must have a current test certificate that certifies compliance with the requirements specified in regulation [99](#DLM38090), or, where applicable, regulation [100](#DLM38093):
+Every hazardous substance location where more than the following quantities of substance in the following hazard classifications are present must have a current test certificate that certifies compliance with the requirements specified in [regulation 99](#DLM38090), or, where applicable, [regulation 100](#DLM38093):
 
 - (a) 50 kg or 50 L of class 5.1.1A substance; or
 - (b) 500 kg or 500 L of class 5.1.1B substance; or
-- (c) 1000 kg of class 5.1.1C substance; or
+- (c) 1 000 kg of class 5.1.1C substance; or
 - (d) 100 kg (where a non-permanent gas) or 200 m<sup>3</sup> (where a permanent gas) of class 5.1.2A substance.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (c) was amended, as from 26 March 2004, by regulation [26(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by substituting the expression “1000” for the expression “5000”.
-- Paragraph (d) was amended, as from 26 March 2004, by regulation [26(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by substituting the words “100 kg (where a non-permanent gas) or 200 m<sup>3</sup> (where a permanent gas)” for the expression “250 kg or 200 m<sup>3</sup>”.
+- Regulation 98(c): amended, on 26 March 2004, by [regulation 26(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 98(d): amended, on 26 March 2004, by [regulation 26(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -2539,24 +2559,24 @@ Every hazardous substance location where more than the following quantities of s
 
 #### 99 Matters to be certified for hazardous substance location where containers kept closed at all times or containers designed to be vented
 
-Where a test certificate is required for a hazardous substance location under regulation [98](#DLM38087), the certificate must certify that, for the hazardous substance location,—
+Where a test certificate is required for a hazardous substance location under [regulation 98](#DLM38087), the certificate must certify that, for the hazardous substance location,—
 
-- (a) the notification requirements of regulation [94](#DLM38076) are complied with, and the maximum quantities as notified are not exceeded; and
+- (a) the notification requirements of [regulation 94](#DLM38076) are complied with, and the maximum quantities as notified are not exceeded; and
 - (b) the person in charge of the hazardous substance location is an approved handler for such substances, or can demonstrate that there is available a person who is an approved handler for such substances; and
 - (ba) the substances can be secured so that a person cannot gain access to the substances without tools, keys, or any other device for operating locks; and
-- (c) a site plan is available for inspection that complies with the requirements of regulation [94(5)(b)](#DLM38076); and
-- (d) the requirements of regulation [95(1)(a) to (d)](#DLM38080) and [(f)](#DLM38080) and [95(2)](#DLM38080) are complied with; and
-- (e) the requirements of regulation [97](#DLM38086) are complied with; and
+- (c) a site plan is available for inspection that complies with the requirements of [regulation 94(5)(b)](#DLM38076); and
+- (d) the requirements of [regulation 95(1)(a) to (d) and (f)](#DLM38080) and [95(2)](#DLM38080) are complied with; and
+- (e) the requirements of [regulation 97](#DLM38086) are complied with; and
 - (f) any fixed structure or installed equipment within the location is constructed from compatible material and is not an ignition source; and
-- (g) any equipment or clothing present complies with the requirements of regulations [92](#DLM38073) and [103](#DLM38802); and
-- (h) there are documented procedures to ensure that the requirements of regulation [95(1)(e)](#DLM38080) are complied with; and
+- (g) any equipment or clothing present complies with the requirements of [regulations 92](#DLM38073) and [103](#DLM38802); and
+- (h) there are documented procedures to ensure that the requirements of [regulation 95(1)(e)](#DLM38080) are complied with; and
 - (i) the location has signage in place as required by the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md); and
-- (j) where the quantity of hazardous substance requires, the requirements for emergency management specified in Parts [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) and [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) of the [Hazardous Substances (Emergency Management) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) are met.
+- (j) where the quantity of hazardous substance requires, the requirements for emergency management specified in [Parts 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) and [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) of the Hazardous Substances (Emergency Management) Regulations 2001 are met.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (b) was substituted, as from 26 March 2004, by regulation [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
-- Paragraph (ba) was inserted, as from 26 March 2004, by regulation [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 99(b): substituted, on 26 March 2004, by [regulation 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 99(ba): inserted, on 26 March 2004, by [regulation 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -2564,7 +2584,7 @@ Where a test certificate is required for a hazardous substance location under re
 
 #### 100 Matters to be certified for hazardous substance location where class 5.1.1 or 5.1.2 substances manufactured or used
 
-Where a test certificate is required for a hazardous substance location under regulation [98](#DLM38087), and where that hazardous substance location or any part of that location is one where class 5.1.1 or 5.1.2 substances are manufactured or used, the test certificate must, in addition to certifying the matters specified in regulation [99](#DLM38090), also certify that there are documented procedures to ensure that every person leaving the location is free of any class 5.1.1 or 5.1.2 substance.
+Where a test certificate is required for a hazardous substance location under [regulation 98](#DLM38087), and where that hazardous substance location or any part of that location is one where class 5.1.1 or 5.1.2 substances are manufactured or used, the test certificate must, in addition to certifying the matters specified in [regulation 99](#DLM38090), also certify that there are documented procedures to ensure that every person leaving the location is free of any class 5.1.1 or 5.1.2 substance.
 
 ### Controls on transit depots where class 5.1.1 or 5.1.2 substances present
 
@@ -2572,13 +2592,13 @@ Where a test certificate is required for a hazardous substance location under re
 
 #### 101 Requirements to be met by transit depot
 
-(1) At any transit depot where the quantity of class 5.1.1 or 5.1.2 substance exceeds that specified for the relevant substance in table 1 in Schedule [4](#DLM38890), the person in charge of the transit depot must—
+(1) At any transit depot where the quantity of class 5.1.1 or 5.1.2 substance exceeds that specified for the relevant substance in table 1 of [Schedule 4](#DLM38890), the person in charge of the transit depot must—
 
 - (a) at least 30 working days before the commissioning of the transit depot as a place for accommodating class 5.1.1 or 5.1.2 substances, notify an enforcement officer responsible for the enforcement of the Act in the area where the transit depot is situated of—
   - (i) the street address of the transit depot; and
   - (ii) the maximum quantity and the hazard classification of each of the class 5.1.1 and 5.1.2 substances that the depot is designed or constructed to accommodate; and
 - (b) ensure that all class 5.1.1 and 5.1.2 substances remain within their closed containers; and
-- (c) ensure that the requirements of regulation [89](#DLM38066) are met; and
+- (c) ensure that the requirements of [regulation 89](#DLM38066) are met; and
 - (d) ensure that any road vehicle loaded with containers of class 5.1.1 or 5.1.2 substances is—
   - (i) not less than 3 m from any other vehicle that is loaded with compatible substances; and
   - (ii) not less than 5 m from any other vehicle that is loaded with incompatible substances; and
@@ -2588,7 +2608,7 @@ Where a test certificate is required for a hazardous substance location under re
 - (f) ensure that any electrical wiring or equipment within the depot is designed and installed—
   - (i) so as to prevent the ingress of moisture or combustible particulate matter or vapour or gas to any such wiring or equipment; and
   - (ii) so that in the event of failure of the electrical equipment, no resulting ignition source will contact either the substance, or its container or packaging; and
-- (g) designate, and clearly identify with signs that meet the requirements of Part [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md), areas for containment, pending disposal, of any leaked or spilled material or damaged packages.
+- (g) designate, and clearly identify with signs that meet the requirements of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md), areas for containment, pending disposal, of any leaked or spilled material or damaged packages.
 
 (2) *\[Revoked\]*
 
@@ -2596,9 +2616,10 @@ Where a test certificate is required for a hazardous substance location under re
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(c) was substituted, as from 26 March 2004, by regulation [28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
-- Subclause (1)(e) was substituted, as from 26 March 2004, by regulation [28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
-- Subclauses (2) and (3) were revoked, as from 26 March 2004, by regulation [28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 101(1)(c): substituted, on 26 March 2004, by [regulation 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 101(1)(e): substituted, on 26 March 2004, by [regulation 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 101(2): revoked, on 26 March 2004, by [regulation 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 101(3): revoked, on 26 March 2004, by [regulation 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -2611,17 +2632,18 @@ Where a test certificate is required for a hazardous substance location under re
 (1) This regulation applies in circumstances where—
 
 - (a) a class 5.1.1 or 5.1.2 substance is to be deliberately contacted with an incompatible substance or an ignition source; or
-- (b) such a substance is to be exposed to a temperature that exceeds the limits specified in regulation [91(2)](#DLM38070); or
-- (c) it is reasonable to expect that the circumstances referred to in paragraphs [(a)](#DLM38800) and [(b)](#DLM38800), or the level of exposure referred to in subclause [(2)](#DLM38800), might accidentally occur.
+- (b) such a substance is to be exposed to a temperature that exceeds the limits specified in [regulation 91(2)](#DLM38070); or
+- (c) it is reasonable to expect that the circumstances referred to in paragraphs (a) and (b), or the level of exposure referred to in subclause (2), might accidentally occur.
 
-(2) In the circumstances described in subclause [(1)](#DLM38800), no person, unless protected by clothing or equipment as required in regulation [103](#DLM38802), may be exposed to more than 80% of the level of heat radiation described by the following formula:
+(2) In the circumstances described in subclause (1), no person, unless protected by clothing or equipment as required in [regulation 103](#DLM38802), may be exposed to more than 80% of the level of heat radiation described by the following formula:
 
-Q = 1.7 + 60 *t*<sup>-0.9</sup>
+Q = 1.7 + 60*t* <sup>–0.9</sup>
 
 where—
 
-- (Q) is the heat radiation measured in kilowatts per square metre
-- (t) is the time of exposure to the heat radiation measured in seconds.
+*Q* is the heat radiation measured in kilowatts per square metre
+
+*t* is the time of exposure to the heat radiation measured in seconds.
 
 <a id="DLM38802"></a>
 
@@ -2629,15 +2651,15 @@ where—
 
 (1) Protective clothing or equipment must be used at any time when—
 
-- (a) a class 5.1.1 or 5.1.2 substance comes into contact with an ignition source or an incompatible substance or material, or may be exposed to a greater temperature than the limit set in regulation [91(2)](#DLM38070); or
+- (a) a class 5.1.1 or 5.1.2 substance comes into contact with an ignition source or an incompatible substance or material, or may be exposed to a greater temperature than the limit set in [regulation 91(2)](#DLM38070); or
 - (b) it is reasonable to expect that such contact or exposure might accidentally occur.
 
 (2) The protective clothing or equipment must—
 
 - (a) be designed, constructed, and operated so as to prevent—
   - (i) the substance making direct contact with the wearer or user; and
-  - (ii) the wearer or user being exposed to more than the level of heat radiation prescribed in regulation [102](#DLM38800); and
-- (b) meet the requirements of regulation [92(2)](#DLM38073), [(3)](#DLM36301), and [(4)](#DLM36367).
+  - (ii) the wearer or user being exposed to more than the level of heat radiation prescribed in [regulation 102](#DLM38800); and
+- (b) meet the requirements of [regulation 92(2), (3), and (4)](#DLM38073).
 
 <a id="DLM38803"></a>
 
@@ -2645,17 +2667,17 @@ where—
 
 <a id="DLM38804"></a>
 
-#### 104 General outline of Part [6](#DLM38803)
+#### 104 General outline of Part 6
 
 The controls on class 5.2 substances comprise—
 
-- (a) general controls on class 5.2 substances, as set out in regulations [106 to 115](#DLM38815); and
-- (b) controls on places where class 5.2 substances may be, as set out in regulations [116 to 124](#DLM38830); and
-- (c) controls on activities involving the use of class 5.2 substances, such as deliberate exposure, as set out in regulations [125](#DLM38854) and [126](#DLM38856).
+- (a) general controls on class 5.2 substances, as set out in [regulations 106 to 115](#DLM38815); and
+- (b) controls on places where class 5.2 substances may be, as set out in [regulations 116 to 124](#DLM38830); and
+- (c) controls on activities involving the use of class 5.2 substances, such as deliberate exposure, as set out in [regulations 125](#DLM38854) and [126](#DLM38856).
 
 <a id="DLM38805"></a>
 
-#### 105 Definitions specific to Part [6](#DLM38803)
+#### 105 Definitions specific to Part 6
 
 In this Part, unless the context otherwise requires,—
 
@@ -2672,37 +2694,37 @@ In this Part, unless the context otherwise requires,—
 - (b) zinc or magnesium in any form, and any other metal in powdered form:
 - (c) any substance or material that will combust with air, or will combust with or catalyse the decomposition of the class 5.2 substance
 
+**modified SADT** means the SADT (self-accelerating decomposition temperature) obtained by performing a modified version of the tests for determining the SADT such that, instead of the prescribed test quantity, the intended larger quantity of the substance is used.
+
 <details><summary>Amendment history</summary>
 
-- incompatible: paragraph (a) of this definition was amended, as from 26 March 2004, by regulation [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by substituting the expression “5.1.2, 6.1A to C, or 8” for the expression “or 5.1.2”.
+- Regulation 105 **incompatible** paragraph (a): amended, on 26 March 2004, by [regulation 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
-
-**modified SADT** means the SADT (self-accelerating decomposition temperature) obtained by performing a modified version of the tests for determining the SADT such that, instead of the prescribed test quantity, the intended larger quantity of the substance is used.
 
 <a id="DLM38815"></a>
 
 #### 106 General limits on class 5.2 substances
 
-(1) Where a class 5.2 substance is present at a place in a quantity that exceeds that specified for the relevant substance in table 1 in Schedule [5](#DLM38899) for more than—
+(1) Where a class 5.2 substance is present at a place in a quantity that exceeds that specified for the relevant substance in table 1 of [Schedule 5](#DLM38899) for more than—
 
 - (a) 18 hours, where the substance is not subject to the tracking provisions of [Hazardous Substances (Tracking) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/120-hazardous-substances-tracking-regulations-2001.md); or
 - (b) 2 hours, where the substance is subject to those tracking provisions,—
 
 that substance must be held at a hazardous substance location or, if applicable, at a transit depot.
 
-(2) Unless the circumstances of regulation [118](#DLM38837) or regulation [125](#DLM38854) apply, the person in charge of a class 5.2 substance must ensure that at all times the substance remains in a package or container of a type that—
+(2) Unless the circumstances of [regulation 118](#DLM38837) or regulation [125](#DLM38854) apply, the person in charge of a class 5.2 substance must ensure that at all times the substance remains in a package or container of a type that—
 
 - (a) prevents the substance or any gas, vapour, or particulate matter emitted from the substance coming into contact with any incompatible substance or ignition source; and
-- (b) enables the requirements of regulations [109](#DLM38820), [110](#DLM38821), and [111](#DLM38822), and, where applicable, regulation [114](#DLM38827) or regulation [115](#DLM38828), to be met.
+- (b) enables the requirements of [regulations 109](#DLM38820), [110](#DLM38821), and [111](#DLM38822), and, where applicable, [regulation 114](#DLM38827) or [regulation 115](#DLM38828), to be met.
 
 <a id="DLM38816"></a>
 
 #### 107 Certain class 5.2 substances to be under control of approved handlers
 
-(1) Class 5.2 substances listed in table 2 in Schedule [5](#DLM38899) that are present at any place in quantities greater than those listed in that table must be under the personal control of an approved handler, or secured as prescribed in regulation [123](#DLM38845).
+(1) Class 5.2 substances listed in table 2 of [Schedule 5](#DLM38899) that are present at any place in quantities greater than those listed in that table must be under the personal control of an approved handler, or secured as prescribed in [regulation 123](#DLM38845).
 
-(2) Despite subclause [(1)](#DLM38816), class 5.2 substances required to be under the personal control of an approved handler may nevertheless be handled by a person who is not an approved handler if—
+(2) Despite subclause (1), class 5.2 substances required to be under the personal control of an approved handler may nevertheless be handled by a person who is not an approved handler if—
 
 - (a) *\[Revoked\]*
 - (b) the approved handler has provided guidance to the person in respect of the handling; and
@@ -2710,7 +2732,7 @@ that substance must be held at a hazardous substance location or, if applicable,
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2)(a) was revoked, as from 26 March 2004, by regulation [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 107(2)(a): revoked, on 26 March 2004, by [regulation 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -2733,21 +2755,21 @@ Every class 5.2 substance, including any class 5.2 substance in the form of a ga
 
 - (a) must be kept separate from any other substance or material with which it is incompatible; and
 - (b) must not come into contact with any ignition source; and
-- (c) must not be subject to an impact or pressure shock that exceeds the limits prescribed in regulation [111](#DLM38822); and
-- (d) must be kept secured as required in regulation [123](#DLM38845),—
+- (c) must not be subject to an impact or pressure shock that exceeds the limits prescribed in [regulation 111](#DLM38822); and
+- (d) must be kept secured as required in [regulation 123](#DLM38845),—
 
-unless the contact or subjection to impact or pressure shock is intended, in which case the requirements of regulation [125](#DLM38854) apply.
+unless the contact or subjection to impact or pressure shock is intended, in which case the requirements of [regulation 125](#DLM38854) apply.
 
 <a id="DLM38821"></a>
 
 #### 110 Limits on temperature
 
-(1) The temperature of a class 5.2 substance must not exceed the lesser of 50°C, or the control temperature prescribed according to the criteria in subclause [(2)](#DLM38821), unless a higher temperature is intended or anticipated, in which case either—
+(1) The temperature of a class 5.2 substance must not exceed the lesser of 50°C, or the control temperature prescribed according to the criteria in subclause (2), unless a higher temperature is intended or anticipated, in which case either—
 
-- (a) the effects of the higher temperature must be managed to within the limits prescribed in regulation [125](#DLM38854); or
-- (b) the requirements of subclause [(3)](#DLM38821) apply.
+- (a) the effects of the higher temperature must be managed to within the limits prescribed in [regulation 125](#DLM38854); or
+- (b) the requirements of subclause (3) apply.
 
-(2) The following substances must have a control temperature calculated as specified in table 3 in Schedule [5](#DLM38899):
+(2) The following substances must have a control temperature calculated as specified in table 3 of [Schedule 5](#DLM38899):
 
 - (a) substances in class 5.2A, 5.2B, or 5.2C with a SADT of 50°C or less:
 - (b) substances in class 5.2D with either—
@@ -2755,10 +2777,10 @@ unless the contact or subjection to impact or pressure shock is intended, in whi
   - (ii) a SADT of 45°C or less and showing a low or no effect when heated under confinement as specified in Test Series E of the UN *Manual of Tests and Criteria*; and
 - (c) substances in class 5.2E or 5.2F with a SADT of 45°C or less.
 
-(3) Where a class 5.2 substance is subject to the requirements of subclause [(2)](#DLM38821), there must be a temperature control plan and system in place that—
+(3) Where a class 5.2 substance is subject to the requirements of subclause (2), there must be a temperature control plan and system in place that—
 
 - (a) monitors and controls the temperature of the space in which the substance is located; and
-- (b) for the case where the control temperature is exceeded, describes the steps, and provides the equipment necessary, to restore the ambient temperature of the air surrounding the package or container containing the substance to below the control temperature in less than the time it would take for the substance to reach the emergency temperature determined as specified in table 3 in Schedule [5](#DLM38899).
+- (b) for the case where the control temperature is exceeded, describes the steps, and provides the equipment necessary, to restore the ambient temperature of the air surrounding the package or container containing the substance to below the control temperature in less than the time it would take for the substance to reach the emergency temperature determined as specified in table 3 of [Schedule 5](#DLM38899).
 
 <a id="DLM38822"></a>
 
@@ -2768,7 +2790,7 @@ Except where the ignition of the substance is intended, no class 5.2 substance m
 
 <details><summary>Amendment history</summary>
 
-- Regulation 111 was substituted, as from 26 March 2004, by regulation [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 111: substituted, on 26 March 2004, by [regulation 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -2779,21 +2801,21 @@ Except where the ignition of the substance is intended, no class 5.2 substance m
 (1) The person in charge of a class 5.2 substance must ensure that any equipment or clothing that is directly used to handle the substance is designed, constructed, and operated in such a way that the substance—
 
 - (a) does not make direct contact with any incompatible substance or material; and
-- (b) does not accumulate in or on the equipment or clothing beyond any accumulation that is directly associated with its intended design and use, as indicated in the documentation provided under subclause [(2)(b)](#DLM38824); and
+- (b) does not accumulate in or on the equipment or clothing beyond any accumulation that is directly associated with its intended design and use, as indicated in the documentation provided under subclause (2)(b); and
 - (c) is not exposed to sufficient energy to cause combustion or its chemical decomposition—
 
-unless such contact or exposure is intended, in which case the requirements of regulation [125](#DLM38854) apply.
+unless such contact or exposure is intended, in which case the requirements of [regulation 125](#DLM38854) apply.
 
 (2) The equipment and clothing must—
 
 - (a) be designed and constructed of materials that, in the circumstances in which the substance is being used or handled,—
-  - (i) cannot be degraded, attacked, or combusted by the class 5. 2 substance; or
+  - (i) cannot be degraded, attacked, or combusted by the class 5.2 substance; or
   - (ii) are resistant to such degradation, attack, or combustion for the time specified by the supplier of the equipment or clothing; and
 - (b) be accompanied by documentation that gives sufficient instruction on the use and maintenance of the equipment or clothing to enable it to be maintained and operated in a manner that meets the requirements of this regulation.
 
-(3) In relation to the circumstances described in subclause [(2)(a)](#DLM38824), relevant matters include the range of temperatures and pressures and the presence of other substances likely to be encountered when used as described in the documentation provided under subclause [(2)(b)](#DLM38824).
+(3) In relation to the circumstances described in subclause (2)(a), relevant matters include the range of temperatures and pressures and the presence of other substances likely to be encountered when used as described in the documentation provided under subclause (2)(b).
 
-(4) The documentation specified in subclause [(2)(b)](#DLM38824) must meet the location and presentation requirements for documentation specified in Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md).
+(4) The documentation specified in subclause (2)(b) must meet the location and presentation requirements for documentation specified in [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md) of the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md).
 
 <a id="DLM38825"></a>
 
@@ -2824,7 +2846,7 @@ unless such contact or exposure is intended, in which case the requirements of r
 - (a) records the capacity and type of container to be used; and
 - (b) obtains test result data for a modified SADT for that quantity and type of container and keeps that data available for inspection; and
 - (c) ensures that the temperature of the air surrounding the container does not exceed 20°C below the modified SADT; and
-- (d) ensures that the container complies in all other respects with the limits on containers prescribed in regulation [115](#DLM38828).
+- (d) ensures that the container complies in all other respects with the limits on containers prescribed in [regulation 115](#DLM38828).
 
 <a id="DLM38828"></a>
 
@@ -2835,7 +2857,7 @@ unless such contact or exposure is intended, in which case the requirements of r
 - (a) is of a capacity and design that does not cause or contribute to combustion or an explosion; and
 - (b) accords with the requirements of Packaging Instruction P520 and Paragraph 4.1.7 Chapter 4.1 of the UN *Model Regulations*.
 
-(2) Where the substance is to be held in a container that is not to be used for transportation on a public road or railway, that container may hold a quantity of the substance in excess of the amount shown in table 4 in Schedule [5](#DLM38899) for the relevant category of substance if the person in charge of the substance—
+(2) Where the substance is to be held in a container that is not to be used for transportation on a public road or railway, that container may hold a quantity of the substance in excess of the amount shown in table 4 of [Schedule 5](#DLM38899) for the relevant category of substance if the person in charge of the substance—
 
 - (a) records the capacity and type of container to be used; and
 - (b) obtains test result data for a modified SADT for that quantity and type of container and keeps that data available for inspection; and
@@ -2853,7 +2875,7 @@ unless such contact or exposure is intended, in which case the requirements of r
 - (a) the substances are to be present for a period exceeding—
   - (i) 18 hours in the case of substances not subject to the tracking provisions of the [Hazardous Substances (Tracking) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/120-hazardous-substances-tracking-regulations-2001.md):
   - (ii) 2 hours in the case of substances subject to the tracking provisions of those regulations; and
-- (b) the substances are to be present in amounts exceeding the quantities specified for the relevant substances in table 1 in Schedule [5](#DLM38899).
+- (b) the substances are to be present in amounts exceeding the quantities specified for the relevant substances in table 1 of [Schedule 5](#DLM38899).
 
 (2) Separate hazardous substance locations must be established for—
 
@@ -2866,11 +2888,11 @@ unless such contact or exposure is intended, in which case the requirements of r
 - (b) the maximum quantity and hazard classification of each class 5.2 substance that the hazardous substance location is designed or constructed to accommodate; and
 - (c) any manufacturing or use involving class 5.2 substances that may occur at the location.
 
-(4) The person in charge of a hazardous substance location must ensure that the requirements of regulation [107](#DLM38816) are met.
+(4) The person in charge of a hazardous substance location must ensure that the requirements of [regulation 107](#DLM38816) are met.
 
 (5) The person in charge of hazardous substance location must ensure that—
 
-- (a) where a test certificate is required under regulation [120](#DLM38840), a test certificate is obtained that certifies that the requirements of that regulation are met; and
+- (a) where a test certificate is required under [regulation 120](#DLM38840), a test certificate is obtained that certifies that the requirements of that regulation are met; and
 - (b) a site plan is available for inspection showing, in relation to the legal boundary of the site in which the hazardous substance location is situated, the physical position of—
   - (i) all hazardous substance locations within the place that contain class 5.2 substances; and
   - (ii) all controlled zones within the place.
@@ -2879,7 +2901,7 @@ unless such contact or exposure is intended, in which case the requirements of r
 
 <details><summary>Amendment history</summary>
 
-- Subclause (4) was substituted, as from 26 March 2004, by regulation [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 116(4): substituted, on 26 March 2004, by [regulation 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -2887,32 +2909,32 @@ unless such contact or exposure is intended, in which case the requirements of r
 
 #### 117 Requirements to reduce likelihood of unintended combustion or explosion where class 5.2 substance present at hazardous substance location
 
-(1) The person in charge of a hazardous substance location required to be established under regulation [116](#DLM38830) must ensure that—
+(1) The person in charge of a hazardous substance location required to be established under [regulation 116](#DLM38830) must ensure that—
 
-- (a) the temperature of the immediate area around the class 5.2 substances complies with the relevant requirements of regulation [110](#DLM38821), and any source of impact or pressure shock complies with the requirements of regulation [111](#DLM38822); and
-- (b) the area around the class 5.2 substance is free of incompatible substances or materials and is separated from these —
+- (a) the temperature of the immediate area around the class 5.2 substances complies with the relevant requirements of [regulation 110](#DLM38821), and any source of impact or pressure shock complies with the requirements of [regulation 111](#DLM38822); and
+- (b) the area around the class 5.2 substance is free of incompatible substances or materials and is separated from these—
   - (i) where the hazardous substance location site boundary abuts an area of low intensity land use, by a wall—
     - (A) with a fire resistance rating of 120/120/120 minutes; and
     - (B) that is constructed to prevent a fire on one side of the wall from coming into contact with any such substances on the other side of the wall; or
   - (ii) where the hazardous substance location site boundary abuts an area of high intensity land use, by a wall—
     - (A) with a fire resistance rating of 240/240/240 minutes; and
     - (B) that is constructed to prevent a fire on one side of the wall from coming into contact with any such substances on the other side of the wall; or
-  - (iii) for class 5.2A or 5.2B substances, the applicable distance as specified in table 5 in Schedule [5](#DLM38899), or, where the quantity of substance is less than that specified, not less than 5 m; or
-  - (iv) for class 5.2C, 5.2D, 5.2E, or 5.2F substances, the applicable distance as specified in table 6 in Schedule [5](#DLM38899) or, where the quantity of substance is less than that specified, not less than 3 m; or
-  - (v) a set of arrangements that meets the requirements of a code of practice approved under section [78](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384481) of the Act as meeting the requirements of regulations [109](#DLM38820), [110](#DLM38821), [111](#DLM38822), and [119](#DLM38839); and
-- (c) the substance is separated from ignition sources by the appropriate distance specified in table 7 in Schedule [5](#DLM38899) or by a wall as described in paragraph [(b)(i)](#DLM38833) or [(ii)](#DLM38833); and
-- (d) any area where particulate matter or vapour from a class 5.2 substance is likely to form (including any ventilation outlet or aperture) is separated from any ignition source to the degree provided in paragraph [(c)](#DLM38833); and
+  - (iii) for class 5.2A or 5.2B substances, the applicable distance as specified in table 5 of [Schedule 5](#DLM38899), or, where the quantity of substance is less than that specified, not less than 5 m; or
+  - (iv) for class 5.2C, 5.2D, 5.2E, or 5.2F substances, the applicable distance as specified in table 6 of [Schedule 5](#DLM38899) or, where the quantity of substance is less than that specified, not less than 3 m; or
+  - (v) a set of arrangements that meets the requirements of a code of practice approved under [section 78](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384481) of the Act as meeting the requirements of regulations [109](#DLM38820), [110](#DLM38821), [111](#DLM38822), and [119](#DLM38839); and
+- (c) the substance is separated from ignition sources by the appropriate distance specified in table 7 of [Schedule 5](#DLM38899) or by a wall as described in paragraph (b)(i) or (ii); and
+- (d) any area where particulate matter or vapour from a class 5.2 substance is likely to form (including any ventilation outlet or aperture) is separated from any ignition source to the degree provided in paragraph (c); and
 - (e) arrangements for managing the location are in place so that—
   - (i) every person entering the location is free of any incompatible material; and
   - (ii) direct contact by any person inside the location with a class 5.2 substance is prevented; and
   - (iii) accumulation of a class 5.2 substance on clothing or on or in any equipment inside the location is prevented, unless—
-    - (A) the equipment or clothing complies with regulation [112](#DLM38824) or regulation [126](#DLM38856); and
+    - (A) the equipment or clothing complies with [regulation 112](#DLM38824) or [regulation 126](#DLM38856); and
     - (B) any material which has so accumulated is collected and removed from the location immediately; and
-    - (C) the requirements of regulation [113(2)](#DLM38825) and [(3)](#DLM38825) are met; and
+    - (C) the requirements of [regulation 113(2) and (3)](#DLM38825) are met; and
   - (iv) the accumulation of incompatible substances within the location is prevented; and
 - (f) the location is designed and managed so that any moisture or vapour, gas, or particulate matter of class 5.2 substances is not able to make contact with any electrical circuit or equipment within the location, or otherwise make contact with an ignition source should the circuit or equipment become faulty.
 
-(2) Except as regulation [118(1)(a)](#DLM38837) otherwise allows, every package or container containing a class 5.2 substance within a hazardous substance location must be kept closed at all times (except for any permanently open vent in the package or container).
+(2) Except as [regulation 118(1)(a)](#DLM38837) otherwise allows, every package or container containing a class 5.2 substance within a hazardous substance location must be kept closed at all times (except for any permanently open vent in the package or container).
 
 (3) *\[Revoked\]*
 
@@ -2920,9 +2942,11 @@ unless such contact or exposure is intended, in which case the requirements of r
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(b) was amended, as from 26 March 2004, by regulation [33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by omitting the word “by”.
-- Subclause (1)(b)(i) and (1)(b)(ii) was substituted, as from 26 March 2004, by regulation [33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
-- Subclauses (3) and (4) were revoked, as from 26 March 2004, by regulation [33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 117(1)(b): amended, on 26 March 2004, by [regulation 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 117(1)(b)(i): substituted, on 26 March 2004, by [regulation 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 117(1)(b)(ii): substituted, on 26 March 2004, by [regulation 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 117(3): revoked, on 26 March 2004, by [regulation 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 117(4): revoked, on 26 March 2004, by [regulation 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -2930,22 +2954,22 @@ unless such contact or exposure is intended, in which case the requirements of r
 
 #### 118 Extra requirements for hazardous substance location where class 5.2 substances manufactured or used
 
-(1) The person in charge of a hazardous substance location where class 5.2 substances are manufactured or used must ensure that, in addition to the requirements of regulation [117](#DLM38833), the following requirements are met in relation to the location:
+(1) The person in charge of a hazardous substance location where class 5.2 substances are manufactured or used must ensure that, in addition to the requirements of [regulation 117](#DLM38833), the following requirements are met in relation to the location:
 
 - (a) within the location, every package or container containing a class 5.2 substance must be kept closed except for when the substance is being taken from or put into its package or container; and
-- (b) No person is exposed to a class 5.2 substance unless protected by clothing or equipment that meets the requirements of regulation [126](#DLM38856); and
+- (b) no person is exposed to a class 5.2 substance unless protected by clothing or equipment that meets the requirements of [regulation 126](#DLM38856); and
 - (c) arrangements are in place that will ensure that every person leaving the hazardous substance location is free of such substances.
 
 (2) The person in charge of a hazardous substance location where class 5.2 substances are manufactured or used must ensure that it is separated from any other such hazardous substance location by—
 
-- (a) a distance of not less than that specified for incompatible substances or materials in tables 5 and 6 in Schedule 5; or
+- (a) a distance of not less than that specified for incompatible substances or materials in tables 5 and 6 of Schedule 5; or
 - (b) a wall—
   - (i) with a fire resistance rating of 120/120/120 minutes; and
   - (ii) that is constructed to prevent a fire on one side of the wall from coming into contact with any such substances on the other side of the wall.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was substituted, as from 26 March 2004, by regulation [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 118(2): substituted, on 26 March 2004, by [regulation 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -2956,29 +2980,29 @@ unless such contact or exposure is intended, in which case the requirements of r
 (1) The person in charge of a hazardous substance location where class 5.2 substances are present must establish a controlled zone around the location such that—
 
 - (a) any person not personally authorised to be there by the person in charge is excluded from the zone; and
-- (b) within the controlled zone, no person is exposed to more than the heat radiation limit described in regulation [125](#DLM38854), except where the requirements of regulation [126](#DLM38856) are met; and
+- (b) within the controlled zone, no person is exposed to more than the heat radiation limit described in [regulation 125](#DLM38854), except where the requirements of [regulation 126](#DLM38856) are met; and
 - (c) 1 of the following requirements or sets of requirements is met:
-  - (i) the requirements of regulation [117(1)(b)(i)](#DLM38833) and [(c)](#DLM38833); or
-  - (ii) the requirements of regulation [117(1)(b)(ii)](#DLM38833) and [(c)](#DLM38833); or
-  - (iii) the requirements of regulation [117(1)(b)(iii)](#DLM38833) and [(c)](#DLM38833); or
-  - (iv) the requirements of regulation [117(1)(b)(iv)](#DLM38833) and [(c)](#DLM38833); or
-  - (v) No place outside the controlled zone is exposed to more than the level of heat radiation specified in regulation [125](#DLM38854) or to a blast overpressure greater than that specified in regulation [125(2)(b)](#DLM38854).
+  - (i) the requirements of [regulation 117(1)(b)(i) and (c)](#DLM38833); or
+  - (ii) the requirements of [regulation 117(1)(b)(ii) and (c)](#DLM38833); or
+  - (iii) the requirements of [regulation 117(1)(b)(iii) and (c)](#DLM38833); or
+  - (iv) the requirements of [regulation 117(1)(b)(iv) and (c)](#DLM38833); or
+  - (v) no place outside the controlled zone is exposed to more than the level of heat radiation specified in [regulation 125](#DLM38854) or to a blast overpressure greater than that specified in regulation 125(2)(b).
 
-(2) The person in charge of the hazardous substance location must also ensure that, within the controlled zone, the requirements of regulation [117(1)(a)](#DLM38833), [(b)](#DLM38833), [(e)](#DLM38833), and [(f)](#DLM38833) or, if applicable, regulation [118](#DLM38837), are met.
+(2) The person in charge of the hazardous substance location must also ensure that, within the controlled zone, the requirements of [regulation 117(1)(a), (b), (e), and (f)](#DLM38833) or, if applicable, [regulation 118](#DLM38837), are met.
 
 (3) The person in charge of the hazardous substance location must ensure that the interior of any proximate building that is a place of regular habitation and not dedicated to the use or manufacture of the hazardous substance, or any place where a person may legally be that would otherwise be within the controlled zone, is separated from the hazardous substance location by—
 
-- (a) a wall that offers the same protection as that required in regulation [117(1)(c)](#DLM38833) and in either subparagraph [(i)](#DLM38833) or subparagraph [(ii)](#DLM38833) of regulation 117(1)(b); or
-- (b) a distance that corresponds to the distance from incompatible substances described in regulation [117(1)(b)(iii)](#DLM38833) and [(c)](#DLM38833); or
-- (c) any other set of arrangements that ensures that no person would be exposed to more than the radiation heat limit described in regulation [125](#DLM38854).
+- (a) a wall that offers the same protection as that required in [regulation 117(1)(c)](#DLM38833) and in either subparagraph (i) or subparagraph (ii) of regulation 117(1)(b); or
+- (b) a distance that corresponds to the distance from incompatible substances described in [regulation 117(1)(b)(iii) and (c)](#DLM38833); or
+- (c) any other set of arrangements that ensures that no person would be exposed to more than the radiation heat limit described in [regulation 125](#DLM38854).
 
-(4) Compliance with a code of practice approved under section [78](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384481) of the Act as meeting the requirements of subclause [(1)(c)(v)](#DLM38839) is a means of meeting the requirements of subclause [(1)(b)](#DLM38839).
+(4) Compliance with a code of practice approved under [section 78](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384481) of the Act as meeting the requirements of subclause (1)(c)(v) is a means of meeting the requirements of subclause (1)(b).
 
 <a id="DLM38840"></a>
 
 #### 120 Test certification requirements at hazardous substance location
 
-Every hazardous substance location where more than the following quantities of substance in the following hazard classifications are present must have a current test certificate that certifies compliance with the requirements of regulation [121](#DLM38841) or, where applicable, regulation [122](#DLM38844):
+Every hazardous substance location where more than the following quantities of substance in the following hazard classifications are present must have a current test certificate that certifies compliance with the requirements of [regulation 121](#DLM38841) or, where applicable, [regulation 122](#DLM38844):
 
 - (a) 10 kg of class 5.2A or class 5.2B substance; or
 - (b) 25 kg of class 5.2C or class 5.2D substance; or
@@ -2988,24 +3012,24 @@ Every hazardous substance location where more than the following quantities of s
 
 #### 121 Matters to be certified for hazardous substance location where containers kept closed at all times or containers designed to be vented
 
-Where a test certificate is required for a hazardous substance location under regulation [120](#DLM38840), the certificate must certify that, for the hazardous substance location,—
+Where a test certificate is required for a hazardous substance location under [regulation 120](#DLM38840), the certificate must certify that, for the hazardous substance location,—
 
-- (a) the notification requirements of regulation [116](#DLM38830) are complied with, and the maximum quantities as notified are not exceeded; and
+- (a) the notification requirements of [regulation 116](#DLM38830) are complied with, and the maximum quantities as notified are not exceeded; and
 - (b) the person in charge of the hazardous substance location is an approved handler for class 5.2 substances, or can demonstrate that there is available a person who is an approved handler for the substances; and
-- (ba) the substances can be secured as described in regulation [123](#DLM38845); and
-- (c) a site plan is available for inspection that complies with the requirements of regulation [116(5)](#DLM38830); and
-- (d) the requirements of regulation [117(1)(a) to (d)](#DLM38833) and [(f)](#DLM38833), and [117(2)](#DLM38833) are complied with; and
-- (e) the requirements of regulation [119](#DLM38839) are complied with; and
+- (ba) the substances can be secured as described in [regulation 123](#DLM38845); and
+- (c) a site plan is available for inspection that complies with the requirements of [regulation 116(5)](#DLM38830); and
+- (d) the requirements of [regulation 117(1)(a) to (d) and (f)](#DLM38833), and [117(2)](#DLM38833) are complied with; and
+- (e) the requirements of [regulation 119](#DLM38839) are complied with; and
 - (f) any fixed structure or installed equipment within the location is constructed from compatible material and is not an ignition source; and
-- (g) any equipment or clothing present complies with the requirements of regulations [112](#DLM38824) and [126](#DLM38856); and
-- (h) there are documented procedures to ensure that the requirements of regulation [117(1)(e)](#DLM38833) are complied with; and
+- (g) any equipment or clothing present complies with the requirements of [regulations 112](#DLM38824) and [126](#DLM38856); and
+- (h) there are documented procedures to ensure that the requirements of [regulation 117(1)(e)](#DLM38833) are complied with; and
 - (i) the location has signage in place as required by the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md); and
-- (j) where the quantity of hazardous substance requires, the requirements for emergency management specified in Parts [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) and [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) of the [Hazardous Substances (Emergency Management) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) are met.
+- (j) where the quantity of hazardous substance requires, the requirements for emergency management specified in [Parts 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) and [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) of the [Hazardous Substances (Emergency Management) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) are met.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (b) was substituted, as from 26 March 2004, by regulation [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
-- Paragraph (ba) was inserted, as from 26 March 2004, by regulation [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 121(b): substituted, on 26 March 2004, by [regulation 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 121(ba): inserted, on 26 March 2004, by [regulation 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -3013,16 +3037,16 @@ Where a test certificate is required for a hazardous substance location under re
 
 #### 122 Matters to be certified for hazardous substance location where class 5.2 substances manufactured or used
 
-Where a test certificate is required for a hazardous substance location under regulation [120](#DLM38840), and where that location or any part of that hazardous substance location is one where class 5.2 substances are manufactured or used, the test certificate must, in addition to certifying the matters specified in regulation [121](#DLM38841), also certify that those items specified in regulation [118](#DLM38837) are met, except that—
+Where a test certificate is required for a hazardous substance location under [regulation 120](#DLM38840), and where that location or any part of that hazardous substance location is one where class 5.2 substances are manufactured or used, the test certificate must, in addition to certifying the matters specified in [regulation 121](#DLM38841), also certify that those items specified in [regulation 118](#DLM38837) are met, except that—
 
 - (a) there are documented procedures to ensure that every person leaving the location is free of any class 5.2 substance; and
-- (b) a site plan shows that regulation [118(2)](#DLM38837) is complied with.
+- (b) a site plan shows that [regulation 118(2)](#DLM38837) is complied with.
 
 <a id="DLM38845"></a>
 
 #### 123 Requirements for securing class 5.2 substance
 
-(1) For the purposes of regulation [121(ba)](#DLM38841), where any class 5.2A, 5.2B, 5.2C, or 5.2D substance is required to be secured, it must be secured in a container (not packaging) that conforms to—
+(1) For the purposes of [regulation 121(ba)](#DLM38841), where any class 5.2A, 5.2B, 5.2C, or 5.2D substance is required to be secured, it must be secured in a container (not packaging) that conforms to—
 
 - (a) the appropriate construction requirements for containers set out in section 3 of AS 2714:1993; or
 - (b) a standard approved by the Authority that provides for substantially similar requirements concerning containers in which such a substance must be secured.
@@ -3031,8 +3055,8 @@ Where a test certificate is required for a hazardous substance location under re
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was substituted, as from 26 March 2004, by regulation [36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
-- Subclause (2) was amended, as from 26 March 2004, by regulation [36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by omitting the words “any container or building used to hold”.
+- Regulation 123(1): substituted, on 26 March 2004, by [regulation 36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 123(2): amended, on 26 March 2004, by [regulation 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -3042,21 +3066,21 @@ Where a test certificate is required for a hazardous substance location under re
 
 #### 124 Requirements to be met by transit depot
 
-(1) At any transit depot where the quantity of class 5.2 substances present exceeds that specified for the relevant substances in table 1 in Schedule [5](#DLM38899), the person in charge of the transit depot must,—
+(1) At any transit depot where the quantity of class 5.2 substances present exceeds that specified for the relevant substances in table 1 of [Schedule 5](#DLM38899), the person in charge of the transit depot must,—
 
 - (a) at least 30 working days before the commissioning of the transit depot as a place for accommodating class 5.2 substances, notify an enforcement officer responsible for the enforcement of the Act in the area where the transit depot is situated of—
   - (i) the street address of the transit depot; and
   - (ii) the maximum quantity and the hazard classification of each class 5.2 substance that the depot is designed or constructed to accommodate; and
 - (b) ensure that all class 5.2 substances remain within their containers; and
-- (c) ensure that the requirements of regulation [107](#DLM38816) are met; and
+- (c) ensure that the requirements of [regulation 107](#DLM38816) are met; and
 - (d) ensure that any road vehicle loaded with containers of class 5.2 substances is—
   - (i) not less than 3 m from any other vehicle that is loaded with compatible substances; and
   - (ii) not less than 5 m from any other vehicle that is loaded with incompatible substances; and
   - (iii) not less than 3 m from any place where containers of compatible substances not on a vehicle are located; and
   - (iv) not less than 5 m from any place where containers of incompatible substances not on a vehicle are located; and
-- (e) ensure that any containers of class 5.2 substances held in the transit depot but not loaded onto a vehicle are not less than 5 m from containers of incompatible substances; and.
+- (e) ensure that any containers of class 5.2 substances held in the transit depot but not loaded onto a vehicle are not less than 5 m from containers of incompatible substances; and
 - (f) ensure that any electrical wiring or equipment within the depot is designed and installed so that in the event of failure of the electrical equipment no resulting ignition source will contact either the substance, or its container or packaging; and
-- (g) designate, and clearly identify with signs that meet the requirements of Part [3](#DLM36380) of the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md), areas for the containment, pending disposal, of any leaked or spilled material or damaged packages.
+- (g) designate, and clearly identify with signs that meet the requirements of [Part 3](#DLM36380) of the [Hazardous Substances (Identification) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/124-hazardous-substances-identification-regulations-2001.md), areas for the containment, pending disposal, of any leaked or spilled material or damaged packages.
 
 (2) *\[Revoked\]*
 
@@ -3064,9 +3088,10 @@ Where a test certificate is required for a hazardous substance location under re
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(c) was substituted, as from 26 March 2004, by regulation [37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
-- Subclause (1)(e) was substituted, as from 26 March 2004, by regulation [37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
-- Subclauses (2) and (3) were revoked, as from 26 March 2004, by regulation [37(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 124(1)(c): substituted, on 26 March 2004, by [regulation 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 124(1)(e): substituted, on 26 March 2004, by [regulation 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 124(2): revoked, on 26 March 2004, by [regulation 37(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Regulation 124(3): revoked, on 26 March 2004, by [regulation 37(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -3079,19 +3104,21 @@ Where a test certificate is required for a hazardous substance location under re
 (1) This regulation applies in circumstances where—
 
 - (a) a class 5.2 substance is to be deliberately contacted with an incompatible substance or an ignition source; or
-- (b) such a substance is to be exposed to a temperature that exceeds the limits described in regulation [110](#DLM38821), or subjected to an impact or pressure shock that exceeds the limits described in regulation [111](#DLM38822); or
-- (c) it is reasonable to expect that the circumstances or exposure described in paragraph [(a)](#DLM38854) or paragraph [(b)](#DLM38854) might accidentally occur.
+- (b) such a substance is to be exposed to a temperature that exceeds the limits described in [regulation 110](#DLM38821), or subjected to an impact or pressure shock that exceeds the limits described in [regulation 111](#DLM38822); or
+- (c) it is reasonable to expect that the circumstances or exposure described in paragraph (a) or paragraph (b) might accidentally occur.
 
-(2) In such circumstances no person, unless protected by clothing or equipment as required in regulation [126](#DLM38856), must be exposed to—
+(2) In such circumstances no person, unless protected by clothing or equipment as required in [regulation 126](#DLM38856), must be exposed to—
 
 - (a) more than 80% of the level of heat radiation described by the following formula:
 
-  Q = 1.7 + 60 *t*<sup>-0.9</sup>
+  Q = 1.7 + 60*t* <sup>–0.9</sup>
 
   where—
 
-  - (Q) is the heat radiation measured in kilowatts per square metre
-  - (t) is the time of exposure to the heat radiation measured in seconds; or
+  *Q* is the heat radiation measured in kilowatts per square metre
+
+  *t* is the time of exposure to the heat radiation measured in seconds; or
+
 - (b) a blast overpressure greater than 5 kPa (except that where the area abuts an area of low intensity land use and a public traffic route with less than low traffic density, the blast overpressure limit is 9 kPa).
 
 <a id="DLM38856"></a>
@@ -3100,22 +3127,22 @@ Where a test certificate is required for a hazardous substance location under re
 
 (1) Protective clothing or equipment must be used at any time when—
 
-- (a) a class 5.2 substance comes into contact with an ignition source or an incompatible substance or material, or may be exposed to a temperature, impact, or pressure shock that exceeds the limits specified in regulations [110](#DLM38821) and [111](#DLM38822); or
+- (a) a class 5.2 substance comes into contact with an ignition source or an incompatible substance or material, or may be exposed to a temperature, impact, or pressure shock that exceeds the limits specified in [regulations 110](#DLM38821) and [111](#DLM38822); or
 - (b) it is reasonable to expect that such contact or exposure might accidentally occur.
 
 (2) The protective clothing or equipment must—
 
 - (a) be designed, constructed, and operated so as to prevent—
   - (i) the substance making direct contact with the wearer or user; and
-  - (ii) the wearer or user being exposed to more than the level of heat radiation prescribed in regulation [125](#DLM38854); and
+  - (ii) the wearer or user being exposed to more than the level of heat radiation prescribed in [regulation 125](#DLM38854); and
   - (iii) the wearer or user being exposed to a blast overpressure greater than 9 kPa; and
-- (b) meet the requirements of regulation [112(2)](#DLM38824), [(3)](#DLM38824), and [(4)](#DLM38824).
+- (b) meet the requirements of [regulation 112(2), (3), and (4)](#DLM38824).
 
 <a id="DLM38857"></a>
 
 ## Schedule 1 Maximum quantities of certain class 1 to 5 substances permitted on passenger service vehicles
 
-r [8](#DLM36375)
+[r 8](#DLM36375)
 
 | **Property of substance** | **Hazard classification** | **Maximum quantity per package for each classification** |
 | --- | --- | --- |
@@ -3144,7 +3171,7 @@ r [8](#DLM36375)
 
 <details><summary>Amendment history</summary>
 
-- The item relating to explosives was substituted, as from 28 August 2003, by regulation [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Schedule 1: amended, on 28 August 2003, by [regulation 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -3152,33 +3179,40 @@ r [8](#DLM36375)
 
 ## Schedule 2 Matters relevant to class 1 substances
 
-**1 Segregation requirements for class 1 substances**
+<a id="DLM2028700"></a>
 
-r [21](#DLM36631)
+### Table 1 Segregation requirements for class 1 substances
 
-|  |
-| --- |
-| The unmarked cells in the following table identify the categories of class 1 substances (shown by the letters at top and left of the table) that must be segregated as required in regulation [21](#DLM36631). The marked cells relax the requirement to the extent specified in the keys below. |
+[r 21](#DLM36631)
 
-![Image](116-hazardous-substances-classes-1-to-5-controls-regulations-2001/reg_nzl_pub.2001_116_end_sch.2_gph.121_v1.jpg)
+The unmarked cells in the following table identify the categories of class 1 substances (shown by the letters at top and left of the table) that must be segregated as required in [regulation 21](#DLM36631). The marked cells relax the requirement to the extent specified in the keys below.
 
-![Image](116-hazardous-substances-classes-1-to-5-controls-regulations-2001/reg_nzl_pub.2001_116_end_sch.2_gph.122_v1.jpg)
+![Image](116-hazardous-substances-classes-1-to-5-controls-regulations-2001/hazardoussch2table1.jpg)
 
-**2**
+<a id="DLM2699148"></a>
 
-r [37](#DLM36685)
+###### Key
 
-|  |
-| --- |
-| Quantities of substances above which 250 metre separation required from boundary of discharge area for firing of class 1 category G substances at outdoor pyrotechnic display |
+|  |  |
+| --- | --- |
+| ![Image](116-hazardous-substances-classes-1-to-5-controls-regulations-2001/hazardoussch2table1keyg1.jpg) | The 2 categories indicated by a cell so marked may be stored and transported together without the segregation required by regulation 21. |
+| ![Image](116-hazardous-substances-classes-1-to-5-controls-regulations-2001/hazardoussch2table1keyg2.jpg) | The 2 categories indicated by a cell so marked may be stored together without the segregation required by regulation 21, provided the category B explosive articles are held in a manner (achieved through containment, internal barricading, or separation distance, or any combination of them) that will prevent their accidental initiation propagating to explosive substances of the other category. |
+| ![Image](116-hazardous-substances-classes-1-to-5-controls-regulations-2001/hazardoussch2table1keyg3.jpg) | The 2 categories indicated by a cell so marked may be stored together without the segregation required by regulation 21, provided the category F explosive substances are held in such a manner (achieved through a combination of containment, internal barricading, and separation distance) that will substantially reduce the risk of their accidental initiation propagating to explosive substances of the other category. |
+| ![Image](116-hazardous-substances-classes-1-to-5-controls-regulations-2001/hazardoussch2table1keyg4.jpg) | The 2 categories indicated by a cell so marked may be stored together without the segregation required by regulation 21, provided the category G pyrotechnic articles are held in a manner (achieved through meeting the packaging requirements) that will prevent their release of loose pyrotechnic substances. |
+| ![Image](116-hazardous-substances-classes-1-to-5-controls-regulations-2001/hazardoussch2table1keyg5.jpg) | The 2 categories indicated by a cell so marked may be stored without the segregation required by regulation 21, provided they are separated from each other by a wall with a fire resistance rating of 120/120/120 minutes. |
 
-|  |  |  |
-| --- | --- | --- |
+<a id="DLM2028703"></a>
+
+### Table 2 Quantities of substances above which 250 metre separation required from boundary of discharge area for firing of class 1 category G substances at outdoor pyrotechnic display
+
+[r 37](#DLM36685)
+
 | **Property of substance** | **Hazard classification** | **Quantity for each separate classification** |
+| --- | --- | --- |
 | explosive | 1.1 | 5 kg |
 |  | 1.2 | 50 kg |
 |  | 1.3 | 100 kg |
-|  | 1.4 | 1000 kg |
+|  | 1.4 | 1 000 kg |
 | flammable liquids where held above ground | 3.1A | 50 L |
 |  | 3.1B | 250 L |
 |  | 3.1C | 1 000 L |
@@ -3189,17 +3223,14 @@ r [37](#DLM36685)
 |  | 4.1.2C, 4.1.2D, 5.2C, and 5.2D | 25 kg |
 |  | 4.1.2E, 4.1.2F, 5.2E, and 5.2F | 100 kg |
 
-**3**
+<a id="DLM2028704"></a>
 
-r [38](#DLM36686)
+### Table 3 Exclusion zones for class 1 category G substances to be fired to over 60 m—Minimum safety distances either side of point of firing
 
-|  |
-| --- |
-| Exclusion zones for class 1 category G substances to be fired to over 60 m—Minimum safety distances either side of point of firing |
+[r 38](#DLM36686)
 
-|  |  |
+| **Shell diameter**<br>**(mm)** | **Minimum safety distance (m) either side of point of firing** |
 | --- | --- |
-| **Shell diameter (mm)** | **Minimum safety distance (metres) either side of point of firing** |
 | \<75 | 50 |
 | 75 | 50 |
 | 100 | 50 |
@@ -3210,19 +3241,16 @@ r [38](#DLM36686)
 | 250 | 215 |
 | 300 | 250 |
 
-Note: For shell diameters intermediate between those listed, the minimum safety distance is to be adjusted proportionately.
+**Note**: For shell diameters intermediate between those listed, the minimum safety distance is to be adjusted proportionately.
 
-**4**
+<a id="DLM2028705"></a>
 
-r [38](#DLM36686)
+### Table 4 Exclusion zones for class 1 category G substances to be fired to over 60 m—Minimum safety distances from point of firing in direction of flight
 
-|  |
-| --- |
-| Exclusion zones for class 1 category G substances to be fired to over 60 m—Minimum safety distances from point of firing in direction of flight |
+[r 38](#DLM36686)
 
-|  |  |
+| **Shell diameter** <br>**(mm)** | **Minimum safety distance (m) from point of firing in direction of flight** |
 | --- | --- |
-| **Shell diameter (mm)** | **Minimum safety distance (m) from point of firing in direction of flight** |
 | \<75 | 50 |
 | 75 | 100 |
 | 100 | 100 |
@@ -3233,68 +3261,68 @@ r [38](#DLM36686)
 | 250 | 215 |
 | 300 | 250 |
 
-Note: For shell diameters intermediate between those listed, the minimum safety distance is to be adjusted proportionately.
+**Note**: For shell diameters intermediate between those listed, the minimum safety distance is to be adjusted proportionately.
 
-**5**
+<a id="DLM2028706"></a>
 
-r [26](#DLM36642), [31](#DLM36655)
+### Table 5 Quantities of class 1 substances that activate requirements for establishing a hazardous substance location, and for establishing a controlled zone to limit effects
 
-|  |  |
-| --- | --- |
-| Quantities of class 1 substances that activate requirements for establishing a hazardous substance location, and for establishing a controlled zone to limit effects |  |
+[rr 26](#DLM36642), [31](#DLM36655)
+
 | **Hazard classification** | **Quantities** |
+| --- | --- |
 | 1.1B, 1.2B, and 1.4B | 1 kg |
 | 1.1 (other than 1.1B or 1.1C and gunpowder of 1.1D), 1.2, and 1.5 | 5 kg |
-| 1.1C and 1.3 (other than 1.3G) and gun powder of 1.1D | 15 kg |
+| 1.1C and 1.3 (other than 1.3G) and gunpowder of 1.1D | 15 kg |
 | 1.3G and 1.4 (other than 1.4S) | 100 kg |
 | 1.4S | 200 kg |
-| Fireworks in hazard classifications 1.3G, 1.4G, and 1.4S that are controlled under the [Hazardous Substances (Fireworks) Regulations 2001](121-hazardous-substances-fireworks-regulations-2001.md#DLM42470) | 1 000 kg (gross weight) |
+| Fireworks in hazard classifications 1.3G, 1.4G, and 1.4S that are controlled under the Hazardous Substances (Fireworks) Regulations 2001 | 1 000 kg (gross weight) |
 
 <details><summary>Amendment history</summary>
 
-- Table 5 was substituted, as from 28 August 2003, by regulation [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Schedule 2 table 5: substituted, on 28 August 2003, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
-**6**
+<a id="DLM2028707"></a>
 
-r [26](#DLM36642), [30](#DLM36652), [32](#DLM36667), [46](#DLM36699), [51](#DLM37310)
+### Table 6 Quantities of class 1 substances that activate requirements for a test certificate at a hazardous substance location, for a designated use zone, for a designated transfer zone, and for notification of transport
 
-|  |  |
-| --- | --- |
-| Quantities of class 1 substances that activate requirements for a test certificate at a hazardous substance location, for a designated use zone, for a designated transfer zone, and for notification of transport |  |
+[rr 26](#DLM36642), [30](#DLM36652), [32](#DLM36667), [46](#DLM36699), [51](#DLM37310)
+
 | **Hazard classification** | **Quantities** |
-| 1.1B, 1.2B, and 1.4B | 5kg |
+| --- | --- |
+| 1.1B, 1.2B, and 1.4B | 5 kg |
 | 1.1 (other than 1.1B or 1.1C), 1.2, and 1.5 | 50 kg |
 | 1.1C and 1.3 (other than 1.3G) | 100 kg |
 | 1.3G and 1.4 (other than 1.4S) | 200 kg |
 | 1.4S | 1 000 kg |
-| Fireworks in hazard classifications 1.3G, 1.4G, and 1.4S that are controlled under the [Hazardous Substances (Fireworks) Regulations 2001](121-hazardous-substances-fireworks-regulations-2001.md#DLM42470) | 10 000 kg (gross weight) |
-| Safety ammunition including preprimed cartridges and primers of class 1.4S | 25 000 kg (gross weight) |
+| Fireworks in hazard classifications 1.3G, 1.4G, and 1.4S that are controlled under the Hazardous Substances (Fireworks) Regulations 2001 | 10 000 kg (gross weight) |
+| Safety ammunition including pre-primed cartridges and primers of class 1.4S | 25 000 kg (gross weight) |
 
 <details><summary>Amendment history</summary>
 
-- Table 6 was substituted, as from 28 August 2003, by regulation [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Schedule 2 table 6: substituted, on 28 August 2003, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
-**7**
+<a id="DLM2028708"></a>
 
-r [22](#DLM36633), [23](#DLM36635)
+### Table 7 Quantities of class 1 substances that activate requirements for securing the substance
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| Quantities of class 1 substances that activate requirements for securing the substance |  |  |  |  |
+[rr 22](#DLM36633), [23](#DLM36635)
+
 | **Hazard classification** | **Lock and key only, when not for sale** | **Readily moveable containers, when held for sale** | **Magazines, when not for sale** | **Magazines, when held for sale** |
+| --- | --- | --- | --- | --- |
 | 1.1B, 1.2B, and 1.4B | ≤0.2 kg | ≤1 kg | \>0.2 kg | \>1 kg |
 | 1.1 (other than 1.1B or 1.1C and gunpowder of 1.1 D), 1.2, and 1.5 | ≤2.5 kg | ≤25 kg | \>2.5 kg | \>25 kg |
-| 1.1C and 1.3 (other than 13G) and gunpowder of 1.1D | ≤15 kg | ≤50 kg | \>15 kg | \>50 kg |
+| 1.1C and 1.3 (other than 1.3G) and gunpowder of 1.1D | ≤15 kg | ≤50 kg | \>15 kg | \>50 kg |
 | 1.3G and 1.4 (other than 1.4S) | ≤15 kg | ≤100 kg | \>15 kg | \>100 kg |
 | 1.4S | ≤25 kg | ≤200 kg | \>50 kg | \>200 kg |
 
 <details><summary>Amendment history</summary>
 
-- Table 7 was inserted, as from 28 August 2003, by regulation [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
+- Schedule 2 table 7: added, on 28 August 2003, by [regulation 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003 (SR 2003/177).
 
 </details>
 
@@ -3302,13 +3330,14 @@ r [22](#DLM36633), [23](#DLM36635)
 
 ## Schedule 3 Matters relevant to class 2, 3, and 4 substances
 
-**1 Substances and materials incompatible with class 2, 3, and 4 substances**
+<a id="DLM2028709"></a>
 
-rr [54](#DLM37325), [76](#DLM38025)
+### Table 1 Substances and materials incompatible with class 2, 3, and 4 substances
 
-|  |  |
-| --- | --- |
+[rr 54](#DLM37325), [76](#DLM38025)
+
 | **Hazard classification** | **Incompatible substances and materials** |
+| --- | --- |
 | 2.1.1 | All class 1 substances |
 |  | Class 2.1.2 substances |
 |  | All class 3 substances |
@@ -3359,13 +3388,14 @@ rr [54](#DLM37325), [76](#DLM38025)
 |  | All class 8 substances |
 |  | Water |
 
-**2 Quantities of flammable substance that activate approved handler requirements**
+<a id="DLM2028710"></a>
 
-r [56](#DLM37378)
+### Table 2 Quantities of flammable substance that activate approved handler requirements
 
-|  |  |
-| --- | --- |
+[r 56](#DLM37378)
+
 | **Hazard classification** | **Quantity** |
+| --- | --- |
 | 2.1.1A | 100 kg (not permanent gases) |
 |  | 100 m<sup>3</sup> (permanent gases) |
 | 2.1.2A | 3 000 L aggregate water capacity |
@@ -3383,21 +3413,22 @@ r [56](#DLM37378)
 | 4.2A | Any amount |
 | 4.2B | 100 kg |
 | 4.3A | Any amount |
-| 4.3 B | 100 kg |
+| 4.3B | 100 kg |
 
 <details><summary>Amendment history</summary>
 
-- The item relating to 3.1B was substituted, as from 26 March 2004, by regulation [38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Schedule 3 table 2: amended, on 26 March 2004, by [regulation 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
-**3 Quantities of substance that activate hazardous atmosphere zone requirements**
+<a id="DLM2028711"></a>
 
-rr [58](#DLM37386), [63](#DLM38002), [67](#DLM38007), [69](#DLM38009)
+### Table 3 Quantities of substance that activate hazardous atmosphere zone requirements
 
-|  |  |
-| --- | --- |
+[rr 58](#DLM37386), [63](#DLM38002), [67](#DLM38007), [69](#DLM38009)
+
 | **Hazard classification** | **Minimum quantity of flammable substance** |
+| --- | --- |
 | 2.1.1A and B | 30 m<sup>3</sup> (where a permanent gas)<br>100 kg (where a non-permanent gas) |
 | 2.1.2A | 3 000 L aggregate water capacity |
 | 3.1A, 3.1B, and 3.1C | 100 L (closed) |
@@ -3407,17 +3438,18 @@ rr [58](#DLM37386), [63](#DLM38002), [67](#DLM38007), [69](#DLM38009)
 
 <details><summary>Amendment history</summary>
 
-- The item relating to 2.1.1A and B was substituted, as from 26 March 2004, by regulation [38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Schedule 3 table 3: amended, on 26 March 2004, by [regulation 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
-**4 Quantities of class 2, 3, and 4 substances that activate hazardous substance location and transit depot requirements**
+<a id="DLM2028712"></a>
 
-rr [55](#DLM37377), [74](#DLM38019), [77](#DLM38029), [83](#DLM38047)
+### Table 4 Quantities of class 2, 3, and 4 substances that activate hazardous substance location and transit depot requirements
 
-|  |  |  |
-| --- | --- | --- |
+[rr 55](#DLM37377), [74](#DLM38019), [77](#DLM38029), [83](#DLM38047)
+
 | **Hazard classification** | **Quantity beyond which controls apply for closed containers** | **Quantity beyond which controls apply when use occurring in open containers** |
+| --- | --- | --- |
 | 2.1.1A and B | 100 kg (or 100 m<sup>3</sup> where a permanent gas) | 100 kg (or 100 m<sup>3</sup> where a permanent gas) |
 | 2.1.2A | 3 000 L (aggregate water capacity) | 3 000 L (aggregate water capacity) |
 | 3.1A | 20 L | 20 L |
@@ -3431,7 +3463,7 @@ rr [55](#DLM37377), [74](#DLM38019), [77](#DLM38029), [83](#DLM38047)
 | 4.1.2A and B | 1 kg | 1 kg |
 | 4.1.2C and D | 25 kg | 25 kg |
 | 4.1.2E, F, and G | 50 kg | 50 kg |
-| 4.13A, B, and C | 1 kg | 1 kg |
+| 4.1.3A, B, and C | 1 kg | 1 kg |
 | 4.2A | 1 kg | 1 kg |
 | 4.2B and C | 25 kg | 25 kg |
 | 4.3A | 1 kg | 1 kg |
@@ -3440,17 +3472,18 @@ rr [55](#DLM37377), [74](#DLM38019), [77](#DLM38029), [83](#DLM38047)
 
 <details><summary>Amendment history</summary>
 
-- Table 4 was substituted, as from 26 March 2004, by regulation [38(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Schedule 3 table 4: substituted, on 26 March 2004, by the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
-**5 Maximum surface temperature of equipment that may contact class 2 and 3 substances of known auto-ignition temperatures**
+<a id="DLM2028713"></a>
 
-rr [62](#DLM38000), [64](#DLM38003), [70](#DLM38010)
+### Table 5 Maximum surface temperature of equipment that may contact class 2 and 3 substances of known auto-ignition temperatures
 
-|  |  |
+[rr 62](#DLM38000), [64](#DLM38003), [70](#DLM38010)
+
+| **Auto-ignition temperature of substance (A)** | **Required temperature of surfaces in contact with mixture of flammable vapour evolving from substance, and air** |
 | --- | --- |
-| Auto-ignition temperature of substance (A) | Required temperature of surfaces in contact with mixture of flammable vapour evolving from substance, and air |
 | A ≥562.5°C | \< 450°C |
 | 375°C \< A \< 562.5°C | \< 300°C |
 | 250°C \< A \< 375°C | \< 200°C |
@@ -3458,15 +3491,16 @@ rr [62](#DLM38000), [64](#DLM38003), [70](#DLM38010)
 | 125°C \< A \< 169°C | \< 100°C |
 | A \< 125°C | \< 85°C |
 
-Note: This table is applicable for cases where the substance is maintained at an average temperature below 40°C.
+**Note**: This table is applicable for cases where the substance is maintained at an average temperature below 40°C.
 
-**6 Control and emergency temperatures for class 3.2 and 4 substances**
+<a id="DLM2028714"></a>
 
-r [72](#DLM38015)
+### Table 6 Control and emergency temperatures for class 3.2 and 4 substances
 
-|  |  |  |  |
-| --- | --- | --- | --- |
+[r 72](#DLM38015)
+
 | **Hazard classification** | **SADT** | **Control temperature** | **Emergency temperature** |
+| --- | --- | --- | --- |
 | 3.2A, B, and C |  | 50°C |  |
 | 4.1.1A and B |  | 50°C |  |
 | 4.1.2A, B, C, D, E, F, and G | 20°C or less | 20°C less than the SADT | 10°C less than the SADT |
@@ -3476,13 +3510,14 @@ r [72](#DLM38015)
 | 4.2A, B, and C |  | 50°C |  |
 | 4.3A, B, and C |  | 50°C |  |
 
-**7 Separation distances for class 3.2, 4.1.2, and 4.1.3 substances**
+<a id="DLM2028715"></a>
 
-rr [6](#DLM36369), [79](#DLM38034), [82](#DLM38043)
+### Table 7 Separation distances for class 3.2, 4.1.2, and 4.1.3 substances
 
-|  |  |  |
+[rr 6](#DLM36369), [79](#DLM38034), [82](#DLM38043)
+
+| **Aggregate quantity**<br>**(kg or L)** | **Minimum separation distance between hazardous substance location and area where any person may legally be outside hazardous substance location (m)** |  |
 | --- | --- | --- |
-| **Aggregate quantity (kg or L)** | **Minimum separation distance between hazardous substance location and area where any person may legally be outside hazardous substance location (m)** |  |
 |  | **Area of high intensity land use** | **Area of low intensity land use** |
 | ≤2 000 | 16 | 8 |
 | \>2 000, ≤10 000 | 20 | 10 |
@@ -3492,17 +3527,18 @@ rr [6](#DLM36369), [79](#DLM38034), [82](#DLM38043)
 
 <details><summary>Amendment history</summary>
 
-- Tables 7 and 8 were amended, as from 26 March 2004, by regulation [38(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by omitting the regulation reference “, 84”.
+- Schedule 3 table 7 heading: amended, on 26 March 2004, by [regulation 38(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
-**8 Separation distances for class 4.1.1, 4.2, and 4.3 substances**
+<a id="DLM2028716"></a>
 
-rr [6](#DLM36369), [79](#DLM38034), [82](#DLM38043)
+### Table 8 Separation distances for class 4.1.1, 4.2, and 4.3 substances
 
-|  |  |  |  |  |  |  |
+[rr 6](#DLM36369), [79](#DLM38034), [82](#DLM38043)
+
+| **Quantity (kg)** | **Minimum separation distance between hazardous substance location and area where any person may legally be outside hazardous substance location (m)** |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Quantity (kg**) | **Minimum separation distance between hazardous substance location and area where any person may legally be outside hazardous substance location (m)** |  |  |  |  |  |
 |  | **Area of high intensity land use** |  |  | **Area of low intensity land use** |  |  |
 |  | 4.2A | 4.1.1A | 4.1.1B | 4.2A | 4.1.1A | 4.1.1B |
 |  | 4.3A | 4.2B | 4.2C | 4.3A | 4.2B | 4.2C |
@@ -3515,7 +3551,7 @@ rr [6](#DLM36369), [79](#DLM38034), [82](#DLM38043)
 
 <details><summary>Amendment history</summary>
 
-- Tables 7 and 8 were amended, as from 26 March 2004, by regulation [38(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by omitting the regulation reference “, 84”.
+- Schedule 3 table 8 heading: amended, on 26 March 2004, by [regulation 38(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -3523,13 +3559,14 @@ rr [6](#DLM36369), [79](#DLM38034), [82](#DLM38043)
 
 ## Schedule 4 Matters relevant to class 5.1.1 and 5.1.2 substances
 
-**1 Quantities of class 5.1.1 and 5.1.2 substances that activate hazardous substance location or transit depot requirements (except where regulation [96](#DLM38084) applies)**
+<a id="DLM2028717"></a>
 
-rr [88](#DLM38065), [94](#DLM38076), and [101](#DLM38095)
+### Table 1 Quantities of class 5.1.1 and 5.1.2 substances that activate hazardous substance location or transit depot requirements (except where regulation 96 applies)
 
-|  |  |
-| --- | --- |
+[rr 88](#DLM38065), [94](#DLM38076), [101](#DLM38095)
+
 | **Hazard classification** | **Hazardous substance location or transit depot where package to be kept closed at all times** |
+| --- | --- |
 | 5.1.1A | 50 kg or 50 L |
 | 5.1.1B | 500 kg or 500 L |
 | 5.1.1C | 1 000 kg or 1 000 L |
@@ -3537,43 +3574,46 @@ rr [88](#DLM38065), [94](#DLM38076), and [101](#DLM38095)
 
 <details><summary>Amendment history</summary>
 
-- Item 5.1.2A was amended, as from 26 March 2004, by regulation [39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by substituting the words “100 kg (where a non-permanent gas) or 200 m<sup>3</sup> (where a permanent gas)” for the expression “100 m<sup>3</sup> or 100 kg”.
+- Schedule 4 table 1: amended, on 26 March 2004, by [regulation 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
-**2 Quantities of class 5.1.1 and 5.1.2 substances that activate hazardous substance location requirements where substances manufactured or used**
+<a id="DLM2028718"></a>
 
-rr [88](#DLM38065), [94](#DLM38076)
+### Table 2 Quantities of class 5.1.1 and 5.1.2 substances that activate hazardous substance location requirements where substances manufactured or used
 
-|  |  |
-| --- | --- |
+[rr 88](#DLM38065), [94](#DLM38076)
+
 | **Hazard classification** | **Hazardous substance location where substances manufactured or used** |
+| --- | --- |
 | 5.1.1A | 5 kg or 5 L |
 | 5.1.1B | 50 kg or 50 L |
 | 5.1.1C | 100 kg or 100 L |
 | 5.1.2A | 50 m<sup>3</sup> or 50 kg |
 
-Note: The quantity refers to the total quantity present at or within the hazardous substance location, even if some of the substance is held in closed containers.
+**Note**: The quantity refers to the total quantity present at or within the hazardous substance location, even if some of the substance is held in closed containers.
 
-**3 Quantity of substance that activates approved handler requirements**
+<a id="DLM2028719"></a>
 
-r [89](#DLM38066)
+### Table 3 Quantity of substance that activates approved handler requirements
 
-|  |  |
-| --- | --- |
+[r 89](#DLM38066)
+
 | **Hazard classification** | **Quantity** |
+| --- | --- |
 | 5.1.1A | Any amount |
 | 5.1.1B | 500 kg or L |
 | 5.1.1C | 1 000 kg or L |
 | 5.1.2A | 250 kg or 200 m<sup>3</sup> |
 
-**4 Hazardous substance location requirements—Minimum separation distances from incompatible substances**
+<a id="DLM2028720"></a>
 
-rr [6](#DLM36369), [95](#DLM38080)
+### Table 4 Hazardous substance location requirements—Minimum separation distances from incompatible substances
 
-|  |  |  |
+[rr 6](#DLM36369), [95](#DLM38080)
+
+| **Hazard classification** | **Quantity** | **Minimum distance from incompatible substance** <br>**(m)** |
 | --- | --- | --- |
-| **Hazard classification** | **Quantity** | **Minimum distance from incompatible substance (metres)** |
 | 5.1.1A | Up to 1 000 kg or L | 5 |
 |  | More than 1 000 kg or L and up to 10 000 kg or L | 8 |
 |  | More than 10 000 kg or L | 10 |
@@ -3585,20 +3625,21 @@ rr [6](#DLM36369), [95](#DLM38080)
 | 5.1.2A | Up to 200 m<sup>3</sup> or 250 kg | 3 |
 |  | More than 200 m<sup>3</sup> or 250 kg | 5 |
 
-**5 Hazardous substance location requirements—Minimum separation distances from ignition sources and from other hazardous substance locations**
+<a id="DLM2028721"></a>
 
-rr [95](#DLM38080), [96](#DLM38084)
+### Table 5 Hazardous substance location requirements—Minimum separation distances from ignition sources and from other hazardous substance locations
 
-|  |  |  |
+[rr 95](#DLM38080), [96](#DLM38084)
+
+| **Hazard classification** | **Minimum separation distance where packages kept closed** <br>**(m)** | **Minimum separation distance where substances manufactured or used**<br>**(m)** |
 | --- | --- | --- |
-| **Hazard classification** | **Minimum separation distance where ignition source where packages kept closed (m)** | **Minimum separation distance from substances manufactured or used (m)** |
 | 5.1.1A, 5.1.1B, and 5.1.1C | 5 | 8 |
 | 5.1.2A | 3 | 5 |
 
 <details><summary>Amendment history</summary>
 
-- Table 5 heading was amended, as from 26 March 2004, by regulation [39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by inserting the words “and from other hazardous substance locations”.
-- The headings to columns 2 and 3 were amended, as from 26 March 2004, by regulation [39(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by substituting the words “Minimum separation distance” for the words “Minimum distance from ignition source”.
+- Schedule 4 table 5 heading: amended, on 26 March 2004, by [regulation 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Schedule 4 table 5: amended, on 26 March 2004, by [regulation 39(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
@@ -3606,61 +3647,66 @@ rr [95](#DLM38080), [96](#DLM38084)
 
 ## Schedule 5 Matters relevant to class 5.2 substances
 
-**1 Quantities of class 5.2 substances that activate hazardous substance location or transit depot requirements**
+<a id="DLM2028722"></a>
 
-rr [106](#DLM38815), [116](#DLM38830), [124](#DLM38849)
+### Table 1 Quantities of class 5.2 substances that activate hazardous substance location or transit depot requirements
 
-|  |  |
-| --- | --- |
+[rr 106](#DLM38815), [116](#DLM38830), [124](#DLM38849)
+
 | **Hazard classification** | **Quantity** |
+| --- | --- |
 | 5.2A | Any quantity |
 | 5.2B | More than 1 kg |
 | 5.2C or 5.2D | More than 10 kg |
 | 5.2E or 5.2F | More than 25 kg |
 
-**2 Quantity of class 5.2 substances that activate approved handler requirements**
+<a id="DLM2028723"></a>
 
-r [107](#DLM38816)
+### Table 2 Quantity of class 5.2 substances that activate approved handler requirements
 
-|  |  |
-| --- | --- |
+[r 107](#DLM38816)
+
 | **Hazard classification** | **Quantity** |
+| --- | --- |
 | 5.2A or 5.2B | Any amount |
 | 5.2C, 5.2D, 5.2E, or 5.2F | 10 kg or 10 L |
 | 5.2G | Approved handler not required |
 
-**3 Temperature limits for class 5.2 substances that activate temperature control requirements**
+<a id="DLM2028724"></a>
 
-r [110](#DLM38821)
+### Table 3 Temperature limits for class 5.2 substances that activate temperature control requirements
 
-|  |  |  |
-| --- | --- | --- |
+[r 110](#DLM38821)
+
 | **SADT** | **Control temperature** | **Emergency temperature** |
+| --- | --- | --- |
 | 20°C or less | 20°C less than the SADT | 10°C less than the SADT |
 | Over 20°C and up to 35°C | 15°C less than the SADT | 10°C less than the SADT |
 | Over 35°C | 10°C less than the SADT | 5°C less than the SADT |
 
-**4 Maximum size of transportable container for class 5.2 substances**
+<a id="DLM2028725"></a>
+
+### Table 4 Maximum size of transportable container for class 5.2 substances
 
 r [115](#DLM38828)
 
-|  |  |
-| --- | --- |
 | **Hazard classification** | **Maximum size of transportable container** |
+| --- | --- |
 | 5.2B | 25 kg or 25 L |
 | 5.2C or 5.2D | 50 kg or 50 L |
 | 5.2E | 450 kg or 400 L |
 | 5.2F | Up to 3 000 L aggregate water capacity |
 
-Note: Class 5.2A substances may not be transported, and there are no restrictions for class 5.2G substances.
+**Note**: Class 5.2A substances may not be transported, and there are no restrictions for class 5.2G substances.
 
-**5 Separation distances for class 5.2A and 5.2B substances**
+<a id="DLM2028726"></a>
 
-rr [6](#DLM36369), [117](#DLM38833), [118](#DLM38837)
+### Table 5 Separation distances for class 5.2A and 5.2B substances
 
-|  |  |  |  |
+[rr 6](#DLM36369), [117](#DLM38833), [118](#DLM38837)
+
+| **Quantity of class 5.2A or 5.2B substance**<br>**(kg)** | **Minimum distance to area of low intensity land use** <br>**(m)** | **Minimum distance to area of high intensity land use** <br>**(m)** | **Minimum distance to incompatible substances or materials or other hazardous substance locations**<br>**(m)** |
 | --- | --- | --- | --- |
-| **Quantity of class 5.2A 5.2B substance (kg)** | **Minimum distance to area of low intensity land use (m)** | **Minimum distance to area of high intensity land use (m)** | **Minimum distance to incompatible substances or materials or other hazardous substance locations (m)** |
 | ≤10 | 3 | 5 | 8 |
 | 25 | 5 | 10 | 8 |
 | 50 | 7 | 15 | 9 |
@@ -3671,21 +3717,22 @@ rr [6](#DLM36369), [117](#DLM38833), [118](#DLM38837)
 | 2 000 | 25 | 55 | 19 |
 | 3 000 | 35 | 80 | 21 |
 
-Note: For quantities of substance intermediate between those listed, the minimum distances are to be adjusted proportionately and rounded to the nearest metre (with.5 of a metre being rounded up).
+**Note**: For quantities of substance intermediate between those listed, the minimum distances are to be adjusted proportionately and rounded to the nearest metre (with 0.5 of a metre being rounded up).
 
 <details><summary>Amendment history</summary>
 
-- The heading to column 4 was amended, as from 26 March 2004, by regulation [40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by inserting the words “or other hazardous substance locations” after the word “materials”.
+- Schedule 5 table 5: amended, on 26 March 2004, by [regulation 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
-**6 Separation distances for class 5.2C, 5.2D, 5.2E, and 5.2F substances**
+<a id="DLM2028727"></a>
 
-rr [6](#DLM36369), [117](#DLM38833), [118](#DLM38837)
+### Table 6 Separation distances for class 5.2C, 5.2D, 5.2E, and 5.2F substances
 
-|  |  |  |  |  |
+[rr 6](#DLM36369), [117](#DLM38833), [118](#DLM38837)
+
+| **Hazard classification** | **Quantity of substance** <br>**(kg)** | **Minimum distance to area of low intensity land use**<br>**(m)** | **Minimum distance of area of high intensity land use**<br>**(m)** | **Minimum distance to incompatible substances or materials or other hazardous substance locations**<br>**(m)** |
 | --- | --- | --- | --- | --- |
-| **Hazard classification** | **Quantity of substance (kg)** | **Minimum distance to area of low intensity land use (metres)** | **Minimum distance of area of high intensity land use (metres)** | **Minimum distance to incompatible substances or materials or other hazardous substance locations (metres)** |
 | 5.2C, 5.2D, and 5.2E | ≤250 | 3 | 5 | 5 |
 |  | 500 | 3 | 7 | 5 |
 |  | 1 000 | 4 | 8 | 5 |
@@ -3699,51 +3746,28 @@ rr [6](#DLM36369), [117](#DLM38833), [118](#DLM38837)
 |  | 10 000 | 6 | 7 | 5 |
 |  | 20 000 | 6 | 9 | 5 |
 
-Note: For quantities of substance intermediate between those listed, the minimum distances are to be adjusted proportionately and rounded to the nearest metre (with.5 of a metre being rounded up).
+**Note**: For quantities of substance intermediate between those listed, the minimum distances are to be adjusted proportionately and rounded to the nearest metre (with 0.5 of a metre being rounded up).
 
 <details><summary>Amendment history</summary>
 
-- The heading to column 3 was amended, as from 26 March 2004, by regulation [40(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md)Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by substituting the word “low” for the word “high”.
-- The heading to column 4 was amended, as from 26 March 2004, by regulation [40(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md)Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by substituting the word “high” for the word “low”.
-- The heading to column 5 was amended, as from 26 March 2004, by regulation [40(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md)Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42) by inserting the words “or other hazardous substance locations” after the word “materials”.
+- Schedule 5 table 6: amended, on 26 March 2004, by [regulation 40(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Schedule 5 table 6: amended, on 26 March 2004, by [regulation 40(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
+- Schedule 5 table 6: amended, on 26 March 2004, by [regulation 40(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) of the Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004 (SR 2004/42).
 
 </details>
 
-**7 Hazardous substance location requirements—Minimum separation distances from ignition sources**
+<a id="DLM2028728"></a>
 
-r [117](#DLM38833)
+### Table 7 Hazardous substance location requirements—Minimum separation distances from ignition sources
 
-|  |  |  |
+[r 117](#DLM38833)
+
+| **Hazard classification** | **Minimum distance where packages kept closed** <br>**(m)** | **Minimum distances where substances manufactured or used**<br>**(m)** |
 | --- | --- | --- |
-| **Hazard classification** | **Minimum distance where packages kept closed (m)** | **Minimum distances where substances manufactured or used (m)** |
 | 5.2 and 5.2B | 5 | 8 |
 | 5.2C, 5.2D, 5.2E, and 5.2F | 3 | 5 |
 
-Martin Bell,
-
-for Clerk of the Executive Council.
-
-<a id="DLM39612"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 2 July 2001, prescribe controls for class 1, 2, 3, 4, and 5 hazardous substances. The properties of these substances are broadly as follows:
-
-- • class 1—explosiveness:
-- • class 2—flammability, gases:
-- • class 3—flammability, liquids:
-- • class 4—flammability, solids:
-- • class 5—capacity to oxidise.
-
-*Parts 1 and 2* of the regulations apply generally to all class 1 to 5 substances.
-
-Part 3 sets out specific controls on class 1 substances.
-
-Part 4 sets out specific controls on class 2, 3, and 4 substances.
-
-Part 5 deals particularly with class 5.1.1 and 5.1.2 substances, while part 6 makes separate provision for class 5.2 substances (organic peroxides).
+Martin Bell,<br>for Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -3753,16 +3777,59 @@ Date of notification in *Gazette*: 31 May 2001.
 
 ### 1 General
 
-This is an eprint of the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001. It incorporates all the amendments to the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 December 2008, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
 
 Policing Act 2008 (2008 No 72): [section 129](../../../act/public/2008/72-policing-act-2008.md#DLM1102380)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
+Education Amendment Act 2006 (2006 No 19): [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md)
+
 Land Transport Amendment Act 2005 (2005 No 77): [section 95(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+Railways Act 2005 (2005 No 37): [section 103(4)](../../../act/public/2005/37-railways-act-2005.md#DLM343101)
+
+Land Transport Management Amendment Act 2004 (2004 No 97): [section 19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838)
+
+[Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/42-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2004.md) (SR 2004/42)
+
+[Hazardous Substances (Classes 1 to 5 Controls) Amendment Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/177-hazardous-substances-classes-1-to-5-controls-amendment-regulations-2003.md) (SR 2003/177)
