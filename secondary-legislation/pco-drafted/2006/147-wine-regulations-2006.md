@@ -10,9 +10,9 @@ gazetted: "2006-06-15"
 
 # Wine Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/147/en/2008-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/147/en/2008-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2008
+**Version as at:** 1 December 2008
 
 Dame Sian Elias, Administrator of the Government
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Wine Regulations 2006 are administered by the Ministry of Agriculture and Forestry.
+These regulations are administered by the Ministry of Agriculture and Forestry.
 
 Pursuant to [sections 119](../../../act/public/2003/114-wine-act-2003.md#DLM223280), [129(2)](../../../act/public/2003/114-wine-act-2003.md#DLM223299), and [130(4)](../../../act/public/2003/114-wine-act-2003.md#DLM223800) of the Wine Act 2003, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -73,9 +73,37 @@ In these regulations, unless the context otherwise requires,—
 
 <a id="DLM385324"></a>
 
-#### 5 Exemption from requirement to have wine standards management plan
+#### 5 Exemption for wine labelling businesses from requirement to have wine standards management plan
 
 A wine business that is solely engaged in the labelling of wine that has already been bottled or packed for final sale is exempt from the requirement to operate under a registered wine standards management plan.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5 heading: amended, on 1 December 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/110-wine-amendment-regulations-2008.md) of the Wine Amendment Regulations 2008 (SR 2008/110).
+
+</details>
+
+<a id="DLM1756307"></a>
+
+#### 5A Exemption for very small winemakers from requirement to have wine standards management plan
+
+A winemaker is exempted, for a period of 2 years, from operating under a registered wine standards management plan for the winemaker's winemaking operations if—
+
+- (a) the winemaker proposes, during the 2-year period,—
+  - (i) to produce not more than 20 000 litres of wine; and
+  - (ii) not to sell the wine for export from New Zealand; and
+- (b) the winemaker notifies, in writing, the Director-General of—
+  - (i) the dates on which the 2-year period is to begin and end; and
+  - (ii) the matters specified in paragraph (a)(i) and (ii); and
+- (c) during the 2-year period, the winemaker—
+  - (i) produces not more than 20 000 litres of wine; and
+  - (ii) does not sell the wine for export from New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5A: inserted, on 1 December 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/110-wine-amendment-regulations-2008.md) of the Wine Amendment Regulations 2008 (SR 2008/110).
+
+</details>
 
 <a id="DLM385325"></a>
 
@@ -261,14 +289,6 @@ The following provisions saved under [section 129](../../../act/public/2003/114-
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM385348"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 July 2006, set out various standards and requirements in relation to wine and wine products. The labelling requirements of the regulations do not apply to the 2006 vintage or any earlier vintage, except as provided in *[regulation 4](#DLM385323)* in relation to blended wines.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 15 June 2006.
@@ -277,7 +297,7 @@ Date of notification in *Gazette*: 15 June 2006.
 
 ### 1 General
 
-This is a reprint of the Wine Regulations 2006. The reprint incorporates all the amendments to the Wine Regulations 2006 as at 4 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Wine Regulations 2006. The reprint incorporates all the amendments to the regulations as at 1 December 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -317,5 +337,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Wine Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/110-wine-amendment-regulations-2008.md) (SR 2008/110)
 
 Wine Amendment Regulations 2007 (SR 2007/133)
