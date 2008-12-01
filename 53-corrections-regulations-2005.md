@@ -10,17 +10,27 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2008-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 December 2008
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Silvia Cartwright, Governor-General
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+**Order in Council**
 
-These regulations are administered in the Department of Corrections.
+At Wellington this 7th day of March 2005
 
-Pursuant to section [200](../../../act/public/2004/50-corrections-act-2004.md#DLM297121) of the [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md#DLM294848), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Department of Corrections.
+
+Pursuant to [section 200](../../../act/public/2004/50-corrections-act-2004.md#DLM297121) of the Corrections Act 2004, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
 
 <a id="DLM315420"></a>
 
@@ -58,9 +68,9 @@ In these regulations, unless the context otherwise requires,—
 
 **at risk** means at risk of self-harm
 
-**cell confinement** means confinement in a cell as a penalty imposed under section [133(3)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM296508) or section [137(3)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM296512) of the Act
+**cell confinement** means confinement in a cell as a penalty imposed under [section 133(3)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM296508) or [section 137(3)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM296512) of the Act
 
-**commanding officer** means a commanding officer as defined in section [2(1)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM401069) of the [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM401062)
+**commanding officer** means a commanding officer as defined in [section 2(1)](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM401069) of the Armed Forces Discipline Act 1971
 
 **consular representative**, in relation to any country, means a consular representative of that country who is recognised by the Government of New Zealand as being entitled to exercise jurisdiction in New Zealand or any part of New Zealand
 
@@ -72,17 +82,17 @@ In these regulations, unless the context otherwise requires,—
 
 **existing self-care unit** means a self-care unit built before 1 July 1999
 
-**health centre** means an area set aside under regulation [71](#DLM316219)
+**health centre** means an area set aside under [regulation 71](#DLM316219)
 
 **health service provider**—
 
 - (a) includes a registered health professional and a person with skills and experience in health practices associated with a particular culture, religion, or belief; but
-- (b) does not include a registered health professional appointed or engaged under section [11](../../../act/public/2004/50-corrections-act-2004.md#DLM295408) or section [20](../../../act/public/2004/50-corrections-act-2004.md#DLM295418) of the Act
+- (b) does not include a registered health professional appointed or engaged under [section 11](../../../act/public/2004/50-corrections-act-2004.md#DLM295408) or [section 20](../../../act/public/2004/50-corrections-act-2004.md#DLM295418) of the Act
 
 **medical officer**—
 
-- (a) means a person appointed or engaged as a medical officer under section [20](../../../act/public/2004/50-corrections-act-2004.md#DLM295418) of the Act; and
-- (b) includes a person carrying out his or her functions in accordance with arrangements approved by the chief executive under section [20(3)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295418) of the Act; and
+- (a) means a person appointed or engaged as a medical officer under [section 20](../../../act/public/2004/50-corrections-act-2004.md#DLM295418) of the Act; and
+- (b) includes a person carrying out his or her functions in accordance with arrangements approved by the chief executive under [section 20(3)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295418) of the Act; and
 - (c) in relation to the manager of a prison, a staff member, or a prisoner, means a medical officer of the prison
 
 **new cell** means a cell built on or after 1 July 1999
@@ -91,24 +101,24 @@ In these regulations, unless the context otherwise requires,—
 
 **non-statutory visitor** means a visitor who is not a statutory visitor
 
-**nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section [114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
+**nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
 
 **PRN** number means the person record number of a prisoner
 
-**prohibited visitor** —
+**prohibited visitor**—
 
 - (a) means a person prohibited from visiting by a prohibition order; and
 - (b) in relation to a prisoner, means a person prohibited by a prohibition order from visiting the prisoner, several prisoners including the prisoner, or the prison of which the prisoner is a prisoner
 
-**prohibition order** means an order under Schedule [4](#DLM317505)
+**prohibition order** means an order under [Schedule 4](#DLM317505)
 
 **psychiatric hospital** means a hospital within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)
 
 **remand prisoner** means a prisoner detained only by reason of the fact that he or she is awaiting trial or is on remand in custody during the trial or before sentence
 
-**rule** means a rule made by a manager of a prison under section [33](../../../act/public/2004/50-corrections-act-2004.md#DLM295437) of the Act; and, in relation to a prison or a staff member or prisoner of a prison, means a rule made by the manager of a prison
+**rule** means a rule made by a manager of a prison under [section 33](../../../act/public/2004/50-corrections-act-2004.md#DLM295437) of the Act; and, in relation to a prison or a staff member or prisoner of a prison, means a rule made by the manager of a prison
 
-**secure facility** has the same meaning as in section [9](../../../act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225181) of the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../../../act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577)
+**secure facility** has the same meaning as in [section 9](../../../act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225181) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
 
 **segregation direction** means a direction restricting or denying the opportunity of a prisoner to associate with other prisoners
 
@@ -119,13 +129,13 @@ In these regulations, unless the context otherwise requires,—
 - (a) a laboratory registered under the [Testing Laboratory Registration Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/36-testing-laboratory-registration-act-1972.md) for the purposes of analysing urine for the detection and identification of drugs, alcohol, or both; or
 - (b) a laboratory of the Institute of Environmental Science and Research Limited
 
-**support person** means a person other than a legal adviser who attends a disciplinary hearing to be a support person for a prisoner as provided in Schedule [7](#DLM317576)
+**support person** means a person other than a legal adviser who attends a disciplinary hearing to be a support person for a prisoner as provided in [Schedule 7](#DLM317576)
 
-**transit cell** means a cell used for the temporary accommodation of a prisoner while the prisoner is being transferred from 1 prison to another
+**transit cell** means a cell used for the temporary accommodation of a prisoner while the prisoner is being transferred from one prison to another
 
 **urine sample** means a sample of urine of at least 30 mls
 
-**visiting times**, in relation to a prison, means the visiting times determined by the manager of the prison under regulation [104](#DLM316259)
+**visiting times**, in relation to a prison, means the visiting times determined by the manager of the prison under [regulation 104](#DLM316259)
 
 **young prisoner** means a prisoner who is under 18 years.
 
@@ -135,15 +145,15 @@ In these regulations, unless the context otherwise requires,—
 
 (1) These regulations apply in respect of every corrections prison, community work centre, and probation office, so far as they are applicable.
 
-(2) Except as provided in subclause [(3)](#DLM315490) these regulations do not apply in respect of any police jail.
+(2) Except as provided in subclause (3) these regulations do not apply in respect of any Police jail.
 
-(3) The following regulations apply in respect of every police jail:
+(3) The following regulations apply in respect of every Police jail:
 
-- (a) regulation [5](#DLM315493):
-- (b) regulations [26(1)(d)](#DLM315822) and [(e)](#DLM315822), [27(u)](#DLM315823) and [(v)](#DLM315823), [28](#DLM315824), and [29(k)](#DLM315825) and [(1)](#DLM315825):
-- (c) regulation [33](#DLM315831) and Schedule [1](#DLM317086):
-- (d) regulation [57](#DLM316200) and Part [A](#DLM317095) of Schedule 2:
-- (e) regulation [168](#DLM317047).
+- (a) [regulation 5](#DLM315493):
+- (b) [regulations 26(1)(d) and (e)](#DLM315822), [27(u) and (v)](#DLM315823), [28](#DLM315824), and [29(k) and (l)](#DLM315825):
+- (c) [regulation 33](#DLM315831) and [Schedule 1](#DLM317086):
+- (d) [regulation 57](#DLM316200) and [Part A](#DLM317095) of Schedule 2:
+- (e) [regulation 168](#DLM317047).
 
 <a id="DLM315491"></a>
 
@@ -172,14 +182,14 @@ SR 2000/81 r 6
 (2) The manager of a prison must ensure—
 
 - (a) that staff members are fully instructed in respect of their duties, and that they perform their duties with diligence and competence:
-- (b) that, if the manager is absent from the prison or is for any reason unable to perform his or her duties, an employee of the department to whom powers or functions may be delegated under section [13](../../../act/public/2004/50-corrections-act-2004.md#DLM295411) of the Act is placed in charge of the prison:
-- (c) that, if the manager is a person charged with performing the functions of the manager in relation to any site within a prison declared by the chief executive to be a discrete site for the purposes of the Act and is absent from the site or is for any reason unable to perform his or her duties, a person to whom powers or functions may be delegated under section [13](../../../act/public/2004/50-corrections-act-2004.md#DLM295411) of the Act is placed in charge of the site:
+- (b) that, if the manager is absent from the prison or is for any reason unable to perform his or her duties, an employee of the department to whom powers or functions may be delegated under [section 13](../../../act/public/2004/50-corrections-act-2004.md#DLM295411) of the Act is placed in charge of the prison:
+- (c) that, if the manager is a person charged with performing the functions of the manager in relation to any site within a prison declared by the chief executive to be a discrete site for the purposes of the Act and is absent from the site or is for any reason unable to perform his or her duties, a person to whom powers or functions may be delegated under [section 13](../../../act/public/2004/50-corrections-act-2004.md#DLM295411) of the Act is placed in charge of the site:
 - (d) that adequate emergency procedures in respect of the prison are established, that the equipment for use in an emergency at the prison is maintained and is in working order at all times, and that staff members and prisoners are trained to deal with an emergency at the prison:
 - (e) that prisoners, staff members, and people who visit the prison are given the relevant information about their rights, duties, and responsibilities under the Act, these regulations, and the rules:
 - (f) that all persons who enter the prison comply with the Act, these regulations, and the rules:
 - (g) that all records to which any person is entitled to have access under the Act, these regulations, or on written authority from the chief executive, are produced to that person within the time limit set out in the relevant enactment or authority or, if there is no such time limit, reasonably promptly.
 
-(3) Subclause [(2)](#DLM315495) does not limit any of the duties conferred or imposed on the manager by the Act, these regulations, any instructions issued under section [196](../../../act/public/2004/50-corrections-act-2004.md#DLM297114) of the Act, any management contract, or any other enactment.
+(3) Subclause (2) does not limit any of the duties conferred or imposed on the manager by the Act, these regulations, any instructions issued under [section 196](../../../act/public/2004/50-corrections-act-2004.md#DLM297114) of the Act, any management contract, or any other enactment.
 
 SR 2000/81 r 12
 
@@ -195,7 +205,7 @@ SR 2000/81 r 13
 
 #### 8 Reporting of deaths, serious illnesses and injuries, and transfers of prisoners
 
-(1) Subject to subclause [(3)](#DLM315497), this regulation applies to the following events:
+(1) Subject to subclause (3), this regulation applies to the following events:
 
 - (a) the death of a prisoner:
 - (b) the serious illness of a prisoner:
@@ -212,7 +222,7 @@ SR 2000/81 r 13
 
 (4) If a prisoner asks the manager of the prison concerned not to notify his or her next of kin if any event to which this regulation applies (other than the prisoner's death) occurs, the manager must comply with the request.
 
-(5) Subclause [(2)](#DLM315497) is subject to subclause [(4)](#DLM315497).
+(5) Subclause (2) is subject to subclause (4).
 
 SR 2000/81 r 14
 
@@ -244,7 +254,7 @@ SR 2000/81 r 15
 - (a) is not or does not appear to be in good physical or mental health; or
 - (b) is or appears to be depressed, at risk of self-harm, or requiring special attention or care of any kind.
 
-(5) For the purposes of subclause [(4)](#DLM315800), the appropriate person is—
+(5) For the purposes of subclause (4), the appropriate person is—
 
 - (a) if the prisoner is not detained in any prison and the person who notices the matter in question is a security officer, the person by whom the security officer is employed (the chief executive or the security contractor):
 - (b) in any other case the manager of the prison concerned.
@@ -297,35 +307,35 @@ SR 2000/81 r 22
 
 #### 14 Security officers and staff members not to receive money, gratuities, etc
 
-(1) No security officer or staff member may receive any money, gratuity, reward, gift, or benefit of any kind from or on behalf of a prisoner except as provided in subclauses [(3)](#DLM315807) and [(4)](#DLM315807).
+(1) No security officer or staff member may receive any money, gratuity, reward, gift, or benefit of any kind from or on behalf of a prisoner except as provided in subclauses (3) and (4).
 
-(2) No security officer or staff member may trade with a prisoner, or enter into an arrangement with a prisoner that confers or is intended to confer a benefit of any kind on any person, except as provided in subclause [(4)](#DLM315807).
+(2) No security officer or staff member may trade with a prisoner, or enter into an arrangement with a prisoner that confers or is intended to confer a benefit of any kind on any person, except as provided in subclause (4).
 
 (3) The prison manager, or a staff member nominated by the manager for the purpose, may receive money from any person for the purpose of buying a gift for a prisoner, if the gift—
 
 - (a) is nominated by the person or the prisoner; and
 - (b) is an item of authorised property.
 
-(4) A staff member of a prison who first obtains the written approval of the appropriate person specified in subclause [(5)](#DLM315807) may—
+(4) A staff member of a prison who first obtains the written approval of the appropriate person specified in subclause (5) may—
 
 - (a) receive from or on behalf of a prisoner a gift or benefit, other than a gift of money or a monetary benefit; or
 - (b) trade with or enter into an arrangement with a prisoner that confers or is intended to confer a benefit of any kind on any person.
 
-(5) The person who must first give written approval under subclause [(4)](#DLM315807) is—
+(5) The person who must first give written approval under subclause (4) is—
 
 - (a) the manager of the prison concerned, if the staff member is not the manager; or
 - (b) the chief executive, if the staff member is the manager and is appointed by the chief executive; or
 - (c) the contractor concerned, if the staff member is the manager and is appointed by a contractor.
 
-SR 2000/81 rr 23, 27
+SR 2000 rr 23, 27
 
 <a id="DLM315808"></a>
 
 #### 15 Probation officers not to receive money, gratuities, etc
 
-(1) No probation officer may receive any money, gratuity, reward, gift, or benefit of any kind from or on behalf of an offender except as provided in subclause [(3)](#DLM315808).
+(1) No probation officer may receive any money, gratuity, reward, gift, or benefit of any kind from or on behalf of an offender except as provided in subclause (3).
 
-(2) No probation officer may trade with an offender, or enter into an arrangement with an offender that confers or is intended to confer a benefit of any kind on any person, except as provided in subclause [(3)](#DLM315808).
+(2) No probation officer may trade with an offender, or enter into an arrangement with an offender that confers or is intended to confer a benefit of any kind on any person, except as provided in subclause (3).
 
 (3) A probation officer who first obtains the written approval of the controlling officer of the probation area in which the probation officer works may—
 
@@ -340,7 +350,7 @@ SR 2000/81 rr 23, 27
 
 (2) No staff member who is carrying out duties at a prison may receive personal visitors without the prior approval of the prison manager.
 
-(3) Any approval given under subclause [(2)](#DLM315809) may be the subject of conditions imposed by the prison manager.
+(3) Any approval given under subclause (2) may be the subject of conditions imposed by the prison manager.
 
 SR 2000/81 rr 24, 28
 
@@ -373,7 +383,7 @@ If there is or appears to be a conflict of interest between the exercise of the 
 
 (2) A staff member or security officer entering a prison must declare any unauthorised item in his or her possession or in his or her vehicle to the staff member supervising entry.
 
-(3) The staff member supervising entry may inspect, seize, or otherwise deal with any unauthorised item declared under subclause [(2)](#DLM315812).
+(3) The staff member supervising entry may inspect, seize, or otherwise deal with any unauthorised item declared under subclause (2).
 
 SR 2000/81 r 89
 
@@ -387,7 +397,7 @@ SR 2000/81 r 89
 
 No prisoner may be received in or discharged from a prison before 7 am or after 8 pm except—
 
-- (a) under an arrangement between the prison manager and the police, a Court Registrar, or a security contractor; or
+- (a) under an arrangement between the prison manager and the Police, a Court Registrar, or a security contractor; or
 - (b) in exceptional circumstances.
 
 SR 2000/81 r 31
@@ -416,7 +426,7 @@ SR 2000/81 r 32
 
 (1) If a prisoner is entitled to be released from a prison on a particular date, he or she must be formally discharged on that date.
 
-(2) This regulation is subject to section [52](../../../act/public/2002/10-parole-act-2002.md#DLM138860) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631).
+(2) This regulation is subject to [section 52](../../../act/public/2002/10-parole-act-2002.md#DLM138860) of the Parole Act 2002.
 
 SR 2000/81 r 38
 
@@ -431,9 +441,15 @@ SR 2000/81 r 38
 (2) No officer, staff member, or probation officer may relinquish the control of a prisoner when outside a prison except—
 
 - (a) if authorised as required by any enactment or orders:
-- (b) by handing control of the prisoner over to another officer, staff member, probation officer, or member of the police.
+- (b) by handing control of the prisoner over to another officer, staff member, probation officer, or constable.
 
 SR 2000/81 r 39
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM315819"></a>
 
@@ -471,27 +487,27 @@ SR 2000/81 r 41
 
 <a id="DLM315822"></a>
 
-#### 26 Classes of prisoners who may be temporarily released under section [62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478)
+#### 26 Classes of prisoners who may be temporarily released under section 62
 
-(1) The following classes of prisoners may be temporarily released under section [62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act:
+(1) The following classes of prisoners may be temporarily released under [section 62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act:
 
-- (a) every prisoner (other than a service prisoner) sentenced to imprisonment for a term exceeding 24 months who has reached his or her parole eligibility date under section [20](../../../act/public/2002/10-parole-act-2002.md#DLM138484) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631); and—
+- (a) every prisoner (other than a service prisoner) sentenced to imprisonment for a term exceeding 24 months who has reached his or her parole eligibility date under [section 20](../../../act/public/2002/10-parole-act-2002.md#DLM138484) of the Parole Act 2002; and—
   - (i) who is assigned a security classification that reflects the lowest level of risk category; or
-  - (ii) who is assigned a security classification that reflects the second lowest level of risk category and who has been directed by the Parole Board to be released on parole under section [28](../../../act/public/2002/10-parole-act-2002.md#DLM138496) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631):
+  - (ii) who is assigned a security classification that reflects the second lowest level of risk category and who has been directed by the Parole Board to be released on parole under [section 28](../../../act/public/2002/10-parole-act-2002.md#DLM138496) of the Parole Act 2002:
 - (b) every prisoner (other than a service prisoner) sentenced to imprisonment for a term of 24 months or less who is assigned a security classification that reflects the lowest level of risk category:
 - (c) every prisoner (other than a service prisoner) who, before 1 July 2002, was sentenced to imprisonment for a serious violent offence who—
   - (i) is not eligible for parole but whose final release date is within the next 12 months; and
   - (ii) is assigned a security classification that reflects the lowest level of risk category:
-- (d) every prisoner whose release is required for the purpose specified in regulation [27(u)](#DLM315823) and who consents to being released for that purpose:
-- (e) every prisoner whose release is required for the purpose specified in regulation [27(v)](#DLM315823).
+- (d) every prisoner whose release is required for the purpose specified in [regulation 27(u)](#DLM315823) and who consents to being released for that purpose:
+- (e) every prisoner whose release is required for the purpose specified in [regulation 27(v)](#DLM315823).
 
-(2) In this regulation serious violent offence has the same meaning as in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md).
+(2) In this regulation **serious violent offence** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985.
 
 <a id="DLM315823"></a>
 
-#### 27 Purposes for which eligible prisoners may be temporarily released under section [62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478)
+#### 27 Purposes for which eligible prisoners may be temporarily released under section 62
 
-A prisoner who is eligible to be temporarily released under section [62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) may be temporarily released for any of the following purposes that the chief executive considers will facilitate one or more of the objectives specified in section [62(2)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act:
+A prisoner who is eligible to be temporarily released under [section 62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) may be temporarily released for any of the following purposes that the chief executive considers will facilitate 1 or more of the objectives specified in [section 62(2)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act:
 
 - (a) to visit the prisoner's family:
 - (b) to undertake paid employment (including self-employment):
@@ -502,6 +518,7 @@ A prisoner who is eligible to be temporarily released under section [62](../../.
 - (g) to visit a member of the prisoner's family, or a close friend who is—
   - (i) seriously ill; or
   - (ii) incapacitated:
+- (ga) to accompany a seriously ill member of the prisoner's family to medical treatment, and support the family member at the treatment:
 - (h) to attend the funeral, tangi, or subsequent ceremonial commemoration of the death (for example, the unveiling of a headstone) of a family member or close friend:
 - (i) to attend a religious service or a religious activity:
 - (j) to attend a restorative justice conference:
@@ -515,20 +532,21 @@ A prisoner who is eligible to be temporarily released under section [62](../../.
 - (r) to be involved in a community project or other reintegrative activity in association with staff or members of service clubs, religious or cultural groups, or other community organisations:
 - (s) to participate in an outdoor pursuit activity:
 - (t) to participate in a sports team, or play sport as a member of a club or team participating in a local competition, or attend a sporting event as a spectator:
-- (u) to assist the police in relation to the prevention, investigation, and detection of offences:
-- (v) to enable the police to exercise powers under [section 32](../../../act/public/2008/72-policing-act-2008.md#DLM1351201) or [33](../../../act/public/2008/72-policing-act-2008.md#DLM1351206) of the Policing Act 2008.
+- (u) to assist the Police in relation to the prevention, investigation, and detection of offences:
+- (v) to enable the Police to exercise powers under [section 32](../../../act/public/2008/72-policing-act-2008.md#DLM1351201) or [33](../../../act/public/2008/72-policing-act-2008.md#DLM1351206) of the Policing Act 2008.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 27(ga): inserted, on 1 December 2008, by [regulation 4](../2008/371-corrections-amendment-regulations-2008.md#DLM1659007) of the Corrections Amendment Regulations 2008 (SR 2008/371).
 - Regulation 27(v): amended, on 1 October 2008, by [section 130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
 <a id="DLM315824"></a>
 
-#### 28 Classes of prisoners who may be temporarily removed under section [62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478)
+#### 28 Classes of prisoners who may be temporarily removed under section 62
 
-The following classes of prisoners may be temporarily removed under section [62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act:
+The following classes of prisoners may be temporarily removed under [section 62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act:
 
 - (a) every prisoner sentenced to imprisonment:
 - (b) every prisoner on remand:
@@ -536,9 +554,9 @@ The following classes of prisoners may be temporarily removed under section [62]
 
 <a id="DLM315825"></a>
 
-#### 29 Purposes for which eligible prisoners may be temporarily removed under section [62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478)
+#### 29 Purposes for which eligible prisoners may be temporarily removed under section 62
 
-A prisoner who is eligible to be temporarily removed under section [62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act may be temporarily removed for any of the following purposes that the chief executive considers will facilitate one or more of the objectives specified in section [62(2)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act:
+A prisoner who is eligible to be temporarily removed under [section 62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act may be temporarily removed for any of the following purposes that the chief executive considers will facilitate 1 or more of the objectives specified in section 62(2)(a) of the Act:
 
 - (a) to seek employment (whether directly with a prospective employer or through an agency) or to receive vocational or other training:
 - (b) to attend an agency for assessment or treatment of the prisoner's rehabilitative or reintegrative needs:
@@ -548,6 +566,7 @@ A prisoner who is eligible to be temporarily removed under section [62](../../..
 - (f) to visit a member of the prisoner's family, or a close friend who is—
   - (i) seriously ill; or
   - (ii) incapacitated:
+- (fa) to accompany a seriously ill member of the prisoner's family to medical treatment, and support the family member at the treatment:
 - (g) to attend the funeral, tangi, or subsequent ceremonial commemoration of the death (for example, the unveiling of a headstone) of a family member or close friend:
 - (h) to attend a religious service or a religious activity:
 - (i) to attend a restorative justice conference:
@@ -562,6 +581,12 @@ A prisoner who is eligible to be temporarily removed under section [62](../../..
 - (r) to be involved in a community project or other reintegrative activity in association with staff or members of service clubs, religious or cultural groups, or other community organisations:
 - (s) to participate in an outdoor pursuit activity:
 - (t) to participate in a sports team, or play sport as a member of a club or team participating in a local competition, or attend a sporting event as a spectator.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29(fa): inserted, on 1 December 2008, by [regulation 5](../2008/371-corrections-amendment-regulations-2008.md#DLM1659008) of the Corrections Amendment Regulations 2008 (SR 2008/371).
+
+</details>
 
 <a id="DLM315826"></a>
 
@@ -581,15 +606,15 @@ A prisoner who is eligible to be temporarily removed under section [62](../../..
   - (iii) received by a staff member of a prison on behalf of a prisoner; and
 - (b) all items of property—
   - (i) issued to a prisoner; or
-  - (ii) transferred under regulation [31](#DLM315829); or
-  - (iii) withheld under section [43(3)](../../../act/public/2004/50-corrections-act-2004.md#DLM295451) of the Act; or
-  - (iv) stored or removed under regulation [35](#DLM315833); or
-  - (v) destroyed or disposed of under section [45](../../../act/public/2004/50-corrections-act-2004.md#DLM295454) of the Act; or
-  - (vi) returned under regulation [38](#DLM315836).
+  - (ii) transferred under [regulation 31](#DLM315829); or
+  - (iii) withheld under [section 43(3)](../../../act/public/2004/50-corrections-act-2004.md#DLM295451) of the Act; or
+  - (iv) stored or removed under [regulation 35](#DLM315833); or
+  - (v) destroyed or disposed of under [section 45](../../../act/public/2004/50-corrections-act-2004.md#DLM295454) of the Act; or
+  - (vi) returned under [regulation 38](#DLM315836).
 
 (2) The prisoner concerned must be asked for written acknowledgement of any entry in, or amendment to, any existing entry in the register.
 
-(3) This regulation does not apply to any item of property referred to in Part [A](#DLM317087) of Schedule 1 (which relates to prison property).
+(3) This regulation does not apply to any item of property referred to in [Part A](#DLM317087) of Schedule 1 (which relates to prison property).
 
 SR 2000/81 r 115
 
@@ -597,7 +622,7 @@ SR 2000/81 r 115
 
 #### 31 Transfer and issue of items
 
-(1) A transfer of authorised property from one prisoner to another, under section [44(1)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM295452) of the Act, must be recorded on the property register maintained under regulation [30](#DLM315828) by the manager of a prison who approves the transfer.
+(1) A transfer of authorised property from one prisoner to another, under [section 44(1)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM295452) of the Act, must be recorded on the property register maintained under [regulation 30](#DLM315828) by the manager of a prison who approves the transfer.
 
 (2) If a technical or safety check is required as a condition of issue of an item of electrical equipment, that check must be undertaken by a suitably qualified person, at the prisoner's expense, before the item is issued to the prisoner.
 
@@ -605,10 +630,10 @@ SR 2000/81 r 115
 
 (4) This regulation does not—
 
-- (a) apply to any item of property referred to in Part [A](#DLM317087) of Schedule 1 (which relates to prison property); or
-- (b) limit Part [C](#DLM317089) or Part [E](#DLM317093) of that schedule.
+- (a) apply to any item of property referred to in [Part A](#DLM317087) of Schedule 1 (which relates to prison property); or
+- (b) limit [Part C](#DLM317089) or [Part E](#DLM317093) of that schedule.
 
-SR 2000/81 r 114(2)-(5)
+SR 2000/81 r 114(2)–(5)
 
 <a id="DLM315830"></a>
 
@@ -619,11 +644,11 @@ SR 2000/81 r 114(2)-(5)
 - (a) the identification of unauthorised items; and
 - (b) the separation of authorised property from unauthorised items.
 
-(2) All items of property to which subclause [(1)](#DLM315830) applies (whether authorised property or an unauthorised item) must be taken from the prisoner or retained (as the case may be) by a staff member, and—
+(2) All items of property to which subclause (1) applies (whether authorised property or an unauthorised item) must be taken from the prisoner or retained (as the case may be) by a staff member, and—
 
 - (a) receipted; and
 - (b) recorded in the property register; and
-- (c) issued to the prisoner, or dealt with under any of regulations [33](#DLM315831), [35](#DLM315833), or [37](#DLM315835), or under section [45](../../../act/public/2004/50-corrections-act-2004.md#DLM295454) of the Act, or as the manager of the prison thinks fit.
+- (c) issued to the prisoner, or dealt with under any of [regulations 33](#DLM315831), [35](#DLM315833), or [37](#DLM315835), or under [section 45](../../../act/public/2004/50-corrections-act-2004.md#DLM295454) of the Act, or as the manager of the prison thinks fit.
 
 (3) If any item of jewellery that is to be taken from a prisoner cannot otherwise be removed, it may be cut from the prisoner.
 
@@ -635,11 +660,11 @@ SR 2000/81 r 116
 
 #### 33 Authorised property to be withheld from prisoners in certain circumstances
 
-(1) A manager of a prison may refuse, under section [43(3)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM295451) of the Act, to issue or allow a prisoner to keep any item of authorised property in the following circumstances:
+(1) A manager of a prison may refuse, under [section 43(3)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM295451) of the Act, to issue or allow a prisoner to keep any item of authorised property in the following circumstances:
 
 - (a) following an emergency in the prison (for example, a riot or serious incident):
 - (b) if, in the opinion of the manager, the security of the prison is threatened:
-- (c) if the prisoner is detained in a temporary corrections prison (within the meaning of section [32(4)](../../../act/public/2004/50-corrections-act-2004.md#DLM295436) of the Act).
+- (c) if the prisoner is detained in a temporary corrections prison (within the meaning of [section 32(4)](../../../act/public/2004/50-corrections-act-2004.md#DLM295436) of the Act).
 
 (2) Any item of property to which this regulation applies must, if practicable, be placed in the charge of the manager of a prison.
 
@@ -647,11 +672,11 @@ SR 2000/81 r 116
 
 #### 34 Property after reception
 
-(1) All property acquired by a prisoner detained in a prison, or received by a staff member on the prisoner's behalf (whether authorised property or an unauthorised item), or required to be placed in the charge of the manager of the prison under regulation [33](#DLM315831) must be taken from the prisoner or retained (as the case may be) by a staff member, and—
+(1) All property acquired by a prisoner detained in a prison, or received by a staff member on the prisoner's behalf (whether authorised property or an unauthorised item), or required to be placed in the charge of the manager of the prison under [regulation 33](#DLM315831) must be taken from the prisoner or retained (as the case may be) by a staff member, and—
 
 - (a) receipted; and
 - (b) recorded in the property register; and
-- (c) issued to the prisoner, or dealt with under regulation [35](#DLM315833), or regulation [37](#DLM315835), or section [45](../../../act/public/2004/50-corrections-act-2004.md#DLM295454) of the Act, or as the manager of the prison thinks fit.
+- (c) issued to the prisoner, or dealt with under [regulation 35](#DLM315833), or [regulation 37](#DLM315835), or [section 45](../../../act/public/2004/50-corrections-act-2004.md#DLM295454) of the Act, or as the manager of the prison thinks fit.
 
 (2) A prisoner who acquires or is issued with any authorised property may ask the manager to store it.
 
@@ -670,7 +695,7 @@ SR 2000/81 r 117
 
 (3) All property that the manager agrees to store must be labelled, packaged, and stored in a safe and secure facility.
 
-(4) Every manager of a prison must ensure that property to which subclause [(1)](#DLM315833) applies is labelled, packaged, and stored in such a way that it—
+(4) Every manager of a prison must ensure that property to which subclause (1) applies is labelled, packaged, and stored in such a way that it—
 
 - (a) does not deteriorate; and
 - (b) is not damaged, lost, or mislaid; and
@@ -723,19 +748,19 @@ SR 2000/81 r 121
 (1) The manager of a prison must take all practicable steps to ensure that a prisoner's property is returned to the prisoner on the day on which the prisoner is discharged or released, but—
 
 - (a) the prisoner's property must first be checked against the property register; and
-- (b) the prisoner must then be asked to check the relevant entries in the register maintained under regulation [30](#DLM315828), and sign a written receipt for the property to be returned; and
+- (b) the prisoner must then be asked to check the relevant entries in the register maintained under [regulation 30](#DLM315828), and sign a written receipt for the property to be returned; and
 - (c) no property may be returned unless the prisoner has signed an appropriate receipt for it.
 
-(2) If, on a check of property conducted under subclause [(1)(a)](#DLM315836), it is found that a prisoner's property does not correspond with the relevant entries in the property register, the matter must be—
+(2) If, on a check of property conducted under subclause (1)(a), it is found that a prisoner's property does not correspond with the relevant entries in the property register, the matter must be—
 
 - (a) referred to the manager; and
 - (b) resolved by the manager reasonably promptly.
 
-(3) The manager of a prison must take all practicable steps to ensure that, if a prisoner dies while under the manager's control, either the person notified of the prisoner's death under regulation [8(2)](#DLM315497) or the executor or administrator of the prisoner's estate is consulted on what is to be done with the prisoner's property.
+(3) The manager of a prison must take all practicable steps to ensure that, if a prisoner dies while under the manager's control, either the person notified of the prisoner's death under [regulation 8(2)](#DLM315497) or the executor or administrator of the prisoner's estate is consulted on what is to be done with the prisoner's property.
 
 (4) To avoid doubt, this regulation does not apply to a prisoner who—
 
-- (a) is released from custody under section [62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act; or
+- (a) is released from custody under [section 62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act; or
 - (b) is to be transferred from one prison to another prison or place.
 
 SR 2000/81 r 122
@@ -744,12 +769,12 @@ SR 2000/81 r 122
 
 #### 39 Transfer of property to another prison or place
 
-(1) If a prisoner is to be transferred from one prison (the first prison) to another prison or place, the manager of the first prison must take all practicable steps to ensure that before the transfer takes place,—
+(1) If a prisoner is to be transferred from one prison (the **first prison**) to another prison or place, the manager of the first prison must take all practicable steps to ensure that before the transfer takes place,—
 
-- (a) the prisoner's property is checked against the property register maintained under regulation [30](#DLM315828); and
+- (a) the prisoner's property is checked against the property register maintained under [regulation 30](#DLM315828); and
 - (b) the prisoner is asked to check the relevant entries in the property register, and sign a written acknowledgment of the property to be transferred.
 
-(2) If, on a check of property conducted under subclause [(1)(a)](#DLM315837), it is found that a prisoner's property does not correspond with the relevant entries in the property register, the matter must be—
+(2) If, on a check of property conducted under subclause (1)(a), it is found that a prisoner's property does not correspond with the relevant entries in the property register, the matter must be—
 
 - (a) referred to the manager; and
 - (b) resolved by the manager reasonably promptly.
@@ -757,8 +782,8 @@ SR 2000/81 r 122
 (3) If a prisoner is transferred from one prison to another, the prisoner's property (if any) that is held or stored at the prison from which the prisoner was transferred must, at the same time as, or reasonably promptly after, the prisoner is transferred, be—
 
 - (a) forwarded to the manager of the prison to which the prisoner is transferred; and
-- (b) receipted and recorded in the property register maintained in accordance with regulation [30](#DLM315828); and
-- (c) dealt with subsequently in accordance with regulations [31 to 40](#DLM315829), which apply with any necessary modifications.
+- (b) receipted and recorded in the property register maintained in accordance with [regulation 30](#DLM315828); and
+- (c) dealt with subsequently in accordance with [regulations 31 to 40](#DLM315829), which apply with any necessary modifications.
 
 SR 2000/81 rr 35(5), 123
 
@@ -802,13 +827,13 @@ SR 2000/81 r 125
 
 #### 42 Trust account deposits and withdrawals
 
-(1) Subject to regulation [43(1)](#DLM315842), no money may be deposited into a trust account in respect of a particular prisoner detained in a prison unless the manager of a prison gives written approval for the deposit.
+(1) Subject to [regulation 43(1)](#DLM315842), no money may be deposited into a trust account in respect of a particular prisoner detained in a prison unless the manager of a prison gives written approval for the deposit.
 
 (2) No money may be withdrawn from the trust account unless—
 
 - (a) it has been wrongly credited to the account; or
 - (b) it is withdrawn in respect of a prisoner with the prisoner's written approval; or
-- (c) it is withdrawn under regulation [43(2)](#DLM315842) or section [46(3)](../../../act/public/2004/50-corrections-act-2004.md#DLM295456) or section [68](../../../act/public/2004/50-corrections-act-2004.md#DLM295487) of the Act.
+- (c) it is withdrawn under [regulation 43(2)](#DLM315842) or [section 46(3)](../../../act/public/2004/50-corrections-act-2004.md#DLM295456) or [section 68](../../../act/public/2004/50-corrections-act-2004.md#DLM295487) of the Act.
 
 SR 2000/81 r 126
 
@@ -816,28 +841,28 @@ SR 2000/81 r 126
 
 #### 43 Prison earnings
 
-(1) Earnings paid to a prisoner under section [66(3)](../../../act/public/2004/50-corrections-act-2004.md#DLM295485) of the Act must be deposited into the trust account.
+(1) Earnings paid to a prisoner under [section 66(3)](../../../act/public/2004/50-corrections-act-2004.md#DLM295485) of the Act must be deposited into the trust account.
 
 (2) The manager of a prison may withdraw or withhold from a trust account earnings of a specified kind and credited to a prisoner, or later due to a prisoner, if, and only if,—
 
-- (a) the prisoner has been sentenced under section [133(3)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM296508) or section [137(3)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM296512) of the Act to forfeit his or her earnings; or
-- (b) an order has been made under section [133(4)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM296508) or section [137(4)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM296512) of the Act that a specified amount be withdrawn or withheld from the earnings payable under section [66](../../../act/public/2004/50-corrections-act-2004.md#DLM295485) or section [67](../../../act/public/2004/50-corrections-act-2004.md#DLM295486) of the Act and credited to the prisoner; or
-- (c) an order has been made under section [133(4)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM296508) or section [137(4)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM296512) of the Act that a specified amount be forfeited to the Crown from earnings payable under section [67](../../../act/public/2004/50-corrections-act-2004.md#DLM295486) of the Act and credited to the prisoner.
+- (a) the prisoner has been sentenced under [section 133(3)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM296508) or [section 137(3)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM296512) of the Act to forfeit his or her earnings; or
+- (b) an order has been made under [section 133(4)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM296508) or [section 137(4)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM296512) of the Act that a specified amount be withdrawn or withheld from the earnings payable under [section 66](../../../act/public/2004/50-corrections-act-2004.md#DLM295485) or [section 67](../../../act/public/2004/50-corrections-act-2004.md#DLM295486) of the Act and credited to the prisoner; or
+- (c) an order has been made under [section 133(4)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM296508) or [section 137(4)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM296512) of the Act that a specified amount be forfeited to the Crown from earnings payable under [section 67](../../../act/public/2004/50-corrections-act-2004.md#DLM295486) of the Act and credited to the prisoner.
 
 (3) The amount of earnings that may be withdrawn or withheld,—
 
-- (a) in any case to which subclause [(2)(a)](#DLM315842) applies, is the amount that is imposed as a penalty:
-- (b) in any case to which subclause [(2)(b)](#DLM315842) or [(c)](#DLM315842) applies, is the amount specified in the order.
+- (a) in any case to which subclause (2)(a) applies, is the amount that is imposed as a penalty:
+- (b) in any case to which subclause (2)(b) or (c) applies, is the amount specified in the order.
 
-(4) Nothing in subclause [(2)](#DLM315842) or subclause [(3)](#DLM315842) prevents the rectification of any error.
+(4) Nothing in subclause (2) or subclause (3) prevents the rectification of any error.
 
-(5) This regulation does not affect section [68](../../../act/public/2004/50-corrections-act-2004.md#DLM295487) of the Act.
+(5) This regulation does not affect [section 68](../../../act/public/2004/50-corrections-act-2004.md#DLM295487) of the Act.
 
-(6) For the purposes of this regulation earnings of a specified kind means—
+(6) For the purposes of this regulation **earnings of a specified kind** means—
 
-- (a) in relation to subclause [(2)(a)](#DLM315842), the earnings payable under section [66(3)](../../../act/public/2004/50-corrections-act-2004.md#DLM295485) of the Act:
-- (b) in relation to subclause [(2)(b)](#DLM315842), the earnings payable under section [66(3)](../../../act/public/2004/50-corrections-act-2004.md#DLM295485) or section [67](../../../act/public/2004/50-corrections-act-2004.md#DLM295486) of the Act and credited to the prisoner:
-- (c) in relation to subclause [(2)(c)](#DLM315842), the earnings payable under section [67](../../../act/public/2004/50-corrections-act-2004.md#DLM295486) of the Act and credited to the prisoner.
+- (a) in relation to subclause (2)(a), the earnings payable under [section 66(3)](../../../act/public/2004/50-corrections-act-2004.md#DLM295485) of the Act:
+- (b) in relation to subclause (2)(b), the earnings payable under [section 66(3)](../../../act/public/2004/50-corrections-act-2004.md#DLM295485) or [section 67](../../../act/public/2004/50-corrections-act-2004.md#DLM295486) of the Act and credited to the prisoner:
+- (c) in relation to subclause (2)(c), the earnings payable under [section 67](../../../act/public/2004/50-corrections-act-2004.md#DLM295486) of the Act and credited to the prisoner.
 
 SR 2000/81 r 127
 
@@ -855,7 +880,7 @@ SR 2000/81 r 127
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was substituted, as from 19 July 2007, by regulation [4](../2007/168-corrections-amendment-regulations-2007.md#DLM440472) Corrections Amendment Regulations 2007 (2007/168).
+- Regulation 44(2): substituted, on 19 July 2007, by [regulation 4](../2007/168-corrections-amendment-regulations-2007.md#DLM440472) of the Corrections Amendment Regulations 2007 (SR 2007/168).
 
 </details>
 
@@ -863,7 +888,7 @@ SR 2000/81 r 127
 
 #### 45 Assessment of risk
 
-Any staff member conducting an assessment under section [47(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM295458) of the Act of the level of risk posed by a prisoner for the purposes of undertaking a security classification, must take into account—
+Any staff member conducting an assessment under [section 47(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM295458) of the Act of the level of risk posed by a prisoner for the purposes of undertaking a security classification, must take into account—
 
 - (a) the seriousness of the offence for which the prisoner is serving a sentence of imprisonment or, in the case of a prisoner serving sentences of imprisonment for 2 or more offences, the seriousness of the most serious of those offences:
 - (b) the duration of the sentence or sentences being served by the prisoner:
@@ -871,7 +896,7 @@ Any staff member conducting an assessment under section [47(1)](../../../act/pub
 - (d) any history of violent behaviour by the prisoner:
 - (e) any history of mental ill health:
 - (f) whether the prisoner is awaiting trial or sentencing on any further charges and, if so, the nature of those charges:
-- (g) any additional matter specified in writing by the chief executive as a matter to be taken into account in conducting a risk assessment under section [47(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM295458) of the Act.
+- (g) any additional matter specified in writing by the chief executive as a matter to be taken into account in conducting a risk assessment under [section 47(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM295458) of the Act.
 
 <a id="DLM315847"></a>
 
@@ -879,9 +904,9 @@ Any staff member conducting an assessment under section [47(1)](../../../act/pub
 
 A security classification is assigned to a prisoner once all of the following steps have been completed:
 
-- (a) a risk assessment has been undertaken under section [47(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM295458) of the Act in accordance with regulation [45](#DLM315846); and
+- (a) a risk assessment has been undertaken under [section 47(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM295458) of the Act in accordance with [regulation 45](#DLM315846); and
 - (b) the staff member undertaking the risk assessment has notified the chief executive of the security classification that, in his or her opinion, ought to be assigned to the prisoner; and
-- (c) the chief executive has decided whether the security classification recommended under paragraph [(b)](#DLM315847) is appropriate and either—
+- (c) the chief executive has decided whether the security classification recommended under paragraph (b) is appropriate and either—
   - (i) has approved that recommended classification as the security classification assigned to the prisoner; or
   - (ii) has assigned a different security classification to the prisoner.
 
@@ -895,7 +920,7 @@ The chief executive must ensure that a prisoner received in a prison after being
 
 #### 48 Assessment of risk when security classification reviewed
 
-Any staff member conducting a review of a security classification under section [47(3)](../../../act/public/2004/50-corrections-act-2004.md#DLM295458) of the Act must, in conducting an assessment under section [47(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM295458) of the Act of the level of risk posed by the prisoner for the purposes of that review, take into account the matters specified in regulation [45](#DLM315846) and in addition—
+Any staff member conducting a review of a security classification under [section 47(3)](../../../act/public/2004/50-corrections-act-2004.md#DLM295458) of the Act must, in conducting an assessment under section 47(1) of the Act of the level of risk posed by the prisoner for the purposes of that review, take into account the matters specified in [regulation 45](#DLM315846) and in addition—
 
 - (a) the duration of the period that the prisoner has left to serve under his or her sentence:
 - (b) the current state of the prisoner's mental health:
@@ -904,7 +929,7 @@ Any staff member conducting a review of a security classification under section 
 - (e) whether the prisoner has—
   - (i) displayed motivation to achieve the objectives set out in his or her management plan; and
   - (ii) achieved those objectives:
-- (f) any additional matter specified in writing by the chief executive as a matter to be taken into account in conducting a review of a security classification under section [47(3)](../../../act/public/2004/50-corrections-act-2004.md#DLM295458) of the Act.
+- (f) any additional matter specified in writing by the chief executive as a matter to be taken into account in conducting a review of a security classification under [section 47(3)](../../../act/public/2004/50-corrections-act-2004.md#DLM295458) of the Act.
 
 <a id="DLM315850"></a>
 
@@ -912,23 +937,23 @@ Any staff member conducting a review of a security classification under section 
 
 The review of a prisoner's security classification is completed once all of the following steps have been completed:
 
-- (a) a risk assessment has been undertaken under section [47(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM295458) of the Act taking into account the matters specified in regulation [45](#DLM315846) and regulation [48](#DLM315849); and
+- (a) a risk assessment has been undertaken under [section 47(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM295458) of the Act taking into account the matters specified in [regulation 45](#DLM315846) and [regulation 48](#DLM315849); and
 - (b) the staff member undertaking the risk assessment has notified the chief executive that in his or her opinion, either the existing security classification ought to be retained or another security classification recommended by that staff member ought to be assigned; and
-- (c) the chief executive has decided whether the security classification recommended under paragraph [(b)](#DLM315850) (whether the existing security classification or another) is appropriate and either—
+- (c) the chief executive has decided whether the security classification recommended under paragraph (b) (whether the existing security classification or another) is appropriate and either—
   - (i) has approved the recommended classification as the security classification assigned to the prisoner; or
   - (ii) has assigned a security classification to the prisoner that is different from the recommended classification.
 
 <a id="DLM315851"></a>
 
-#### 50 Exemption from section [47(3)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295458) review requirement
+#### 50 Exemption from section 47(3)(b) review requirement
 
-An exemption from the requirements of section [47(3)(b)(i)](../../../act/public/2004/50-corrections-act-2004.md#DLM295458) of the Act applies in respect of any prisoner who has been assigned the lowest security classification.
+An exemption from the requirements of [section 47(3)(b)(i)](../../../act/public/2004/50-corrections-act-2004.md#DLM295458) of the Act applies in respect of any prisoner who has been assigned the lowest security classification.
 
 <a id="DLM315852"></a>
 
 #### 51 Reconsideration of security classification
 
-If an application is made to the chief executive for the reconsideration of a security classification under section [48(2)](../../../act/public/2004/50-corrections-act-2004.md#DLM295459) of the Act, the chief executive must—
+If an application is made to the chief executive for the reconsideration of a security classification under [section 48(2)](../../../act/public/2004/50-corrections-act-2004.md#DLM295459) of the Act, the chief executive must—
 
 - (a) ensure that the process that was followed in assigning or most recently reviewing that classification as the case requires, is reviewed; and
 - (b) decide whether or not the prisoner's current security classification is appropriate and either—
@@ -951,7 +976,7 @@ Any person undertaking the assignment, review, or reconsideration of a prisoner'
 
 <details><summary>Amendment history</summary>
 
-- Part 5A (regulations 52A to 52N) was inserted, as from 19 July 2007, by regulation [5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) Corrections Amendment Regulations 2007 (2007/168).
+- Part 5A: inserted, on 19 July 2007, by [regulation 5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) of the Corrections Amendment Regulations 2007 (SR 2007/168).
 
 </details>
 
@@ -963,7 +988,7 @@ This Part provides for the management of sentenced prisoners in designated priso
 
 <details><summary>Amendment history</summary>
 
-- Part 5A (regulations 52A to 52N) was inserted, as from 19 July 2007, by regulation [5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) Corrections Amendment Regulations 2007 (2007/168).
+- Regulation 52A: inserted, on 19 July 2007, by [regulation 5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) of the Corrections Amendment Regulations 2007 (SR 2007/168).
 
 </details>
 
@@ -975,17 +1000,17 @@ In this Part, unless the context otherwise requires,—
 
 **attributes**, in relation to a unit, means the attributes of the prisoner management policy of that unit
 
-**designated prison** means a prison designated by the chief executive under regulation [52D](#DLM315872)
+**designated prison** means a prison designated by the chief executive under [regulation 52D](#DLM315872)
 
 **placement** means a prisoner's unit placement in a designated prison
 
-**rules** means rules made under section [33](../../../act/public/2004/50-corrections-act-2004.md#DLM295437) of the Act
+**rules** means rules made under [section 33](../../../act/public/2004/50-corrections-act-2004.md#DLM295437) of the Act
 
 **unit** means a unit that is used for the purposes of the prisoner placement system.
 
 <details><summary>Amendment history</summary>
 
-- Part 5A (regulations 52A to 52N) was inserted, as from 19 July 2007, by regulation [5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) Corrections Amendment Regulations 2007 (2007/168).
+- Regulation 52B: inserted, on 19 July 2007, by [regulation 5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) of the Corrections Amendment Regulations 2007 (SR 2007/168).
 
 </details>
 
@@ -1003,7 +1028,7 @@ The purpose of the prisoner placement system is to provide a regime for the mana
 
 <details><summary>Amendment history</summary>
 
-- Part 5A (regulations 52A to 52N) was inserted, as from 19 July 2007, by regulation [5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) Corrections Amendment Regulations 2007 (2007/168).
+- Regulation 52C: inserted, on 19 July 2007, by [regulation 5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) of the Corrections Amendment Regulations 2007 (SR 2007/168).
 
 </details>
 
@@ -1011,19 +1036,19 @@ The purpose of the prisoner placement system is to provide a regime for the mana
 
 #### 52D Chief executive may designate prisons for prisoner placement system
 
-(1) The chief executive may, in accordance with subclause [(5)](#DLM315872), designate 1 or more prisons as prisons in which the prisoner placement system will operate.
+(1) The chief executive may, in accordance with subclause (5), designate 1 or more prisons as prisons in which the prisoner placement system will operate.
 
-(2) A designation under subclause [(1)](#DLM315872) may exclude any part or unit of the prison from the operation of the prisoner placement system.
+(2) A designation under subclause (1) may exclude any part or unit of the prison from the operation of the prisoner placement system.
 
 (3) The chief executive must keep and maintain a list of designated prisons on the department's website.
 
-(4) A designation under subclause [(1)](#DLM315872) takes effect from the date it is listed on the department's website.
+(4) A designation under subclause (1) takes effect from the date it is listed on the department's website.
 
-(5) Before designating a prison under subclause [(1)](#DLM315872), the chief executive must be satisfied that—
+(5) Before designating a prison under subclause (1), the chief executive must be satisfied that—
 
 - (a) the prison is suitable for the operation of the prisoner placement system, and the staff are adequately trained to operate it; and
 - (b) the attributes of each unit to be used for the purposes of the prisoner placement system—
-  - (i) are consistent with any relevant direction of the chief executive under section [196](../../../act/public/2004/50-corrections-act-2004.md#DLM297114) of the Act; and
+  - (i) are consistent with any relevant direction of the chief executive under [section 196](../../../act/public/2004/50-corrections-act-2004.md#DLM297114) of the Act; and
   - (ii) are consistent with security considerations, and the requirements of the Act and these regulations; and
 - (c) the attributes of each unit to be used for the purposes of the prisoner placement system specify—
   - (i) the number of hours that the unit will be unlocked:
@@ -1035,7 +1060,7 @@ The purpose of the prisoner placement system is to provide a regime for the mana
 
 <details><summary>Amendment history</summary>
 
-- Part 5A (regulations 52A to 52N) was inserted, as from 19 July 2007, by regulation [5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) Corrections Amendment Regulations 2007 (2007/168).
+- Regulation 52D: inserted, on 19 July 2007, by [regulation 5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) of the Corrections Amendment Regulations 2007 (SR 2007/168).
 
 </details>
 
@@ -1045,12 +1070,12 @@ The purpose of the prisoner placement system is to provide a regime for the mana
 
 For the avoidance of doubt, nothing in this Part—
 
-- (a) authorises the denial of any of the minimum entitlements referred to in section [69](../../../act/public/2004/50-corrections-act-2004.md#DLM295489) of the Act; and
-- (b) affects or limits sections [58 to 60](../../../act/public/2004/50-corrections-act-2004.md#DLM295473) of the Act (which relate to the denial or restriction of a prisoner's opportunity to associate with other prisoners).
+- (a) authorises the denial of any of the minimum entitlements referred to in [section 69](../../../act/public/2004/50-corrections-act-2004.md#DLM295489) of the Act; and
+- (b) affects or limits [sections 58 to 60](../../../act/public/2004/50-corrections-act-2004.md#DLM295473) of the Act (which relate to the denial or restriction of a prisoner's opportunity to associate with other prisoners).
 
 <details><summary>Amendment history</summary>
 
-- Part 5A (regulations 52A to 52N) was inserted, as from 19 July 2007, by regulation [5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) Corrections Amendment Regulations 2007 (2007/168).
+- Regulation 52E: inserted, on 19 July 2007, by [regulation 5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) of the Corrections Amendment Regulations 2007 (SR 2007/168).
 
 </details>
 
@@ -1060,12 +1085,12 @@ For the avoidance of doubt, nothing in this Part—
 
 A prisoner's initial placement is determined by—
 
-- (a) the outcome of the prisoner's initial security classification completed in accordance with regulations [45 to 47](#DLM315846); and
-- (b) a placement assessment undertaken in accordance with regulation [52N](#DLM315892) if relevant information exists to undertake that assessment.
+- (a) the outcome of the prisoner's initial security classification completed in accordance with [regulations 45 to 47](#DLM315846); and
+- (b) a placement assessment undertaken in accordance with [regulation 52N](#DLM315892) if relevant information exists to undertake that assessment.
 
 <details><summary>Amendment history</summary>
 
-- Part 5A (regulations 52A to 52N) was inserted, as from 19 July 2007, by regulation [5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) Corrections Amendment Regulations 2007 (2007/168).
+- Regulation 52F: inserted, on 19 July 2007, by [regulation 5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) of the Corrections Amendment Regulations 2007 (SR 2007/168).
 
 </details>
 
@@ -1077,7 +1102,7 @@ A prisoner must be managed according to the attributes of the unit in which he o
 
 <details><summary>Amendment history</summary>
 
-- Part 5A (regulations 52A to 52N) was inserted, as from 19 July 2007, by regulation [5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) Corrections Amendment Regulations 2007 (2007/168).
+- Regulation 52G: inserted, on 19 July 2007, by [regulation 5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) of the Corrections Amendment Regulations 2007 (SR 2007/168).
 
 </details>
 
@@ -1090,13 +1115,13 @@ The unit manager must ensure that,—
 - (a) within 72 hours after a prisoner's placement is assigned, the prisoner is—
   - (i) advised in writing of his or her placement; and
   - (ii) given the reasons for his or her placement; and
-  - (iii) informed of the prisoner placement system (including the prisoner's rights under regulation [52L](#DLM315888)); and
+  - (iii) informed of the prisoner placement system (including the prisoner's rights under [regulation 52L](#DLM315888)); and
 - (b) at the start of a prisoner's placement, the prisoner is informed of the rules, and the extent to which compliance and non-compliance with the rules will affect the prisoner's placement; and
-- (c) the matters referred to in paragraphs [(a)](#DLM315880) and [(b)](#DLM315880) are fully explained to each prisoner in the unit, and that each prisoner has had an opportunity to ask questions.
+- (c) the matters referred to in paragraphs (a) and (b) are fully explained to each prisoner in the unit, and that each prisoner has had an opportunity to ask questions.
 
 <details><summary>Amendment history</summary>
 
-- Part 5A (regulations 52A to 52N) was inserted, as from 19 July 2007, by regulation [5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) Corrections Amendment Regulations 2007 (2007/168).
+- Regulation 52H: inserted, on 19 July 2007, by [regulation 5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) of the Corrections Amendment Regulations 2007 (SR 2007/168).
 
 </details>
 
@@ -1114,17 +1139,17 @@ The unit manager must ensure that,—
 - (a) the prisoner has, within a 6-month period, received 3 formal warnings for failing to comply with the rules; or
 - (b) in the opinion of the prison manager, the prisoner has demonstrated through his or her actions that he or she represents a serious risk to the good order or security of the unit or the safety of any person.
 
-(3) For the purposes of subclause [(2)(b)](#DLM315882), a prisoner's actions represent a serious risk to the good order or security of the unit or the safety of any person if the prisoner—
+(3) For the purposes of subclause (2)(b), a prisoner's actions represent a serious risk to the good order or security of the unit or the safety of any person if the prisoner—
 
 - (a) tests positive for any Class A controlled drug, Class B controlled drug, or Class C controlled drug; or
 - (b) is found in possession of an unauthorised item; or
 - (c) assaults any person or behaves in a threatening manner to any person.
 
-(4) Subclause [(3)](#DLM315882) does not limit the generality of subclause [(2)(b)](#DLM315882).
+(4) Subclause (3) does not limit the generality of subclause (2)(b).
 
 <details><summary>Amendment history</summary>
 
-- Part 5A (regulations 52A to 52N) was inserted, as from 19 July 2007, by regulation [5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) Corrections Amendment Regulations 2007 (2007/168).
+- Regulation 52I: inserted, on 19 July 2007, by [regulation 5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) of the Corrections Amendment Regulations 2007 (SR 2007/168).
 
 </details>
 
@@ -1143,7 +1168,7 @@ A staff member must take the following factors into account when undertaking a r
 
 <details><summary>Amendment history</summary>
 
-- Part 5A (regulations 52A to 52N) was inserted, as from 19 July 2007, by regulation [5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) Corrections Amendment Regulations 2007 (2007/168).
+- Regulation 52J: inserted, on 19 July 2007, by [regulation 5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) of the Corrections Amendment Regulations 2007 (SR 2007/168).
 
 </details>
 
@@ -1155,13 +1180,13 @@ A prisoner's placement is assigned once all of the following steps have been com
 
 - (a) a review of placement has been undertaken:
 - (b) the staff member undertaking the review has notified the chief executive of the placement that, in his or her opinion, ought to be assigned to the prisoner:
-- (c) the chief executive has decided whether the placement recommended under paragraph [(b)](#DLM315886) is appropriate and either—
+- (c) the chief executive has decided whether the placement recommended under paragraph (b) is appropriate and either—
   - (i) has approved the recommended placement for the prisoner; or
   - (ii) has assigned a different placement for the prisoner.
 
 <details><summary>Amendment history</summary>
 
-- Part 5A (regulations 52A to 52N) was inserted, as from 19 July 2007, by regulation [5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) Corrections Amendment Regulations 2007 (2007/168).
+- Regulation 52K: inserted, on 19 July 2007, by [regulation 5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) of the Corrections Amendment Regulations 2007 (SR 2007/168).
 
 </details>
 
@@ -1171,7 +1196,7 @@ A prisoner's placement is assigned once all of the following steps have been com
 
 (1) A prisoner is entitled to ask a staff member for the reasons for his or her placement.
 
-(2) If the prisoner is not satisfied with the reasons given for his or her placement, the prisoner may, subject to subclause [(3)](#DLM315888), apply to the chief executive for a reconsideration of the placement decision.
+(2) If the prisoner is not satisfied with the reasons given for his or her placement, the prisoner may, subject to subclause (3), apply to the chief executive for a reconsideration of the placement decision.
 
 (3) A prisoner may not apply for a reconsideration if the prisoner's current placement was reviewed as a consequence of an earlier application for reconsideration made—
 
@@ -1180,7 +1205,7 @@ A prisoner's placement is assigned once all of the following steps have been com
 
 <details><summary>Amendment history</summary>
 
-- Part 5A (regulations 52A to 52N) was inserted, as from 19 July 2007, by regulation [5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) Corrections Amendment Regulations 2007 (2007/168).
+- Regulation 52L: inserted, on 19 July 2007, by [regulation 5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) of the Corrections Amendment Regulations 2007 (SR 2007/168).
 
 </details>
 
@@ -1197,7 +1222,7 @@ If an application is made to the chief executive for a reconsideration of a plac
 
 <details><summary>Amendment history</summary>
 
-- Part 5A (regulations 52A to 52N) was inserted, as from 19 July 2007, by regulation [5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) Corrections Amendment Regulations 2007 (2007/168).
+- Regulation 52M: inserted, on 19 July 2007, by [regulation 5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) of the Corrections Amendment Regulations 2007 (SR 2007/168).
 
 </details>
 
@@ -1208,13 +1233,13 @@ If an application is made to the chief executive for a reconsideration of a plac
 Any person undertaking a placement assessment, or a review or reconsideration of a prisoner's placement, must—
 
 - (a) be given access to the prisoner's file kept by the department; and
-- (b) take into account any instructions or guidelines under section [196](../../../act/public/2004/50-corrections-act-2004.md#DLM297114) of the Act that relate to the prisoner placement system; and
+- (b) take into account any instructions or guidelines under [section 196](../../../act/public/2004/50-corrections-act-2004.md#DLM297114) of the Act that relate to the prisoner placement system; and
 - (c) take into account any other relevant information in any form that is readily available to the person; and
 - (d) record in writing the person's recommendation or decision and the reasons for it.
 
 <details><summary>Amendment history</summary>
 
-- Part 5A (regulations 52A to 52N) was inserted, as from 19 July 2007, by regulation [5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) Corrections Amendment Regulations 2007 (2007/168).
+- Regulation 52N: inserted, on 19 July 2007, by [regulation 5](../2007/168-corrections-amendment-regulations-2007.md#DLM440473) of the Corrections Amendment Regulations 2007 (SR 2007/168).
 
 </details>
 
@@ -1226,7 +1251,7 @@ Any person undertaking a placement assessment, or a review or reconsideration of
 
 #### 53 Application
 
-Nothing in this Part authorises the denial or restriction of a prisoner's opportunity to associate with other prisoners except under a segregation direction made under any of sections [58 to 60](../../../act/public/2004/50-corrections-act-2004.md#DLM295473) of the Act.
+Nothing in this Part authorises the denial or restriction of a prisoner's opportunity to associate with other prisoners except under a segregation direction made under any of [sections 58 to 60](../../../act/public/2004/50-corrections-act-2004.md#DLM295473) of the Act.
 
 <a id="DLM315896"></a>
 
@@ -1234,8 +1259,8 @@ Nothing in this Part authorises the denial or restriction of a prisoner's opport
 
 The manager of a prison must notify the chief executive in writing of any cell in the prison that may be used for the accommodation of a prisoner subject to a segregation direction issued—
 
-- (a) under section [58](../../../act/public/2004/50-corrections-act-2004.md#DLM295473) of the Act, in circumstances where it is suspected that the prisoner has concealed internally an unauthorised item; or
-- (b) under section [60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act.
+- (a) under [section 58](../../../act/public/2004/50-corrections-act-2004.md#DLM295473) of the Act, in circumstances where it is suspected that the prisoner has concealed internally an unauthorised item; or
+- (b) under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act.
 
 SR 2000/81 r 148
 
@@ -1261,11 +1286,11 @@ SR 2000/81 r 149
 
 #### 57 Mandatory items, features, and standards for segregation accommodation
 
-(1) For the purposes of section [61](../../../act/public/2004/50-corrections-act-2004.md#DLM295476) of the Act, the prescribed items and features that must be provided in cells used to accommodate prisoners subject to a segregation direction (other than a segregation direction issued under section [60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act because the prisoner is or may be at risk of self-harm) are the items and features specified in Part [A](#DLM317095) of Schedule 2.
+(1) For the purposes of [section 61](../../../act/public/2004/50-corrections-act-2004.md#DLM295476) of the Act, the prescribed items and features that must be provided in cells used to accommodate prisoners subject to a segregation direction (other than a segregation direction issued under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act because the prisoner is or may be at risk of self-harm) are the items and features specified in [Part A](#DLM317095) of Schedule 2.
 
-(2) For the purposes of section [61](../../../act/public/2004/50-corrections-act-2004.md#DLM295476) of the Act, the prescribed items and features that must be provided in cells used to accommodate prisoners subject to a segregation direction under section [60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act because they are or may be at risk of self-harm are the items and features specified in Part A of Schedule [2](#DLM317094) (other than a bed).
+(2) For the purposes of [section 61](../../../act/public/2004/50-corrections-act-2004.md#DLM295476) of the Act, the prescribed items and features that must be provided in cells used to accommodate prisoners subject to a segregation direction under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act because they are or may be at risk of self-harm are the items and features specified in [Part A](#DLM317095) of Schedule 2 (other than a bed).
 
-(3) The manager of a prison must ensure that the items and features specified in Part [A](#DLM317095) of Schedule 2 that are provided for use in, or form part of, a cell in the prison to which this regulation applies are maintained in good working order.
+(3) The manager of a prison must ensure that the items and features specified in [Part A](#DLM317095) of Schedule 2 that are provided for use in, or form part of, a cell in the prison to which this regulation applies are maintained in good working order.
 
 ### Additional segregation facilities
 
@@ -1273,66 +1298,66 @@ SR 2000/81 r 149
 
 #### 58 Additional segregation facilities in corrections prisons
 
-A cell used in a corrections prison for the accommodation of a prisoner subject to a segregation direction issued under section [58](../../../act/public/2004/50-corrections-act-2004.md#DLM295473), section [59](../../../act/public/2004/50-corrections-act-2004.md#DLM295474), or section [60](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act, must in addition to the items or features described in regulation [57(1)](#DLM316200) or regulation [57(2)](#DLM316200) that must be provided in respect of that cell, have natural lighting.
+A cell used in a corrections prison for the accommodation of a prisoner subject to a segregation direction issued under [section 58](../../../act/public/2004/50-corrections-act-2004.md#DLM295473), [section 59](../../../act/public/2004/50-corrections-act-2004.md#DLM295474), or [section 60](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act, must in addition to the items or features described in [regulation 57(1) or regulation 57(2)](#DLM316200) that must be provided in respect of that cell, have natural lighting.
 
 <a id="DLM316203"></a>
 
 #### 59 Additional segregation facilities for certain segregated prisoners
 
-(1) A cell used for the accommodation of a prisoner subject to a segregation direction issued under section [58](../../../act/public/2004/50-corrections-act-2004.md#DLM295473), section [59](../../../act/public/2004/50-corrections-act-2004.md#DLM295474), or section [60(1)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act must, in addition to the items and features described in regulation [57(1)](#DLM316200), and, if applicable, regulation [58](#DLM316202),—
+(1) A cell used for the accommodation of a prisoner subject to a segregation direction issued under [section 58](../../../act/public/2004/50-corrections-act-2004.md#DLM295473), [section 59](../../../act/public/2004/50-corrections-act-2004.md#DLM295474), or [section 60(1)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act must, in addition to the items and features described in [regulation 57(1)](#DLM316200), and, if applicable, [regulation 58](#DLM316202),—
 
-- (a) if it is an existing cell, have the features and contain the items specified in Part [B](#DLM317096) of Schedule 2, so far as is practicable in the circumstances:
-- (b) if it is a new cell, have the features and contain the items specified in Part [B](#DLM317096) of Schedule 2.
+- (a) if it is an existing cell, have the features and contain the items specified in [Part B](#DLM317096) of Schedule 2, so far as is practicable in the circumstances:
+- (b) if it is a new cell, have the features and contain the items specified in [Part B](#DLM317096) of Schedule 2.
 
-(2) Despite subclause [(1)](#DLM316203), the chief executive may approve, for the accommodation of prisoners who are the subject of a segregation direction issued under section [58](../../../act/public/2004/50-corrections-act-2004.md#DLM295473), section [59](../../../act/public/2004/50-corrections-act-2004.md#DLM295474), or section [60(1)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act, the use in a prison of cells that do not comply with subclause [(1)](#DLM316203), if the chief executive is satisfied that it is not practicable in the circumstances to avoid using those cells for the accommodation of prisoners of that kind.
+(2) Despite subclause (1), the chief executive may approve, for the accommodation of prisoners who are the subject of a segregation direction issued under [section 58](../../../act/public/2004/50-corrections-act-2004.md#DLM295473), [section 59](../../../act/public/2004/50-corrections-act-2004.md#DLM295474), or [section 60(1)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act, the use in a prison of cells that do not comply with subclause (1), if the chief executive is satisfied that it is not practicable in the circumstances to avoid using those cells for the accommodation of prisoners of that kind.
 
-(3) An approval under subclause [(2)](#DLM316203)—
+(3) An approval under subclause (2)—
 
 - (a) applies only in respect of those cells specified in the approval; and
 - (b) remains in force for the period specified in the approval by the chief executive; and
 - (c) is subject to any conditions imposed by the chief executive.
 
-(4) The manager of a prison must ensure that all features and items specified in Part [B](#DLM317096) of Schedule 2 that are provided for use in, or form part of, a cell in the prison to which this regulation applies are maintained in good working order.
+(4) The manager of a prison must ensure that all features and items specified in [Part B](#DLM317096) of Schedule 2 that are provided for use in, or form part of, a cell in the prison to which this regulation applies are maintained in good working order.
 
-(5) Subclause [(1)](#DLM316203) is subject to regulation [64](#DLM316208).
+(5) Subclause (1) is subject to [regulation 64](#DLM316208).
 
 <a id="DLM316204"></a>
 
 #### 60 Cells for prisoners at risk of self-harm
 
-(1) A cell used for the accommodation of a prisoner who is subject to a segregation direction issued under section [60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act because the prisoner is or may be at risk of self-harm must, in addition to the items and features described in regulation [57(2)](#DLM316200), and, if applicable, regulation [58](#DLM316202),—
+(1) A cell used for the accommodation of a prisoner who is subject to a segregation direction issued under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act because the prisoner is or may be at risk of self-harm must, in addition to the items and features described in [regulation 57(2)](#DLM316200), and, if applicable, [regulation 58](#DLM316202),—
 
-- (a) have the features and contain the items specified in Part [C](#DLM317097) of Schedule 2; and
-- (b) so far as is practicable in the circumstances, have the feature specified in Part [D](#DLM317098) of Schedule 2.
+- (a) have the features and contain the items specified in [Part C](#DLM317097) of Schedule 2; and
+- (b) so far as is practicable in the circumstances, have the feature specified in [Part D](#DLM317098) of Schedule 2.
 
-(2) Despite subclause [(1)](#DLM316204), the chief executive may approve, for the accommodation of prisoners who are subject to a segregation direction issued under section [60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act because they are or may be at risk of self-harm, the use in a prison of cells that do not comply with subclause [(1)](#DLM316204) if the chief executive is satisfied that it is not practicable in the circumstances to avoid using those cells for the accommodation of prisoners of that kind.
+(2) Despite subclause (1), the chief executive may approve, for the accommodation of prisoners who are subject to a segregation direction issued under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act because they are or may be at risk of self-harm, the use in a prison of cells that do not comply with subclause (1) if the chief executive is satisfied that it is not practicable in the circumstances to avoid using those cells for the accommodation of prisoners of that kind.
 
-(3) An approval under subclause [(2)](#DLM316204)—
+(3) An approval under subclause (2)—
 
 - (a) applies only in respect of those cells specified in the approval; and
 - (b) remains in force for the period specified in the approval by the chief executive; and
 - (c) is subject to any conditions imposed by the chief executive.
 
-(4) The manager of a prison must ensure that all features or items specified in Part [C](#DLM317097) of Schedule 2 that are provided for use in, or form part of, a cell in the prison to which this regulation applies are maintained in good working order.
+(4) The manager of a prison must ensure that all features or items specified in [Part C](#DLM317097) of Schedule 2 that are provided for use in, or form part of, a cell in the prison to which this regulation applies are maintained in good working order.
 
 <a id="DLM316205"></a>
 
 #### 61 Cells for the assessment of prisoners' mental health
 
-(1) A cell used for the accommodation of a prisoner who is subject to a segregation direction issued under section [60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act for reasons other than the risk or possible risk of self-harm must, in addition to the features and items described in regulation [57(1)](#DLM316200), and, if applicable, regulation [58](#DLM316202),—
+(1) A cell used for the accommodation of a prisoner who is subject to a segregation direction issued under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act for reasons other than the risk or possible risk of self-harm must, in addition to the features and items described in [regulation 57(1)](#DLM316200), and, if applicable, [regulation 58](#DLM316202),—
 
-- (a) have the features and contain the items specified in Part [E](#DLM317099) of Schedule 2; and
-- (b) so far as is practicable in the circumstances, have the features and contain the items specified in Part [F](#DLM317500) of Schedule 2.
+- (a) have the features and contain the items specified in [Part E](#DLM317099) of Schedule 2; and
+- (b) so far as is practicable in the circumstances, have the features and contain the items specified in [Part F](#DLM317500) of Schedule 2.
 
-(2) Despite subclause [(1)](#DLM316205), the chief executive may approve, for the accommodation of prisoners who are subject to a segregation direction issued under section [60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act for reasons other than the risk or possible risk of self-harm, the use in a prison of cells that do not comply with subclause [(1)](#DLM316205), if the chief executive is satisfied that it is not practicable in the circumstances to avoid using those cells for the accommodation of prisoners of that kind.
+(2) Despite subclause (1), the chief executive may approve, for the accommodation of prisoners who are subject to a segregation direction issued under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act for reasons other than the risk or possible risk of self-harm, the use in a prison of cells that do not comply with subclause (1), if the chief executive is satisfied that it is not practicable in the circumstances to avoid using those cells for the accommodation of prisoners of that kind.
 
-(3) An approval under subclause [(2)](#DLM316205)—
+(3) An approval under subclause (2)—
 
 - (a) applies only in respect of those cells specified in the approval; and
 - (b) remains in force for the period specified in the approval by the chief executive; and
 - (c) is subject to any conditions imposed by the chief executive.
 
-(4) The manager of a prison must ensure that all features and items specified in Part [E](#DLM317099) or Part [F](#DLM317500) of Schedule 2 that are provided for use in, or form part of, a cell in the prison to which this regulation applies are maintained in good working order.
+(4) The manager of a prison must ensure that all features and items specified in [Part E](#DLM317099) or [Part F](#DLM317500) of Schedule 2 that are provided for use in, or form part of, a cell in the prison to which this regulation applies are maintained in good working order.
 
 SR 2000/81 r 153
 
@@ -1342,9 +1367,9 @@ SR 2000/81 r 153
 
 (1) A prisoner subject to a segregation direction must be detained, so far as is practicable in the circumstances and if it is not inconsistent with the purposes of the segregation direction, under the same conditions as if he or she were not subject to a segregation direction.
 
-(2) A prisoner referred to in subclause [(1)](#DLM316206) must not be denied access to activities consistent with the fulfilment of his or her prisoner management plan, or to his or her authorised property, simply because he or she is subject to a segregation direction.
+(2) A prisoner referred to in subclause (1) must not be denied access to activities consistent with the fulfilment of his or her prisoner management plan, or to his or her authorised property, simply because he or she is subject to a segregation direction.
 
-(3) Subclause [(2)](#DLM316206) is subject to section [69(4)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295489) of the Act.
+(3) Subclause (2) is subject to [section 69(4)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295489) of the Act.
 
 SR 2000/81 r 155
 
@@ -1354,20 +1379,20 @@ SR 2000/81 r 155
 
 (1) If a prisoner who is or may be at risk of self-harm is subject to a segregation direction—
 
-- (a) a suitable registered health professional must keep written notes of each visit to the prisoner under section [60(5)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act and arrange for those notes to be placed on the prisoner's medical record; and
+- (a) a suitable registered health professional must keep written notes of each visit to the prisoner under [section 60(5)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act and arrange for those notes to be placed on the prisoner's medical record; and
 - (b) a medical officer must visit the prisoner and prepare a report on the prisoner within 24 hours after the direction takes effect, unless a report has been prepared by the medical officer in connection with the decision to issue that segregation direction.
 
 (2) A medical officer must—
 
-- (a) record any recommendation or advice given under section [60(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) or [60(4)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act in relation to a prisoner who is or may be at risk of self-harm in the medical records of the prisoner concerned; and
-- (b) arrange for a copy of any report prepared under subclause [(1)(b)](#DLM316207) to be put in the medical records of the prisoner.
+- (a) record any recommendation or advice given under [section 60(1) or 60(4)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act in relation to a prisoner who is or may be at risk of self-harm in the medical records of the prisoner concerned; and
+- (b) arrange for a copy of any report prepared under subclause (1)(b) to be put in the medical records of the prisoner.
 
-(3) After visiting a prisoner under subclause [(1)(b)](#DLM316207), a medical officer must recommend to the prison manager—
+(3) After visiting a prisoner under subclause (1)(b), a medical officer must recommend to the prison manager—
 
-- (a) whether or not the prisoner should be denied access, under section [69(2)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM295489) of the Act, to all or any of the minimum entitlements referred to in section [69](../../../act/public/2004/50-corrections-act-2004.md#DLM295489), or, if the prisoner has already been denied access to all or any of those entitlements under section [69(2)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM295489), whether the prisoner should continue to be denied access to those entitlements:
+- (a) whether or not the prisoner should be denied access, under [section 69(2)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM295489) of the Act, to all or any of the minimum entitlements referred to in section 69, or, if the prisoner has already been denied access to all or any of those entitlements under section 69(2)(c), whether the prisoner should continue to be denied access to those entitlements:
 - (b) whether or not the prisoner should be denied access to any other item (such as clothing).
 
-(4) A medical officer must record a recommendation under subclause [(3)](#DLM316207) on the prisoner's prison record.
+(4) A medical officer must record a recommendation under subclause (3) on the prisoner's prison record.
 
 SR 2000/81 r 157
 
@@ -1375,7 +1400,7 @@ SR 2000/81 r 157
 
 #### 64 Prisoners suspected of concealing unauthorised items
 
-(1) This regulation applies to a prisoner who is subject to a segregation direction issued under section [58(1)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM295473) of the Act because the prisoner is suspected of concealing internally an unauthorised item.
+(1) This regulation applies to a prisoner who is subject to a segregation direction issued under [section 58(1)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM295473) of the Act because the prisoner is suspected of concealing internally an unauthorised item.
 
 (2) A prisoner to whom this regulation applies may be placed in a cell that does not have—
 
@@ -1387,7 +1412,7 @@ SR 2000/81 r 157
 
 (4) Unless the medical officer directs otherwise, the manager must ensure that a registered health professional visits the prisoner concerned at least once per day.
 
-(5) A registered health professional must keep written notes of each visit to the prisoner under subclause [(4)](#DLM316208) and arrange for those notes to be placed in the prisoner's medical record.
+(5) A registered health professional must keep written notes of each visit to the prisoner under subclause (4) and arrange for those notes to be placed in the prisoner's medical record.
 
 (6) A medical officer must record any recommendation or advice given by the medical officer in relation to a prisoner in the medical records of the prisoner concerned.
 
@@ -1413,14 +1438,14 @@ SR 2000/81 r 8
 
 (1) As far as practicable in the circumstances, prisoners detained in a prison must be accommodated in individual cells.
 
-(2) Subclause [(1)](#DLM316212) does not apply if—
+(2) Subclause (1) does not apply if—
 
 - (a) the manager believes that the sharing of a cell by a prisoner with 1 or more other prisoners will facilitate the management of a prisoner in the prison; or
 - (b) the manager believes that the sharing of a cell by a prisoner with 1 or more other prisoners is necessary because of—
   - (i) a temporary shortage of accommodation; or
   - (ii) an emergency of any kind.
 
-(3) Subclause [(1)](#DLM316212) does not prohibit 2 or more prisoners from being accommodated in one cell if that cell is designed and equipped to accommodate the number of prisoners to be accommodated in it.
+(3) Subclause (1) does not prohibit 2 or more prisoners from being accommodated in one cell if that cell is designed and equipped to accommodate the number of prisoners to be accommodated in it.
 
 SR 2000/81 r 51
 
@@ -1428,22 +1453,22 @@ SR 2000/81 r 51
 
 #### 67 Facilities for cells and self-care units
 
-(1) All new cells and new self-care units must contain the items specified in Part [A](#DLM317502) of Schedule 3.
+(1) All new cells and new self-care units must contain the items specified in [Part A](#DLM317502) of Schedule 3.
 
 (2) All existing cells and existing self-care units—
 
-- (a) must contain the items specified in Part [B](#DLM317503) of Schedule 3; and
-- (b) must, so far as is practicable in the circumstances, contain the items specified in Part [C](#DLM317504) of Schedule 3.
+- (a) must contain the items specified in [Part B](#DLM317503) of Schedule 3; and
+- (b) must, so far as is practicable in the circumstances, contain the items specified in [Part C](#DLM317504) of Schedule 3.
 
-(3) Despite subclauses [(1)](#DLM316213) and [(2)](#DLM316213), the chief executive may approve the use in a prison of cells or self-care units that do not comply with subclause [(1)](#DLM316213) or subclause [(2)](#DLM316213), as the case may be, if the chief executive is satisfied that it is not practicable in the circumstances to avoid using those cells or self-care units to accommodate prisoners in the prison.
+(3) Despite subclauses (1) and (2), the chief executive may approve the use in a prison of cells or self-care units that do not comply with subclause (1) or subclause (2), as the case may be, if the chief executive is satisfied that it is not practicable in the circumstances to avoid using those cells or self-care units to accommodate prisoners in the prison.
 
-(4) An approval under subclause [(3)](#DLM316213)—
+(4) An approval under subclause (3)—
 
 - (a) applies only in respect of those cells or self-care units specified in the approval; and
 - (b) remains in force for the period specified in the approval by the chief executive; and
 - (c) is subject to any conditions imposed by the chief executive.
 
-(5) The manager must ensure that all items specified in Schedule [3](#DLM317501) that are provided for use in a cell or self-care unit in the prison are maintained in good working order.
+(5) The manager must ensure that all items specified in [Schedule 3](#DLM317501) that are provided for use in a cell or self-care unit in the prison are maintained in good working order.
 
 (6) This regulation does not apply to cells used for segregation directions and to transit cells.
 
@@ -1455,7 +1480,7 @@ SR 2000/81 r 52
 
 #### 68 Clothing
 
-(1) Prisoners may wear their own clothing and footwear, except as provided in subclauses [(3)](#DLM316215) and [(4)](#DLM316215).
+(1) Prisoners may wear their own clothing and footwear, except as provided in subclauses (3) and (4).
 
 (2) The manager must provide clothing or footwear to a prisoner on request by that prisoner, as long as the manager is satisfied that the request is reasonable.
 
@@ -1481,7 +1506,7 @@ SR 2000/81 r 54
 
 (1) Every prisoner must keep his or her person, cell or self-care unit, furniture, clothing, and property clean and tidy.
 
-(2) The manager of a prison must ensure that the means to comply with subclause [(1)](#DLM316216) are available to every prisoner.
+(2) The manager of a prison must ensure that the means to comply with subclause (1) are available to every prisoner.
 
 SR 2000/81 r 55
 
@@ -1497,7 +1522,7 @@ SR 2000/81 r 55
 
 (4) A prisoner must shave a beard or moustache if a medical officer so directs on the grounds of health, safety, or cleanliness.
 
-(5) Subclauses [(2)](#DLM316217) and [(3)](#DLM316217) are subject to subclause [(4)](#DLM316217).
+(5) Subclauses (2) and (3) are subject to subclause (4).
 
 (6) This regulation applies to prisoners detained under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), but does not apply to accused prisoners.
 
@@ -1531,10 +1556,16 @@ The chief executive must ensure that—
 
 - (a) health centres are equipped and operated to provide adequately for the health needs of prisoners:
 - (b) the health needs of prisoners are promptly met, and that, as far as practicable, the physical and mental health of prisoners is maintained to a satisfactory standard:
-- (c) the death of a prisoner is promptly attended by a medical officer:
+- (c) *\[Revoked\]*
 - (d) access to adequate medical treatment is available to meet the health needs of prisoners at any time.
 
 SR 2000/81 r 60
+
+<details><summary>Amendment history</summary>
+
+- Regulation 72(c): revoked, on 1 December 2008, by [regulation 6](../2008/371-corrections-amendment-regulations-2008.md#DLM1659009) of the Corrections Amendment Regulations 2008 (SR 2008/371).
+
+</details>
 
 <a id="DLM316221"></a>
 
@@ -1542,7 +1573,7 @@ SR 2000/81 r 60
 
 (1) A medical officer of a prison must take all practicable steps to maintain the physical and mental health of prisoners to a satisfactory standard.
 
-(2) Without limiting subclause [(1)](#DLM316221), a medical officer of a prison must—
+(2) Without limiting subclause (1), a medical officer of a prison must—
 
 - (a) advise the chief executive of any prisoner who, in the opinion of the medical officer, requires—
   - (i) special treatment or attention by staff members; or
@@ -1605,11 +1636,11 @@ SR 2000/81 r 63
 
 #### 77 Medical officer may refer prisoner to health service provider
 
-(1) If satisfied that a prisoner detained in prison requires treatment by a health service provider, a medical officer may refer the prisoner to a health service provider for treatment.
+(1) If satisfied that a prisoner detained in prison requires treatment by a health service provider, a medical officer or a staff member who is a nurse may refer the prisoner to a health service provider for treatment.
 
-(2) A health service provider must report to the medical officer after a consultation has been completed in respect of a prisoner.
+(2) A health service provider must report to the medical officer or the staff member who is a nurse after a consultation has been completed in respect of a prisoner.
 
-(3) If a prisoner wishes to obtain treatment by a health service provider, but a medical officer does not consider that a referral under subclause [(1)](#DLM316225) is justified, the prisoner may obtain the treatment if—
+(3) If a prisoner wishes to obtain treatment by a health service provider, but a medical officer or a staff member who is a nurse does not consider that a referral under subclause (1) is justified, the prisoner may obtain the treatment if—
 
 - (a) the manager is satisfied that the treatment can be obtained in a manner that meets the security requirements of the prison for the prisoner; and
 - (b) the prisoner pays for the cost of the treatment, and the cost of facilitating his or her attendance to obtain the treatment.
@@ -1621,9 +1652,17 @@ SR 2000/81 r 63
 - (a) the chief executive approves of the treatment; and
 - (b) the accused prisoner pays for the cost, if any, of the treatment.
 
-(6) In this regulation, treatment includes assessment.
+(6) In this regulation, **treatment** includes assessment.
 
 SR 2000/81 r 64
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77(1): amended, on 1 December 2008, by [regulation 7(1)](../2008/371-corrections-amendment-regulations-2008.md#DLM1659010) of the Corrections Amendment Regulations 2008 (SR 2008/371).
+- Regulation 77(2): amended, on 1 December 2008, by [regulation 7(2)](../2008/371-corrections-amendment-regulations-2008.md#DLM1659010) of the Corrections Amendment Regulations 2008 (SR 2008/371).
+- Regulation 77(3): amended, on 1 December 2008, by [regulation 7(3)](../2008/371-corrections-amendment-regulations-2008.md#DLM1659010) of the Corrections Amendment Regulations 2008 (SR 2008/371).
+
+</details>
 
 <a id="DLM316226"></a>
 
@@ -1631,12 +1670,12 @@ SR 2000/81 r 64
 
 (1) The medical officer of a prison may, and if asked to do so by an inspector or an ombudsman or the chief executive, must, inspect and give a written report on the condition of the prison or any particular aspect of the prison as it affects the health of prisoners.
 
-(2) When subclause [(1)](#DLM316226) applies, the medical officer—
+(2) When subclause (1) applies, the medical officer—
 
 - (a) must give a copy of the report to the chief executive; and
 - (b) if a person other than the chief executive asked for the inspection, must give a copy of the report to that person.
 
-(3) In the case of a prison with 2 or more medical officers, the references in subclauses [(1)](#DLM316226) and [(2)](#DLM316226) to the medical officer must be read as references to 1 of them, designated by the chief executive for the purposes of this regulation.
+(3) In the case of a prison with 2 or more medical officers, the references in subclauses (1) and (2) to the medical officer must be read as references to 1 of them, designated by the chief executive for the purposes of this regulation.
 
 SR 2000/81 r 65
 
@@ -1646,7 +1685,7 @@ SR 2000/81 r 65
 
 (1) A registered health professional, a medical officer of a prison, or a staff member who is a nurse may make recommendations to any other staff members in respect of the health needs of a prisoner.
 
-(2) In making any decision in respect of a prisoner, a staff member must consider all relevant recommendations under subclause [(1)](#DLM316227).
+(2) In making any decision in respect of a prisoner, a staff member must consider all relevant recommendations under subclause (1).
 
 (3) A medical officer of a prison may at any time give the chief executive written recommendations on the health of any prisoner, or on any matter relating to the health or safety of prisoners.
 
@@ -1675,9 +1714,9 @@ SR 2000/81 r 67
 
 (2) Any examination or treatment must be primarily concerned with the relief of pain, the maintenance of a reasonable standard of dental care relative to the dental and oral health of the prisoner concerned before the prisoner was admitted to the prison, or both.
 
-(3) Subclause [(1)](#DLM316229) is subject to subclause [(2)](#DLM316229).
+(3) Subclause (1) is subject to subclause (2).
 
-(4) In this regulation, dentist means a person for the time being registered as a dentist under the [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311).
+(4) In this regulation, **dentist** means a person for the time being registered as a dentist under the [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311).
 
 SR 2000/81 r 69
 
@@ -1701,9 +1740,9 @@ SR 2000/81 r 97
 
 (3) The prison must pay the postage of up to 3 standard letters per week sent by a prisoner to an inspector or an ombudsman, but is not required under this subclause to pay the postage of more than 3 standard letters per week sent by a prisoner.
 
-(4) Subclause [(3)](#DLM316232) is not subject to subclause [(2)](#DLM316232).
+(4) Subclause (3) is not subject to subclause (2).
 
-(5) The prison may pay the postage of any mail sent by a prisoner in excess of the limit stated in subclause [(2)](#DLM316232) or subclause [(3)](#DLM316232) if the manager of a prison so decides.
+(5) The prison may pay the postage of any mail sent by a prisoner in excess of the limit stated in subclause (2) or subclause (3) if the manager of a prison so decides.
 
 SR 2000/81 rr 98, 99
 
@@ -1714,10 +1753,10 @@ SR 2000/81 rr 98, 99
 No correspondence to or from a prisoner may be copied unless—
 
 - (a) it is correspondence between the prisoner and the department; or
-- (b) it is copied for the purpose of sending the copy to an enforcement officer, in circumstances to which section [108(1)(d)(iv)](../../../act/public/2004/50-corrections-act-2004.md#DLM296051) of the Act applies; or
+- (b) it is copied for the purpose of sending the copy to an enforcement officer, in circumstances to which [section 108(1)(d)(iv)](../../../act/public/2004/50-corrections-act-2004.md#DLM296051) of the Act applies; or
 - (c) it is copied for the purpose of obtaining legal advice to determine whether—
   - (i) there are sufficient grounds to withhold the correspondence; or
-  - (ii) there are circumstances to which section [108(1)(d)(iv)](../../../act/public/2004/50-corrections-act-2004.md#DLM296051) of the Act applies.
+  - (ii) there are circumstances to which [section 108(1)(d)(iv)](../../../act/public/2004/50-corrections-act-2004.md#DLM296051) of the Act applies.
 
 SR 2000/81 r 105
 
@@ -1742,7 +1781,7 @@ SR 2000/81 r 108
 - (c) must ensure that a prisoner has access to a telephone at all reasonable times if an inspector or an ombudsman asks for that prisoner to be able to contact him or her by telephone:
 - (d) may allow prisoners to have reasonable access to a telephone at all reasonable times for the purpose of obtaining any type of legal advice or for any other purpose approved by the manager.
 
-(2) In subclause [(1)(b)](#DLM316236), proceedings are civil proceedings, or criminal proceedings, within the meaning of section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md).
+(2) In subclause (1)(b), **proceedings** are civil proceedings, or criminal proceedings, within the meaning of [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000.
 
 SR 2000/81 r 109
 
@@ -1750,9 +1789,9 @@ SR 2000/81 r 109
 
 #### 87 Telephone charges
 
-(1) A remand prisoner must be given reasonable access to a telephone, free of charge, for the purpose of a communication specified in regulation [86(1)(a)](#DLM316236).
+(1) A remand prisoner must be given reasonable access to a telephone, free of charge, for the purpose of a communication specified in [regulation 86(1)(a)](#DLM316236).
 
-(2) A sentenced prisoner must be given reasonable access to a telephone, free of charge, for the purpose of a communication specified in regulation [86(1)(b)](#DLM316236).
+(2) A sentenced prisoner must be given reasonable access to a telephone, free of charge, for the purpose of a communication specified in [regulation 86(1)(b)](#DLM316236).
 
 (3) A prisoner detained in a prison who is not a New Zealand citizen must be given reasonable access to a telephone, free of charge, for the purpose of communicating with a consular representative of the country of which that prisoner is a citizen.
 
@@ -1787,11 +1826,11 @@ SR 2000/81 r 70
 
 (1) A statutory visitor may visit a prison and have access to the prisoners detained in that prison and staff members at any time if the visit or access is consistent with the statutory visitor's statutory duties.
 
-(2) Subclause [(1)](#DLM316241) is subject to regulations [110(2)](#DLM316267), [110(3)](#DLM316267), [112](#DLM316269), and [113](#DLM316270).
+(2) Subclause (1) is subject to [regulations 110(2), 110(3)](#DLM316267), [112](#DLM316269), and [113](#DLM316270).
 
 (3) An interview between a prisoner detained in a prison and a statutory visitor must be held out of the hearing of any other person unless the prisoner or the visitor asks for a staff member to be present.
 
-(4) For the purposes of subclause [(1)](#DLM316241), the performance by a consular representative of the functions referred to in Article 36 of the Vienna Convention on Consular Relations 1963 must be treated as the performance of that person's statutory duties.
+(4) For the purposes of subclause (1), the performance by a consular representative of the functions referred to in Article 36 of the Vienna Convention on Consular Relations 1963 must be treated as the performance of that person's statutory duties.
 
 SR 2000/81 r 72
 
@@ -1843,11 +1882,11 @@ In approving a person or a class of persons as a specified visitor to 1 or more 
 
 #### 93 Specified visitor approvals
 
-(1) An approval by the manager or the chief executive under regulation [91](#DLM316244) or regulation [92](#DLM316245) must—
+(1) An approval by the manager or the chief executive under [regulation 91](#DLM316244) or [regulation 92](#DLM316245) must—
 
 - (a) be in writing and signed by the manager or the chief executive, as the case may be; and
 - (b) state the name of the specified visitor; and
-- (c) if regulation [91](#DLM316244) applies, state the purpose or purposes for which the person is approved as a specified visitor; and
+- (c) if [regulation 91](#DLM316244) applies, state the purpose or purposes for which the person is approved as a specified visitor; and
 - (d) state the conditions (if any) imposed on the approval of that person as a specified visitor; and
 - (e) state the duration of that approval.
 
@@ -1861,9 +1900,9 @@ In approving a person or a class of persons as a specified visitor to 1 or more 
 - (a) suspend, vary, or impose conditions attaching to an approval as a specified visitor to that prison issued by that manager; or
 - (b) revoke any such approval.
 
-(4) The chief executive must notify the specified visitor and the appropriate manager in writing of any action taken under subclause [(2)](#DLM316246).
+(4) The chief executive must notify the specified visitor and the appropriate manager in writing of any action taken under subclause (2).
 
-(5) The manager of a prison must notify the specified visitor in writing of any action taken under subclause [(3)](#DLM316246).
+(5) The manager of a prison must notify the specified visitor in writing of any action taken under subclause (3).
 
 SR 2000/81 r 75
 
@@ -1873,7 +1912,7 @@ SR 2000/81 r 75
 
 (1) A specified visitor may visit a prison and have access to the prisoners and staff members at any time if the visit or access is consistent with the specified visitor's purpose and conditions of approval.
 
-(2) Subclause [(1)](#DLM316247) is subject to regulation [101](#DLM316256), regulation [110](#DLM316267), regulations [112 to 116](#DLM316269), and Schedule [4](#DLM317505).
+(2) Subclause (1) is subject to [regulation 101](#DLM316256), [regulation 110](#DLM316267), [regulations 112 to 116](#DLM316269), and [Schedule 4](#DLM317505).
 
 (3) An interview between a prisoner and a specified visitor must be held out of the hearing of any other person unless the prisoner or visitor asks for a staff member to be present.
 
@@ -1932,7 +1971,7 @@ SR 2000/81 r 79
 
 (1) The purpose of any visit to a prisoner by a private visitor is to maintain the family and social relationships of the prisoner in order to promote the prisoner's re-integration into the community on release.
 
-(2) Subclause [(1)](#DLM316253) does not apply to visits by enforcement officers or the legal advisers of prisoners, or visits under regulation [108](#DLM316264) or regulation [189(1)](#DLM317074).
+(2) Subclause (1) does not apply to visits by enforcement officers or the legal advisers of prisoners, or visits under [regulation 108](#DLM316264) or [regulation 189(1)](#DLM317074).
 
 SR 2000/81 r 80
 
@@ -1942,10 +1981,10 @@ SR 2000/81 r 80
 
 (1) A private visitor must not be allowed to visit a prisoner unless,—
 
-- (a) before the day of the visit, the chief executive has approved the private visitor as a person who is entitled to visit the prisoner (an approved visitor); or
+- (a) before the day of the visit, the chief executive has approved the private visitor as a person who is entitled to visit the prisoner (an **approved visitor**); or
 - (b) the manager of the prison concerned is satisfied that there are exceptional circumstances that justify the visit taking place.
 
-(2) A staff member supervising entry must deny entry to a prison to private visitors who do not have the prior approval of the chief executive, or the approval of the manager under subclause [(1)(b)](#DLM316254).
+(2) A staff member supervising entry must deny entry to a prison to private visitors who do not have the prior approval of the chief executive, or the approval of the manager under subclause (1)(b).
 
 <a id="DLM316255"></a>
 
@@ -1960,7 +1999,7 @@ The chief executive must ensure that each prison has in place a system by which 
 
 #### 101 Private visitors may be asked to give information
 
-(1) A private visitor who is applying for the approval of the chief executive as an approved visitor, or for the approval of a manager under regulation [99(1)(b)](#DLM316254) must, if requested, provide any or all of the following information:
+(1) A private visitor who is applying for the approval of the chief executive as an approved visitor, or for the approval of a manager under [regulation 99(1)(b)](#DLM316254) must, if requested, provide any or all of the following information:
 
 - (a) the visitor's date of birth:
 - (b) the prisoner's name:
@@ -1970,16 +2009,16 @@ The chief executive must ensure that each prison has in place a system by which 
 - (f) whether the visitor has been convicted of an offence within the last 2 years:
 - (g) whether the visitor has ever been refused admittance to the prison, or any other prison, as a visitor.
 
-(2) If a private visitor is asked to provide any information referred to in any of the paragraphs [(d) to (f)](#DLM316256) of subclause (1), he or she may also be required to provide authority to any specified person to have access to any information contained in official records that will verify the information given.
+(2) If a private visitor is asked to provide any information referred to in any of the paragraphs (d) to (f) of subclause (1), he or she may also be required to provide authority to any specified person to have access to any information contained in official records that will verify the information given.
 
-(3) A private visitor may be denied approval under regulation [99(1)(a)](#DLM316254) or [(b)](#DLM316254) if,—
+(3) A private visitor may be denied approval under [regulation 99(1)(a) or (b)](#DLM316254) if,—
 
-- (a) when asked under subclause [(1)](#DLM316256), he or she—
+- (a) when asked under subclause (1), he or she—
   - (i) fails or refuses to provide any information; or
   - (ii) provides information the person to whom it is provided reasonably believes to be false; or
-- (b) when asked under subclause [(2)](#DLM316256), he or she refuses to provide authority to any specified person to have access to information contained in official records.
+- (b) when asked under subclause (2), he or she refuses to provide authority to any specified person to have access to information contained in official records.
 
-(4) Regulation [115](#DLM316273) applies to a private visitor to whom subclause [(3)](#DLM316256) applies.
+(4) [Regulation 115](#DLM316273) applies to a private visitor to whom subclause (3) applies.
 
 SR 2000/81 r 90
 
@@ -1993,7 +2032,7 @@ SR 2000/81 r 90
 - (b) may only bring into the prison the quantity of medicine that is reasonably required whilst he or she is in the prison:
 - (c) may be required to provide proof of his or her medical need, and that he or she requires access to the prescribed medication whilst in prison.
 
-(2) A private visitor must be advised of the requirements in subclause [(1)](#DLM316257) when—
+(2) A private visitor must be advised of the requirements in subclause (1) when—
 
 - (a) first approved as an approved visitor; and
 - (b) entering the prison.
@@ -2020,7 +2059,7 @@ SR 2000/81 r 81
 (2) When determining visiting times, the manager must have regard to—
 
 - (a) the need for visiting times to be on days and at times that allow for reasonable access to the prison; and
-- (b) regulation [182](#DLM317065).
+- (b) [regulation 182](#DLM317065).
 
 (3) The manager may vary visiting times as he or she thinks fit.
 
@@ -2030,11 +2069,11 @@ SR 2000/81 r 83
 
 #### 105 Visits to be within visiting times
 
-(1) Subject to subclause [(2)](#DLM316260) and regulation [107](#DLM316263) and section [74](../../../act/public/2004/50-corrections-act-2004.md#DLM296002) of the Act, no prisoner may receive a private visitor outside visiting times.
+(1) Subject to subclause (2) and [regulation 107](#DLM316263) and [section 74](../../../act/public/2004/50-corrections-act-2004.md#DLM296002) of the Act, no prisoner may receive a private visitor outside visiting times.
 
 (2) If the manager of a prison first gives approval for the visit, a prisoner may receive a private visitor outside visiting times.
 
-(3) When determining whether to grant approval under subclause [(2)](#DLM316260), the manager must have regard to any travelling difficulties that a visitor may experience.
+(3) When determining whether to grant approval under subclause (2), the manager must have regard to any travelling difficulties that a visitor may experience.
 
 SR 2000/81 r 84
 
@@ -2065,7 +2104,7 @@ SR 2000/81 r 84
 - (d) at all times while it is undertaken, the prisoner and the enforcement officer must be able to contact an officer:
 - (e) the prisoner may end it at any time.
 
-(3) Subclause [(2)](#DLM316263) does not limit an enforcement officer's power to allow or undertake the questioning of any prisoner.
+(3) Subclause (2) does not limit an enforcement officer's power to allow or undertake the questioning of any prisoner.
 
 SR 2000/81 r 86
 
@@ -2083,7 +2122,7 @@ SR 2000/81 r 86
   - (ii) publishing a transcript of it; or
 - (c) make or take a film, photograph, videotape, or other visual recording of a prisoner, for the purpose of publishing or broadcasting it.
 
-(2) Without first obtaining the written approval of both the chief executive and the prisoner concerned, no person to whom subclause [(3)](#DLM316264) applies may—
+(2) Without first obtaining the written approval of both the chief executive and the prisoner concerned, no person to whom subclause (3) applies may—
 
 - (a) interview a prisoner; or
 - (b) make a sound recording of a prisoner, or an interview with a prisoner; or
@@ -2095,13 +2134,13 @@ SR 2000/81 r 86
 - (b) a broadcaster or producer of radio or television programmes; or
 - (c) a disseminator of news or opinion by electronic means; or
 - (d) a writer, a journalist (whether in electronic or print media), a radio or television broadcaster, or a producer of radio or television programmes; or
-- (e) an employee, contractor, or agent of a person described in any of paragraphs [(a) to (d)](#DLM316264).
+- (e) an employee, contractor, or agent of a person described in any of paragraphs (a) to (d).
 
-(4) In this regulation and regulation [109](#DLM316265),—
+(4) In this regulation and [regulation 109](#DLM316265),—
 
 - (a) a reference to any film, information, interview, photograph, recording, transcript, or videotape includes a reference to any part of it:
-- (b) interview includes interview by telephone or electronic message:
-- (c) publish includes publish in a book.
+- (b) **interview** includes interview by telephone or electronic message:
+- (c) **publish** includes publish in a book.
 
 SR 2000/81 r 87
 
@@ -2109,7 +2148,7 @@ SR 2000/81 r 87
 
 #### 109 Approvals
 
-(1) The chief executive must, in deciding whether to give approval under regulation [108](#DLM316264), have regard to the need to—
+(1) The chief executive must, in deciding whether to give approval under [regulation 108](#DLM316264), have regard to the need to—
 
 - (a) protect the interests of people other than the prisoner concerned; and
 - (b) maintain the security and order of the prison concerned.
@@ -2124,7 +2163,7 @@ SR 2000/81 r 87
 - (a) protect the interests of any person other than the prisoner; or
 - (b) maintain the security and order of the prison.
 
-(4) Subclause [(1)](#DLM316265) is subject to subclause [(2)](#DLM316265).
+(4) Subclause (1) is subject to subclause (2).
 
 SR 2000/81 r 88
 
@@ -2141,11 +2180,11 @@ SR 2000/81 r 88
 - (a) may be required by the staff member supervising entry to the prison to verify his or her identity to the staff member's satisfaction; and
 - (b) must report to the staff member any unauthorised item in his or her possession.
 
-(3) A staff member supervising entry may inspect, seize, or otherwise deal with any unauthorised item reported under subclause [(2)(b)](#DLM316267) or found in the possession of a visitor to a prison.
+(3) A staff member supervising entry may inspect, seize, or otherwise deal with any unauthorised item reported under subclause (2)(b) or found in the possession of a visitor to a prison.
 
 (4) A staff member supervising entry must ensure that a person visiting a prison who requires access to vital medication while he or she is inside the prison is given access to that medication.
 
-SR 2000/81 r 89, 112(3)
+SR 2000/81 rr 89, 112(3)
 
 <a id="DLM316268"></a>
 
@@ -2159,9 +2198,9 @@ SR 2000/81 r 89, 112(3)
 - (d) narcotic detection dogs or devices such as metal detectors may be used to assist in any search; and
 - (e) if an unauthorised item is found on a person, or in a person's possessions, or in a person's vehicle, that person may be arrested; and
 - (f) prescribed medicine constitutes a drug; and
-- (g) if there are reasonable grounds to suspect a person of possessing drugs (as defined under the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436100)), he or she may be detained at the prison for up to 4 hours so that police can attend to investigate the suspected possession of drugs.
+- (g) if there are reasonable grounds to suspect a person of possessing drugs (as defined under the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436100)), he or she may be detained at the prison for up to 4 hours so that Police can attend to investigate the suspected possession of drugs.
 
-(2) Every notice referred to in subclause [(1)](#DLM316268) must set out the definition of unauthorised item in section [3(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM294857) of the Act.
+(2) Every notice referred to in subclause (1) must set out the definition of unauthorised item in [section 3(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM294857) of the Act.
 
 SR 2000/81 r 111
 
@@ -2176,7 +2215,7 @@ SR 2000/81 r 111
 - (c) the need to ensure the security and order of the prison:
 - (d) the need to prevent the transfer of unauthorised items between visitors and prisoners.
 
-(2) Subclause [(1)](#DLM316269) is subject to regulations [89(3)](#DLM316241), [94(3)](#DLM316247), and [107(1)](#DLM316263), and to section [74](../../../act/public/2004/50-corrections-act-2004.md#DLM296002) of the Act.
+(2) Subclause (1) is subject to [regulations 89(3)](#DLM316241), [94(3)](#DLM316247), and [107(1)](#DLM316263), and to [section 74](../../../act/public/2004/50-corrections-act-2004.md#DLM296002) of the Act.
 
 SR 2000/81 r 91
 
@@ -2187,9 +2226,9 @@ SR 2000/81 r 91
 (1) No visit to a prisoner detained in a prison may be recorded by a sound or visual recording, unless the person making the recording first obtains—
 
 - (a) the approval of the manager, the prisoner, and the visitor; or
-- (b) the approval of the chief executive, and the prisoner under regulation [109](#DLM316265).
+- (b) the approval of the chief executive, and the prisoner under [regulation 109](#DLM316265).
 
-(2) Subclause [(1)](#DLM316270) does not forbid the use of security surveillance cameras in a prison if—
+(2) Subclause (1) does not forbid the use of security surveillance cameras in a prison if—
 
 - (a) they record only visual images; and
 - (b) notices are prominently displayed in visiting areas that inform visitors that they are in use in those areas.
@@ -2209,21 +2248,21 @@ SR 2000/81 r 92
   - (ii) threatening or disruptive to the security and order of the prison; or
   - (iii) indecent; or
 - (b) the visitor fails to comply with the Act, these regulations, any rule, or any lawful order given by an officer; or
-- (c) subject to subclauses [(3)](#DLM316272) and [(4)](#DLM316272), the visitor is found in possession of an unauthorised item; or
+- (c) subject to subclauses (3) and (4), the visitor is found in possession of an unauthorised item; or
 - (d) an emergency threatens the safety of any person or the security of the prison; or
-- (e) the prisoner whom the visitor wishes to see has stated that he or she does not wise, to see the visitor; or
+- (e) the prisoner whom the visitor wishes to see has stated that he or she does not wish to see the visitor; or
 - (f) a prohibition order made by the manager of another prison applies to the visitor.
 
-(2) A non-statutory visitor at any time excluded from a prison under paragraph [(f)](#DLM316272) of subclause (1) must not be excluded again under that paragraph (in respect of the same prohibition order) more than 1 month after that time.
+(2) A non-statutory visitor at any time excluded from a prison under paragraph (f) of subclause (1) must not be excluded again under that paragraph (in respect of the same prohibition order) more than 1 month after that time.
 
 (3) An officer must exclude a non-statutory visitor from a prison if the visitor—
 
 - (a) fails to report to the staff member who is supervising entry to the prison—
   - (i) any drug, alcohol, or other intoxicating substance; or
-  - (ii) any offensive weapon within the meaning of section [202A](../../../act/public/1961/43-crimes-act-1961.md#DLM329710) of the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381); and
-- (b) is found in possession of any of the items specified in paragraph [(a)](#DLM316272) while in the prison.
+  - (ii) any offensive weapon within the meaning of [section 202A](../../../act/public/1961/43-crimes-act-1961.md#DLM329710) of the Crimes Act 1961; and
+- (b) is found in possession of any of the items specified in paragraph (a) while in the prison.
 
-(4) An officer must exclude from a prison a non-statutory visitor who is found in possession of any of the items specified in subclause [(3)(a)](#DLM316272) when trying to enter the prison.
+(4) An officer must exclude from a prison a non-statutory visitor who is found in possession of any of the items specified in subclause (3)(a) when trying to enter the prison.
 
 SR 2000/81 r 93
 
@@ -2231,19 +2270,19 @@ SR 2000/81 r 93
 
 #### 115 Procedure if visitor excluded from prison
 
-(1) If an officer or staff member excludes a visitor from a prison under regulation [101(3)](#DLM316256) or regulation [114](#DLM316272),—
+(1) If an officer or staff member excludes a visitor from a prison under [regulation 101(3)](#DLM316256) or [regulation 114](#DLM316272),—
 
 - (a) the officer or staff member must—
   - (i) immediately tell the visitor the reason for the exclusion; and
   - (ii) record in writing the date, time, and reason for the exclusion; and
 - (b) if applicable in the circumstances, the prisoner whom the visitor wished to see must be given written notice of the exclusion and the reason for the exclusion.
 
-(2) If an officer or staff member excludes a specified visitor from a prison under regulation [101(3)](#DLM316256) or regulation [114](#DLM316272), the officer or staff member must—
+(2) If an officer or staff member excludes a specified visitor from a prison under [regulation 101(3)](#DLM316256) or [regulation 114](#DLM316272), the officer or staff member must—
 
 - (a) immediately notify the manager of the prison of the exclusion; and
 - (b) within 24 hours after the exclusion, give or send by post to the visitor's last known address written notice of the reason for the exclusion.
 
-(3) If a person excluded from a prison under regulation [101(3)](#DLM316256) or regulation [114](#DLM316272) refuses to leave, an officer or staff member may use reasonable force to remove him or her from the prison.
+(3) If a person excluded from a prison under [regulation 101(3)](#DLM316256) or [regulation 114](#DLM316272) refuses to leave, an officer or staff member may use reasonable force to remove him or her from the prison.
 
 SR 2000/81 r 94
 
@@ -2251,14 +2290,14 @@ SR 2000/81 r 94
 
 #### 116 Prohibition orders
 
-(1) The manager of a prison may prohibit certain persons from visiting prisoners in the circumstances specified in Schedule [4](#DLM317505).
+(1) The manager of a prison may prohibit certain persons from visiting prisoners in the circumstances specified in [Schedule 4](#DLM317505).
 
 (2) Prohibition orders—
 
-- (a) must contain the details specified in Schedule [4](#DLM317505); and
-- (b) must be served in accordance with Schedule [4](#DLM317505); and
-- (c) have the effect specified in Schedule [4](#DLM317505); and
-- (d) must, on application by the prohibited visitor made in accordance with Schedule [4](#DLM317505), be reviewed in the manner specified in that schedule.
+- (a) must contain the details specified in [Schedule 4](#DLM317505); and
+- (b) must be served in accordance with [Schedule 4](#DLM317505); and
+- (c) have the effect specified in [Schedule 4](#DLM317505); and
+- (d) must, on application by the prohibited visitor made in accordance with [Schedule 4](#DLM317505), be reviewed in the manner specified in that schedule.
 
 SR 2000/81 r 95
 
@@ -2270,7 +2309,7 @@ SR 2000/81 r 95
 
 (1) This regulation applies to visits to a prisoner under the control of an officer, staff member, or probation officer while outside a prison.
 
-(2) No person may visit a prisoner to whom subclause [(1)](#DLM316276) applies unless—
+(2) No person may visit a prisoner to whom subclause (1) applies unless—
 
 - (a) that person is—
   - (i) a statutory visitor or specified visitor; or
@@ -2317,7 +2356,7 @@ SR 2000/81 r 146
 
 #### 120 Meaning of baton
 
-In these regulations a baton means a blunt object that is designed to be used for law enforcement purposes and that is,—
+In these regulations a **baton** means a blunt object that is designed to be used for law enforcement purposes and that is,—
 
 - (a) made of plastic, aluminium, or similar material; and
 - (b) no more than 1 kg in weight; and
@@ -2368,8 +2407,8 @@ In these regulations a baton means a blunt object that is designed to be used fo
 
 A mechanical restraint may be used to restrain a prisoner only if—
 
-- (a) the restraint is authorised by Schedule [5](#DLM317528); and
-- (b) the restraint is used in accordance with the requirements of Schedule [5](#DLM317528).
+- (a) the restraint is authorised by [Schedule 5](#DLM317528); and
+- (b) the restraint is used in accordance with the requirements of [Schedule 5](#DLM317528).
 
 SR 2000/81 r 145
 
@@ -2386,8 +2425,8 @@ SR 2000/81 r 145
 
 <details><summary>Amendment history</summary>
 
-- The heading to regulation 125 was amended, as from 9 August 2007, by regulation [4(1)](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442456) Corrections Amendment Regulations (No 2) 2007 (SR 2007/192) by adding “and waist restraints”.
-- Subclause (2) was inserted, as from 9 August 2007, by regulation [4(2)](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442456) Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
+- Regulation 125 heading: amended, on 9 August 2007, by [regulation 4(1)](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442456) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
+- Regulation 125(2): added, on 9 August 2007, by [regulation 4(2)](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442456) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
 
 </details>
 
@@ -2400,7 +2439,7 @@ SR 2000/81 r 145
 - (a) the chief executive considers there are exceptional circumstances that justify the extended use of the restraint on the prisoner (such as the continued need for its use in circumstances where no Visiting Justice is available to authorise its continued use); and
 - (b) the extended use of the restraint on a prisoner does not conflict with or override a decision of a Visiting Justice.
 
-(2) An approval given under subclause [(1)](#DLM316291) must be in writing and signed by the chief executive, and must specify the reasons for the restraint and the time during which the prisoner is to be kept under restraint.
+(2) An approval given under subclause (1) must be in writing and signed by the chief executive, and must specify the reasons for the restraint and the time during which the prisoner is to be kept under restraint.
 
 ### Reporting use of force, non-lethal weapon, or mechanical restraint
 
@@ -2417,7 +2456,7 @@ SR 2000/81 r 145
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 9 August 2007, by regulation [5](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442457) Corrections Amendment Regulations (No 2) 2007 (SR 2007/192) by inserting “or a waist restraint used in conjunction with handcuffs” after “handcuffs”.
+- Regulation 127(1): amended, on 9 August 2007, by [regulation 5](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442457) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
 
 </details>
 
@@ -2457,9 +2496,9 @@ All reports on the use of force, a non-lethal weapon, or a mechanical restraint 
 
 #### 130 Urine sample may be required
 
-(1) The provision of a urine sample is a procedure to which a prisoner may be required to submit, under section [124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act, for the purpose of detecting whether the prisoner has used drugs, or consumed alcohol, or both.
+(1) The provision of a urine sample is a procedure to which a prisoner may be required to submit, under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act, for the purpose of detecting whether the prisoner has used drugs, or consumed alcohol, or both.
 
-(2) Regulations [131 to 143](#DLM317000) apply to the provision, collection, handling, analysis, and evidential use of analyses of urine samples required to be provided under section [124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act.
+(2) [Regulations 131 to 143](#DLM317000) apply to the provision, collection, handling, analysis, and evidential use of analyses of urine samples required to be provided under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act.
 
 SR 2000/81 r 158
 
@@ -2467,7 +2506,7 @@ SR 2000/81 r 158
 
 #### 131 Sample to be collected at reasonable time
 
-A prisoner detained at any prison must be required to provide a urine sample only at a reasonable time, unless the manager or any other staff member authorised for the purpose by the manager believes, on reasonable grounds, that the prisoner has committed an offence against section [129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) or section [130](../../../act/public/2004/50-corrections-act-2004.md#DLM296505) of the Act.
+A prisoner detained at any prison must be required to provide a urine sample only at a reasonable time, unless the manager or any other staff member authorised for the purpose by the manager believes, on reasonable grounds, that the prisoner has committed an offence against [section 129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) or [section 130](../../../act/public/2004/50-corrections-act-2004.md#DLM296505) of the Act.
 
 SR 2000/81 r 159
 
@@ -2490,7 +2529,7 @@ SR 2000/81 r 160
 
 Before collecting a urine sample from a prisoner, the designated collection officer who is required to collect that sample must—
 
-- (a) inform the prisoner verbally of the information contained in form 1 of Schedule [8](#DLM317843); and
+- (a) inform the prisoner verbally of the information contained in [form 1](#DLM317844) of Schedule 8; and
 - (b) ask the prisoner to sign that form; and
 - (c) give a copy of that form to the prisoner.
 
@@ -2509,13 +2548,13 @@ SR 2000/81 r 161
   - (i) a staff member who is a nurse and (if practicable) of the same sex as the prisoner; or
   - (ii) a medical officer.
 
-(3) Subclause [(2)(a)](#DLM317003) does not prevent the presence, when a urine sample is or is to be provided, of all or any of the following people in addition to those under whose supervision it is or is to be provided:
+(3) Subclause (2)(a) does not prevent the presence, when a urine sample is or is to be provided, of all or any of the following people in addition to those under whose supervision it is or is to be provided:
 
 - (a) a staff member or additional staff member who is a nurse and (if practicable) of the same sex as the prisoner:
 - (b) a medical officer or additional medical officer:
 - (c) if the manager of a prison believes, on reasonable grounds, that they are needed for the proper supervision and management of the prisoner, any number of additional officers (whether designated collection officers or not).
 
-(4) Subclause [(1)](#DLM317003) is subject to subclauses [(2)](#DLM317003) and [(3)](#DLM317003).
+(4) Subclause (1) is subject to subclauses (2) and (3).
 
 SR 2000/81 r 162
 
@@ -2533,7 +2572,7 @@ SR 2000/81 r 163
 
 (1) A designated collection officer who is required to collect a urine sample from a prisoner must ensure that he or she uses a collection kit provided by a specified laboratory.
 
-(2) Only 1 collection kit may be in the area designated by the manager for the purpose of urine sample collection at any 1 time.
+(2) Only 1 collection kit may be in the area designated by the manager for the purpose of urine sample collection at any one time.
 
 (3) The designated collection officer must check that the collection kit contains the following items:
 
@@ -2543,9 +2582,9 @@ SR 2000/81 r 163
 - (d) a plastic specimen bag containing a liquid absorbing sheet:
 - (e) a collection kit shipping seal.
 
-(4) If a collection kit does not contain all the items listed in subclause [(3)](#DLM317005), it may not be used.
+(4) If a collection kit does not contain all the items listed in subclause (3), it may not be used.
 
-(5) A urine sample to which this Part of these regulations applies must be collected in the container referred to in subclause [(3)(a)](#DLM317005).
+(5) A urine sample to which this Part applies must be collected in the container referred to in subclause (3)(a).
 
 SR 2000/81 r 164
 
@@ -2565,16 +2604,16 @@ SR 2000/81 r 165
 
 - (a) placed under supervision in an area authorised for the purpose by the manager; and
 - (b) given a reasonable period, not exceeding 3 hours, within which to provide a urine sample; and
-- (c) provided with approximately 200 millilitres of water per hour to drink during that period.
+- (c) provided with approximately 200 mls of water per hour to drink during that period.
 
 (2) At the end of the period allowed for providing a urine sample, a prisoner who has not provided a urine sample during that period—
 
-- (a) must be informed that, unless a medical officer certifies that there are medical or psychological reasons for his or her not doing so, he or she is liable to be charged with an offence against section [129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act if he or she does not provide a urine sample immediately; and
+- (a) must be informed that, unless a medical officer certifies that there are medical or psychological reasons for his or her not doing so, he or she is liable to be charged with an offence against [section 129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act if he or she does not provide a urine sample immediately; and
 - (b) must be given a final opportunity to provide a urine sample immediately.
 
-(3) Subclauses [(1)](#DLM317007) and [(2)](#DLM317007) do not apply in respect of a prisoner who contravenes any instruction as to where to place his or her urine sample.
+(3) Subclauses (1) and (2) do not apply in respect of a prisoner who contravenes any instruction as to where to place his or her urine sample.
 
-(4) Despite subclauses [(1)](#DLM317007) and [(2)](#DLM317007), if a person, other than the prisoner from whom a urine sample has been collected, spills that urine sample, the prisoner may not be required on that occasion to provide another sample.
+(4) Despite subclauses (1) and (2), if a person, other than the prisoner from whom a urine sample has been collected, spills that urine sample, the prisoner may not be required on that occasion to provide another sample.
 
 SR 2000/81 r 166
 
@@ -2589,12 +2628,12 @@ SR 2000/81 r 166
 
 (2) Immediately after the caps on the bottles have been secured, a designated collection officer must, in the presence of the prisoner, label the bottles with a label that—
 
-- (a) in each case contains the combination of characters, or numbers, or both, that is recorded on Part A of form 2 in Schedule [8](#DLM317843) for the purpose of identifying the prisoner who provided the sample and at least 1 person referred to in regulation [134(2)](#DLM317003) who supervised the provision of the sample; and
+- (a) in each case contains the combination of characters, or numbers, or both, that is recorded on Part A of [form 2](#DLM317848) in Schedule 8 for the purpose of identifying the prisoner who provided the sample and at least 1 person referred to in [regulation 134(2)](#DLM317003) who supervised the provision of the sample; and
 - (b) in each case is initialled by the prisoner who provided the sample (if the prisoner so wishes).
 
 (3) Immediately after the bottles have been labelled, a designated collection officer must—
 
-- (a) complete Part A of form 2 in Schedule [8](#DLM317843), in the presence of the prisoner; and
+- (a) complete Part A of [form 2](#DLM317848) in Schedule 8, in the presence of the prisoner; and
 - (b) give the prisoner an opportunity to sign it; and
 - (c) place the laboratory copy of the form into the collection kit; and
 - (d) give a copy of the form to the prisoner; and
@@ -2603,7 +2642,7 @@ SR 2000/81 r 166
 - (g) seal the collection kit with the shipping seal provided in it; and
 - (h) place the collection kit in a locked refrigerator designated for storing urine samples.
 
-(4) A collection kit that is placed in a refrigerator under subclause [(3)(h)](#DLM317008) must remain in that refrigerator until it is collected for transportation to a specified laboratory.
+(4) A collection kit that is placed in a refrigerator under subclause (3)(h) must remain in that refrigerator until it is collected for transportation to a specified laboratory.
 
 SR 2000/81 r 167
 
@@ -2611,15 +2650,15 @@ SR 2000/81 r 167
 
 #### 140 Chain of evidence for urine sample
 
-(1) The manager of a prison must ensure that a collection kit containing a urine sample is delivered to a specified laboratory reasonably promptly after the procedure set out in regulation [139](#DLM317008) has been completed.
+(1) The manager of a prison must ensure that a collection kit containing a urine sample is delivered to a specified laboratory reasonably promptly after the procedure set out in [regulation 139](#DLM317008) has been completed.
 
-(2) An officer who removes a collection kit from the locked refrigerator and places the kit in a secure courier bag must sign form 3 of Schedule [8](#DLM317843), and state on that form—
+(2) An officer who removes a collection kit from the locked refrigerator and places the kit in a secure courier bag must sign [form 3](#DLM317851) of Schedule 8, and state on that form—
 
 - (a) the number of the collection kit; and
 - (b) the date and time that the kit was removed from the refrigerator; and
 - (c) the time that the courier bag was locked.
 
-(3) If the officer locking the secure courier bag is not the officer referred to in subclause [(2)](#DLM317009), the officer locking the bag must also sign the form.
+(3) If the officer locking the secure courier bag is not the officer referred to in subclause (2), the officer locking the bag must also sign the form.
 
 (4) A person who collects a collection kit from a prison for transportation to a specified laboratory must sign the form, and state—
 
@@ -2632,7 +2671,7 @@ SR 2005/81 r 168
 
 #### 141 Certificate showing result of analysis
 
-After analysis of a urine sample delivered in a collection kit to a specified laboratory under regulation [140](#DLM317009), an analyst from that laboratory must complete and send to the manager of the prison concerned a certificate showing the result of the analysis.
+After analysis of a urine sample delivered in a collection kit to a specified laboratory under [regulation 140](#DLM317009), an analyst from that laboratory must complete and send to the manager of the prison concerned a certificate showing the result of the analysis.
 
 SR 2000/81 r 169
 
@@ -2640,11 +2679,11 @@ SR 2000/81 r 169
 
 #### 142 Copy of certificate containing result of sample analysis to be given to prisoner and others
 
-On receipt of the certificate referred to in regulation [141](#DLM317010), the manager of a prison must ensure that—
+On receipt of the certificate referred to in [regulation 141](#DLM317010), the manager of a prison must ensure that—
 
 - (a) copies are given—
   - (i) to the prisoner who provided the urine sample; and
-  - (ii) if the result is positive, to a medical officer, or a staff member who is a nurse, for the purpose set out in regulation [143(e)](#DLM317012); and
+  - (ii) if the result is positive, to a medical officer, or a staff member who is a nurse, for the purpose set out in [regulation 143(e)](#DLM317012); and
 - (b) a copy is placed on the prisoner's prison record.
 
 SR 2000/81 r 170
@@ -2677,7 +2716,7 @@ SR 2000/81 r 171
 
 (1) A random testing programme known as the general random testing programme is established for the following purposes:
 
-- (a) to collect information about patterns of drug use and alcohol consumption by prisoners in order to develop, monitor, and evaluate the drug and alcohol strategy issued under section [123](../../../act/public/2004/50-corrections-act-2004.md#DLM296096) of the Act:
+- (a) to collect information about patterns of drug use and alcohol consumption by prisoners in order to develop, monitor, and evaluate the drug and alcohol strategy issued under [section 123](../../../act/public/2004/50-corrections-act-2004.md#DLM296096) of the Act:
 - (b) to permit assessment and appropriate management of prisoners in relation to their drug use and alcohol consumption:
 - (c) to deter drug use and alcohol consumption by individual prisoners:
 - (d) to check compliance with conditions attached to a prisoner's participation in any programme:
@@ -2686,17 +2725,17 @@ SR 2000/81 r 171
 (2) The general random testing programme applies to the following classes of prisoner:
 
 - (a) all remand prisoners who have been in custody for a continuous period of 30 days or more:
-- (b) subject to subclause [(3)](#DLM317014), all prisoners (other than remand prisoners) who have been in custody for a continuous period of 30 days or more.
+- (b) subject to subclause (3), all prisoners (other than remand prisoners) who have been in custody for a continuous period of 30 days or more.
 
-(3) Subclause [(2)(b)](#DLM317014) does not apply to a prisoner who is within 10 days of—
+(3) Subclause (2)(b) does not apply to a prisoner who is within 10 days of—
 
 - (a) the prisoner's statutory release date; or
-- (b) the prisoner's applicable release date as defined in section [107(9)](../../../act/public/2002/10-parole-act-2002.md#DLM139395) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631); or
+- (b) the prisoner's applicable release date as defined in [section 107(9)](../../../act/public/2002/10-parole-act-2002.md#DLM139395) of the Parole Act 2002; or
 - (c) the date on which the prisoner is, in accordance with a decision of the Parole Board, to be released—
   - (i) to serve a sentence of imprisonment by way of home detention; or
   - (ii) on parole; or
   - (iii) on compassionate release; or
-- (d) the prisoner's final release date (if he or she is to be released under section [104](../../../act/public/2002/10-parole-act-2002.md#DLM139389) of the [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md#DLM137631)).
+- (d) the prisoner's final release date (if he or she is to be released under [section 104](../../../act/public/2002/10-parole-act-2002.md#DLM139389) of the Parole Act 2002).
 
 SR 2000/81 r 172
 
@@ -2712,10 +2751,10 @@ SR 2000/81 r 172
 
 (1) A random testing programme known as the temporary release and removal programme is established for the following purposes:
 
-- (a) to deter drug use and alcohol consumption by prisoners who are temporarily released from custody or temporarily removed from prison under section [62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act:
+- (a) to deter drug use and alcohol consumption by prisoners who are temporarily released from custody or temporarily removed from prison under [section 62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act:
 - (b) to check compliance with conditions attached to the release or removal of a prisoner under that section.
 
-(2) The temporary release and removal programme applies to all prisoners who have been temporarily released from custody or temporarily removed from prison, under section [62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act, and who have not served more than 14 days since returning to the prison at the expiry of that release or period of removal.
+(2) The temporary release and removal programme applies to all prisoners who have been temporarily released from custody or temporarily removed from prison, under [section 62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act, and who have not served more than 14 days since returning to the prison at the expiry of that release or period of removal.
 
 SR 2000/81 r 173
 
@@ -2740,10 +2779,10 @@ Each random testing programme must fulfil all of the following requirements:
 
 - (a) every prisoner in the class or classes of prisoner to which the programme applies must be eligible for selection on each occasion that a sample is drawn:
 - (b) in the course of 1 month,—
-  - (i) no more than 10% of eligible prisoners may be selected in a random testing programme that applies to any class of prisoner referred to in regulation [144](#DLM317014); and
-  - (ii) no more than 20% of eligible prisoners may be selected in a random testing programme that applies to a class of prisoner referred to in regulations [145](#DLM317015) and [146](#DLM317016):
+  - (i) no more than 10% of eligible prisoners may be selected in a random testing programme that applies to any class of prisoner referred to in [regulation 144](#DLM317014); and
+  - (ii) no more than 20% of eligible prisoners may be selected in a random testing programme that applies to a class of prisoner referred to in [regulations 145](#DLM317015) and [146](#DLM317016):
 - (c) a prisoner selected for testing must undergo it, unless—
-  - (i) the manager of a prison, or a staff member authorised for the purpose by the manager, certifies that the prisoner's selection was not in accordance with a methodology specified in regulation [148](#DLM317018); or
+  - (i) the manager of a prison, or a staff member authorised for the purpose by the manager, certifies that the prisoner's selection was not in accordance with a methodology specified in [regulation 148](#DLM317018); or
   - (ii) a medical officer certifies that there are medical or psychological reasons why the prisoner should not be required to provide a urine sample.
 
 SR 2000/81 r 175
@@ -2768,7 +2807,7 @@ SR 2000/81 r 176
 
 (1) The manager of a prison, or any other staff member authorised for the purpose by the manager, must enter, in a record kept specially for the purpose, a note of—
 
-- (a) any direction under section [124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to a prisoner to provide a urine sample, and the result of the sample analysis; and
+- (a) any direction under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act to a prisoner to provide a urine sample, and the result of the sample analysis; and
 - (b) any random testing programme that is operating, including a summary of the results of that programme.
 
 (2) The manager must, on request, send a copy of, or an extract from, the record kept under this regulation to the chief executive.
@@ -2791,9 +2830,9 @@ SR 2000/81 r 177
 
 (3) No officer may take disciplinary action against a prisoner if that action is retaliatory in nature or inconsistent with acceptable standards of treatment of a prisoner in similar circumstances.
 
-(4) A prisoner who considers himself or herself to be aggrieved by a lawful order must obey that order but may, on the first convenient occasion, make a complaint under Part [12](#DLM317035).
+(4) A prisoner who considers himself or herself to be aggrieved by a lawful order must obey that order but may, on the first convenient occasion, make a complaint under [Part 12](#DLM317035).
 
-2000/81 r 140, 142
+2000/81 rr 140, 142
 
 <a id="DLM317024"></a>
 
@@ -2809,7 +2848,7 @@ SR 2000/81 r 141
 
 #### 152 Disciplinary proceedings
 
-Disciplinary proceedings must be conducted in accordance with Schedule [7](#DLM317576).
+Disciplinary proceedings must be conducted in accordance with [Schedule 7](#DLM317576).
 
 SR 2000/81 r 144
 
@@ -2817,7 +2856,7 @@ SR 2000/81 r 144
 
 #### 153 Role of security officers in disciplinary proceedings
 
-No security officer may prepare a written notice of the kind referred to in clause [6](#DLM317584) of Schedule 7, or prosecute a charge against a prisoner for a disciplinary offence, but a security officer may be required to give evidence at a disciplinary hearing in respect of that charge.
+No security officer may prepare a written notice of the kind referred to in [clause 6](#DLM317584) of Schedule 7, or prosecute a charge against a prisoner for a disciplinary offence, but a security officer may be required to give evidence at a disciplinary hearing in respect of that charge.
 
 SR 2000/81 r 30(3)
 
@@ -2853,19 +2892,19 @@ SR 2000/81 r 149
 
 (1) Cells used for prisoners on whom a penalty of cell confinement has been imposed—
 
-- (a) must have the features and contain the items specified in Part [A](#DLM317574) of Schedule 6; and
-- (b) must, so far as is practicable, have the features and contain the items specified in Part [B](#DLM317575) of Schedule 6; and
-- (c) must, so far as is practicable, be in a different part of the prison from cells used for prisoners segregated under section [60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act.
+- (a) must have the features and contain the items specified in [Part A](#DLM317574) of Schedule 6; and
+- (b) must, so far as is practicable, have the features and contain the items specified in [Part B](#DLM317575) of Schedule 6; and
+- (c) must, so far as is practicable, be in a different part of the prison from cells used for prisoners segregated under [section 60(1)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM295475) of the Act.
 
-(2) Despite subclause [(1)](#DLM317032), the chief executive may approve the use in a prison of cells for prisoners under a penalty of cell confinement that do not comply with subclause [(1)](#DLM317032), if the chief executive is satisfied that it is not practicable in the circumstances to avoid using those cells for prisoners under a penalty of cell confinement.
+(2) Despite subclause (1), the chief executive may approve the use in a prison of cells for prisoners under a penalty of cell confinement that do not comply with subclause (1), if the chief executive is satisfied that it is not practicable in the circumstances to avoid using those cells for prisoners under a penalty of cell confinement.
 
-(3) An approval under subclause [(2)](#DLM317032)—
+(3) An approval under subclause (2)—
 
 - (a) applies only in respect of those cells specified in the approval; and
 - (b) remains in force for the period in the approval specified by the chief executive; and
 - (c) is subject to any conditions imposed by the chief executive.
 
-(4) The manager of a prison must ensure that all items specified in Schedule [6](#DLM317573) that are provided for use in a cell to which this regulation applies are maintained in good working order.
+(4) The manager of a prison must ensure that all items specified in [Schedule 6](#DLM317573) that are provided for use in a cell to which this regulation applies are maintained in good working order.
 
 SR 2000/81 r 154
 
@@ -2875,7 +2914,7 @@ SR 2000/81 r 154
 
 #### 158 Privileges
 
-(1) The penalty of forfeiture or postponement of privileges that may be imposed on a prisoner under section [133(3)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM296508) or section [137(3)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM296512) of the Act comprises the loss or postponement of all of the following privileges:
+(1) The penalty of forfeiture or postponement of privileges that may be imposed on a prisoner under [section 133(3)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM296508) or [section 137(3)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM296512) of the Act comprises the loss or postponement of all of the following privileges:
 
 - (a) the opportunity to be in common areas of the prison after the evening meal; and
 - (b) the opportunity to make telephone calls after the evening meal; and
@@ -2912,7 +2951,7 @@ SR 2000/81 r 154
 - (a) in the case of a person referred to in subclause (1)(a), (ab), (b), or (c)—
   - (i) a description of the complaints system operating at the prison, community work centre, or probation office, as the case may be:
   - (ii) contact details for the office of the Ombudsmen and an inspector of corrections, together with a statement that a person under control or supervision may make a complaint to an ombudsman or an inspector of corrections at any time:
-- (b) in the case of a person referred to in subclause [(1)(d)](#DLM317037) or [(e)](#DLM317037), contact details for the Office of the Ombudsmen and an inspector of corrections, together with a statement that a person under control or supervision may make a complaint to an ombudsman or an inspector of corrections at any time.
+- (b) in the case of a person referred to in subclause (1)(d) or (e), contact details for the Office of the Ombudsmen and an inspector of corrections, together with a statement that a person under control or supervision may make a complaint to an ombudsman or an inspector of corrections at any time.
 
 (3) The person responsible for ensuring that a person is given the required information is,—
 
@@ -2921,7 +2960,7 @@ SR 2000/81 r 154
 - (b) in the case of a person required to attend a community work centre or probation office, the controlling officer of the community work centre or probation office:
 - (c) in the case of a person who is serving a sentence of imprisonment by way of home detention, the controlling officer of the probation office from which the offender on home detention is being supervised.
 
-(4) In this clause outcome, in relation to any complaint, includes a refusal to investigate a complaint under regulation [163](#DLM317041).
+(4) In this clause **outcome**, in relation to any complaint, includes a refusal to investigate a complaint under [regulation 163](#DLM317041).
 
 <details><summary>Amendment history</summary>
 
@@ -2967,7 +3006,7 @@ If a person who is or was under control or supervision makes a complaint to a ma
 A manager of a prison or controlling officer of a community work centre or probation office—
 
 - (a) may refuse to investigate a complaint that he or she considers to be frivolous or vexatious:
-- (b) must, if he or she refuses to investigate a complaint under paragraph [(a)](#DLM317041), ensure that the person who made the complaint is promptly notified in writing and, if practicable, orally of that decision.
+- (b) must, if he or she refuses to investigate a complaint under paragraph (a), ensure that the person who made the complaint is promptly notified in writing and, if practicable, orally of that decision.
 
 <a id="DLM317042"></a>
 
@@ -2978,15 +3017,15 @@ A manager of a prison or controlling officer of a community work centre or proba
 - (a) the complainant believes that the complaint concerns a person to whom the complaint will be forwarded; and
 - (b) the complainant provides the name of the person or persons who are the subject of the complaint.
 
-(2) If a complaint to which subclause [(1)](#DLM317042) applies is received by any person who is identified as the subject of the complaint, that person must refer the complaint to another staff member who is not the subject of the complaint.
+(2) If a complaint to which subclause (1) applies is received by any person who is identified as the subject of the complaint, that person must refer the complaint to another staff member who is not the subject of the complaint.
 
-(3) Any staff member to whom a complaint is referred under subclause [(2)](#DLM317042) may require the complainant to supply to him or her details of the complaint in writing.
+(3) Any staff member to whom a complaint is referred under subclause (2) may require the complainant to supply to him or her details of the complaint in writing.
 
 <a id="DLM317043"></a>
 
 #### 165 Complainants to be regularly informed of progress
 
-(1) Every manager of a prison and controlling officer of a community work centre or probation office must ensure that a person who makes a complaint to that manager or controlling officer in accordance with regulation [160](#DLM317038) is—
+(1) Every manager of a prison and controlling officer of a community work centre or probation office must ensure that a person who makes a complaint to that manager or controlling officer in accordance with [regulation 160](#DLM317038) is—
 
 - (a) provided with an opportunity for an interview within 10 working days of the date on which the complaint is received in the presence, if the complainant wishes, of 1 support person nominated by the complainant who is not the complainant's legal adviser; and
 - (b) notified at monthly intervals in writing and, if practicable, orally on what progress is being made in investigating and dealing with the complaint; and
@@ -2994,7 +3033,7 @@ A manager of a prison or controlling officer of a community work centre or proba
   - (i) any decision made by the department as a consequence of the complaint:
   - (ii) any actions to be taken in response to the complaint agreed by the department and the complainant.
 
-(2) This clause does not apply if a decision is made under regulation [163](#DLM317041) to refuse to investigate a complaint.
+(2) This clause does not apply if a decision is made under [regulation 163](#DLM317041) to refuse to investigate a complaint.
 
 <a id="DLM317044"></a>
 
@@ -3008,7 +3047,7 @@ Every manager of a prison and every controlling officer of a community work cent
   - (ii) the name of the complainant:
   - (iii) the nature of the complaint:
   - (iv) if the complaint is considered to be frivolous or vexatious:
-  - (v) details of compliance with regulation [165](#DLM317043):
+  - (v) details of compliance with [regulation 165](#DLM317043):
   - (vi) the time taken to deal with the complaint:
   - (vii) the outcome of the complaint.
 
@@ -3029,13 +3068,13 @@ SR 2000/81 r 184
 
 <a id="DLM317047"></a>
 
-#### 168 Internal complaints system for police jails
+#### 168 Internal complaints system for Police jails
 
-The internal complaints system for every police jail must comply with the provisions of the Independent Police Conduct Authority Act 1988.
+The internal complaints system for every Police jail must comply with the provisions of the [Independent Police Conduct Authority Act 1988](../../../act/public/1988/2-police-complaints-authority-act-1988.md#DLM126221).
 
 <details><summary>Amendment history</summary>
 
-- Section 168: amended, on 29 November 2007, by [section 27(2)](../../../act/public/2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967975) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Regulation 168: amended, on 29 November 2007, by [section 27(2)](../../../act/public/2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967975) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 
 </details>
 
@@ -3045,7 +3084,7 @@ The internal complaints system for every police jail must comply with the provis
 
 <a id="DLM317049"></a>
 
-#### 169 Effect of Part [13](#DLM317048)
+#### 169 Effect of Part 13
 
 The provisions of this Part override the other provisions of these regulations.
 
@@ -3057,36 +3096,45 @@ SR 2000/81 r 130
 
 #### 170 Approval for placement of baby with mother
 
-(1) A female prisoner who gives birth to a baby, or on reception to a prison has a baby less than 6 months old, may keep the baby with her until the day after the date on which the baby turns 6 months if—
+(1) A female prisoner who gives birth to a baby, or on reception to a prison has a baby less than 9 months old, may keep the baby with her until the day after the date on which the baby turns 9 months if—
 
 - (a) she requests the manager's approval to keep the baby; and
 - (b) the manager approves the request.
 
-(2) The manager of a prison may approve a request under subclause [(1)](#DLM317051) if—
+(2) The manager of a prison may approve a request under subclause (1) if—
 
 - (a) the manager considers that placing the baby with the mother—
   - (i) is in the best interests of the baby; and
-  - (ii) is not inconsistent with any Court order relating to the baby; and
+  - (ii) is not inconsistent with any court order relating to the baby; and
   - (iii) is consistent with maintaining the security and good order of the prison; and
 - (b) the mother enters into a parenting agreement with the manager in relation to the baby's placement.
 
-(3) If the manager identifies any care and protection issues in relation to the baby's placement, the manager must consult the chief executive of the department responsible for administering the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) before making a decision under subclause [(2)](#DLM317051).
+(3) If the manager identifies any care and protection issues in relation to the baby's placement, the manager must consult the chief executive of the department responsible for administering the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) before making a decision under subclause (2).
 
 (4) The manager may end the placement of the baby with the mother if the manager considers that—
 
-- (a) any of paragraphs [(i) to (iii)](#DLM317051) of subclause (2)(a) are not being met; or
+- (a) any of paragraphs (i) to (iii) of subclause (2)(a) are not being met; or
 - (b) the mother's responsibilities under the parenting agreement are not being met.
 
 SR 2000/81 r 131
+
+<details><summary>Amendment history</summary>
+
+- Regulation 170(1): amended, on 1 December 2008, by [regulation 8](../2008/371-corrections-amendment-regulations-2008.md#DLM1659011) of the Corrections Amendment Regulations 2008 (SR 2008/371).
+
+</details>
 
 <a id="DLM317052"></a>
 
 #### 171 Extension of baby's placement with mother
 
-The placement of the baby with his or her mother in prison may be extended by the chief executive for a period of no more than 3 months after the date on which the baby turns 6 months if—
+<details><summary>Amendment history</summary>
 
-- (a) the mother is due to be released within 3 months of the date on which the baby turns 6 months; or
-- (b) the chief executive considers there are exceptional circumstances.
+- Regulation 171: revoked, on 1 December 2008, by [regulation 9](../2008/371-corrections-amendment-regulations-2008.md#DLM1659012) of the Corrections Amendment Regulations 2008 (SR 2008/371).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM317053"></a>
 
@@ -3100,10 +3148,10 @@ The placement of the baby with his or her mother in prison may be extended by th
 
 #### 173 Parenting agreement for placement with mother
 
-A parenting agreement to which regulation [170(2)(b)](#DLM317051) relates must—
+A parenting agreement to which [regulation 170(2)(b)](#DLM317051) relates must—
 
 - (a) include notice that the mother is responsible for the care of her baby while the baby is in prison; and
-- (b) identify an alternative caregiver who will care for the baby when the placement ends, (whether at the expiry of the period referred to in regulation [170](#DLM317051), or regulation [171](#DLM317052), or earlier) or in an emergency.
+- (b) identify an alternative caregiver who will care for the baby when the placement ends, (whether at the expiry of the period referred to in [regulation 170](#DLM317051), or [regulation 171](#DLM317052), or earlier) or in an emergency.
 
 <a id="DLM317055"></a>
 
@@ -3119,35 +3167,42 @@ The placement of a baby in prison does not affect any legal rights of guardiansh
 
 (1) This regulation applies to a female prisoner who—
 
-- (a) gives birth to a baby while in prison, or on reception to a prison is the mother of a baby less than 6 months old; and
+- (a) gives birth to a baby while in prison, or on reception to a prison is the mother of a baby less than 9 months old; and
 - (b) wishes to continue daily contact with her baby.
 
-(2) The baby of the female prisoner to whom this regulation applies and the baby's caregiver may visit the prison daily to enable the baby to feed and bond with his or her mother, until the day after the date on which the baby is 6 months old if—
+(2) The baby of the female prisoner to whom this regulation applies and the baby's caregiver may visit the prison daily to enable the baby to feed and bond with his or her mother, until the day after the date on which the baby is 9 months old if—
 
 - (a) the baby's mother has requested the manager for approval for daily visits from her baby; and
 - (b) the manager approves the request.
 
-(3) The manager may approve a request made under subclause [(2)](#DLM317057) if—
+(3) The manager may approve a request made under subclause (2) if—
 
 - (a) the manager is satisfied that the continuation of daily contact between the mother and the baby—
   - (i) is in the best interests of the baby; and
   - (ii) is not inconsistent with any court order relating to the baby; and
   - (iii) is consistent with maintaining the security and good order of the prison; and
-- (b) the chief executive approves the baby's caregiver as a person entitled to visit the prisoner under regulation [99(1)(a)](#DLM316254); and
+- (b) the chief executive approves the baby's caregiver as a person entitled to visit the prisoner under [regulation 99(1)(a)](#DLM316254); and
 - (c) the baby's mother, the baby's caregiver, and the manager enter into a parenting agreement in relation to the baby's daily visits.
 
-(4) If the manager identifies any care and protection issues in relation to the baby's daily visits, the manager must consult the chief executive of the department responsible for administering the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) before making a decision under subclause [(3)](#DLM317057).
+(4) If the manager identifies any care and protection issues in relation to the baby's daily visits, the manager must consult the chief executive of the department responsible for administering the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) before making a decision under subclause (3).
 
 (5) The manager may end the baby's daily visits to the prison if the manager considers that—
 
-- (a) any of subparagraphs [(i) to (iii)](#DLM317057) of subclause (3)(a) are not being met; or
+- (a) any of subparagraphs (i) to (iii) of subclause (3)(a) are not being met; or
 - (b) the mother's responsibilities under the parenting agreement are not being met.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 175(1)(a): amended, on 1 December 2008, by [regulation 10(1)](../2008/371-corrections-amendment-regulations-2008.md#DLM1659013) of the Corrections Amendment Regulations 2008 (SR 2008/371).
+- Regulation 175(2): amended, on 1 December 2008, by [regulation 10(2)](../2008/371-corrections-amendment-regulations-2008.md#DLM1659013) of the Corrections Amendment Regulations 2008 (SR 2008/371).
+
+</details>
 
 <a id="DLM317058"></a>
 
 #### 176 Parenting agreement for daily visits from baby
 
-A parenting agreement to which regulation [175(3)(c)](#DLM317057) relates—
+A parenting agreement to which [regulation 175(3)(c)](#DLM317057) relates—
 
 - (a) must include notice that the mother is responsible for the care of her baby while the baby is in the prison; and
 - (b) may outline the timing, frequency, and rules in respect of the daily visits.
@@ -3158,7 +3213,7 @@ A parenting agreement to which regulation [175(3)(c)](#DLM317057) relates—
 
 (1) As far as practicable, a baby's daily visits to the prison must take place in suitable facilities approved by the chief executive for the purpose of enabling the baby to feed and bond with his or her mother.
 
-(2) A facility approved by the chief executive in subclause [(1)](#DLM317059)
+(2) A facility approved by the chief executive in subclause (1)—
 
 - (a) must provide reasonable privacy for the mother and baby; and
 - (b) may include facilities that are used for other compatible purposes.
@@ -3167,10 +3222,13 @@ A parenting agreement to which regulation [175(3)(c)](#DLM317057) relates—
 
 #### 178 Extension of baby's daily visits
 
-A baby's daily visits to his or her mother in prison may be extended by the chief executive for a period of no more than 3 months after the date on which the baby turns 6 months if—
+<details><summary>Amendment history</summary>
 
-- (a) the mother is due to be released within 3 months of the date on which the baby turns 6 months; or
-- (b) the chief executive considers there are exceptional circumstances.
+- Regulation 178: revoked, on 1 December 2008, by [regulation 11](../2008/371-corrections-amendment-regulations-2008.md#DLM1659014) of the Corrections Amendment Regulations 2008 (SR 2008/371).
+
+</details>
+
+*\[Revoked\]*
 
 ### Young prisoners
 
@@ -3183,7 +3241,7 @@ A baby's daily visits to his or her mother in prison may be extended by the chie
 - (a) when inside a prison, be kept apart from prisoners who are 18 years or older; and
 - (b) when outside a prison, be kept apart from prisoners who are 18 years or older, where practicable.
 
-(2) This regulation is subject to regulation [180](#DLM317063).
+(2) This regulation is subject to [regulation 180](#DLM317063).
 
 <a id="DLM317063"></a>
 
@@ -3194,7 +3252,7 @@ A baby's daily visits to his or her mother in prison may be extended by the chie
 - (a) who are under 18 years with a prisoner or class of prisoners who are 18 years or older:
 - (b) who are between 18 years and 20 years with a prisoner or class of prisoners who are under 18 years.
 
-(2) The chief executive may not approve the mixing of accused prisoners with other prisoners under subclause [(1)](#DLM317063) unless regulation [186](#DLM317070) applies.
+(2) The chief executive may not approve the mixing of accused prisoners with other prisoners under subclause (1) unless [regulation 186](#DLM317070) applies.
 
 SR 2000/81 r 133
 
@@ -3202,9 +3260,9 @@ SR 2000/81 r 133
 
 #### 181 Telephone calls
 
-(1) A young prisoner is entitled to make 1 outgoing telephone call per week, in addition to the entitlement provided by section [77(3)](../../../act/public/2004/50-corrections-act-2004.md#DLM296008) of the Act.
+(1) A young prisoner is entitled to make 1 outgoing telephone call per week, in addition to the entitlement provided by [section 77(3)](../../../act/public/2004/50-corrections-act-2004.md#DLM296008) of the Act.
 
-(2) The entitlement in subclause [(1)](#DLM317064) is in addition to any telephone call made to an official agency or the prisoner's legal adviser.
+(2) The entitlement in subclause (1) is in addition to any telephone call made to an official agency or the prisoner's legal adviser.
 
 <a id="DLM317065"></a>
 
@@ -3220,16 +3278,16 @@ SR 2000/81 r 135
 
 (1) This regulation applies if a young prisoner is—
 
-- (a) subject to any segregation direction (other than a segregation direction under section [59(1)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM295474) of the Act); or
-- (b) confined in a cell for a disciplinary offence under section [133](../../../act/public/2004/50-corrections-act-2004.md#DLM296508) or [137](../../../act/public/2004/50-corrections-act-2004.md#DLM296512) of the Act.
+- (a) subject to any segregation direction (other than a segregation direction under [section 59(1)(a)](../../../act/public/2004/50-corrections-act-2004.md#DLM295474) of the Act); or
+- (b) confined in a cell for a disciplinary offence under [section 133](../../../act/public/2004/50-corrections-act-2004.md#DLM296508) or [137](../../../act/public/2004/50-corrections-act-2004.md#DLM296512) of the Act.
 
-(2) A young prisoner may nominate one of the following persons for the purpose of subclause [(3)](#DLM317066)
+(2) A young prisoner may nominate one of the following persons for the purpose of subclause (3)—
 
 - (a) a parent or guardian of the young prisoner:
 - (b) an adult member of the family, whanau, or family group of the young prisoner:
 - (c) any other adult.
 
-(3) If a young prisoner has nominated a person under subclause [(2)](#DLM317066), the manager must, as soon as practicable, ensure that the person nominated is informed, both orally and in writing, of—
+(3) If a young prisoner has nominated a person under subclause (2), the manager must, as soon as practicable, ensure that the person nominated is informed, both orally and in writing, of—
 
 - (a) the prisoner's segregation or cell confinement; and
 - (b) the reasons for the prisoner's segregation or cell confinement.
@@ -3238,15 +3296,15 @@ SR 2000/81 r 135
 
 <a id="DLM317068"></a>
 
-#### 184 [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) detainees subject to same regime as accused prisoners
+#### 184 Immigration Act 1987 detainees subject to same regime as accused prisoners
 
-Prisoners who are detained under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) are subject to the same regime and have the same entitlements as accused prisoners except as provided under regulation [70](#DLM316217) and regulation [188](#DLM317072).
+Prisoners who are detained under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) are subject to the same regime and have the same entitlements as accused prisoners except as provided under [regulation 70](#DLM316217) and [regulation 188](#DLM317072).
 
 <a id="DLM317069"></a>
 
 #### 185 Treatment of accused prisoners
 
-(1) Accused prisoners are entitled to the same standard of treatment as convicted prisoners, subject to subclause [(2)](#DLM317069).
+(1) Accused prisoners are entitled to the same standard of treatment as convicted prisoners, subject to subclause (2).
 
 (2) The standard of treatment provided to accused prisoners—
 
@@ -3265,7 +3323,7 @@ Prisoners who are detained under the [Immigration Act 1987](https://github.com/j
 
 (3) There must be no mixing of accused prisoners and other prisoners in respect of a prison, unless the chief executive approves on being satisfied that there are exceptional circumstances.
 
-(4) An approval under subclause [(3)](#DLM317070) must be written, and may relate to a prisoner, a class of prisoners, or to all prisoners.
+(4) An approval under subclause (3) must be written, and may relate to a prisoner, a class of prisoners, or to all prisoners.
 
 (5) As far as practicable, 2 or more accused prisoners who are awaiting trial and committed in the same case must not be permitted to communicate with each other.
 
@@ -3287,7 +3345,7 @@ SR 2000/81 r 135
 
 (2) This regulation does not apply to prisoners detained under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).
 
-SR 2000/ 81 r 136
+SR 2000/81 r 136
 
 ### Prisoners detained for non-payment of money
 
@@ -3300,7 +3358,7 @@ SR 2000/ 81 r 136
 - (a) the prisoner is detained solely for the non-payment of a sum of money; and
 - (b) the purpose of the communication is to obtain the sum of money to enable the prisoner to be released.
 
-(2) Part [8](#DLM316238) of these regulations and Schedule [4](#DLM317505) apply in respect of any visit made under subclause [(1)](#DLM317074).
+(2) [Part 8](#DLM316238) and [Schedule 4](#DLM317505) apply in respect of any visit made under subclause (1).
 
 SR 2000/81 r 139
 
@@ -3320,13 +3378,13 @@ Where the chief executive is satisfied that a transgender prisoner has completed
 
 (1) On receiving a request from a service prisoner's commanding officer or competent service authority, the chief executive must promptly provide any information about that prisoner that is reasonably necessary for the administration of sentences under the [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM401062).
 
-(2) Any information provided under subclause [(1)](#DLM317078) must include, without limitation, information on the conduct of that prisoner that is required for the reconsideration of a sentence under section [166](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403696) of the [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM401062).
+(2) Any information provided under subclause (1) must include, without limitation, information on the conduct of that prisoner that is required for the reconsideration of a sentence under [section 166](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403696) of the Armed Forces Discipline Act 1971.
 
 <a id="DLM317079"></a>
 
 #### 192 Transfers and temporary removals of service prisoners
 
-The chief executive must, when considering the issuing of a direction for the transfer of a service prisoner under section [53](../../../act/public/2004/50-corrections-act-2004.md#DLM295466) of the Act, or the temporary removal of a service prisoner under section [62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act, as is reasonable and practicable—
+The chief executive must, when considering the issuing of a direction for the transfer of a service prisoner under [section 53](../../../act/public/2004/50-corrections-act-2004.md#DLM295466) of the Act, or the temporary removal of a service prisoner under [section 62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act, as is reasonable and practicable—
 
 - (a) inform the prisoner's commanding officer that a transfer or temporary removal is under consideration; and
 - (b) subject to any requirements of the Act, have regard to any representations made by the prisoner's commanding officer; and
@@ -3346,14 +3404,20 @@ The chief executive must, when considering the issuing of a direction for the tr
 - (b) any accused prisoner who is preparing his or her defence or plea in mitigation; and
 - (c) any prisoner detained under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) who is preparing for any process or proceeding under that Act.
 
-(2) When a prisoner to whom this regulation applies is preparing an appeal, application, defence, or plea, or preparing for any process or proceeding under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), the manager of a prison—
+(2) When a prisoner to whom this regulation applies is preparing an appeal, application, defence, or plea, or preparing for any proceeding under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), the manager of a prison must, as far as is reasonably practicable in the circumstances,—
 
-- (a) must ensure that the prisoner is provided with paper and writing materials if the prisoner asks for those things; and
-- (b) as far as reasonably practicable in the circumstances, must facilitate contact between the prisoner and any adviser or assistant (other than another prisoner) helping the prisoner prepare the appeal, application, defence, or plea.
+- (a) ensure that the prisoner is provided with adequate facilities to do so, to the extent that this is consistent with the maintenance of safety and security requirements; and
+- (b) facilitate contact between the prisoner and any adviser or assistant (other than another prisoner) helping the prisoner to do so.
 
-(3) Subclause [(2)](#DLM317081) is subject to clauses [4 to 7](#DLM317513) of Schedule 4.
+(3) Subclause (2) is subject to [clauses 4 to 7](#DLM317513) of Schedule 4.
 
 SR 2000/81 r 137
+
+<details><summary>Amendment history</summary>
+
+- Regulation 193(2): substituted, on 1 December 2008, by [regulation 12](../2008/371-corrections-amendment-regulations-2008.md#DLM1659015) of the Corrections Amendment Regulations 2008 (SR 2008/371).
+
+</details>
 
 <a id="DLM317082"></a>
 
@@ -3364,11 +3428,11 @@ SR 2000/81 r 137
 - (a) the documents are given to the prisoner as soon as is reasonably practicable; and
 - (b) the prisoner acknowledges in writing the time and date of receipt of those documents by the prisoner.
 
-(2) If the prisoner refuses to acknowledge the time and date of receipt of any documents given to the prisoner under subclause [(1)](#DLM317082), the staff member who gives the documents to the prisoner must record in writing the time and date of receipt.
+(2) If the prisoner refuses to acknowledge the time and date of receipt of any documents given to the prisoner under subclause (1), the staff member who gives the documents to the prisoner must record in writing the time and date of receipt.
 
-(3) Subclauses [(1)](#DLM317082) and [(2)](#DLM317082) are subject to the provisions of any other enactment.
+(3) Subclauses (1) and (2) are subject to the provisions of any other enactment.
 
-(4) In this regulation, proceedings are civil proceedings, or criminal proceedings, within the meaning of section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md).
+(4) In this regulation, **proceedings** are civil proceedings, or criminal proceedings, within the meaning of [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000.
 
 SR 2000/8 r 185
 
@@ -3387,7 +3451,7 @@ The rates of remuneration for work done by Visiting Justices who are not Distric
 - (a) being accommodated in, or of being provided with, the same or similar conditions during the whole term of his or her sentence, period of remand, or other period of detention; or
 - (b) being provided with the same or similar programmes or opportunities during the whole term of his or her sentence, period of remand, or other period of detention.
 
-(2) Subclause [(1)](#DLM317084) does not affect any entitlement conferred on a prisoner by the Act or these regulations.
+(2) Subclause (1) does not affect any entitlement conferred on a prisoner by the Act or these regulations.
 
 <a id="DLM317085"></a>
 
@@ -3399,21 +3463,23 @@ The schedules set out further provisions and forms for the purposes of these reg
 
 ## Schedule 1 Authorised property
 
-rr 30, 31
+[rr 30](#DLM315828), [31](#DLM315829)
 
 <a id="DLM317087"></a>
 
-### A Prison property
+### Part A Prison property
 
-All items of prison property issued to a prisoner by or on behalf of the manager or staff member in the course of his or her duties. All other items of prison property that are issued to a prisoner under the Act, these regulations, or as a consequence of any other legal obligation or lawful direction.
+All items of prison property issued to a prisoner by or on behalf of the manager or staff member in the course of his or her duties.
+
+All other items of prison property that are issued to a prisoner under the Act, these regulations, or as a consequence of any other legal obligation or lawful direction.
 
 <a id="DLM317088"></a>
 
-### B Prisoner property (electrical equipment) permitted to be kept in cells
+### Part B Prisoner property (electrical equipment) permitted to be kept in cells
 
 1 radio/cassette/CD player or 1 item of equipment with 2 or more of these functions in any style (stereo system)
 
-1 television set (without built in DVD player or video recorder) with a screen size not exceeding 34 cmv/14 inches
+1 television set (without built in player or recording ability) with a sound system not exceeding 6 watts RMS (Root Mean Squared)
 
 1 radio/clock
 
@@ -3423,19 +3489,29 @@ All items of prison property issued to a prisoner by or on behalf of the manager
 
 1 electric fan (not exceeding 23 cm in diameter)
 
-1 multibox with a cut-out switch and a maximum of 4 plugs 1 hairdryer
+1 multibox with a cut-out switch and a maximum of 4 plugs
+
+1 hairdryer
 
 1 bed lamp
 
 1 electric jug or flask
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part B television set: amended, on 1 December 2008, by [regulation 13](../2008/371-corrections-amendment-regulations-2008.md#DLM1659016) of the Corrections Amendment Regulations 2008 (SR 2008/371).
+
+</details>
+
 <a id="DLM317089"></a>
 
-### C Conditions attaching to certain electrical equipment permitted to be kept in cells under Part B
+### Part C Conditions attaching to certain electrical equipment permitted to be kept in cells under Part B
 
 <a id="DLM317090"></a>
 
-#### 1 A stereo system must—
+#### 1
+
+A stereo system must—
 
 - (a) not exceed 6 watts RMS (Root Mean Squared); and
 - (b) be restricted in size to a maximum of 30 cm high, 60 cm long, and 25 cm wide; and
@@ -3443,7 +3519,9 @@ All items of prison property issued to a prisoner by or on behalf of the manager
 
 <a id="DLM317091"></a>
 
-#### 2 A personal computer is permitted to be kept in a cell if the manager is satisfied—
+#### 2
+
+A personal computer is permitted to be kept in a cell if the manager is satisfied—
 
 - (a) that—
   - (i) the prisoner who uses the cell requires the use of a computer to complete an educational course; and
@@ -3452,11 +3530,11 @@ All items of prison property issued to a prisoner by or on behalf of the manager
   - (iv) the prisoner has agreed in writing that the computer will be removed from his or her cell—
     - (A) when the educational course for which the computer is needed is completed; or
     - (B) if there is a change in circumstances that allows the prisoner to have adequate access to a computer used by prisoners generally; or
-- (b) that paragraph [(a)](#DLM317091) does not apply but there are exceptional circumstances that justify the granting of permission.
+- (b) that paragraph (a) does not apply but there are exceptional circumstances that justify the granting of permission.
 
 <a id="DLM317092"></a>
 
-### D Other prisoner property
+### Part D Other prisoner property
 
 Eye glasses and contact lenses
 
@@ -3469,9 +3547,13 @@ Approved study material and equipment, including the following:
 - (a) study guides:
 - (b) text books:
 - (c) course notes:
-- (d) drawing boards. Up to 13 books, which may include Bibles, prayer books, or other religious texts
+- (d) drawing boards.
 
-Up to 10 magazines Up to 12 cassette tapes
+Up to 13 books, which may include Bibles, prayer books, or other religious texts
+
+Up to 10 magazines
+
+Up to 12 cassette tapes
 
 Up to 12 CDs
 
@@ -3511,7 +3593,7 @@ Other prisoner property allowed to be kept in cells by a prisoner, if the manage
 
 <a id="DLM317093"></a>
 
-### E Conditions attaching to certain property to be kept in cells under Part D
+### Part E Conditions attaching to certain property to be kept in cells under Part D
 
 Posters may be placed only on noticeboards.
 
@@ -3519,11 +3601,11 @@ Posters may be placed only on noticeboards.
 
 ## Schedule 2 Items and features of cells for segregated prisoners
 
-rr 57, 59, 60, 61
+[rr 57](#DLM316200), [59](#DLM316203), [60](#DLM316204), [61](#DLM316205)
 
 <a id="DLM317095"></a>
 
-### A Items and features prescribed for the purposes of section [61](../../../act/public/2004/50-corrections-act-2004.md#DLM295476) of the Act
+### Part A Items and features prescribed for the purposes of section 61 of the Act
 
 Artificial lighting
 
@@ -3537,7 +3619,7 @@ Heating as appropriate for climatic conditions
 
 <a id="DLM317096"></a>
 
-### B Additional items and features of cells for certain segregated prisoners
+### Part B Additional items and features of cells for certain segregated prisoners
 
 Desk with seating
 
@@ -3561,7 +3643,7 @@ Toilet
 
 <a id="DLM317097"></a>
 
-### C Items and features of cells for prisoners at risk of self-harm
+### Part C Items and features of cells for prisoners at risk of self-harm
 
 A cut down knife located outside the cell but in the vicinity.
 
@@ -3577,13 +3659,13 @@ No privacy screening or any other barrier that prevents a full view of the cell 
 
 <a id="DLM317098"></a>
 
-### D Additional feature for cells accommodating prisoners at risk of self-harm
+### Part D Additional feature for cells accommodating prisoners at risk of self-harm
 
 Located close to the prison's health centre
 
 <a id="DLM317099"></a>
 
-### E Items and features of cells for assessment of prisoners mental health
+### Part E Items and features of cells for assessment of prisoners mental health
 
 A window that allows a complete view of the cell from a vantage point outside the cell door.
 
@@ -3597,7 +3679,7 @@ No privacy screening or any other barrier that prevents a full view of the cell 
 
 <a id="DLM317500"></a>
 
-### F Additional items and features of cells for assessment of mental health
+### Part F Additional items and features of cells for assessment of mental health
 
 Desk with seating
 
@@ -3617,11 +3699,11 @@ Toilet
 
 ## Schedule 3 Items in cells and self-care units
 
-r [67](#DLM316213)
+[r 67](#DLM316213)
 
 <a id="DLM317502"></a>
 
-### A Mandatory items and features of new cells and new self-care units
+### Part A Mandatory items and features of new cells and new self-care units
 
 Artificial lighting
 
@@ -3657,7 +3739,7 @@ Automatic fire detector
 
 <a id="DLM317503"></a>
 
-### B Mandatory items and features of existing cells and existing self-care units
+### Part B Mandatory items and features of existing cells and existing self-care units
 
 Artificial lighting
 
@@ -3673,7 +3755,7 @@ Automatic fire detector
 
 <a id="DLM317504"></a>
 
-### C Other items and features of existing cells and existing self-care units
+### Part C Other items and features of existing cells and existing self-care units
 
 Desk with seating
 
@@ -3699,11 +3781,11 @@ Hand washing facilities
 
 ## Schedule 4 Prohibition orders
 
-r [116](#DLM316274)
+[r 116](#DLM316274)
 
 <a id="DLM317506"></a>
 
-###### Grounds for prohibition
+##### Grounds for prohibition
 
 <a id="DLM317507"></a>
 
@@ -3717,13 +3799,13 @@ The manager of a prison may prohibit a non-statutory visitor from visiting a par
 
 <a id="DLM317508"></a>
 
-###### Contents of prohibition orders
+##### Contents of prohibition orders
 
 <a id="DLM317509"></a>
 
 #### 2
 
-A prohibition under clause [1](#DLM317507) must be effected by written order, signed by the manager of a prison, stating—
+A prohibition under [clause 1](#DLM317507) must be effected by written order, signed by the manager of a prison, stating—
 
 - (a) the prison to which it relates; and
 - (b) the name of the prohibited visitor; and
@@ -3731,11 +3813,11 @@ A prohibition under clause [1](#DLM317507) must be effected by written order, si
 - (d) why it has been made; and
 - (e) the date on which it is signed and the date (no more than 12 months later) when it expires; and
 - (f) how it may be reviewed; and
-- (g) that this order revokes any approval previously given under regulation [109](#DLM316265).
+- (g) that this order revokes any approval previously given under [regulation 109](#DLM316265).
 
 <a id="DLM317510"></a>
 
-###### Service of prohibition orders
+##### Service of prohibition orders
 
 <a id="DLM317511"></a>
 
@@ -3748,13 +3830,13 @@ A manager who signs a prohibition order must ensure that, reasonably promptly af
 
 <a id="DLM317512"></a>
 
-###### Effect of prohibition orders
+##### Effect of prohibition orders
 
 <a id="DLM317513"></a>
 
 #### 4
 
-A prohibition under clause [1](#DLM317507) is in force between the time the prohibition order is signed and the close of the day on which it expires.
+A prohibition under [clause 1](#DLM317507) is in force between the time the prohibition order is signed and the close of the day on which it expires.
 
 <a id="DLM317514"></a>
 
@@ -3772,17 +3854,17 @@ While a prohibition order relating to a prohibited visitor and a prison is in fo
 
 #### 7
 
-Clauses [4 to 6](#DLM317513) are subject to clause [12](#DLM317522).
+[Clauses 4 to 6](#DLM317513) are subject to [clause 12](#DLM317522).
 
 <a id="DLM317517"></a>
 
-###### Review of prohibition orders
+##### Review of prohibition orders
 
 <a id="DLM317518"></a>
 
 #### 8
 
-A prohibited visitor, and any prisoner to whom a copy of the order has been given under clause [3(b)](#DLM317511), may at any time apply to the chief executive to review the prohibition order concerned.
+A prohibited visitor, and any prisoner to whom a copy of the order has been given under [clause 3(b)](#DLM317511), may at any time apply to the chief executive to review the prohibition order concerned.
 
 <a id="DLM317519"></a>
 
@@ -3836,7 +3918,7 @@ The chief executive may refuse to review a prohibition order if satisfied that�
 
 #### 16
 
-Reasonably promptly after refusing under clause [15](#DLM317525) to review a prohibition order, the chief executive must cause written notice of his or her refusal to be given—
+Reasonably promptly after refusing under [clause 15](#DLM317525) to review a prohibition order, the chief executive must cause written notice of his or her refusal to be given—
 
 - (a) to the prohibited visitor concerned and any prisoner or prisoners in relation to whom the prohibited visitor wished the order reviewed, if the prohibited visitor applied for the review:
 - (b) to the prisoner and prohibited visitor concerned, if a prisoner applied for the review.
@@ -3845,17 +3927,17 @@ Reasonably promptly after refusing under clause [15](#DLM317525) to review a pro
 
 #### 17
 
-Clauses [10 to 14](#DLM317520) are subject to clause [15](#DLM317525).
+[Clauses 10 to 14](#DLM317520) are subject to [clause 15](#DLM317525).
 
 <a id="DLM317528"></a>
 
 ## Schedule 5 Mechanical restraints
 
-r [124](#DLM316287)
+[r 124](#DLM316287)
 
 <a id="DLM317529"></a>
 
-###### General
+##### General
 
 <a id="DLM317530"></a>
 
@@ -3888,7 +3970,7 @@ The mechanical restraints authorised for use by a staff member are—
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (ea) was inserted, as from 9 August 2007, by regulation [6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
+- Schedule 5 clause 3(ea): inserted, on 9 August 2007, by [regulation 6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
 
 </details>
 
@@ -3905,7 +3987,7 @@ The mechanical restraints authorised for use by a security officer are—
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (d) was inserted, as from 9 August 2007, by regulation [6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
+- Schedule 5 clause 4(d): added, on 9 August 2007, by [regulation 6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
 
 </details>
 
@@ -3913,13 +3995,13 @@ The mechanical restraints authorised for use by a security officer are—
 
 #### 5
 
-If a staff member is to use a mechanical restraint of a type specified in clause [3(f) to (i)](#DLM317532), the manager of a prison must approve that use by completing a form approved for the purpose by the chief executive before each occasion on which the restraint is to be used by a staff member.
+If a staff member is to use a mechanical restraint of a type specified in [clause 3(f) to (i)](#DLM317532), the manager of a prison must approve that use by completing a form approved for the purpose by the chief executive before each occasion on which the restraint is to be used by a staff member.
 
 <a id="DLM317537"></a>
 
 #### 6
 
-Despite clause [5](#DLM317536), a staff member may use a mechanical restraint of a type specified in clause [3(f) to (i)](#DLM317532) without the prior approval of the manager of a prison if the circumstances require an immediate reaction, but the staff member who uses the mechanical restraint must, as soon as possible after use,—
+Despite [clause 5](#DLM317536), a staff member may use a mechanical restraint of a type specified in [clause 3(f) to (i)](#DLM317532) without the prior approval of the manager of a prison if the circumstances require an immediate reaction, but the staff member who uses the mechanical restraint must, as soon as possible after use,—
 
 - (a) complete the form approved for the purpose by the chief executive; and
 - (b) inform the manager of a prison of the use.
@@ -3935,7 +4017,7 @@ A prisoner may not be handcuffed or restrained to—
 
 <a id="DLM317539"></a>
 
-###### Tie-down beds
+##### Tie-down beds
 
 <a id="DLM317540"></a>
 
@@ -3950,7 +4032,7 @@ Tie-down beds—
 
 <a id="DLM317541"></a>
 
-###### Wrist bed restraints
+##### Wrist bed restraints
 
 <a id="DLM317542"></a>
 
@@ -3964,7 +4046,7 @@ Wrist bed restraints—
 
 <a id="DLM317543"></a>
 
-###### Torso restraints
+##### Torso restraints
 
 <a id="DLM317544"></a>
 
@@ -3980,7 +4062,7 @@ Torso restraints—
 
 <a id="DLM317545"></a>
 
-###### Head protectors
+##### Head protectors
 
 <a id="DLM317546"></a>
 
@@ -3990,7 +4072,7 @@ Head protectors may only be used on medical advice.
 
 <a id="DLM317547"></a>
 
-###### Disposable plastic handcuffs
+##### Disposable plastic handcuffs
 
 <a id="DLM317548"></a>
 
@@ -4005,7 +4087,7 @@ Disposable plastic handcuffs—
 
 <a id="DLM317549"></a>
 
-###### Velcro restraint handcuffs
+##### Velcro restraint handcuffs
 
 <a id="DLM317550"></a>
 
@@ -4016,11 +4098,15 @@ Velcro restraint handcuffs—
 - (a) may be used only in emergency situations and if other types of handcuffs are not available; and
 - (b) must, as soon as practicable, be removed and replaced with other types of handcuffs.
 
-Handcuffs for escorting purposes
+<a id="DLM1797602"></a>
+
+##### Handcuffs for escorting purposes
 
 <a id="DLM317551"></a>
 
-#### 14 The only type of handcuffs that may be used for escorting a prisoner are—
+#### 14
+
+The only type of handcuffs that may be used for escorting a prisoner are—
 
 - (a) steel solid-centre handcuffs; or
 - (b) steel chain-linked handcuffs; or
@@ -4029,25 +4115,27 @@ Handcuffs for escorting purposes
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (c) was amended, as from 9 August 2007, by regulation [6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) Corrections Amendment Regulations (No 2) 2007 (SR 2007/192) by adding “; or”.
-- Paragraph (d) was inserted, as from 9 August 2007, by regulation [6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
+- Schedule 5 clause 14(c): amended, on 9 August 2007, by [regulation 6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
+- Schedule 5 clause 14(d): added, on 9 August 2007, by [regulation 6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
 
 </details>
 
 <a id="DLM317554"></a>
 
-#### 15 Handcuffs used for escorting a prisoner—
+#### 15
+
+Handcuffs used for escorting a prisoner—
 
 - (a) must not be fitted so as to impede circulation; and
 - (b) must be regularly checked to ensure that circulation is not impeded.
 
 <a id="DLM317555"></a>
 
-###### Waist restraints
+##### Waist restraints
 
 <details><summary>Amendment history</summary>
 
-- This heading was inserted, as from 9 August 2007, by regulation [6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
+- Heading: inserted, on 9 August 2007, by [regulation 6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
 
 </details>
 
@@ -4058,11 +4146,11 @@ Handcuffs for escorting purposes
 A waist restraint may only be used—
 
 - (a) around a prisoner's waist; and
-- (b) in conjunction with handcuffs of a type specified in any of paragraphs [(a) to (d)](#DLM317551) of clause 14.
+- (b) in conjunction with handcuffs of a type specified in any of paragraphs (a) to (d) of [clause 14](#DLM317551).
 
 <details><summary>Amendment history</summary>
 
-- Clauses 15A and 15B were inserted, as from 9 August 2007, by regulation [6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
+- Schedule 5 clause 15A: inserted, on 9 August 2007, by [regulation 6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
 
 </details>
 
@@ -4074,7 +4162,7 @@ A waist restraint must not be fitted so as to cause undue discomfort to the pris
 
 <details><summary>Amendment history</summary>
 
-- Clauses 15A and 15B were inserted, as from 9 August 2007, by regulation [6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
+- Schedule 5 clause 15B: inserted, on 9 August 2007, by [regulation 6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
 
 </details>
 
@@ -4105,7 +4193,7 @@ In this schedule,—
 
 <details><summary>Amendment history</summary>
 
-- waist restraint: this definition was inserted, as from 9 August 2007, by regulation [6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
+- Schedule 5 clause 16 **waist restraint**: inserted, on 9 August 2007, by [regulation 6](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442458) of the Corrections Amendment Regulations (No 2) 2007 (SR 2007/192).
 
 </details>
 
@@ -4113,11 +4201,11 @@ In this schedule,—
 
 ## Schedule 6 Items and features of cells used for penalty of cell confinement
 
-r [157](#DLM317032)
+[r 157](#DLM317032)
 
 <a id="DLM317574"></a>
 
-### A Mandatory items and features
+### Part A Mandatory items and features
 
 A window that allows a complete view of the inside of the cell from a vantage point outside the door
 
@@ -4139,7 +4227,7 @@ Fresh or conditioned air
 
 <a id="DLM317575"></a>
 
-### B Other items and features
+### Part B Other items and features
 
 Running potable water
 
@@ -4151,17 +4239,17 @@ Toilet
 
 ## Schedule 7 Disciplinary proceedings
 
-r [152](#DLM317026)
+[r 152](#DLM317026)
 
 <a id="DLM317577"></a>
 
-###### Hearing adjudicators
+##### Hearing adjudicators
 
 <a id="DLM317578"></a>
 
 #### 1
 
-Before designating a hearing adjudicator under section [15(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM295413) of the Act, or approving a person under section [15(3)](../../../act/public/2004/50-corrections-act-2004.md#DLM295413) of the Act, the chief executive must be satisfied that the employee of the department, or person (in the case of a contract prison),—
+Before designating a hearing adjudicator under [section 15(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM295413) of the Act, or approving a person under [section 15(3)](../../../act/public/2004/50-corrections-act-2004.md#DLM295413) of the Act, the chief executive must be satisfied that the employee of the department, or person (in the case of a contract prison),—
 
 - (a) has received adequate training in holding disciplinary hearings; and
 - (b) is competent to hold disciplinary hearings.
@@ -4170,7 +4258,7 @@ Before designating a hearing adjudicator under section [15(1)](../../../act/publ
 
 #### 2
 
-A designation or approval under clause [1](#DLM317578) must be signed by the chief executive, and state—
+A designation or approval under [clause 1](#DLM317578) must be signed by the chief executive, and state—
 
 - (a) the staff member or person (in the case of a contract prison) to whom it relates; and
 - (b) its duration; and
@@ -4196,13 +4284,13 @@ A hearing adjudicator may conduct a disciplinary hearing if, and only if, he or 
 
 <a id="DLM317582"></a>
 
-###### Prisoner to be charged promptly
+##### Prisoner to be charged promptly
 
 <a id="DLM317583"></a>
 
 #### 5
 
-A charge in respect of a disciplinary offence must be laid promptly after a staff member becomes aware of the act or omission alleged to constitute that disciplinary offence, unless the prisoner is the subject of an investigation under section [128(2)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM296503) of the Act or clause [50(b)](#DLM317838), in which case, the charge may be laid only after the investigation is complete.
+A charge in respect of a disciplinary offence must be laid promptly after a staff member becomes aware of the act or omission alleged to constitute that disciplinary offence, unless the prisoner is the subject of an investigation under [section 128(2)(b)](../../../act/public/2004/50-corrections-act-2004.md#DLM296503) of the Act or [clause 50(b)](#DLM317838), in which case, the charge may be laid only after the investigation is complete.
 
 <a id="DLM317584"></a>
 
@@ -4215,13 +4303,13 @@ A charge in respect of a disciplinary offence is laid when a staff member gives 
 
 <a id="DLM317585"></a>
 
-###### Prisoner to be given other information
+##### Prisoner to be given other information
 
 <a id="DLM317586"></a>
 
 #### 7
 
-A prisoner who is charged with a disciplinary offence must be given, in a separate document from the notice referred to in clause [6](#DLM317584), a written notice that includes the information specified in clause [8](#DLM317587) either—
+A prisoner who is charged with a disciplinary offence must be given, in a separate document from the notice referred to in [clause 6](#DLM317584), a written notice that includes the information specified in [clause 8](#DLM317587) either—
 
 - (a) at the same time as the charge is laid; or
 - (b) reasonably promptly after the charge is laid.
@@ -4230,25 +4318,25 @@ A prisoner who is charged with a disciplinary offence must be given, in a separa
 
 #### 8
 
-The information referred to in clause [7](#DLM317586) is a statement that,—
+The information referred to in [clause 7](#DLM317586) is a statement that,—
 
-- (a) if the charge was not laid within 7 days after the date on which a staff member became aware of the act or omission alleged to constitute a disciplinary offence, the prisoner may apply under clause [10](#DLM317591) for the charge to be dismissed; and
-- (b) if the charge is to be heard by a hearing adjudicator, the prisoner may apply under clause [11](#DLM317592) for the charge to be dismissed if—
+- (a) if the charge was not laid within 7 days after the date on which a staff member became aware of the act or omission alleged to constitute a disciplinary offence, the prisoner may apply under [clause 10](#DLM317591) for the charge to be dismissed; and
+- (b) if the charge is to be heard by a hearing adjudicator, the prisoner may apply under [clause 11](#DLM317592) for the charge to be dismissed if—
   - (i) the disciplinary hearing has not been adjourned, and the charge has not been heard within 14 days of being laid; or
   - (ii) the disciplinary hearing has been adjourned, and the charge has not been heard within 21 days of being laid; and
 - (c) the prisoner has no right to apply for the charge to be dismissed if it has been referred to a Visiting Justice; and
-- (d) if the alleged offence is an offence against section [129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act and the disciplinary hearing has been adjourned to allow the prisoner to obtain an independent analysis of a urine sample, certain time limits apply before the prisoner may apply to have the charge dismissed; and
-- (e) an inspector may dismiss a charge under clause [10](#DLM317591) only if he or she is satisfied that the failure to lay the charge within the period specified in that clause was unreasonable in the circumstances; and
-- (f) an inspector may dismiss a charge under clause [11](#DLM317592) only if he or she believes that the failure to hear the charge was unreasonable in the circumstances; and
-- (g) subject to Schedule [4](#DLM317505) (which relates to prohibition orders), the prisoner may apply to the manager of the prison to have a person (other than another prisoner or a legal adviser) attend the hearing to be a support person for the prisoner; and
-- (h) if the prisoner calls a witness, he or she must pay the witness' expenses unless the person holding the hearing orders otherwise under clause [39](#DLM317825); and—
+- (d) if the alleged offence is an offence against [section 129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act and the disciplinary hearing has been adjourned to allow the prisoner to obtain an independent analysis of a urine sample, certain time limits apply before the prisoner may apply to have the charge dismissed; and
+- (e) an inspector may dismiss a charge under [clause 10](#DLM317591) only if he or she is satisfied that the failure to lay the charge within the period specified in that clause was unreasonable in the circumstances; and
+- (f) an inspector may dismiss a charge under [clause 11](#DLM317592) only if he or she believes that the failure to hear the charge was unreasonable in the circumstances; and
+- (g) subject to [Schedule 4](#DLM317505) (which relates to prohibition orders), the prisoner may apply to the manager of the prison to have a person (other than another prisoner or a legal adviser) attend the hearing to be a support person for the prisoner; and
+- (h) if the prisoner calls a witness, he or she must pay the witness' expenses unless the person holding the hearing orders otherwise under [clause 39](#DLM317825); and
 - (i) provides information on the procedure that will be followed at the disciplinary hearing; and
 - (j) explains the prisoner's right to seek legal assistance and legal representation at his or her own cost; and
-- (k) the hearing may be delayed if clause [50](#DLM317838) applies.
+- (k) the hearing may be delayed if [clause 50](#DLM317838) applies.
 
 <a id="DLM317588"></a>
 
-###### Charge to be heard reasonably promptly
+##### Charge to be heard reasonably promptly
 
 <a id="DLM317589"></a>
 
@@ -4258,7 +4346,7 @@ Every charge in respect of a disciplinary offence must be heard reasonably promp
 
 <a id="DLM317590"></a>
 
-###### Charges may be dismissed in certain cases
+##### Charges may be dismissed in certain cases
 
 <a id="DLM317591"></a>
 
@@ -4279,34 +4367,34 @@ A prisoner charged with a disciplinary offence may apply to an inspector for the
 
 #### 12
 
-Clauses [9 to 11](#DLM317589) are subject to clause [50](#DLM317838).
+[Clauses 9 to 11](#DLM317589) are subject to [clause 50](#DLM317838).
 
 <a id="DLM317594"></a>
 
 #### 13
 
-Clause [14](#DLM317595) applies if—
+[Clause 14](#DLM317595) applies if—
 
-- (a) a prisoner has been charged with a disciplinary offence against section [129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) or section [130(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296505) of the Act; and
+- (a) a prisoner has been charged with a disciplinary offence against [section 129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) or [section 130(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296505) of the Act; and
 - (b) a disciplinary hearing has been adjourned to allow the prisoner to obtain an independent analysis of a urine sample.
 
 <a id="DLM317595"></a>
 
 #### 14
 
-If this clause applies, the prisoner may not apply to an inspector under clause [11](#DLM317592) unless 15 days or more have elapsed since the prisoner provided the hearing adjudicator responsible with the result of the independent analysis.
+If this clause applies, the prisoner may not apply to an inspector under [clause 11](#DLM317592) unless 15 days or more have elapsed since the prisoner provided the hearing adjudicator responsible with the result of the independent analysis.
 
 <a id="DLM317596"></a>
 
 #### 15
 
-An inspector must not dismiss a charge, on an application under clause [10](#DLM317591), unless satisfied that the failure to lay the charge within the period specified in that clause was unreasonable in the circumstances.
+An inspector must not dismiss a charge, on an application under [clause 10](#DLM317591), unless satisfied that the failure to lay the charge within the period specified in that clause was unreasonable in the circumstances.
 
 <a id="DLM317597"></a>
 
 #### 16
 
-An inspector must not dismiss a charge, on an application under clause [11](#DLM317592), unless satisfied that the failure to hear the charge within the period specified in clause [11](#DLM317592) was unreasonable in the circumstances.
+An inspector must not dismiss a charge, on an application under [clause 11](#DLM317592), unless satisfied that the failure to hear the charge within the period specified in clause 11 was unreasonable in the circumstances.
 
 <a id="DLM317598"></a>
 
@@ -4321,11 +4409,11 @@ A prisoner who has applied for legal representation in respect of a charge laid 
 
 #### 18
 
-An inspector must not dismiss a charge under clause [17](#DLM317598) unless satisfied that the failure to advise the prisoner of the referral within the period specified in that clause was unreasonable in the circumstances.
+An inspector must not dismiss a charge under [clause 17](#DLM317598) unless satisfied that the failure to advise the prisoner of the referral within the period specified in that clause was unreasonable in the circumstances.
 
 <a id="DLM317800"></a>
 
-###### Assistance before hearing
+##### Assistance before hearing
 
 <a id="DLM317801"></a>
 
@@ -4340,7 +4428,7 @@ If a prisoner detained in a prison is preparing his or her defence in respect of
 
 #### 20
 
-Clause [19(b)](#DLM317801) is subject to Schedule [4](#DLM317505) (which relates to prohibition orders).
+[Clause 19(b)](#DLM317801) is subject to [Schedule 4](#DLM317505) (which relates to prohibition orders).
 
 <a id="DLM317803"></a>
 
@@ -4359,7 +4447,7 @@ The department is not liable for the cost of any legal assistance incurred—
 
 <a id="DLM317805"></a>
 
-###### Prisoner must attend disciplinary hearing
+##### Prisoner must attend disciplinary hearing
 
 <a id="DLM317806"></a>
 
@@ -4375,7 +4463,7 @@ The person conducting the hearing must use his or her best endeavours to ensure 
 
 <a id="DLM317808"></a>
 
-###### Staff members may conduct prosecutions
+##### Staff members may conduct prosecutions
 
 <a id="DLM317809"></a>
 
@@ -4388,7 +4476,7 @@ A charge in respect of a disciplinary offence may be prosecuted by any staff mem
 
 <a id="DLM317810"></a>
 
-###### Prisoner may have support person present at disciplinary hearing
+##### Prisoner may have support person present at disciplinary hearing
 
 <a id="DLM317811"></a>
 
@@ -4400,13 +4488,13 @@ A prisoner detained in a prison who is charged with a disciplinary offence may a
 
 #### 27
 
-Clause [26](#DLM317811) does not affect the ability of a prisoner to apply to be legally represented at the hearing of a disciplinary offence.
+[Clause 26](#DLM317811) does not affect the ability of a prisoner to apply to be legally represented at the hearing of a disciplinary offence.
 
 <a id="DLM317813"></a>
 
 #### 28
 
-Clause [26](#DLM317811) is subject to Schedule [4](#DLM317505) (which relates to prohibition orders).
+[Clause 26](#DLM317811) is subject to [Schedule 4](#DLM317505) (which relates to prohibition orders).
 
 <a id="DLM317814"></a>
 
@@ -4422,7 +4510,7 @@ Any expenses incurred by a support person in attending a disciplinary hearing mu
 
 <a id="DLM317816"></a>
 
-###### Hearing of charge
+##### Hearing of charge
 
 <a id="DLM317817"></a>
 
@@ -4450,7 +4538,7 @@ If the prisoner pleads not guilty and, after hearing all the evidence, the perso
 
 #### 34
 
-If the prisoner pleads guilty or is found guilty, the person holding the hearing, subject to clause [35](#DLM317821), may impose on the prisoner a penalty under section [137](../../../act/public/2004/50-corrections-act-2004.md#DLM296512) of the Act (if the person is a Visiting Justice) or section [133](../../../act/public/2004/50-corrections-act-2004.md#DLM296508) (if the person is a hearing adjudicator) of the Act.
+If the prisoner pleads guilty or is found guilty, the person holding the hearing, subject to [clause 35](#DLM317821), may impose on the prisoner a penalty under [section 137](../../../act/public/2004/50-corrections-act-2004.md#DLM296512) of the Act (if the person is a Visiting Justice) or [section 133](../../../act/public/2004/50-corrections-act-2004.md#DLM296508) (if the person is a hearing adjudicator) of the Act.
 
 <a id="DLM317821"></a>
 
@@ -4474,13 +4562,15 @@ If a penalty is imposed on a prisoner as a result of a disciplinary hearing, the
 
 #### 37
 
-After the recording of any information required by clause [36](#DLM317822), the manager of a prison must reasonably promptly—
+After the recording of any information required by [clause 36](#DLM317822), the manager of a prison must reasonably promptly—
 
 - (a) forward a copy of the information recorded to the chief executive; and
 - (b) give the prisoner a copy of the finding and reasons; and
 - (c) notify the prisoner's commanding officer of the finding and reasons, if the prisoner is a service prisoner.
 
-Witness expenses
+<a id="DLM1757528"></a>
+
+##### Witness expenses
 
 <a id="DLM317824"></a>
 
@@ -4497,7 +4587,9 @@ However, the person holding the disciplinary hearing may order that a prisoner i
 - (a) the prisoner or the witness is transferred to another prison on or after the charge is laid; or
 - (b) it is unjust for the prisoner to meet those expenses in the circumstances.
 
-Adjournment of disciplinary hearings
+<a id="DLM1757529"></a>
+
+##### Adjournment of disciplinary hearings
 
 <a id="DLM317826"></a>
 
@@ -4513,7 +4605,7 @@ A person who is holding a disciplinary hearing must adjourn the disciplinary hea
 
 - (a) he or she is satisfied that the prisoner who is charged with the disciplinary offence has not had a proper opportunity to prepare his or her defence; or
 - (b) he or she is satisfied that a material witness is not available to give evidence at the disciplinary hearing; or
-- (c) the prisoner is charged with a disciplinary offence against section [129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) or section [130(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296505) of the Act and the prisoner wishes to obtain an independent analysis of a urine sample.
+- (c) the prisoner is charged with a disciplinary offence against [section 129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) or [section 130(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM296505) of the Act and the prisoner wishes to obtain an independent analysis of a urine sample.
 
 <a id="DLM317828"></a>
 
@@ -4535,13 +4627,13 @@ If a hearing is held by way of telephone conference, electronic device, or video
 
 <a id="DLM317831"></a>
 
-###### Notification of right of appeal
+##### Notification of right of appeal
 
 <a id="DLM317832"></a>
 
 #### 45
 
-A hearing adjudicator who finds a prisoner guilty of a disciplinary offence must promptly give the prisoner written notice of his or her right to request that the decision be referred by way of appeal to a Visiting Justice under section [136](../../../act/public/2004/50-corrections-act-2004.md#DLM296511) of the Act.
+A hearing adjudicator who finds a prisoner guilty of a disciplinary offence must promptly give the prisoner written notice of his or her right to request that the decision be referred by way of appeal to a Visiting Justice under [section 136](../../../act/public/2004/50-corrections-act-2004.md#DLM296511) of the Act.
 
 <a id="DLM317833"></a>
 
@@ -4554,13 +4646,13 @@ The department is not liable for the cost of any legal assistance incurred—
 
 <a id="DLM317834"></a>
 
-###### Punishment
+##### Punishment
 
 <a id="DLM317835"></a>
 
 #### 47
 
-No penalty under section [133](../../../act/public/2004/50-corrections-act-2004.md#DLM296508) or [137](../../../act/public/2004/50-corrections-act-2004.md#DLM296512) of the Act may be imposed on a prisoner charged with a disciplinary offence unless—
+No penalty under [section 133](../../../act/public/2004/50-corrections-act-2004.md#DLM296508) or [137](../../../act/public/2004/50-corrections-act-2004.md#DLM296512) of the Act may be imposed on a prisoner charged with a disciplinary offence unless—
 
 - (a) a disciplinary hearing is held; and
 - (b) either the prisoner pleads guilty to the disciplinary offence or the prisoner is found guilty of that offence.
@@ -4571,7 +4663,7 @@ No penalty under section [133](../../../act/public/2004/50-corrections-act-2004.
 
 If a prisoner is charged with a disciplinary offence and is awaiting a disciplinary hearing,—
 
-- (a) the prisoner retains the minimum entitlements referred to in section [69](../../../act/public/2004/50-corrections-act-2004.md#DLM295489) of the Act; and
+- (a) the prisoner retains the minimum entitlements referred to in [section 69](../../../act/public/2004/50-corrections-act-2004.md#DLM295489) of the Act; and
 - (b) the prisoner must not be punished at any time before the disciplinary hearing has concluded.
 
 <a id="DLM317837"></a>
@@ -4584,20 +4676,20 @@ No prisoner may be punished more than once for the same disciplinary offence.
 
 #### 50
 
-Despite clause [34](#DLM317820), a person holding a hearing must not make a decision as to whether a disciplinary charge against a prisoner is proven if—
+Despite [clause 34](#DLM317820), a person holding a hearing must not make a decision as to whether a disciplinary charge against a prisoner is proven if—
 
 - (a) the prisoner has been charged with a criminal offence relating to the same incident that gave rise to the alleged disciplinary offence; or
-- (b) the manager is awaiting advice from the police as to whether the prisoner will be charged with a criminal offence relating to that incident.
+- (b) the manager is awaiting advice from the Police as to whether the prisoner will be charged with a criminal offence relating to that incident.
 
 <a id="DLM317839"></a>
 
 #### 51
 
-A disciplinary hearing in respect of a prisoner to whom clause [50](#DLM317838) applies may be continued only if the police notify the manager of the prison that the prisoner will not be charged with a criminal offence.
+A disciplinary hearing in respect of a prisoner to whom [clause 50](#DLM317838) applies may be continued only if the Police notify the manager of the prison that the prisoner will not be charged with a criminal offence.
 
 <a id="DLM317840"></a>
 
-###### Legal representation
+##### Legal representation
 
 <a id="DLM317841"></a>
 
@@ -4612,77 +4704,167 @@ Where an application for legal representation has been accepted—
 
 #### 53
 
-A hearing adjudicator who makes a decision declining a prisoner' s application for legal representation must promptly give the prisoner written notice of the prisoner's right to appeal that decision to a Visiting Justice.
+A hearing adjudicator who makes a decision declining a prisoner's application for legal representation must promptly give the prisoner written notice of the prisoner's right to appeal that decision to a Visiting Justice.
 
 <a id="DLM317843"></a>
 
 ## Schedule 8 Drug and alcohol testing forms
 
-rr 133, 139, 140
+[rr 133](#DLM317002), [139](#DLM317008), [140](#DLM317009)
 
 <a id="DLM317844"></a>
 
 ### 1 Information to prisoner supplying urine sample
 
-r 133
+[r 133](#DLM317002)
 
-![Image](53-corrections-regulations-2005/reg_nzl_pub.2005_053_end_sch.8_frm.1_gph.118_v1.jpg)
+[Section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097), Corrections Act 2004
 
-![Image](53-corrections-regulations-2005/reg_nzl_pub.2005_053_end_sch.8_frm.1_gph.119_v1.jpg)
+*Name*:  \_\_\_\_  *PRN*:  \_\_\_\_
 
-![Image](53-corrections-regulations-2005/reg_nzl_pub.2005_053_end_sch.8_frm.1_gph.120_v1.jpg)
+*Driver licence No*:  \_\_\_\_
+
+- (1) You are required to give a sample of urine under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Corrections Act 2004 (the **Act**).
+
+  |  |  |
+  | --- | --- |
+  | REASON FOR TEST |  |
+  | \*( ) | **Random** |
+  | Your name has been selected under— |  |
+  | \*( ) | - (a) the general random testing programme; or |
+  | \*( ) | - (b) the temporary release and removal programme; or |
+  | \*( ) | - (c) the identified drug user (IDU) programme; or |
+
+  |  |  |
+  | --- | --- |
+  | \*( ) | **Reasonable grounds** |
+  | The prison manager, or a staff member authorised for the purpose, believes on reasonable grounds that— |  |
+  | \*( ) | - (a) you have used a drug or consumed alcohol; or |
+  | \*( ) | - (b) while on temporary release under [section 62](../../../act/public/2004/50-corrections-act-2004.md#DLM295478) of the Act, or during any period of temporary removal under that section and in breach of a condition imposed on your release or in respect of your removal, you have used a drug or consumed alcohol,— |
+  | without the authority of a medical officer; or |  |
+
+  |  |  |
+  | --- | --- |
+  | \*( ) | **Voluntary participant** |
+  | \*( ) | You are a voluntary participant in a programme, regime, or custodial arrangement, aimed at reducing drug and alcohol use to which [section 124(2)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act applies. |
+  | \*Tick if applicable. |  |
+
+- (2) The sample will be collected in the presence of 2 or more designated collection officers, or a combination of 1 or more designated collection officers and staff members who are medical officers or nurses.
+- (3) You will be required to provide a sample of at least 30 ml of urine into a sterile container provided to you. You must provide this sample immediately if possible. If you are unable to supply an adequate sample immediately, you will be given up to 3 hours and will be provided with water during that period.
+- (4) You may be required to wash your hands immediately before, or wear gloves while, providing the sample. Failure to do so could result in a charge under [section 128](../../../act/public/2004/50-corrections-act-2004.md#DLM296503) or [section 129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act (disciplinary offence).
+- (5) You may also be required to submit to a search for the purpose of detecting any agent or substance that might be used to tamper with the sample (for example by adulteration or substitution of the sample).
+- (6) Any attempt to adulterate or substitute the sample could result in a charge under [section 128](../../../act/public/2004/50-corrections-act-2004.md#DLM296503) or [section 129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act (disciplinary offence).
+- (7) Not providing an adequate sample could result in a charge under [section 128](../../../act/public/2004/50-corrections-act-2004.md#DLM296503) or [section 129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act of refusing or failing to submit to a test (disciplinary offence).
+- (8) The penalties for tampering with a sample, or for failing or refusing to submit to a test are the same as the penalties for a positive test.
+- (9) The prisoner urine sample form ([form 2](#DLM317848)) will be completed in your presence. You will be asked to sign that form, and you will be given a copy.
+- (10) The sample will be divided into 2 parts by pouring it, in your presence, into 2 sample bottles. These will be known as samples A and B.
+- (11) The 2 samples will be sent to a laboratory where sample A will be tested.
+- (12) Sample A will first be subjected to a screening test. If the screening test shows a positive result the sample will be tested again using a different method to confirm the first result.
+- (13) You will be given a copy of the test result for sample A.
+- (14) You may be charged with an offence against discipline under [section 128](../../../act/public/2004/50-corrections-act-2004.md#DLM296503) or [section 129](../../../act/public/2004/50-corrections-act-2004.md#DLM296504) of the Act if your sample proves positive for drugs and/or alcohol unless it is found that you were authorised to use a drug or consume alcohol by a medical officer.
+- (15) Sample B will be retained by the laboratory in case you want to have an independent test done because you do not agree with the results of the test done on Sample A.
+- (16) You will have 48 hours after being advised of the results of the test done on sample A to elect to have sample B tested independently.
+- (17) You will have to pay in advance for sample B to be tested. You will only be reimbursed if the sample B test results do not uphold the sample A results.
+- (18) You will have 21 days (after the close of the day on which the 48 hours expires) to produce the result of the sample B tests.
+
+\_\_\_\_ <br> Prisoner to sign<br>  \_\_\_\_ <br> Date<br>  \_\_\_\_ <br> Prisoner copy<br>  \_\_\_\_ <br>CPO copy
 
 <a id="DLM317848"></a>
 
 ### 2
 
-r 139
+[r 139](#DLM317008)
 
-![Image](53-corrections-regulations-2005/reg_nzl_pub.2005_053_end_sch.8_frm.2_gph.121_v1.jpg)
+|  |
+| --- |
+| Prisoner urine sample form<br>(Part A) |
 
-![Image](53-corrections-regulations-2005/reg_nzl_pub.2005_053_end_sch.8_frm.2_gph.122_v1.jpg)
+|  |  |
+| --- | --- |
+| Prisoner PRN No: | **Specimen identification No:**<br>(number allotted by laboratory to sample bottles) |
+| Prison ID: |  |
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Names of persons supervising provision of sample:** |  |  |  |
+| \_\_\_\_ | \[*name*\] | \[*signature*\] | \[*designation*\] |
+| \_\_\_\_ | \[*name*\] | \[*signature*\] | \[*designation*\] |
+| \_\_\_\_ | \[*name*\] | \[*signature*\] | \[*designation*\] |
+
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| **Urine specimen:** | Date provided by prisoner:  \_\_\_\_ |  |  | Time:  \_\_\_\_ |
+| Temperature is within the range 90–100°F |  | Y/N | Reason to test:  \_\_\_\_ |  |
+
+|  |  |
+| --- | --- |
+| **Acknowledgment by prisoner:** | I hereby acknowledge that the urine samples accompanying this form are my own |
+| **Prisoner signature:**  \_\_\_\_ |  |
+
+|  |  |
+| --- | --- |
+| **Kit packed and checked by:**  \_\_\_\_  \[*name*\] | \[*signature*\] |
+| (To laboratory)  **Test requested:**  Core drug screen: \_\_\_\_  Other (specify): |  |
+
+|  |
+| --- |
+| Specimen receipt at laboratory<br>(Part B) |
+
+|  |  |
+| --- | --- |
+| **Laboratory reference No:** | **Reject sample if any of the following apply:**<br>\**Tick if applicable* |
+| Kit received/seal broken and contents checked by: | - \*( ) Sample ID on form and bottles do not match<br>- \*( ) Sample unlabelled<br>- \*( ) Signature/s of supervisor/s omitted from sample bottle, security labels, and/or this form<br>- \*( ) Sample bottle/s security label/s broken or shows evidence of tampering<br>- \*( ) Sample temperature not within range<br>- \*( ) Sample show obvious adulteration<br>- \*( ) Sample volume is insufficient |
+|  |  |
+| Name: |  |
+| Date: |  |
+| Signature: |  |
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Reason sample handled | Released by: signature—print name | Received by: signature—print name | Date |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+|  |
+| --- |
+| **Sample A** |
+| Analysis is completed by  \_\_\_\_ \[*name*\] on  \_\_\_\_  \[*date*\] |
+| Result forwarded to prison by  \_\_\_\_  \[*name*\] on  \_\_\_\_  \[*date*\] |
+| Sample destroyed (after 2 months) by  \_\_\_\_  \[*name*\] on  \_\_\_\_  \[*date*\] |
+
+|  |
+| --- |
+| **Sample B** (to be completed for positive results) |
+| Sample stored on  \_\_\_\_  \[*date*\] |
+| Upon prisoner's request, sample dispatched to  \_\_\_\_  \[*name of laboratory*\] for independent analysis |
+| Sample destroyed (after 6 months) by  \_\_\_\_  \[*name*\] on  \_\_\_\_  \[*date*\] |
 
 <a id="DLM317851"></a>
 
 ### 3 Courier collection form
 
-r 140
+[r 140](#DLM317009)
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Officer removing samples from fridge and placing in courier bag (1) | Date removed from fridge (2) | Time (3) | Collection kit numbers (4) | Time courier bag locked (5) | Officer locking courier bag if different from (1) (6) | Date courier bag collected (7) | Time (8) | Courier name print (9) | Courier name sign (10) |
+| Officer removing samples from fridge and placing in courier bag <br>(1) | Date removed from fridge <br>(2) | Time <br>(3) | Collection kit numbers <br>(4) | Time courier bag locked <br>(5) | Officer locking courier bag if different from (1)<br>(6) | Date courier bag collected <br>(7) | Time <br>(8) | Courier name print <br>(9) | Courier name sign <br>(10) |
 |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |
 
-Diane Morcom,
-
-Clerk of the Executive Council.
-
-<a id="DLM317853"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 June 2005, provide rules for—
-
-- • the administration of the corrections system:
-- • the movement of prisoners:
-- • prisoner property and prisoner finances:
-- • the security classification of prisoners:
-- • the segregation of prisoners:
-- • prisoner treatment and welfare:
-- • visits to prisons:
-- • the use of force, non-lethal weapons, and mechanical restraints in prisons:
-- • drug and alcohol testing of prisoners:
-- • discipline and order among prisoners:
-- • internal complaints systems for corrections facilities:
-- • special categories of prisoners:
-- • miscellaneous matters relating to the corrections system.
+Diane Morcom,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -4692,16 +4874,55 @@ Date of notification in *Gazette*: 10 March 2005.
 
 ### 1 General
 
-This is an eprint of the Corrections Regulations 2005. It incorporates all the amendments to the regulations as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Corrections Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 December 2008, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-Policing Act 2008 (2008 No 72): [section 130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Corrections Amendment Regulations 2008](../2008/371-corrections-amendment-regulations-2008.md#DLM1659000) (SR 2008/371)
+
+Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349), [130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383)
 
 Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 27(2)](../../../act/public/2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967975)
 
 Corrections Amendment Regulations (No 3) 2007 (SR 2007/259)
+
+[Corrections Amendment Regulations (No 2) 2007](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442449) (SR 2007/192)
+
+[Corrections Amendment Regulations 2007](../2007/168-corrections-amendment-regulations-2007.md#DLM440463) (SR 2007/168)
