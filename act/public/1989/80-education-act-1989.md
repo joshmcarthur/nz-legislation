@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2008-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2008
+**Version as at:** 1 December 2008
 
 **Assent:** 29 September 1989
 
@@ -6019,37 +6019,16 @@ In this Part of this Act and Schedule [7](#DLM187941) to this Act, unless the co
 
 </details>
 
-**Early childhood service** means—
-
-- (a) a chartered service, as defined in section [308](#DLM187046); and
-- (b) an early childhood centre licensed under section [317](#DLM187327)
-
-<details><summary>Amendment history</summary>
-
-- Early childhood service: this definition was inserted, as from 1 February 2002, by section [25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88). *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions. *See* clause [2(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
-
-</details>
+**early childhood service** means a licensed early childhood service (as defined in [section 309](#DLM187091))
 
 **Employer** means any 1 of the following who employs, or intends to employ, 1 or more teachers or authorised persons in a teaching position
 
 - (a) the Board of Trustees of a state school:
 - (b) the managers of a school registered under section [35A](#DLM178265):
-- (c) the management of an early childhood education and care service
+- (c) the person or body who appoints staff at an early childhood education and care service:
 - (d) the Secretary, in his or her capacity as an employer under section [91N](#DLM180446)
 
-<details><summary>Amendment history</summary>
-
-- Employer: this definition was inserted, as from 1 February 2002, by section [25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88). *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions. *See* clause [2(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
-
-</details>
-
-**Free kindergarten** means an early childhood centre (as defined in section [308](#DLM187046)) controlled by a free kindergarten association founded for the purpose of establishing and maintaining a kindergarten or kindergartens.
-
-<details><summary>Amendment history</summary>
-
-- Free kindergarten: this definition was inserted, as from 1 February 2002, by section [25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88). *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions. *See* clause [2(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
-
-</details>
+**Free kindergarten** means an early childhood education and care centre (as defined in [section 309](#DLM187091)) controlled by a free kindergarten association founded for the purpose of establishing and maintaining a kindergarten or kindergartens.
 
 **General education system** means the system of education provided in—
 
@@ -6183,6 +6162,17 @@ satisfactorily completed by the person during the 5 years before that time
 
 </details>
 
+<details><summary>Amendment history</summary>
+
+- Section 120 **early childhood service**: substituted, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Early childhood service: this definition was inserted, as from 1 February 2002, by section [25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88). *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions. *See* clause [2(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
+- Employer: this definition was inserted, as from 1 February 2002, by section [25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88). *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions. *See* clause [2(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
+- Section 120 **employer** paragraph (c): substituted, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Free kindergarten: this definition was inserted, as from 1 February 2002, by section [25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88). *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions. *See* clause [2(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
+- Section 120 **free kindergarten**: amended, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
+
 ### Restrictions on appointment and employment of teaching staff
 
 <details><summary>Amendment history</summary>
@@ -6236,7 +6226,7 @@ satisfactorily completed by the person during the 5 years before that time
 
 - (a) The period or periods for which that person has already during that year been employed by the employer in a teaching position or positions; and
 - (b) Any period or periods (of which the employer is aware) for which that person has already during that year been employed by any other employer in a teaching position or positions; and
-- (c) Any period or periods (of which the employer is aware) for which that person has during that year been employed as a teacher by the management of an early childhood education and care service,—
+- (c) Any period or periods (of which the employer is aware) for which that person has during that year been employed as a teacher by the employer at an early childhood education and care service,—
 
 is not less than the period specified in subsection [(4)](#DLM181148) of this section.
 
@@ -6253,6 +6243,7 @@ each being a half-day on which the school or early childhood education and care 
 
 - Sections 120A and 120B were inserted, as from 1 January 1997, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) Education Amendment Act 1996 (1996 No 98).
 - Section 120B was amended, as from 1 February 2002, by section [82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88) by substituting the word “employer” for the words “school authority” and “authority”, wherever they appear. *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions. *See* clause [2(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
+- Section 120B(3)(c): amended, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Subsection (3)(c) was amended, as from 1 February 2002, by section [82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88) by substituting “education and care service” for “centre that is a kindergarten for the purposes of section 315(1) of this Act”. *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions. *See* clause [2(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
 - Subsection (4) was amended, as from 1 February 2002, by section [82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88) by substituting the words “early childhood education and care service” for the word “kindergarten”. *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions. *See* clause [2(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
 - Subsection (4)(b) was amended, as from 17 May 2006, by section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) Education Amendment Act 2006 (2006 No 19) by substituting the words “Teachers Council” for the word “Board”.
@@ -6893,13 +6884,13 @@ The management of any registered early childhood centre (other than a free kinde
 - (h) Being a person who holds neither a practising certificate nor a limited authority to teach, in any calendar year continues in the employment of an employer in a teaching position after the sum of—
   - (i) The period or periods for which that person has already during that year been employed by the employer in a teaching position or positions; and
   - (ii) Any period or periods for which that person has already during that year been employed by any other employer in a teaching position or positions; and
-  - (iii) Any period or periods for which that person has during that year been employed as a teacher by the management of an early childhood education and care service,—
+  - (iii) Any period or periods for which that person has during that year been employed as a teacher by the employer at an early childhood education and care service,—
 
   is not less than 20 half-days, or any greater number of half-days the Teachers Council has allowed that person (each being a half-day on which a school or early childhood education and care service at which the person was then employed was open for instruction); or
 
-- (i) Being a person who holds neither a practising certificate nor a limited authority to teach, in any calendar year continues in the employment of the management of a early childhood education and care service as a teacher after the sum of—
-  - (i) The period or periods for which that person has already during that year been employed by the management as a teacher; and
-  - (ii) Any period or periods for which that person has already during that year been employed by the management of any other early childhood education and care service as a teacher; and
+- (i) Being a person who holds neither a practising certificate nor a limited authority to teach, in any calendar year continues in the employment of the employer at an early childhood education and care service as a teacher after the sum of—
+  - (i) The period or periods for which that person has already during that year been employed by the employer as a teacher; and
+  - (ii) Any period or periods for which that person has already during that year been employed by an employer at any other early childhood education and care service as a teacher; and
   - (iii) Any period or periods for which that person has during that year been employed in a teaching position by the employer at a state school,—
 
   is not less than 20 half-days, or any greater number of half-days the Teachers Council has allowed that person (each being a half-day on which an early childhood education and care service or school at which the person was then employed was open for instruction).
@@ -6918,8 +6909,12 @@ The management of any registered early childhood centre (other than a free kinde
 - Subsection (1)(g) was repealed, as from 1 February 2002, by section [34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88). *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions. *See* clause [2(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
 - Subsection (1)(h) was amended, as from 1 February 2002, by section [82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88) by substituting the words “an employer” for the words “a school authority”, and by substituting the words “early childhood education and care service” for the word “kindergarten”. *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions. *See* clause [2(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
 - Subsection (1)(h)(i) and (ii) were amended, as from 1 February 2002, by section [82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88) by substituting the word “employer” for the words “school authority” in both places where they occur. *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions. *See* clause [2(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
+- Section 137(1)(h)(iii): amended, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Subsection (1)(h)(iii) was amended, as from 1 February 2002, by section [82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88) by substituting the words “education and care service” for the words “centre that is a kindergarten for the purposes of section 315(1) of this Act”. *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions. *See* clause [2(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
+- Section 137(1)(i): amended, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Subsection (1)(i) was amended, as from 1 February 2002, by section [82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88) by substituting the words “early childhood education and care service” for the word “free kindergarten” in both places where they appear, and by substituting the words “an early childhood education and care service” for the words “a kindergarten”. *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions. *See* clause [2(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
+- Section 137(1)(i)(i): amended, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 137(1)(i)(ii): amended, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Subsection (1)(i)(iii) was amended, as from 1 February 2002, by section [82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88) by substituting the words “employer at a state school” for the words “school authority (within the meaning of section 2 of this Act) of a state school (within the meaning of that section)”. *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions. *See* clause [2(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
 - Subsection (2) was inserted, as from 1 February 2002, by section [34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88). *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions. *See* clause [2(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
 - Section 137 was amended, as from 1 February 2002, by section [82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88) by substituting the words “Teachers Council” for the words “Registration Board” wherever they appear. *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions. *See* clause [2(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
@@ -7809,29 +7804,35 @@ The Council must from time to time appoint a chief executive, on terms and condi
 
 <a id="DLM182021"></a>
 
-#### 139A No corporal punishment in early childhood centres or registered schools
+#### 139A No corporal punishment in early childhood services or registered schools
 
 (1) No person who—
 
 - (a) Is employed by a Board (within the meaning of section 2(1) of this Act) at or in respect of a school or institution administered by the Board; or
 - (b) Is employed by the managers (within the meaning of section [35A(1)](#DLM178265) of this Act) of a private school at or in respect of the school; or
-- (c) Is employed by the management of an early childhood centre (within the meaning of section [308(1)](#DLM187046) of this Act) at or in respect of the centre; or
-- (d) Owns, manages, or controls an early childhood centre (within the meaning of section [308(1)](#DLM187046) of this Act),—
+- (c) is employed at an early childhood service (as defined in [section 309](#DLM187091)); or
+- (d) owns, manages, or controls an early childhood service (as so defined),—
 
-shall use force, by way of correction or punishment, towards any student or child enrolled at or attending the school, institution, or centre.
+shall use force, by way of correction or punishment, towards any student or child enrolled at or attending the school, institution, or service.
 
 (2) No person who is supervising or controlling—
 
 - (a) On behalf of a Board (within the meaning of section [2(1)](#DLM175965) of this Act) any student enrolled at or attending a school or institution administered by the Board; or
 - (b) On behalf of the managers (within the meaning of section [35A(1)](#DLM178265) of this Act) of a private school any student enrolled at or attending the school; or
-- (c) On behalf of the management of an early childhood centre (within the meaning of section [308(1)](#DLM187046) of this Act) any child enrolled at or attending the centre,—
+- (c) on behalf of the service provider of an early childhood service (as defined in [section 309](#DLM187091)) any child enrolled at or attending the service,—
 
 shall use force, by way of correction or punishment, towards the student or child.
 
 <details><summary>Amendment history</summary>
 
 - Section 139A was inserted, as from 23 July 1990, by section [28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
-- Subsections (1) and (2) were amended, as from 21 June 2007, by section [6(2)](../2007/18-crimes-substituted-section-59-amendment-act-2007.md#DLM407673) Crimes (Substituted Section 59) Amendment Act 2007 (2007 No 18) by omitting “, unless that person is a guardian of the student or child”.
+- Section 139A heading: amended, on 1 December 2008, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139A(1): amended, on 1 December 2008, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Subsection(1) was amended, as from 21 June 2007, by section [6(2)](../2007/18-crimes-substituted-section-59-amendment-act-2007.md#DLM407673) Crimes (Substituted Section 59) Amendment Act 2007 (2007 No 18) by omitting “, unless that person is a guardian of the student or child”.
+- Section 139A(1)(c): substituted, on 1 December 2008, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139A(1)(d): substituted, on 1 December 2008, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Subsection (2) was amended, as from 21 June 2007, by section [6(2)](../2007/18-crimes-substituted-section-59-amendment-act-2007.md#DLM407673) Crimes (Substituted Section 59) Amendment Act 2007 (2007 No 18) by omitting “, unless that person is a guardian of the student or child”.
+- Section 139A(2)(c): substituted, on 1 December 2008, by [section 26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -7995,10 +7996,10 @@ to the Department of Education, or to the Director-General or Director of Educat
 (1) The Secretary may, by written notice to—
 
 - (a) The Board of any state school (within the meaning of section 2(1) of this Act); or
-- (b) The management of any chartered care arranger or early childhood centre (within the meaning of section [308(1)](#DLM187046) of this Act); or
+- (b) the service provider who operates any licensed early childhood service (within the meaning of [section 309](#DLM187091)) or any certificated playgroup; or
 - (c) The managers (within the meaning of section [35A(1)](#DLM178265) of this Act) of any private school registered under that section,—
 
-require the Board, management, or managers to give the Secretary, within a time specified in the notice, any information specified in the notice; and the Board, management, or managers shall within that time give the Secretary in writing all information so required that is reasonably necessary or desirable for the Secretary to have for the proper administration of this Act.
+require the Board, service provider, or managers to give the Secretary, within a time specified in the notice, any information specified in the notice; and the Board, service provider, or managers shall within that time give the Secretary in writing all information so required that is reasonably necessary or desirable for the Secretary to have for the proper administration of this Act.
 
 (1A) Information required by the Secretary under this section that identifies individuals may be used only for the following purposes:
 
@@ -8018,7 +8019,9 @@ is relevant to the question of whether or not a registered school is efficient.
 
 - Section 144A was inserted, as from 23 July 1990, by section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
 - The heading to section 144A was amended, as from 25 October 2001, by section [38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88) by substituting the words “proper administration of the Act” for the words “statistical purposes”. *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions.
+- Section 144A(1): amended, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Subsection (1) was amended, as from 25 October 2001, by section [38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88) by substituting the word “information” for the words “statistical information (not being information that identifies, or discloses information about, any individual person)”. *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions.
+- Section 144A(1)(b): substituted, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Subsection (1A) was inserted, as from 25 October 2001, by section [38(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88). *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions.
 - Subsection (2) was amended, as from 25 October 2001, by section [38(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88) by omitting the word “statistical”, and by repealing paragraph (b). *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions.
 
@@ -16408,100 +16411,39 @@ in respect of the payment to that person of an allowance or benefit, or the paym
 
 <a id="DLM187044"></a>
 
-## Part 26 Early childhood education, and home-based care
+## Part 26 Early childhood education and care
 
 <details><summary>Amendment history</summary>
 
+- Part 26: substituted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Part 26 (comprising sections 308 to 319) was inserted, as from 23 July 1990, by section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+
+</details>
+
+### Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
 <a id="DLM187046"></a>
 
-#### 308 Interpretation
+#### 308 Overview
 
-(1) In this Part of this Act, unless the context otherwise requires,—
+This Part—
 
-**Care arranger** means a body, agency, or person who or that arranges or offers to arrange the education or care of children under 6 in their own homes or the homes of the people providing the education or care
-
-**Charter** means a charter of objectives and practices approved under this Part of this Act; and, in relation to a chartered service, means the charter approved for that service
-
-**Chartered care arranger** means a care arranger for which a charter is in force
-
-**Chartered early childhood centre** means an early childhood centre for which a charter is in force
-
-**Chartered service** means a service for which a charter is in force
-
-**Chief Review Officer** means the chief executive of the Education Review Office
-
-**Early childhood centre**, subject to subsections [(2) to (4)](#DLM187046) of this section, means premises used (exclusively, mainly, or regularly) for the education or care of 3 or more children (not being children of the persons providing the education or care) under 6—
-
-- (a) By the day or part of a day; but
-- (b) Not for any continuous period of more than 7 days:
+- (a) requires the licensing of service providers who operate early childhood education and care centres; and
+- (b) allows, but does not require, the licensing of service providers who provide a home-based education and care service or a hospital-based education and care service; and
+- (c) allows, but does not require, playgroups to be certificated; and
+- (d) provides for the funding of licensed early childhood services and certificated playgroups; and
+- (e) provides for the regulation of licensed early childhood services and certificated playgroups; and
+- (f) provides for a range of other matters generally in relation to early childhood education and care, including administration, curriculum, police vetting of employees, powers of entry, and offences.
 
 <details><summary>Amendment history</summary>
 
-- Early childhood centre: this definition was amended, as from 1 January 1992, by section [31(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) Education Amendment Act (No 4) 1991 (1991 No 136) by substituting the expression “subsections (2) to (4)” for the expression “subsection (2)”.
-
-</details>
-
-**Management**,—
-
-- (a) In relation to an early childhood centre, means the person or people having control of the centre; and
-- (b) In relation to a care arranger, means the care arranger:
-
-**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Part of this Act
-
-<details><summary>Amendment history</summary>
-
-- Minister and Ministry: these definitions were substituted, as from 1 January 1992, by section [2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) Education Amendment Act (No 4) 1991 (1991 No 136).
-
-</details>
-
-**Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Part of this Act
-
-<details><summary>Amendment history</summary>
-
-- Minister and Ministry: these definitions were substituted, as from 1 January 1992, by section [2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) Education Amendment Act (No 4) 1991 (1991 No 136).
-
-</details>
-
-**Review officer** means an employee of the Education Review Office
-
-**Secretary** means the chief executive of the Ministry
-
-**Service** means an early childhood centre or care arranger.
-
-(2) Subject to subsections [(3) to (4)](#DLM187046) of this section, premises of the following kind are not early childhood centres:
-
-- (a) Registered schools (within the meaning of section 2(1) of this Act):
-- (b) Residences within the meaning of section 2(1) of the [Children, Young Persons, and Their Families Act 1989](24-children-young-persons-and-their-families-act-1989.md#DLM147087):
-- (c) *\[Repealed\]*
-- (d) Institutions under the control of the Ministry of Health or a district health board established by or under section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md):
-- (e) hospital care institutions within the meaning of section [58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974):
-- (f) *\[Repealed\]*
-- (g) Children's health camps operated by Children's Health Camps—The New Zealand Foundation for Child and Family Health and Development:
-- (h) Premises where all the children are members of the one family in the care of a guardian, step-parent, grandparent, brother, sister, uncle, or aunt, (whether by blood or by marriage):
-- (i) Premises of a kind or description for the time being declared by the Minister by notice in the *Gazette* not to be early childhood centres.
-
-(3) Premises that are—
-
-- (a) Within premises of a kind described in subsection [(2)](#DLM187046) of this section; and
-- (b) Used (exclusively, mainly, or regularly) for the education or care of 3 or more children under 6 of staff of those premises,—
-
-are early childhood centres.
-
-(3A) Premises that are—
-
-- (a) Within premises under the control of the Ministry of Health or a district health board established by or under section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); and
-- (b) Used (exclusively, mainly, or regularly) for the education or care of 3 or more children under 6,—
-
-are early childhood centres.
-
-(4) An early childhood centre may (subject to this Act) be operated within the premises of a registered school; and its status as an early childhood centre is not affected by the fact of its being operated within those premises.
-
-<details><summary>Amendment history</summary>
-
+- Section 308: substituted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Part 26 (comprising sections 308 to 319) was inserted, as from 23 July 1990, by section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
 - Subsection (2) was amended, as from 1 January 1992, by section [31(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) Education Amendment Act (No 4) 1991 (1991 No 136) by substituting the expression “(3) to (4)” for the expression “(3) and (4)”.
 - Subsection (2)(c) was repealed, as from 1 October 2002, by section [58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) Health and Disability Services (Safety) Act 2001 (2001 No 93). *See* section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of that Act for transitional provisions.
@@ -16521,80 +16463,152 @@ are early childhood centres.
 
 ### Funding
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
+
 <a id="DLM187091"></a>
 
-#### 309 Bulk funding of chartered services
+#### 309 Interpretation
 
-(1) In each year—
+In this Part, unless the context otherwise requires,—
 
-- (a) The management of every chartered early childhood centre—
-  - (i) Shall be paid general grants; and
-  - (ii) May be paid one or more capital accommodation grants; and
-- (b) The management of any chartered care arranger—
-  - (i) May be paid general grants; and
-  - (ii) May be paid one or more capital accommodation grants,—
+**early childhood education and care centre** has the meaning set out in [section 310](#DLM187093)
 
-out of public money appropriated by Parliament.
+**early childhood service** means an early childhood education and care centre, home-based education and care service, or hospital-based education and care service
 
-(2) Subject to subsection [(3)](#DLM187091) of this section, the amount of every grant shall be determined by the Minister.
+**foreign student** has the same meaning as in [section 2(1)](#DLM175965)
 
-(3) The Minister may from time to time determine means by which the amounts of grants may be calculated or ascertained; and—
+**home-based education and care service** means the provision of education or care, for gain or reward, to fewer than 5 children under the age of 6 (in addition to any child enrolled at school who is the child of the person who provides education or care), in—
 
-- (a) Different means may be determined in respect of—
-  - (i) Grants of different classes or descriptions:
-  - (ii) Chartered services of different classes or descriptions; and
-- (b) The amount of any grant may be determined accordingly; but
-- (c) Nothing in this subsection limits or affects the Minister's power under subsection [(2)](#DLM187091) of this section to determine the amount of any grant.
+- (a) their own home; or
+- (b) the home of the person providing the education or care; or
+- (c) any other home nominated by the parents of the children
 
-(4) Any grant may be paid—
+**hospital-based education and care service** means the provision of education or care to 3 or more children under the age of 6 who are also receiving health services within premises under the control of the Ministry of Health or a district health board established by or under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
-- (a) Unconditionally, or subject to any conditions the Minister specifies in writing when the grant is paid or earlier:
-- (b) To be used for any purpose the management thinks fit, or for only such purposes as the Minister specifies in writing when the grant is paid or earlier.
+**licensed early childhood education and care centre** means an early childhood education and care centre in respect of which the service provider holds a current licence issued under regulations made under [section 317](#DLM187327)
 
-(5) The management shall ensure that—
+**licensed early childhood service** means an early childhood service in respect of which the service provider holds a current licence issued under regulations made under [section 317](#DLM187327)
 
-- (a) Where a grant has been paid subject to conditions, the conditions are complied with; and
-- (b) Where a grant has been paid to be used only for purposes specified by the Minister under subsection [(4)(b)](#DLM187091) of this section, the grant is used only for those purposes.
+**licensed home-based education and care service** means a home-based education and care service in respect of which the service provider holds a current licence issued under regulations made under [section 317](#DLM187327)
+
+**licensed hospital-based education and care service** means a. hospital-based education and care service in respect of which the service provider holds a current licence issued under regulations made under [section 317](#DLM187327)
+
+**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
+
+**Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
+
+**playgroup** means a group that meets on a regular basis to facilitate children's play and in respect of which—
+
+- (a) no child attends for more than 4 hours on any day; and
+- (b) more than half the children attending on any occasion have a parent or caregiver present in the same play area at the same time
+
+**Secretary** means the chief executive of the Ministry
+
+**service provider** means each of the following
+
+- (a) in relation to an early childhood education and care centre, the body, agency, or person who or that operates the centre:
+- (b) in relation to a home-based education and care service, the body, agency, or person who or that arranges, or offers to arrange, that education or care:
+- (c) in relation to a hospital-based education and care service, the body, agency, or person who or that provides that education or care:
+- (d) in relation to a playgroup, the person or persons who operate the playgroup.
 
 <details><summary>Amendment history</summary>
 
+- Section 309: substituted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Part 26 (comprising sections 308 to 319) was inserted, as from 23 July 1990, by section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
 <a id="DLM187093"></a>
 
-#### 310 Loans to chartered services
+#### 310 Meaning of early childhood education and care centre
 
-The Minister may, on any terms and conditions the Minister thinks fit, lend to the management of any chartered service public money appropriated by Parliament for the purpose.
+(1) In this Part, but subject to subsections (2) to (4), **early childhood education and care centre** means premises used regularly for the education or care of 3 or more children (not being children of the persons providing the education or care, or children enrolled at a school being provided with education or care before or after school) under the age of 6—
+
+- (a) by the day or part of a day; but
+- (b) not for any continuous period of more than 7 days.
+
+(2) Subject to subsections (3) and (4), premises of the following kind are not early childhood education and care centres:
+
+- (a) registered schools (within the meaning of [section 2(1)](#DLM175965) of this Act):
+- (b) hostels (within the meaning of [section 2(1)](#DLM175965) of this Act):
+- (c) residences (within the meaning of [section 2(1)](24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989):
+- (d) institutions under the control of the Ministry of Health or a district health board established by or under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000:
+- (e) hospital care institutions (within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120598) of the Health and Disability Services (Safety) Act 2001):
+- (f) children's health camps operated by Children's Health Camps—The New Zealand Foundation for Child and Family Health and Development:
+- (g) premises where all the children present are members of the same family in the care of a member of the family or members of the same family in the care of a caregiver who is not acting for gain or reward:
+- (h) any premises, during any period of use for the education or care of children for any period not exceeding 4 hours a week in circumstances where the children's parents or caregivers are—
+  - (i) in close proximity to the children and are able to be contacted; and
+  - (ii) able to resume responsibility for the children at short notice:
+- (i) any premises, during any period of use for the operation of a playgroup, licensed home-based education and care service, or hospital-based education and care service.
+
+(3) Despite subsection (2), premises are early childhood education and care centres if they are—
+
+- (a) within premises of a kind described in subsection (2); and
+- (b) used regularly or principally for the education or care of 3 or more children under the age of 6 who are children of—
+  - (i) staff who work within premises of a kind described in subsection (2); or
+  - (ii) persons attending premises of that kind as residents or students.
+
+(4) An early childhood education and care centre may be operated within the premises of a registered school; and its status as an early childhood education and care centre is not affected by the fact of its being operated within those premises.
 
 <details><summary>Amendment history</summary>
 
+- Section 310: substituted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Part 26 (comprising sections 308 to 319) was inserted, as from 23 July 1990, by section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+
+</details>
+
+### Funding
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
 <a id="DLM187095"></a>
 
-#### 311 Administrative requirements
+#### 311 Funding of certain early childhood services and certificated playgroups
 
-(1) The management of every chartered early childhood centre shall keep, and make available to the Secretary on request,—
+(1) In each year, out of money appropriated by Parliament,—
 
-- (a) A register of the children who attend or have attended there, specifying the date of birth of each; and
-- (b) A record of the attendance of children there; and
-- (c) A record of all fees and other charges paid in respect of children's attendance there; and
-- (d) Evidence that parents of children attending there have regularly examined the attendance record; and
-- (e) Such other records as are necessary to enable the centre's performance to be monitored adequately.
+- (a) the service provider for every licensed early childhood service—
+  - (i) must be paid general grants; and
+  - (ii) may be paid 1 or more discretionary grants; and
+- (b) the service provider who operates a certificated playgroup—
+  - (i) may be paid general grants; and
+  - (ii) may be paid 1 or more discretionary grants; and
+- (c) the management of any body corporate may be paid a discretionary grant for the purpose of establishing a licensed early childhood service or certificated playgroup.
 
-(2) Every chartered care arranger shall keep, and make available to the Secretary on request,—
+(2) The amount of every grant must be determined by the Minister.
 
-- (a) A register of the children for whom it arranges or has arranged home-based care, specifying the date of birth of each; and
-- (b) A record of the provision of home-based care arranged by it; and
-- (c) A record of all fees and other charges paid in respect of the provision of home care arranged by it; and
-- (d) Such other records as are necessary to enable its performance to be monitored adequately.
+(3) The Minister may from time to time determine the means by which the amounts of grants may be calculated or ascertained; and—
+
+- (a) different means may be determined in respect of—
+  - (i) grants of different classes or descriptions; and
+  - (ii) licensed early childhood services of different classes or descriptions and certificated playgroups; and
+- (b) the amount of any grant may be determined accordingly; but
+- (c) nothing in this subsection limits or affects the Minister's power under subsection (2) to determine the amount of any grant.
+
+(4) Without limiting subsection (3), the Minister may determine that no grant is payable in respect of any foreign student attending a licensed early childhood service.
+
+(5) Any grant—
+
+- (a) may be paid unconditionally, or subject to any conditions the Minister specifies in writing when the grant is paid or earlier; and
+- (b) may be paid to be used for any purpose the service provider considers appropriate, or for only such purposes as the Minister specifies in writing when the grant is paid or earlier; and
+- (c) may be withheld in whole or in part if the service provider fails to comply with any regulations made under [section 317](#DLM187327) or [section 319](#DLM187338) or any conditions of the licence or certificate.
+
+(6) The service provider must ensure that—
+
+- (a) where a grant has been paid subject to conditions, the conditions are complied with; and
+- (b) if a grant has been paid to be used only for purposes specified by the Minister under subsection (5)(b), the grant is used only for those purposes.
 
 <details><summary>Amendment history</summary>
 
+- Section 311: substituted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Part 26 (comprising sections 308 to 319) was inserted, as from 23 July 1990, by section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
 
 </details>
@@ -16603,109 +16617,70 @@ The Minister may, on any terms and conditions the Minister thinks fit, lend to t
 
 #### 311A Grants to licence-exempt centres
 
-(1) The management of any licence-exempt centre may be paid grants out of public money appropriated by Parliament for that purpose.
-
-(2) Licence-exempt centre means any premises that are operated as an early childhood centre and that are exempted from the requirement to be licensed by notice in the *Gazette* issued under section [316(1)(b)](#DLM187324).
-
-(3) Section [309(2) to (5)](#DLM187091) applies as if the reference to chartered services were a reference to licence-exempt centres.
-
 <details><summary>Amendment history</summary>
 
-- Sections 311A and 311B were inserted, as from 6 April 2004, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/14-education-disestablishment-of-early-childhood-development-board-amendment-act.md) Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).
+- Section 311A: repealed, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM187099"></a>
 
 #### 311B Reporting requirements if grant paid to licence-exempt centre
 
-(1) This section applies during the financial year in which a grant is paid to the management of a licence-exempt centre under section [311A](#DLM187097), and during the next financial year.
-
-(2) The Secretary may, by written notice to the management, require the management to give to the Secretary in writing any financial report, or statistical or other information, that is specified in the notice and that relates to the centre.
-
-(3) The management must take all reasonable steps to comply with the notice within the time specified in the notice.
-
 <details><summary>Amendment history</summary>
 
-- Sections 311A and 311B were inserted, as from 6 April 2004, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/14-education-disestablishment-of-early-childhood-development-board-amendment-act.md) Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).
+- Section 311B: repealed, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
+*\[Repealed\]*
+
 ### Charters
-
-<a id="DLM187302"></a>
-
-#### 312 Approval of charters
-
-(1) The Minister may from time to time, in accordance with this section, approve a charter of objectives and practices prepared for an early childhood centre or care arranger by its management, or any amendment to any charter.
-
-(2) The Minister may from time to time, by notice in the *Gazette*, make a statement of desirable objectives and practices for chartered services of any class or description; and every charter and proposed charter for a service shall be deemed to contain all objectives and practices for the time being notified for chartered services of the class or description to which the service belongs (or would belong if chartered).
-
-(3) The Minister shall not approve a proposed charter or amendment for an early childhood centre unless satisfied on reasonable grounds that—
-
-- (a) The management has consulted adequately—
-  - (i) The staff or proposed staff of the centre; and
-  - (ii) The parents, whanau, or both, of the children attending or likely to attend the centre; and
-- (b) The charter (or, in the case of an amendment, the charter in the form it will have if the amendment is approved)—
-  - (i) Specifies the maximum number of places per session of the centre; and
-  - (ii) Provides adequately for the publication by the management of the fees to be charged for attendance at the centre (whether as actual fees, a range of fees, or a maximum fee); and
-  - (iii) Provides adequately for the publication by the management of the level of funding received out of public money appropriated by Parliament by the management in respect of the centre; and
-  - (iv) Specifies an address for service for the management.
-
-(4) The Minister shall not approve a proposed charter or amendment for a care arranger unless satisfied on reasonable grounds that the charter (or, in the case of an amendment, the charter in the form it will have if the amendment is approved)—
-
-- (a) Provides adequately for access by the people who will be providing the home-based care concerned to the support and advice of people holding qualifications in early childhood education recognised by the Secretary for the purpose by notice in the *Gazette*; and
-- (b) Specifies an address for service for the management.
-
-(5) The Secretary may—
-
-- (a) Charge the management any reasonable fee for any work done by the Ministry in respect of an application for the approval of a charter or amendment; and
-- (b) Until the fee is paid, defer putting the application to the Minister.
-
-(6) The Minister shall approve a charter or amendment by—
-
-- (a) Signing it; and
-- (b) Specifying for it a day (not earlier than the day it is signed).
-
-(7) On the day specified—
-
-- (a) A charter takes effect, and any previous charter for the service is deemed to have been cancelled; and
-- (b) An amendment takes effect, and the charter concerned shall be read accordingly.
-
-(8) If satisfied that—
-
-- (a) A charter is not working; or
-- (b) A chartered service is not running an early childhood centre or home-based care scheme in accordance with all the matters provided for in its charter,—
-
-the Minister may, by written notice to the management specifying the Minister's reasons, withdraw approval of it; and in that case it shall be deemed to have been cancelled on the day after the day the notice reaches the management's address for service.
-
-(9) The Minister shall not approve a charter for any early childhood centre unless it is licensed, or exempted from licensing, under this Part of this Act; and when a chartered early childhood centre ceases to be so licensed, its charter shall be deemed to have been cancelled.
-
-(10) Any chartered service may, by written notice to the Secretary, surrender its charter; and in that case the charter shall be deemed to have been cancelled.
 
 <details><summary>Amendment history</summary>
 
+- Heading: repealed, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
+
+<a id="DLM187302"></a>
+
+#### 312 Loans to licensed early childhood services
+
+The Minister may, on any terms and conditions the Minister considers appropriate, lend to the service provider for any licensed early childhood service public money appropriated by Parliament for the purpose.
+
+<details><summary>Amendment history</summary>
+
+- Section 312: substituted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Part 26 (comprising sections 308 to 319) was inserted, as from 23 July 1990, by section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+
+</details>
+
+### Administration and curriculum
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
 <a id="DLM187304"></a>
 
-#### 313 Effect of charter
+#### 313 Administrative requirements
 
-(1) Subject to subsection [(3)](#DLM187304) of this section, every charter has effect as an undertaking by the management to the Minister to take all reasonable steps (not inconsistent with any enactment, or the general law of New Zealand) to ensure that—
+The service provider for every licensed early childhood service must keep, and make available to the Secretary on request,—
 
-- (a) The service is managed, organised, conducted, and administered in accordance with the objectives and practices contained in the charter; and
-- (b) The management abides by the maximum places, and publication of fees and funding level, set out in the charter.
-
-(2) The Secretary is hereby empowered to take, on the Minister's behalf, proceedings having or intended to have the effect of enforcing a charter or constraining the management of a service from taking any action that is contrary to a charter.
-
-(3) No person other than the Secretary has power to take proceedings having or intended to have the effect of enforcing a charter or constraining the management of a chartered service from taking any action that is contrary to a charter.
-
-(4) The Secretary shall not commence proceedings under this section without first consulting the Chief Review Officer.
+- (a) a register of the children who attend or have attended the service, specifying the date of birth of each; and
+- (b) a record of the attendance of children at the service; and
+- (c) a record of all fees and other charges paid in respect of children's attendance at the service; and
+- (d) evidence that parents of children attending the service have regularly examined the attendance record; and
+- (e) any other records that are necessary to enable the service's performance to be monitored adequately.
 
 <details><summary>Amendment history</summary>
 
+- Section 313: substituted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Part 26 (comprising sections 308 to 319) was inserted, as from 23 July 1990, by section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
 
 </details>
@@ -16732,30 +16707,46 @@ the Minister may, by written notice to the management specifying the Minister's 
 - (a) specify different commencement dates for different provisions of the curriculum framework or for different purposes; and
 - (b) specify a transitional period during which service providers may elect to comply with another specified curriculum requirement and specify a date on which service providers must comply with the curriculum framework.
 
-(5) *\[Not-in-force\]*
+(5) If a curriculum framework is prescribed under this section, every service provider for a licensed early childhood service or who operates a certificated playgroup, and to whom that curriculum framework applies, must implement that curriculum framework in accordance with any requirements prescribed in regulations made under [section 317](#DLM187327) or [section 319](#DLM187338), as the case may be.
 
 <details><summary>Amendment history</summary>
 
+- Section 314: substituted, on 17 May 2006, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 314(5): added, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Part 26 (comprising sections 308 to 319) was inserted, as from 23 July 1990, by section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
+
+</details>
+
+### Licensing and certification provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
 <a id="DLM187308"></a>
 
-#### 315 Police vetting of non-teaching and unregistered employees at early childhood services
+#### 315 Service providers operating early childhood education and care centres to be licensed
 
-(1) Before appointing a person who is not a registered teacher or holder of a limited authority to teach to a permanent position at an early childhood service, the management of the service must obtain a police vet of the person from the New Zealand Teachers Council.
+(1) No service provider may operate an early childhood education and care centre unless that service provider is licensed to operate the centre under regulations made under [section 317](#DLM187327).
 
-(2) The management of every early childhood service must apply to the New Zealand Teachers Council for a police vet of every person who is employed by the management but is not a registered teacher or holder of a limited authority to teach—
+(2) Every service provider who operates an early childhood education and care centre commits an offence if—
 
-- (a) within 2 weeks of first employing the person on a casual or temporary basis at the service:
-- (b) in the case of a person employed at the service when this section comes into force, as required by the Teachers Council:
-- (c) in the case of a person on whom a police vet has been conducted within the last 3 years, on or about the third anniversary of the previous police vet.
+- (a) the service provider operates the early childhood education and care centre without holding a current licence under regulations made under [section 317](#DLM187327) authorising the operation of the centre; or
+- (b) the service provider ceases to operate an early childhood education and care centre for which it holds a current licence under regulations made under [section 317](#DLM187327) authorising the operation of the centre, in circumstances other than an emergency, without first telling the Secretary that it will stop operating the centre; or
+- (c) the service provider ceases to operate the early childhood education and care centre for which it holds a current licence under regulations made under [section 317](#DLM187327) authorising the operation of the centre, in circumstances involving an emergency, and fails to tell the Secretary as soon as is reasonably practicable after the closure.
 
-(3) In this section, **early childhood service** has the same meaning as it is given in section [120](#DLM180872).
+(3) An offence against subsection (2) is punishable on summary conviction,—
+
+- (a) in the case of an offence under subsection (2)(a), by a fine not exceeding $200 for every day or part of a day on which the offence took place; or
+- (b) in the case of an offence under subsection (2)(b) or (c), by a fine not exceeding $200.
+
+(4) This section is subject to [section 319O](#DLM187360).
 
 <details><summary>Amendment history</summary>
 
+- Section 315: substituted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Part 26 (comprising sections 308 to 319) was inserted, as from 23 July 1990, by section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
 - Section 315 was repealed, as from 8 August 1991, by section [3(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/90-education-amendment-act-no-2-1991.md) Education Amendment Act (No 2) 1991 (1991 No 90).
 - A new section 315 was inserted, as from 1 January 1997, by section [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) Education Amendment Act 1996 (1996 No 98).
@@ -16767,84 +16758,55 @@ the Minister may, by written notice to the management specifying the Minister's 
 
 #### 315AA Police vetting of contractors and their employees who work at early childhood services
 
-(1) The management of every early childhood service must apply to the New Zealand Teachers Council for a police vet of every contractor who regularly works at the service during normal opening hours—
-
-- (a) within 2 weeks of the contractor first starting to work at the service:
-- (b) in the case of a contractor working at the service when this section comes into force, as required by the Teachers Council:
-- (c) in the case of a contractor on whom a police vet has been conducted within the last 3 years, on or about the third anniversary of the previous police vet.
-
-(2) In this section, **contractor** means both—
-
-- (a) a person who, under a contract (other than an employment contract), works at an early childhood service; and
-- (b) a person employed by a person referred to in paragraph [(a)](#DLM187314) who, in the course of that employment, works at an early childhood service.
-
 <details><summary>Amendment history</summary>
 
-- Sections 315AA and 315AB were inserted, as from 22 April 2002, by section [60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88). *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions. *See* clause [2(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
+- Section 315AA: repealed, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM187317"></a>
 
 #### 315AB Internal procedures relating to police vets
 
-(1) In this section, **requester** means the management of an early childhood service that has applied to the Teachers Council for a police vet of a person.
-
-(2) Every requester must establish internal procedures for dealing with police vets that are received as a result of a request under section [315](#DLM187308) or section [315AA](#DLM187314), which must, in particular,—
-
-- (a) identify the person or office-holder within the requester to whom police vets must be sent by the Teachers Council; and
-- (b) ensure that strict confidentiality is observed for police vets.
-
-(3) A requester may not take adverse action in relation to a person who is the subject of a police vet until—
-
-- (a) the person has validated the information contained in the vet; or
-- (b) the person has been given a reasonable opportunity to validate the information, but has failed to do so within a reasonable period.
-
 <details><summary>Amendment history</summary>
 
-- Sections 315AA and 315AB were inserted, as from 22 April 2002, by section [60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) Education Standards Act 2001 (2001 No 88). *See* sections [65 to 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of that Act for transitional provisions. *See* clause [2(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) [Education Standards Act Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/384-education-standards-act-commencement-order-2001.md) (SR 2001/384).
+- Section 315AB: repealed, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM187320"></a>
 
 #### 315A Payment of fees for attendance of children at kindergartens
 
-(1) Fees may be charged in respect of the attendance, after the commencement of the Education Amendment Act (No 3) 1990, of any child at any kindergarten (whether or not it is, or is known or described as, a free kindergarten) .
-
-(2) Subsection [(1)](#DLM187320) of this section is not limited or affected by, and shall have effect notwithstanding,—
-
-- (a) Any enactment or rule of law:
-- (b) Anything in the constitution of any body corporate:
-- (c) Any contract or undertaking to the contrary entered into or given before the commencement of the Education Amendment Act (No 3) 1990.
-
 <details><summary>Amendment history</summary>
 
-- Section 315A was inserted, as from 21 December 1990, by section 2(1) Education Amendment Act (No 3) 1990 (1990 No 134).
-- Subsection (1) was amended, as from 1 January 1992, by section [35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) Education Amendment Act (No 4) 1991 (1991 No 136) by omitting the words “within the meaning of the Kindergarten Regulations 1959”.
+- Section 315A: repealed, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
+*\[Repealed\]*
+
 ### Licensing of early childhood centres, etc
-
-<a id="DLM187324"></a>
-
-#### 316 Early childhood centres to be licensed
-
-(1) No person shall operate any premises as an early childhood centre unless—
-
-- (a) They are licensed under regulations made under section [317](#DLM187327) of this act; or
-- (b) They are premises, or premises of a class or description, for the time being exempted from the requirement to be licensed by the Minister by notice in the *Gazette*.
-
-(2) Where—
-
-- (a) An early childhood centre that is not licensed under this Part of this Act operates as an early childhood centre; or
-- (b) An early childhood centre licensed under this Part of this Act whose management has not told the Secretary that it will stop operating does not operate,—
-
-the management commits an offence against this Act, and shall be liable on summary conviction to a fine not exceeding $200 for every day or part of a day on which the offence took place.
 
 <details><summary>Amendment history</summary>
 
+- Heading: repealed, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
+
+<a id="DLM187324"></a>
+
+#### 316 Certain service providers may be licensed
+
+A service provider for a home-based education and care service or a hospital-based education and care service may, but need not, apply for a licence under regulations made under [section 317](#DLM187327) in respect of the home-based education and care service or hospital-based education and care service provided by the service provider.
+
+<details><summary>Amendment history</summary>
+
+- Section 316: substituted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Part 26 (comprising sections 308 to 319) was inserted, as from 23 July 1990, by section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
 - Subsection (2) was amended, as from 1 January 1992, by section [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) Education Amendment Act (No 4) 1991 (1991 No 136) by substituting the words “early childhood” for the words “education” wherever it occurs.
 
@@ -16859,12 +16821,12 @@ the management commits an offence against this Act, and shall be liable on summa
 - (a) the licensing of service providers to provide early childhood services of any kind, and the transfer of licences:
 - (b) regulating the management, operation, and control of licensed early childhood services of any kind, and imposing duties on service providers.
 
-(2) Regulations made under subsection [(1)](#DLM187327) may (without limitation) do all or any of the following:
+(2) Regulations made under subsection (1) may (without limitation) do all or any of the following:
 
 - (a) prescribe minimum standards relating to premises, facilities, programmes of education, practices in relation to children's learning and development, staffing and parental or caregiver participation (including adult:child ratios), health and safety, implementation of the curriculum framework, communication and consultation with parents, the operation or administration of those services, or any of them, to be complied with to ensure the health, comfort, care, education, and safety of children attending licensed early childhood services:
 - (b) authorise the Minister, after consultation with those organisations that appear to the Minister to be representative of persons likely to be substantially affected by these regulations, to prescribe criteria to be used by the Secretary to assess compliance with the minimum standards imposed by these regulations:
-- (c) require the Secretary to publish a notice in the *Gazette* —
-  - (i) stating that criteria referred to in paragraph [(b)](#DLM187327) have been prescribed; and
+- (c) require the Secretary to publish a notice in the *Gazette*—
+  - (i) stating that criteria referred to in paragraph (b) have been prescribed; and
   - (ii) setting out the criteria in their entirety, or stating where or how a copy of those criteria may be obtained by members of the public:
 - (d) limit or regulate the numbers of children who may attend licensed early childhood education and care centres or any premises used to provide a licensed home-based education and care service, or a licensed hospital-based education and care service:
 - (e) provide for the grant, duration, expiry, renewal, suspension, transfer, reclassification, and cancellation of licences of 1 or more specified kinds for service providers for each kind of early childhood service, and prescribe the conditions subject to which such licences may be granted, renewed or transferred and the fees payable in respect of the grant, renewal, and transfer of such licences, or do any of those things:
@@ -16876,7 +16838,7 @@ the management commits an offence against this Act, and shall be liable on summa
 - (i) provide for transitional matters not dealt with in this Act:
 - (j) prescribe offences punishable on summary conviction by a fine not exceeding $500 in respect of the contravention of, or non-compliance with, the regulations.
 
-(3) Regulations made under subsection [(1)](#DLM187327) may (without limitation) prescribe different standards and other requirements—
+(3) Regulations made under subsection (1) may (without limitation) prescribe different standards and other requirements—
 
 - (a) for early childhood services of different types or descriptions; and
 - (b) in respect of different kinds of licences.
@@ -16891,60 +16853,20 @@ the management commits an offence against this Act, and shall be liable on summa
 
 <details><summary>Amendment history</summary>
 
+- Section 317: substituted, on 17 May 2006, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Part 26 (comprising sections 308 to 319) was inserted, as from 23 July 1990, by section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
 
 </details>
 
 <a id="DLM187329"></a>
 
-#### 318 Powers of entry and inspection of early childhood centres
+#### 318 Playgroups may be certificated
 
-(1) Any person holding an authorisation under subsection [(2)](#DLM187329) may, at any reasonable time,—
-
-- (a) Enter and inspect any premises that are or contain a licensed early childhood centre:
-- (b) Inspect, photocopy, print out, or copy onto disk any documents (whether held in electronic or paper form) that the person believes on reasonable grounds to be those of the licensed service:
-- (c) Remove any document described in paragraph (b), whether in its original form or as an electronic or paper copy.
-
-(1A) If any document is removed from premises under subsection [(1)(c)](#DLM187329), the person who removes it must—
-
-- (a) Leave at the premises a list of the documents removed; and
-- (b) Return the documents, or a copy of them, to the premises as soon as practicable unless to do so would prejudice any investigation being or to be carried out by the Ministry.
-
-(2) The Secretary may authorise in writing any person to exercise the powers in subsection [(1)](#DLM187329).
-
-(3) Every written authorisation under subsection [(2)](#DLM187329) of this section shall contain—
-
-- (a) A reference to this section; and
-- (b) The full name of the person authorised; and
-- (c) A statement of the powers conferred on that person by this section.
-
-(4) Every person exercising any power under subsection [(1)](#DLM187329) shall possess the appropriate written authorisation, and evidence of identity, and shall produce them to the person in charge of the premises concerned (or, as the case may be, the person having possession or control of the books, records, or accounts concerned)—
-
-- (a) On first entering the premises; and
-- (b) Whenever subsequently reasonably required to do so by the person in charge.
-
-(5) Any person authorised by subsection [(2)](#DLM187329) of this section who has reasonable cause to believe that any premises are being used as an early childhood centre in contravention of regulations made under this Act, may apply in writing on oath to a District Court Judge, Justice of the Peace, Community Magistrate, or Registrar or Deputy Registrar of any Court who, if satisfied that there is reasonable cause to believe that the premises are being so used, may issue a warrant directed to the person by name authorising the person to enter the premises.
-
-(6) Every warrant issued under subsection [(5)](#DLM187329) of this section shall contain—
-
-- (a) A reference to this section; and
-- (b) The full name of the person authorised; and
-- (c) A description of the premises concerned; and
-- (d) The date on which it was issued and the date on which it expires.
-
-(7) Every such warrant shall authorise the person named in it, at any reasonable time within 4 weeks after the date on which it is issued, to enter the premises described in the warrant and to do on those premises anything necessary to ascertain whether those premises are being used as an early childhood centre in contravention of regulations made under this Act.
-
-(8) Every person exercising any power under subsection [(7)](#DLM187329) of this section shall possess the appropriate warrant, and evidence of identity, and shall produce them to the occupier of the premises concerned—
-
-- (a) On first entering the premises; and
-- (b) Whenever subsequently reasonably required to do so by that occupier.
-
-(9) Every warrant issued under subsection [(5)](#DLM187329) of this section shall expire when the purpose for which it was issued has been satisfied.
-
-(10) For the purposes of this section, inspection, in relation to any premises, includes observing any children present there.
+A service provider who operates a playgroup may, but need not, apply for a certificate issued under regulations made under [section 319](#DLM187338) in respect of the playgroup.
 
 <details><summary>Amendment history</summary>
 
+- Section 318: substituted, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Part 26 (comprising sections 308 to 319) was inserted, as from 23 July 1990, by section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
 - Subsection (1) was substituted, and subsection (1A) was inserted, as from 19 December 1998, by section [54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) Education Amendment Act (No 2) 1998 (1998 No 118). *See* section [62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of that Act as to the transitional provisions relating to enrolment schemes.
 - Subsection (2)(b) was repealed, as from 25 June 1993, by section [26(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) Education Amendment Act 1993 (1993 No 51).
@@ -16965,7 +16887,7 @@ the management commits an offence against this Act, and shall be liable on summa
 - (a) prescribe minimum standards relating to premises, facilities, programmes of education, practices in relation to children's learning and development, parental or caregiver participation (including adult:child ratios), health and safety, implementation of the curriculum framework, communication and consultation with parents, the operation and administration of playgroups, or any of them, to be complied with to ensure the health, comfort, care, education, and safety of children attending certificated playgroups:
 - (b) authorise the Minister, after consultation with those organisations that appear to the Minister to be representative of persons likely to be substantially affected by these regulations, to prescribe criteria to be used by the Secretary to assess compliance with minimum standards imposed by these regulations:
 - (c) require the Secretary to publish a notice in the *Gazette*—
-  - (i) stating that criteria referred to in paragraph [(b)](#DLM187338) have been prescribed; and
+  - (i) stating that criteria referred to in paragraph (b) have been prescribed; and
   - (ii) setting out the criteria in their entirety, or stating where or how a copy of those criteria may be obtained by members of the public:
 - (d) limit or regulate the numbers of children who may attend certificated playgroups:
 - (e) provide for the grant, duration, expiry, renewal, suspension, transfer, reclassification, and cancellation of certificates of 1 or more specified kinds for playgroups, and prescribe the conditions subject to which such certificates may be granted, renewed, or transferred and the fees payable in respect of the grant, renewal, or transfer of such certificates, or do any of these things:
@@ -16985,109 +16907,412 @@ the management commits an offence against this Act, and shall be liable on summa
 
 <details><summary>Amendment history</summary>
 
+- Section 319: substituted, on 17 May 2006, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Part 26 (comprising sections 308 to 319) was inserted, as from 23 July 1990, by section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) Education Amendment Act 1990 (1990 No 60).
 - Subsection (1)(d) and (e) was repealed, as from 19 December 1998, by section [55(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) Education Amendment Act (No 2) 1998 (1998 No 118). *See* section [62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of that Act as to the transitional provisions relating to enrolment schemes.
-- Subsections (2) and (3) were inserted, as from 19 December 1998, by section [55(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) Education Amendment Act (No 2) 1998 (1998 No 118). *See* section [62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of that Act as to the transitional provisions relating to enrolment schemes. Part 26 (comprising sections 308 to 319) is to be substituted by a new Part 26 (comprising sections 308 to 319O), as from a date to be appointed by Order in Council, by section [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) [Education Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) (2006 No 19). See section [2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of that Act as to the new sections [314(1) to (4)](#DLM187306), [317](#DLM187327), and [319](#DLM187338) of this Act coming into force as from 17 May 2006.
+- Subsections (2) and (3) were inserted, as from 19 December 1998, by section [55(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) Education Amendment Act (No 2) 1998 (1998 No 118). *See* section [62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of that Act as to the transitional provisions relating to enrolment schemes.
 
 </details>
 
 ### Powers of entry and inspection
 
+<details><summary>Amendment history</summary>
+
+- Heading: added, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
+
 <a id="DLM187343"></a>
 
 #### 319A Parent's right of entry
 
-*\[Not-in-force\]*
+The parent or guardian of a child has a right of entry to a licensed early childhood education and care centre or to the premises where a licensed home-based education and care service is provided, whenever the child is there, except if the parent or guardian—
+
+- (a) is subject to an order of a court that prohibits access to, or contact with, the child, either generally or with respect to the child while, or at a time when the child is, attending the centre or service; or
+- (b) is subject to a warning under [section 4](../1980/65-trespass-act-1980.md#DLM36944) of the Trespass Act 1980 to stay off the premises; or
+- (c) is suffering from a contagious or infectious disease likely to have a detrimental effect on the children if passed on to them; or
+- (d) is, in the opinion of a person responsible for the operation of the centre or service, under the influence of alcohol or any other substance that has a detrimental effect on the functioning or behaviour of the person; or
+- (e) is, in the opinion of a person responsible for the operation of the centre or service, exhibiting behaviour that is or is likely to be disruptive to the effective operation of the centre or service.
+
+<details><summary>Amendment history</summary>
+
+- Section 319A: added, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
 
 <a id="DLM187344"></a>
 
 #### 319B Powers of entry and inspection without warrant
 
-*\[Not-in-force\]*
+(1) Any person holding an authorisation under subsection (3) may, for the purpose of ensuring that the provisions of this Act and any regulations made under this Act, or the conditions of any licence, certificate, or grant issued or made under any of those provisions, are being complied with, or for the purpose of conducting any audit, at any reasonable time, do all or any of the following:
+
+- (a) enter and inspect any premises that are or contain a licensed early childhood education and care centre or that are used to provide a licensed home-based education and care service or a licensed hospital-based education and care service, or that are used by a certificated playgroup:
+- (b) inspect, photocopy, print out, or copy onto disk any documents (whether held in electronic or paper form) that the person believes on reasonable grounds to be those of the licensed early childhood service or certificated playgroup:
+- (c) remove any document described in paragraph (b), whether in its original form or as an electronic or paper copy.
+
+(2) If any document is removed from premises under subsection (1)(c), the person who removes it must—
+
+- (a) leave at the premises a list of the documents removed; and
+- (b) return the documents, or a copy of them, to the premises as soon as practicable, unless to do so would prejudice any investigation being or to be carried out by the Ministry.
+
+(3) The Secretary may authorise in writing any person, who in the opinion of the Secretary is suitably qualified and trained in the exercise of powers under subsection (1), to exercise those powers.
+
+(4) Every authorisation under subsection (3) must contain—
+
+- (a) a reference to this section; and
+- (b) the full name of the person authorised; and
+- (c) a statement of the powers conferred on that person by this section.
+
+(5) Every person exercising any power under subsection (1) must have the appropriate written authorisation, and evidence of identity, and must produce them to the person in charge of the premises concerned (or, as the case may be, the person having possession or control of the documents concerned)—
+
+- (a) on first entering the premises; and
+- (b) whenever subsequently reasonably required to do so by the person in charge.
+
+(6) For the purposes of this section and [section 319C](#DLM187345), inspection, in relation to any premises, includes observing any children present there.
+
+<details><summary>Amendment history</summary>
+
+- Section 319B: added, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
 
 <a id="DLM187345"></a>
 
 #### 319C Powers of entry and inspection with warrant
 
-*\[Not-in-force\]*
+(1) Any person authorised by [section 319B(3)](#DLM187344) who has reasonable grounds to believe that any premises are being used as an early childhood education and care centre in contravention of this Act or regulations made under [section 317](#DLM187327), may apply in writing on oath to a District Court Judge, Justice of the Peace, Community Magistrate, or Registrar or Deputy Registrar of any court for a warrant.
+
+(2) If the Judge or other person to whom the application is made is satisfied that there are reasonable grounds to believe that the premises are being so used, he or she may issue a warrant directed to the person by name authorising the person to enter the premises.
+
+(3) Every warrant issued under subsection (2) must contain—
+
+- (a) a reference to this section; and
+- (b) the full name of the person authorised; and
+- (c) a description of the premises concerned; and
+- (d) the date on which it was issued and the date on which it expires.
+
+(4) Every warrant issued under subsection (2) must authorise the person named in it, at any reasonable time within 4 weeks after the date on which it is issued, to—
+
+- (a) enter the premises described in the warrant; and
+- (b) do on those premises anything necessary to ascertain whether those premises are being used as an early childhood education and care centre, in contravention of this Act or any regulations made under [section 317](#DLM187327).
+
+(5) Every person exercising any power under subsection (4) must have the appropriate warrant and evidence of identity and must produce them to the occupier of the premises concerned—
+
+- (a) on first entering the premises; and
+- (b) whenever subsequently reasonably required to do so by that occupier.
+
+(6) Every warrant issued under subsection (2) expires on the earlier of the following dates:
+
+- (a) the date when the purpose for which it was issued has been satisfied; or
+- (b) the date specified as the date of expiry under subsection (3)(d).
+
+<details><summary>Amendment history</summary>
+
+- Section 319C: added, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
 
 ### Police vetting of employees
+
+<details><summary>Amendment history</summary>
+
+- Heading: added, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
 
 <a id="DLM187347"></a>
 
 #### 319D Police vetting of non-teaching and unregistered employees at licensed early childhood services
 
-*\[Not-in-force\]*
+(1) Before appointing a person who is not a registered teacher or holder of a limited authority to teach to a permanent position at a licensed early childhood service, the service provider for the service must obtain a police vet of the person from the New Zealand Teachers Council.
+
+(2) The service provider for every licensed early childhood service must apply to the New Zealand Teachers Council for a police vet of every person who is employed by the service provider but is not a registered teacher or holder of a limited authority to teach—
+
+- (a) within 2 weeks of first employing the person on a casual or temporary basis at the service; or
+- (b) in the case of a person employed at the service on 22 April 2002, as required by the New Zealand Teachers Council; or
+- (c) in the case of a person on whom a police vet has been conducted within the last 3 years, on or about the third anniversary of the previous police vet.
+
+<details><summary>Amendment history</summary>
+
+- Section 319D: added, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
 
 <a id="DLM187348"></a>
 
 #### 319E Police vetting of contractors and their employees who work at licensed early childhood services
 
-*\[Not-in-force\]*
+(1) The service provider for every licensed early childhood service must apply to the New Zealand Teachers Council for a police vet of every contractor who regularly works at the service during normal opening hours—
+
+- (a) within 2 weeks of the contractor first starting to work at the service; or
+- (b) in the case of a contractor working at the service on 22 April 2002, as required by the New Zealand Teachers Council; or
+- (c) in the case of a contractor on whom a police vet has been conducted within the last 3 years, on or about the third anniversary of the previous police vet.
+
+(2) In this section, **contractor** means both—
+
+- (a) a person who, under a contract (other than an employment contract), works at an early childhood service; and
+- (b) a person employed by a person referred to in paragraph (a) who, in the course of that employment, works at an early childhood service.
+
+<details><summary>Amendment history</summary>
+
+- Section 319E: added, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
 
 <a id="DLM187349"></a>
 
 #### 319F Internal procedures relating to police vets
 
-*\[Not-in-force\]*
+(1) In this section, **requester** means the service provider for a licensed early childhood service that has applied to the New Zealand Teachers Council for a police vet of a person.
+
+(2) Every requester must establish internal procedures for dealing with police vets that are received as a result of a request under [section 319D](#DLM187347) or [section 319E](#DLM187348) that must, in particular,—
+
+- (a) identify the person or office-holder within the requester to whom police vets must be sent by the New Zealand Teachers Council; and
+- (b) ensure that strict confidentiality is observed for police vets.
+
+(3) A requester may not take adverse action in relation to a person who is the subject of a police vet until—
+
+- (a) the person has validated the information contained in the vet; or
+- (b) the person has been given a reasonable opportunity to validate the information, but has failed to do so within a reasonable period.
+
+<details><summary>Amendment history</summary>
+
+- Section 319F: added, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
 
 ### Miscellaneous
+
+<details><summary>Amendment history</summary>
+
+- Heading: added, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
 
 <a id="DLM187351"></a>
 
 #### 319G Offence of insulting, abusing, or intimidating staff
 
-*\[Not-in-force\]*
+Every person commits an offence, and is liable on summary conviction to a fine not exceeding $1,000, who intentionally insults, abuses, or intimidates a teacher or member of staff of an early childhood education and care centre—
+
+- (a) within the presence or hearing of any child at the centre; and
+- (b) while on centre premises or in any other place where children are assembled for purposes associated with the centre.
+
+<details><summary>Amendment history</summary>
+
+- Section 319G: added, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
 
 <a id="DLM187352"></a>
 
 #### 319H Offence of obstructing power of entry
 
-*\[Not-in-force\]*
+Every person commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, who obstructs, hinders, resists, or deceives any person exercising or attempting to exercise a power of entry conferred by [section 319A](#DLM187343), [319B](#DLM187344), or [319C](#DLM187345).
+
+<details><summary>Amendment history</summary>
+
+- Section 319H: added, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
 
 <a id="DLM187353"></a>
 
 #### 319I Payment of fees for attendance of children at kindergartens
 
-*\[Not-in-force\]*
+(1) Fees may be charged in respect of the attendance of any child at any kindergarten (whether or not it is, or is known or described as, a free kindergarten).
+
+(2) Subsection (1) is not limited or affected by, and has effect despite,—
+
+- (a) any enactment or rule of law; or
+- (b) anything in the constitution of any body corporate; or
+- (c) any contract or undertaking to the contrary entered into or given before the commencement of the Education Amendment Act (No 3) 1990.
+
+<details><summary>Amendment history</summary>
+
+- Section 319I: added, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
 
 <a id="DLM187354"></a>
 
 #### 319J Centres situated on property owned by the Crown
 
-*\[Not-in-force\]*
+(1) Where an early childhood education and care centre is situated on land owned by the Crown, the following provisions apply:
+
+- (a) the Secretary may direct the building of any capital works on that land intended for the centre's use:
+- (b) the service provider who operates the centre must—
+  - (i) pay to the Secretary the rent for the time being charged by the Secretary; and
+  - (ii) comply with standards of maintenance and capital works determined by the Secretary:
+- (c) the service provider who operates the centre must not, without the Secretary's approval,—
+  - (i) carry out any capital works on the land; or
+  - (ii) grant any lease or sublease of, or grant any licence or permit in respect of, or assign any rights in respect of, or part with possession or control of, or allow any other person to share possession, control, or use of, the land or any other property of the Crown.
+
+(2) The continued operation of an early childhood education and care centre on land owned by the Crown, and the occupation by an early childhood education and care centre of any building on land owned by the Crown, may be governed by—
+
+- (a) a lease or tenancy or licence under [section 45](../1981/35-public-works-act-1981.md#DLM46096) of the Public Works Act 1981; or
+- (b) a lease or licence under [section 70B](#DLM179552) of the Education Act 1989; or
+- (c) an occupancy document notified to the service provider who operates the centre by the Secretary.
+
+(3) The Secretary may from time to time amend an occupancy document by written notice to the service provider who operates the centre.
+
+<details><summary>Amendment history</summary>
+
+- Section 319J: added, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
 
 ### Transitional provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: added, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
 
 <a id="DLM187356"></a>
 
 #### 319K Existing early childhood centres deemed to be licensed
 
-*\[Not-in-force\]*
+(1) Subject to subsections (2), (3), and (6), every early childhood centre that, immediately before the commencement of this section, was licensed as an early childhood centre is deemed to be licensed as an early childhood education and care centre under this subsection, and continues to be so licensed—
+
+- (a) for the relevant period, and in accordance with the regulations referred to in [section 319N(1)(a)](#DLM187359) and (b); or
+- (b) if the service provider who operates that centre applies within the relevant period for a licence in accordance with regulations made under [section 317](#DLM187327), until that application is determined.
+
+(2) Despite subsection (1), the Secretary may give written notice to the service provider of an early childhood education and care centre that is deemed to be licensed under subsection (1), requiring the service provider who operates that centre to apply for a licence under regulations made under [section 317](#DLM187327) within 3 months of the date of that notice, and—
+
+- (a) if that service provider fails to make such an application within the specified period, the centre ceases to be licensed under subsection (1) at the end of that period; or
+- (b) if that service provider makes such an application within the required period, the centre continues to be licensed under subsection (1) until that application has been determined.
+
+(3) Despite subsection (1), if subsection (4) applies, the Secretary may, by written notice to the service provider who operates an early childhood education and care centre that is deemed to be licensed under subsection (1), declare that the centre is no longer licensed under subsection (1) and the notice has effect accordingly.
+
+(4) The Secretary may give a notice under subsection (3) only if the Secretary is satisfied that the service provider or the centre—
+
+- (a) does not comply with the regulations referred to in [section 319N(1)(a)](#DLM187359) and (b); or
+- (b) does not comply with any conditions of the licence.
+
+(5) The Secretary may, despite the fact that the centre concerned does not meet the minimum requirements for the issue of a licence under regulations made under [section 317](#DLM187327), issue to the service provider operating the centre a transitional licence under those regulations that—
+
+- (a) expires on a date specified in the licence (being a date that is not later than 18 months after the date of issue); and
+- (b) is subject to any conditions specified on it.
+
+(6) If the Secretary is not satisfied that the conditions specified in a licence issued in circumstances described in subsection (5) are being complied with, the Secretary may, by written notice to the service provider operating the centre, cancel the licence.
+
+(7) Every notice under subsection (3) or subsection (6) must give reasons for the action taken.
+
+(8) Every early childhood centre must, while it is deemed to be licensed under subsection (1), be treated for the purposes of this Act as an early childhood centre licensed under regulations made under [section 317](#DLM187327) (as inserted by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006).
+
+(9) Subsections (1) to (6) do not limit any powers to cancel, suspend, or reclassify a licence conferred by the regulations referred to in [section 319N(1)(a)](#DLM187359) and (b).
+
+(10) In this section, **relevant period** means,—
+
+- (a) in relation to an early childhood centre for which a probationary licence was in force immediately before the commencement of this section, the period expiring on—
+  - (i) the date specified in the probationary licence as the date on which it expires; or
+  - (ii) if a full licence is obtained under the regulations referred to in [section 319N(1)(a)](#DLM187359) and (b) before the expiry of that probationary licence, the date that is 6 years after the commencement of this section:
+- (b) in relation to an early childhood centre for which a provisional or full licence was in force immediately before the commencement of this section, the date that is 6 years after the commencement of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 319K: added, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
 
 <a id="DLM187357"></a>
 
 #### 319L Existing chartered care arrangers deemed to be licensed
 
-*\[Not-in-force\]*
+(1) Subject to subsections (2) and (3), every care arranger who, immediately before the commencement of this section, was a chartered care arranger is deemed to be a service provider who is licensed to operate a home-based education and care service for—
+
+- (a) a period of 6 years after the commencement of this section; or
+- (b) if the service provider who provides that service applies within that period for a licence in accordance with regulations under [section 317](#DLM187327), until that application is determined.
+
+(2) Despite subsection (1), the Secretary may give written notice to a service provider that is deemed to be licensed under subsection (1), requiring the service provider to apply for a licence under regulations made under [section 317](#DLM187327) within 3 months of the date of that notice, and—
+
+- (a) if that service provider fails to make such an application within the specified period, the home-based education and care service provided by that service provider ceases to be licensed under subsection (1) at the end of that period; or
+- (b) if that service provider makes such an application within the required period, the service continues to be licensed under subsection (1) until that application has been determined.
+
+(3) Despite subsection (1), if subsection (4) applies, the Secretary may by written notice to the service provider who provides the home-based education and care service that is deemed to be licensed under subsection (1), declare that the service is no longer licensed under subsection (1) and the notice has effect accordingly.
+
+(4) The Secretary may give a notice under subsection (3) only if the Secretary is satisfied that the service is not provided in a way that complies with the code of practice set out in the order referred to in [section 319N(1)(c)](#DLM187359).
+
+(5) The Secretary may, despite the fact that the service provider or service concerned does not meet the minimum requirements for the issue of a licence under regulations made under [section 317](#DLM187327) or the service concerned is not provided in a way that complies with the code of practice set out in the order referred to in [section 319N(1)(c)](#DLM187359), issue to the service provider providing the service a transitional licence under those regulations that—
+
+- (a) expires on a date specified in the licence (being a date that is not later than 18 months after the date of issue); and
+- (b) is subject to any conditions specified on it.
+
+(6) If the Secretary is not satisfied that the conditions specified in a licence issued in circumstances described in subsection (5), are being complied with, the Secretary may, by written notice to the service provider providing the service, cancel the licence.
+
+(7) Every notice under subsection (3) or subsection (6) must give reasons for the action taken.
+
+(8) Every home-based education and care service must, while it is deemed to be licensed under subsection (1), be treated for the purposes of this Act as a home-based education and care service licensed under regulations made under [section 317](#DLM187327) (as inserted by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006).
+
+<details><summary>Amendment history</summary>
+
+- Section 319L: added, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
 
 <a id="DLM187358"></a>
 
 #### 319M Funding conditions during transitional period
 
-*\[Not-in-force\]*
+(1) This section applies in respect of—
+
+- (a) a service provider who operates an early childhood education and care centre that immediately before the commencement of this section was a chartered early childhood centre, during the period while it is deemed to be licensed under [section 319K(1)](#DLM187356); and
+- (b) a service provider who operates a home-based education and care service and who immediately before the commencement of this section was a chartered care arranger, during the period while the service provider is deemed to be licensed under [section 319L(1)](#DLM187357).
+
+(2) While this section applies in respect of a service provider who operates an early childhood education and care centre or a home-based education and care service, it is a condition of any grant paid to that provider under [section 311](#DLM187095) that the provider continues to comply with the relevant statement of desirable objectives and practices published in the *Gazette* under [section 312](#DLM187302) (as that section read before the commencement of this section).
+
+(3) The Minister may at any time, while this section applies in respect of any service provider, amend, revoke, or replace any statement of desirable objectives and practices referred to in subsection (2) by notice in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Section 319M: added, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
 
 <a id="DLM187359"></a>
 
 #### 319N Existing regulations preserved
 
-*\[Not-in-force\]*
+(1) The following regulations are to be treated as regulations made under [section 317](#DLM187327) (as inserted by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006):
+
+- (a) the [Education (Early Childhood Centres) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) (SR 1998/85):
+- (b) the [Education (Early Childhood Centres) Fees Regulations 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/262-education-early-childhood-centres-fees-regulations-1990.md) (SR 1990/262):
+- (c) the [Education (Home-Based Care) Order 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/238-education-home-based-care-order-1992.md) (SR 1992/238).
+
+(2) Despite subsection (1), the regulations referred to in subsection (1) are not to be treated as regulations made under [section 317](#DLM187327) (as inserted by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006) for the purposes of the following provisions:
+
+- (a) [section 319K(1)(b)](#DLM187356), (2), and (5); and
+- (b) [section 319L(1)(b)](#DLM187357), (2), and (5); and
+- (c) [section 319O(1)](#DLM187360).
+
+(3) The regulations and order referred to in subsection (1) may be amended under [section 317](#DLM187327).
+
+<details><summary>Amendment history</summary>
+
+- Section 319N: added, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
 
 <a id="DLM187360"></a>
 
 #### 319O Licence-exempt centres may continue
 
-*\[Not-in-force\]*
+(1) The service provider for an early childhood education and care centre, that immediately before the commencement of this section was a licence-exempt centre, may continue to operate that centre without a licence issued under regulations made under [section 317](#DLM187327) for a period that expires 6 years after the date of the commencement of this section.
+
+(2) Despite the repeal of [sections 311A](#DLM187097) and [311B](#DLM187099) of this Act by the [Education Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md), grants may continue to be paid after the commencement of this section to a service provider operating any early childhood education and care centre that, immediately before the commencement of this section, was a licence-exempt centre, for any period that the Minister considers reasonable (not exceeding 6 years after the date of the commencement of this section).
+
+(3) For the purposes of subsection (2), section 309 (as it read before the commencement of [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006) and [sections 311A](#DLM187097) and [311B](#DLM187099) continue to apply as if—
+
+- (a) they were still in force; and
+- (b) every reference to the management of a centre were a reference to the service provider who operates the centre.
+
+<details><summary>Amendment history</summary>
+
+- Section 319O: added, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
 
 <a id="DLM187361"></a>
 
@@ -19247,7 +19472,7 @@ The purpose of this Act is to—
 
 ### 1 General
 
-This is an eprint of the Education Act 1989. It incorporates all the amendments to the Education Act 1989 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Education Act 1989. It incorporates all the amendments to the Act as at 1 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -19262,3 +19487,5 @@ Disability (United Nations Convention on the Rights of Persons with Disabilities
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 [Education Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/52-education-amendment-act-2007.md) (2007 No 52)
+
+[Education Amendment Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) (2006 No 19)
