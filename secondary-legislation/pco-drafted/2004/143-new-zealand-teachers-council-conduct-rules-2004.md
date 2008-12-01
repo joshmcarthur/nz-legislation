@@ -10,15 +10,19 @@ gazetted: "2004-06-03"
 
 # New Zealand Teachers Council (Conduct) Rules 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/143/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/143/en/2008-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2007
+**Version as at:** 1 December 2008
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-Pursuant to section [139AJ](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the New Zealand Teachers Council makes the following rules.
+These rules are administered by the New Zealand Teachers Council.
+
+Pursuant to [section 139AJ](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, the New Zealand Teachers Council makes the following rules.
+
+**Rules**
 
 <a id="DLM445828"></a>
 
@@ -50,7 +54,7 @@ These rules come into force on 1 September 2004.
 
 (5) This rule is by way of explanation only. If any other provision in the Act or rules conflicts with it, the other provision prevails.
 
-(6) Sections [139AT to 139AZB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act are set out in these rules, in boxes, so that readers can see how the sections and rules fit together.
+(6) [Sections 139AT to 139AZB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act are set out in these rules, in boxes, so that readers can see how the sections and rules fit together.
 
 <a id="DLM445832"></a>
 
@@ -60,54 +64,55 @@ These rules come into force on 1 September 2004.
 
 **Act** means the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-**CAC** means the Complaints Assessment Committee of the Teachers Council appointed under rule [7](#DLM445860)
+**CAC** means the Complaints Assessment Committee of the Teachers Council appointed under [rule 7](#DLM445860)
 
-**CAC panel** means a panel of at least 3 members of the CAC that is allocated under rule [8](#DLM445861) to consider a particular report or complaint about conduct
+**CAC panel** means a panel of at least 3 members of the CAC that is allocated under [rule 8](#DLM445861) to consider a particular report or complaint about conduct
 
 **child or young person** means a person—
 
 - (a) who is under the age of 16 years; or
-- (b) who is, or was at the relevant time, a student at a school or early childhood centre
+- (b) who is, or was at the relevant time, a student at a school or early childhood education and care centre
 
 **competence assessor** means a competence assessor appointed by the Teachers Council to act as a competence assessor under the New Zealand Teachers Council (Competence) Rules 2007
 
-**Disciplinary Tribunal** means the Disciplinary Tribunal of the Teachers Council established under rule [23](#DLM445879)
+**Disciplinary Tribunal** means the Disciplinary Tribunal of the Teachers Council established under [rule 23](#DLM445879)
 
-**employer** means any one of the following who employs a teacher in a teaching position
+**employer** means any one of the following who employs a teacher in a teaching position:
 
 - (a) the Board of Trustees of a state school (which includes any integrated school):
-- (b) the managers of a school registered under section [35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act:
+- (b) the managers of a school registered under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act:
 - (c) the management of an early childhood education and care service:
-- (d) the Secretary, in his or her capacity as an employer under section [91N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+- (d) the Secretary, in his or her capacity as an employer under [section 91N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
 
 **initiator** means the person who makes a report or complaint about conduct to the Teachers Council
 
-**report or complaint about conduct** means any of the following
+**report or complaint about conduct** means any of the following:
 
-- (a) a mandatory report that relates to conduct under section [139AK](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act (report by employer of dismissals and resignations):
-- (b) a mandatory report that relates to conduct under section [139AL](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act (report by employer of complaints received about former employee):
-- (c) a mandatory report under section [139AM](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act (report by employer of possible serious misconduct):
-- (d) a mandatory report under section [139AP](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act (report by teacher or by court Registrar of convictions)
-- (e) a complaint of misconduct under section [139AR](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+- (a) a mandatory report that relates to conduct under [section 139AK](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act (report by employer of dismissals and resignations):
+- (b) a mandatory report that relates to conduct under [section 139AL](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act (report by employer of complaints received about former employee):
+- (c) a mandatory report under [section 139AM](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act (report by employer of possible serious misconduct):
+- (d) a mandatory report under [section 139AP](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act (report by teacher or by court Registrar of convictions):
+- (e) a complaint of misconduct under [section 139AR](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
 
 **serious misconduct** means conduct by a teacher—
 
 - (a) that—
-  - (i) adversely affects, or is likely to adversely affect, the well-being or learning of one or more students; or
+  - (i) adversely affects, or is likely to adversely affect, the well-being or learning of 1 or more students; or
   - (ii) reflects adversely on the teacher's fitness to be a teacher; and
-- (b) is of a character or severity that meets the Teachers Council criteria for reporting serious misconduct as set out in rule [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/144-new-zealand-teachers-council-making-reports-and-complaints-rules-2004.md) of the [New Zealand Teachers Council (Making Reports and Complaints) Rules 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/144-new-zealand-teachers-council-making-reports-and-complaints-rules-2004.md)
+- (b) is of a character or severity that meets the Teachers Council criteria for reporting serious misconduct as set out in [rule 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/144-new-zealand-teachers-council-making-reports-and-complaints-rules-2004.md) of the New Zealand Teachers Council (Making Reports and Complaints) Rules 2004
 
-**teacher** means either of the following
+**teacher** means either of the following:
 
 - (a) a registered teacher or former registered teacher:
-- (b) an authorised person (being a person who holds a limited authority to teach given under Part [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act) or former authorised person
+- (b) an authorised person (being a person who holds a limited authority to teach given under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act) or former authorised person
 
-**Teachers Council** means the New Zealand Teachers Council established under section [139AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+**Teachers Council** means the New Zealand Teachers Council established under [section 139AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
 
-(2) Terms that are defined in section [139AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act have the meanings given to them in that section, and terms defined in section [120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act have the meanings given to them in that section.
+(2) Terms that are defined in [section 139AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act have the meanings given to them in that section, and terms defined in [section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act have the meanings given to them in that section.
 
 <details><summary>Amendment history</summary>
 
+- Rule 4(1) **child or young person** paragraph (b): amended, on 1 December 2008, by [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Rule 4(1) **competence assessor**: amended, on 1 November 2007, by [rule 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md)of the New Zealand Teachers Council (Conduct) Amendment Rules 2007 (SR 2007/305).
 - Rule 4(1) **competence assessor**: amended, on 1 November 2007, by [rule 5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md)of the New Zealand Teachers Council (Conduct) Amendment Rules 2007 (SR 2007/305).
 
@@ -124,7 +129,7 @@ These rules come into force on 1 September 2004.
 - (a) if posted,—
   - (i) as having been sent on the day on which it was dated; and
   - (ii) as having been received by the person to whom it was sent 2 working days after the date on which it was sent or, if sent to or from a place outside New Zealand, 10 working days after the date on which it was sent; and
-- (b) if faxed or emailed,-
+- (b) if faxed or emailed,—
   - (i) as having been sent on the day on which it was in fact sent; and
   - (ii) as having been received by the person to whom it was sent on the next working day after the date on which it was sent.
 
@@ -191,7 +196,7 @@ The Teachers Council may disclose personal information held by it in connection 
 - (a) any person appointed by the Teachers Council to assist the CAC; and
 - (b) any person engaged by the CAC (on terms agreed between the person and the CAC) to assist with any particular report or complaint about conduct, or any class of report or complaint about conduct.
 
-(2) Without limiting rule [8(4)](#DLM445861), the CAC may delegate its functions, other than its functions under section [139AT(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), or [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, to any person referred to in subclause [(1)](#DLM445862).
+(2) Without limiting [rule 8(4)](#DLM445861), the CAC may delegate its functions, other than its functions under [section 139AT(2), (3), or (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, to any person referred to in subclause (1).
 
 <a id="DLM445863"></a>
 
@@ -205,7 +210,7 @@ The Teachers Council may disclose personal information held by it in connection 
 
 #### 11 Legal assessor
 
-(1) Without limiting rule [9](#DLM445862), the Teachers Council may appoint a legal assessor to advise the CAC on legal matters, and in particular on matters of procedure and evidence.
+(1) Without limiting [rule 9](#DLM445862), the Teachers Council may appoint a legal assessor to advise the CAC on legal matters, and in particular on matters of procedure and evidence.
 
 (2) The legal assessor must be a barrister or solicitor of the High Court of New Zealand who holds a current practising certificate.
 
@@ -215,16 +220,11 @@ The Teachers Council may disclose personal information held by it in connection 
 
 |  |
 | --- |
-| **Section 139AT of the Education Act 1989: Powers of Complaints Assessment Committee**<br>- (1) The Complaints Assessment Committee may investigate any complaint or report referred to it under [section 139AS](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).<br>- (2) Following an investigation, the Complaints Assessment Committee may, in respect of any matter other than a conviction to which [section 139AV](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) relates, do any of the following:,<br>- (a) dismiss the matter, or resolve to take it no further:<br>- (b) refer the teacher concerned to a competency review:<br>- (c) refer the teacher concerned to an impairment process which may involve assessing, and (if necessary) assisting with, an impairment:<br>- (d) by agreement with the teacher and the person who made the complaint or report, do any of the following:<br>- (i) censure the teacher:<br>- (ii) impose conditions on the teacher's practising certificate or authority, such as (without limitation) requiring the teacher to undergo supervision or professional development:<br>- (iii) suspend the teacher's practising certificate or authority for a specified period, or until specified conditions are met:<br>- (iv) annotate the register or the list of authorised persons in a specified manner.<br>- (3) The Complaints Assessment Committee may, at any time, refer a matter to the Disciplinary Tribunal for a hearing.<br>- (4) The Complaints Assessment Committee must refer a matter concerning a teacher to the Disciplinary Tribunal if it is satisfied on reasonable grounds that—<br>- (a) the teacher has engaged in serious misconduct; and<br>- (b) the matter should be referred to the Disciplinary Tribunal.<br>- (5) If a matter is referred to the Disciplinary Tribunal under subsection (4), a notice must be sent to the teacher concerned setting out the charge of misconduct against him or her.<br>**Section 139AV of the Education Act 1989: Investigation by Complaints Assessment Committee of reports of convictions**<br>- (1) Every report of the conviction of a teacher for an offence punishable by 3 months' or more imprisonment that is received by, or comes to the attention of, the Teachers Council must be investigated by the Complaints Assessment Committee.<br>- (2) Following the investigation of such a conviction, the Complaints Assessment Committee may do any of the following:<br>- (a) dismiss the matter, or resolve to take it no further:<br>- (b) refer the teacher concerned to a competency review:<br>- (c) refer the teacher concerned to an impairment process which may involve assessing, and (if necessary) assisting with, an impairment:<br>- (d) by agreement with the teacher, do any of the following:<br>- (i) censure the teacher:<br>- (ii) impose conditions on the teacher's practising certificate or authority, such as (without limitation) requiring the teacher to undergo supervision or professional development:<br>- (iii) annotate the register or the list of authorised persons in a specified manner.<br>- (3) If the Complaints Assessment Committee considers that the conviction may warrant action by the Disciplinary Tribunal, it must refer the report to the Disciplinary Tribunal for a hearing. |
+| **Section 139AT of the Education Act 1989: Powers of Complaints Assessment Committee**<br>- (1) The Complaints Assessment Committee may investigate any complaint or report referred to it under section 139AS.<br>- (2) Following an investigation, the Complaints Assessment Committee may, in respect of any matter other than a conviction to which section 139AV relates, do any of the following:<br>- (a) dismiss the matter, or resolve to take it no further:<br>- (b) refer the teacher concerned to a competency review:<br>- (c) refer the teacher concerned to an impairment process which may involve assessing, and (if necessary) assisting with, an impairment:<br>- (d) by agreement with the teacher and the person who made the complaint or report, do any of the following:<br>- (i) censure the teacher:<br>- (ii) impose conditions on the teacher's practising certificate or authority, such as (without limitation) requiring the teacher to undergo supervision or professional development:<br>- (iii) suspend the teacher's practising certificate or authority for a specified period, or until specified conditions are met:<br>- (iv) annotate the register or the list of authorised persons in a specified manner.<br>- (3) The Complaints Assessment Committee may, at any time, refer a matter to the Disciplinary Tribunal for a hearing.<br>- (4) The Complaints Assessment Committee must refer a matter concerning a teacher to the Disciplinary Tribunal if it is satisfied on reasonable grounds that—<br>- (a) the teacher has engaged in serious misconduct; and<br>- (b) the matter should be referred to the Disciplinary Tribunal.<br>- (5) If a matter is referred to the Disciplinary Tribunal under subsection (4), a notice must be sent to the teacher concerned setting out the charge of misconduct against him or her.<br>**Section 139AV of the Education Act 1989: Investigation by Complaints Assessment Committee of reports of convictions**<br>- (1) Every report of the conviction of a teacher for an offence punishable by 3 months' or more imprisonment that is received by, or comes to the attention of, the Teachers Council must be investigated by the Complaints Assessment Committee.<br>- (2) Following the investigation of such a conviction, the Complaints Assessment Committee may do any of the following:<br>- (a) dismiss the matter, or resolve to take it no further:<br>- (b) refer the teacher concerned to a competency review:<br>- (c) refer the teacher concerned to an impairment process which may involve assessing, and (if necessary) assisting with, an impairment:<br>- (d) by agreement with the teacher, do any of the following:<br>- (i) censure the teacher:<br>- (ii) impose conditions on the teacher's practising certificate or authority, such as (without limitation) requiring the teacher to undergo supervision or professional development:<br>- (iii) annotate the register or the list of authorised persons in a specified manner.<br>- (3) If the Complaints Assessment Committee considers that the conviction may warrant action by the Disciplinary Tribunal, it must refer the report to the Disciplinary Tribunal for a hearing. |
 
 <details><summary>Amendment history</summary>
 
-- Section 139AT(2) of the Education Act 1989 as set out in these Rules: amended, on 1 November 2007, by [rule 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) of the New Zealand Teachers Council (Conduct) Amendment Rules 2007 (SR 2007/305).
-- Section 139AT(2)(d) of the Education Act 1989 as set out in these Rules: substituted, on 1 November 2007, by [rule 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) of the New Zealand Teachers Council (Conduct) Amendment Rules 2007 (SR 2007/305).
-- Section 139AT(4) of the Education Act 1989 as set out in these Rules: substituted, on 1 November 2007, by [rule 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) of the New Zealand Teachers Council (Conduct) Amendment Rules 2007 (SR 2007/305).
-- Section 139AT(5) of the Education Act 1989 as set out in these Rules: added, on 1 November 2007, by [rule 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) of the New Zealand Teachers Council (Conduct) Amendment Rules 2007 (SR 2007/305).
-- Section 139AV heading of the Education Act 1989 as set out in these Rules : amended, on 1 November 2007, by [rule 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) of the New Zealand Teachers Council (Conduct) Amendment Rules 2007 (SR 2007/305).
-- Section 139AV(2) of the Education Act 1989 as set out in these Rules: substituted, on 1 November 2007, by [rule 8(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) of the New Zealand Teachers Council (Conduct) Amendment Rules 2007 (SR 2007/305).
+- Box text: amended, on 1 November 2007, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) of the New Zealand Teachers Council (Conduct) Amendment Rules 2007 (SR 2007/305).
 
 </details>
 
@@ -232,11 +232,11 @@ The Teachers Council may disclose personal information held by it in connection 
 
 #### 12 Referral to CAC
 
-(1) As required by section [139AS(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, every report or complaint about conduct received by the Teachers Council must be referred to the CAC.
+(1) As required by [section 139AS(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, every report or complaint about conduct received by the Teachers Council must be referred to the CAC.
 
-(2) The CAC must, in accordance with the Act and these rules, deal with every report or complaint about conduct referred to it, unless subclause [(3)](#DLM445867) applies.
+(2) The CAC must, in accordance with the Act and these rules, deal with every report or complaint about conduct referred to it, unless subclause (3) applies.
 
-(3) If the CAC considers that a complaint of misconduct received under section [139AR](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act should be dealt with by the current employer of the teacher concerned, the CAC must decline to deal with the complaint and instead—
+(3) If the CAC considers that a complaint of misconduct received under [section 139AR](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act should be dealt with by the current employer of the teacher concerned, the CAC must decline to deal with the complaint and instead—
 
 - (a) refer the complaint to the teacher's current employer; and
 - (b) send a copy of the complaint to the teacher concerned, along with advice that it is being referred to the teacher's current employer; and
@@ -246,9 +246,9 @@ The Teachers Council may disclose personal information held by it in connection 
 
 #### 13 Notification to teacher of report or complaint about conduct
 
-(1) Unless rule [12(3)](#DLM445867) applies, on receipt of a report or complaint about conduct, the CAC must notify the teacher concerned that it has received a report or complaint.
+(1) Unless [rule 12(3)](#DLM445867) applies, on receipt of a report or complaint about conduct, the CAC must notify the teacher concerned that it has received a report or complaint.
 
-(2) The notice given under subclause [(1)](#DLM445868) must include—
+(2) The notice given under subclause (1) must include—
 
 - (a) sufficient detail so that the teacher understands (so far as is possible from the material received by the CAC) the nature of the report or complaint; and
 - (b) advice—
@@ -261,7 +261,7 @@ The Teachers Council may disclose personal information held by it in connection 
 
 #### 14 Notification to current employer of report or complaint about teacher conduct
 
-(1) If the CAC receives a complaint of misconduct under section [139AR](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act and rule [12(3)](#DLM445867) does not apply, the CAC must notify the teacher's current employer that a complaint of misconduct has been received concerning the teacher.
+(1) If the CAC receives a complaint of misconduct under [section 139AR](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act and [rule 12(3)](#DLM445867) does not apply, the CAC must notify the teacher's current employer that a complaint of misconduct has been received concerning the teacher.
 
 (2) The CAC may at any time notify the current employer of a teacher if it receives any other report or complaint about conduct that relates to the teacher.
 
@@ -269,13 +269,13 @@ The Teachers Council may disclose personal information held by it in connection 
 
 #### 15 Teacher may object to members of CAC panel
 
-(1) At the same time as, or as soon as practicable after, the notice under rule [14](#DLM445869) is sent to a teacher, the CAC must give notice to the teacher of the names of the members of the CAC panel that will consider the matter.
+(1) At the same time as, or as soon as practicable after, the notice under [rule 14](#DLM445869) is sent to a teacher, the CAC must give notice to the teacher of the names of the members of the CAC panel that will consider the matter.
 
-(2) The notice under subclause [(1)](#DLM445870) must advise the teacher that, if he or she objects to any of those members, he or she must notify the CAC of the objection within 5 working days of receipt of the notification.
+(2) The notice under subclause (1) must advise the teacher that, if he or she objects to any of those members, he or she must notify the CAC of the objection within 5 working days of receipt of the notification.
 
 (3) If the CAC receives a notice of objection within 5 working days of giving notice to the teacher, the convenor of the CAC must, unless he or she considers the objection is groundless, replace that member with another member and notify the teacher accordingly.
 
-(4) Nothing in this rule prevents the convenor replacing a member of a CAC panel at any other time, and for any reason, but if a member is changed the teacher must be notified and subclauses [(2)](#DLM445829) and [(3)](#DLM445831) apply.
+(4) Nothing in this rule prevents the convenor replacing a member of a CAC panel at any other time, and for any reason, but if a member is changed the teacher must be notified and subclauses (2) and (3) apply.
 
 <a id="DLM445871"></a>
 
@@ -286,14 +286,14 @@ The Teachers Council may disclose personal information held by it in connection 
 - (a) seek further information from the teacher concerned, the initiator, or the teacher's current employer; and
 - (b) review any relevant records of the Teachers Council.
 
-(2) After completing preliminary investigations under subclause [(1)](#DLM445871), a summary of the report or complaint must be prepared for consideration by the CAC panel allocated to deal with the matter.
+(2) After completing preliminary investigations under subclause (1), a summary of the report or complaint must be prepared for consideration by the CAC panel allocated to deal with the matter.
 
 (3) The summary—
 
 - (a) must include a copy of the original report or complaint and any information subsequently received including, in particular, a copy of any submissions made by the teacher concerned; and
 - (b) may include preliminary recommendations for the most appropriate response to the report or complaint.
 
-(4) The summary may not be considered by the CAC panel allocated to deal with the matter until at least 14 days after the date on which the teacher received notification of the report or complaint under rule [13](#DLM445868), unless the CAC considers that—
+(4) The summary may not be considered by the CAC panel allocated to deal with the matter until at least 14 days after the date on which the teacher received notification of the report or complaint under [rule 13](#DLM445868), unless the CAC considers that—
 
 - (a) the report or complaint requires urgent consideration; or
 - (b) the report or complaint is trivial or vexatious.
@@ -302,7 +302,7 @@ The Teachers Council may disclose personal information held by it in connection 
 
 #### 17 Meetings of CAC panel
 
-(1) Every member of the CAC panel allocated to deal with a matter must be provided with a copy of the summary prepared under rule [16](#DLM445871) that relates to the matter, and with a copy of any subsequent reports on the matter that are prepared for consideration by the panel.
+(1) Every member of the CAC panel allocated to deal with a matter must be provided with a copy of the summary prepared under [rule 16](#DLM445871) that relates to the matter, and with a copy of any subsequent reports on the matter that are prepared for consideration by the panel.
 
 (2) All members of the CAC panel allocated to deal with a matter must be present when a matter is to be considered.
 
@@ -317,11 +317,11 @@ The Teachers Council may disclose personal information held by it in connection 
 (1) After considering a report or complaint about a teacher's conduct, the CAC (acting through the panel allocated to deal with the matter) may do any of the following:
 
 - (a) dismiss the report or complaint, or resolve to take it no further:
-- (b) resolve to undertake further investigations into the report or complaint, as provided in rule [19](#DLM445874):
-- (c) resolve to seek resolution of the matter by agreement in accordance with rule [20](#DLM445875), or confirm any resolution that has been agreed in accordance with that rule:
+- (b) resolve to undertake further investigations into the report or complaint, as provided in [rule 19](#DLM445874):
+- (c) resolve to seek resolution of the matter by agreement in accordance with [rule 20](#DLM445875), or confirm any resolution that has been agreed in accordance with that rule:
 - (d) refer the report or complaint to a competence assessor for consideration under the New Zealand Teachers Council (Competence) Rules 2007, on the basis that the report or complaint appears to relate to competence rather than conduct:
 - (e) refer the teacher concerned to an impairment process, or enter into discussions with the teacher about this possibility:
-- (f) for the purpose of investigating possible serious misconduct, apply to the Disciplinary Tribunal in accordance with rule [40](#DLM445902) for interim suspension of the teacher's practising certificate or authority to teach:
+- (f) for the purpose of investigating possible serious misconduct, apply to the Disciplinary Tribunal in accordance with [rule 40](#DLM445902) for interim suspension of the teacher's practising certificate or authority to teach:
 - (g) lay a charge of serious misconduct with the Disciplinary Tribunal on the basis that the CAC is satisfied on reasonable grounds that the teacher has engaged in serious misconduct:
 - (h) refer the matter to the Disciplinary Tribunal for a hearing.
 
@@ -333,9 +333,9 @@ The Teachers Council may disclose personal information held by it in connection 
 (3) The CAC may refer a report or complaint about conduct (other than conduct that the CAC is satisfied is serious misconduct) to the Disciplinary Tribunal only if the CAC—
 
 - (a) does not consider that it is appropriate to dismiss the matter or resolves to take it no further, or to refer the teacher concerned to a competency review or an impairment process; and
-- (b) has been unable, despite its best endeavours, to resolve the matter by agreement under rule [20](#DLM445875).
+- (b) has been unable, despite its best endeavours, to resolve the matter by agreement under [rule 20](#DLM445875).
 
-(4) A notice of the outcome of the CAC panel's consideration of a matter, identifying which of the things listed in subclause [(1)](#DLM445873) the CAC has resolved to do, must be sent to the teacher concerned and to the initiator as soon as practicable after the meeting of the CAC panel.
+(4) A notice of the outcome of the CAC panel's consideration of a matter, identifying which of the things listed in subclause (1) the CAC has resolved to do, must be sent to the teacher concerned and to the initiator as soon as practicable after the meeting of the CAC panel.
 
 <details><summary>Amendment history</summary>
 
@@ -354,20 +354,20 @@ The Teachers Council may disclose personal information held by it in connection 
 - (c) meet with the teacher, the initiator, the employer, and any other person who may assist the investigation; and
 - (d) copy any document, whether in written or electronic form, and hold any document or other thing given to, or otherwise lawfully acquired by, the CAC in the course of its investigations.
 
-(2) An investigation, or any aspect of an investigation, may be carried out by any member of the CAC personally or by any other person referred to in rule [9](#DLM445862).
+(2) An investigation, or any aspect of an investigation, may be carried out by any member of the CAC personally or by any other person referred to in [rule 9](#DLM445862).
 
 <a id="DLM445875"></a>
 
 #### 20 Resolution by agreement
 
-(1) In the case of a complaint of misconduct that the CAC is satisfied is not serious misconduct, the CAC must use its best endeavours to reach agreement between the teacher and the initiator to one of the following courses of action (as listed in section [139AT(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act):
+(1) In the case of a complaint of misconduct that the CAC is satisfied is not serious misconduct, the CAC must use its best endeavours to reach agreement between the teacher and the initiator to one of the following courses of action (as listed in [section 139AT(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act):
 
 - (a) censuring the teacher:
 - (b) imposing conditions on the teacher's practising certificate or authority:
 - (c) suspending the teacher's practising certificate or authority for a specified period, or until specified conditions are met:
 - (d) annotating the register or the list of authorised persons in the manner agreed.
 
-(2) In the case of a report about convictions, the CAC may, with the agreement of the teacher and as provided in section [139AV](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, annotate the register or the list of authorised persons in the manner agreed.
+(2) In the case of a report about convictions, the CAC may, with the agreement of the teacher and as provided in [section 139AV](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, annotate the register or the list of authorised persons in the manner agreed.
 
 (3) In resolving a matter by agreement, the CAC may, without limitation,—
 
@@ -375,9 +375,9 @@ The Teachers Council may disclose personal information held by it in connection 
 - (b) involve any appropriate person in the process; and
 - (c) attend meetings, whether in person or by telephone or video link.
 
-(4) The process of resolving a complaint of misconduct by agreement may be carried on, or assisted by, any member of the CAC personally, or by any other person referred to in rule [9](#DLM445862).
+(4) The process of resolving a complaint of misconduct by agreement may be carried on, or assisted by, any member of the CAC personally, or by any other person referred to in [rule 9](#DLM445862).
 
-(5) No resolution by agreement is effective until it has been confirmed by a meeting held in accordance with rule [17](#DLM445872).
+(5) No resolution by agreement is effective until it has been confirmed by a meeting held in accordance with [rule 17](#DLM445872).
 
 <a id="DLM445876"></a>
 
@@ -385,8 +385,8 @@ The Teachers Council may disclose personal information held by it in connection 
 
 When a matter is referred to the Disciplinary Tribunal,—
 
-- (a) in the case of a charge of serious misconduct referred under section [139AT(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, the CAC must prepare the charge; and
-- (b) in the case of a referral of any other matter under section [139AT(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or section [139AV(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, the CAC must prepare a notice of referral.
+- (a) in the case of a charge of serious misconduct referred under [section 139AT(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, the CAC must prepare the charge; and
+- (b) in the case of a referral of any other matter under [section 139AT(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [section 139AV(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, the CAC must prepare a notice of referral.
 
 <a id="DLM445877"></a>
 
@@ -489,7 +489,7 @@ When a matter is referred to the Disciplinary Tribunal,—
 
 (1) The Disciplinary Tribunal may, subject to the Act and these rules, regulate its own procedure in relation to hearings as it thinks fit.
 
-(2) Without limiting subclause [(1)](#DLM445882), the Disciplinary Tribunal may—
+(2) Without limiting subclause (1), the Disciplinary Tribunal may—
 
 - (a) determine the time at which hearings may be held; and
 - (b) adjourn any hearing from time to time; and
@@ -554,13 +554,13 @@ The chairperson of the Disciplinary Tribunal may make any procedural or administ
 
 (2) The chairperson of the Disciplinary Tribunal must determine whether the grounds of objection are made out and, if they are, must replace the member objected to with another member.
 
-(3) If a member is replaced, notice of that fact must be sent to the parties, and the parties may object under subclause [(1)](#DLM445887) to any substituted member.
+(3) If a member is replaced, notice of that fact must be sent to the parties, and the parties may object under subclause (1) to any substituted member.
 
 <a id="DLM445888"></a>
 
 #### 31 Hearings of Disciplinary Tribunal to be in private
 
-(1) Every hearing of the Disciplinary Tribunal must be held in private, unless an order is made under rule [33(1)(a)](#DLM445890) that the hearing be in public.
+(1) Every hearing of the Disciplinary Tribunal must be held in private, unless an order is made under [rule 33(1)(a)](#DLM445890) that the hearing be in public.
 
 (2) On application by any person, or on its own motion, the Disciplinary Tribunal may allow any person to attend a private hearing if the Disciplinary Tribunal is satisfied that it is desirable that the person attend the hearing, having regard to the interests of any person and to the public interest.
 
@@ -570,28 +570,28 @@ The chairperson of the Disciplinary Tribunal may make any procedural or administ
 
 #### 32 Publication of proceedings
 
-(1) Except as provided in subclause [(2)](#DLM445889) or as ordered under rule [33(l)(b)](#DLM445890), [(c)](#DLM445890), or [(d)](#DLM445890),—
+(1) Except as provided in subclause (2) or as ordered under [rule 33(1)(b), (c), or (d)](#DLM445890),—
 
 - (a) no person may publish any report or account of a hearing; and
 - (b) no person may publish any part of any document, record, or other information produced at a hearing; and
 - (c) no person may publish the name, or any particulars of the affairs, of any party or witness at a hearing.
 
-(2) Subclause [(1)](#DLM445889) does not apply to the Teachers Council.
+(2) Subclause (1) does not apply to the Teachers Council.
 
-(3) If the Teachers Council publishes any information referred to in subclause [(1)](#DLM445889), it must do so in a manner that preserves the anonymity of the parties and any witnesses, unless the Disciplinary Tribunal expressly orders otherwise.
+(3) If the Teachers Council publishes any information referred to in subclause (1), it must do so in a manner that preserves the anonymity of the parties and any witnesses, unless the Disciplinary Tribunal expressly orders otherwise.
 
 <a id="DLM445890"></a>
 
-#### 33 Orders varying rules [31](#DLM445888) and [32](#DLM445889)
+#### 33 Orders varying rules 31 and 32
 
-(1) Any person may apply to the Disciplinary Tribunal for any one or more of the following orders:
+(1) Any person may apply to the Disciplinary Tribunal for any 1 or more of the following orders:
 
 - (a) an order that the whole or any part of a hearing be held in public:
 - (b) an order allowing the publication of any report or account of any part of a hearing by the Disciplinary Tribunal:
 - (c) an order allowing the publication of the whole or any part of any documents, records, or other information produced at a hearing:
 - (d) an order allowing the publication of the name, or any particulars of the affairs, of any party or witness at the hearing.
 
-(2) The Disciplinary Tribunal may make any of the orders referred to in subclause [(1)](#DLM445890) if it is satisfied that it is desirable to do so, having regard to the interests of any person and to the public interest.
+(2) The Disciplinary Tribunal may make any of the orders referred to in subclause (1) if it is satisfied that it is desirable to do so, having regard to the interests of any person and to the public interest.
 
 (3) Every application to the Disciplinary Tribunal for an order under this rule must be heard in private, but the following persons are entitled to appear and be heard at the hearing on the application:
 
@@ -604,11 +604,11 @@ The chairperson of the Disciplinary Tribunal may make any procedural or administ
 
 <a id="DLM445891"></a>
 
-#### 34 Application for revocation of order made under rule [33](#DLM445890)
+#### 34 Application for revocation of order made under rule 33
 
-(1) Any person may at any time apply to the Disciplinary Tribunal for the revocation of an order made under rule [33](#DLM445890).
+(1) Any person may at any time apply to the Disciplinary Tribunal for the revocation of an order made under [rule 33](#DLM445890).
 
-(2) Rule [33(3)](#DLM445890) and [(4)](#DLM445832) applies to every hearing of an application to revoke an order made under rule [33](#DLM445890).
+(2) [Rule 33(3) and (4)](#DLM445890) applies to every hearing of an application to revoke an order made under rule 33.
 
 (3) The Disciplinary Tribunal may grant or refuse an application made under this rule as it thinks fit.
 
@@ -636,11 +636,11 @@ The chairperson of the Disciplinary Tribunal may make any procedural or administ
 
 |  |
 | --- |
-| **Section 139AW of the Education Act 1989: Powers of Disciplinary Tribunal**<br>- (1) Following a hearing of a charge of serious misconduct, or a hearing into the conduct of a teacher, the Disciplinary Tribunal may do any 1 or more of the following:<br>- (a) any of the things that the Complaints Assessment Committee could have done under [section 139AT(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):<br>- (b) censure the teacher:<br>- (c) impose conditions on the teacher's practising certificate or authority for a specified period:<br>- (d) suspend the teacher's practising certificate or authority for a specified period, or until specified conditions are met:<br>- (e) annotate the register or the list of authorised persons in a specified manner:<br>- (f) impose a fine on the teacher not exceeding $3,000:<br>- (g) order that the teacher's registration or authority be cancelled (*see* [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)):<br>- (h) require any party to the hearing to pay costs to any other party:<br>- (i) require any party to pay a sum to the Teachers Council in respect of the costs of conducting the hearing.<br>- (2) Despite subsection (1), following a hearing that arises out of a report under [section 139AP](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the conviction of a teacher, the Disciplinary Tribunal may not do any of the things specified in paragraphs (d), (f), (h), or (i) of subsection (1).<br>- (3) A fine imposed on a teacher, and a sum ordered to be paid to the Teachers Council under subsection (1)(i), are recoverable as debts due to the Teachers Council. |
+| **Section 139AW of the Education Act 1989: Powers of Disciplinary Tribunal**<br>- (1) Following a hearing of a charge of serious misconduct, or a hearing into the conduct of a teacher, the Disciplinary Tribunal may do any 1 or more of the following:<br>- (a) any of the things that the Complaints Assessment Committee could have done under section 139AT(2):<br>- (b) censure the teacher:<br>- (c) impose conditions on the teacher's practising certificate or authority for a specified period:<br>- (d) suspend the teacher's practising certificate or authority for a specified period, or until specified conditions are met:<br>- (e) annotate the register or the list of authorised persons in a specified manner:<br>- (f) impose a fine on the teacher not exceeding $3,000:<br>- (g) order that the teacher's registration or authority be cancelled (*see* section 129(1)):<br>- (h) require any party to the hearing to pay costs to any other party:<br>- (i) require any party to pay a sum to the Teachers Council in respect of the costs of conducting the hearing.<br>- (2) Despite subsection (1), following a hearing that arises out of a report under section 139AP of the conviction of a teacher, the Disciplinary Tribunal may not do any of the things specified in paragraphs (d), (f), (h), or (i) of subsection (1).<br>- (3) A fine imposed on a teacher, and a sum ordered to be paid to the Teachers Council under subsection (1)(i), are recoverable as debts due to the Teachers Council. |
 
 <details><summary>Amendment history</summary>
 
-- Section 139AW(1)(g) of the Education Act 1989 as set out in these Rules: substituted, on 1 November 2007, by [rule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) of the New Zealand Teachers Council (Conduct) Amendment Rules 2007 (SR 2007/305).
+- Box text: amended, on 1 November 2007, by [rule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) of the New Zealand Teachers Council (Conduct) Amendment Rules 2007 (SR 2007/305).
 
 </details>
 
@@ -650,7 +650,7 @@ The chairperson of the Disciplinary Tribunal may make any procedural or administ
 
 (1) Every order of the Disciplinary Tribunal must be in writing.
 
-(2) Every order, other than a procedural or administrative order made by the chairperson of the Disciplinary Tribunal under rule [26](#DLM445883), must—
+(2) Every order, other than a procedural or administrative order made by the chairperson of the Disciplinary Tribunal under [rule 26](#DLM445883), must—
 
 - (a) be signed by the chairperson; and
 - (b) include reasons for the decision; and
@@ -658,7 +658,7 @@ The chairperson of the Disciplinary Tribunal may make any procedural or administ
   - (i) the parties and their representatives; and
   - (ii) the teacher's current employer; and
   - (iii) the initiator; and
-- (d) be published on the Teachers Council website, but without details that might identify the parties or any witness (unless the Disciplinary Tribunal has ordered otherwise under rule [33](#DLM445890)).
+- (d) be published on the Teachers Council website, but without details that might identify the parties or any witness (unless the Disciplinary Tribunal has ordered otherwise under [rule 33](#DLM445890)).
 
 (3) Every order takes effect on the date on which the order is received by the teacher concerned, unless a later date is specified in the order, in which case it takes effect on that later date.
 
@@ -666,12 +666,11 @@ The chairperson of the Disciplinary Tribunal may make any procedural or administ
 
 |  |
 | --- |
-| **Section 139AX of the Education Act 1989: Evidence at hearings**<br>- (1) The Disciplinary Tribunal may<br>- (a) receive evidence on oath (and for that purpose an officer or employee of the Teachers Council may administer an oath); and<br>- (b) permit a person appearing as a witness before it to give evidence by written statement, and verify that statement by oath.<br>- (2) A hearing before the Disciplinary Tribunal is a judicial proceeding for the purposes of [section 109](../../../act/public/1961/43-crimes-act-1961.md#DLM328796) of the Crimes Act 1961 (which relates to punishment for perjury).<br>**Section 139AY of the Education Act 1989: Powers of Disciplinary Tribunal in relation to witnesses**<br>- (1) The Disciplinary Tribunal may require a person to do either or both of the following:<br>- (a) attend and give evidence at a hearing of the Disciplinary Tribunal:<br>- (b) produce any documents, records, or other information in his or her custody or control that relate to the subject matter of the hearing, whether specified by the Disciplinary Tribunal or not.<br>- (2) A requirement under subsection (1) must be in writing signed by the chairperson of the Disciplinary Tribunal.<br>- (3) A person required to attend a hearing is entitled to be paid, by the party calling the person (or, if called on the volition of the Disciplinary Tribunal itself, by the Teachers Council), witnesses' fees, allowances, and travelling expenses, according to the scales for the time being prescribed by regulations made under the Summary Proceedings Act 1957, and those regulations apply accordingly.<br>**Section 139AZ of the Education Act 1989: Offences relating to witnesses**<br>- (1) A person commits an offence, and is liable on summary conviction to a fine not exceeding $500 who, without lawful justification, fails or refuses<br>- (a) to attend and give evidence when required by the Disciplinary Tribunal; or<br>- (b) to answer truly and fully any question put to him or her by a member of the Disciplinary Tribunal; or<br>- (c) to produce any document, record, or other information as required by the Disciplinary Tribunal.<br>- (2) A person commits an offence, and is liable on summary conviction to a fine not exceeding $1,000, if, without lawful excuse, he or she breaches an order made by the Disciplinary Tribunal under rules made under [section 139AJ](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) that—<br>- (a) provide for a hearing to be held in private; or<br>- (b) provide for evidence at a hearing to be given in private; or<br>- (c) impose restrictions on the publication of any information relating to a particular hearing.<br>**Section 139AZA of the Education Act 1989: Privileges and immunities**<br>- (1) Every person who does any of the following has the same privileges as witnesses have in a court:<br>- (a) provides documents, things, or information to a disciplinary body:<br>- (b) produces documents or things to a disciplinary body:<br>- (c) gives evidence to, or answers questions by, a disciplinary body.<br>- (2) Every counsel appearing before a disciplinary body has the same privileges and immunities as counsel in a court.<br>- (3) If a person is represented at a hearing before the Disciplinary Tribunal by a person other than a barrister or solicitor,<br>- (a) any communications between the person and the representative in relation to the hearing are as privileged as they would have been if the representative had been a barrister or solicitor; and<br>- (b) the representative is a counsel for the purposes of subsection (2). |
+| **Section 139AX of the Education Act 1989: Evidence at hearings**<br>- (1) The Disciplinary Tribunal may—<br>- (a) receive evidence on oath (and for that purpose an officer or employee of the Teachers Council may administer an oath); and<br>- (b) permit a person appearing as a witness before it to give evidence by written statement, and verify that statement by oath.<br>- (2) A hearing before the Disciplinary Tribunal is a judicial proceeding for the purposes of section 109 of the Crimes Act 1961 (which relates to punishment for perjury).<br>**Section 139AY of the Education Act 1989: Powers of Disciplinary Tribunal in relation to witnesses**<br>- (1) The Disciplinary Tribunal may require a person to do either or both of the following:<br>- (a) attend and give evidence at a hearing of the Disciplinary Tribunal:<br>- (b) produce any documents, records, or other information in his or her custody or control that relate to the subject matter of the hearing, whether specified by the Disciplinary Tribunal or not.<br>- (2) A requirement under subsection (1) must be in writing signed by the chairperson of the Disciplinary Tribunal.<br>- (3) A person required to attend a hearing is entitled to be paid, by the party calling the person (or, if called on the volition of the Disciplinary Tribunal itself, by the Teachers Council), witnesses' fees, allowances, and travelling expenses, according to the scales for the time being prescribed by regulations made under the Summary Proceedings Act 1957, and those regulations apply accordingly.<br>**Section 139AZ of the Education Act 1989: Offences**<br>- (1) A person commits an offence, and is liable on summary conviction to a fine not exceeding $500 who, without lawful justification, fails or refuses—<br>- (a) to attend and give evidence when required by the Disciplinary Tribunal; or<br>- (b) to answer truly and fully any question put to him or her by a member of the Disciplinary Tribunal; or<br>- (c) to produce any document, record, or other information as required by the Disciplinary Tribunal.<br>- (2) A person commits an offence, and is liable on summary conviction to a fine not exceeding $1,000, if, without lawful excuse, he or she breaches an order made by the Disciplinary Tribunal under rules made under section 139AJ that—<br>- (a) provide for a hearing to be held in private; or<br>- (b) provide for evidence at a hearing to be given in private; or<br>- (c) impose restrictions on the publication of any information relating to a particular hearing.<br>**Section 139AZA of the Education Act 1989: Privileges and immunities**<br>- (1) Every person who does any of the following has the same privileges as witnesses have in a court:<br>- (a) provides documents, things, or information to a disciplinary body:<br>- (b) produces documents or things to a disciplinary body:<br>- (c) gives evidence to, or answers questions by, a disciplinary body.<br>- (2) Every counsel appearing before a disciplinary body has the same privileges and immunities as counsel in a court.<br>- (3) If a person is represented at a hearing before the Disciplinary Tribunal by a person other than a barrister or solicitor,—<br>- (a) any communications between the person and the representative in relation to the hearing are as privileged as they would have been if the representative had been a barrister or solicitor; and<br>- (b) the representative is a counsel for the purposes of subsection (2). |
 
 <details><summary>Amendment history</summary>
 
-- Section 139AZ heading of the Education Act 1989 as set out in these Rules: amended, on 1 November 2007, by [rule 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) of the New Zealand Teachers Council (Conduct) Amendment Rules 2007 (SR 2007/305).
-- Section 139AZ(2) of the Education Act 1989 as set out in these Rules: added, on 1 November 2007, by [rule 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) of the New Zealand Teachers Council (Conduct) Amendment Rules 2007 (SR 2007/305).
+- Box text: amended, on 1 November 2007, by [rule 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) of the New Zealand Teachers Council (Conduct) Amendment Rules 2007 (SR 2007/305).
 
 </details>
 
@@ -696,7 +695,7 @@ At a hearing, the Disciplinary Tribunal may receive as evidence any document, re
 
 <a id="DLM445899"></a>
 
-#### 39 Service of Summons
+#### 39 Service of summons
 
 (1) A witness summons may be served—
 
@@ -705,7 +704,7 @@ At a hearing, the Disciplinary Tribunal may receive as evidence any document, re
 
 (2) If a summons is served under paragraph (1)(a), it must be served at least 24 hours before the attendance of the witness is required.
 
-(3) If a summons is served under paragraph (1)(b), it must be served so that it received, in accordance with the presumption in rule [5(2)(a)(ii)](#DLM445857), at least 10 days before the date on which the attendance of the witness is required.
+(3) If a summons is served under paragraph (1)(b), it must be served so that it received, in accordance with the presumption in [rule 5(2)(a)(ii)](#DLM445857), at least 10 days before the date on which the attendance of the witness is required.
 
 ### Interim suspension
 
@@ -715,7 +714,7 @@ At a hearing, the Disciplinary Tribunal may receive as evidence any document, re
 
 <details><summary>Amendment history</summary>
 
-- Section 139AU(1) of the Education Act 1989 as set out in these Rules: amended, on 1 November 2007, by [rule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) of the New Zealand Teachers Council (Conduct) Amendment Rules 2007 (SR 2007/305).
+- Box text: amended, on 1 November 2007, by [rule 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) of the New Zealand Teachers Council (Conduct) Amendment Rules 2007 (SR 2007/305).
 
 </details>
 
@@ -723,7 +722,7 @@ At a hearing, the Disciplinary Tribunal may receive as evidence any document, re
 
 #### 40 Application for interim suspension
 
-An application under section [139AU](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act for interim suspension of a teacher's practising certificate or authority to teach may be made by the convenor of the CAC applying in writing to the chairperson of the Disciplinary Tribunal.
+An application under [section 139AU](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act for interim suspension of a teacher's practising certificate or authority to teach may be made by the convenor of the CAC applying in writing to the chairperson of the Disciplinary Tribunal.
 
 <a id="DLM445903"></a>
 
@@ -731,7 +730,7 @@ An application under section [139AU](https://github.com/joshmcarthur/nz-legislat
 
 (1) On receipt of an application for interim suspension, the chairperson of the Disciplinary Tribunal must consult, by telephone, email, or any other method that is reasonably available, with at least 4 other members of the Disciplinary Tribunal on whether the teacher's practising certificate or authority to teach should be suspended.
 
-(2) The chairperson of the Disciplinary Tribunal may, without conducting a hearing but after the consultation required by subclause [(1)](#DLM445903), exercise the powers of the Disciplinary Tribunal to suspend a teacher's practising certificate or authority to teach.
+(2) The chairperson of the Disciplinary Tribunal may, without conducting a hearing but after the consultation required by subclause (1), exercise the powers of the Disciplinary Tribunal to suspend a teacher's practising certificate or authority to teach.
 
 <a id="DLM445904"></a>
 
@@ -749,7 +748,7 @@ An application under section [139AU](https://github.com/joshmcarthur/nz-legislat
 
 - (a) specify the period of suspension (which must not exceed 3 months); and
 - (b) give reasons for the suspension; and
-- (c) in the case of the notice sent to the teacher, include a description of the teacher's right to apply under rule [43](#DLM445905) to have the order revoked.
+- (c) in the case of the notice sent to the teacher, include a description of the teacher's right to apply under [rule 43](#DLM445905) to have the order revoked.
 
 <a id="DLM445905"></a>
 
@@ -765,12 +764,11 @@ An application under section [139AU](https://github.com/joshmcarthur/nz-legislat
 
 |  |
 | --- |
-| **Section 139AZB of the Education Act 1989: Appeals**<br>- (1) The teacher who is the subject of a decision by the Disciplinary Tribunal made under [section 139AU(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [section 139AW](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), or a decision by the Teachers Council made under [section 139AZC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), may appeal that decision to a District Court.<br>- (1A) The Complaints Assessment Committee may, with the leave of the Teachers Council, appeal to a District Court against a decision of the Disciplinary Tribunal made under [section 139AU(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [section 139AW](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).<br>- (2) An appeal under this section must be made within 28 days of receipt of written notice of the decision, or any longer period that the court allows.<br>- (3) Subsections (3) to (7) of [section 126](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) apply to every appeal under this section as if it were an appeal under subsection (1) of [section 126](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md). |
+| **Section 139AZB of the Education Act 1989: Appeals**<br>- (1) The teacher who is the subject of a decision by the Disciplinary Tribunal made under section 139AU(2) or section 139AW, or a decision by the Teachers Council made under section 139AZC, may appeal that decision to a District Court.<br>- (1A) The Complaints Assessment Committee may, with the leave of the Teachers Council, appeal to a District Court against a decision of the Disciplinary Tribunal made under section 139AU(2) or section 139AW.<br>- (2) An appeal under this section must be made within 28 days of receipt of written notice of the decision, or any longer period that the court allows.<br>- (3) Subsections (3) to (7) of section 126 apply to every appeal under this section as if it were an appeal under subsection (1) of section 126. |
 
 <details><summary>Amendment history</summary>
 
-- Section 139AZB(1) of the Education Act 1989 as set out in these Rules: substituted, on 1 November 2007, by [rule 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) of the New Zealand Teachers Council (Conduct) Amendment Rules 2007 (SR 2007/305).
-- Section 139AZB(1A) of the Education Act 1989 as set out in these Rules: inserted, on 1 November 2007, by [rule 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) of the New Zealand Teachers Council (Conduct) Amendment Rules 2007 (SR 2007/305).
+- Box text: amended, on 1 November 2007, by [rule 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) of the New Zealand Teachers Council (Conduct) Amendment Rules 2007 (SR 2007/305).
 
 </details>
 
@@ -778,7 +776,7 @@ An application under section [139AU](https://github.com/joshmcarthur/nz-legislat
 
 ## Schedule Additional rules about CAC and Disciplinary Tribunal
 
-rr 7, 23
+[rr 7](#DLM445860), [23](#DLM445879)
 
 <a id="DLM445908"></a>
 
@@ -828,7 +826,7 @@ rr 7, 23
   - (iii) the chairperson considers that the trust and confidence of the public might be adversely affected if the person continues to serve on the CAC; or
 - (c) when the person resigns by notice in writing to the chairperson of the Teachers Council.
 
-(3) Despite subclauses [(1)](#DLM445910) and [(2)](#DLM445910),-
+(3) Despite subclauses (1) and (2),—
 
 - (a) a person who is a member of the CAC or Disciplinary Tribunal remains in office until a successor is appointed; and
 - (b) even after a successor is appointed, the person may continue to serve as a member, with the agreement of the chairperson of the Teachers Council, for the purpose of completing any matter or thing that the member was involved in before ceasing to hold office.
@@ -852,64 +850,57 @@ rr 7, 23
 
 Dated at Wellington this 26th day of May 2004.
 
-Joanna Beresford,
-
-Chairperson of the New Zealand Teachers Council.
-
-<a id="DLM445913"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 September 2004, set out the procedures that the New Zealand Teachers Council must follow in dealing with reports and complaints about teacher conduct, including reports and complaints about possible serious misconduct and about convictions.
+Joanna Beresford,<br>Chairperson of the New Zealand Teachers Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
-Date of notification in Gazette: 3 June 2004.
-
-**New Zealand Teachers Council (Conduct) Amendment Rules 2007**
-
-Pursuant to section 139AJ of the Education Act 1989, the New Zealand Teachers Council makes the following rules.
-
-<a id="DLM973863"></a>
-
-#### 1 Title
-
-These rules are the New Zealand Teachers Council (Conduct) Amendment Rules 2007.
-
-<a id="DLM973864"></a>
-
-#### 2 Commencement
-
-These rules come into force on 1 November 2007.
-
-<a id="DLM973866"></a>
-
-#### 4 Application
-
-(1) These rules apply only to a report or complaint about conduct made after the close of 31 October 2007.
-
-(2) Nothing in these rules affects the application of the Education Act 1989 to a report or complaint about conduct made before the close of 31 October 2007.
-
-Dated at Wellington this 26th day of September 2007.
-
-Kathy Smith,
-
-Chairperson of the New Zealand Teachers Council.
-
-Date of notification in *Gazette*: 4 October 2007.
+Date of notification in *Gazette*: 3 June 2004.
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the New Zealand Teachers Council (Conduct) Rules 2004. It incorporates all the amendments to the New Zealand Teachers Council (Conduct) Rules 2004 as at 1 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the New Zealand Teachers Council (Conduct) Rules 2004. The reprint incorporates all the amendments to the rules as at 1 December 2008, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
 
 [New Zealand Teachers Council (Conduct) Amendment Rules 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) (SR 2007/305)
+
+Education Amendment Act 2006 (2006 No 19): [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md)
