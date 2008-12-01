@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2008-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2008-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 October 2008
+**Version as at:** 1 December 2008
 
 **Assent:** 15 December 1994
 
@@ -153,7 +153,7 @@ and **copy** and **copies** have corresponding meanings
   established under section [98(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md):
 
 - (c) Any special institution within the meaning of section [92(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
-- (d) Any early childhood centre within the meaning of section [308(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+- (d) any early childhood service within the meaning of [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
 - (e) Any—
   - (i) Institution; or
   - (ii) Private training establishment; or
@@ -382,6 +382,7 @@ Copyright, Designs and Patents Act 1988, ss 1(2), 3(1), 3(2), 4, 5(1), 6(1), 8(1
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **broadcast**: repealed, on 31 October 2008, by [section 4(1)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
+- Section 2(1) **educational establishment** paragraph (d): substituted, on 1 December 2008, by [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 2(1) **CMI** or **copyright management information**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 2(1) **communicate**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 2(1) **communication work**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
@@ -7312,7 +7313,7 @@ Section [236(3)](#DLM347117)
 
 ### 1 General
 
-This is an eprint of the Copyright Act 1994. It incorporates all the amendments to the Act as at 31 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Copyright Act 1994. It incorporates all the amendments to the Act as at 1 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -7323,5 +7324,7 @@ This eprint has not been officialised. For more information about officialisatio
 [Copyright (New Technologies) Amendment Act 2008](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122500) (2008 No 27)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
+
+Education Amendment Act 2006 (2006 No 19): [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
