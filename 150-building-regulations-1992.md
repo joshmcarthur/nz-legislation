@@ -10,9 +10,9 @@ gazetted: "1992-06-11"
 
 # Building Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/150/en/2008-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/150/en/2008-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 October 2008
+**Version as at:** 1 December 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -156,7 +156,7 @@ Applies to a *building* or use where limited care and service is provided. Examp
 
 **4.0.3 Assembly Care**
 
-Applies to a *building* or use where a large degree of care and service is provided. Examples: an early childhood centre, college, day care institution, centre for handicapped persons, kindergarten, school or university.
+Applies to a *building* or use where a large degree of care and service is provided. Examples: an early childhood education and care centre, college, day care institution, centre for handicapped persons, kindergarten, school or university.
 
 **5.0 COMMERCIAL**
 
@@ -184,6 +184,7 @@ Examples: an agricultural building, agricultural processing facility, aircraft h
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause A1 3.0.2: amended, on 31 October 2008, by [regulation 4](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644735) of the Building (Building Code: Backcountry Huts) Amendment Regulations 2008 (SR 2008/358).
+- Schedule 1 clause A1 4.0.3: amended, on 1 December 2008, by [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -1821,7 +1822,7 @@ Date of notification in *Gazette*: 16 August 2007.
 
 ### 1 General
 
-This is an eprint of the Building Regulations 1992. It incorporates all the amendments to the regulations as at 31 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Building Regulations 1992. It incorporates all the amendments to the regulations as at 1 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -1832,3 +1833,5 @@ This eprint has not been officialised. For more information about officialisatio
 [Building (Building Code: Backcountry Huts) Amendment Regulations 2008](../2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md#DLM1644728) (SR 2008/358)
 
 [Building Amendment Regulations (No 2) 2007](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445321) (SR 2007/226)
+
+Education Amendment Act 2006 (2006 No 19): [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md)
