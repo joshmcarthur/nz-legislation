@@ -9,9 +9,9 @@ assent: "1990-08-28"
 
 # Smoke-free Environments Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2008-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 December 2008
 
 **Assent:** 28 August 1990
 
@@ -179,13 +179,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 </details>
 
-**early childhood centre** has the meaning given to it by section [308(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
-
-<details><summary>Amendment history</summary>
-
-- early childhood centre: this definition was inserted, as from 11 December 2003, by section [3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) Smoke-free Environments Amendment Act 2003 (2003 No 127).
-
-</details>
+**early childhood education and care centre** has the meaning given to it by [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
 
 **Employee** means any person of any age employed under a contract of service by an employer to do any work for hire or reward
 
@@ -685,6 +679,8 @@ and **advertise** has a corresponding meaning
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **early childhood centre**: repealed, on 1 December 2008, by [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 2(1) **early childhood education and care centre**: inserted, on 1 December 2008, by [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 2(1) **manufacturer**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Manufacturer: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OD 7 of the Income Tax Act 1994” for the words “section 8 of the Income Tax Act 1976”.
 - Manufacturer: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
@@ -716,12 +712,14 @@ This Act shall bind the Crown.
 The purposes of this Part are—
 
 - (a) to prevent the detrimental effect of other people's smoking on the health of people in workplaces, or in certain public enclosed areas, who do not smoke or do not wish to smoke there; and
-- (b) to prevent young people who are being taught or cared for in registered schools or early childhood centres from being influenced by seeing other people smoke there; and
-- (c) to prevent the detrimental effect of other people's smoking on the health of young people who are being taught or cared for in registered schools or early childhood centres.
+- (b) to prevent young people who are being taught or cared for in registered schools or early childhood education and care centres from being influenced by seeing other people smoke there; and
+- (c) to prevent the detrimental effect of other people's smoking on the health of young people who are being taught or cared for in registered schools or early childhood education and care centres.
 
 <details><summary>Amendment history</summary>
 
 - Section 4 was substituted, as from 11 December 2003, by section [4](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235532) Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 4(b): amended, on 1 December 2008, by [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 4(c): amended, on 1 December 2008, by [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -829,7 +827,7 @@ An employer may permit smoking in a vehicle provided by the employer and normall
 
 <a id="DLM223933"></a>
 
-#### 7A Smoking prohibited at schools and early childhood centres
+#### 7A Smoking prohibited at schools and early childhood education and care centres
 
 (1) The managers of school premises or premises to which subsection [(4)](#DLM223933) applies must take all reasonably practicable steps to ensure that—
 
@@ -845,19 +843,24 @@ An employer may permit smoking in a vehicle provided by the employer and normall
 
 (3) The occupier of premises that are neither school premises nor premises to which subsection [(4)](#DLM223933) applies must take all reasonably practicable steps to ensure that no person smokes within any area of the premises (whether an internal area or an open area) that—
 
-- (a) is being used as an early childhood centre; or
-- (b) is so situated and ventilated that smoke from people smoking in it is likely to enter another area of the premises that is being used as an early childhood centre.
+- (a) is being used as an early childhood education and care centre; or
+- (b) is so situated and ventilated that smoke from people smoking in it is likely to enter another area of the premises that is being used as an early childhood education and care centre.
 
 (4) This subsection applies to premises—
 
-- (a) that are used exclusively or primarily as an early childhood centre; or
-- (b) that are facilities, grounds, structures, or other premises, controlled and managed by the managers of premises that are used exclusively or primarily as an early childhood centre, and used exclusively or primarily for—
+- (a) that are used exclusively or primarily as an early childhood education and care centre; or
+- (b) that are facilities, grounds, structures, or other premises, controlled and managed by the managers of premises that are used exclusively or primarily as an early childhood education and care centre, and used exclusively or primarily for—
   - (i) the enjoyment, recreation, or relaxation of the children attending the centre; or
   - (ii) cultural or sporting activities (or both) involving, or undertaken for the benefit of, the children attending the centre.
 
 <details><summary>Amendment history</summary>
 
 - Section 7A was inserted, as from 1 January 2004, by section [6(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235540) Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 7A heading: amended, on 1 December 2008, by [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 7A(3)(a): amended, on 1 December 2008, by [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 7A(3)(b): amended, on 1 December 2008, by [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 7A(4)(a): amended, on 1 December 2008, by [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 7A(4)(b): amended, on 1 December 2008, by [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
 
@@ -2763,14 +2766,16 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 ### 1 General
 
-This is an eprint of the Smoke-free Environments Act 1990. It incorporates all the amendments to the Smoke-free Environments Act 1990 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Smoke-free Environments Act 1990. It incorporates all the amendments to the Act as at 1 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
+
+Education Amendment Act 2006 (2006 No 19): [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md)
 
 Land Transport Amendment Act 2005 (2005 No 77): [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
