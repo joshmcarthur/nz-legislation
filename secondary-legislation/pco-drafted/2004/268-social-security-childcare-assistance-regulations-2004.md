@@ -10,9 +10,9 @@ gazetted: "2004-09-02"
 
 # Social Security (Childcare Assistance) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/268/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/268/en/2008-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 December 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -53,13 +53,13 @@ These regulations come into force on 4 October 2004.
 
 **approved early-childhood care arranger** means a service—
 
-- (a) that is a chartered care arranger within the meaning of Part [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); and
+- (a) that is a chartered care arranger or a licensed home-based education and care service within the meaning of Part [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); and
 - (b) that charges a uniform monetary fee for the participation of children in the schemes of home-based care it arranges
 
 **approved early-childhood education service** means a service—
 
 - (a) that is—
-  - (i) an early childhood centre licensed under the [Education (Early Childhood Centres) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md); or
+  - (i) an early childhood centre licensed under the [Education (Early Childhood Centres) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) or an early childhood education and care service licensed under the [Education (Early Childhood Services) Regulations 2008](../2008/204-education-early-childhood-services-regulations-2008.md#DLM1412500); or
   - (ii) a Kohanga Reo chartered by Te Kohanga Reo National Trust; and
 - (b) that charges a uniform monetary fee for the participation of children in the programmes of early-childhood education it provides
 
@@ -124,6 +124,13 @@ These regulations come into force on 4 October 2004.
 (2) For the purposes of the definitions of **approved early-childhood care arranger** and **approved early-childhood education service** in subclause [(1)](#DLM281690), an arranger or service charges a uniform monetary fee for the participation of children even if, in the case of families with 2 or more children participating, it charges for a second or further child a uniform fee less than the uniform fee charged for a first or only child.
 
 (3) In these regulations, terms defined in section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act have the meanings so defined.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **approved early-childhood care arranger** paragraph (a): amended, on 1 December 2008, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/206-social-security-childcare-assistance-amendment-regulations-no-2-2008.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2008 (SR 2008/206).
+- Regulation 3(1) **approved early-childhood education service** paragraph (a)(i): amended, on 1 December 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/206-social-security-childcare-assistance-amendment-regulations-no-2-2008.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2008 (SR 2008/206).
+
+</details>
 
 <a id="DLM282529"></a>
 
@@ -619,12 +626,14 @@ Date of notification in *Gazette*: 2 September 2004.
 
 ### 1 General
 
-This is an eprint of the Social Security (Childcare Assistance) Regulations 2004. It incorporates all the amendments to the Social Security (Childcare Assistance) Regulations 2004 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Social Security (Childcare Assistance) Regulations 2004. It incorporates all the amendments to the regulations as at 1 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Social Security (Childcare Assistance) Amendment Regulations (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/206-social-security-childcare-assistance-amendment-regulations-no-2-2008.md) (SR 2008/206)
 
 [Social Security (Childcare Assistance) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/50-social-security-childcare-assistance-amendment-regulations-2008.md) (SR 2008/50)
