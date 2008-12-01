@@ -9,9 +9,15 @@ assent: "2006-05-16"
 
 # Education Amendment Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/19-education-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/19-education-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/19/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/19-education-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/19-education-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/19/en/2008-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2008
 
 **Assent:** 16 May 2006
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by the Ministry of Education
 
@@ -36,6 +42,12 @@ OIC Education Amendment Act 2006 Commencement Order 2008 (SR 2008/203) 2008-12-0
 [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 (3) Despite subsections [(1)](#DLM372901) and [(2)](#DLM372901), sections 314(1) to (4), 317, and 319 (as inserted by section [53](#DLM372985) of this Act) come into force on the day after the date on which this Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): sections 26, 53, 57 and 60 brought into force, on 1 December 2008, by the [Education Amendment Act 2006 Commencement Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/203-education-amendment-act-2006-commencement-order-2008.md) (SR 2008/203).
+
+</details>
 
 <a id="DLM372902"></a>
 
@@ -964,7 +976,7 @@ Part [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1
 > - (a) in the case of an offence under subsection (2)(a), by a fine not exceeding $200 for every day or part of a day on which the offence took place; or
 > - (b) in the case of an offence under subsection (2)(b) or (c), by a fine not exceeding $200.
 >
-> (4) This section is subject to section 3190.
+> (4) This section is subject to section 319O.
 >
 > #### 316 Certain service providers may be licensed
 >
@@ -1454,7 +1466,7 @@ Section [77C(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 OIC SR 2008/203 2008-12-01
 
-[Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633) [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) [Smoke-free Environments Act 1990](../1990/108-smoke-free-environments-act-1990.md#DLM223190) [Building Regulations 1992](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162569) [Education (Early Childhood Centres) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) [Education (Home-Based Care) Order 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/238-education-home-based-care-order-1992.md) [Education (Registration of Early Childhood Services Teachers) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md#DLM276729) [Food (Fees and Charges) Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/100-food-fees-and-charges-regulations-1997.md) [Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) [Health (Immunisation) Regulations 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md) [New Zealand Teachers Council (Conduct) Rules 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md)
+[Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633) [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) [Smoke-free Environments Act 1990](../1990/108-smoke-free-environments-act-1990.md#DLM223190) [Building Regulations 1992](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162569) [Education (Early Childhood Centres) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) [Education (Home-Based Care) Order 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/238-education-home-based-care-order-1992.md) [Education (Registration of Early Childhood Services Teachers) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md#DLM276729) [Food (Fees and Charges) Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/100-food-fees-and-charges-regulations-1997.md) [Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) [Health (Immunisation) Regulations 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/304-health-immunisation-regulations-1995.md) [New Zealand Teachers Council (Conduct) Rules 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) [New Zealand Teachers Council (Making Reports and Complaints) Rules 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/144-new-zealand-teachers-council-making-reports-and-complaints-rules-2004.md)
 
 <a id="DLM373083"></a>
 
@@ -1537,7 +1549,7 @@ s [60](#DLM373082)
 
 <a id="DLM373091"></a>
 
-### 1 Amendments to other Acts
+### Part 1 Amendments to other Acts
 
 <a id="DLM373092"></a>
 
@@ -1581,7 +1593,7 @@ Section [7A](../1990/108-smoke-free-environments-act-1990.md#DLM223933): omit �
 
 <a id="DLM373098"></a>
 
-### 2 Amendments to regulations
+### Part 2 Amendments to regulations
 
 <a id="DLM373099"></a>
 
@@ -1710,16 +1722,16 @@ Paragraph (b) of the definition of **child or young person** in regulation [5(1)
 
 Regulation [9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/144-new-zealand-teachers-council-making-reports-and-complaints-rules-2004.md): omit “early childhood centre” and substitute “early childhood education and care centre”.
 
-**Legislative history**
+**Notes**
 
-30 November 2004 Introduction (Bill 236-1)
+### 1 General
 
-14 December 2004 First reading and referral to Education and Science Committee
+This is an eprint of the Education Amendment Act 2006. It incorporates all the amendments to the Act as at 1 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-29 June 2005 Reported from Education and Science Committee (Bill 236-2)
+### 2 About this eprint
 
-14 March 2006 Second reading
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
-2 May 2006 Committee of the whole House (Bill 236-3)
+### 3 List of amendments incorporated in this eprint (most recent first)
 
-10 May 2006 Third reading
+[Education Amendment Act 2006 Commencement Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/203-education-amendment-act-2006-commencement-order-2008.md) (SR 2008/203)
