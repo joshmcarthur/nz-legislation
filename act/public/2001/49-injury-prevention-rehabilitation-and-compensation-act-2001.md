@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Injury Prevention, Rehabilitation, and Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2008-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 December 2008
 
 **Assent:** 19 September 2001
 
@@ -9368,9 +9368,7 @@ In clauses [13 to 23](#DLM104594),—
   - (i) enrolled at a registered school within the meaning of that Act; or
   - (ii) exempted under section [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [22A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act from the requirement to be enrolled; or
   - (iii) exempted under section [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (but not subsection [(1)(b)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)) of that Act from attending a school; or
-- (b) attending—
-  - (i) an early childhood centre within the meaning of section [308](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); or
-  - (ii) a home-based service chartered under section [312](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act; or
+- (b) attending a licensed early childhood service within the meaning of [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
 - (c) enrolled at a state school, special school, special class, or special clinic, under an agreement to which section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) applies
 
 **home**—
@@ -9432,6 +9430,12 @@ In clauses [13 to 23](#DLM104594),—
 - (b) includes driver's licence retraining, for a claimant who previously had a driver's licence.
 
 1998 No 114 Schedule 1 cl 36
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12 **educational participation** paragraph (b): substituted, on 1 December 2008, by [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+
+</details>
 
 <a id="DLM104594"></a>
 
@@ -12971,7 +12975,7 @@ s [339](#DLM104119)
 
 ### 1 General
 
-This is an eprint of the Injury Prevention, Rehabilitation, and Compensation Act 2001. It incorporates all the amendments to the Injury Prevention, Rehabilitation, and Compensation Act 2001 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Injury Prevention, Rehabilitation, and Compensation Act 2001. It incorporates all the amendments to the Act as at 1 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -12988,3 +12992,5 @@ Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): [section
 Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007 (SR 2007/402): [clause 4](../../../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md#DLM1013908)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
+
+Education Amendment Act 2006 (2006 No 19): [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md)
