@@ -10,7 +10,9 @@ gazetted: "2008-08-14"
 
 # Gas Governance (Compliance) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/253/en/2008-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/253/en/2008-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 December 2008
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 11th day of August 2008
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Economic Development..
 
 Pursuant to [sections 43G](../../../act/public/1992/124-gas-act-1992.md#DLM285953), [43S](../../../act/public/1992/124-gas-act-1992.md#DLM285986), and [43T](../../../act/public/1992/124-gas-act-1992.md#DLM285989) of the Gas Act 1992, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Energy made in accordance with [sections 43J](../../../act/public/1992/124-gas-act-1992.md#DLM285966) to [43O](../../../act/public/1992/124-gas-act-1992.md#DLM285976) of that Act, makes the following regulations.
 
@@ -44,7 +52,15 @@ These regulations provide for the monitoring and enforcement of the following ga
 
 - (a) the Gas (Switching Arrangements) Rules 2008; and
 - (b) the Gas (Processing Facilities Information Disclosure) Rules 2008; and
-- (c) the Gas (Downstream Reconciliation) Rules 2008.
+- (c) the Gas (Downstream Reconciliation) Rules 2008; and
+- (d) the [Gas Governance (Critical Contingency Management) Regulations 2008](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683494).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(c): amended, on 4 December 2008, by [regulation 4](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706407) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
+- Regulation 3(d): added, on 4 December 2008, by [regulation 4](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706407) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
+
+</details>
 
 <a id="DLM1452907"></a>
 
@@ -66,6 +82,8 @@ These regulations provide for the monitoring and enforcement of the following ga
 
 **Commission** means the Energy Commission to be established under [section 43ZZH](../../../act/public/1992/124-gas-act-1992.md#DLM286288) of the Act
 
+**critical contingency operator** means the service provider appointed by the industry body under [regulation 6](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1681824) of the Gas Governance (Critical Contingency Management) Regulations 2008
+
 **financial year** means the financial year of the industry body, as published by the industry body from time to time
 
 **industry body** means—
@@ -83,11 +101,12 @@ These regulations provide for the monitoring and enforcement of the following ga
 
 **participant**—
 
-- (a) means any of the following, as those terms are defined in the rules:
-  - (i) a registry participant; or
+- (a) means an industry participant, as defined in [section 43D](../../../act/public/1992/124-gas-act-1992.md#DLM285914) of the Act; and
+- (b) includes any of the following, as those terms are defined in the rules:
+  - (i) a registry participant and the registry operator; or
   - (ii) a facility owner; or
-  - (iii) an allocation participant; and
-- (b) includes the registry operator and the allocation agent
+  - (iii) an allocation participant and the allocation agent; and
+- (c) for the purposes of the monitoring and enforcement of the [Gas Governance (Critical Contingency Management) Regulations 2008](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683494), also includes a transmission system owner, retailer, shipper, interconnected party, consumer, industry expert, expert adviser, and the critical contingency operator, as defined in those regulations
 
 **publish** means, in relation to a document, to make that document available at no cost —
 
@@ -100,13 +119,23 @@ These regulations provide for the monitoring and enforcement of the following ga
 
 - (a) the Gas (Switching Arrangements) Rules 2008; and
 - (b) the Gas (Processing Facilities Information Disclosure) Rules 2008; and
-- (c) the Gas (Downstream Reconciliation) Rules 2008
+- (c) the Gas (Downstream Reconciliation) Rules 2008; and
+- (d) the [Gas Governance (Critical Contingency Management) Regulations 2008](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683494)
 
 **Rulings Panel** or **Panel** means the Panel established by [regulation 59](#DLM1453008).
 
 (2) Any term that is defined in the rules and used, but not defined, in these regulations has the same meaning as in the rules.
 
 (3) Any term that is defined in the Act and used in these regulations, but not defined in these regulations or the rules, has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1) **critical contingency operator**: inserted, on 4 December 2008, by [regulation 5(1)](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706408) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
+- Regulation 4(1) **participant**: substituted, on 4 December 2008, by [regulation 5(2)](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706408) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
+- Regulation 4(1) **rules** paragraph (c): amended, on 4 December 2008, by [regulation 5(3)](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706408) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
+- Regulation 4(1) **rules** paragraph (d): added, on 4 December 2008, by [regulation 5(3)](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706408) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
+
+</details>
 
 <a id="DLM1452941"></a>
 
@@ -195,7 +224,7 @@ These regulations are subject to [section 43Y](../../../act/public/1992/124-gas-
 
 #### 11 Registry operator or allocation agent must notify market administrator of alleged breach
 
-(1) If the registry operator or the allocation agent believes, on reasonable grounds, that any other participant has breached the rules, then the registry operator or allocation agent must notify the market administrator of the alleged breach as soon as possible.
+(1) If the registry operator or the allocation agent or the critical contingency operator believes, on reasonable grounds, that any other participant has breached the rules, then the registry operator or allocation agent or the critical contingency operator must notify the market administrator of the alleged breach as soon as possible.
 
 (2) The notice must be in writing and must specify—
 
@@ -204,9 +233,17 @@ These regulations are subject to [section 43Y](../../../act/public/1992/124-gas-
 - (c) the alleged circumstances relating to the alleged breach; and
 - (d) the estimated date and time on which the alleged breach occurred.
 
-(3) The registry operator or allocation agent may include notices under subclause (2) in regular reports to the market administrator as agreed between the registry operator or allocation agent and the market administrator.
+(3) The registry operator or allocation agent or critical contingency operator may include notices under subclause (2) in regular reports to the market administrator as agreed between the registry operator or allocation agent or critical contingency operator and the market administrator.
 
-(4) If, during the course of an audit carried out under Part 4 of the Gas (Downstream Reconciliation) Rules 2008, the auditor determines that there may have been an alleged breach of those rules, then the auditor must notify the market administrator of that alleged breach at the same time as it provides the final audit report to the industry body.
+(4) If, during the course of an audit carried out under Part 4 of the Gas (Downstream Reconciliation) Rules 2008 or an audit carried out under [regulations 42](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683477) and [83](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683393) of the Gas Governance (Critical Contingency Management) Regulations 2008, the auditor determines that there may have been an alleged breach of those rules, then the auditor must notify the market administrator of that alleged breach at the same time as it provides the final audit report to the industry body.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(1): amended, on 4 December 2008, by [regulation 6(1)](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706415) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
+- Regulation 11(3): amended, on 4 December 2008, by [regulation 6(2)](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706415) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
+- Regulation 11(4): amended, on 4 December 2008, by [regulation 6(3)](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706415) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
+
+</details>
 
 <a id="DLM1452952"></a>
 
@@ -241,10 +278,16 @@ These regulations are subject to [section 43Y](../../../act/public/1992/124-gas-
 
 - (a) the notifying participant or other person that gave the breach notice:
 - (b) the participant that is allegedly in breach:
-- (c) the registry operator or the allocation agent:
+- (c) the registry operator or the allocation agent or the critical contingency operator:
 - (d) any other participant that has joined as a party to the breach notice.
 
 (2) Any person who is requested to provide information in accordance with subclause (1) must disclose it to the market administrator as soon as practicable, to the extent practicable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(1)(c): amended, on 4 December 2008, by [regulation 7](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706416) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
+
+</details>
 
 <a id="DLM1452955"></a>
 
@@ -321,6 +364,7 @@ In the absence of proof to the contrary, notices are taken to be given,—
 - (f) whether the alleged breach has resulted in costs being borne by other participants or persons:
 - (g) whether the alleged breach is admitted:
 - (h) whether the alleged breach was an isolated event, or indicates a systemic problem with compliance with the rules:
+- (ha) the extent to which the breach was caused by an event or circumstance beyond the reasonable control of the participant allegedly in breach:
 - (i) whether the breach allegation is frivolous or vexatious or is not made in good faith:
 - (j) whether, considering the length of time that has elapsed, an investigation of the alleged breach is no longer practicable or desirable:
 - (k) whether the participant allegedly in breach is, or has been, subject to any other orders under the Act or these regulations:
@@ -330,6 +374,12 @@ In the absence of proof to the contrary, notices are taken to be given,—
 - (o) any other factors that the market administrator considers relevant.
 
 (2) The market administrator may publish guidelines to illustrate how it is weighting and applying these factors.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(1)(ha): inserted, on 4 December 2008, by [regulation 8](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706417) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
+
+</details>
 
 <a id="DLM1452962"></a>
 
@@ -579,6 +629,30 @@ If the Rulings Panel rejects a settlement under [regulation 34(3)](#DLM1452979),
 - (c) any other participant that has joined as a party to the breach notice under [regulation 13](#DLM1452953):
 - (d) the investigator who investigated the alleged breach.
 
+<a id="DLM1762035"></a>
+
+#### 39A Interim injunctions in respect of actions in breach of Gas Governance (Critical Contingency Management) Regulations 2008
+
+(1) The industry body may apply to the High Court for the grant of an interim injunction—
+
+- (a) restraining a participant from doing, or omitting to do, anything that is in breach of the [Gas Governance (Critical Contingency Management) Regulations 2008](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683494); or
+- (b) requiring a participant to do, or omit to do, something in accordance with the [Gas Governance (Critical Contingency Management) Regulations 2008](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683494).
+
+(2) The court may grant the injunction if, in the opinion of the court, it is desirable to do so.
+
+(3) Subclause (2) applies, in the case of an injunction under subclause (1)(a),—
+
+- (a) whether or not the participant has done, or omitted to do, that thing; and
+- (b) whether or not there is an imminent danger of substantial damage to any person if the participant does, or omits to do, that thing.
+
+(4) The court may rescind or vary the injunction on application by the industry body or any participant affected by the injunction.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39A: inserted, on 4 December 2008, by [regulation 9](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706418) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
+
+</details>
+
 <a id="DLM1452986"></a>
 
 ## Part 2 Proceedings of Rulings Panel
@@ -788,6 +862,20 @@ Every participant commits an offence, and is liable on summary conviction to a f
 
 - (a) $50,000 in respect of any one event or series of closely related events arising from the same cause or circumstance; or
 - (b) $250,000 in respect of all events occurring in any financial year.
+
+<a id="DLM1762039"></a>
+
+#### 58A Liability of critical contingency operator
+
+(1) The critical contingency operator is liable for any breach that it commits of [regulations 9](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1681852), [28](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683349), [32](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1681805), [34 to 38](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683333), [41](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683391), [42](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683477), [48 to 53](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1681818), and [59 to 65](426-gas-governance-critical-contingency-management-regulations-2008.md#DLM1683822) of the Gas Governance (Critical Contingency Management) Regulations 2008.
+
+(2) The critical contingency operator is not liable under these regulations for a sum in excess of the annual fee stipulated in the critical contingency operator service provider agreement in respect of all events occurring in any financial year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58A: inserted, on 4 December 2008, by [regulation 10](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706420) of the Gas Governance (Compliance) Amendment Regulations 2008 (SR 2008/427).
+
+</details>
 
 <a id="DLM1453007"></a>
 
@@ -1151,28 +1239,53 @@ where—
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM1453040"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on the 28th day after the date of their notification in the *Gazette*, provide for the monitoring and enforcement of 3 sets of gas governance rules made by the Minister of Energy, and for various other matters related to those rules, such as liability. Those 3 sets of rules govern certain arrangements between participants in the gas industry. The 3 sets of rules are as follows:
-
-- the Gas (Switching Arrangements) Rules 2008:
-- the Gas (Processing Facilities Information Disclosure) Rules 2008:
-- the Gas (Downstream Reconciliation) Rules 2008.
-
-Some of the provisions in these regulations are based on similar provisions in the [Electricity Governance Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md) (albeit with some clarifications of a drafting nature). Other provisions are new.
-
-[Section 43R(4)](../../../act/public/1992/124-gas-act-1992.md#DLM285983) of the Gas Act 1992 requires the Minister and the recommending body (in this case, the Gas Industry Company) to make the relevant rules available to the public by making copies of them available—
-
-- for inspection, free of charge, at the head office of the Ministry and the principal office of the Gas Industry Company (during ordinary office hours); and
-- on the Internet in an electronic form that is publicly accessible (at all reasonable times); and
-- for purchase at a reasonable price.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 14 August 2008.
 
-These regulations are administered by the Ministry of Economic Development.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Gas Governance (Compliance) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 4 December 2008, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Gas Governance (Compliance) Amendment Regulations 2008](427-gas-governance-compliance-amendment-regulations-2008.md#DLM1706400) (SR 2008/427)
