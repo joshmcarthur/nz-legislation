@@ -9,9 +9,9 @@ assent: "1978-10-20"
 
 # Securities Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2008-05-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2008-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 May 2008
+**Version as at:** 5 December 2008
 
 **Assent:** 20 October 1978
 
@@ -1353,12 +1353,12 @@ This Act shall bind the Crown.
 (1) The functions of the Commission shall be—
 
 - (a) To perform the functions and duties conferred or imposed on it by or under this Act or any other enactment; and
-- (b) To keep under review the law relating to bodies corporate, securities, and unincorporated issuers of securities, and to recommend to the Minister any changes thereto that it considers necessary; and
-- (c) To keep under review practices relating to securities, and to comment thereon to any appropriate body; and
+- (b) To keep under review the law relating to bodies corporate, securities, financial advisers, and unincorporated issuers of securities, and to recommend to the Minister any changes thereto that it considers necessary; and
+- (c) To keep under review practices relating to securities and financial advisers, and to comment thereon to any appropriate body; and
 - (ca) To co-operate with any overseas regulator and for that purpose, but without limiting this function, to communicate, or make arrangements for communicating, information obtained by the Commission in the performance of its functions and powers, confidential or not, to that overseas regulator which the Commission considers may assist that overseas regulator in the performance of its functions; and
 - (caa) to keep under review activities on securities markets, and to comment on those activities to the appropriate body; and
 - (cab) on the Minister's request, to advise the Minister on the conduct rules, or amendments to those rules, proposed by securities exchanges; and.
-- (d) To promote public understanding of the law and practice relating to securities; and
+- (d) To promote public understanding of the law and practice relating to securities and the law and practice relating to financial advisers; and
 - (e) by agreement with the Takeovers Panel, to provide administrative and support services to the Panel.
 
 (2) Except as expressly provided otherwise in this or any other Act, the Commission must act independently in performing its statutory functions and duties, and exercising its statutory powers, under—
@@ -1368,10 +1368,13 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1)(b): amended, on 5 December 2008, by [section 163(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 10(1)(c): amended, on 5 December 2008, by [section 163(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 - Subsection (1)(ca) was inserted, as from 21 December 1988, by section [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) Securities Amendment Act 1988 (1988 No 234).
 - Subsection (1)(ca) was amended, as from 1 December 2002, by section [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) Securities Amendment Act 2002 (2002 No 43), by substituting the words “overseas regulator” for the words “securities commission or other similar body in any other country”.
 - Subsection (1)(ca) was amended, as from 1 December 2002, by section [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) Securities Amendment Act 2002 (2002 No 43), by substituting the words “overseas regulator” for the words “commission or body” in both places that they occur.
 - Subsection (1)(caa) and (cb) were inserted, as from 1 December 2002, by section [8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) Securities Amendment Act 2002 (2002 No 43).
+- Section 10(1)(d): amended, on 5 December 2008, by [section 163(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 - Subsection (1)(d) was amended, as from 1 June 2001, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/29-securities-amendment-act-no-2-2001.md) Securities Amendment Act (No 2) 2001 (2001 No 29) by inserting the expression “; and”.
 - Subsection (1)(e) was inserted, as from 1 June 2001, by section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/29-securities-amendment-act-no-2-2001.md) Securities Amendment Act (No 2) 2001 (2001 No 29).
 - Subsection (2) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
@@ -1382,7 +1385,7 @@ This Act shall bind the Crown.
 
 #### 11 Membership of Commission
 
-(1) The Commission must consist of not less than 5, and not more than 10, members, of whom at least 1 must be a barrister or solicitor of at least 7 years' practice.
+(1) The Commission must consist of not less than 5, and not more than 11, members, of whom at least 1 must be a barrister or solicitor of at least 7 years' practice.
 
 (2) Members of the Commission are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
@@ -1391,6 +1394,8 @@ This Act shall bind the Crown.
 (3A) The chairperson and any deputy chairperson may only be removed from office as chairperson or deputy chairperson for just cause.
 
 (3B) In other respects, clauses [1(2)](../2004/115-crown-entities-act-2004.md#DLM331133) and [(3)](../2004/115-crown-entities-act-2004.md#DLM331133) and [4(2)](../2004/115-crown-entities-act-2004.md#DLM331136) and [(3)](../2004/115-crown-entities-act-2004.md#DLM331136) of Schedule 5 of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) apply to the appointment and removal of the chairperson and any deputy chairperson of the Commission.
+
+(3C) One of the members must be appointed by the Governor-General as Commissioner for Financial Advisers under [section 79(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008.
 
 (4) The Minister must not recommend a person for appointment as a member of the Commission, unless, in the opinion of the Minister, the person is qualified for appointment, having regard to the functions and powers of the Commission, by virtue of the person's knowledge of, or experience in, industry, commerce, economics, law, accountancy, public administration, or securities.
 
@@ -1401,8 +1406,10 @@ This Act shall bind the Crown.
 - Subsection (1) was substituted, as from 6 November 1986, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/109-securities-amendment-act-1986.md) Securities Amendment Act 1986 (1986 No 109).
 - The words “High Court” in subsection (2) were substituted, as from 1 April 1980, for the words “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 - Section 11 was substituted, as from 3 May 2001, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) Securities Amendment Act 2001 (2001 No 25).
+- Section 11(1): amended, on 5 December 2008, by [section 163(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 - Subsections (2) and (3) were substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 - Subsections (3A) and (3B) were inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 11(3C): inserted, on 5 December 2008, by [section 163(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (2008 No 91).
 - Subsection (4) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting the words “The Minister must not recommend a person” for the words “No person may be recommended”.
 - Subsection (5) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
@@ -6366,19 +6373,21 @@ This Act is the Securities Amendment Act 2006.
 
 ### 1 General
 
-This is an eprint of the Securities Act 1978. It incorporates all the amendments to the Securities Act 1978 as at 2 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Act 1978. It incorporates all the amendments to the Act as at 5 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Financial Advisers Act 2008 (2008 No 91): [section 163](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
 
 [Securities (Local Authority Exemption) Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) (2008 No 23)
 
 Limited Partnerships Act 2008 (2008 No 1): [section 121(3)](../2008/1-limited-partnerships-act-2008.md#DLM1183103)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 [Securities Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/79-securities-amendment-act-2007.md) (2007 No 79)
 
