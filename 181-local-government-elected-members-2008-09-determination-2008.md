@@ -10,15 +10,15 @@ gazetted: "2008-07-03"
 
 # Local Government Elected Members (2008/09) Determination 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/181/en/2008-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/181/en/2008-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 October 2008
+**Version as at:** 5 December 2008
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-Pursuant to clause 6 of [Schedule 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175643) of the Local Government Act 2002 and to the Remuneration Authority Act 1977, the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
+Pursuant to clause 6 of [Schedule 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175643) of the Local Government Act 2002 and to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
 
 **Determination**
 
@@ -216,7 +216,7 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 153,884 |
 | Deputy Council Chair | 44,750 |
 | Committee Chair (5) | 44,750 |
@@ -237,7 +237,7 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 119,859 |
 | Deputy Chair | 50,500 |
 | Committee Chair (6) | 50,500 |
@@ -257,7 +257,7 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 131,959 |
 | Deputy Chair | 53,060 |
 | Committee Chair, Type 1 (3) | 53,060 |
@@ -265,7 +265,7 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual allowance ($)** |
+| **Office** | **Annual allowance**<br>**($)** |
 | Councillor members of Hearings Committees for Variation 1 and 2 of the Natural Resources Regional Plan Chapters 4–8 (2) | 8,400 |
 
 |  |
@@ -281,7 +281,7 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 102,426 |
 | Deputy Chair | 47,080 |
 | Committee Chair (3) | 47,080 |
@@ -301,7 +301,7 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br> **($)** |
 | Chair | 108,653 |
 | Chair, Environment Committee | 48,471 |
 | Chair, Catchment Operations Committee/Deputy Chair, Audit, Risk and Investment Committee | 48,471 |
@@ -325,7 +325,7 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 98,669 |
 | Councillor | 50,421 |
 
@@ -342,7 +342,7 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 109,658 |
 | Council Deputy Chair | 53,454 |
 | Committee Chair (5) | 44,545 |
@@ -361,7 +361,7 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 83,051 |
 | Council Deputy Chair/Chair, Consents Committee | 35,955 |
 | Chair, Environmental Management and Regional Services Committees (2) | 31,160 |
@@ -380,7 +380,7 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 77,562 |
 | Deputy Chair | 35,987 |
 | Committee Chair (2) | 35,987 |
@@ -399,7 +399,7 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 128,441 |
 | Deputy Chair | 62,789 |
 | Committee Chair (6) | 52,324 |
@@ -419,7 +419,7 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 135,865 |
 | Deputy Chair with Committee Chair | 72,510 |
 | Committee Chair (5) | 69,552 |
@@ -438,7 +438,7 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 61,950 |
 | Deputy Chair | 30,975 |
 | Councillor | 25,275 |
@@ -464,7 +464,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 71,067 |
 | Deputy Mayor | 25,766 |
 | Committee Chair (3) | 25,766 |
@@ -483,7 +483,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 6,272 |
 | Member | 1,792 |
 
@@ -491,36 +491,32 @@ The Council salary and any meeting fees allocated to councillors who have been a
 | --- |
 | **Auckland City Council** |
 
-|  |  |
+| **Office** | **Annual salary**<br>**($)** |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
-| Mayor | 165,284 |
-| Deputy Mayor | 86,803 |
-| Chair Major Committee (5) | 75,214 |
-| Chair Minor Committee/Deputy Chair (6) | 57,478 |
-| Deputy Chair City Development | 62,478 |
-| Councillor | 46,529 |
+| Mayor | 160,382 |
+| Deputy Mayor | 91,143 |
+| Chair Major Committee (5) | 78,975 |
+| Chair Minor Committee/Deputy Chair (6) | 60,352 |
+| Deputy Chair City Development | 72,975 |
+| Councillor | 48,855 |
 
-|  |  |
-| --- | --- |
 | **Meeting fees** | **Description** |
-| $150 | Per day, for meetings held in the Gulf Islands, in accordance with Council policy as approved by the Remuneration Authority |
-| $80 | Per half day, for meetings held in the Gulf Islands, in accordance with Council policy as approved by the Remuneration Authority |
-| $120 | Per day, for meetings held on the Isthmus, in accordance with Council policy as approved by the Remuneration Authority |
-| $80 | Per half day, for meetings held on the Isthmus, in accordance with Council policy as approved by the Remuneration Authority |
-| The maximum amount of meeting fees payable in accordance with this schedule to all elected councillors in respect of the period 1 July 2008 to 30 June 2009 must not exceed $150,000. |  |
+| --- | --- |
+| $220 | Per day, for district plan panel meetings held in the Gulf Islands, in accordance with Council policy as approved by the Remuneration Authority |
+| $220 | Per day, for meetings held on the Isthmus, in accordance with Council policy as approved by the Remuneration Authority |
+| $110 | Per half day, for meetings held on the Isthmus, in accordance with Council policy as approved by the Remuneration Authority |
+| The maximum amount of meeting fees payable in accordance with this schedule to all elected councillors in respect of the period 1 July 2008 to 30 June 2009 must not exceed $94,885. |  |
 | **Mayoral car** |  |
-| Mayoral use only |  |
+| Full private use |  |
 
 |  |
 | --- |
 | *Avondale Community Board*<br>*Eastern Bays Community Board*<br>*Eden/Albert Community Board*<br>*Great Barrier Community Board*<br>*Hobson Community Board*<br>*Maungakiekie Community Board*<br>*Mt Roskill Community Board*<br>*Tamaki Community Board*<br>*Waiheke Community Board*<br>*Western Bays Community Board* |
 
-|  |  |
+| **Office** | **Annual salary**<br>**($)** |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
-| Chair | 20,000 |
-| Member | 10,000 |
+| Chair | 20,200 |
+| Member | 10,100 |
 
 |  |
 | --- |
@@ -528,7 +524,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 56,501 |
 | Deputy Mayor | 18,785 |
 | Councillor | 13,697 |
@@ -546,7 +542,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | Nil\* |
 | Member | 2,613 |
 | \*Position filled by councillor, no additional remuneration is payable. |  |
@@ -557,7 +553,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 50,964 |
 | Deputy Mayor | 17,941 |
 | Councillor | 13,797 |
@@ -575,7 +571,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 61,935 |
 | Deputy Mayor | 28,947 |
 | Chair, Waste Committee and LTCCP Steering Group representative (2) | 24,020 |
@@ -595,7 +591,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 63,652 |
 | Deputy Mayor/appointed to Vincent Community Board\* | 14,190 |
 | Chair, Planning and Environment Committee/appointed to Roxburgh Community Board\* | 10,965 |
@@ -621,7 +617,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | Nil\* |
 | Member | 6,450 |
 | \*Position filled by councillor, no additional remuneration is payable. |  |
@@ -632,7 +628,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 6,911 |
 | Member | 3,225 |
 
@@ -642,7 +638,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair/Member Clutha Management Committee | 7,372 |
 | Member/Member Roading Infrastructure Committee | 4,146 |
 | Member | 3,225 |
@@ -653,7 +649,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 41,100 |
 | Deputy Mayor | 12,000 |
 | Councillor | 7,000 |
@@ -671,7 +667,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 148,908 |
 | Deputy Mayor | 96,400 |
 | Councillor | 83,500 |
@@ -689,7 +685,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 15,510 |
 | Member | 10,860 |
 
@@ -699,7 +695,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 23,500 |
 | Member | 16,450 |
 
@@ -709,7 +705,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 68,445 |
 | Deputy Mayor | 14,500 |
 | Committee Chair (3) | 14,500 |
@@ -729,7 +725,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 7,250 |
 | Member | 3,625 |
 
@@ -739,7 +735,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 121,065 |
 | Deputy Mayor | 59,663 |
 | Committee Chair (6) | 49,719 |
@@ -759,7 +755,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 16,000 |
 | Deputy Chair | 9,000 |
 | Member | 8,000 |
@@ -770,7 +766,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 92,490 |
 | Deputy Mayor | 48,031 |
 | Audit Committee Chair | 44,031 |
@@ -789,7 +785,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 15,035 |
 | Deputy Chair | 11,760 |
 | Member | 9,530 |
@@ -800,7 +796,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 87,173 |
 | Deputy Mayor/Chair, Regulatory Committee | 46,628 |
 | Committee Chair (3) | 37,531 |
@@ -820,7 +816,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 15,012 |
 | Member | 7,506 |
 
@@ -830,8 +826,8 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
-| Mayor | 90,800 |
+| **Office** | **Annual salary**<br>**($)** |
+| Mayor | 90,569 |
 | Deputy Mayor | 32,622 |
 | Committee Chair (5) | 32,622 |
 | Committee Chair (1) | 29,904 |
@@ -852,7 +848,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 52,507 |
 | Deputy Mayor | 19,013 |
 | Committee Chair (3) | 19,013 |
@@ -871,7 +867,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 3,060 |
 | Member | 873 |
 
@@ -881,7 +877,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 58,930 |
 | Deputy Mayor | 22,063 |
 | Councillor | 16,124 |
@@ -898,7 +894,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 | --- |
 | **Hamilton City Council** |
 
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | --- | --- |
 | Mayor | 121,959 |
 | Deputy Mayor | 73,693 |
@@ -919,7 +915,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 93,779 |
 | Deputy Mayor | 49,320 |
 | Committee Chair (3) | 41,458 |
@@ -940,7 +936,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 12,715 |
 | Member | 5,528 |
 
@@ -950,7 +946,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 60,232 |
 | Deputy Mayor | 24,624 |
 | Ward Chair (3) | 18,468 |
@@ -970,7 +966,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 69,683 |
 | Deputy Mayor | 25,287 |
 | Chair, Hearings Committee | 25,287 |
@@ -991,7 +987,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 14,474 |
 | Member | 4,883 |
 
@@ -1001,7 +997,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 58,405 |
 | Deputy Mayor | 21,252 |
 | Committee Chair (2) | 21,252 |
@@ -1020,7 +1016,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 7,660 |
 | Member | 3,702 |
 
@@ -1030,7 +1026,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 100,599 |
 | Deputy Mayor | 54,208 |
 | Committee Chair (5) | 47,703 |
@@ -1049,7 +1045,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 11,313 |
 | Deputy Chair | 8,484 |
 | Member | 6,033 |
@@ -1060,7 +1056,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | Nil\* |
 | Deputy Chair | 8,484 |
 | Member | 6,033 |
@@ -1072,7 +1068,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 77,760 |
 | Deputy Mayor/Committee Chair | 44,250 |
 | Committee Chair (3) | 41,750 |
@@ -1092,7 +1088,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 10,000 |
 | Member | 3,750 |
 
@@ -1102,7 +1098,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 44,200 |
 | Councillor | 15,229 |
 
@@ -1119,7 +1115,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 65,117 |
 | Deputy Mayor | 29,954 |
 | Councillor | 24,688 |
@@ -1137,7 +1133,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 77,319 |
 | Deputy Mayor | 33,730 |
 | Committee Chair (3) | 28,660 |
@@ -1160,7 +1156,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 12,275 |
 | Member | 6,260 |
 
@@ -1170,7 +1166,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 7,365 |
 | Member | 3,760 |
 
@@ -1178,7 +1174,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 | --- |
 | **Kawerau District Council** |
 
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | --- | --- |
 | Mayor | 49,259 |
 | Deputy Mayor | 19,478 |
@@ -1198,7 +1194,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 48,507 |
 | Councillor | 14,887 |
 
@@ -1215,7 +1211,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 3,721 |
 | Member | 1,488 |
 
@@ -1225,7 +1221,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 2,047 |
 | Member | 2,047 |
 
@@ -1235,7 +1231,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 71,616 |
 | Deputy Mayor/Chair, Hearings Committee | 33,227 |
 | Committee Chair (2) | 26,066 |
@@ -1254,7 +1250,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 152,608 |
 | Deputy Mayor | 82,000 |
 | Committee Chair, Policy and Activities | 72,000 |
@@ -1279,7 +1275,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 19,400 |
 | Deputy Chair | 9,900 |
 | Member | 9,900 |
@@ -1290,7 +1286,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 89,693 |
 | Deputy Mayor | 36,353 |
 | Committee Chair (6) | 36,353 |
@@ -1309,7 +1305,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 67,404 |
 | Deputy Mayor | 26,098 |
 | Committee Chair (2) | 26,098 |
@@ -1328,7 +1324,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 67,061 |
 | Deputy Mayor | 23,517 |
 | Committee Chair | 23,517 |
@@ -1347,7 +1343,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 5,500 |
 | Member | 4,100 |
 
@@ -1357,7 +1353,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 88,870 |
 | Deputy Mayor | 41,214 |
 | Committee Chair (7) | 38,377 |
@@ -1376,7 +1372,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 88,484 |
 | Deputy Mayor | 37,244 |
 | Committee Chair (3) | 37,244 |
@@ -1396,7 +1392,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 98,789 |
 | Deputy Mayor | 45,918 |
 | Committee Chair (3) | 42,385 |
@@ -1415,7 +1411,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 12,185 |
 | Member | 5,828 |
 
@@ -1425,7 +1421,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 143,848 |
 | Deputy Mayor | 74,197 |
 | Committee Chair (4) | 70,126 |
@@ -1445,7 +1441,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 23,001 |
 | Member | 14,386 |
 
@@ -1455,7 +1451,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 52,483 |
 | Deputy Mayor | 26,400 |
 | Councillor/Community Board Chair\* | 21,331 |
@@ -1475,7 +1471,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | Nil\* |
 | Member | 4,703 |
 | \*Position filled by councillor, no additional remuneration is payable. |  |
@@ -1486,7 +1482,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 54,458 |
 | Deputy Mayor | 25,945 |
 | Councillor/Member, Otorohanga Community Board\* (2) | 19,303 |
@@ -1507,7 +1503,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 2,500 |
 | Deputy Chair | 2,000 |
 | Member | 1,500 |
@@ -1518,7 +1514,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 9,500 |
 | Deputy Chair | 7,952 |
 | Member | 7,452 |
@@ -1529,7 +1525,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 93,166 |
 | Deputy Mayor | 41,029 |
 | Councillor | 34,190 |
@@ -1547,7 +1543,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 77,879 |
 | Deputy Mayor | 44,925 |
 | Councillor | 34,558 |
@@ -1566,7 +1562,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 81,696 |
 | Deputy Mayor | 36,790 |
 | Committee Chair (2) | 32,849 |
@@ -1585,7 +1581,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 81,472 |
 | Committee Chair (4) | 36,117 |
 | Councillor/Community Board Chair\* | 36,117 |
@@ -1605,7 +1601,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | Nil\* |
 | Member | 16,548 |
 | \*Position filled by councillor, no additional remuneration is payable. |  |
@@ -1616,7 +1612,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 63,733 |
 | Deputy Mayor | 20,040 |
 | Councillor | 17,034 |
@@ -1634,7 +1630,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 2,305 |
 | Member | 1,904 |
 
@@ -1644,7 +1640,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 3,457 |
 | Member | 2,856 |
 
@@ -1654,7 +1650,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 107,415 |
 | Deputy Mayor | 59,983 |
 | Committee Chair (4) | 55,984 |
@@ -1671,7 +1667,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 | --- |
 | **Rotorua District Council** |
 
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | --- | --- |
 | Mayor | 93,242 |
 | Deputy Mayor | 46,644 |
@@ -1691,7 +1687,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 7,538 |
 | Member | 5,026 |
 
@@ -1701,7 +1697,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 61,071 |
 | Deputy Mayor | 9,762 |
 | Committee Chair (4) | 7,185 |
@@ -1721,7 +1717,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 2,733 |
 | Member | 1,962 |
 
@@ -1731,7 +1727,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | Nil\* |
 | Member | 1,962 |
 | \*Position filled by councillor, no additional remuneration is payable. |  |
@@ -1742,7 +1738,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 78,776 |
 | Deputy Mayor | 33,075 |
 | Councillor | 27,919 |
@@ -1760,7 +1756,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 10,444 |
 | Member | 7,035 |
 
@@ -1770,7 +1766,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 9,084 |
 | Member | 7,448 |
 
@@ -1778,7 +1774,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 | --- |
 | **South Taranaki District Council** |
 
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | --- | --- |
 | Mayor | 70,596 |
 | Deputy Mayor | 26,071 |
@@ -1802,7 +1798,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | Nil\* |
 | Member | 4,570 |
 | \*Position filled by councillor, no additional remuneration is payable. |  |
@@ -1813,7 +1809,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 6,634 |
 | Member | 4,570 |
 
@@ -1823,7 +1819,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 61,898 |
 | Deputy Mayor | 25,294 |
 | Committee Chair A | 23,999 |
@@ -1843,7 +1839,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 4,042 |
 | Member | 2,022 |
 
@@ -1853,7 +1849,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 55,070 |
 | Deputy Mayor | 23,586 |
 | Committee Chair | 14,682 |
@@ -1872,7 +1868,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 4,028 |
 | Member | 1,251 |
 
@@ -1882,7 +1878,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 78,207 |
 | Deputy Mayor | 30,835 |
 | Chair, Resource Management Committee | 30,309 |
@@ -1905,7 +1901,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 1,215 |
 | Deputy Chair | 206 |
 | Member | 206 |
@@ -1916,7 +1912,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 2,142 |
 | Deputy Chair | 597 |
 | Member | 412 |
@@ -1927,7 +1923,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 4,038 |
 | Deputy Chair | 3,214 |
 | Member | 3,214 |
@@ -1938,7 +1934,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 1,833 |
 | Deputy Chair | 824 |
 | Member | 824 |
@@ -1949,7 +1945,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 9,661 |
 | Deputy Chair | 4,532 |
 | Member | 4,532 |
@@ -1960,7 +1956,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 2,596 |
 | Deputy Chair | 1,833 |
 | Member | 1,215 |
@@ -1971,7 +1967,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 6,482 |
 | Deputy Chair | 3,062 |
 | Member | 3,062 |
@@ -1982,7 +1978,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 1,833 |
 | Deputy Chair | 597 |
 | Member | 412 |
@@ -1993,7 +1989,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 7,849 |
 | Deputy Chair | 3,131 |
 | Member | 3,131 |
@@ -2004,7 +2000,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 54,040 |
 | Deputy Mayor | 26,291 |
 | Councillor | 13,144 |
@@ -2022,7 +2018,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 68,606 |
 | Deputy Mayor | 25,200 |
 | Councillor | 15,100 |
@@ -2041,7 +2037,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 6,500 |
 | Member | 3,600 |
 
@@ -2051,7 +2047,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 89,137 |
 | Committee Chair (4) | 35,679 |
 | Councillor | 26,759 |
@@ -2069,7 +2065,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 10,704 |
 | Member | 5,352 |
 
@@ -2079,7 +2075,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 75,561 |
 | Deputy Mayor | 24,597 |
 | Chair, Regulatory and Hearings Committee/Chair, Turangi/Tongariro Community Board\* | 36,940 |
@@ -2101,7 +2097,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | Nil\* |
 | Member | 10,286 |
 | \*Position filled by councillor, no additional remuneration is payable. |  |
@@ -2112,7 +2108,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 114,345 |
 | Deputy Mayor | 86,351 |
 | Committee Chair (2) | 79,973 |
@@ -2132,7 +2128,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 70,983 |
 | Deputy Mayor and Committee Chair | 32,680 |
 | Committee Chair (3) | 30,672 |
@@ -2151,7 +2147,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 9,713 |
 | Member | 5,697 |
 
@@ -2161,7 +2157,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | Nil\* |
 | Member | 5,697 |
 | \*Position filled by councillor, no additional remuneration is payable. |  |
@@ -2172,7 +2168,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 77,228 |
 | Deputy Mayor | 37,250 |
 | Committee Chair (3) | 33,750 |
@@ -2192,7 +2188,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 7,900 |
 | Member | 3,675 |
 
@@ -2202,7 +2198,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | Nil\* |
 | Member | 3,675 |
 | \*Position filled by councillor, no additional remuneration is payable. |  |
@@ -2213,7 +2209,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 74,300 |
 | Deputy Mayor | 36,586 |
 | Chair, Policy Committee | 34,390 |
@@ -2235,7 +2231,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 83,829 |
 | Deputy Mayor | 34,246 |
 | Committee Chair (5) | 27,900 |
@@ -2254,7 +2250,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 6,700 |
 | Member | 2,725 |
 
@@ -2264,7 +2260,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 800 |
 | Member | 700 |
 
@@ -2274,7 +2270,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 82,710 |
 | Deputy Mayor | 47,000 |
 | Committee Chair (3) | 42,790 |
@@ -2293,7 +2289,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 10,560 |
 | Member | 6,380 |
 
@@ -2303,7 +2299,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 53,299 |
 | Deputy Mayor | 18,912 |
 | Councillor | 10,100 |
@@ -2322,7 +2318,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 76,653 |
 | Deputy Mayor | 26,400 |
 | Committee Chair (2) | 26,400 |
@@ -2344,7 +2340,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 15,540 |
 | Member | 6,410 |
 
@@ -2354,7 +2350,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 55,636 |
 | Deputy Mayor | 32,811 |
 | Councillor | 21,874 |
@@ -2372,7 +2368,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 135,105 |
 | Deputy Mayor | 77,434 |
 | Committee Chair (5) | 68,000 |
@@ -2393,7 +2389,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 23,963 |
 | Member | 12,334 |
 
@@ -2401,7 +2397,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 | --- |
 | **Waitaki District Council** |
 
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | --- | --- |
 | Mayor | 69,187 |
 | Deputy Mayor | 22,340 |
@@ -2422,7 +2418,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 12,566 |
 | Member | 5,585 |
 
@@ -2432,7 +2428,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 55,912 |
 | Deputy Mayor | 29,204 |
 | Councillor | 23,363 |
@@ -2450,7 +2446,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 75,414 |
 | Deputy Mayor | 42,097 |
 | Committee Chair | 33,677 |
@@ -2469,7 +2465,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 8,237 |
 | Member appointed on Wanganui District Council committees (2) | 5,000 |
 | Member | 4,000 |
@@ -2480,7 +2476,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 148,167 |
 | Deputy Mayor | 106,720 |
 | Chair, Regulatory Processes Committee | 83,325 |
@@ -2502,7 +2498,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 12,900 |
 | Member | 5,040 |
 
@@ -2512,7 +2508,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 20,160 |
 | Member | 8,060 |
 
@@ -2520,7 +2516,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 | --- |
 | **Western Bay of Plenty District Council** |
 
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | --- | --- |
 | Mayor | 77,414 |
 | Deputy Mayor | 34,103 |
@@ -2540,7 +2536,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 8,980 |
 | Member | 2,990 |
 
@@ -2550,7 +2546,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 4,486 |
 | Member | 2,244 |
 
@@ -2560,7 +2556,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 55,483 |
 | Deputy Mayor | 18,000 |
 | Councillor | 10,250 |
@@ -2580,7 +2576,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 74,975 |
 | Deputy Mayor | 30,000 |
 | Committee Chair | 27,000 |
@@ -2599,7 +2595,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 5,800 |
 | Member | 2,350 |
 
@@ -2609,7 +2605,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | Nil\* |
 | Member | 2,350 |
 | \*Position filled by councillor, no additional remuneration is payable. |  |
@@ -2620,7 +2616,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary ($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Mayor | 99,351 |
 | Deputy Mayor | 47,997 |
 | Committee Chair (3) | 47,997 |
@@ -2635,7 +2631,9 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 **Auckland City Council**: substituted (with effect from 1 July 2008), on 5 December 2008, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/443-local-government-elected-members-2008-09-determination-2008-amendment.md) of the Local Government Elected Members (2008/09) Determination 2008 Amendment Determination (No 2) 2008 (SR 2008/443).
 - Schedule 2 **Christchurch City Council**: amended (with effect from 4 September 2008), on 3 October 2008, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/361-local-government-elected-members-2008-09-determination-2008-amendment.md) of the Local Government Elected Members (2008/09) Determination 2008 Amendment Determination 2008 (SR 2008/361).
+- Schedule 2 **Gisborne District Council**: amended (with effect from 22 September 2008), on 5 December 2008, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/443-local-government-elected-members-2008-09-determination-2008-amendment.md) of the Local Government Elected Members (2008/09) Determination 2008 Amendment Determination (No 2) 2008 (SR 2008/443).
 - Schedule 2 **Gore District Council**: amended (with effect from 1 July 2008), on 3 October 2008, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/361-local-government-elected-members-2008-09-determination-2008-amendment.md) of the Local Government Elected Members (2008/09) Determination 2008 Amendment Determination 2008 (SR 2008/361).
 - Schedule 2 **Gore District Council**: amended (with effect from 1 July 2008), on 3 October 2008, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/361-local-government-elected-members-2008-09-determination-2008-amendment.md) of the Local Government Elected Members (2008/09) Determination 2008 Amendment Determination 2008 (SR 2008/361).
 - Schedule 2 **Tauranga City Council**: amended (with effect from 1 July 2008), on 3 October 2008, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/361-local-government-elected-members-2008-09-determination-2008-amendment.md) of the Local Government Elected Members (2008/09) Determination 2008 Amendment Determination 2008 (SR 2008/361).
@@ -2698,7 +2696,7 @@ Date of notification in *Gazette*: 3 July 2008.
 
 ### 1 General
 
-This is a reprint of the Local Government Elected Members (2008/09) Determination 2008. The reprint incorporates all the amendments to the determination as at 3 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Elected Members (2008/09) Determination 2008. The reprint incorporates all the amendments to the determination as at 5 December 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2738,5 +2736,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Government Elected Members (2008/09) Determination 2008 Amendment Determination (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/443-local-government-elected-members-2008-09-determination-2008-amendment.md) (SR 2008/443)
 
 [Local Government Elected Members (2008/09) Determination 2008 Amendment Determination 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/361-local-government-elected-members-2008-09-determination-2008-amendment.md) (SR 2008/361)
