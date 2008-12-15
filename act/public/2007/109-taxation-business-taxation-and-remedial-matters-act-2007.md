@@ -9,9 +9,9 @@ assent: "2007-12-19"
 
 # Taxation (Business Taxation and Remedial Matters) Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/109/en/2008-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/109/en/2008-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2008
+**Version as at:** 15 December 2008
 
 **Assent:** 19 December 2007
 
@@ -170,10 +170,6 @@ OIC SR 2008/242 2008-08-08
 
 - (a) a date to be fixed by the Governor-General by Order in Council:
 - (b) 1 April 2010.
-
-OIC or date below, whichever is earlier 2010-04-01
-
-[Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
 <details><summary>Amendment history</summary>
 
@@ -4182,10 +4178,7 @@ Sections [188 to 268](#DLM1172141) amend the Tax Administration Act 1994.
 
 .
 
-(5) In section 3(1), in paragraph (e) of the definition of **response period**, as inserted by subsection [(4)](#DLM1172141),—
-
-- (a) in subparagraph (i), “2-year period” is replaced by “1-year period”:
-- (b) in subparagraph (ii), “2 years” is replaced by “1 year”.
+(5) *\[Repealed\]*
 
 (6) In section 3(1), the definition of **tax agent** is replaced by the following:
 
@@ -4199,9 +4192,17 @@ Sections [188 to 268](#DLM1172141) amend the Tax Administration Act 1994.
 
 .
 
-(7) Subsection [(4)](#DLM1172141) applies for the 2008–09 and 2009–10 income years.
+(7) *\[Repealed\]*
 
-(8) Subsection [(5)](#DLM1172141) applies for the 2010–11 and later income years.
+(8) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 188(5): repealed (with effect from 19 December 2007), on 15 December 2008, by [section 28](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764967) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 188(7): repealed (with effect from 19 December 2007), on 15 December 2008, by [section 28](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764967) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 188(8): repealed (with effect from 19 December 2007), on 15 December 2008, by [section 28](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764967) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
+</details>
 
 <a id="DLM1172146"></a>
 
@@ -4933,35 +4934,13 @@ Section 89J, other than the heading, is replaced by the following:
 
 #### 229 New heading and section 91AAP inserted
 
-(1) After section 91AAO, the following is inserted:
+<details><summary>Amendment history</summary>
 
-> ### Determinations relating to research and development tax credits
->
-> #### 91AAP Determinations relating to requirements for research and development tax credits
->
-> (1) For the purposes of a person or group of persons claiming a tax credit under section LH 2 of the Income Tax Act 2007, if the person or group of persons applies in writing requesting a determination under this section, the Commissioner may determine whether—
->
-> - (a) a person meets the eligibility requirements in section LH 3 of the Income Tax Act 2007:
-> - (b) expenditure or depreciation loss meets the requirements of the definition of **eligible expenditure** in section LH 4 of that Act:
-> - (c) an activity meets the requirements of the definition of research and development activities in section LH 7 of that Act.
->
-> (2) An application under subsection (1) must be made in accordance with relevant regulations, or, if there are no relevant regulations, in accordance with a procedure that the Commissioner prescribes.
->
-> (3) Subject to this section, a determination made under subsection (1) is treated as made under that subsection, and as valid, on and after the date on which the Commissioner signs it.
->
-> (4) A determination made under subsection (1) is binding on the Commissioner but not binding on the person or group of persons who request it.
->
-> (5) A determination under subsection (1) is void, and treated as not existing, from the earliest of—
->
-> - (a) the date on which legislation comes into force which, to the detriment of the person or group of persons relying on the determination, repeals or amends law relevant to the determination:
-> - (b) the date on which a material misrepresentation or omission occurs, whether intentional or not:
-> - (c) the date on which the Commissioner sends a notice to the person or group of persons that the Commissioner has withdrawn the determination.
->
-> (6) Despite subsection (5)(c), a determination that the Commissioner has withdrawn is valid, and treated as existing, to the extent that an activity to which the determination relates is started before the date on which the notice of withdrawal is sent.
->
-> (7) A determination under subsection (1) may not be disputed or challenged under Part 4A or 8A.
+- Section 229: repealed (with effect from 19 December 2007), on 15 December 2008, by [section 28](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764967) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
-(2) Subsection [(1)](#DLM1172201) applies for the 2008–09 and later income years.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1172204"></a>
 
@@ -5025,11 +5004,19 @@ Section 89J, other than the heading, is replaced by the following:
 > - (b) 2 years have passed from the end of the tax year in which the taxpayer provides the tax return; and
 > - (c) the taxpayer has not issued a notice of proposed adjustment to the Commissioner for an amount of research and development tax credit for the relevant tax year within the relevant response period.
 
-(2) In section 108(1B)(b), as inserted by subsection [(1)](#DLM1172207), “2 years have” is replaced by “1 year has”.
+(2) *\[Repealed\]*
 
-(3) Subsection [(1)](#DLM1172207) applies for the 2008–09 and 2009–10 income years.
+(3) *\[Repealed\]*
 
-(4) Subsection [(2)](#DLM1172207) applies for the 2010–11 and later income years.
+(4) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 232(2): repealed (with effect from 19 December 2007), on 15 December 2008, by [section 28](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764967) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 232(3): repealed (with effect from 19 December 2007), on 15 December 2008, by [section 28](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764967) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 232(4): repealed (with effect from 19 December 2007), on 15 December 2008, by [section 28](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764967) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
+</details>
 
 <a id="DLM1172208"></a>
 
@@ -12266,13 +12253,15 @@ In the Income Tax Act 2007, the reference to the title of schedule 1 “Basic ta
 
 ### 1 General
 
-This is an eprint of the Taxation (Business Taxation and Remedial Matters) Act 2007. It incorporates all the amendments to the Taxation (Business Taxation and Remedial Matters) Act 2007 as at 8 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 25 February 2008. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Taxation (Business Taxation and Remedial Matters) Act 2007. It incorporates all the amendments to the Act as at 15 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 25 February 2008. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [section 28](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764967)
 
 [Taxation (Business Taxation and Remedial Matters) Act Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/242-taxation-business-taxation-and-remedial-matters-act-commencement-order-2008.md#DLM1475200) (SR 2008/242)
 
