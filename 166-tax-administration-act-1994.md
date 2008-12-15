@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2008-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 15 December 2008
 
 **Assent:** 20 December 1994
 
@@ -1297,7 +1297,7 @@ for the purposes of one or more return periods; and, where the context permits, 
   - (ii) the 1-year period starting on the date of issue of the initiating notice, if the notice of proposed adjustment relates solely to a claim for an amount of tax credit under section LH 2 of the Income Tax Act 2007:
 - (d) if the notice is a notice of proposed adjustment not relating solely to a claim for an amount of tax credit under section LH 2 of the Income Tax Act 2007 that is issued by a taxpayer under [section 89DA](#DLM353169) and the initiating notice is a notice of assessment issued by the taxpayer, the 4-month period starting on the date on which the taxpayer's notice of assessment is received at an office of the Department:
 - (e) if the notice is a notice of proposed adjustment relating solely to a claim for an amount of tax credit under section LH 2 of the Income Tax Act 2007 that is issued by a taxpayer under [section 89DA](#DLM353169) and the initiating notice is a notice of assessment issued by the taxpayer,—
-  - (i) the 1-year period starting on the date on which the taxpayer's notice of assessment is received at an office of the Department, if the taxpayer is not a member of an internal software development group and not a partner in a partnership to which [section 68E](#DLM1189157) applies; or
+  - (i) the 2-year period starting on the date on which the taxpayer's notice of assessment is received at an office of the Department, if the taxpayer is not a member of an internal software development group and not a partner in a partnership to which [section 68E](#DLM1189157) applies; or
   - (ii) the period starting on the date on which the taxpayer's notice of assessment is received at an office of the Department and ending on the day that is 1 year after the latest day for any member of the taxpayer's internal software development group or for the taxpayer's partnership to furnish a return of income or joint return of income for the relevant tax year under [section 37](#DLM351161)
 
 **responsible department**, in sections [81(4)(f)](#DLM352409) and [(o)](#DLM352409), [82](#DLM352455) and [85](#DLM352681), means—
@@ -1837,6 +1837,7 @@ under the tax law
 - Section 3(1) **response period** paragraph (c): substituted, on 19 December 2007, by [section 188(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 3(1) **response period** paragraph (d): substituted, on 19 December 2007, by [section 188(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 3(1) **response period** paragraph (e): inserted, on 19 December 2007, by [section 188(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 3(1) **response period** paragraph (e)(i): amended (with effect from 19 December 2007), on 15 December 2008, by [section 24(a)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764961) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 3(1) **response period** paragraph (e)(i): amended, on 19 December 2007, by [section 188(5)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 3(1) **response period** paragraph (e)(ii): amended, on 19 December 2007, by [section 188(5)(b)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Response period: this definition was inserted by section [3(52)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
@@ -13464,7 +13465,7 @@ the Commissioner may not amend the assessment so as to increase the amount asses
 (1B) Despite subsection (1), the Commissioner may not amend an assessment so as to increase an amount of research and development tax credit under section LH 2 of the Income Tax Act 2007 if—
 
 - (a) a taxpayer furnishes an income tax return for the 2008–09 or a later tax year; and
-- (b) 1 year has passed from the end of the tax year in which the taxpayer provides the tax return; and
+- (b) 2 years have passed from the end of the tax year in which the taxpayer provides the tax return; and
 - (c) the taxpayer has not issued a notice of proposed adjustment to the Commissioner for an amount of research and development tax credit for the relevant tax year within the relevant response period.
 
 (1B) *\[Repealed\]*
@@ -13498,10 +13499,11 @@ the Commissioner may amend the assessment at any time so as to increase its amou
 - Subsection (1A) was inserted by section [28(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431977) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to income statements issued as from the 1999-2000 income year.
 - Subsection (1A) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year” in both places they appear.
 - Section 108 first subsection (1B): inserted, on 19 December 2007, by [section 232(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172207) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 108 first subsection (1B)(b): amended (with effect from 19 December 2007), on 15 December 2008, by [section 27](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764965) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 108 first subsection (1B)(b): amended, on 19 December 2007, by [section 232(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172207) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (1B) was inserted, by section [213(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116802) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
-- Subsection (1B) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
-- Subsection (1B) was repealed, as from 1 October 2005, by section [144(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356079) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 tax year.
+- Second subsection (1B) was inserted, by section [213(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116802) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
+- Second subsection (1B) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
+- Second subsection (1B) was repealed, as from 1 October 2005, by section [144(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356079) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 tax year.
 - Subsection (2)(b) was amended by section 483(1) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words “gross income” for the word “income” with application as from the 1997-98 income year.
 - Subsection (2)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by omitting the word “gross”.
 - First section 108(3B): inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -19519,6 +19521,17 @@ even if other GST liabilities of the person in respect of the GST return period 
 
 (1) The Commissioner may write off outstanding tax that cannot be recovered.
 
+(1B) The Commissioner may write off an amount of outstanding tax to the extent to which the amount––
+
+- (a) is outstanding from the 2008–09 tax year; and
+- (b) is tax payable under [section MF 5(2)](../2007/97-income-tax-act-2007.md#DLM1518593) or [MF 6(2)](../2007/97-income-tax-act-2007.md#DLM1518595) of the Income Tax Act 2007, or is otherwise the result of WFF tax credit overpayment or overcrediting; and
+- (c) is outstanding due to amendments to the family scheme made by the [Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328000).
+
+(1C) The Commissioner must write off an amount, not exceeding $100, of outstanding tax to the extent to which the amount––
+
+- (a) is outstanding from the 2008–09 tax year; and
+- (b) is tax payable under [section MF 5(2)](../2007/97-income-tax-act-2007.md#DLM1518593) or [MF 6(2)](../2007/97-income-tax-act-2007.md#DLM1518595) of the Income Tax Act 2007, or is otherwise the result of WFF tax credit overpayment or overcrediting.
+
 (2) The Commissioner must write off outstanding tax that cannot be recovered in the following situations:
 
 - (a) bankruptcy:
@@ -19550,6 +19563,8 @@ even if other GST liabilities of the person in respect of the GST return period 
 <details><summary>Amendment history</summary>
 
 - Sections 177A to 177CA were inserted by section [92(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149747) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application to tax that is outstanding on and after 1 December 2002. *See* section [92(3)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149747) and [(4)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149747) of that Act as to when this amendment does not apply.
+- Section 177C(1B): inserted (with effect from 1 April 2008), on 15 December 2008, by [section 40](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764988) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 177C(1C): inserted (with effect from 1 April 2008), on 15 December 2008, by [section 40](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764988) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 177C(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 177C(5B): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 177C(5C): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -21622,24 +21637,6 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 ## Part 2 Amendments to Tax Administration Act 1994
 
-#### 188 Interpretation
-
-(1) *Amendment incorporated in the principal Act*
-
-(2) *Amendment incorporated in the principal Act*
-
-(3) *Amendment incorporated in the principal Act*
-
-(4) *Amendment incorporated in the principal Act*
-
-(5) *Amendment incorporated in the principal Act*
-
-(6) *Amendment incorporated in the principal Act*
-
-(7) Subsection (4) applies for the 2008–09 and 2009–10 income years.
-
-(8) Subsection (5) applies for the 2010–11 and later income years.
-
 #### 189 Keeping of business records
 
 (1) *Amendment incorporated in the principal Act*
@@ -21715,16 +21712,6 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 (4) Subsections (1) and (2) apply for the 2005–06 and later income years.
 
 (5) Subsection (3) applies for the 2008–09 and later income years.
-
-#### 232 Time bar for amendment of income tax assessment
-
-(1) *Amendment incorporated in the principal Act*
-
-(2) *Amendment incorporated in the principal Act*
-
-(3) Subsection (1) applies for the 2008–09 and 2009–10 income years.
-
-(4) Subsection (2) applies for the 2010–11 and later income years.
 
 #### 233 Extension of time bars
 
@@ -21950,13 +21937,15 @@ This Act comes into force on 1 April 2008.
 
 ### 1 General
 
-This is an eprint of the Tax Administration Act 1994. It incorporates all the amendments to the Tax Administration Act 1994 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Tax Administration Act 1994. It incorporates all the amendments to the Act as at 15 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [sections 24](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764961), [27](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764965) and [40](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764988)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
