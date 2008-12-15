@@ -9,11 +9,19 @@ assent: "2008-05-29"
 
 # Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/36/en/2008-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/36/en/2008-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 December 2008
 
 **Assent:** 29 May 2008
 
 **Commencement:** see section 2(1)–(5)
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -52,7 +60,7 @@ This Act is the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters)
 (5) In [Part 3](#DLM1328047),––
 
 - (a) [Sections 59](#DLM1328115) and [60](#DLM1328117) are treated as coming into force on 19 December 2007:
-- (b) [Sections 24](#DLM1328057), [25](#DLM1328058), [26(1)](#DLM1328059), [27](#DLM1328060), [28](#DLM1328061), [29](#DLM1328062), [30](#DLM1328063), [32](#DLM1328065), [33](#DLM1328066), [34](#DLM1328075), [35](#DLM1328076), [36](#DLM1328077), [37](#DLM1328078), [38](#DLM1328079), [43](#DLM1328084), [44](#DLM1328085), [45](#DLM1328086), [46](#DLM1328087), [48(2)](#DLM1328093) and (3)(a), [49](#DLM1328101), [50](#DLM1328102), [56](#DLM1328109), and [58](#DLM1328113)are treated as coming into force on 1 April 2008:
+- (b) [Sections 24](#DLM1328057), [25](#DLM1328058), [26(1)](#DLM1328059), [27](#DLM1328060), [28](#DLM1328061), [29](#DLM1328062), [30](#DLM1328063), [32](#DLM1328065), [33](#DLM1328066), [34](#DLM1328075), [35](#DLM1328076), [36](#DLM1328077), [37](#DLM1328078), [38](#DLM1328079), [43](#DLM1328084), [44](#DLM1328085), [45](#DLM1328086), [46](#DLM1328087), [48(2)](#DLM1328093) and (3)(a), [49](#DLM1328101), [50](#DLM1328102), [56](#DLM1328109), and [58](#DLM1328113) are treated as coming into force on 1 April 2008:
 - (c) [Sections 20](#DLM1328050), [21](#DLM1328052), [22](#DLM1328053), [23](#DLM1328054), [31](#DLM1328064), [48(4)](#DLM1328093) and (5), [55](#DLM1328108), and [57](#DLM1328111) come into force on 1 July 2008:
 - (d) [Sections 39](#DLM1328080), [40](#DLM1328081), [41](#DLM1328082), [42](#DLM1328083), [47](#DLM1328088), [51](#DLM1328103), and [52](#DLM1328104) come into force on 1 October 2008:
 - (e) [Section 26(2)](#DLM1328059) comes into force on 1 April 2009.
@@ -143,41 +151,19 @@ In this Part, other than [sections 4](#DLM1328017) and [9](#DLM1328031),—
 > | 7 | $70,001 upwards | 0.3900 |
 > | How to use this table:Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |  |  |
 
-(2) [Schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), part A, table 1 is replaced by the following:
+(2) *\[Repealed\]*
 
-> **Table 1**
->
-> | Row | Range of dollar in taxable income | Tax rate |
-> | --- | --- | --- |
-> | 1 | $0 – $14,000 | 0.125 |
-> | 2 | $14,001 – $40,000 | 0.210 |
-> | 3 | $40,001 – $70,000 | 0.330 |
-> | 4 | $70,001 upwards | 0.390 |
-> | How to use this table:Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |  |  |
+(3) *\[Repealed\]*
 
-(3) [Schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), part A, table 1 is replaced by the following:
+(4) *\[Repealed\]*
 
-> **Table 1**
->
-> | Row | Range of dollar in taxable income | Tax rate |
-> | --- | --- | --- |
-> | 1 | $0 – $17,500 | 0.125 |
-> | 2 | $17,501 – $40,000 | 0.210 |
-> | 3 | $40,001 – $75,000 | 0.330 |
-> | 4 | $75,001 upwards | 0.390 |
-> | How to use this table:Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |  |  |
+<details><summary>Amendment history</summary>
 
-(4) [Schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), part A, table 1 is replaced by the following:
+- Section 7(2): repealed (with effect from 29 May 2008), on 15 December 2008, by [section 41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 7(3): repealed (with effect from 29 May 2008), on 15 December 2008, by [section 41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 7(4): repealed (with effect from 29 May 2008), on 15 December 2008, by [section 41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
-> **Table 1**
->
-> | Row | Range of dollar in taxable income | Tax rate |
-> | --- | --- | --- |
-> | 1 | $0 – $20,000 | 0.125 |
-> | 2 | $20,001 – $42,500 | 0.210 |
-> | 3 | $42,501 – $80,000 | 0.330 |
-> | 4 | $80,001 upwards | 0.390 |
-> | How to use this table:Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |  |  |
+</details>
 
 <a id="DLM1328025"></a>
 
@@ -198,41 +184,19 @@ In this Part, other than [sections 4](#DLM1328017) and [9](#DLM1328031),—
 > | 7 | $52,161 upwards | 0.6393 |
 > | How to use this table:Find the range in the second column for each dollar in the person's all-inclusive pay under section RD 51, and apply the relevant rate for the dollar in the third column. |  |  |
 
-(2) [Schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), part C, table 1 is replaced by the following:
+(2) *\[Repealed\]*
 
-> **Table 1**
->
-> | Row | Range of dollar in all-inclusive pay | Tax rate |
-> | --- | --- | --- |
-> | 1 | $0 – $12,250 | 0.1429 |
-> | 2 | $12,251 – $32,790 | 0.2658 |
-> | 3 | $32,791 – $52,890 | 0.4925 |
-> | 4 | $52,891 upwards | 0.6393 |
-> | How to use this table:Find the range in the second column for each dollar in the person's all-inclusive pay under section RD 51, and apply the relevant rate for the dollar in the third column. |  |  |
+(3) *\[Repealed\]*
 
-(3) [Schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), part C, table 1 is replaced by the following:
+(4) *\[Repealed\]*
 
-> **Table 1**
->
-> | Row | Range of dollar in all-inclusive pay | Tax rate |
-> | --- | --- | --- |
-> | 1 | $0 – $15,312 | 0.1429 |
-> | 2 | $15,313 – $33,087 | 0.2658 |
-> | 3 | $33,088 – $56,537 | 0.4925 |
-> | 4 | $56,538 upwards | 0.6393 |
-> | How to use this table:Find the range in the second column for each dollar in the person's all-inclusive pay under section RD 51, and apply the relevant rate for the dollar in the third column. |  |  |
+<details><summary>Amendment history</summary>
 
-(4) [Schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), part C, table 1 is replaced by the following:
+- Section 8(2): repealed (with effect from 29 May 2008), on 15 December 2008, by [section 41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 8(3): repealed (with effect from 29 May 2008), on 15 December 2008, by [section 41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 8(4): repealed (with effect from 29 May 2008), on 15 December 2008, by [section 41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
-> **Table 1**
->
-> | Row | Range of dollar in all-inclusive pay | Tax rate |
-> | --- | --- | --- |
-> | 1 | $0 – $17,500 | 0.1429 |
-> | 2 | $17,501 – $35,275 | 0.2658 |
-> | 3 | $32,276 – $60,400 | 0.4925 |
-> | 4 | $60,401 upwards | 0.6393 |
-> | How to use this table:Find the range in the second column for each dollar in the person's all-inclusive pay under section RD 51, and apply the relevant rate for the dollar in the third column. |  |  |
+</details>
 
 ### Amendments to Tax Administration Act 1994
 
@@ -307,38 +271,19 @@ In this Part, other than [sections 4](#DLM1328017) and [9](#DLM1328031),—
 - (m) in subparagraph (via), “more than $60,000” is replaced by “more than $70,000”:
 - (n) in subparagraph (vib), “more than $38,000” is replaced by “more than $40,000”.
 
-(2) In [section 33A(1)(b)](../1994/166-tax-administration-act-1994.md#DLM351039),––
+(2) *\[Repealed\]*
 
-- (a) subparagraph (iv)(AA) is repealed:
-- (b) in subparagraph (iv)(A), “more than $40,000 but not more than $60,000” is replaced by “more than $40,000 but not more than $70,000”:
-- (c) subparagraph (iv)(BA) is repealed:
-- (d) subparagraph (v)(AA) is repealed:
-- (e) in subparagraph (v)(A), “more than $40,000 but not more than $60,000” is replaced by “more than $40,000 but not more than $70,000”:
-- (f) subparagraph (v)(BA) is repealed:
-- (g) subparagraph (vi)(AA) is repealed:
-- (h) in subparagraph (vi)(A), “more than $40,000 but not more than $60,000” is replaced by “more than $40,000 but not more than $70,000”:
-- (i) subparagraph (vi)(BA) is repealed.
+(3) *\[Repealed\]*
 
-(3) In [section 33A(1)(b)](../1994/166-tax-administration-act-1994.md#DLM351039),––
+(4) *\[Repealed\]*
 
-- (a) in subparagraph (iv)(A), “more than $40,000 but not more than $70,000” is replaced by “more than $40,000 but not more than $75,000”:
-- (b) in subparagraph (iv)(B), “more than $70,000” is replaced by “more than $75,000”:
-- (c) in subparagraph (v)(A), “more than $40,000 but not more than $70,000” is replaced by “more than $40,000 but not more than $75,000”:
-- (d) in subparagraph (v)(B), “more than $70,000” is replaced by “more than $75,000”:
-- (e) in subparagraph (vi)(A), “more than $40,000 but not more than $70,000” is replaced by “more than $40,000 but not more than $75,000”:
-- (f) in subparagraph (vi)(B), “more than $70,000” is replaced by “more than $75,000”:
-- (g) in subparagraph (via), “more than $70,000” is replaced by “more than $75,000”.
+<details><summary>Amendment history</summary>
 
-(4) In [section 33A(1)(b)](../1994/166-tax-administration-act-1994.md#DLM351039),––
+- Section 10(2): repealed (with effect from 29 May 2008), on 15 December 2008, by [section 41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 10(3): repealed (with effect from 29 May 2008), on 15 December 2008, by [section 41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 10(4): repealed (with effect from 29 May 2008), on 15 December 2008, by [section 41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
-- (a) in subparagraph (iv)(A), “more than $40,000 but not more than $75,000” is replaced by “more than $42,500 but not more than $80,000”:
-- (b) in subparagraph (iv)(B), “more than $75,000” is replaced by “more than $80,000”:
-- (c) in subparagraph (v)(A), “more than $40,000 but not more than $75,000” is replaced by “more than $42,500 but not more than $80,000”:
-- (d) in subparagraph (v)(B), “more than $75,000” is replaced by “more than $80,000”:
-- (e) in subparagraph (vi)(A), “more than $40,000 but not more than $75,000” is replaced by “more than $42,500 but not more than $80,000”:
-- (f) in subparagraph (vi)(B), “more than $75,000” is replaced by “more than $80,000”:
-- (g) in subparagraph (via), “more than $75,000” is replaced by “more than $80,000”:
-- (h) in subparagraph (vib), “more than $40,000” is replaced by “more than $42,500”.
+</details>
 
 <a id="DLM1328033"></a>
 
@@ -351,9 +296,16 @@ In this Part, other than [sections 4](#DLM1328017) and [9](#DLM1328031),—
 
 (2) In [section 33C(c)](../1994/166-tax-administration-act-1994.md#DLM1412108), “rate of 15% or 12.5% from” is replaced by “rate of 12.5% from”.
 
-(3) In [section 33C(b)](../1994/166-tax-administration-act-1994.md#DLM1412108), “\$14,000” is replaced by “\$17,500”.
+(3) *\[Repealed\]*
 
-(4) In [section 33C(b)](../1994/166-tax-administration-act-1994.md#DLM1412108), “\$17,500” is replaced by “\$20,000”.
+(4) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 11(3): repealed (with effect from 29 May 2008), on 15 December 2008, by [section 41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 11(4): repealed (with effect from 29 May 2008), on 15 December 2008, by [section 41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
+</details>
 
 <a id="DLM1328034"></a>
 
@@ -385,9 +337,16 @@ In this Part, other than [sections 4](#DLM1328017) and [9](#DLM1328031),—
 
 (1) In [section CS 1(7)(b)](../2007/97-income-tax-act-2007.md#DLM1512902), “\$60,000” is replaced by “\$70,000”.
 
-(2) In [section CS 1(7)(b)](../2007/97-income-tax-act-2007.md#DLM1512902), “\$70,000” is replaced by “\$75,000”.
+(2) *\[Repealed\]*
 
-(3) In [section CS 1(7)(b)](../2007/97-income-tax-act-2007.md#DLM1512902), “\$75,000” is replaced by “\$80,000”.
+(3) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 13(2): repealed (with effect from 29 May 2008), on 15 December 2008, by [section 41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 13(3): repealed (with effect from 29 May 2008), on 15 December 2008, by [section 41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
+</details>
 
 <a id="DLM1328038"></a>
 
@@ -395,9 +354,16 @@ In this Part, other than [sections 4](#DLM1328017) and [9](#DLM1328031),—
 
 (1) In [section RD 10(2)(a)](../2007/97-income-tax-act-2007.md#DLM1519961), “\$60,000” is replaced by “\$70,000”.
 
-(2) In [section RD 10(2)(a)](../2007/97-income-tax-act-2007.md#DLM1519961), “\$70,000” is replaced by “\$75,000”.
+(2) *\[Repealed\]*
 
-(3) In [section RD 10(2)(a)](../2007/97-income-tax-act-2007.md#DLM1519961), “\$75,000” is replaced by “\$80,000”.
+(3) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 14(2): repealed (with effect from 29 May 2008), on 15 December 2008, by [section 41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 14(3): repealed (with effect from 29 May 2008), on 15 December 2008, by [section 41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
+</details>
 
 <a id="DLM1328039"></a>
 
@@ -413,25 +379,16 @@ In this Part, other than [sections 4](#DLM1328017) and [9](#DLM1328031),—
 >
 > (3) If the sum of the amounts referred to in subsection (1) is more than $70,000, the amount of tax for the extra pay that must be withheld is the amount determined using the basic amounts of tax for PAYE income payments set out in schedule 2, part B, table 1, row 3.
 
-(2) [Section RD 17(2)](../2007/97-income-tax-act-2007.md#DLM1519976) and (3) are replaced by the following:
+(2) *\[Repealed\]*
 
-> **Between $40,000 and $75,000**
->
-> (2) If the sum of the amounts referred to in subsection (1) is more than $40,000 but no more than $75,000, the amount of tax for the extra pay that must be withheld is the amount determined using the basic amounts of tax for PAYE income payments set out in schedule 2, part B, table 1, row 2 (Basic tax rates for PAYE income payments).
->
-> **Over $75,000**
->
-> (3) If the sum of the amounts referred to in subsection (1) is more than $75,000, the amount of tax for the extra pay that must be withheld is the amount determined using the basic amounts of tax for PAYE income payments set out in schedule 2, part B, table 1, row 3.
+(3) *\[Repealed\]*
 
-(3) [Section RD 17(2)](../2007/97-income-tax-act-2007.md#DLM1519976) and (3) are replaced by the following:
+<details><summary>Amendment history</summary>
 
-> **Between $42,500 and $80,000**
->
-> (2) If the sum of the amounts referred to in subsection (1) is more than $42,500 but no more than $80,000, the amount of tax for the extra pay that must be withheld is the amount determined using the basic amounts of tax for PAYE income payments set out in schedule 2, part B, table 1, row 2 (Basic tax rates for PAYE income payments).
->
-> **Over $80,000**
->
-> (3) If the sum of the amounts referred to in subsection (1) is more than $80,000, the amount of tax for the extra pay that must be withheld is the amount determined using the basic amounts of tax for PAYE income payments set out in schedule 2, part B, table 1, row 3.
+- Section 15(2): repealed (with effect from 29 May 2008), on 15 December 2008, by [section 41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 15(3): repealed (with effect from 29 May 2008), on 15 December 2008, by [section 41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
+</details>
 
 <a id="DLM1328040"></a>
 
@@ -448,27 +405,16 @@ In this Part, other than [sections 4](#DLM1328017) and [9](#DLM1328031),—
 > | 3 | $48,001 upwards | 0.330 |
 > | How to use this table:Find the range in the second column for the last dollar of the amount of salary or wages under section RD 69(1), and apply the relevant rate in the third column. |  |  |
 
-(2) [Schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), part D, table 1 is replaced by the following:
+(2) *\[Repealed\]*
 
-> **Table 1**
->
-> | Row | ESCT rate threshold amount | Tax rate |
-> | --- | --- | --- |
-> | 1 | $0 – $21,000 | 0.125 |
-> | 2 | $21,001 – $48,000 | 0.210 |
-> | 3 | $48,001 upwards | 0.330 |
-> | How to use this table:Find the range in the second column for the last dollar of the amount of salary or wages under section RD 69(1), and apply the relevant rate in the third column. |  |  |
+(3) *\[Repealed\]*
 
-(3) [Schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), part D, table 1 is replaced by the following:
+<details><summary>Amendment history</summary>
 
-> **Table 1**
->
-> | Row | ESCT rate threshold amount | Tax rate |
-> | --- | --- | --- |
-> | 1 | $0 – $24,000 | 0.125 |
-> | 2 | $24,001 – $51,000 | 0.210 |
-> | 3 | $51,001 upwards | 0.330 |
-> | How to use this table:Find the range in the second column for the last dollar of the amount of salary or wages under section RD 69(1), and apply the relevant rate in the third column. |  |  |
+- Section 16(2): repealed (with effect from 29 May 2008), on 15 December 2008, by [section 41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 16(3): repealed (with effect from 29 May 2008), on 15 December 2008, by [section 41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
+</details>
 
 ### Amendments to Tax Administration Act 1994
 
@@ -502,20 +448,16 @@ In this Part, other than [sections 4](#DLM1328017) and [9](#DLM1328031),—
 
 .
 
-(2) [Section 24B(3)(d) and (e)](../1994/166-tax-administration-act-1994.md#DLM1252632) is replaced by the following:
+(2) *\[Repealed\]*
 
-> - (d) “SH” for secondary employment earnings for an employee whose annual income is more than $40,000 but is not more than $75,000:
-> - (e) “ST” for secondary employment earnings for an employee whose annual income is more than $75,000:
+(3) *\[Repealed\]*
 
-.
+<details><summary>Amendment history</summary>
 
-(3) [Section 24B(3)(c) to (e)](../1994/166-tax-administration-act-1994.md#DLM1252632) is replaced by the following:
+- Section 18(2): repealed (with effect from 29 May 2008), on 15 December 2008, by [section 41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 18(3): repealed (with effect from 29 May 2008), on 15 December 2008, by [section 41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
-> - (c) “S” for secondary employment earnings for an employee whose annual income is not more than $42,500:
-> - (d) “SH” for secondary employment earnings for an employee whose annual income is more than $42,500 but is not more than $80,000:
-> - (e) “ST” for secondary employment earnings for an employee whose annual income is more than $80,000:
-
-.
+</details>
 
 <a id="DLM1328047"></a>
 
@@ -1256,10 +1198,49 @@ In [section 33A(1)(b)](../1994/166-tax-administration-act-1994.md#DLM351039),—
 
 [Taxation (Annual Rates of Income Tax 2007–08) Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/108-taxation-annual-rates-of-income-tax-200708-act-2007.md)
 
-**Legislative history**
+**Notes**
 
-2008-05-22 Introduction (Bill 213–1), first reading, second reading, third reading
+### 1 General
 
-2008-05-29 Royal assent
+This is a reprint of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008. The reprint incorporates all the amendments to the Act as at 15 December 2008, as specified in the list of amendments at the end of these notes.
 
-This Act is administered by the Inland Revenue Department.
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [section 41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990)
