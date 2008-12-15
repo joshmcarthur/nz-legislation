@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2008-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 15 December 2008
 
 **Assent:** 1 November 2007
 
@@ -4238,7 +4238,7 @@ amount , employee , employer , income , pay
 
 (2) An amount equal to the credit is income of the person in the corresponding income year.
 
-amount, corresponding income year, , income, income year, personal service rehabilitation payment, , tax credit, tax year
+amount, corresponding income year, income, income year, personal service rehabilitation payment, tax credit, tax year
 
 2004 No 35 s CE 12
 
@@ -7915,7 +7915,7 @@ An amount paid to a person for an income year as a personal service rehabilitati
 - (b) they pay an amount to another person for providing them in the income year a key aspect of social rehabilitation referred to in the definition of **personal service rehabilitation payment**; and
 - (c) the amount paid is equal to or more than the amount of personal service rehabilitation payment for the income year after taking into account any amount of tax withheld.
 
-amount, , amount of tax, exempt income, income year, pay, personal service rehabilitation payment
+amount, amount of tax, exempt income, income year, pay, personal service rehabilitation payment
 
 2004 No 35 s CW 28B
 
@@ -8233,7 +8233,7 @@ amount , associated person , business , charitable purpose , company , council-c
 
 (6) This section does not apply to an amount of income derived after the end of the income year that follows the income year in which the deceased died if, at the time that the amount of income is derived, the trustee or trustees of the trust, the society, or the institution is not, or are not, a tax charity.
 
-amount , business , distribution , exempt income , income , New Zealand, , tax charity
+amount , business , distribution , exempt income , income , New Zealand, tax charity
 
 2004 No 35 s CW 36
 
@@ -13798,7 +13798,7 @@ grant-related suspensory loan , pay
 
 (4) This section supplements the general permission and overrides the capital limitation and private limitation for the amount described in subsection (2). The other general limitations still apply.
 
-amount, amount of tax, , assessable income, capital limitation, general limitation, general permission, income year, pay, personal service rehabilitation payment, private limitation, tax
+amount, amount of tax, assessable income, capital limitation, general limitation, general permission, income year, pay, personal service rehabilitation payment, private limitation, tax
 
 2004 No 35 s DF 4
 
@@ -51519,7 +51519,7 @@ associated person , business , control , Crown Research Institute , district hea
 (1) This section applies when—
 
 - (a) a person to whom [section LH 1(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172667) applies meets the requirements of [section LH 3](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172673) for an income year or for a period in an income year; and
-- (b) the income year is the 2008–09 income year or a later income year; and
+- (b) the income year is the 2008–09 income year; and
 - (c) the person incurs in the income year or period an amount of expenditure or depreciation loss on research and development activities that—
   - (i) meets the requirements of subsection (3); and
   - (ii) is an amount related to research and development activities performed on their own behalf and not on behalf of another person; and
@@ -51551,8 +51551,8 @@ associated person , business , control , Crown Research Institute , district hea
 
 - (a) the opening value of trading stock in the income year under [section DB 49](#DLM1513726) (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements):
 - (b) an unexpired amount of expenditure in the income year under [section DB 50](#DLM1513728) (Adjustment for prepayments):
-- (c) an unpaid amount of expenditure on employment income in the income year under [section DB 51](#DLM1513730) (Adjustment for deferred payment of employment income) in relation to research and development activities performed in the 2008–09 income year or a later income year:
-- (d) an amount of overseas eligible expenditure under [section LH 6(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172681).
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
 
 **Dealing with remaining tax credits: relationship with sections LA 5 and LA 6**
 
@@ -51567,6 +51567,9 @@ amount , associated person , depreciation loss , employment income , income year
 <details><summary>Amendment history</summary>
 
 - Section LH 2: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LH 2(1)(b): amended (with effect from 1 April 2008), on 15 December 2008, by section 19(1)(a)(i) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section LH 2(5)(c): repealed (with effect from 1 April 2008), on 15 December 2008, by section 19(1)(a)(ii) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section LH 2(5)(d): repealed (with effect from 1 April 2008), on 15 December 2008, by section 19(1)(a)(ii) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
 
@@ -51721,8 +51724,8 @@ amount , capital limitation , deduction , depreciable property , depreciation lo
 (5) **Overseas eligible expenditure**, for a person and an income year, means expenditure or an amount of depreciation loss that—
 
 - (a) would, in the absence of this subsection, be eligible expenditure under [section LH 4](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172675); and
-- (b) is incurred by the person in research and development activities performed outside New Zealand in the 2008–09 income year or a later income year as part of a research and development project; and
-- (c) is limited to a maximum amount of 10% of the total eligible expenditure under [section LH 4](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172675) incurred in or before the income year on research and development activities performed in New Zealand in the 2008–09 income year or a later income year as part of the research and development project.
+- (b) is incurred by the person in research and development activities performed outside New Zealand in the 2008–09 income year as part of a research and development project; and
+- (c) is limited to a maximum amount of 10% of the total eligible expenditure under [section LH 4](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172675) incurred in the income year on research and development activities performed in New Zealand in the 2008–09 income year as part of the research and development project.
 
 amount , depreciation loss , income year , New Zealand , overseas eligible expenditure , research and development activities , research and development project , tax credit , tax year
 
@@ -51731,6 +51734,9 @@ amount , depreciation loss , income year , New Zealand , overseas eligible expen
 <details><summary>Amendment history</summary>
 
 - Section LH 6: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LH 6(5)(b): amended (with effect from 1 April 2008), on 15 December 2008, by section 19(1)(b)(i) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section LH 6(5)(c): amended (with effect from 1 April 2008), on 15 December 2008, by section 19(1)(b)(ii)(A) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section LH 6(5)(c): amended (with effect from 1 April 2008), on 15 December 2008, by section 19(1)(b)(ii)(B) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
 
@@ -72528,7 +72534,7 @@ company , Maori authority , notify , pay , replacement payment , resident passiv
 
 (3) In the formula,—
 
-- (a) **tax rate** is the basic rate set out in schedule 1, part D, clause 4 or 5 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
+- (a) **tax rate** is the basic rate set out in [schedule 1](#DLM1523192), part D, clause 3 or 4 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
 - (b) **interest paid** is the interest paid before the amount of tax is determined:
 - (c) **foreign withholding tax** is the amount of foreign withholding tax paid or payable on the interest paid.
 
@@ -72538,6 +72544,7 @@ amount of tax , Commissioner , foreign withholding tax , interest , pay , reside
 
 <details><summary>Amendment history</summary>
 
+- Section RE 12(3)(a) **tax rate**: amended (with effect from 1 April 2008), on 15 December 2008, by section 33(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section RE 12(3)(a) **tax rate**: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -75314,7 +75321,7 @@ amount , basic tax rate , income year , new tax rate person , portfolio tax rate
 
 <a id="DLM1799310"></a>
 
-#### RZ 5B Standard method: new personal tax rate persons from 1 October 2008 to end 2012–13 income year
+#### RZ 5B Standard method: new personal tax rate persons from 1 October 2008 to end 2009–10 income year
 
 **When this section applies**
 
@@ -75336,33 +75343,34 @@ amount , basic tax rate , income year , new tax rate person , portfolio tax rate
 
 **Standard method modified: RIT reduction 2010–11**
 
-(4) For the purpose of the person’s provisional tax liability calculation for the 2010–11 income year,—
-
-- (a) under [section RC 5(2)](#DLM1519810) and [RC 10(3)(a)(i)](#DLM1519824), the amount of the person’s residual income tax for the preceding tax year is reduced by $597.50:
-- (b) under [section RC 5(3)](#DLM1519810) and [RC 10(3)(a)(ii)](#DLM1519824), the amount of the person’s residual income tax for the tax year before the preceding tax year is reduced by $1,327.50.
+(4) *\[Repealed\]*
 
 **Standard method modified: RIT reduction 2011–12**
 
-(5) For the purpose of the person’s provisional tax liability calculation for the 2011–12 income year,—
-
-- (a) under [section RC 5(2)](#DLM1519810) and [RC 10(3)(a)(i)](#DLM1519824), the amount of the person’s residual income tax for the preceding tax year is reduced by $812.50:
-- (b) under [section RC 5(3)](#DLM1519810) and [RC 10(3)(a)(ii)](#DLM1519824), the amount of the person’s residual income tax for the tax year before the preceding tax year is reduced by $1,410.
+(5) *\[Repealed\]*
 
 **Standard method modified: RIT reduction 2012–13**
 
-(6) For the purpose of the person’s provisional tax liability calculation for the 2012–13 income year, under [section RC 5(3)](#DLM1519810) and [RC 10(3)(a)(ii)](#DLM1519824), the amount of the person’s residual income tax for the tax year before the preceding tax year is reduced by $812.50.
+(6) *\[Repealed\]*
 
 amount , income year , new personal tax rate person provisional tax liability residual income tax , tax year
 
 <details><summary>Amendment history</summary>
 
 - Section RZ 5B: inserted, on 1 October 2008, by section 47(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RZ 5B heading: amended (with effect from 1 October 2008), on 15 December 2008, by section 34(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RZ 5B(4) heading: repealed (with effect from 1 October 2008), on 15 December 2008, pursuant to section 34(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RZ 5B(4): repealed (with effect from 1 October 2008), on 15 December 2008, by section 34(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RZ 5B(5) heading: repealed (with effect from 1 October 2008), on 15 December 2008, by section 34(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RZ 5B(5): repealed (with effect from 1 October 2008), on 15 December 2008, by section 34(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RZ 5B(6) heading: repealed (with effect from 1 October 2008), on 15 December 2008, by section 34(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RZ 5B(6): repealed (with effect from 1 October 2008), on 15 December 2008, by section 34(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
 
 <a id="DLM1799312"></a>
 
-#### RZ 5C GST ratio method: new personal tax rate persons from 1 October 2008 to end 2013–14 income year
+#### RZ 5C GST ratio method: new personal tax rate persons from 1 October 2008 to end 2009–10 income year
 
 **When this section applies**
 
@@ -75386,36 +75394,34 @@ amount , income year , new personal tax rate person provisional tax liability re
 
 **GST method modified: RIT reduction 2010–11**
 
-(4) For the purposes of the person’s provisional tax liability and GST ratio calculation for the 2010–11 income year,—
-
-- (a) under [section RC 8(2)](#DLM1519816), the amount of the person’s residual income tax for the preceding year is reduced by $597.50:
-- (b) under [section RC 8(3)](#DLM1519816) and (7), the amount of the person’s income tax assessment or residual income tax for the tax year before the preceding year or the transitional year, as applicable, is reduced by $1,327.50:
-- (c) under [section RC 8(3B)](#DLM1519816) and (7B), the amount of the person’s income tax assessment for the year that is 2 years before the preceding tax year or the transitional year, as applicable, is reduced by $2,057.50.
+(4) *\[Repealed\]*
 
 **GST method modified: RIT reduction 2011–12**
 
-(5) For the purposes of the person’s provisional tax liability and GST ratio calculation for the 2011–12 income year,—
-
-- (a) under [section RC 8(2)](#DLM1519816), the amount of the person’s residual income tax for the preceding year is reduced by $812.50:
-- (b) under [section RC 8(3)](#DLM1519816) and (7), the amount of the person’s income tax assessment or residual income tax for the tax year before the preceding year or the transitional year, as applicable, is reduced by $1,410:
-- (c) under [section RC 8(3B)](#DLM1519816) and (7B), the amount of the person’s income tax assessment for the year that is 2 years before the preceding tax year or the transitional year, as applicable, is reduced by $2,140.
+(5) *\[Repealed\]*
 
 **GST method modified: RIT reduction 2012–13**
 
-(6) For the purposes of the person’s provisional tax liability calculation for the 2012–13 income year,—
-
-- (a) under [section RC 8(3)](#DLM1519816) and (7), the amount of the person’s income tax assessment or residual income tax for the tax year before the preceding year or the transitional year, as applicable, is reduced by $812.50:
-- (b) under [section RC 8(3B)](#DLM1519816) and (7B), the amount of the person’s income tax assessment for the year that is 2 years before the preceding tax year or the transitional year, as applicable, is reduced by $1,410.
+(6) *\[Repealed\]*
 
 **GST method modified: RIT reduction 2013–14**
 
-(7) For the purposes of the person’s provisional tax liability calculation for the 2013–14 income year, under [section RC 8(3B)](#DLM1519816) and (7B), the amount of the person’s income tax assessment for the year that is 2 years before the preceding tax year or the transitional year, as applicable, is reduced by $812.50.
+(7) *\[Repealed\]*
 
 amount , assessment , GST ratio , income tax , income year , new personal tax rate person provisional tax liability residual income tax , tax year , transitional year
 
 <details><summary>Amendment history</summary>
 
 - Section RZ 5C: inserted, on 1 October 2008, by section 47(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RZ 5C heading: amended (with effect from 1 October 2008), on 15 December 2008, by section 35(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RZ 5C(4) heading: repealed (with effect from 1 October 2008), on 15 December 2008, pursuant to section 35(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RZ 5C(4): repealed (with effect from 1 October 2008), on 15 December 2008, by section 35(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RZ 5C(5) heading: repealed (with effect from 1 October 2008), on 15 December 2008, by section 35(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RZ 5C(5): repealed (with effect from 1 October 2008), on 15 December 2008, by section 35(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RZ 5C(6) heading: repealed (with effect from 1 October 2008), on 15 December 2008, by section 35(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RZ 5C(6): repealed (with effect from 1 October 2008), on 15 December 2008, by section 35(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RZ 5C(7) heading: repealed (with effect from 1 October 2008), on 15 December 2008, by section 35(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RZ 5C(7): repealed (with effect from 1 October 2008), on 15 December 2008, by section 35(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
 
@@ -96408,17 +96414,79 @@ In this Part, other than sections 4 and 9,—
 
 (2) Subsection (1) applies for the 2008–09 income year and later income years.
 
+**Taxation (Urgent Measures and Annual Rates) Act 2008**
+
+2008-12-15
+
+see section 2
+
+<a id="DLM1812790"></a>
+
+#### 1 Title
+
+This Act is the Taxation (Urgent Measures and Annual Rates) Act 2008.
+
+<a id="DLM1812791"></a>
+
+#### 2 Commencement
+
+(1) This Act comes into force on the date on which it receives the Royal assent, except as provided in this section.
+
+(2) In Part 1, other than sections 3, 4, and 15,—
+
+- (a) the subsections (1) of the sections come into force on 1 April 2009:
+- (b) the subsections (2) of the sections come into force on 1 April 2010:
+- (c) the subsections (3) of the sections come into force on 1 April 2011.
+
+(3) In Part 2,––
+
+- (a) sections 24, 27, and 28 are treated as coming into force on 19 December 2007:
+- (b) section 19(1)(a) and (b) is treated as coming into force on 1 April 2008:
+- (c) sections 19(1)(c), 21, 25, and 26 come into force on 1 April 2009:
+- (d) sections 19(1)(d), 20(2) to (7), and 22 come into force on 1 October 2009.
+
+(4) In Part 3,––
+
+- (a) sections 33(1) and 40 are treated as coming into force on 1 April 2008:
+- (b) section 41 is treated as coming into force on 29 May 2008:
+- (c) sections 34 and 35 are treated as coming into force on 1 October 2008:
+- (d) sections 29, 31, 33(2), 36(2), 37, and 39 come into force on 1 April 2009:
+- (e) section 32 comes into force on 1 April 2010.
+
+(5) In Part 4, sections 43, 44, 45, 46, 48, 50, 52, 53, 54, 55, 56(2) and (3), 57, and 58 come into force on 1 April 2009.
+
+## Part 2 Research and development tax credits repeal
+
+### Amendments to Income Tax Act 2007
+
+<a id="DLM1814579"></a>
+
+#### 19 Subpart LH—Tax credits for expenditure on research and development
+
+(1) In [subpart LH](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172666),––
+
+- (a) *Amendments incorporated in the principal Act.*
+- (b) *Amendments incorporated in the principal Act.*
+- (c) [sections LH 1 to LH 6](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172667), [LH 8 to LH 14](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172692), and [LH 16](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172722) are repealed:
+- (d) [section LH 15](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172720) is repealed.
+
+(2) Subsection (1)(a) and (b) applies for the 2008–09 income year and later income years.
+
+(3) Subsection (1)(c) applies for the 2009–10 income year and later income years.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Income Tax Act 2007. It incorporates all the amendments to the Act as at 15 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 19(1)(a), (b), 33(1), 34, 35
 
 Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): sections 68–76
 
