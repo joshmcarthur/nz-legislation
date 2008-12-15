@@ -9,19 +9,19 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2008-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2008
+**Version as at:** 15 December 2008
 
 **Assent:** 6 September 2006
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The KiwiSaver Act 2006 is administered by the Inland Revenue Department and the Ministry of Economic Development.
+This Act is administered by the Inland Revenue Department and the Ministry of Economic Development.
 
 <a id="DLM378375"></a>
 
@@ -35,7 +35,7 @@ This Act is the KiwiSaver Act 2006.
 
 (1) This Act comes into force on a date to be appointed by the Governor-General by Order in Council.
 
-(2) 1 or more Orders in Council may be made bringing different provisions into force on different dates.
+(2) One or more Orders in Council may be made bringing different provisions into force on different dates.
 
 <details><summary>Amendment history</summary>
 
@@ -117,8 +117,8 @@ This Act is the KiwiSaver Act 2006.
 **employer** means,—
 
 - (a) in relation to a person (**person A**) who is not a private domestic worker, the person (**person B**) who pays, or is liable to pay, salary or wages to person A:
-- (b) for the purposes of [subparts 1](#DLM379030) and [3](#DLM379084) of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under section RA 8, RA 10, or RD 4(2) of the Income Tax Act 2007, the private domestic worker, not person B:
-- (c) for the purposes of [subpart 3A](#DLM1233468) of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under [section RA 8](../2007/97-income-tax-act-2007.md#DLM1519741), [RA 10](../2007/97-income-tax-act-2007.md#DLM1519745), or RD 4(2) of the Income Tax Act 2007, the private domestic worker, not person B, if the worker chooses to be the employer by applying [subpart 3A](#DLM1233468) of Part 3
+- (b) for the purposes of [subparts 1](#DLM379030) and [3](#DLM379084) of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under [section RA 8](../2007/97-income-tax-act-2007.md#DLM1519741), [RA 10](../2007/97-income-tax-act-2007.md#DLM1519745), or [RD 4(2)](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007, the private domestic worker, not person B:
+- (c) for the purposes of [subpart 3A](#DLM1233468) of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under [section RA 8](../2007/97-income-tax-act-2007.md#DLM1519741), [RA 10](../2007/97-income-tax-act-2007.md#DLM1519745), or [RD 4(2)](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007, the private domestic worker, not person B, if the worker chooses to be the employer by applying [subpart 3A](#DLM1233468) of Part 3
 
 **employer contribution**—
 
@@ -209,7 +209,7 @@ This Act is the KiwiSaver Act 2006.
 **Minister** means—
 
 - (a) the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of [Part 4](#DLM379122) and [Schedules 1](#DLM379487) and [2](#DLM379715); or
-- (b) for the purposes of [sections 177 to 182](#DLM379408), the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for making an appointment under [section 177](#DLM379408) (or, if more than 1 Minister is authorised to act jointly, the Ministers who are jointly responsible for making an appointment under [section 177](#DLM379408))
+- (b) for the purposes of [sections 177 to 182](#DLM379408), the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for making an appointment under section 177 (or, if more than 1 Minister is authorised to act jointly, the Ministers who are jointly responsible for making an appointment under section 177)
 
 **net value** means,—
 
@@ -234,7 +234,7 @@ This Act is the KiwiSaver Act 2006.
 
 **PAYE rules** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**permitted withdrawal** means a withdrawal that is permitted under the KiwiSaver scheme rules
+**permitted withdrawal** means a withdrawal that is permitted under the [KiwiSaver scheme rules](#DLM379487)
 
 **personal information** has the same meaning as in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
@@ -314,7 +314,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **independent trustee** paragraph (a)(viii): amended, on 19 December 2007, by [section 27(8)(c)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **independent trustee** paragraph (b): amended (with effect from 1 July 2007), on 19 December 2007, by [section 27(8)(d)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **KiwiSaver scheme**: amended, on 1 April 2008, by [section 27(9)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) **pay period**: amended, on 1 April 2008, by[section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) **pay period**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **PAYE rules**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) **private domestic worker**: substituted, on 1 April 2008, by [section 27(12)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **remittance certificate**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
@@ -593,7 +593,7 @@ Every employee to whom the automatic enrolment rules apply when starting new emp
 
 (5) An employer who receives an opt-out notice must give notice of that opt-out to the Commissioner no later than the time that the next employer monthly schedule is required to be delivered to the Commissioner under [sections RA 5](../2007/97-income-tax-act-2007.md#DLM1519735), [RA 20](../2007/97-income-tax-act-2007.md#DLM1519776),[RD 2(3)](../2007/97-income-tax-act-2007.md#DLM1519938), [RD 4(1)](../2007/97-income-tax-act-2007.md#DLM1519944), and [RD 22](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007 and [sections 24J](../1994/166-tax-administration-act-1994.md#DLM1253925) and [24P](../1994/166-tax-administration-act-1994.md#DLM1253935) of the Tax Administration Act 1994.
 
-(6) For the purposes of [sections 17 to 20](#DLM378848), a PAYE intermediary (within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) acting under sections RP 2 and RP 6 to RP 16 of that Act is treated as an employer.
+(6) For the purposes of [sections 17 to 20](#DLM378848), a PAYE intermediary (within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) acting under [sections RP 2](../2007/97-income-tax-act-2007.md#DLM1520503) and [RP 6 to RP 16](../2007/97-income-tax-act-2007.md#DLM1520511)of that Act is treated as an employer.
 
 <details><summary>Amendment history</summary>
 
@@ -914,7 +914,7 @@ A person may opt in at any time provided—
 - (a) is liable in accordance with [subpart 1](#DLM379030)  of Part 3 to deduction of contributions—
   - (i) from the salary or wages paid by the employee's employer; and
   - (ii) from the salary or wages paid in respect of any other new employment that the employee starts after opting in; and
-- (b) must become a member of a KiwiSaver scheme under subpart 2 of this Part.
+- (b) must become a member of a KiwiSaver scheme under [subpart 2](#DLM378886) of this Part.
 
 (1B) If an employee to whom subsection (1)(a)(i) applies has more than 1 employer who pays salary or wages to them, then, despite subsection (1)(a)(i), they may choose 1 or more employers who must make deductions of contributions from salary or wages in accordance with [subpart 1](#DLM379030) of Part 3.
 
@@ -1267,7 +1267,7 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 <details><summary>Amendment history</summary>
 
 - Section 55 heading: amended, on 1 July 2007, by [section 224(1)](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401671) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 55(1) : amended, on 1 July 2007, by [section 224(2)](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401671) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 55(1): amended, on 1 July 2007, by [section 224(2)](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401671) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 </details>
 
@@ -1931,7 +1931,7 @@ where—
 
 **Commissioner's paying rate** is the rate of interest established and notified as the Commissioner's paying rate by an Order in Council made under [section 120H](../1994/166-tax-administration-act-1994.md#DLM355158) of the Tax Administration Act 1994  as the Commissioner's paying rate applying on the day on which the contribution is received or treated as received
 
-**lowest tax rate** is the tax rate in [Schedule 1, Part A, table 1, row 1, column 2](../2007/97-income-tax-act-2007.md#DLM1523192) of the Income Tax Act 2007.
+**lowest tax rate** is the tax rate in [Schedule 1, Part A](../2007/97-income-tax-act-2007.md#DLM1523192), table 1, row 1, column 2 of the Income Tax Act 2007.
 
 (2) The interest rate calculated using the formula is expressed as a percentage, rounded to 2 decimal places, with numbers at the midpoint or greater being rounded up and other numbers being rounded down.
 
@@ -1948,7 +1948,7 @@ where—
 
 The amount of interest payable by the Commissioner in respect of a person is calculated in accordance with the following formula:
 
-![Formula to calculate the amount of interest payable by the Commissioner in respect of a person](40-kiwisaver-act-2006/act_nzl_pub.2006_040_bdy_pt.3_spt.2_sg.87_s.87_eqn.131_gph.127_v1.jpg)
+![Image](40-kiwisaver-act-2006/act_nzl_pub.2006_040_bdy_pt.3_spt.2_sg.87_s.87_eqn.131_gph.127_v1.jpg) (interest rate multiplied by contribution) multiplied by interest period divided by 365
 
 where—
 
@@ -2144,7 +2144,7 @@ For the purposes of the Income Tax Act 2007 and the [Tax Administration Act 1994
 
 (2) For the purposes of this subpart, the amount of employer contribution (gross of any ESCT) that the Commissioner is treated as receiving for any 1 employee is given by the following formula:
 
-![Formula to calculate the amount of employer contribution that the Commissioner receives from any 1 employee .](40-kiwisaver-act-2006/act_nzl_pub.2006_040_bdy_pt.3_spt.3_s.99_ss.2_eqn.132_gph.133_v1.jpg)
+![Image](40-kiwisaver-act-2006/act_nzl_pub.2006_040_bdy_pt.3_spt.3_s.99_ss.2_eqn.132_gph.133_v1.jpg) a multiplied by b divided by c
 
 where—
 
@@ -2225,10 +2225,15 @@ If an employee opts out after an employer contribution is paid to the Commission
 
 (3) A contractual term or condition has no effect to the extent to which it is contrary to the purpose of this section described in subsection (1).
 
-(4) However, on and after 13 December 2007,—
+(4) However, on and after 13 December 2007, parties to an employment relationship are free to agree contractual terms and conditions that disregard the purpose of this section described in subsection (1), and, to the extent of such agreement, subsections (1) to (3) do not apply, unless, in respect of the employer and employee,––
 
-- (a) parties to an employment relationship are free to agree contractual terms and conditions that ignore the purpose of this section described in subsection (1); and
-- (b) to the extent of such agreement described in subparagraph (a), subsections (1) to (3) do not apply.
+- (a) [section 60(1)(a), (b) or (c)](#DLM379032) first applies on or after the day of assent for the [Taxation (Urgent Measures and Annual Rates) Act 2008](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764900); and
+- (b) the contractual terms and conditions do not account for the amount of compulsory contributions the employer is required to pay.
+
+(4A) In the circumstances described in subsection (4)(a) and (b), despite subsection (4),––
+
+- (a) compulsory contributions must be paid in addition to an employee's gross salary or wages described in [section 101D(3)](#DLM1233474), in accordance with the purpose of this section described in subsection (1); and
+- (b) subsections (2) and (3) apply.
 
 (5) For the avoidance of doubt,—
 
@@ -2240,6 +2245,8 @@ If an employee opts out after an employer contribution is paid to the Commission
 <details><summary>Amendment history</summary>
 
 - Section 101B: inserted, on 1 April 2008, by [section 65](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107266) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 101B(4): substituted, on 15 December 2008, by [section 47](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764998) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 101B(4A): inserted, on 15 December 2008, by [section 47](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764998) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 101B(5): substituted, on 10 September 2008, by [section 10](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1229712) of the Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008  (2008 No 58).
 
 </details>
@@ -2693,7 +2700,7 @@ In this Part, unless the context otherwise requires, any term or expression that
 
 (1) The requirement in [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 to specify certain matters in the trust deed of a registered superannuation scheme applies to the trust deed of a KiwiSaver scheme so as to require the same matters to be specified in relation to a KiwiSaver scheme.
 
-(2) Despite subsection (1), if this Act expressly sets out requirements in relation to the matters set out in [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 (for example, by terms implied by the KiwiSaver scheme rules or provision for how a scheme must be wound up),—
+(2) Despite subsection (1), if this Act expressly sets out requirements in relation to the matters set out in [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 (for example, by terms implied by the [KiwiSaver scheme rules](#DLM379487) or provision for how a scheme must be wound up),—
 
 - (a) the provisions of this Act prevail; and
 - (b) [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 (as applied by this section) is satisfied by reference to the relevant provisions in this Act in respect of those matters.
@@ -2869,14 +2876,14 @@ The trustee of a KiwiSaver scheme or a complying superannuation fund must provid
 
 (2) The KiwiSaver scheme rules set out in [Schedule 1](#DLM379487) are implied in every trust deed that establishes a KiwiSaver scheme in relation to the KiwiSaver scheme.
 
-(3) The KiwiSaver scheme rules—
+(3) The [KiwiSaver scheme rules](#DLM379487)—
 
 - (a) apply despite anything to the contrary in the trust deed; and
 - (b) are enforceable by the trustees or any member of the scheme.
 
-(4) The provisions implied as KiwiSaver scheme rules under this section are in addition to the provisions implied in the trust deed of a KiwiSaver scheme by [sections 8 to 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989  (as applied by [section 120](#DLM379131)).
+(4) The provisions implied as [KiwiSaver scheme rules](#DLM379487) under this section are in addition to the provisions implied in the trust deed of a KiwiSaver scheme by [sections 8 to 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989  (as applied by [section 120](#DLM379131)).
 
-(5) Nothing in [sections 8 to 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 overrides the KiwiSaver scheme rules.
+(5) Nothing in [sections 8 to 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 overrides the [KiwiSaver scheme rules](#DLM379487).
 
 <a id="DLM379139"></a>
 
@@ -2992,7 +2999,7 @@ The trustee of a KiwiSaver scheme or a complying superannuation fund must provid
 
 - (a) will comply with [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 (as applied by [section 119](#DLM379130)); and
 - (b) will not contain any provision that is contrary to those implied by [sections 8 to 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 (as applied by [sections 120](#DLM379131) and [121](#DLM379132)); and
-- (c) will not contain any provision that is contrary to the KiwiSaver scheme rules.
+- (c) will not contain any provision that is contrary to the [KiwiSaver scheme rules](#DLM379487).
 
 (3) Within 14 days after any amendment to the trust deed is made, the trustees must lodge a copy of that certificate and a copy of the amendment with the Government Actuary.
 
@@ -3263,7 +3270,7 @@ A proposal that is submitted to the Government Actuary under [section 135](#DLM3
 
 (2) The instruments to which this section applies are, on and after the registration of the scheme as a KiwiSaver scheme, binding on, and enforceable by, against, or in favour of, the trustees of the scheme despite the change in the scheme's registration status.
 
-(3) This section is subject to the provisions of this Act and the nature of the interest of members of the scheme is varied at the time of registration of the scheme as a KiwiSaver scheme in accordance with the provisions of this Act and, in particular, the KiwiSaver scheme rules.
+(3) This section is subject to the provisions of this Act and the nature of the interest of members of the scheme is varied at the time of registration of the scheme as a KiwiSaver scheme in accordance with the provisions of this Act and, in particular, the [KiwiSaver scheme rules](#DLM379487).
 
 <a id="DLM379165"></a>
 
@@ -3612,7 +3619,7 @@ The Government Actuary may cancel the registration of a KiwiSaver scheme and ord
 - (b) the financial position of the scheme or the security of benefits or the management of the scheme is inadequate; or
 - (c) prescribed circumstances apply.
 
-(2) A failure to operate in accordance with this Act or meet the requirements of this Act referred to in subsection (1)(a) includes a failure to operate in accordance with any terms implied in the trust deed of the scheme, or to meet the requirements of any terms implied in the trust deed of the scheme, that are implied by [section 120](#DLM379131) or [126](#DLM379138) and the KiwiSaver scheme rules.
+(2) A failure to operate in accordance with this Act or meet the requirements of this Act referred to in subsection (1)(a) includes a failure to operate in accordance with any terms implied in the trust deed of the scheme, or to meet the requirements of any terms implied in the trust deed of the scheme, that are implied by [section 120](#DLM379131) or [126](#DLM379138) and the [KiwiSaver scheme rules](#DLM379487).
 
 (3) *\[Repealed\]*
 
@@ -3652,7 +3659,7 @@ The Government Actuary may cancel the registration of a KiwiSaver scheme and ord
 If the registration of a KiwiSaver scheme is cancelled, the following provisions must continue to be implied in the trust deed of the scheme until the scheme is wound up:
 
 - (a) [sections 8 to 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 (as applied by [section 120](#DLM379131)); and
-- (b) the KiwiSaver scheme rules.
+- (b) the [KiwiSaver scheme rules](#DLM379487).
 
 <a id="DLM379199"></a>
 
@@ -3713,7 +3720,7 @@ The persons who were trustees of the relevant KiwiSaver scheme immediately befor
 
 The Government Actuary may, by giving notice to the relevant person, extend the time period within which a person must comply with any of the requirements set out in [sections 173](#DLM379403) and [174](#DLM379404).
 
-1989 No 10 s [s 21(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
+1989 No 10 [s 21(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
 
 <a id="DLM379406"></a>
 
@@ -4251,7 +4258,7 @@ For the avoidance of doubt, the Crown or any other person does not give investme
 - (a) a provider is required to exercise or carry out for the purposes of this Act; or
 - (b) are reasonably necessary for the effective administration of the overall KiwiSaver scheme.
 
-(2) Despite Information Privacy Principle 12(2) or (4) of the  Privacy Act 1993, a provider of a KiwiSaver scheme may—
+(2) Despite [Information Privacy Principle 12(2) or (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, a provider of a KiwiSaver scheme may—
 
 - (a) require an individual to disclose any unique identifier that has been assigned to that person by the Commissioner for the purposes of carrying out specified functions, duties, or powers; and
 - (b) assign to a proposed member, or member, of the KiwiSaver scheme any unique identifier assigned to that person by the Commissioner.
@@ -4662,7 +4669,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
   - (ii) access to that register:
   - (iii) the location of, and hours of access to, that register:
 - (e) recognising specific foreign superannuation schemes or classes of specific foreign superannuation schemes that are based in named countries as schemes to which funds can be transferred on permanent emigration under the provision implied by [clause 14](#DLM379709) of the KiwiSaver scheme rules:
-- (f) prescribing circumstances for the purposes of clause [8(3)(a)](#DLM379497) of the KiwiSaver scheme rules or prescribing who is a qualifying person for the purpose of [clause 8(3)(c)(ii)](#DLM379497) of the KiwiSaver scheme rules:
+- (f) prescribing circumstances for the purposes of [clause 8(3)(a)](#DLM379497) of the KiwiSaver scheme rules or prescribing who is a qualifying person for the purpose of clause 8(3)(c)(ii) of the KiwiSaver scheme rules:
 - (g) prescribing requirements in relation to annual returns for the purposes of [section 125](#DLM379136), including the date by which the return must be provided and the 12-month period to which it must relate (by reference to annual dates):
 - (h) prescribing the maximum number of persons that the Minister may appoint under [section 177](#DLM379408):
 - (i) specifying information that must be contained in the instrument of appointment referred to in [section 177](#DLM379408):
@@ -4680,7 +4687,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (r) prescribing matters that may be regarded as matters from which significant financial difficulties have arisen for the purposes of [clause 11](#DLM379702) of the KiwiSaver scheme rules:
 - (s) prescribing what must be treated as reasonable efforts for the purposes of [section 204](#DLM379441):
 - (t) exempting any person or class of persons or any transaction or class of transactions from compliance with any or all of the provisions of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) in connection with any or all KiwiSaver schemes:
-- (u) varying any requirements of regulations made under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) in relation to investment statements of KiwiSaver schemes or providing for additional requirements to those contained in regulations made under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) in relation to investment statements of KiwiSaver schemes:
+- (u) varying any requirements of regulations made under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) in relation to investment statements of KiwiSaver schemes or providing for additional requirements to those contained in regulations made under the Securities Act 1978 in relation to investment statements of KiwiSaver schemes:
 - (v) providing for any matters that are necessary for the administration of regulations made under paragraph (h) or (i) by the Department:
 - (w) providing for any transitional or savings matters concerning the coming into force of this Act:
 - (x) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
@@ -4718,7 +4725,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (e) whether payment via the mortgage diversion facility counts as payment by the mortgagor for the purpose of the terms of the mortgage; and
 - (f) any other matters.
 
-(4) If a provider chooses to participate in the mortgage diversion facility, any withdrawal made in accordance with those regulations must be treated as if it were a withdrawal that is permitted under the KiwiSaver scheme rules.
+(4) If a provider chooses to participate in the mortgage diversion facility, any withdrawal made in accordance with those regulations must be treated as if it were a withdrawal that is permitted under the [KiwiSaver scheme rules](#DLM379487).
 
 <details><summary>Amendment history</summary>
 
@@ -4813,6 +4820,29 @@ If, as a result of amendments provided by the Taxation (KiwiSaver) Act 2007, the
 
 </details>
 
+<a id="DLM1776405"></a>
+
+#### 235 Protection from non-compliance: Taxation (Urgent Measures and Annual Rates) Act 2008
+
+(1) If, as a result of amendments provided by the [Taxation (Urgent Measures and Annual Rates) Act 2008](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764900), there is non-compliance with an Act related to securities before 14 February 2009, the non-compliance is ignored unless it continues on or after 14 February 2009.
+
+(2) Every provider of a KiwiSaver scheme or a complying superannuation fund, and every person acting on behalf of a provider is exempted in connection with the KiwiSaver scheme or complying superannuation fund from complying with [regulation 7A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Securities Regulations 1983 in respect of information that must be disclosed in an investment statement because of changes to the scheme, fund, or the securities arising from any provision of the [Taxation (Urgent Measures and Annual Rates) Act 2008](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764900).
+
+(3) The exemption in subsection (2) applies only in relation to an investment statement that has been first prepared and dated before 1 January 2009.
+
+(4) The exemption in subsection (2) applies if all information, statements, and other matters specified under italicised questions set out in [Schedule 3D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Securities Regulations 1983 that are required to be contained in an investment statement in respect of a security are—
+
+- (a) set out in a consistent style or format; and
+- (b) clearly identified as relating to particular questions.
+
+(5) Subsections (2) to (4) cease to have effect on and after 30 June 2009.
+
+<details><summary>Amendment history</summary>
+
+- Section 235: added, on 15 December 2008, by [section 49](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765000) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
+</details>
+
 <a id="DLM379487"></a>
 
 ## Schedule 1 KiwiSaver scheme rules
@@ -4823,7 +4853,7 @@ If, as a result of amendments provided by the Taxation (KiwiSaver) Act 2007, the
 
 #### 1 Enforceability
 
-The KiwiSaver scheme rules are enforceable by the trustees or any member of the scheme.
+The [KiwiSaver scheme rules](#DLM379487) are enforceable by the trustees or any member of the scheme.
 
 <a id="DLM379489"></a>
 
@@ -5576,7 +5606,7 @@ Definition of **income tax** in [section 157(10)](../1994/166-tax-administration
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the KiwiSaver Act 2006 as at 10 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 15 December 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -5617,11 +5647,13 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [sections 43–50](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764994)
+
 Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58): [section 10](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1229712)
 
 Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): [section 58(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328113)
 
-Taxation (KiwiSaver) Act 2007 (2007 No 110): [sections 27 to 103](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191)
+Taxation (KiwiSaver) Act 2007 (2007 No 110): [sections 27–103](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819)
 
