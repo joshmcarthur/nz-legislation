@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2008-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 16 December 2008
 
 **Assent:** 19 August 2000
 
@@ -4022,7 +4022,7 @@ An employee who believes that he or she has a personal grievance may pursue that
 - (e) that the employee has been racially harassed in the employee's employment; or
 - (f) that the employee has been subject to duress in the employee's employment in relation to membership or non-membership of a union or employees organisation; or
 - (g) that the employee's employer has failed to comply with a requirement of Part [6A](#DLM59172); or
-- (h) that the employee's employment has been adversely affected because the employee is a member of a KiwiSaver scheme within the meaning of [section 4](../2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006 or a complying superannuation fund within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
+- (h) *\[Repealed\]*
 
 (2) For the purposes of this Part, a **representative**, in relation to an employer and in relation to an alleged personal grievance, means a person—
 
@@ -4040,6 +4040,7 @@ An employee who believes that he or she has a personal grievance may pursue that
 - Subsection (1)(f) was amended, as from 14 September 2006, by section [7(1)](../2006/41-employment-relations-amendment-act-2006.md#DLM380660) Employment Relations Amendment Act 2006 (2006 No 41) by adding the expression “; or”. *See* section [11](../2006/41-employment-relations-amendment-act-2006.md#DLM380665) of that Act as to the transitional provisions.
 - Subsection (1)(g) was inserted, as from 14 September 2006, by section [7(2)](../2006/41-employment-relations-amendment-act-2006.md#DLM380660) Employment Relations Amendment Act 2006 (2006 No 41). *See* section [11](../2006/41-employment-relations-amendment-act-2006.md#DLM380665) of that Act as to the transitional provisions.
 - Section 103(1)(g): amended, on 10 September 2008, by [section 7(1)](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1574602) of the Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58).
+- Section 103(1)(h): repealed, on 16 December 2008, by [section 8](../2008/106-employment-relations-amendment-act-2008.md#DLM1765623) of the Employment Relations Amendment Act 2008 (2008 No 106).
 - Section 103(1)(h): added, on 10 September 2008, by [section 7(2)](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1574602) of the Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58).
 
 </details>
@@ -4224,27 +4225,13 @@ For the purposes of sections [103(1)(e)](#DLM60322) and [123(d)](#DLM60364), an 
 
 #### 110A Membership of KiwiSaver scheme or complying superannuation fund
 
-(1) For the purposes of [section 103(1)(h)](#DLM60322), an employee's employment is adversely affected if—
-
-- (a) the employee is a member of a KiwiSaver scheme within the meaning of [section 4](../2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006 or a complying superannuation fund within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007; and
-- (b) the employee's employer refuses or omits to offer or afford to that employee the same terms of employment, conditions of work, fringe benefits, or opportunities for training, promotion, and transfer as are made available for other employees of the same or substantially similar qualifications, experience, or skills (**comparable employees**) employed in the same or substantially similar circumstances; and
-- (c) the reason (wholly or in part) for the employer doing any of those things is that the employee is a member of a KiwiSaver scheme or a complying superannuation fund.
-
-(2) Without limiting subsection (1), an employee's employment is adversely affected if—
-
-- (a) the employee's salary or wages are less than the salary or wages of other comparable employees employed by the employee's employer; and
-- (b) the reason (wholly or in part) for the situation described in paragraph (a) is that the employer has taken into account the compulsory contributions (within the meaning of [section 101B(6)](../2006/40-kiwisaver-act-2006.md#DLM1233471) of the KiwiSaver Act 2006) the employer is required to make in relation to the employee.
-
-(3) To avoid doubt, for the purposes of subsection (2)(a), an employee's salary or wages—
-
-- (a) do not include any amount that recognises (wholly or in part) compulsory contributions (within the meaning of [section 101B(6)](../2006/40-kiwisaver-act-2006.md#DLM1233471) of the KiwiSaver Act 2006) made by the employer in relation to the employee; but
-- (b) do include deductions made by an employer on behalf of the employee, being the employee's contributions to a KiwiSaver scheme or a complying superannuation fund.
-
 <details><summary>Amendment history</summary>
 
-- Section 110A: inserted, on 10 September 2008, by [section 8](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1574603) of the Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58).
+- Section 110A: repealed, on 16 December 2008, by [section 9](../2008/106-employment-relations-amendment-act-2008.md#DLM1765624) of the Employment Relations Amendment Act 2008 (2008 No 106).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM60344"></a>
 
@@ -9558,13 +9545,15 @@ This Act is the Employment Relations (Breaks, Infant Feeding, and Other Matters)
 
 ### 1 General
 
-This is an eprint of the Employment Relations Act 2000. It incorporates all the amendments to the Employment Relations Act 2000 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Employment Relations Act 2000. It incorporates all the amendments to the Act as at 16 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Employment Relations Amendment Act 2008](../2008/106-employment-relations-amendment-act-2008.md#DLM1765600) (2008 No 106)
 
 Policing Act 2008 (2008 No 72): [sections 120 to 122](../2008/72-policing-act-2008.md#DLM1102354)
 
