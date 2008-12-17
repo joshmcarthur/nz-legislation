@@ -9,9 +9,9 @@ assent: "2000-10-10"
 
 # Bail Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2008-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 17 December 2008
 
 **Assent:** 10 October 2000
 
@@ -114,7 +114,7 @@ Unless expressly stated otherwise in this or in any other enactment, any decisio
 
 (1) In considering whether there is just cause for continued detention, the court must take into account—
 
-- (a) whether there is a real and significant risk that—
+- (a) whether there is a risk that—
   - (i) the defendant may fail to appear in court on the date to which the defendant has been remanded; or
   - (ii) the defendant may interfere with witnesses or evidence; or
   - (iii) the defendant may offend while on bail; and
@@ -131,7 +131,7 @@ Unless expressly stated otherwise in this or in any other enactment, any decisio
 - (g) the possibility of prejudice to the defence in the preparation of the defence if the defendant is remanded in custody:
 - (h) any other special matter that is relevant in the particular circumstances.
 
-(3) For the avoidance of doubt, in considering whether there is just cause for continued detention under this section, a breach of bail conditions may only be taken into account under subsection (2)(e) in so far as it is relevant to whether there is a real and significant risk that the defendant may do any of the things set out in subsection (1)(a).
+(3) *\[Repealed\]*
 
 (4) When considering an application for bail, the court must take into account any views of a victim of an offence of a kind referred to in [section 29](../2002/39-victims-rights-act-2002.md#DLM157893) of the Victims' Rights Act 2002, or of a parent or legal guardian of a victim of that kind, conveyed in accordance with [section 30](../2002/39-victims-rights-act-2002.md#DLM157895) of that Act.
 
@@ -142,6 +142,8 @@ Unless expressly stated otherwise in this or in any other enactment, any decisio
 <details><summary>Amendment history</summary>
 
 - Section 8: substituted, on 1 October 2007, by [section 4](../2007/26-bail-amendment-act-2007.md#DLM410221) of the Bail Amendment Act 2007 (2007 No 26).
+- Section 8(1)(a): amended, on 17 December 2008, by [section 4(1)](../2008/107-bail-amendment-act-2008.md#DLM1764008) of the Bail Amendment Act 2008 (2008 No 107).
+- Section 8(3): repealed, on 17 December 2008, by [section 4(2)](../2008/107-bail-amendment-act-2008.md#DLM1764008) of the Bail Amendment Act 2008 (2008 No 107).
 - Subsection (3) was substituted, as from 17 December 2002, by section [53](../2002/39-victims-rights-act-2002.md#DLM158562) Victims' Rights Act 2002 (2002 No 39).
 
 </details>
@@ -2022,7 +2024,7 @@ Repeal sections [13 to 16](../1998/77-summary-proceedings-amendment-act-no-2-199
 
 ### 1 General
 
-This is an eprint of the Bail Act 2000. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Bail Act 2000. It incorporates all the amendments to the Act as at 17 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -2030,6 +2032,8 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+[Bail Amendment Act 2008](../2008/107-bail-amendment-act-2008.md#DLM1764000) (2008 No 107)
+
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
-[Bail Amendment Act 2007 (2007 No 26)](../2007/26-bail-amendment-act-2007.md#DLM410214)
+[Bail Amendment Act 2007](../2007/26-bail-amendment-act-2007.md#DLM410214) (2007 No 26)
