@@ -9,9 +9,9 @@ assent: "1989-12-19"
 
 # Energy (Fuels, Levies, and References) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2008-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 23 December 2008
 
 **Assent:** 19 December 1989
 
@@ -578,7 +578,7 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 
 <details><summary>Amendment history</summary>
 
-- Part 3A: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Part 3A: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -586,11 +586,9 @@ It is hereby declared that the levies payable under this Part of this Act are ex
 
 #### 34A Purpose of this Part
 
-The purpose of this Part is to ensure that sustainable biofuels are supplied in New Zealand.
-
 <details><summary>Amendment history</summary>
 
-- Section 34A: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34A: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -598,19 +596,9 @@ The purpose of this Part is to ensure that sustainable biofuels are supplied in 
 
 #### 34B Outline of this Part
 
-This Part provides—
-
-- (a) that each year, an obliged person’s fuel must include biofuel:
-- (b) how to calculate the amount of biofuel required:
-- (c) that exported fuels do not count:
-- (d) that the required amount of biofuel may be deferred in the first 2 years of the obligation:
-- (e) that obliged persons have choices about how to treat surpluses and shortfalls of biofuel:
-- (f) that agreements may entitle obliged persons to count others’ biofuel towards their obligation:
-- (g) that a civil penalty applies for not having the required biofuel.
-
 <details><summary>Amendment history</summary>
 
-- Section 34B: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34B: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -618,13 +606,9 @@ This Part provides—
 
 #### 34C Status of examples
 
-(1) An example used in this Part is only illustrative of the provision to which it relates and it does not limit the provision.
-
-(2) If an example and a provision to which it relates are inconsistent, the provision prevails.
-
 <details><summary>Amendment history</summary>
 
-- Section 34C: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34C: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -632,52 +616,9 @@ This Part provides—
 
 #### 34D Interpretation
 
-In this Part, unless the context otherwise requires,—
-
-**actual amount of qualifying biofuel** has the meaning given by [section 34M(2)](#DLM1660656)
-
-**biofuel percentage** means, in relation to any particular year, the percentage set out in [Schedule 5](#DLM1661616)
-
-**energy content** means gross energy content calculated in petajoules on the basis of volumetric energy values
-
-**export** has the same meaning as **exportation** in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
-
-**force majeure event** has the meaning given by [section 34Z](#DLM1660680)
-
-**New Zealand** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
-
-**obligation engine fuel** has the meaning given by [section 34F](#DLM1660646)
-
-**obliged person** has the meaning given by [section 34E](#DLM1660644)
-
-**petajoules** means petajoules expressed as a decimal and rounded to 5 decimal places, with numbers at the midpoint or greater being rounded up and other numbers being rounded down
-
-**qualifying biofuel** has the meaning given by [section 34G](#DLM1660648)
-
-**required amount of qualifying biofuel** has the meaning given by [section 34M(1)](#DLM1660656)
-
-**shortfall** has the meaning given by [section 34R(3)](#DLM1660665)
-
-**surplus** has the meaning given by [section 34R(1)](#DLM1660665)
-
-**Tariff** has the same meaning as in [section 2(1)](../1988/155-tariff-act-1988.md#DLM136773) of the Tariff Act 1988
-
-**trigger point** has the meaning given by [section 34I](#DLM1660651)
-
-**year**—
-
-- (a) means a calendar year; and
-- (b) includes year 1
-
-**year 1** means the period beginning on the commencement of this Part and ending on 31 December in the same year
-
-**year 2** means the next calendar year after year 1 that starts on 1 January
-
-**year 3** means the next calendar year after year 2 that starts on 1 January.
-
 <details><summary>Amendment history</summary>
 
-- Section 34D: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34D: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -685,16 +626,9 @@ In this Part, unless the context otherwise requires,—
 
 #### 34E Definition of obliged person
 
-(1) An **obliged person** is a person who owns obligation engine fuel at the trigger point.
-
-(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, exempt a person or a class of persons who owns obligation engine fuel at the trigger point from being an obliged person for the purposes of this Part if the Minister is satisfied that the person or class of persons—
-
-- (a) does not sell or use a significant amount of obligation engine fuel in New Zealand; and
-- (b) is not relevant to the purposes of this Part.
-
 <details><summary>Amendment history</summary>
 
-- Section 34E: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34E: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -702,18 +636,9 @@ In this Part, unless the context otherwise requires,—
 
 #### 34F Definition of obligation engine fuel
 
-(1) **Obligation engine fuel** means that part of engine fuel specified in [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 that is,—
-
-- (a) if no Order in Council is in force under subsection (2), diesel or motor spirit; or
-- (b) if an Order in Council is in force under subsection (2), obligation engine fuel prescribed by that Order in Council.
-
-(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, prescribe engine fuel that is obligation engine fuel.
-
-(3) The part of engine fuel that is obligation engine fuel remains so whether or not it is blended with anything else.
-
 <details><summary>Amendment history</summary>
 
-- Section 34F: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34F: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -721,31 +646,9 @@ In this Part, unless the context otherwise requires,—
 
 #### 34G Definition of qualifying biofuel
 
-(1) **Qualifying biofuel** means that part of engine fuel,—
-
-- (a) if no Order in Council is in force under subsection (2), specified under the heading **Fuels** in Part A or B of [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 that is biodiesel or ethyl alcohol produced from biomass; or
-- (b) if an Order in Council is in force under subsection (2), that is a biofuel prescribed in that Order in Council.
-
-(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, prescribe that biofuels of the following types or classes are or are not qualifying biofuels:
-
-- (a) biofuels of a particular type:
-- (b) biofuels produced from a particular type or source of biomass:
-- (c) biofuels produced from or refined through a particular process:
-- (d) biofuels with specified qualities:
-- (e) biofuels meeting specified environmental or sustainability standards or specifications:
-- (f) biofuels meeting other specified standards or specifications:
-- (g) biofuels with a particular end use or type of end use.
-
-(3) In making a recommendation under this section, the Minister must take into account—
-
-- (a) the purpose of this Part; and
-- (b) the principles of sustainable biofuels set out in [section 34H(3)](#DLM1660650).
-
-(4) The part of engine fuel that is qualifying biofuel remains so whether or not it is blended with anything else.
-
 <details><summary>Amendment history</summary>
 
-- Section 34G: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34G: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -753,52 +656,9 @@ In this Part, unless the context otherwise requires,—
 
 #### 34H Minister must recommend Order in Council under section 34G(2) providing qualifying biofuels must be sustainable biofuels
 
-(1) The Minister must recommend the making of an Order in Council under [section 34G(2)](#DLM1660648) as soon as practicable after this section comes into force.
-
-(2) The Minister must be satisfied, before making the recommendation, that the Order in Council will—
-
-- (a) provide that qualifying biofuels are sustainable biofuels; and
-- (b) be consistent with the principles of sustainable biofuels in subsection (3); and
-- (c) appropriately consider the indirect effects of biofuel production.
-
-(3) The principles of sustainable biofuels are as follows:
-
-**Principle 1: Less greenhouse gas**
-
-Sustainable biofuels emit significantly less greenhouse gas over their life cycle than obligation engine fuel. In relation to this principle, the Order in Council must—
-
-- (a) specify a methodology for life cycle assessment of greenhouse gas emissions from obligation engine fuels; and
-- (b) specify minimum levels of no less than 35% greenhouse gas emission reductions for qualifying biofuels in comparison to obligation engine fuel.
-
-**Principle 2: Food production**
-
-Sustainable biofuels do not compete with food production and are not grown on land of high value for food production. Without limitation, the following biofuels do not contravene this principle:
-
-- (a) byproducts of food production described in the Order in Council:
-- (b) ethanol from sugarcane grown in circumstances and in areas described in the Order in Council:
-- (c) rotational oilseed crops grown not more than 12 months in any 24-month period on the same land or as otherwise specified in the Order in Council.
-
-In relation to this principle, the Order in Council must—
-
-- (a) specify a methodology for assessing the effects of the production of a biofuel on food production and for assessing whether those effects amount to competition; and
-- (b) specify a mechanism for recognising particular land (including land outside New Zealand) as being land of high value for food production.
-
-**Principle 3: Biodiversity and land with high conservation value**
-
-The production of sustainable biofuels does not reduce indigenous biodiversity or adversely affect land with high conservation value. In relation to this principle, the Order in Council must—
-
-- (a) specify a mechanism for recognising particular land (including land outside New Zealand) as having high conservation value; and
-- (b) specify a methodology for assessing the effects of the production of a biofuel on indigenous biodiversity and land of high conservation value.
-
-(4) If the Minister has not recommended an Order in Council referred to in subsection (1) by 30 June 2009, the Minister must report to the House of Representatives about the following:
-
-- (a) the reasons why the Minister has not recommended that such an Order in Council be made; and
-- (b) any alternative methods to the method set out in this section of ensuring qualifying biofuels are sustainable biofuels; and
-- (c) the time when the Minister intends to make such a recommendation.
-
 <details><summary>Amendment history</summary>
 
-- Section 34H: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34H: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -806,21 +666,9 @@ The production of sustainable biofuels does not reduce indigenous biodiversity o
 
 #### 34I Definition of trigger point
 
-(1) **Trigger point** means, in relation to obligation engine fuel or qualifying biofuel,—
-
-- (a) if no Order in Council is in force under subsection (2), the time when the engine fuel is removed for home consumption under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); or
-- (b) if an Order in Council is in force under subsection (2), the time described by that Order in Council.
-
-(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, set out for the purposes of subsection (1)(b),—
-
-- (a) the time of the trigger point for the engine fuel, which may be, for example, when the engine fuel was imported or when the engine fuel leaves the place where it is blended or produced; and
-- (b) the information required in relation to that engine fuel; and
-- (c) the verification and auditing procedures in relation to that engine fuel; and
-- (d) any other provisions to ensure that engine fuel is only counted as going through the trigger point once.
-
 <details><summary>Amendment history</summary>
 
-- Section 34I: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34I: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -828,11 +676,9 @@ The production of sustainable biofuels does not reduce indigenous biodiversity o
 
 #### 34J Governor-General may revise biofuel percentage
 
-The Governor-General may, by Order in Council made on the recommendation of the Minister, amend [Schedule 5](#DLM1661616) to revise the biofuel percentage for any year after the year in which the Order in Council is made.
-
 <details><summary>Amendment history</summary>
 
-- Section 34J: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34J: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -840,27 +686,9 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 #### 34K Consultation and confirmation requirements for Orders in Council under section 34F, 34G, 34I, or 34J
 
-(1) The Minister may only make a recommendation for the making of an Order in Council under [section 34F](#DLM1660646), [34G](#DLM1660648), [34I](#DLM1660651), or [34J](#DLM1660653) after consulting with persons the Minister considers are likely to be substantially affected by the recommendation. But failure to comply with this subsection does not affect the validity of an Order in Council.
-
-(2) An Order in Council made under [section 34F](#DLM1660646), [34G](#DLM1660648) (except for an Order in Council referred to in [section 34H(1)](#DLM1660650)), or [34I](#DLM1660651) may only be made in relation to any future years.
-
-(3) An Order in Council referred to in [section 34H(1)](#DLM1660650) must come into force on the earlier of—
-
-- (a) 3 months after the date it is made; or
-- (b) 1 January in the next year.
-
-(4) An Order in Council made under [section 34F](#DLM1660646), [34G](#DLM1660648), or [34I](#DLM1660651) must,—
-
-- (a) if made on or before 30 June in any year, expire on the close of 31 December of that year, except so far as it is expressly confirmed by Act of Parliament passed during that year; and
-- (b) if made on or after 1 July in any year, expire on the close of 31 December in the following year, except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
-
-(5) An Order in Council made under [section 34J](#DLM1660653) must be made on or before 30 June in any year, and expires on the close of 31 December of that year, except so far as it is expressly confirmed by Act of Parliament passed during that year.
-
-(6) If the Order in Council ceases to have effect under the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), neither subsection (4) nor (5) applies.
-
 <details><summary>Amendment history</summary>
 
-- Section 34K: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34K: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -868,11 +696,9 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 #### 34L Obliged person’s required amount of qualifying biofuel
 
-Every year, each obliged person’s actual amount of qualifying biofuel must equal or exceed the person’s required amount of qualifying biofuel.
-
 <details><summary>Amendment history</summary>
 
-- Section 34L: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34L: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -880,32 +706,9 @@ Every year, each obliged person’s actual amount of qualifying biofuel must equ
 
 #### 34M Calculating required amount of qualifying biofuel and actual amount of qualifying biofuel
 
-(1) Each obliged person must calculate the person’s **required amount of qualifying biofuel** for a year in petajoules as follows:
-
-- (a) by totalling the amount of obligation engine fuel owned by the obliged person at the trigger point at any time during that year; then
-- (b) subtracting the amount of any exported engine fuel as required by [section 34P](#DLM1660661); then
-- (c) multiplying the remaining amount of obligation engine fuel by the biofuel percentage; then
-- (d) adding any amounts of qualifying biofuel that must be added under [section 34Q](#DLM1660664) or [34R](#DLM1660665); then
-- (e) subtracting any amounts of qualifying biofuel that may or must be subtracted because of [section 34Q](#DLM1660664) or [34R](#DLM1660665).
-
-(2) Each obliged person must calculate the person’s **actual amount of qualifying biofuel** for a year in petajoules as follows:
-
-- (a) by totalling the amount of qualifying biofuel owned by the obliged person at the trigger point at any time during that year; then
-- (b) subtracting the amount of any exported biofuel as required by [section 34P](#DLM1660661); then
-- (c) adding any amounts of qualifying biofuel that are able to be added because of [section 34T](#DLM1660668) or [34U](#DLM1660670); then
-- (d) subtracting any amount of qualifying biofuel that the obliged person is not entitled to count because of [section 34T](#DLM1660668) or [34U](#DLM1660670).
-
-**Example**
-
-**Example**
-
-Black Gold Limited is an obliged person. Its amount of obligation engine fuel in 2012 is 100 petajoules of petrol. As well, it has 2.5 petajoules of qualifying biofuel that year. The biofuel percentage for 2012 is 2.5%. Black Gold’s actual amount of qualifying biofuel is the same as the required amount of qualifying biofuel, because 2.5% of 100 petajoules is 2.5 petajoules.
-
-If, in a year, Black Gold has 102.5 petajoules of an engine fuel that is a blend made up of 100 petajoules of petrol and 2.5 petajoules of qualifying biofuel, Black Gold’s actual amount of qualifying biofuel would also be the same as the required amount of qualifying biofuel.
-
 <details><summary>Amendment history</summary>
 
-- Section 34M: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34M: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -913,23 +716,9 @@ If, in a year, Black Gold has 102.5 petajoules of an engine fuel that is a blend
 
 #### 34N Required amount of qualifying biofuels may be divided into proportions or amounts by Order in Council
 
-(1) The Governor-General may require, by Order in Council made on the recommendation of the Minister, that, for any future years, an obliged person’s required amount of qualifying biofuel must include minimum percentages of 1 or more of the following classes of biofuel:
-
-- (a) qualifying biofuel of a particular type:
-- (b) qualifying biofuel from a particular type or source of biomass:
-- (c) qualifying biofuel produced from or refined through a particular process.
-
-(2) In a year to which an Order in Council made under subsection (1) applies, each obliged person must multiply the person’s required amount of qualifying biofuel by each minimum percentage prescribed in the Order in Council to calculate the required amount of that class of qualifying biofuel. Each obliged person’s actual amount of that class of qualifying biofuel must equal or exceed the person’s required amount of that class.
-
-(3) The Minister may only make a recommendation to make an Order in Council made under subsection (1) after consulting with persons the Minister considers are likely to be substantially affected by the recommendation. But failure to comply with this subsection does not affect the validity of an Order in Council.
-
-(4) An Order in Council made under subsection (1) must be made on or before 30 June in any year, and expires on the close of 31 December of that year, except so far as it is expressly confirmed by Act of Parliament passed during that year.
-
-(5) If the Order in Council ceases to have effect under the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), subsection (4) does not apply.
-
 <details><summary>Amendment history</summary>
 
-- Section 34N: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34N: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -937,23 +726,9 @@ If, in a year, Black Gold has 102.5 petajoules of an engine fuel that is a blend
 
 #### 34O Energy content values
 
-(1) Obliged persons may determine the energy content value of particular engine fuel for the purposes of the calculations in petajoules in [sections 34M](#DLM1660656) and [34N](#DLM1660659), but each energy content value must be verified by a statutory declaration by a person accredited for that purpose under regulations.
-
-(2) If an energy content value is not calculated by an obliged person for any particular engine fuel, or is not verified as described in subsection (1), or is incorrect, the default energy content value prescribed under subsection (3) applies.
-
-(3) The Governor-General may, by Order in Council made on the recommendation of the Minister, set out default energy content values for engine fuel.
-
-(4) In relation to energy content values for biofuel, different values may apply in relation to biofuel—
-
-- (a) of a particular type or class; or
-- (b) from a particular type or source of biomass; or
-- (c) produced from or refined through a particular process.
-
-(5) Different energy content values may apply for engine fuel in different circumstances (for example, in different seasons).
-
 <details><summary>Amendment history</summary>
 
-- Section 34O: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34O: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -961,30 +736,9 @@ If, in a year, Black Gold has 102.5 petajoules of an engine fuel that is a blend
 
 #### 34P Exclusion for engine fuel exported from New Zealand
 
-(1) Engine fuel owned at the trigger point that is subsequently exported from New Zealand does not count either as obligation engine fuel or as qualifying biofuel.
-
-(2) The rules in subsection (3) apply depending on when an obliged person comes to know that engine fuel owned by the obliged person at the trigger point in a particular year (**the trigger point year**) was subsequently exported from New Zealand. (An obliged person comes to know about the export of engine fuel if any person acting under the obliged person’s authority comes to know about the export.)
-
-(3) If an obliged person comes to know about the export—
-
-- (a) during the trigger point year, the obliged person must subtract the amount of the exported engine fuel in the annual return for that year:
-- (b) in the first year after the trigger point year, the obliged person must subtract the amount of the exported engine fuel in one of the following:
-  - (i) the annual return for the trigger point year if it has not yet been filed; or
-  - (ii) the annual return for the first year after the trigger point year:
-- (c) in the second year or third year after the trigger point year, the obliged person must subtract the amount of the exported engine fuel in one of the following:
-  - (i) the annual return for the year in which the obliged person comes to know about the export; or
-  - (ii) the annual return for the year after the year in which the obliged person comes to know about the export.
-
-(4) In subsection (3), a reference to **subtracting the amount of the exported engine fuel** means one of the following:
-
-- (a) if the exported engine fuel is obligation engine fuel, subtracting the export from the person’s obligation engine fuel as provided in [section 34M(1)(b)](#DLM1660656); or
-- (b) if the exported engine fuel is qualifying biofuel, subtracting the export from the person’s qualifying biofuel as provided in [section 34M(2)(b)](#DLM1660656).
-
-(5) An obliged person who fails to comply with subsection (3) commits an offence.
-
 <details><summary>Amendment history</summary>
 
-- Section 34P: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34P: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -992,35 +746,9 @@ If, in a year, Black Gold has 102.5 petajoules of an engine fuel that is a blend
 
 #### 34Q Deferring required amount of qualifying biofuel
 
-(1) An obliged person may apply in writing to the Minister for a deferral of the whole or any part of that person’s required amount of qualifying biofuel for either or both of the following years:
-
-- (a) year 1 until year 2:
-- (b) year 2 (which may include the required amount of qualifying biofuel for year 1) until year 3.
-
-(2) An application—
-
-- (a) under subsection (1)(a) may be made at any time from the beginning of year 1 until 1 month after the end of year 1; and
-- (b) under subsection (1)(b) may be made at any time from the beginning of year 2 until 1 month after the end of year 2.
-
-(3) The Minister may grant or reject an application by notice in the *Gazette*, and must make reasonable efforts to do so within 2 months of receiving the application.
-
-(4) If an applicant is granted deferral for year 1 until year 2, the applicant must—
-
-- (a) add to year 2’s required amount of qualifying biofuel both of the following:
-  - (i) the amount deferred from year 1; and
-  - (ii) 5% of year 1’s required amount of qualifying biofuel; and
-- (b) subtract from year 1’s required amount of qualifying biofuel the amount deferred.
-
-(5) If an applicant is granted deferral for year 2 until year 3, the applicant must—
-
-- (a) add to year 3’s required amount of qualifying biofuel both of the following:
-  - (i) the amount deferred from year 2; and
-  - (ii) 5% of year 2’s required amount of qualifying biofuel; and
-- (b) subtract from year 2’s required amount of qualifying biofuel the amount deferred.
-
 <details><summary>Amendment history</summary>
 
-- Section 34Q: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34Q: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -1028,29 +756,9 @@ If, in a year, Black Gold has 102.5 petajoules of an engine fuel that is a blend
 
 #### 34R Surplus and shortfall
 
-(1) If, for a year, an obliged person has an actual amount of qualifying biofuel that is greater than the person’s required amount of qualifying biofuel (a **surplus**), the amount of that surplus may be subtracted from the required amount of qualifying biofuel in the year after the year with a surplus.
-
-(2) The amount of the surplus that may be subtracted under subsection (1) is not more than 10% of the required amount of qualifying biofuel in the year with a surplus.
-
-(3) If, for a year, an obliged person has an actual amount of qualifying biofuel that is less than the person’s required amount of qualifying biofuel (a **shortfall**), the amount of that shortfall—
-
-- (a) may be subtracted from that year’s required amount of qualifying biofuel; and, if so,—
-- (b) must be added to the required amount of qualifying biofuel in the year after the year with a shortfall.
-
-(4) The amount of the shortfall that may be subtracted under subsection (3) is not more than 10% of the required amount of qualifying biofuel in the year with a shortfall.
-
-**Example**
-
-**Example**
-
-Texas Tea Limited has 1.9 petajoules of qualifying biofuel in 2011, but the required amount of qualifying biofuel is 2.0 petajoules. Texas Tea has a shortfall of 0.1 petajoules, which is 5% of the required amount of qualifying biofuel for that year. Texas Tea decides to subtract that shortfall from its required amount of qualifying biofuel for 2011. That means that—
-
-- in 2011, Texas Tea can treat its required amount of qualifying biofuel as 1.9 petajoules; and
-- in 2012, 0.1 petajoules must be added to Texas Tea’s required amount of qualifying biofuel.
-
 <details><summary>Amendment history</summary>
 
-- Section 34R: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34R: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -1058,31 +766,9 @@ Texas Tea Limited has 1.9 petajoules of qualifying biofuel in 2011, but the requ
 
 #### 34S Entitlement agreements: general rules
 
-(1) An entitlement agreement must be recorded in writing.
-
-(2) Both parties to an entitlement agreement must sign a notice of entitlement.
-
-(3) A notice of entitlement must be in any prescribed form and contain any prescribed information that relates to the qualifying biofuel that is the subject of the entitlement agreement, which may include—
-
-- (a) information to demonstrate the compliance of the biofuel with any Order in Council made under [section 34G(2)](#DLM1660648); and
-- (b) information about the extent to which the biofuel is consistent with the principles of sustainable biofuels set out in [section 34H(3)](#DLM1660650); and
-- (c) the type, nature, or class of the biofuel; and
-- (d) the country of origin of the biofuel; and
-- (e) the particular type or source of biomass from which the biofuel was produced; and
-- (f) the particular process the biofuel was produced from or refined through; and
-- (g) the qualities of the biofuel; and
-- (h) any standards or specifications (including environmental or sustainability standards or specifications) that the biofuel meets; and
-- (i) the particular end use or type of end use of the biofuel.
-
-(4) For the purposes of this Part, unless the context otherwise requires, qualifying biofuel that an obliged person is entitled to count towards that person's actual amount of qualifying biofuel because of an entitlement agreement must be treated as being that person's qualifying biofuel.
-
-(5) All entitlement agreements entered into in relation to any year to which an Order in Council made under [section 34N(1)](#DLM1660659) applies must specify whether or not they relate to a class of qualifying biofuel specified by that Order in Council.
-
-(6) A person who signs an entitlement agreement or notice of entitlement knowing that it is false or misleading in a material particular commits an offence.
-
 <details><summary>Amendment history</summary>
 
-- Section 34S: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34S: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -1090,26 +776,9 @@ Texas Tea Limited has 1.9 petajoules of qualifying biofuel in 2011, but the requ
 
 #### 34T Entitlement agreements with biofuel owner who is not obliged person
 
-(1) A biofuel owner (**X**) may agree with an obliged person (**Y**) that Y is entitled to count X’s ownership of an amount of particular qualifying biofuel at the trigger point in a year towards Y’s actual amount of qualifying biofuel for the same year. If so,—
-
-- (a) X is not entitled to reach any other entitlement agreement in relation to that qualifying biofuel; and
-- (b) Y may add that amount of qualifying biofuel towards Y’s actual amount of qualifying biofuel.
-
-(2) For the purposes of this section, **biofuel owner** means a person who owns particular qualifying biofuel and is not an obliged person.
-
-(3) X must certify in the notice of entitlement that X has sold or intends to sell the particular qualifying biofuel for use in New Zealand, or has used or intends to use the particular qualifying biofuel in New Zealand.
-
-(4) X must inform Y if X comes to know that the particular qualifying biofuel is exported from New Zealand. (X comes to know about the export of the qualifying biofuel if any person acting under X’s authority comes to know about the export.)
-
-(5) X commits an offence if X breaches subsection (4).
-
-(6) If X has informed Y of an export under subsection (4), Y may not count that amount of qualifying biofuel towards Y’s actual amount of qualifying biofuel.
-
-(7) Y commits an offence if Y breaches subsection (6).
-
 <details><summary>Amendment history</summary>
 
-- Section 34T: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34T: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -1117,35 +786,9 @@ Texas Tea Limited has 1.9 petajoules of qualifying biofuel in 2011, but the requ
 
 #### 34U Entitlement agreements with biofuel owner who is obliged person
 
-(1) An entitled obliged person (**A**) may agree with another obliged person (**B**) that B is entitled to count A’s ownership of or entitlement to count an amount of a particular class of qualifying biofuel in a year towards B’s actual amount of qualifying biofuel for the same year. If so,—
-
-- (a) A must subtract that amount of qualifying biofuel from A’s actual amount of qualifying biofuel; and
-- (b) B may add that amount of qualifying biofuel towards B’s actual amount of qualifying biofuel.
-
-(2) For the purposes of this section, an **entitled obliged person** means an obliged person who—
-
-- (a) owns qualifying biofuel at the trigger point in that year; or
-- (b) is entitled to count qualifying biofuel towards that person’s actual amount of qualifying biofuel in that year because of an entitlement agreement.
-
-(3) A must certify in the notice of entitlement that A has sold or intends to sell all A’s qualifying biofuel of that class for use in New Zealand or has used or intends to use the qualifying biofuel in New Zealand.
-
-(4) A must treat an export of any of A’s qualifying biofuel of that class as if it were an export of qualifying biofuel that is not subject to an entitlement agreement. B is not affected by the export.
-
-(5) A commits an offence if A breaches subsection (4).
-
-**Example**
-
-**Example**
-
-Black Gold Limited and Texas Tea Limited are both obliged persons.
-
-In 2012, Texas Tea decides to enter into an entitlement agreement entitling Black Gold to count 2 petajoules of Texas Tea’s qualifying biofuel towards Black Gold’s actual amount of qualifying biofuel for that year. Both parties write down their agreement, and also sign a notice of entitlement. Black Gold’s annual return for 2012 records the entitlement agreement and attaches the entitlement notice.
-
-Although not intended by Texas Tea, several petajoules of Texas Tea’s qualifying biofuel is exported from New Zealand. Texas Tea must subtract the exported biofuel from its actual amount of qualifying biofuel. The export does not affect Black Gold at all.
-
 <details><summary>Amendment history</summary>
 
-- Section 34U: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34U: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -1153,7 +796,7 @@ Although not intended by Texas Tea, several petajoules of Texas Tea’s qualifyi
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Heading: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -1161,43 +804,9 @@ Although not intended by Texas Tea, several petajoules of Texas Tea’s qualifyi
 
 #### 34V Annual returns
 
-(1) Within 4 months after the end of a year, an obliged person must file with the Secretary an annual return, which must contain the information described in subsection (2) and annex any notices of entitlement relating to that year.
-
-(2) The information to be contained in the annual return is—
-
-- (a) the obliged person’s calculations under [sections 34M](#DLM1660656) and [34N](#DLM1660659); and
-- (b) any information prescribed in regulations, which may include—
-  - (i) information to demonstrate the compliance of the obliged person's qualifying biofuel with any Order in Council made under [section 34G(2)](#DLM1660648); and
-  - (ii) information about the extent to which the obliged person's qualifying biofuel is consistent with the principles of sustainable biofuels set out in [section 34H(3)](#DLM1660650); and
-  - (iii) the type, nature, or class of the obliged person’s engine fuel; and
-  - (iv) the country of origin of the obliged person’s engine fuel; and
-  - (v) the particular type or source of biomass from which the obliged person’s biofuels were produced; and
-  - (vi) the particular process the obliged person’s engine fuels were produced from or refined through; and
-  - (vii) the qualities of the obliged person's engine fuel; and
-  - (viii) any standards or specifications (including environmental or sustainability standards or specifications) that the obliged person's engine fuel meets; and
-  - (ix) the particular end use or type of end use of the obliged person's engine fuel.
-
-(3) If an obliged person comes to know that an annual return that has been filed is incorrect or incomplete in any material particular, the obliged person must file a corrected and complete annual return within 4 months of coming to know about the incorrectness or incompleteness. (An obliged person comes to know about the incorrectness or incompleteness when any person under the obliged person's authority comes to know about the incorrectness or incompleteness.)
-
-(4) The situation addressed in [section 34P(3)](#DLM1660661) is an exception to subsection (3).
-
-(5) The annual return must be signed as correct by,—
-
-- (a) if the obliged person is an individual, that individual:
-- (b) if the obliged person is a company, a director:
-- (c) if the obliged person is not a company or an individual, a person who occupies a position equivalent to that of a director of a company (such as a trustee or a partner).
-
-(6) An obliged person must publish (in any form and manner required by regulations), by the date on which that person's annual return is due under subsection (1) or (3), the information required under subsection (2)(b).
-
-(7) An obliged person who fails to comply with subsection (1), (3), or (5) commits an offence.
-
-(8) An obliged person or any other person who files an annual return under subsection (1) or (3) or who signs an annual return under subsection (5) knowing that it is incorrect or incomplete in a material particular commits an offence.
-
-(9) An offence against subsection (8) committed by any person is to be treated as if it were also committed by an obliged person.
-
 <details><summary>Amendment history</summary>
 
-- Section 34V: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34V: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -1205,15 +814,9 @@ Although not intended by Texas Tea, several petajoules of Texas Tea’s qualifyi
 
 #### 34W Auditing of annual returns
 
-(1) An obliged person must ensure that an auditor’s statutory declaration made in accordance with regulations is filed with the obliged person’s annual return.
-
-(2) The auditor must meet the requirements of [section 199](../1993/105-companies-act-1993.md#DLM320887) of the Companies Act 1993.
-
-(3) An obliged person who fails to comply with subsection (1) commits an offence.
-
 <details><summary>Amendment history</summary>
 
-- Section 34W: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34W: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -1221,7 +824,7 @@ Although not intended by Texas Tea, several petajoules of Texas Tea’s qualifyi
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Heading: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -1229,37 +832,9 @@ Although not intended by Texas Tea, several petajoules of Texas Tea’s qualifyi
 
 #### 34X Civil penalty for breaching section 34L
 
-(1) On the application of the Secretary, the High Court must order an obliged person to pay a civil penalty, as calculated under subsection (2), to the Crown if the Court is satisfied that the obliged person has breached [section 34L](#DLM1660655).
-
-(2) The civil penalty for breaching [section 34L](#DLM1660655) is calculated as follows:
-
-(a − b) × c = p
-
-where—
-
-*a* is the required amount of qualifying biofuel
-
-*b* is the actual amount of qualifying biofuel
-
-*c* is one of the following rates:<br>- (a) for year 1, $20 million:<br>- (b) for year 2, $20 million:<br>- (c) for year 3, $20 million:<br>- (d) for year 4, $25 million:<br>- (e) for year 5 and for each subsequent year, $30 million
-
-*p* is the penalty
-
-(3) However, the Court may reduce the civil penalty (including to zero) to the extent that the Court is satisfied that the obliged person—
-
-- (a) took all reasonable steps not to breach [section 34L](#DLM1660655); or
-- (b) breached [section 34L](#DLM1660655) because of a force majeure event as defined in [section 34Z](#DLM1660680).
-
-(4) If the obliged person is liable to pay a civil penalty under this section and is also liable to pay a civil penalty under [section 34Y](#DLM1660678) in relation to the same year, the obliged person need pay only the greater penalty.
-
-(5) An application for a civil penalty under this section may be made at any time within 3 years after the later of—
-
-- (a) the date on which the obliged person's annual return should have been filed under [section 34V(1)](#DLM1660673) or (4); or
-- (b) the date on which the obliged person is convicted of an offence under [section 34V(7)](#DLM1660673) or (8).
-
 <details><summary>Amendment history</summary>
 
-- Section 34X: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34X: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -1267,39 +842,9 @@ where—
 
 #### 34Y Civil penalty for breaching section 34N(2)
 
-(1) On the application of the Secretary, the High Court must order an obliged person to pay a civil penalty, as calculated under subsection (2), to the Crown if the Court is satisfied that the obliged person has breached [section 34N(2)](#DLM1660659).
-
-(2) The civil penalty for breaching [section 34N(2)](#DLM1660659) (in relation to each class of qualifying biofuel required) is calculated as follows:
-
-(a − b) × c = p
-
-where—
-
-*a* is the required amount of the class of qualifying biofuel
-
-*b* is the actual amount of the class of qualifying biofuel
-
-*c* is one of the following rates:<br>- (a) for year 1, $20 million:<br>- (b) for year 2, $20 million:<br>- (c) for year 3, $20 million:<br>- (d) for year 4, $25 million:<br>- (e) for year 5 and for each subsequent year, $30 million
-
-*p* is the penalty
-
-(3) However, the Court may reduce the civil penalty (including to zero) to the extent that the Court is satisfied that the obliged person—
-
-- (a) took all reasonable steps not to breach [section 34N(2)](#DLM1660659); or
-- (b) breached [section 34N(2)](#DLM1660659) because of a force majeure event as defined in [section 34Z](#DLM1660680).
-
-(4) If an obliged person has breached [section 34N(2)](#DLM1660659) in relation to more than 1 class of qualifying biofuel, the person must add together the civil penalties payable for each class and pay the total.
-
-(5) If the obliged person is liable to pay a civil penalty or total civil penalties under this section and is also liable to pay a civil penalty under [section 34X](#DLM1660676) in relation to the same year, the obliged person need pay only the greater amount.
-
-(6) An application for a civil penalty under this section may be made at any time within 3 years after the later of—
-
-- (a) the date on which the obliged person's annual return should have been filed under [section 34V(1)](#DLM1660673) or (4); or
-- (b) the date on which the obliged person is convicted of an offence under [section 34V(7)](#DLM1660673) or (8).
-
 <details><summary>Amendment history</summary>
 
-- Section 34Y: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34Y: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -1307,16 +852,9 @@ where—
 
 #### 34Z Definition of force majeure event
 
-For the purposes of [sections 34X](#DLM1660676) and [34Y](#DLM1660678), **force majeure event** means an event beyond the reasonable control of an obliged person that is, or is nearly identical to, one of the following:
-
-- (a) fire, flood, storm, earthquake, landslide, volcanic eruption, epidemic, or other act of God:
-- (b) explosion or nuclear, biological, or chemical contamination:
-- (c) quarantinable disease (within the meaning given by [section 2(1)](../1956/65-health-act-1956.md#DLM305845) of the Health Act 1956):
-- (d) sabotage, terrorism, or act of war (whether declared or not).
-
 <details><summary>Amendment history</summary>
 
-- Section 34Z: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34Z: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -1324,13 +862,9 @@ For the purposes of [sections 34X](#DLM1660676) and [34Y](#DLM1660678), **force 
 
 #### 34ZA Applicable rules, procedure, and standard of proof
 
-The proceedings under [sections 34X](#DLM1660676) and [34Y](#DLM1660678) are civil proceedings to which the usual rules of the High Court, rules of evidence, and procedure for civil proceedings apply (including the standard of proof).
-
-2007 No 7 [s 49](../2007/7-unsolicited-electronic-messages-act-2007.md#DLM405260)
-
 <details><summary>Amendment history</summary>
 
-- Section 34ZA: inserted, on 1 October 2008, by [section 9](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382731) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 34ZA: repealed, on 23 December 2008, by [section 4](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763920) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -1354,26 +888,20 @@ The proceedings under [sections 34X](#DLM1660676) and [34Y](#DLM1660678) are civ
 - (d) requiring persons who sell engine fuel or refined petroleum products to consumers to display or provide information about the price, quality, sustainability, suitability, quantity, or nature of a class or classes of refined petroleum products or engine fuel:
 - (da) requiring persons who sell engine fuel to consumers not to promote or advertise that the engine fuel contains biofuel if the engine fuel comprises, by volume, a certain percentage of biofuel that is not more than 1%:
 - (e) Prescribing standards or specifications for fuel tank inlets on motor vehicles:
-- (ea) providing for accreditation, certification, and verification for the purposes of [section 34O](#DLM1660660) and regulations made under this Act:
-- (eb) prescribing default energy content values for the purposes of [section 34O](#DLM1660660):
-- (ec) prescribing or making provision for—
-  - (i) the form of notices of entitlement, which may be in any form acceptable to the Secretary:
-  - (ii) the information to be contained in or provided with notices of entitlement for the purposes of [section 34S](#DLM1660667):
-  - (iii) the manner in which that information is to be provided:
-- (ed) prescribing or making provision for—
-  - (i) the form in which annual returns must be provided, which may be in any form acceptable to the Secretary:
-  - (ii) the information to be contained in or provided with annual returns for the purposes of [section 34V](#DLM1660673):
-  - (iii) the manner in which that information is to be provided:
-- (ee) prescribing or making provision for the form and manner in which the information required under [section 34V(6)](#DLM1660673) must be published:
-- (ef) prescribing or making provision for an auditor's statutory declaration for the purposes of [section 34W(1)](#DLM1660674):
+- (ea) providing for accreditation, certification, and verification for the purposes of regulations made under this Act:
+- (eb) *\[Repealed\]*
+- (ec) *\[Repealed\]*
+- (ed) *\[Repealed\]*
+- (ee) *\[Repealed\]*
+- (ef) *\[Repealed\]*
 - (eg) prescribing the records that are required to be kept under [section 35B](#DLM1661015) and the length of time they must be kept:
 - (eh) prescribing the form of search warrants issued under [section 37A](#DLM1661056):
 - (f) Prescribing offences in respect of the contravention of or non-compliance with any regulations made under this section, and the amounts of the fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $10,000:
 - (g) Providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
-(1A) Different forms for the purposes of [Part 3A](#DLM1660600) may be prescribed in respect of different classes of obliged persons.
+(1A) *\[Repealed\]*
 
-(2) The following may be incorporated by reference into a regulation made under subsection [(1)](#DLM195052) or an Order in Council made under [section 34F](#DLM1660646), [34G](#DLM1660648), or [34I](#DLM1660651):
+(2) The following may be incorporated by reference into a regulation made under subsection [(1)](#DLM195052):
 
 - (a) Standards, procedures, or test methods of international organisations:
 - (b) Any other written material or document that, in the opinion of the Minister, is too large or impractical to be printed as part of the regulation.
@@ -1395,15 +923,23 @@ The proceedings under [sections 34X](#DLM1660676) and [34Y](#DLM1660678) are civ
 - Section 35(1)(d): amended, on 20 September 2007, by [section 8](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968246) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
 - Section 35(1)(da): inserted, on 1 October 2008, by [section 10(2)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 35(1)(ea): inserted, on 1 October 2008, by [section 10(3)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 35(1)(ea): amended, on 23 December 2008, by [section 5(1)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763922) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 35(1)(eb): repealed, on 23 December 2008, by [section 5(2)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763922) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 - Section 35(1)(eb): inserted, on 1 October 2008, by [section 10(3)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 35(1)(ec): repealed, on 23 December 2008, by [section 5(2)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763922) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 - Section 35(1)(ec): inserted, on 1 October 2008, by [section 10(3)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 35(1)(ed): repealed, on 23 December 2008, by [section 5(2)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763922) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 - Section 35(1)(ed): inserted, on 1 October 2008, by [section 10(3)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 35(1)(ee): repealed, on 23 December 2008, by [section 5(2)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763922) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 - Section 35(1)(ee): inserted, on 1 October 2008, by [section 10(3)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 35(1)(ef): repealed, on 23 December 2008, by [section 5(2)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763922) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 - Section 35(1)(ef): inserted, on 1 October 2008, by [section 10(3)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 35(1)(eg): inserted, on 1 October 2008, by [section 10(3)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 35(1)(eh): inserted, on 1 October 2008, by [section 10(3)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Paragraph (f) was amended, as from 28 July 1997, by section [2](../1997/50-ministry-of-energy-abolition-amendment-act-1997.md#DLM410395) Ministry of Energy (Abolition) Amendment Act 1997 (1997 No 50) by substituting the expression “$10,000” for the expression “$1,000”.
+- Section 35(1A): repealed, on 23 December 2008, by [section 5(3)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763922) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 - Section 35(1A): inserted, on 1 October 2008, by [section 10(4)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 35(2): amended, on 23 December 2008, by [section 5(4)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763922) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 - Section 35(2): amended, on 1 October 2008, by [section 10(5)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382817) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Subsections (2) to (5) were inserted, as from 7 May 1999, by section [2](../1999/40-ministry-of-energy-abolition-amendment-act-1999.md#DLM24725) Ministry of Energy (Abolition) Amendment Act 1999 (1999 No 40).
 
@@ -1434,9 +970,9 @@ The proceedings under [sections 34X](#DLM1660676) and [34Y](#DLM1660678) are civ
 
 (2) The persons to whom subsection (1) applies are—
 
-- (a) an obliged person who has filed an annual return:
-- (b) a person who is or may be an obliged person (whether or not they have filed an annual return):
-- (c) any person who is or may be entitled to enter into an entitlement agreement as a biofuel owner under [section 34T](#DLM1660668) (whether or not they have entered into an agreement):
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
 - (d) any persons engaged in the importation, distribution, production, refining, blending, exportation, or selling of petroleum, refined petroleum products, or engine fuel or goods capable of being used to make engine fuel.
 
 (3) A person who fails to keep the records that are required to be kept under subsection (1) commits an offence.
@@ -1446,6 +982,9 @@ The proceedings under [sections 34X](#DLM1660676) and [34Y](#DLM1660678) are civ
 <details><summary>Amendment history</summary>
 
 - Section 35B: inserted, on 1 October 2008, by [section 11](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382818) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 35B(2)(a): repealed, on 23 December 2008, by [section 6](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763923) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 35B(2)(b): repealed, on 23 December 2008, by [section 6](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763923) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 35B(2)(c): repealed, on 23 December 2008, by [section 6](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763923) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -1457,18 +996,18 @@ The proceedings under [sections 34X](#DLM1660676) and [34Y](#DLM1660678) are civ
 
 **compliance check** means a check that seeks to ascertain any or all of the following:
 
-- (a) the extent to which an obliged person is filing annual returns that comply with this Act and with any regulations:
-- (b) the extent to which a notice of entitlement complies with this Act and with any regulations:
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
 - (c) the extent to which records are being kept as required by [section 35B](#DLM1661015):
 - (d) the type, nature, or class of any engine fuel or goods capable of being used to make engine fuel:
 - (e) compliance with regulations made under this Act:
-- (f) the extent to which information supplied or published under [section 34V](#DLM1660673) or [36](#DLM195055) is correct and complete
+- (f) the extent to which information supplied or published under section [36](#DLM195055) is correct and complete
 
 **person liable to be checked** means—
 
-- (a) an obliged person who has filed an annual return:
-- (b) a person who is or may be an obliged person (whether or not they have filed an annual return):
-- (c) any person who is or may be entitled to enter into an entitlement agreement as a biofuel owner under [section 34T](#DLM1660668) (whether or not they have entered into an agreement):
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
 - (d) any persons engaged in the importation, distribution, production, refining, blending, exportation, or selling of petroleum, refined petroleum products, or engine fuel or goods capable of being used to make engine fuel.
 
 (2) In order to conduct a compliance check of a person liable to be checked, any person specifically or generally authorised in writing by the Secretary may, using reasonable force,—
@@ -1499,6 +1038,12 @@ The proceedings under [sections 34X](#DLM1660676) and [34Y](#DLM1660678) are civ
 <details><summary>Amendment history</summary>
 
 - Section 35C: inserted, on 1 October 2008, by [section 11](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382818) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 35C(1) **compliance check** paragraph (a): repealed, on 23 December 2008, by [section 7(1)(a)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763924) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 35C(1) **compliance check** paragraph (b): repealed, on 23 December 2008, by [section 7(1)(a)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763924) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 35C(1) **compliance check** paragraph (f): amended, on 23 December 2008, by [section 7(1)(b)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763924) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 35C(1) **person liable to be checked** paragraph (a): repealed, on 23 December 2008, by [section 7(2)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763924) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 35C(1) **person liable to be checked** paragraph (b): repealed, on 23 December 2008, by [section 7(2)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763924) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 35C(1) **person liable to be checked** paragraph (c): repealed, on 23 December 2008, by [section 7(2)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763924) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -1527,10 +1072,10 @@ Every person commits an offence who,—
 (1) The Minister may, by notice in writing to a person described in subsection (1A), require that person to supply to the Minister, by a date specified in the notice, any information specified in the notice in relation to the following:
 
 - (a) the price, suitability, quantity, or nature of petroleum, refined petroleum products, or engine fuel, or goods capable of being used to make engine fuel either in New Zealand or elsewhere:
-- (b) the price, quantity, and nature of any entitlement agreements:
+- (b) *\[Repealed\]*
 - (c) the importation, distribution, production, refining, blending, exportation, or selling of petroleum, refined petroleum products, or engine fuel, or goods capable of being used to make engine fuel either in New Zealand or elsewhere:
-- (d) demonstrating the compliance of the person's biofuel with any Order in Council made under [section 34G(2)](#DLM1660648):
-- (e) the extent to which the person's biofuel is consistent with the principles of sustainable biofuels set out in [section 34H(3)](#DLM1660650):
+- (d) *\[Repealed\]*
+- (e) *\[Repealed\]*
 - (f) the type, nature, or class of the person’s engine fuel:
 - (g) the country of origin of the person’s engine fuel:
 - (h) the particular type or source of biomass from which the person’s biofuels were produced:
@@ -1539,13 +1084,13 @@ Every person commits an offence who,—
 - (k) any standards or specifications (including environmental or sustainability standards or specifications) that the person's engine fuel meets:
 - (l) the particular end use or type of end use of the person's engine fuel.
 
-(1A) The Minister may, by notice in writing to a person described in subsection (1B), require that person to publish (in any particular form and manner), by a date specified in the notice, any information that may be required to be supplied to the Minister in relation to subsection (1)(d) to (l).
+(1A) The Minister may, by notice in writing to a person described in subsection (1B), require that person to publish (in any particular form and manner), by a date specified in the notice, any information that may be required to be supplied to the Minister in relation to subsection (1)(f) to (l).
 
 (1B) The persons who may be the recipients of a notice under subsection (1) or (1A) are—
 
-- (a) an obliged person who has filed an annual return:
-- (b) a person who is or may be an obliged person (whether or not they have filed an annual return):
-- (c) any person who is or may be entitled to enter into an entitlement agreement as a biofuel owner under [section 34T](#DLM1660668) (whether or not they have entered into an agreement):
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
 - (d) any persons engaged in the importation, distribution, production, refining, blending, exportation, or selling of petroleum, refined petroleum products, or engine fuel or goods capable of being used to make engine fuel.
 
 (2) All information and all particulars required by a notice under subsection (1) or (1A) shall be furnished in such form and manner as the Minister may require and, if the Minister so requires, shall be certified by the person supplying the same as being correct to the best of that person's knowledge and belief.
@@ -1555,8 +1100,15 @@ Every person commits an offence who,—
 - Section 36 heading: amended, on 20 September 2007, by [section 9(1)](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968247) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
 - Section 36(1): substituted, on 1 October 2008, by [section 12(1)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382827) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 36(1): amended, on 20 September 2007, by [section 9(2)](../2007/54-energy-fuels-levies-and-references-amendment-act-2007.md#DLM968247) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
+- Section 36(1)(b): repealed, on 23 December 2008, by [section 8(1)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763925) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 36(1)(d): repealed, on 23 December 2008, by [section 8(1)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763925) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 36(1)(e): repealed, on 23 December 2008, by [section 8(1)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763925) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 - Section 36(1A): inserted, on 1 October 2008, by [section 12(1)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382827) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 36(1A): amended, on 23 December 2008, by [section 8(2)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763925) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 - Section 36(1B): inserted, on 1 October 2008, by [section 12(1)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382827) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 36(1B)(a): repealed, on 23 December 2008, by [section 8(3)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763925) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 36(1B)(b): repealed, on 23 December 2008, by [section 8(3)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763925) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 36(1B)(c): repealed, on 23 December 2008, by [section 8(3)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763925) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 - Section 36(2): amended, on 1 October 2008, by [section 12(2)(a)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382827) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 36(2): amended, on 1 October 2008, by [section 12(2)(b)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382827) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 
@@ -1572,7 +1124,7 @@ Every person commits an offence who,—
 - (b) Furnishes, in response to a notice given to that person under section [36(1)](#DLM195055)or (1A), any information or particulars that to that person's knowledge is false or misleading in any material particular; or
 - (c) refuses or fails to furnish any information or particulars in the form and manner in which it is required by a notice under [36(1)](#DLM195055) or (1A).
 
-(2) Every person who commits an offence against subsection (1), [section 32](#DLM195048), [Part 3A](#DLM1660600), [section 35A](#DLM1661014), or [section 35D](#DLM1661021) is liable on summary conviction,—
+(2) Every person who commits an offence against subsection (1), [section 32](#DLM195048), [section 35A](#DLM1661014), or [section 35D](#DLM1661021) is liable on summary conviction,—
 
 - (a) in the case of a person other than a body corporate, to a fine not exceeding $20,000:
 - (b) in the case of a body corporate, to a fine not exceeding $200,000.
@@ -1583,6 +1135,7 @@ Every person commits an offence who,—
 - Section 37(1)(b): amended, on 1 October 2008, by [section 13(1)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382828) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 37(1)(c): substituted, on 1 October 2008, by [section 13(2)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382828) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 37(2): substituted, on 1 October 2008, by [section 13(3)](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382828) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 37(2): amended, on 23 December 2008, by [section 9](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763926) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -1601,7 +1154,7 @@ Every person commits an offence who,—
 (1) Any High Court Judge, District Court Judge, Community Magistrate, Justice of the Peace, or Registrar of a District Court may issue a search warrant for any land, building, or place if satisfied, on application in writing made on oath, that there are reasonable grounds for believing that there is at that land, building, or place any thing that is evidence of 1 or more of the following:
 
 - (a) the commission of an offence under this Act by any person:
-- (b) the breach of [section 34L](#DLM1660655) or [34N(2)](#DLM1660659) by any person.
+- (b) *\[Repealed\]*
 
 (2) The Judge, Community Magistrate, Justice, or Registrar may impose any reasonable conditions on the exercise of the warrant that he or she thinks fit.
 
@@ -1610,6 +1163,7 @@ Every person commits an offence who,—
 <details><summary>Amendment history</summary>
 
 - Section 37A: inserted, on 1 October 2008, by [section 14](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382829) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 37A(1)(b): repealed, on 23 December 2008, by [section 10](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763927) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -1653,7 +1207,7 @@ A search warrant must—
   - (iii) any Ministry employee authorised by the Secretary; and
 - (c) contain all of the following particulars:
   - (i) the land, building, or place that may be searched in accordance with the warrant; and
-  - (ii) the breach of [section 34L](#DLM1660655) or [34N(2)](#DLM1660659) or the offence in respect of which the warrant is issued; and
+  - (ii) the offence in respect of which the warrant is issued; and
   - (iii) the provision of this Act authorising the issue of the warrant; and
   - (iv) a description of things that are authorised to be searched for and seized; and
   - (v) the period during which the warrant may be executed, or, if the warrant may be executed on more than 1 occasion, the number of times or the period of time over which the warrant may be executed; and
@@ -1662,6 +1216,7 @@ A search warrant must—
 <details><summary>Amendment history</summary>
 
 - Section 37C: inserted, on 1 October 2008, by [section 14](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382829) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 37C(c)(ii): amended, on 23 December 2008, by [section 11](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763928) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -1773,7 +1328,7 @@ The Secretary, or any person authorised by the Secretary for the purpose, may in
 
 #### 37J Disposal of things seized
 
-(1) In any proceedings for an offence or a civil penalty relating to any thing seized under warrant, a court may order, either at the trial or hearing or on an application, that the thing be delivered to the person appearing to the court to be entitled to it, or that it be otherwise disposed of in any manner that the court thinks fit.
+(1) In any proceedings for an offence relating to any thing seized under warrant, a court may order, either at the trial or hearing or on an application, that the thing be delivered to the person appearing to the court to be entitled to it, or that it be otherwise disposed of in any manner that the court thinks fit.
 
 (2) Any member of the police may, at any time, unless an order has been made under subsection (1), return the thing to the person from whom it was seized, or apply to a Judge for an order for its disposal.
 
@@ -1793,14 +1348,15 @@ The Secretary, or any person authorised by the Secretary for the purpose, may in
 <details><summary>Amendment history</summary>
 
 - Section 37J: inserted, on 1 October 2008, by [section 14](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382829) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 37J(1): amended, on 23 December 2008, by [section 12](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763929) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
 <a id="DLM1661066"></a>
 
-#### 37K Court order to be suspended on conviction or on order of civil penalty
+#### 37K Court order to be suspended on conviction
 
-(1) If any person is convicted in any proceedings for an offence or ordered to pay a civil penalty relating to any thing for which a warrant has been issued, and any order is made under [section 37J](#DLM1661065), the operation of the order is suspended,—
+(1) If any person is convicted in any proceedings for an offence relating to any thing for which a warrant has been issued, and any order is made under [section 37J](#DLM1661065), the operation of the order is suspended,—
 
 - (a) in any case, until the expiration of the time for the filing of a notice of appeal or an application for leave to appeal; and
 - (b) if a notice of appeal is filed within the time so prescribed, until the determination of the appeal; and
@@ -1813,6 +1369,8 @@ The Secretary, or any person authorised by the Secretary for the purpose, may in
 <details><summary>Amendment history</summary>
 
 - Section 37K: inserted, on 1 October 2008, by [section 14](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382829) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 37K heading: amended, on 23 December 2008, by [section 13(1)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763930) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 37K(1): amended, on 23 December 2008, by [section 13(2)](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763930) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
 
@@ -1930,25 +1488,23 @@ Section [8](#DLM194770)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5: added, on 1 October 2008, by [section 16](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382844) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Schedule 5: repealed, on 23 December 2008, by [section 14](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763931) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
-
-| **Year 1** | **Year 2** | **Year 3** | **Year 4** | **Year 5 onwards** |
-| --- | --- | --- | --- | --- |
-| 0.5% | 1.0% | 1.5% | 2.0% | 2.5% |
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Energy (Fuels, Levies, and References) Act 1989. It incorporates all the amendments to the Energy (Fuels, Levies, and References) Act 1989 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Energy (Fuels, Levies, and References) Act 1989. It incorporates all the amendments to the Act as at 23 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763911) (2008 No 110)
 
 [Energy (Fuels, Levies, and References) Amendment Act 2008](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382700) (2008 No 60)
 
