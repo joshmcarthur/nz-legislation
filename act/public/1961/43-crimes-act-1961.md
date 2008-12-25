@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2008-12-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 25 December 2008
 
 **Assent:** 1 November 1961
 
@@ -9543,11 +9543,15 @@ Every accused person shall, upon being called upon to plead, be entitled to have
 
 #### 361A Trial before a Judge with a jury general rule
 
-Subject to sections [361B](#DLM331722) and [361C](#DLM331729) of this Act, every accused person shall be tried before a Judge with a jury.
+(1) Every accused person shall be tried before a Judge with a jury.
+
+(2) Subsection (1) is subject to [sections 361B to 361E](#DLM331722).
 
 <details><summary>Amendment history</summary>
 
 - Sections 361A to 361C were inserted, as from 14 December 1979, by section [2(1)](../1979/127-crimes-amendment-act-no-2-1979.md#DLM35094) Crimes Amendment Act (No 2) 1979 (1979 No 127).
+- Section 361A(1): amended, on 25 December 2008, by [section 4(2)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378602) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
+- Section 361A(2): added, on 25 December 2008, by [section 4(3)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378602) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 
 </details>
 
@@ -9604,6 +9608,61 @@ Subject to sections [361B](#DLM331722) and [361C](#DLM331729) of this Act, every
 
 - Sections 361A to 361C were inserted, as from 14 December 1979, by section [2(1)](../1979/127-crimes-amendment-act-no-2-1979.md#DLM35094) Crimes Amendment Act (No 2) 1979 (1979 No 127).
 - Subsection (2)(a) was amended, as from 1 March 1996, by section [4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) Crimes Amendment Act (No 2) 1995 (1995 No 68) by substituting the expression “section 168C” for the expression “section 168B”. *See* section [6](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371236) of that Act as to the transitional and savings provisions relating to power of District Court to order trial by Trial Judge alone. *See* clause [2](../../../secondary-legislation/pco-drafted/1996/1-crimes-amendment-act-commencement-order-1996.md#DLM207764) [Crimes Amendment Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/1-crimes-amendment-act-commencement-order-1996.md#DLM207759) (SR 1996/1).
+
+</details>
+
+<a id="DLM1782100"></a>
+
+#### 361D Judge may order trial without jury in certain cases that are likely to be long and complex
+
+(1) This section applies only to a person (the **accused person**) who is committed for trial for an offence that is not—
+
+- (a) an offence for which the maximum penalty is imprisonment for life or imprisonment for 14 years or more; or
+- (b) an offence of attempting or conspiring to commit, or of being a party to the commission of, or of being an accessory after the fact to, an offence referred to in paragraph (a).
+
+(2) The Judge may, on a written application for the purpose made by the prosecutor to the Judge and served on the accused person before the accused person is given in charge to the jury, order that the accused person be tried for the offence before the Judge without a jury.
+
+(3) However, the Judge may make an order under subsection (2) only if the prosecution and the accused person have been given an opportunity to be heard in relation to the application, and following such hearing, the Judge is satisfied—
+
+- (a) that all reasonable procedural orders (if any), and all other reasonable arrangements (if any), to facilitate the shortening of the trial, have been made, but the duration of the trial still seems likely to exceed 20 days; and
+- (b) that, in the circumstances of the case, the accused person's right to trial by jury is outweighed by the likelihood that potential jurors will not be able to perform their duties effectively.
+
+(4) In considering, for the purposes of subsection (3)(b), the circumstances of the case, the Judge must take into account the following matters:
+
+- (a) the number and nature of the offences with which the accused person is charged:
+- (b) the nature of the issues likely to be involved:
+- (c) the volume of evidence likely to be presented:
+- (d) the imposition on potential jurors of sitting for the likely duration of the trial:
+- (e) any other matters the Judge considers relevant.
+
+(5) If the accused person is one of 2 or more persons to be tried together, all of them must be tried before a Judge with a jury unless an order under subsection (2) for all of them to be tried by a Judge without a jury is applied for and made.
+
+(6) This section does not limit [section 361B](#DLM331722) or [361C](#DLM331729) or [361E](#DLM1782101).
+
+<details><summary>Amendment history</summary>
+
+- Section 361D: inserted, on 25 December 2008, by [section 4(1)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378602) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
+
+</details>
+
+<a id="DLM1782101"></a>
+
+#### 361E Judge may order trial without jury in cases involving intimidation of juror or jurors
+
+(1) The Judge may, on a written application for the purpose made by the prosecutor before an accused person is given in charge to the jury, order that the accused person be tried for the offence before the Judge without a jury.
+
+(2) However, the Judge may make an order under subsection (1) only if satisfied that there are reasonable grounds to believe—
+
+- (a) that intimidation of any person or persons who may be selected as a juror or jurors has occurred, is occurring, or may occur; and
+- (b) that the effects of that intimidation can be avoided effectively only by making an order under subsection (1).
+
+(3) If the accused person is one of 2 or more persons to be tried together, all of them must be tried before a Judge with a jury unless an order under subsection (1) for all of them to be tried by a Judge without a jury is applied for and made.
+
+(4) This section does not limit [sections 361B to 361D](#DLM331722).
+
+<details><summary>Amendment history</summary>
+
+- Section 361E: inserted, on 25 December 2008, by [section 4(1)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378602) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 
 </details>
 
@@ -9879,43 +9938,13 @@ Provided that, if such disobedience is discovered before the verdict of the jury
 
 <a id="DLM331767"></a>
 
-#### 374 Discharge of jury
+#### 374 Discharge of juror or jury
 
-(1) Subject to the provisions of this section, the Court may in its discretion, in the case of any emergency or casualty rendering it, in the opinion of the Court, highly expedient for the ends of justice to do so, discharge the jury without their giving a verdict.
-
-(2) Without limiting subsection [(1)](#DLM331767) of this section, where a jury has remained in deliberation for such period as the Judge thinks reasonable, being not less than 4 hours, and does not agree on the verdict to be given, the Judge may discharge the jury without their giving a verdict.
-
-(3) Subsection [(4)](#DLM331767) applies if, at any time before the verdict of the jury is taken, the Court is of the opinion that—
-
-- (a) A juror is incapable of continuing to perform his or her duty; or
-- (b) A juror is disqualified; or
-- (c) the spouse, civil union partner, or de facto partner of a juror, or a family member of a juror, is ill or has died; or
-- (ca) a family member of a juror's spouse, civil union partner, or de facto partner is ill or has died; or
-- (d) A juror is personally concerned in the facts of the case; or
-- (e) A juror is closely connected with 1 of the parties or with 1 of the witnesses or prospective witnesses.
-
-(4) Where this subsection applies, the Court, having regard to the interests of justice, may,—
-
-- (a) Make an order discharging the jury without their giving a verdict; or
-- (b) Subject to subsection [(4A)](#DLM331767), make an order to proceed with the remaining jurors and take their verdict.
-
-(4A) The Court must not proceed with fewer than 11 jurors except in the following cases:
-
-- (a) If the prosecutor and the accused consent:
-- (b) If the Court considers that, because of exceptional circumstances relating to the trial (including, without limitation, the length or expected length of the trial), and having regard to the interests of justice, the Court should proceed with fewer than 11 jurors; and in that case—
-  - (i) The Court may proceed with 10 jurors whether or not the prosecutor and the accused consent:
-  - (ii) The Court may proceed with fewer than 10 jurors only if the prosecutor and the accused consent.
-
-(5) If the Court proceeds with fewer than 12 jurors, their verdict has the same effect as the verdict of 12 jurors.
-
-(6) Where the Court discharges a jury under this section, it shall either direct that a new jury be empanelled during the sitting of the Court, or postpone the trial on such terms as justice requires.
-
-(7) If the presiding Judge becomes incapable of trying the case or directing that the jury be discharged, the Registrar shall discharge the jury.
-
-(8) No Court may review the exercise of any discretion under this section.
+Nothing in this Act affects the powers of a Court or Judge or Registrar to discharge a juror or jury for a criminal case under [section 22](../1981/23-juries-act-1981.md#DLM44822) or [22C](../1981/23-juries-act-1981.md#DLM1782628) of the Juries Act 1981.
 
 <details><summary>Amendment history</summary>
 
+- Section 374: substituted, on 25 December 2008, by [section 16(1)](../2008/40-juries-amendment-act-2008.md#DLM1379238) of the Juries Amendment Act 2008 (2008 No 40).
 - Subsection (3) was amended, as from 14 December 1979, by section [3](../1979/127-crimes-amendment-act-no-2-1979.md#DLM35095) Crimes Amendment Act (No 2) 1979 (1979 No 127) by substituting the words “at any time before the verdict of the jury is taken” for the words “before the jury retire to consider their verdict”.
 - Section 374 was substituted, as from 1 May 1981, by section 13(1) Crimes Amendment Act 1980 (1980 No 85).
 - Subsections (3), (4), and (5) were substituted, and subsection (4A) was inserted, as from 11 December 1997, by section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/99-crimes-amendment-act-no-3-1997.md) Crimes Amendment Act (No 3) 1997 (1997 No 99).
@@ -10276,6 +10305,8 @@ In this Part of this Act, unless the context otherwise requires,—
 - (cc) Against an order under section [345D](#DLM331473) of this Act granting or refusing leave to file an amended indictment:
 - (cd) Against an order under section [346](#DLM331475) of this Act discharging or refusing to discharge an accused:
 - (d) Against the making of an order directing separate trials of persons jointly charged, or against a refusal to make such an order:
+- (da) against the making of an order under [section 361D(2)](#DLM1782100) (Judge may order trial without a jury in certain cases that are likely to be long and complex), or against a refusal to make such an order:
+- (db) against the making of an order under [section 361E(1)](#DLM1782101) (Judge may order trial without a jury in cases involving intimidation of jurors), or against a refusal to make such an order:
 - (e) Against the granting of leave on an application under section [109(1)(d)](../2006/69-evidence-act-2006.md#DLM393945) of the [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462) relating to the identity of a witness, or against the refusal of a Judge to grant such leave:
 - (f) Against the making of an anonymity order under sections [112](../2006/69-evidence-act-2006.md#DLM393949) and [113](../2006/69-evidence-act-2006.md#DLM393950) of the [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462), or against the refusal of a Judge to make an anonymity order under that section.
 - (g) against the making of an order under section [44](../2006/69-evidence-act-2006.md#DLM393635) of the [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462) relating to the cross examination of a complainant, or against the refusal to make such an order.
@@ -10306,6 +10337,8 @@ In this Part of this Act, unless the context otherwise requires,—
 - Subsection (1)(b) and (c) was amended, as from 1 May 1981, by section 15(b) Crimes Amendment Act (No 2) 1980 (1980 No 85) by substituting “a refusal” for “the refusal of the High Court”.
 - Subsection (1)(ca) to (cd) was inserted, as from 1 March 1996, by section [4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) Crimes Amendment Act (No 2) 1995 (1995 No 68). *See* clause [2](../../../secondary-legislation/pco-drafted/1996/1-crimes-amendment-act-commencement-order-1996.md#DLM207764) [Crimes Amendment Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/1-crimes-amendment-act-commencement-order-1996.md#DLM207759) (SR 1996/1).
 - Subsection (1)(d) was amended, as from 1 May 1981, by section 15(c) Crimes Amendment Act (No 2) 1980 (1980 No 85) by substituting “a refusal” for “the refusal of the High Court or a Judge thereof”.
+- Section 379A(1)(da): inserted, on 25 December 2008, by [section 4(4)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378602) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
+- Section 379A(1)(db): inserted, on 25 December 2008, by [section 4(4)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378602) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 - Subsection (1)(e) was inserted, as from 30 September 1986, by section 3 Crimes Amendment Act (No 3) 1986 (1986 No 76).
 - Subsection (1)(e) was amended, as from 1 August 2007, by section [216](../2006/69-evidence-act-2006.md#DLM394552) Evidence Act 2006 (2006 No 69) by substituting “section 109(1)(d) of the Evidence Act 2006” for “section 13A(6)(d) of the Evidence Act 1908”. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442435) [Evidence Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442428) (SR 2007/190).
 - Subsection (1)(f) was inserted, as from 11 December 1997, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/103-evidence-witness-anonymity-amendment-act-1997.md) Evidence (Witness Anonymity) Amendment Act 1997 (1997 No 103).
@@ -11728,6 +11761,25 @@ This Act is the Crimes Amendment Act (No 2) 2008.
 
 (2) The rest of this Act comes into force on the day after the date on which this Act receives the Royal assent.
 
+<a id="DLM1782115"></a>
+
+#### 4 New sections 361D and 361E inserted
+
+(1) *Amendment incorporated in the principal Act.*
+
+(2) *Amendment incorporated in the principal Act.*
+
+(3) *Amendment incorporated in the principal Act.*
+
+(4) *Amendment incorporated in the principal Act.*
+
+(5) *Amendment incorporated in the principal Act.*
+
+(6) This section applies in respect of an accused person only if—
+
+- (a) the accused person is committed for trial on or after the date on which this section comes into force; or
+- (b) the accused person is committed for trial before the date on which this section comes into force and the trial has not commenced before that date.
+
 <a id="DLM1402171"></a>
 
 #### 5 Evidence and addresses
@@ -11747,11 +11799,39 @@ This Act is the Crimes Amendment Act (No 2) 2008.
 
 Despite [section 384A](#DLM1402138) of the Crimes Act 1961, every appeal filed before the commencement of that section must be heard and determined as if section 384A had not been enacted.
 
+**Juries Amendment Act 2008**
+
+25 June 2008
+
+see section 2
+
+<a id="DLM1782403"></a>
+
+#### 1 Title
+
+This Act is the Juries Amendment Act 2008.
+
+<a id="DLM1782404"></a>
+
+#### 2 Commencement
+
+(1) This Act (except [sections 4](../2008/40-juries-amendment-act-2008.md#DLM1379214), [11](../2008/40-juries-amendment-act-2008.md#DLM1379226), [12](../2008/40-juries-amendment-act-2008.md#DLM1379229), and [19](../2008/40-juries-amendment-act-2008.md#DLM1379248)) comes into force on the day that is 6 months after the date on which this Act receives the Royal assent.
+
+(2) [Sections 4](../2008/40-juries-amendment-act-2008.md#DLM1379214), [11](../2008/40-juries-amendment-act-2008.md#DLM1379226), [12](../2008/40-juries-amendment-act-2008.md#DLM1379229), and [19](../2008/40-juries-amendment-act-2008.md#DLM1379248) come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions.
+
+<a id="DLM1782421"></a>
+
+#### 15 New sections 22 to 22C substituted
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) This section and [16](../2008/40-juries-amendment-act-2008.md#DLM1379238) (amendments and repeals consequential on new [sections 22 to 22C](../1981/23-juries-act-1981.md#DLM44822) substituted) apply only to any trial for which a jury is constituted on or after the date on which this section comes into force.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Crimes Act 1961. It incorporates all the amendments to the Crimes Act 1961 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Crimes Act 1961. It incorporates all the amendments to the Act as at 25 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -11760,6 +11840,8 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+
+Juries Amendment Act 2008 (2008 No 40): [section 16(1)](../2008/40-juries-amendment-act-2008.md#DLM1379238)
 
 [Crimes Amendment Act (No 2) 2008](../2008/37-crimes-amendment-act-no-2-2008.md#DLM999000) (2008 No 37)
 
