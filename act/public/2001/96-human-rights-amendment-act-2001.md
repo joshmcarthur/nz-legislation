@@ -9,9 +9,9 @@ assent: "2001-12-14"
 
 # Human Rights Amendment Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/96-human-rights-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/96-human-rights-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/96-human-rights-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/96/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/96-human-rights-amendment-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/96-human-rights-amendment-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/96-human-rights-amendment-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/96/en/2008-12-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2008
+**Version as at:** 25 December 2008
 
 **Assent:** 14 December 2001
 
@@ -1727,11 +1727,13 @@ Section [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 #### 47 Discharge of jury
 
-Section [374(3)](../1961/43-crimes-act-1961.md#DLM331767) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (1961 No 43) is amended by repealing paragraph [(c)](../1961/43-crimes-act-1961.md#DLM331767), and substituting the following paragraph:
+<details><summary>Amendment history</summary>
 
-> - (c) A juror's spouse, de facto partner of the same or different sex, family member, or a family member of a juror's spouse or de facto partner (whether of the same or different sex) is ill or has died; or
+- Section 47: repealed, on 25 December 2008, by [section 16(3)(c)](../2008/40-juries-amendment-act-2008.md#DLM1379238) of the Juries Amendment Act 2008 (2008 No 40).
 
-.
+</details>
+
+*\[Repealed\]*
 
 ### Amendments to Electoral Act 1993
 
@@ -1847,10 +1849,13 @@ The [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 #### 56 Discharge of jury
 
-Section [54B(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (1908 No 89) is amended—
+<details><summary>Amendment history</summary>
 
-- (a) by inserting, after the word “spouse” in the first place where it appears, the words “, de facto partner (whether of the same or different sex),”; and
-- (b) by inserting, after the word “spouse” in the second place where it appears, the words “or de facto partner of the same or different sex”.
+- Section 56: repealed, on 25 December 2008, by [section 16(3)(c)](../2008/40-juries-amendment-act-2008.md#DLM1379238) of the Juries Amendment Act 2008 (2008 No 40).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendment to Land Transfer Act 1952
 
@@ -2977,16 +2982,46 @@ Revoke the definition of **Tribunal** in regulation [2(1)](https://github.com/jo
 
 > **Tribunal** means the Human Rights Review Tribunal continued by section 93 of the Human Rights Act 1993.
 
+**Juries Amendment Act 2008**
+
+25 June 2008
+
+see section 2
+
+<a id="DLM1783003"></a>
+
+#### 1 Title
+
+This Act is the Juries Amendment Act 2008.
+
+<a id="DLM1783004"></a>
+
+#### 2 Commencement
+
+(1) This Act (except [sections 4](../2008/40-juries-amendment-act-2008.md#DLM1379214), [11](../2008/40-juries-amendment-act-2008.md#DLM1379226), [12](../2008/40-juries-amendment-act-2008.md#DLM1379229), and [19](../2008/40-juries-amendment-act-2008.md#DLM1379248)) comes into force on the day that is 6 months after the date on which this Act receives the Royal assent.
+
+(2) [Sections 4](../2008/40-juries-amendment-act-2008.md#DLM1379214), [11](../2008/40-juries-amendment-act-2008.md#DLM1379226), [12](../2008/40-juries-amendment-act-2008.md#DLM1379229), and [19](../2008/40-juries-amendment-act-2008.md#DLM1379248) come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions.
+
+<a id="DLM1783005"></a>
+
+#### 15 New sections 22 to 22C substituted
+
+(1) *Amendment incorporated in the principal Act*
+
+(2) This section and [16](../2008/40-juries-amendment-act-2008.md#DLM1379238) (amendments and repeals consequential on new [sections 22 to 22C](../1981/23-juries-act-1981.md#DLM44822) substituted) apply only to any trial for which a jury is constituted on or after the date on which this section comes into force.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Human Rights Amendment Act 2001. It incorporates all the amendments to the Act as at 1 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Human Rights Amendment Act 2001. It incorporates all the amendments to the Act as at 25 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Juries Amendment Act 2008 (2008 No 40): [section 16(3)(c)](../2008/40-juries-amendment-act-2008.md#DLM1379238)
 
 Human Tissue Act 2008 (2008 No 28): [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311)
