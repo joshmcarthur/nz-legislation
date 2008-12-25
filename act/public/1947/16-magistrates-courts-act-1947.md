@@ -9,9 +9,9 @@ assent: "1947-10-24"
 
 # District Courts Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2008-12-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 25 December 2008
 
 **Assent:** 24 October 1947
 
@@ -1097,7 +1097,7 @@ No trial Judge shall conduct the trial of any person under this Part of this Act
 
 #### 28D Constitution and procedure of Court
 
-(1) Subject to sections [361B](../1961/43-crimes-act-1961.md#DLM331722) and [361C](../1961/43-crimes-act-1961.md#DLM331729) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), every trial upon indictment under this Part of this Act shall be held before a trial Judge and a jury of 12 persons.
+(1) Subject to sections [361B to 361E](../1961/43-crimes-act-1961.md#DLM331722) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381), every trial upon indictment under this Part of this Act shall be held before a trial Judge and a jury of 12 persons.
 
 (2) The provisions of the [Juries Act 1981](../1981/23-juries-act-1981.md#DLM44098), so far as they are applicable and with the necessary modifications, shall apply to every such trial.
 
@@ -1106,8 +1106,9 @@ No trial Judge shall conduct the trial of any person under this Part of this Act
 <details><summary>Amendment history</summary>
 
 - Part 2A (comprising sections 28A to 28J) was inserted, as from 1 May 1981, by section 9 District Courts Amendment Act 1980 (1980 No 83).
+- Section 28D(1): amended, on 25 December 2008, by [section 4(5)(a)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378602) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 - Subsection (1) was amended, as from 1 March 1996, by section [4(2)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) Crimes Amendment Act (No 2) 1995 (1995 No 68) by substituting the words “Subject to sections 361B and 361C of the Crimes Act 1961, every” for the word “Every”. *See* section [6(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371236) of that Act for the transitional and savings provisions relating to power of District Court to order trial by Trial Judge alone. See also regulation [2](../../../secondary-legislation/pco-drafted/1996/1-crimes-amendment-act-commencement-order-1996.md#DLM207764) [Crimes Amendment Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/1-crimes-amendment-act-commencement-order-1996.md#DLM207759) (SR 1996/1).
-- The reference to the Juries Act 1981 in subsection (2) was substituted, as from 1 May 1982, for a reference to the Juries Act 1908 by section [37(1)](../1981/23-juries-act-1981.md#DLM44849) Juries Act 1981 (1981 No 23).
+- Section 28D(2): amended, on 25 December 2008, by [section 4(5)(b)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378602) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 
 </details>
 
@@ -4305,7 +4306,7 @@ Date of notification in *Gazette*: 17 July 2008.
 
 ### 1 General
 
-This is an eprint of the District Courts Act 1947. It incorporates all the amendments to the District Courts Act 1947 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 14 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the District Courts Act 1947. It incorporates all the amendments to the Act as at 25 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 14 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -4318,6 +4319,8 @@ Policing Act 2008 (2008 No 72): [section 118](../2008/72-policing-act-2008.md#DL
 [District Courts (Categorisation of Offences) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/211-district-courts-categorisation-of-offences-regulations-2008.md) (SR 2008/211)
 
 [District Courts Amendment Act (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md) (2008 No 39)
+
+Crimes Amendment Act (No 2) 2008 (2008 No 37): [section 4(5)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378602)
 
 [District Courts Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/10-district-courts-amendment-act-2008.md) (2008 No 10)
 
