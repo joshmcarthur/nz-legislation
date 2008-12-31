@@ -9,11 +9,19 @@ assent: "2008-09-29"
 
 # Central North Island Forests Land Collective Settlement Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/99-central-north-island-forests-land-collective-settlement-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/99-central-north-island-forests-land-collective-settlement-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/99-central-north-island-forests-land-collective-settlement-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/99/en/2008-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/99-central-north-island-forests-land-collective-settlement-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/99-central-north-island-forests-land-collective-settlement-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/99-central-north-island-forests-land-collective-settlement-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/99/en/2008-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 31 December 2008
 
 **Assent:** 29 September 2008
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Office of Treaty Settlements.
 
 <a id="DLM1378407"></a>
 
@@ -25,9 +33,14 @@ assent: "2008-09-29"
 
 (3) The Crown and the CNI Iwi Collective have made significant progress towards reaching a collective settlement, and the Crown has therefore agreed to facilitate the completion of that settlement by vesting the CNI forests land in a company, to be known as CNI Iwi Holdings Limited. The company will act as trustee of the CNI Iwi Holdings Trust and will hold and administer the CNI forests land for the CNI Iwi Collective and the Crown in accordance with this Act, the deed of settlement between the CNI Iwi Collective and the Crown, and a deed of trust:
 
-(4) Under the terms of that deed of trust, 86.7% of the beneficial interest in the CNI forests land is to be held for the CNI Iwi Collective and the individual beneficial entitlement of each member of that Collective is to be determined by reference to the allocation process that has been agreed amongst those members and is set out in this Act. The remaining 13.3% of the beneficial interest in the CNI forests land is to be held for the Crown for a period of 6 years beginning on the date of vesting of the land in the company. The Crown agreed proportion will allow claims to the forests land by other CNI claimants who are not represented by the CNI Iwi Collective to be settled during that period of 6 years:
+(4) Under the terms of that deed of trust, 90% of the beneficial interest in the CNI forests land is to be held for the CNI Iwi Collective and the individual beneficial entitlement of each member of that Collective is to be determined by reference to the allocation process that has been agreed amongst those members and is set out in this Act. The remaining 10% of the beneficial interest in the CNI forests land is to be held for the Crown for a period of 6 years beginning on the date of vesting of the land in the company. The Crown agreed proportion will allow claims to the forests land by other CNI claimants who are not represented by the CNI Iwi Collective to be settled during that period of 6 years.
 
-The Parliament of New Zealand therefore enacts as follows:
+<details><summary>Amendment history</summary>
+
+- Preamble recital (4): amended, on 31 December 2008, by [section 36(a)](#DLM1598408).
+- Preamble recital (4): amended, on 31 December 2008, by [section 36(b)](#DLM1598408).
+
+</details>
 
 <a id="DLM1378411"></a>
 
@@ -39,9 +52,15 @@ This Act is the Central North Island Forests Land Collective Settlement Act 2008
 
 #### 2 Commencement
 
-(1) [Subpart 2 of Part 3](#DLM1598405) (except [sections 34](#DLM1598406) and [35](#DLM1598407)) and [Schedule 4](#DLM1598441) come into force on a date to be appointed by the Governor-General, by Order in Council, made on the recommendation of the Minister in Charge of Treaty of Waitangi Negotiations and the Minister of Maori Affairs in accordance with [section 34](#DLM1598406).
+(1) [Subpart 2](#DLM1598405) of Part 3 (except [sections 34](#DLM1598406) and [35](#DLM1598407)) and [Schedule 4](#DLM1598441) come into force on a date to be appointed by the Governor-General, by Order in Council, made on the recommendation of the Minister in Charge of Treaty of Waitangi Negotiations and the Minister of Maori Affairs in accordance with [section 34](#DLM1598406).
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): subpart 2 of Part 3 (except sections 34 and 35) and Schedule 4 brought into force, on 31 December 2008, by the [Central North Island Forests Land Collective Settlement Act Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/424-central-north-island-forests-land-collective-settlement-act-commencement-order.md#DLM1706200) (SR 2008/424).
+
+</details>
 
 <a id="DLM1378413"></a>
 
@@ -81,6 +100,7 @@ In this Act, unless the context otherwise requires,—
 - (a) means together each of the following iwi and collective groups defined by that name in Schedule 1 of the deed of settlement:
   - (i) Ngāi Tūhoe; and
   - (ii) Ngāti Manawa; and
+  - (iia) Ngāti Rangitihi; and
   - (iii) Ngāti Tūwharetoa; and
   - (iv) Ngāti Whakaue; and
   - (v) Ngāti Whare; and
@@ -97,7 +117,7 @@ In this Act, unless the context otherwise requires,—
 
 **Crown agreed proportion**—
 
-- (a) means the Crown's entitlement as a beneficiary of the Trust to an undivided 13.3% share by value of the CNI forests land and the rental proceeds; and
+- (a) means the Crown's entitlement as a beneficiary of the Trust to an undivided 10% share by value of the CNI forests land and the rental proceeds; and
 - (b) includes the Crown's entitlement to a proportion of the company's shares
 
 **Crown forest land** has the meaning given to it in [section 2(1)](../1989/99-crown-forest-assets-act-1989.md#DLM191774) of the Crown Forest Assets Act 1989
@@ -169,6 +189,13 @@ In this Act, unless the context otherwise requires,—
 **Trust** means the CNI Iwi Holdings Trust
 
 **Waitangi Tribunal** means the Waitangi Tribunal established under the Treaty of Waitangi Act 1975.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **CNI Iwi Collective** paragraph (a)(iia): inserted, on 31 December 2008, by [section 37(1)](#DLM1598409).
+- Section 4 **Crown agreed proportion** paragraph (a): amended, on 31 December 2008, by [section 37(2)](#DLM1598409).
+
+</details>
 
 <a id="DLM1378477"></a>
 
@@ -373,9 +400,15 @@ The iwi of the CNI Iwi Collective may, in accordance with the resolution process
 
 #### 15 Principles for allocation of rental proceeds
 
-(1) The company must allocate 86.7% of the accumulated rentals to the CNI Iwi Collective in accordance with the allocation percentage set out in [Schedule 3](#DLM1378560) for each iwi of the Collective.
+(1) The company must allocate 90% of the accumulated rentals to the CNI Iwi Collective in accordance with the allocation percentage set out in [Schedule 3](#DLM1378560) for each iwi of the Collective.
 
 (2) Subject to the Crown agreed proportion, the company must allocate the ongoing rentals to the CNI Iwi Collective in accordance with the deed of trust.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1): amended, on 31 December 2008, by [section 38](#DLM1598412).
+
+</details>
 
 <a id="DLM1378509"></a>
 
@@ -624,7 +657,7 @@ To give effect to clauses 8.1 to 8.18 of the deed of settlement, the Crown (acti
 - (d) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
 - (e) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990.
 
-(3) Subsection (1) is subject to [subpart 4 of Part 2](#DLM1378515).
+(3) Subsection (1) is subject to [subpart 4](#DLM1378515) of Part 2.
 
 <a id="DLM1378537"></a>
 
@@ -654,7 +687,7 @@ To give effect to clauses 8.1 to 8.18 of the deed of settlement, the Crown (acti
 
 #### 32 Trust must be treated as being eligible to become Māori authority
 
-The Trust must be treated as being eligible, under [section HF 2 (3)(e)](../2007/97-income-tax-act-2007.md#DLM1517475) of the Income Tax Act 2007, to make an election to become a Māori authority despite the Crown holding the Crown agreed proportion.
+The Trust must be treated as being eligible, under [section HF 2(3)(e)](../2007/97-income-tax-act-2007.md#DLM1517475) of the Income Tax Act 2007, to make an election to become a Māori authority despite the Crown holding the Crown agreed proportion.
 
 ### Consequential amendment
 
@@ -697,38 +730,29 @@ This subpart and [Schedule 4](#DLM1598441) expire with the close of 31 January 2
 
 #### 36 Preamble amended
 
-Recital (4) of the Preamble is amended by—
-
-- (a) omitting “86.7%” and substituting “90%”; and
-- (b) omitting “13.3%” and substituting “10%”.
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM1598409"></a>
 
 #### 37 Section 4 amended
 
-(1) Paragraph (a) of the definition of **CNI Iwi Collective** is amended by inserting the following subparagraph after subparagraph (ii):
-
-> - (iia) Ngāti Rangitihi; and
-
-.
-
-(2) The definition of **Crown agreed proportion** is amended by omitting “13.3%” and substituting “10%”.
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM1598412"></a>
 
 #### 38 Section 15(1) amended
 
-Section 15(1) is amended by omitting “86.7%” and substituting “90%”.
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM1598413"></a>
 
 #### 39 Schedule 3 substituted
 
-[Schedule 3](#DLM1378560) is repealed and the Schedule 3 set out in [Schedule 4](#DLM1598441) substituted.
+*Amendment(s) incorporated in the Act(s).*
 
 SR 2008/424 2008-12-31
 
-[Subpart 2](#DLM1598405), except ss 34 and 35, and sch 4
+[Subpart 2](#DLM1598405), except ss 34 and 35
 
 <a id="DLM1378543"></a>
 
@@ -980,15 +1004,22 @@ SR 2008/424 2008-12-31
 
 [ss 15](#DLM1378508), [18](#DLM1378514)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3: substituted, on 31 December 2008, by [section 39](#DLM1598413).
+
+</details>
+
 | **Iwi** | **Percentage**<br>**(%)** |
 | --- | --- |
-| Ngāi Tūhoe | 27.2987 |
-| Ngāti Manawa | 6.2378 |
-| Ngāti Tūwharetoa | 26.8837 |
-| Ngāti Whakaue | 3.7479 |
-| Ngāti Whare | 4.8891 |
-| Raukawa | 14.7452 |
-| The Affiliate Te Arawa Iwi/Hapu | 16.1976 |
+| Ngāi Tūhoe | 26.3125 |
+| Ngāti Manawa | 6.0125 |
+| Ngāti Rangitihi | 3.6125 |
+| Ngāti Tūwharetoa | 25.9125 |
+| Ngāti Whakaue | 3.6125 |
+| Ngāti Whare | 4.7125 |
+| Raukawa | 14.2125 |
+| The Affiliate Te Arawa Iwi/Hapu | 15.6125 |
 
 <a id="DLM1598441"></a>
 
@@ -996,35 +1027,53 @@ SR 2008/424 2008-12-31
 
 [s 39](#DLM1598413)
 
-> ## Schedule 3 Percentages for allocation of rental proceeds
->
-> [ss 15](#DLM1378508), [18](#DLM1378514)
->
-> | **Iwi** | **Percentage**<br> **(%)** |
-> | --- | --- |
-> | Ngāi Tūhoe | 26.3125 |
-> | Ngāti Manawa | 6.0125 |
-> | Ngāti Rangitihi | 3.6125 |
-> | Ngāti Tūwharetoa | 25.9125 |
-> | Ngāti Whakaue | 3.6125 |
-> | Ngāti Whare | 4.7125 |
-> | Raukawa | 14.2125 |
-> | The Affiliate Te Arawa Iwi/Hapu | 15.6125 |
+*Amendment(s) incorporated in the Act(s).*
 
-**Legislative history**
+**Notes**
 
-2008-06-18 Introduction (Bill 229–1)
+### 1 General
 
-2008-06-25 First reading and referral to Māori Affairs Committee
+This is a reprint of the Central North Island Forests Land Collective Settlement Act 2008. The reprint incorporates all the amendments to the Act as at 31 December 2008, as specified in the list of amendments at the end of these notes.
 
-2008-08-29 Reported from Māori Affairs Committee (Bill 229–1)
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-2008-09-23 Second reading
+### 2 Status of reprints
 
-2008-09-23 Reported from Committee of the whole House
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-2008-09-23 Third reading
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-2008-09-29 Royal assent
+### 3 How reprints are prepared
 
-This Act is administered by the Office of Treaty Settlements.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Central North Island Forests Land Collective Settlement Act Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/424-central-north-island-forests-land-collective-settlement-act-commencement-order.md#DLM1706200) (SR 2008/424)
+
+Central North Island Forests Land Collective Settlement Act 2008 (2008 No 99): [sections 36–39](#DLM1598408)
