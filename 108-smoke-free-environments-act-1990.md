@@ -9,9 +9,9 @@ assent: "1990-08-28"
 
 # Smoke-free Environments Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2008-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2009-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2008
+**Version as at:** 1 January 2009
 
 **Assent:** 28 August 1990
 
@@ -522,6 +522,8 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **Smoking accessory** means any article or substance that is used in conjunction with smoking, including cigarette papers, pipe cleaners, cigarette lighters, lighter fuel, and ashtrays; and includes the packaging, carton, wrapping, or other container in which smoking accessories are customarily sold at retail
 
+**taxi** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
+
 **to smoke** —
 
 - (a) means to smoke, hold, or otherwise have control over an ignited tobacco product, weed, or plant; and
@@ -531,14 +533,6 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 <details><summary>Amendment history</summary>
 
 - to smoke: this definition was substituted, as from 11 December 2003, by section [3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) Smoke-free Environments Amendment Act 2003 (2003 No 127).
-
-</details>
-
-**taxi** means a small passenger service vehicle for which a passenger service licence (within the meaning of section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)) is held
-
-<details><summary>Amendment history</summary>
-
-- taxi: this definition was inserted, as from 11 December 2003, by section [3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) Smoke-free Environments Amendment Act 2003 (2003 No 127).
 
 </details>
 
@@ -685,6 +679,8 @@ and **advertise** has a corresponding meaning
 - Manufacturer: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OD 7 of the Income Tax Act 1994” for the words “section 8 of the Income Tax Act 1976”.
 - Manufacturer: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - Section 2(1) **passenger service vehicle** and **small passenger service vehicle**: amended, on 1 October 2007, by [section 95(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) **taxi**: substituted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
+- taxi: this definition was inserted, as from 11 December 2003, by section [3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Subsections (2) and (3) were inserted, as from 11 December 2003, by section [3(3)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) Smoke-free Environments Amendment Act 2003 (2003 No 127).
 
 </details>
@@ -2766,13 +2762,15 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 ### 1 General
 
-This is an eprint of the Smoke-free Environments Act 1990. It incorporates all the amendments to the Act as at 1 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Smoke-free Environments Act 1990. It incorporates all the amendments to the Act as at 1 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Public Transport Management Act 2008 (2008 No 87): [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
