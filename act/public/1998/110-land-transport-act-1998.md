@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2009-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 January 2009
 
 **Assent:** 8 December 1998
 
@@ -134,6 +134,8 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 </details>
 
 **Certificate of loading** means a certificate of loading issued under the regulations or the rules
+
+**commercial public transport service** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008
 
 **Commissioner** means the Commissioner of Police
 
@@ -268,7 +270,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **Land transport** means transport on land by any means and the infrastructure facilitating such transport; and includes rail, surface-effect vehicles, and harbour ferries
 
-**Land transport documents** means licences, permits, approvals, authorisations, exemptions, certificates, and similar documents issued under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), or this Act
+**Land transport documents** means licences, permits, approvals, authorisations, exemptions, certificates, and similar documents issued under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), or this Act
 
 **Land Transport Register** includes—
 
@@ -670,14 +672,8 @@ and **positive**, in relation to an evidential breath test, has a corresponding 
 **traction engine** means a vehicle that—
 
 - (a) is propelled by steam power; and
-- (b) is not a rail service vehicle within the meaning of section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md); and
+- (b) is not a rail vehicle within the meaning of [section 4(1)](../2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005; and
 - (c) is not designed for the carriage of goods or persons other than the driver and, if appropriate, other persons involved in its operation
-
-<details><summary>Amendment history</summary>
-
-- traction engine: this definition was inserted, as from 22 June 2005, by section [4(4)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
-
-</details>
 
 **Traffic control device** includes any—
 
@@ -824,6 +820,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **approved taxi organisation**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **approved taxi organisation**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **Authority**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **commercial public transport service**: inserted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 2(1) **control**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **cumulative work day**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **cumulative work period**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -837,6 +834,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **goods service vehicle**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **infringement offence** paragraph (ba): inserted, on 1 October 2007, by [section 4(6)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Infringement offence: paragraph (ca) of this definition was inserted, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118). *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
+- Section 2(1) **land transport documents**: amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 2(1) **land transport documents**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **Land Transport Register** paragraph (a): amended, on 1 October 2007, by [section 4(7)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Land Transport Register: paragraph (a) of this definition was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by inserting the words “, the Railways Act 2005,” after the words “this Act”. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
@@ -869,6 +867,8 @@ used on a road for the purpose of traffic control
 - Speed limit: this definition was amended, as from 19 December 2001, by section [4(3)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128654) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by substituting the words “this Act, the Transport Act 1962, the Local Government Act 1974, the Transit New Zealand Act 1989, or the rules” for the words “the Transport Act 1962 or the rules”.
 - Section 2(1) **taxi**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **taxi service**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
+- traction engine: this definition was inserted, as from 22 June 2005, by section [4(4)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Section 2(1) **traction engine** paragraph (b): substituted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 2(1) **Transit** and **Transit New Zealand**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **transport service**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **transport service driver**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -4076,13 +4076,17 @@ The court may require a transport service licence holder to sit, or re-sit, the 
 
 #### 79M Penalties for failure to pay passenger service fares
 
-(1) A person who fails to pay a passenger service fare that he or she is liable to pay commits an infringement offence.
+(1) A person who fails to pay a passenger service or public transport service fare that he or she is liable to pay commits an infringement offence.
 
 (2) The maximum penalty, on summary conviction for an offence against subsection (1), is a fine not exceeding $500.
+
+(3) For the purposes of this section, **public transport service** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008.
 
 <details><summary>Amendment history</summary>
 
 - Section 79M: inserted, on 1 October 2007, by [section 38](../2005/77-land-transport-amendment-act-2005.md#DLM352573) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 79M(1): amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 79M(3): added, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 
 </details>
 
@@ -5615,7 +5619,7 @@ that person may appeal to a District Court against the refusal of the Agency to 
 
 (1) An enforcement officer in uniform or in possession of a warrant or other evidence of his or her authority as an enforcement officer may enforce the provisions of—
 
-- (a) The [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531), the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), and this Act:
+- (a) The [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531), the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), and this Act:
 - (b) Regulations and rules and bylaws in force under any Acts mentioned in paragraph [(a)](#DLM435099).
 
 (2) Without limiting any other powers conferred on an enforcement officer, an enforcement officer, in enforcing any provisions referred to in subsection [(1)](#DLM435099), may at any time—
@@ -5642,6 +5646,7 @@ that person may appeal to a District Court against the refusal of the Agency to 
 
 <details><summary>Amendment history</summary>
 
+- Section 113(1)(a): amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 113(1)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (1)(a) was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84) by inserting the words “the Local Government Act 2002,” after the words “Local Government Act 1974,”. *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 - Subsection (1)(a) was amended, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118) by inserting the words “the Land Transport Management Act 2003,” after the words “the Railway Safety and Corridor Management Act 1992,”. *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
@@ -7165,6 +7170,7 @@ Without limiting the general power to make rules under section [152](#DLM435179)
 
 - (a) To provide funds for the establishment, maintenance, and operation of facilities, works, goods, and services under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md), Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229), this Act, or any other enactment relating to land transport:
 - (b) To meet, or assist in meeting, the costs and expenses incurred by the Agency or the Crown in the exercise of functions or powers, or in the performance of duties, or the provision of services under any enactment specified in paragraph [(a)](#DLM435411) or any other enactment relating to land transport.
+- (c) to meet, or assist in meeting, the costs incurred by a regional council in processing notifications of the commencement, variation, or withdrawal of commercial public transport services under the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md).
 
 (2) Different rates of fees or charges, or both, may be so prescribed or fixed in respect of different classes of persons, vehicles, products, or any other property or item, or on the basis of different times of use, or different distances, or on any other differential basis.
 
@@ -7191,6 +7197,7 @@ Without limiting the general power to make rules under section [152](#DLM435179)
 - Subsection (1)(a) was amended, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118) by inserting the words “the Land Transport Management Act 2003,” after the words “the Transit New Zealand Act 1989,”. *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
 - Subsection (1)(a) was amended, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37) by inserting the expression “the Railways Act 2005,” after the expression “Transport Services Licensing Act 1989,”. *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
 - Section 168(1)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 168(1)(c): added, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 168(2): amended, on 1 October 2007, by [section 79(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352973) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Subsection (5) was repealed, as from 20 July 2005, by section [103(3)](../2005/37-railways-act-2005.md#DLM343101) Railways Act 2005 (2005 No 37). *See* sections [105](../2005/37-railways-act-2005.md#DLM343103) to [111](../2005/37-railways-act-2005.md#DLM343109) of that Act as to the transitional provisions.
 
@@ -7972,14 +7979,19 @@ The functions of the Minister under this Act are—
 
 (1) The Commissioner may, by warrant, appoint a person who is not a sworn member of the Police to be—
 
-- (a) An enforcement officer for the purposes of this Act or Part [2](../2003/118-land-transport-management-act-2003.md#DLM227127) of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229); or
+- (a) an enforcement officer for the purposes of—
+  - (i) this Act:
+  - (ii) [Part 2](../2003/118-land-transport-management-act-2003.md#DLM227127) of the Land Transport Management Act 2003:
+  - (iii) the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md); or
 - (b) A dangerous goods enforcement officer.
 
 (2) The Commissioner may, by warrant, appoint any sworn member of the Police to be a dangerous goods enforcement officer.
 
 (3) The Agency may, by warrant, appoint an employee of the Agency to be—
 
-- (a) an enforcement officer for the purposes of any of Parts [4A](#DLM434587), [4B](#DLM434620), [6A](#DLM434857), and [6B](#DLM434871), including any rules or regulations made in relation to transport services, or sections [22B](#DLM434546), [22C](#DLM434549), [36B](#DLM434655), [113(2)(f)](#DLM435099), [113A](#DLM435104), [115](#DLM435107), [118(6)](#DLM435112), [124](#DLM435124), [128A](#DLM435129), [128B](#DLM435130), [135(1A)](#DLM435149), [138](#DLM435154), and [139](#DLM435155); or
+- (a) an enforcement officer for the purposes of—
+  - (i) any of [Parts 4A](#DLM434587), [4B](#DLM434620), [6A](#DLM434857), and [6B](#DLM434871), including any rules or regulations made in relation to transport services, or sections [22B](#DLM434546), [22C](#DLM434549), [36B](#DLM434655), [113(2)(f)](#DLM435099), [113A](#DLM435104), [115](#DLM435107), [118(6)](#DLM435112), [124](#DLM435124), [128A](#DLM435129), [128B](#DLM435130), [135(1A)](#DLM435149), [138](#DLM435154), and [139](#DLM435155):
+  - (ii) the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md); or
 - (b) A dangerous goods enforcement officer.
 
 (4) Only persons who, in the opinion of the Commissioner or the Agency (as the case may be), are qualified by knowledge or experience to undertake enforcement of the functions specified in the warrant of appointment may be appointed under this section.
@@ -7994,8 +8006,10 @@ The functions of the Minister under this Act are—
 
 <details><summary>Amendment history</summary>
 
+- Section 208(1)(a): substituted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Subsection (1)(a) was amended, as from 13 November 2003, by section [90](../2003/118-land-transport-management-act-2003.md#DLM228040) Land Transport Management Act 2003 (2003 No 118) by inserting the words “or Part 2 of the Land Transport Management Act 2003” after the words “this Act”. *See* sections [108](../2003/118-land-transport-management-act-2003.md#DLM228062) and [109](../2003/118-land-transport-management-act-2003.md#DLM228063) of that Act as to the savings provisions relating to regional land transport strategies.
 - Section 208(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 208(3)(a): substituted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 208(3)(a): substituted, on 1 October 2007, by [section 85](../2005/77-land-transport-amendment-act-2005.md#DLM352984) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 208(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 208(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -9533,17 +9547,100 @@ If a matter or thing is continued with a specified effect by this Act, the matte
 
 Skeleton
 
+**Public Transport Management Act 2008**
+
+2008-09-25
+
+see section 2
+
+<a id="DLM1789300"></a>
+
+#### 1 Title
+
+This Act is the Public Transport Management Act 2008.
+
+<a id="DLM1789301"></a>
+
+#### 2 Commencement
+
+This Act comes into force on 1 January 2009.
+
+## Part 2 Regulation of public transport
+
+### Subpart 3 Miscellaneous
+
+### Transitional and savings provisions
+
+<a id="DLM1788802"></a>
+
+#### 64 Transitional provision for existing registered services
+
+(1) A passenger service (or any part of a passenger service) that, before the commencement of this Act, was not a contracted service under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989 but was registered under [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989 is to be treated as a registered commercial public transport service under this Act.
+
+(2) Subsection (1) does not apply to the following services:
+
+- (a) taxi services; and
+- (b) shuttle services; and
+- (c) private hire services.
+
+(3) A passenger service that, before the commencement of this Act, was a contracted service under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989, and a registered service under that Act, is to be treated as a contracted public transport service that is a registered service under this Act.
+
+(4) For the purposes of this section, **passenger service** means a passenger service as defined in [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989, as if that Act were still in force.
+
+<a id="DLM1788804"></a>
+
+#### 65 Transitional provision for notifications received but not processed before commencement of Act
+
+A notification received under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) but not processed before the commencement of this Act is to be treated as a notification received under [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), or [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), as the case may require.
+
+<a id="DLM1788805"></a>
+
+#### 66 Transitional provision for existing regional passenger transport plans
+
+(1) Except in the Auckland region, a regional council must adopt a regional public transport plan under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) at the same time or as soon as is reasonably practicable after the regional council has approved a regional land transport strategy for the first time after the commencement of this Act but in any case not later than 3 years after the commencement of this Act, if section 9(1) applies.
+
+(2) In the Auckland region, ARTA must adopt a regional public transport plan under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) as soon as is reasonably practicable after the Auckland Regional Council has approved a regional land transport strategy for the first time after the commencement of this Act but in any case not later than 3 years after the commencement of this Act, if section 9(1) applies.
+
+(3) A regional passenger transport plan prepared by a regional council under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) expires when the regional council adopts a regional public transport plan in accordance with subsection (1) or (2) or 3 years after the commencement of this Act, whichever is earlier.
+
+(4) Subject to subsection (5) or (6), until a regional council’s regional passenger transport plan prepared under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) expires under subsection (3), that regional passenger transport plan remains in effect as if that Act (immediately before the commencement of this Act) was still in force.
+
+(5) If a regional passenger transport plan remains in effect under subsection (4), a regional council may not vary the plan to include a control under section 13.
+
+(6) [Sections 14(a)(iii)(B)](../2003/118-land-transport-management-act-2003.md#DLM227162), [18J(2)(c)(ii)](../2003/118-land-transport-management-act-2003.md#DLM1471095), [19B(b)(ii)](../2003/118-land-transport-management-act-2003.md#DLM1471451), [20(3)(c)](../2003/118-land-transport-management-act-2003.md#DLM227180), [48(1)(c)(i)](../2003/118-land-transport-management-act-2003.md#DLM227552), [58(1)(c)](../2003/118-land-transport-management-act-2003.md#DLM227565), [65J(b)(iii)](../2003/118-land-transport-management-act-2003.md#DLM1472477), [82](../2003/118-land-transport-management-act-2003.md#DLM228022), [105(13)](../2003/118-land-transport-management-act-2003.md#DLM228058) of the Land Transport Management Act 2003 apply as if [section 77(h)](../2003/118-land-transport-management-act-2003.md#DLM228010) of that Act were not repealed under [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) if a regional passenger transport plan (other than a plan that relates to the Auckland region) continues in effect under subsection (4) and—
+
+- (a) is or, immediately before the commencement of this Act, was contained in a regional land transport strategy that has been approved or continued in accordance with the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229); or
+- (b) would have been required to be contained in a regional land transport strategy but for the repeal of [section 77(h)](../2003/118-land-transport-management-act-2003.md#DLM228010) of the Land Transport Management Act 2003.
+
+<a id="DLM1788806"></a>
+
+#### 67 Transitional provisions for register of services
+
+(1) Subject to subsection (2), the register of services established under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989 is to be treated as the register of services established under this Act.
+
+(2) All entries in the register of services established under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Transport Services Licensing Act 1989 in relation to taxi services, shuttle services, and private hire services are to be treated as expunged and deleted.
+
+<a id="DLM1788807"></a>
+
+#### 68 Transitional provisions for regional councils and ARTA
+
+(1) Except in the Auckland region, a regional council may adopt a regional public transport plan for the first time under this Act at the same time as it approves a regional land transport programme under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
+
+(2) ARTA may prepare and adopt a regional public transport plan for the first time under this Act at the same time as it prepares and approves a regional land transport programme under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Land Transport Act 1998. It incorporates all the amendments to the Land Transport Act 1998 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Transport Act 1998. It incorporates all the amendments to the Act as at 1 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Public Transport Management Act 2008 (2008 No 87): [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md)
 
 Policing Act 2008 (2008 No 72): [sections 124](../2008/72-policing-act-2008.md#DLM1102363) and [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
