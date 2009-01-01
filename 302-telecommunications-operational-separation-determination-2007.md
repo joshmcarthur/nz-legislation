@@ -10,15 +10,15 @@ gazetted: "2007-09-27"
 
 # Telecommunications (Operational Separation) Determination 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/302-telecommunications-operational-separation-determination-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/302-telecommunications-operational-separation-determination-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/302-telecommunications-operational-separation-determination-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/302/en/2007-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/302-telecommunications-operational-separation-determination-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/302-telecommunications-operational-separation-determination-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/302-telecommunications-operational-separation-determination-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/302/en/2009-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 December 2007
+**Version as at:** 1 January 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Telecommunications (Operational Separation) Determination 2007 is administered by the Ministry of Economic Development.
+This determination is administered by the Ministry of Economic Development.
 
 Pursuant to [section 69F](../../../act/public/2001/103-telecommunications-act-2001.md#DLM126488) of the Telecommunications Act 2001, the Minister of Communications makes the following determination.
 
@@ -854,6 +854,13 @@ The wholesale unit must provide unbundled bitstream access, unbundled bitstream 
 
 (2B) Subclause (2A) does not limit the generality of subclause (2)(a)(iv).
 
+(2C) The interconnection with Telecom's NGN core referred to in subclause (2)(a)(iv) includes—
+
+- (a) IP interconnection for voice services; and
+- (b) IP interconnection for virtual private network services.
+
+(2D) Subclause (2C) does not limit the generality of subclause (2)(a)(iv).
+
 (3) In this clause, **NGN** means a packet-based network—
 
 - (a) which is able to—
@@ -868,6 +875,8 @@ The wholesale unit must provide unbundled bitstream access, unbundled bitstream 
 - Clause 49(2)(a)(iv): amended, on 24 December 2007, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/3-telecommunications-operational-separation-amendment-determination-2007.md) of the Telecommunications (Operational Separation) Amendment Determination 2007 (SR 2008/3).
 - Clause 49(2A): inserted, on 24 December 2007, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/3-telecommunications-operational-separation-amendment-determination-2007.md) of the Telecommunications (Operational Separation) Amendment Determination 2007 (SR 2008/3).
 - Clause 49(2B): inserted, on 24 December 2007, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/3-telecommunications-operational-separation-amendment-determination-2007.md) of the Telecommunications (Operational Separation) Amendment Determination 2007 (SR 2008/3).
+- Clause 49(2C): inserted, on 1 January 2009, by [clause 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/3-telecommunications-operational-separation-amendment-determination-2007.md) of the Telecommunications (Operational Separation) Amendment Determination 2007 (SR 2008/3).
+- Clause 49(2D): inserted, on 1 January 2009, by [clause 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/3-telecommunications-operational-separation-amendment-determination-2007.md) of the Telecommunications (Operational Separation) Amendment Determination 2007 (SR 2008/3).
 
 </details>
 
@@ -2006,21 +2015,6 @@ Dated at Auckland this 26th day of September 2007.
 
 David Cunliffe,<br>Minister of Communications.
 
-<a id="DLM1198005"></a>
-
-## Explanatory memorandum
-
-*This note is not part of the determination, but is intended to indicate its general effect.*
-
-This determination determines requirements with which Telecom's separation plan must comply, that are additional to those set out in [Part 2A](../../../act/public/2001/103-telecommunications-act-2001.md#DLM126460) of the Telecommunications Act 2001.
-
-[Section 69D](../../../act/public/2001/103-telecommunications-act-2001.md#DLM126484) of that Act provides that Telecom's separation plan must require a robust operational separation of Telecom. Some of the undertakings required by that section are—
-
-- Telecom must establish and maintain a fixed network access service business unit, 1 or more business units which must provide a wholesale function for all relevant services, and 1 or more business units that provide 1 or more other functions (for example, retail); and
-- Telecom must operate its fixed network access service business unit on a stand alone basis, at arm's-length from any other Telecom business unit; and
-- Telecom must operate its wholesale business unit or units at arm's-length from any business unit that provides retail functions; and
-- Telecom must operate any business unit that provides retail functions at arm's-length from any of Telecom's fixed network business units (whether access service units or other fixed network units).
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 27 September 2007.
@@ -2029,7 +2023,7 @@ Date of notification in *Gazette*: 27 September 2007.
 
 ### 1 General
 
-This is a reprint of the Telecommunications (Operational Separation) Determination 2007. The reprint incorporates all the amendments to the Telecommunications (Operational Separation) Determination 2007 as at 24 December 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Telecommunications (Operational Separation) Determination 2007. The reprint incorporates all the amendments to the determination as at 1 January 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
