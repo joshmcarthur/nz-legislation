@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2009-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 January 2009
 
 **Assent:** 4 June 1996
 
@@ -8831,10 +8831,12 @@ Sections [68](#DLM378608), [70](#DLM378610), [73](#DLM378618), [75](#DLM378623)
 - Schedule 3 note 2: amended, on 1 October 2008, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
 - Schedule 3: amended, on 1 July 2008, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/124-excise-and-excise-equivalent-duties-alcoholic-beverages-indexation-amendment.md) of the Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2008 (SR 2008/124).
 - Schedule 3: amended, on 1 January 2008, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/345-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md) of the Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2007 (SR 2007/345).
+- Schedule 3 Part A: amended, on 1 January 2009, by clause 3 of the Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2008 (SR 2008/441).
 - Schedule 3 Part A: amended, on 1 October 2008, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
 - Schedule 3 Part A: amended, on 1 October 2008, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
 - Schedule 3 Part A: amended, on 1 October 2008, by [section 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
 - Schedule 3 Part A: amended, on 1 October 2008, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/260-excise-and-excise-equivalent-duties-other-spirits-restructure-amendment-order.md) of the Excise and Excise-equivalent Duties (Other Spirits Restructure) Amendment Order 2008 (SR 2008/260).
+- Schedule 3 Part B: amended, on 1 January 2009, by clause 3 of the Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2008 (SR 2008/441).
 - Schedule 3 Part B: amended, on 1 October 2008, by [section 7(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
 - Schedule 3 Part B: amended, on 1 October 2008, by [section 7(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
 - Schedule 3 Part B: amended, on 1 October 2008, by [section 7(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
@@ -9316,13 +9318,15 @@ Until the close of 30 June 2009, [section 68A(2)(d)](#DLM1658263) of the princip
 
 ### 1 General
 
-This is an eprint of the Customs and Excise Act 1996. It incorporates all the amendments to the Customs and Excise Act 1996 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Customs and Excise Act 1996. It incorporates all the amendments to the Act as at 1 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2008 (SR 2008/441)
 
 [Customs and Excise Amendment Act (No 3) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) (2008 No 68)
 
