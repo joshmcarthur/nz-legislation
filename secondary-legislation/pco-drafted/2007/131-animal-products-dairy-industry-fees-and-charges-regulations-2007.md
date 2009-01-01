@@ -10,9 +10,9 @@ gazetted: "2007-05-31"
 
 # Animal Products (Dairy Industry Fees and Charges) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/131-animal-products-dairy-industry-fees-and-charges-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/131-animal-products-dairy-industry-fees-and-charges-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/131-animal-products-dairy-industry-fees-and-charges-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/131/en/2008-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/131-animal-products-dairy-industry-fees-and-charges-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/131-animal-products-dairy-industry-fees-and-charges-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/131-animal-products-dairy-industry-fees-and-charges-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/131/en/2009-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2008
+**Version as at:** 1 January 2009
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Animal Products (Dairy Industry Fees and Charges) Regulations 2007 are administered by the Ministry of Agriculture and Forestry.
+These regulations are administered by the Ministry of Agriculture and Forestry.
 
 Pursuant to [section 166](../../../act/public/1999/93-animal-products-act-1999.md#DLM36129) of the Animal Products Act 1999, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -75,6 +75,20 @@ The Animal Products (Dairy Industry Fees and Charges) Regulations 2005 (SR 2005/
 
 [rr 3](#DLM437473), [4](#DLM437474)
 
+<a id="DLM1787919"></a>
+
+##### Part 1
+
+<a id="DLM1787920"></a>
+
+##### Fixed fees
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 1 heading: inserted, on 1 January 2009, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/377-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2008.md) of the Animal Products (Dairy Industry Fees and Charges) Amendment Regulations 2008 (SR 2008/377).
+
+</details>
+
 | **Service area** | **Type of fee** | **Fee** | **When fee payable and by whom** |
 | --- | --- | --- | --- |
 | *Standards setting* |  |  |  |
@@ -120,23 +134,61 @@ The Animal Products (Dairy Industry Fees and Charges) Regulations 2005 (SR 2005/
 |  | Disbursements | Actual cost |  |
 | Application for product disposition | Application fee | $184.50 per application plus $184.50 per hour in excess of 1 hour considering application | $184.50 payable by the applicant on application and any remainder payable within 1 month of granting or refusal to grant approval |
 |  | Disbursements | Actual cost |  |
-| *Certification* |  |  |  |
-| Application for, evaluation of, and issue of IMA certificate | Quarterly fee | $99,881 | Payable by Fonterra Co-operative Group Limited on 1 July, 1 October, 1 January, and 1 April |
 | *Official assurances* |  |  |  |
 | Issue of official assurance | Issue fee | $137.25 per hour or part hour | Applicant |
 |  | Disbursements | Actual cost |  |
 | *Exporter registration* |  |  |  |
 | Application for registration or renewal of registration | Application fee | $137.25 per application plus $137.25 per hour in excess of 1 hour processing application | $137.25 payable by the applicant and any remainder payable within 1 month of granting or refusal to grant approval |
 
+<details><summary>Amendment history</summary>
+
+- Schedule Part 1 *Certification*: repealed, on 1 January 2009, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/377-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2008.md) of the Animal Products (Dairy Industry Fees and Charges) Amendment Regulations 2008 (SR 2008/377).
+
+</details>
+
+<a id="DLM1787923"></a>
+
+##### Part 2
+
+<a id="DLM1787924"></a>
+
+##### Fee for services of certification and reconciliation
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2: added, on 1 January 2009, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/377-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2008.md) of the Animal Products (Dairy Industry Fees and Charges) Amendment Regulations 2008 (SR 2008/377).
+
+</details>
+
+<a id="DLM1787902"></a>
+
+#### 1 Quarterly fee payable by holder of export licence
+
+(1) A fee is payable for services of certification and reconciliation provided by the New Zealand Food Safety Authority in relation to the regulated control scheme described in [regulation 3](../2008/123-animal-products-regulated-control-schemedairy-export-quota-products-regulations.md#DLM1317607) of the Animal Products (Regulated Control Scheme—Dairy Export Quota Products) Regulations 2008 (**services**).
+
+(2) The holder of an export licence on 1 July, 1 October, 1 January, or 1 April must pay the fee on that date (**payment date**).
+
+(3) The fee is calculated as follows:
+
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Fee | = | amount to recover for year | × | holder's allocated quantity |
+| 4 | total allocated quantity |  |  |  |
+
+|  |  |
+| --- | --- |
+| where— |  |
+| amount to recover for year | is the amount, as determined by the New Zealand Food Safety Authority, that needs to be recovered to fund the services in relation to all holders of export licences for the financial year in which the payment date falls (inclusive of goods and services tax) |
+| holder's allocated quantity | is the total quantity (in tonnes) of all products in all designated markets for which the holder holds an export licence on the payment date |
+| total allocated quantity | is the total quantity (in tonnes) of all products in all designated markets for which all holders hold export licences on the payment date. |
+
+<a id="DLM1787911"></a>
+
+#### 2 Interpretation
+
+In this schedule, **designated market**, **export licence**, and **holder** have the same meaning as in [section 5(1)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM106759) of the Dairy Industry Restructuring Act 2001.
+
 Diane Morcom,<br>Clerk of the Executive Council.
-
-<a id="DLM1303463"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 July 2007, prescribe the fees payable under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501) for various matters relating to the dairy industry, following the inclusion of that industry within the ambit of that Act on 1 June 2005.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -146,7 +198,7 @@ Date of notification in *Gazette*: 31 May 2007.
 
 ### 1 General
 
-This is a reprint of the Animal Products (Dairy Industry Fees and Charges) Regulations 2007. The reprint incorporates all the amendments to the Animal Products (Dairy Industry Fees and Charges) Regulations 2007 as at 13 June 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Animal Products (Dairy Industry Fees and Charges) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 January 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -186,3 +238,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Animal Products (Dairy Industry Fees and Charges) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/377-animal-products-dairy-industry-fees-and-charges-amendment-regulations-2008.md) (SR 2008/377)
