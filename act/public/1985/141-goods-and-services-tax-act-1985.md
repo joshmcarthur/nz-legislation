@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2008-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2009-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 September 2008
+**Version as at:** 1 January 2009
 
 **Assent:** 3 December 1985
 
@@ -198,6 +198,12 @@ but does not include—
 
 **Dwelling** means any building, premises, structure, or other place, or any part thereof, used predominantly as a place of residence or abode of any individual, together with any appurtenances belonging thereto and enjoyed with it; but does not include a commercial dwelling
 
+**emissions unit** means—
+
+- (a) a New Zealand unit:
+- (b) a Kyoto unit as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002:
+- (c) an approved overseas unit as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
+
 **Exempt supply** means a supply that is exempt from tax pursuant to section [14](#DLM83078) of this Act
 
 **Fine metal** means—
@@ -347,6 +353,8 @@ whether of New Zealand or any other country, but does not include a collector's 
 </details>
 
 **New Zealand** means New Zealand as defined in section YA 1 of the Income Tax Act 2007
+
+**New Zealand unit** means a New Zealand unit as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
 
 **Non-profit body** means any society, association, or organisation, whether incorporated or not,—
 
@@ -616,6 +624,7 @@ where—
 
 - Section 2(1) **balance date**: substituted, on 1 October 2007, by [section 283(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) **company**: amended, on 1 April 2008, by [section 30](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185187) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section 2(1) **emissions unit**: inserted, on 1 January 2009, by [section 78](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585524) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - hire purchase agreement: this definition was inserted, as from 1 April 2005, by section [139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) Credit Contracts and Consumer Finance Act 2003 (2003 No 52). *See* sections [141 to 143](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213535) of that Act as to the transitional provisions.
 - Section 2(1) **hire purchase agreement**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - hire purchase agreement: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
@@ -625,6 +634,7 @@ where—
 - Section 2(1) **New Zealand**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - New Zealand: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
 - New Zealand: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 2 of the Income Tax Act 1976”.
+- Section 2(1) **New Zealand unit**: inserted, on 1 January 2009, by [section 78](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585524) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 2(1) **provisional tax**: inserted, on 1 October 2007, by [section 283(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) **provisional tax**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **resident**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -1712,7 +1722,8 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 - (m) the supply to a registered person of a taxable activity, or part of a taxable activity, that is a going concern at the time of the supply, if—
   - (i) the supply is agreed by the supplier and the recipient, in writing, to be the supply of a going concern; and
   - (ii) the supplier and the recipient intend that the supply is of a taxable activity, or part of a taxable activity, that is capable of being carried on as a going concern by the recipient; or
-- (n) the supply of new fine metal, being the first supply of the new fine metal after its refining, by the refiner to a dealer in fine metal, for the purpose of supplying the fine metal for use as an investment item.
+- (n) the supply of new fine metal, being the first supply of the new fine metal after its refining, by the refiner to a dealer in fine metal, for the purpose of supplying the fine metal for use as an investment item; or
+- (o) the goods are supplied as consideration for a supply that is chargeable at the rate of 0% under [section 11A(1)(s)](#DLM83012) or (t).
 
 (2) For the purpose of subsection [(1)(n)](#DLM82734), if a person is both a refiner of and a dealer in fine metal, the new fine metal is treated as having been supplied to the dealer at a time immediately before the making of an exempt supply of the new fine metal.
 
@@ -1827,6 +1838,8 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 - Section 11(1)(l)(i): substituted (with effect from 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(1)(l)(ii): substituted (with effect from 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(1)(l)(iib): inserted (with effect from 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(1)(n): amended, on 1 January 2009, by [section 79(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585529) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 11(1)(o): added, on 1 January 2009, by [section 79(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585529) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 11(4): amended (with effect from 17 May 2007), on 19 December 2007, by [section 273(3)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(4): amended (with effect from 17 May 2007), on 19 December 2007, by [section 273(3)(b)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (9) was amended, by section [240(3)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116837) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by inserting the definition “consumable stores”, with application as from 24 October 2001.
@@ -1888,7 +1901,11 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
   - (i) the members of the group make supplies of goods and services to persons who are not members of the group in respect of—
     - (A) a 12-month period that includes the taxable period; or
     - (B) a period acceptable to the Commissioner; and
-  - (ii) not less than 75% of the total value of the supplies referred to in subparagraph [(i)](#DLM83012) consists of taxable supplies that are not charged with tax at the rate of 0% under this paragraph or under paragraph [(q)](#DLM83012).
+  - (ii) not less than 75% of the total value of the supplies referred to in subparagraph [(i)](#DLM83012) consists of taxable supplies that are not charged with tax at the rate of 0% under this paragraph or under paragraph (q); or
+- (s) the services are a New Zealand unit, and the supply is the transfer of the emissions unit under [section 64](../2002/40-climate-change-response-act-2002.md#DLM1662494) of the Climate Change Response Act 2002 or under Part 4, [subpart 2](../2002/40-climate-change-response-act-2002.md#DLM1662498) of that Act; or
+- (t) the services are an emissions unit, and the supply is the surrender of the emissions unit under [section 63](../2002/40-climate-change-response-act-2002.md#DLM1662493) of the Climate Change Response Act 2002; or
+- (u) the services are supplied as consideration for a supply that is chargeable at the rate of 0% under paragraph (s) or (t); or
+- (v) the services are an emissions unit, and the supply is the sale or other disposal of the emissions unit.
 
 (1B) Subsection [(1)(j)](#DLM83012) does not apply to a supply of services that is treated by section [8(4B)](#DLM82299) as being made in New Zealand unless the nature of the services is such that the services can be physically received at no time and place other than the time and place at which the services are physically performed.
 
@@ -1926,6 +1943,11 @@ Amendment from s 272(1) of 2007 No 109 not incorporated as it relates to histori
 - Subsections (1)(q) and (r) were inserted, as from 1 January 2005 by section [149(5)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122). *See* clause [2](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM275804) [Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM274599) (SR 2004/226).
 - Section 11A(1)(r): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(r) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 11A(1)(r)(ii): amended, on 1 January 2009, by [section 80(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585530) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 11A(1)(s): added, on 1 January 2009, by [section 80(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585530) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 11A(1)(t): added, on 1 January 2009, by [section 80(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585530) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 11A(1)(u): added, on 1 January 2009, by [section 80(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585530) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 11A(1)(v): added, on 1 January 2009, by [section 80(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585530) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Subsection (1B) was inserted, as from 1 January 2005 by section [149(6)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122). *See* clause [2](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM275804) [Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/226-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act.md#DLM274599) (SR 2004/226).
 - Subsection (1B) was substituted, as from 1 January 2005, by section [145(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326442) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Subsection (2) was amended, as from 25 November 2003, by section [149(7)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words “a non-resident” for the words “not resident in New Zealand”.
@@ -5946,17 +5968,57 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 (3) Subsections (1) and (2) apply for taxable periods ending on or after 30 November 2007.
 
+**Climate Change Response (Emissions Trading) Amendment Act 2008**
+
+25 September 2008
+
+see section 2
+
+<a id="DLM1788522"></a>
+
+#### 1 Title
+
+This Act is the Climate Change Response (Emissions Trading) Amendment Act 2008.
+
+<a id="DLM1788523"></a>
+
+#### 2 Commencement
+
+(1) Sections 165 and 182 of the Climate Change Response Act 2002 (as inserted by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of this Act) come into force on a date to be appointed by the Governor-General by Order in Council on the recommendation of the Minister responsible for the administration of the Climate Change Response Act 2002 made in accordance with [section 53](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1370225) of this Act.
+
+(2) [Sections 77 to 80](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585523) of this Act come into force on 1 January 2009.
+
+(3) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="DLM1788530"></a>
+
+#### 79 Zero-rating of goods
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies to supplies made on or after 1 January 2009.
+
+<a id="DLM1788531"></a>
+
+#### 80 Zero-rating of services
+
+(1) *Amendments incorporated in the principal Act.*
+
+(2) Subsection (1) applies to supplies made on or after 1 January 2009.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Goods and Service Tax Act 1985. It incorporates all the amendments to the Goods and Service Tax Act 1985 as at 17 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Goods and Service Tax Act 1985. It incorporates all the amendments to the Act as at 1 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): [sections 78–80](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585524)
 
 Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67): [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md)
 
