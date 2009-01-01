@@ -9,9 +9,9 @@ assent: "1989-09-28"
 
 # Transport Services Licensing Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/74-transport-services-licensing-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/74-transport-services-licensing-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/74/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/74-transport-services-licensing-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/74-transport-services-licensing-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/74/en/2009-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 January 2009
 
 **Assent:** 28 September 1989
 
@@ -20,6 +20,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Transport
+
+<details><summary>Amendment history</summary>
+
+- Transport Services Licensing Act 1989: repealed, on 1 January 2009, by [section 63(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
+
+</details>
 
 An Act to reform the law relating to land transport licensing
 
@@ -2024,17 +2030,100 @@ see section 2
 
 (12) *Amendments incorporated in the principal Act*
 
+**Public Transport Management Act 2008**
+
+2008-09-25
+
+see section 2
+
+<a id="DLM1789100"></a>
+
+#### 1 Title
+
+This Act is the Public Transport Management Act 2008.
+
+<a id="DLM1789101"></a>
+
+#### 2 Commencement
+
+This Act comes into force on 1 January 2009.
+
+## Part 2 Regulation of public transport
+
+### Subpart 3 Miscellaneous
+
+### Transitional and savings provisions
+
+<a id="DLM1789103"></a>
+
+#### 64 Transitional provision for existing registered services
+
+(1) A passenger service (or any part of a passenger service) that, before the commencement of this Act, was not a contracted service under [Part 2](#DLM172643) of the Transport Services Licensing Act 1989 but was registered under [section 49](#DLM172666) of the Transport Services Licensing Act 1989 is to be treated as a registered commercial public transport service under this Act.
+
+(2) Subsection (1) does not apply to the following services:
+
+- (a) taxi services; and
+- (b) shuttle services; and
+- (c) private hire services.
+
+(3) A passenger service that, before the commencement of this Act, was a contracted service under [Part 2](#DLM172643) of the Transport Services Licensing Act 1989, and a registered service under that Act, is to be treated as a contracted public transport service that is a registered service under this Act.
+
+(4) For the purposes of this section, **passenger service** means a passenger service as defined in [section 47](#DLM172644) of the Transport Services Licensing Act 1989, as if that Act were still in force.
+
+<a id="DLM1789114"></a>
+
+#### 65 Transitional provision for notifications received but not processed before commencement of Act
+
+A notification received under the Transport Services Licensing Act 1989 but not processed before the commencement of this Act is to be treated as a notification received under [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), or [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), as the case may require.
+
+<a id="DLM1789122"></a>
+
+#### 66 Transitional provision for existing regional passenger transport plans
+
+(1) Except in the Auckland region, a regional council must adopt a regional public transport plan under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) at the same time or as soon as is reasonably practicable after the regional council has approved a regional land transport strategy for the first time after the commencement of this Act but in any case not later than 3 years after the commencement of this Act, if section 9(1) applies.
+
+(2) In the Auckland region, ARTA must adopt a regional public transport plan under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) as soon as is reasonably practicable after the Auckland Regional Council has approved a regional land transport strategy for the first time after the commencement of this Act but in any case not later than 3 years after the commencement of this Act, if section 9(1) applies.
+
+(3) A regional passenger transport plan prepared by a regional council under the Transport Services Licensing Act 1989 expires when the regional council adopts a regional public transport plan in accordance with subsection (1) or (2) or 3 years after the commencement of this Act, whichever is earlier.
+
+(4) Subject to subsection (5) or (6), until a regional council’s regional passenger transport plan prepared under the Transport Services Licensing Act 1989 expires under subsection (3), that regional passenger transport plan remains in effect as if that Act (immediately before the commencement of this Act) was still in force.
+
+(5) If a regional passenger transport plan remains in effect under subsection (4), a regional council may not vary the plan to include a control under section 13.
+
+(6) [Sections 14(a)(iii)(B)](../2003/118-land-transport-management-act-2003.md#DLM227162), [18J(2)(c)(ii)](../2003/118-land-transport-management-act-2003.md#DLM1471095), [19B(b)(ii)](../2003/118-land-transport-management-act-2003.md#DLM1471451), [20(3)(c)](../2003/118-land-transport-management-act-2003.md#DLM227180), [48(1)(c)(i)](../2003/118-land-transport-management-act-2003.md#DLM227552), [58(1)(c)](../2003/118-land-transport-management-act-2003.md#DLM227565), [65J(b)(iii)](../2003/118-land-transport-management-act-2003.md#DLM1472477), [82](../2003/118-land-transport-management-act-2003.md#DLM228022), [105(13)](../2003/118-land-transport-management-act-2003.md#DLM228058) of the Land Transport Management Act 2003 apply as if [section 77(h)](../2003/118-land-transport-management-act-2003.md#DLM228010) of that Act were not repealed under [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) if a regional passenger transport plan (other than a plan that relates to the Auckland region) continues in effect under subsection (4) and—
+
+- (a) is or, immediately before the commencement of this Act, was contained in a regional land transport strategy that has been approved or continued in accordance with the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229); or
+- (b) would have been required to be contained in a regional land transport strategy but for the repeal of [section 77(h)](../2003/118-land-transport-management-act-2003.md#DLM228010) of the Land Transport Management Act 2003.
+
+<a id="DLM1789152"></a>
+
+#### 67 Transitional provisions for register of services
+
+(1) Subject to subsection (2), the register of services established under [Part 2](#DLM172643) of the Transport Services Licensing Act 1989 is to be treated as the register of services established under this Act.
+
+(2) All entries in the register of services established under [Part 2](#DLM172643) of the Transport Services Licensing Act 1989 in relation to taxi services, shuttle services, and private hire services are to be treated as expunged and deleted.
+
+<a id="DLM1789157"></a>
+
+#### 68 Transitional provisions for regional councils and ARTA
+
+(1) Except in the Auckland region, a regional council may adopt a regional public transport plan for the first time under this Act at the same time as it approves a regional land transport programme under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
+
+(2) ARTA may prepare and adopt a regional public transport plan for the first time under this Act at the same time as it prepares and approves a regional land transport programme under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Transport Services Licensing Act 1989. It incorporates all the amendments to the Transport Services Licensing Act 1989 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Transport Services Licensing Act 1989. It incorporates all the amendments to the Act as at 1 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Public Transport Management Act 2008 (2008 No 87): [section 63(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
