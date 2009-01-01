@@ -9,17 +9,19 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2008-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2009-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2008
+**Version as at:** 1 January 2009
 
 **Assent:** 5 May 2002
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 2
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Ministry of Justice and the Department of Corrections.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Justice and the Department of Corrections.
 
 <a id="DLM135345"></a>
 
@@ -35,7 +37,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 <details><summary>Amendment history</summary>
 
-- Section 2 Sentencing Act 2002 brought into force, on 30 June 2002, by the [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+- Section 2: Sentencing Act 2002 brought into force, on 30 June 2002, by the [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
 
 </details>
 
@@ -91,7 +93,7 @@ The purposes of this Act are—
 **health assessor** means a health practitioner who—
 
 - (a) is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine, and who is a practising psychiatrist; or
-- (b) is, or is deemed to be, registered with the Psychologists Board continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Act 2003 as a practitioner of the profession of psychology; or
+- (b) is, or is deemed to be, registered with the Psychologists Board continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Act 2003 as a practitioner of the profession of psychology
 
 **home detention residence** means the residence, specified by a court, where an offender sentenced to home detention serves that sentence
 
@@ -183,8 +185,6 @@ The purposes of this Act are—
 - Section 4(1) **detention end date**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **epidemic management notice**: inserted, on 19 December 2006, by [section 4](../2006/89-sentencing-amendment-act-no-2-2006.md#DLM404710) of the Sentencing Amendment Act (No 2) 2006 (2006 No 89).
 - Section 4(1) **health assessor**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 4(1) **health assessor** paragraph (b): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 4(1) **health assessor** paragraph (c): added, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 4(1) **home detention**: repealed, on 1 October 2007, by [section 4(1)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **home detention residence**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **immediate family** paragraph (b): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -993,13 +993,13 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 (1) If a court sentences an offender to make reparation, the court must determine the conditions of the sentence in respect of the following matters:
 
 - (a) the total amount of reparation to be paid by the offender:
-- (b) whether the amount is to be paid in one lump sum or in instalments:
-- (c) if the amount is to be paid in one lump sum, whether it is to be paid immediately or at some specified future date:
+- (b) whether the amount is to be paid in 1 lump sum or in instalments:
+- (c) if the amount is to be paid in 1 lump sum, whether it is to be paid immediately or at some specified future date:
 - (d) if the amount is to be paid in instalments, the frequency and amounts of the instalments.
 
-(2) The court may not impose a condition that an amount to be paid in one lump sum must be paid immediately unless the court is satisfied that the offender has sufficient means to pay it immediately.
+(2) The court may not impose a condition that an amount to be paid in 1 lump sum must be paid immediately unless the court is satisfied that the offender has sufficient means to pay it immediately.
 
-(3) If the court imposes a condition on a sentence of reparation that it must be paid immediately in one lump sum, [section 83(2)](../1957/87-summary-proceedings-act-1957.md#DLM311891) of the Summary Proceedings Act 1957 applies as if the condition were an order under section 83(1) of that Act.
+(3) If the court imposes a condition on a sentence of reparation that it must be paid immediately in 1 lump sum, [section 83(2)](../1957/87-summary-proceedings-act-1957.md#DLM311891) of the Summary Proceedings Act 1957 applies as if the condition were an order under section 83(1) of that Act.
 
 1985 No 120 [s 24(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
@@ -2592,7 +2592,7 @@ When an offender performs any service or does any work or attends any course or 
 
 <details><summary>Amendment history</summary>
 
-- Subpart 2A heading: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Subpart 2A: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -2944,7 +2944,7 @@ When an offender performs any service or does any work or attends any course or 
 
 (5) If the court sentences the offender to more than 1 sentence of home detention on the same occasion,—
 
-- (a) only one order under this section may be made; and
+- (a) only 1 order under this section may be made; and
 - (b) that order applies in respect of all the sentences of home detention imposed on that occasion.
 
 <details><summary>Amendment history</summary>
@@ -3103,12 +3103,12 @@ An offender commits an offence, and is liable on summary conviction to imprisonm
 
 #### 80V Arrest without warrant for breach of detention or post-detention conditions
 
-Any constable or any probation officer may arrest, without warrant, an offender who the member or officer has reasonable grounds to believe has breached any of his or her detention conditions or post-detention conditions.
+Any constable or any probation officer may arrest, without warrant, an offender who the constable or officer has reasonable grounds to believe has breached any of his or her detention conditions or post-detention conditions.
 
 <details><summary>Amendment history</summary>
 
 - Section 80V: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 80V: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008(2008 No 72).
+- Section 80V: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -3388,7 +3388,7 @@ When an offender performs any service or does any work or attends any assessment
 
 <details><summary>Amendment history</summary>
 
-- Subpart 2B heading: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Subpart 2B: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
 
@@ -3507,7 +3507,7 @@ In determining the length of any sentence of imprisonment to be imposed, the cou
 
 (2) Concurrent sentences of imprisonment are generally appropriate if the offences for which an offender is being sentenced are of a similar kind and are a connected series of offences.
 
-(3) In determining for the purpose of this section whether 2 or more offences committed by one offender are a connected series of offences, the court may consider—
+(3) In determining for the purpose of this section whether 2 or more offences committed by 1 offender are a connected series of offences, the court may consider—
 
 - (a) the time at which they occurred; or
 - (b) the overall nature of the offending; or
@@ -3949,7 +3949,7 @@ The court must make an order under [section 103](#DLM136499) imposing a minimum 
 - (d) if the murder was committed in the course of another serious offence; or
 - (e) if the murder was committed with a high level of brutality, cruelty, depravity, or callousness; or
 - (ea) if the murder was committed as part of a terrorist act (as defined in [section 5(1)](34-terrorism-suppression-act-2002.md#DLM152702) of the Terrorism Suppression Act 2002); or
-- (f) if the deceased was constable or a prison officer acting in the course of his or her duty; or
+- (f) if the deceased was a constable or a prison officer acting in the course of his or her duty; or
 - (g) if the deceased was particularly vulnerable because of his or her age, health, or because of any other factor; or
 - (h) if the offender has been convicted of 2 or more counts of murder, whether or not arising from the same circumstances; or
 - (i) in any other exceptional circumstances.
@@ -4310,7 +4310,7 @@ If an offender who is subject to a non-association order (whether or not it is c
 
 <details><summary>Amendment history</summary>
 
-- Section 123(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008(2008 No 72).
+- Section 123(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -4368,7 +4368,6 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 <details><summary>Amendment history</summary>
 
 - Section 126(f): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 126(f): amended, on 1 December 2004, by [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 
 </details>
 
@@ -4390,7 +4389,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 **interest** means any proprietary interest, whether legal or equitable, and whether vested or contingent
 
-**leasing agreement** does not include any agreement entered into between the offender and the holder of a rental service licence under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+**leasing agreement** does not include any agreement entered into between the offender and the holder of a rental service licence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
 
 **motor vehicle** means a motor vehicle within the meaning of [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998; but does not include a trailer.
 
@@ -4401,8 +4400,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 <details><summary>Amendment history</summary>
 
 - Section 127(1) **hire purchase agreement**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 127(1) **hire purchase agreement**: amended, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 127(1) **hire purchase agreement**: amended, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 127(1) **leasing agreement**: amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 
 </details>
 
@@ -4436,8 +4434,8 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 <details><summary>Amendment history</summary>
 
-- Section 128(1)(b): amended, on 2 May 2003, by [section 11](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
-- Section 128(2)(b): amended, on 2 May 2003, by [section 11](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 128(1)(b): amended, on 2 May 2003, by [section 11(1)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 128(2)(b): amended, on 2 May 2003, by [section 11(1)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 
 </details>
 
@@ -4465,7 +4463,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 - Section 129(1)(a): amended, on 7 July 2004, by [section 17(a)](../2004/68-sentencing-amendment-act-2004.md#DLM304599) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 129(1)(a): amended, on 7 July 2004, by [section 17(b)](../2004/68-sentencing-amendment-act-2004.md#DLM304599) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 129(1)(a): amended, on 7 July 2004, by [section 17(c)](../2004/68-sentencing-amendment-act-2004.md#DLM304599) of the Sentencing Amendment Act 2004 (2004 No 68).
-- Section 129(1)(a): amended, on 2 May 2003, by [section 11](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 129(1)(a): amended, on 2 May 2003, by [section 11(1)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 
 </details>
 
@@ -4840,7 +4838,7 @@ In [sections 145A to 145C](#DLM136880),—
 
 <details><summary>Amendment history</summary>
 
-- Section 146A: inserted, on 18 November 2007, by [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309) of the Succession (Homicide) Act 2007 (2007 No 95).
+- Section 146A: inserted, on 17 November 2007, by [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309) of the Succession (Homicide) Act 2007 (2007 No 95).
 
 </details>
 
@@ -5041,7 +5039,7 @@ Every non-association order, disqualification from driving order, or order for t
 
 #### 164 Repeal of home invasion provisions in Crimes Act 1961
 
-*Amendment(s) incorporated in the [Act(s)](../1961/43-crimes-act-1961.md#DLM327381).*
+*Amendment(s) incorporated in the [Act(s)](../1961/43-crimes-act-1961.md#DLM328070).*
 
 <a id="DLM137220"></a>
 
@@ -5567,23 +5565,60 @@ The enactments set out in [Schedule 2](#DLM137604) are repealed.
 
 ### 1 General
 
-This is an eprint of the Sentencing Act 2002. It incorporates all the amendments to the Sentencing Act 2002 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 August 2008. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Sentencing Act 2002. The reprint incorporates all the amendments to the act as at 1 January 2009, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Sentencing (Offences Against Children) Amendment Act 2008](../2008/109-sentencing-offences-against-children-amendment-act-2008.md#DLM1763900) (2008 No 109)
 
-Policing Act 2008 (2008 No 72): [section 116(a)](../2008/72-policing-act-2008.md#DLM1102349)
+Public Transport Management Act 2008 (2008 No 87): [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md)
+
+Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Succession (Homicide) Act 2007 (2007 No 95): [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309)
+
+[Sentencing Amendment Act 2007 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/254-sentencing-amendment-act-2007-commencement-order-2007.md#DLM972193) (SR 2007/254)
 
 [Sentencing Amendment Act 2007 (2007 No 27)](../2007/27-sentencing-amendment-act-2007.md#DLM410228)
 
@@ -5619,8 +5654,10 @@ Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)
 
 State Sector Amendment Act 2003 (2003 No 41): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
 
-Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11): [section 11](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889)
+Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11): [section 11(1)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187889)
 
 Victims' Rights Act 2002 (2002 No 39): [section 53](39-victims-rights-act-2002.md#DLM158562)
 
 Crown Organisations (Criminal Liability) Act 2002 (2002 No 37): [section 28](37-crown-organisations-criminal-liability-act-2002.md#DLM157104)
+
+[Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176)
