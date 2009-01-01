@@ -9,9 +9,9 @@ assent: "2004-07-01"
 
 # Local Government (Auckland) Amendment Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/57-local-government-auckland-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/57-local-government-auckland-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/57/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/57-local-government-auckland-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/57-local-government-auckland-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/57/en/2009-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 January 2009
 
 **Assent:** 1 July 2004
 
@@ -113,6 +113,8 @@ The purpose of this Act is—
 - (c) contingent liabilities; and
 - (d) interests of any kind in any of the liabilities specified in paragraphs (a) to (c)
 
+**regional public transport plan** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008
+
 **rights** includes powers, privileges, interests, leases, licences, approvals, consents, designations, permissions, dispensations, authorisations, benefits, and equities of any kind, whether actual, contingent, or prospective
 
 **stormwater grant** means a legally enforceable agreement to give money to be used for stormwater purposes
@@ -123,6 +125,7 @@ The purpose of this Act is—
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1) **regional public transport plan**: inserted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 4(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -196,7 +199,7 @@ The purpose of this Part is to—
 - (a) on and from 1 January 2005, (or an earlier date, if any, appointed by the Governor-General by Order in Council) to—
   - (i) assume responsibility for the land transport programme prepared by ARC for the year ending 30 June 2005; and
   - (ii) assume responsibility for the public transport service assets and liabilities of ARC vested in it by section [31](#DLM301311); and
-  - (iii) perform the functions of the regional council for the Auckland Region under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md), as if it were a regional council for the purposes of that Act; and
+  - (iii) perform the functions of the regional council for the Auckland Region under the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md), as if it were a regional council for the purposes of that Act; and
   - (iv) assume responsibility for the approved activities of ARC under the national land transport programme at that date other than activities relating to the exercise of ARC's powers under sections [175 to 182](../1998/110-land-transport-act-1998.md#DLM435433) of the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612); and
 - (b) in relation to the financial year that commenced on 1 July 2004, to complete (as if it were ARC before the commencement of this section) the land transport programme for the Auckland land transport system under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) for the next financial year; and
 - (c) to prepare and approve a regional land transport programme for the Auckland land transport system that includes all of ARTA' s activities under this Act in accordance with the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229); and
@@ -212,6 +215,7 @@ The purpose of this Part is to—
 
 <details><summary>Amendment history</summary>
 
+- Section 9(1)(a)(iii): amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 9(1)(c): substituted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 9(1)(d): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 9(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -1303,7 +1307,7 @@ Omit the item relating to Infrastructure Auckland in Part [3](../1975/9-ombudsme
 
 ### 1 General
 
-This is an eprint of the Local Government (Auckland) Amendment Act 2004. It incorporates all the amendments to the Local Government (Auckland) Amendment Act 2004 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Local Government (Auckland) Amendment Act 2004. It incorporates all the amendments to the Act as at 1 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -1311,6 +1315,8 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+Public Transport Management Act 2008 (2008 No 87): [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md)
+
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
