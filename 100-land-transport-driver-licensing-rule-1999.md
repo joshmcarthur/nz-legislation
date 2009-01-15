@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2008-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2009-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2008
+**Version as at:** 15 January 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -3256,19 +3256,31 @@ cl [7](#DLM281321)
 |  | (b) | a special-type vehicle that runs on wheels and has a gross laden weight of— |
 |  |  | (i) not more than 4 500 kg; or |
 |  |  | (ii) more than 4 500 kg but less than 18 001 kg, if driven at a speed not exceeding 30 kph |
-| Classes 2 and 2L | (a) | a rigid vehicle (including a tractor) with a gross laden weight of more than 4 500 kg but less than 18 001 kg |
-|  | (b) | a combination vehicle (other than a combination vehicle that comes within paragraph (c)) that has a gross combined weight of not more than 12 000 kg |
-|  | (c) | a combination vehicle consisting of a rigid vehicle (with a gross laden weight of not more than 18 000 kg) towing a light trailer |
+|  | (c) | any tractor with a gross laden weight of more than 4 500 kg but less than 18 001 kg, if driven at a speed not exceeding 30 kph |
+|  | (d) | a combination vehicle, consisting of a tractor towing a trailer, with a gross combined weight of not more than 25 000 kg, if it is being used in agricultural or land management operations and is driven at a speed not exceeding 30 kph. |
+| Classes 2 and 2L | (a) | a rigid vehicle with a gross laden weight of more than 4 500 kg but less than 18 001 kg |
+|  | (b) | a combination vehicle (other than a combination vehicle that comes within paragraph (d) of the definition of Class 1 licence) that has a gross combined weight of not more than 12 000 kg |
+|  | (c) | a combination vehicle (other than a combination vehicle that comes within paragraph (d) of the definition of Class 1 licence or paragraph (b) of this definition) consisting of a rigid vehicle (with a gross laden weight of not more than 18 000 kg) towing a light trailer |
 |  | (d) | a rigid vehicle with a gross laden weight of more than 18 000 kg with not more than 2 axles |
+|  | (e) | a tractor with a gross laden weight of more than 4 500 kg but less than 18 001 kg, if driven at a speed exceeding 30 kph |
 | Class 2 | (a) | a special-type vehicle that is a forklift or runs on rollers or self-laying tracks and has a gross laden weight of more than 18 000 kg |
 |  | (b) | a special-type vehicle that runs on wheels and has a gross laden weight of more than 4 500 kg but less than 18 001 kg, if driven at a speed exceeding 30 kph |
 |  | (c) | a special-type vehicle that runs on wheels and has a gross laden weight of more than 18 000 kg, if driven at a speed not exceeding 30 kph |
-| Classes 3 and 3L | a combination vehicle (other than a combination vehicle that comes within paragraph (c) of the definition of Licence Classes 2 and 2L) that has a gross combined weight of more than 12 000 kg but less than 25 001 kg |  |
+| Classes 3 and 3L | a combination vehicle (other than a combination vehicle that comes within paragraph (d) of the definition of Class 1 licence or paragraph (c) of the definition of Classes 2 and 2L licences) that has a gross combined weight of more than 12 000 kg but less than 25 001 kg |  |
 | Classes 4 and 4L | (a) | a rigid vehicle (including a tractor) with a gross laden weight of more than 18 000 kg |
 |  | (b) | a combination vehicle consisting of a rigid vehicle (with a gross laden weight of more than 18 000 kg) towing a light trailer |
 | Class 4 | a special-type vehicle that runs on wheels and has a gross laden weight of more than 18 000 kg if driven at a speed exceeding 30 kph |  |
 | Classes 5 and 5L | a combination vehicle with a gross combined weight of more than 25 000 kg |  |
 | Classes 6, 6L, and 6R | a motorcycle, moped, or all-terrain vehicle |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 item Class 1 paragraph (c): added, on 15 January 2009, by [clause 6(1)](../2009/1-land-transport-driver-licensing-amendment-rule-no-2-2008.md#DLM1783609) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2008 (SR 2009/1).
+- Schedule 3 item Class 1 paragraph (d): added, on 15 January 2009, by [clause 6(1)](../2009/1-land-transport-driver-licensing-amendment-rule-no-2-2008.md#DLM1783609) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2008 (SR 2009/1).
+- Schedule 3 item Classes 2 and 2L: substituted, on 15 January 2009, by [clause 6(2)](../2009/1-land-transport-driver-licensing-amendment-rule-no-2-2008.md#DLM1783609) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2008 (SR 2009/1).
+- Schedule 3 item Classes 3 and 3L: substituted, on 15 January 2009, by [clause 6(3)](../2009/1-land-transport-driver-licensing-amendment-rule-no-2-2008.md#DLM1783609) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2008 (SR 2009/1).
+
+</details>
 
 <a id="DLM282250"></a>
 
@@ -3834,13 +3846,15 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is an eprint of the Land Transport (Driver Licensing) Rule 1999. It incorporates all the amendments to the Land Transport (Driver Licensing) Rule 1999 as at 1 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Transport (Driver Licensing) Rule 1999. It incorporates all the amendments to the rule as at 15 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Land Transport (Driver Licensing) Amendment Rule (No 2) 2008](../2009/1-land-transport-driver-licensing-amendment-rule-no-2-2008.md#DLM1783600) (SR 2009/1)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
