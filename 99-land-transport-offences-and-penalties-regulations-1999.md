@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2009-01-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 23 January 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -43,7 +43,8 @@ PURSUANT to section [167](../../../act/public/1998/110-land-transport-act-1998.m
 **provision** means—
 
 - (a) a provision of the Land Transport Rules; or
-- (b) a section of the Act.
+- (b) a section of the Act; or
+- (c) a section of the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229)
 
 (2) Every reference in these regulations to any provision includes every provision for the time being in force amending or made in substitution for that provision.
 
@@ -54,6 +55,8 @@ PURSUANT to section [167](../../../act/public/1998/110-land-transport-act-1998.m
 <details><summary>Amendment history</summary>
 
 - Regulation 2(1) **provision**: substituted, on 1 October 2007, by [regulation 4](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972666)of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
+- Regulation 2(1) **provision** paragraph (b): amended, on 23 January 2009, by [regulation 4](../2008/455-land-transport-offences-and-penalties-amendment-regulations-no-2-2008.md#DLM1776107) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2008 (SR 2008/455).
+- Regulation 2(1) **provision** paragraph (c): added, on 23 January 2009, by [regulation 4](../2008/455-land-transport-offences-and-penalties-amendment-regulations-no-2-2008.md#DLM1776107) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2008 (SR 2008/455).
 - Subclause (3) was amended, as from 27 February 2005, by regulation [3(1)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306116) Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448) by inserting the words “, and the first column of Schedule 1A and Schedule 1B,” after the expression “Schedule 1”.
 - Subclause (4) was amended, as from 27 February 2005, by regulation [3(2)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306116) Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448) by inserting the words “, and the first column of Schedule 1A and Schedule 1B,” after the expression “Schedule 1”.
 
@@ -261,6 +264,8 @@ rr [3](#DLM280128), [4](#DLM280135)
 - The Provision relating to Vehicle Dimensions and Mass 2002 (41001) was inserted, as from 1 July 2002, by regulation [4](../2002/140-land-transport-offences-and-penalties-amendment-regulations-no-2-2002.md#DLM127886) Land Transport (Offences And Penalties) Amendment Regulations (No 2) 2002 (SR 2002/140).
 - Schedule 1 was substituted, as from 27 February 2005, by regulation [9](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306123) Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - The heading to the first item was substituted, as from 27 June 2005, by regulation [4(1)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137) . It previously read “Dangerous Goods 1999 (45001)”.
+- Schedule 1 *Land Transport Act 1998*: inserted, on 1 October 2007, by [regulation 7(1)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
+- Schedule 1 *Land Transport Management Act 2003*: inserted, on 23 January 2009, by [regulation 5](../2008/455-land-transport-offences-and-penalties-amendment-regulations-no-2-2008.md#DLM1776109) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2008 (SR 2008/455).
 - The Provision relating to Dangerous Goods 2005 (45001/1) was amended, as from 27 June 2005, by regulation [4(1)(a)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137) by inserting the items relating to sections 10.4(d)(ii) and 10.4(e) after the item relating to section 10.4(c).
 - The Provision relating to Dangerous Goods 2005 (45001/1) was amended, as from 27 June 2005, by regulation [4(1)(b)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137) by substituting the expression “10.4(f)(i)” for the expression “10.4(e)(i)” from the first column.
 - The Provision relating to Dangerous Goods 2005 (45001/1) was amended, as from 27 June 2005, by regulation [4(1)(c)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137) by substituting the expression “10.4(f)(ii)” for the expression “10.4(e)(ii)” from the first column.
@@ -274,7 +279,6 @@ rr [3](#DLM280128), [4](#DLM280135)
 - The Provision relating to Dangerous Goods 2005 (45001/1) was amended, as from 27 June 2005, by regulation [4(1)(k)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137) by substituting the item relating to section 10.5(b)(iii).
 - The Provision relating to Dangerous Goods 2005 (45001/1) was amended, as from 27 June 2005, by regulation [4(1)(l)](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330058) Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137) by omitting the word “service” from the item relating to section 10.5(b)(iv) in the second column.
 - Schedule 1 *Frontal Impact 2001 (32006/1)*: amended, on 26 June 2008, by [regulation 4(1)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
-- Schedule 1 *Land Transport Act 1998*: inserted, on 1 October 2007, by [regulation 7(1)](../2007/265-land-transport-offences-and-penalties-amendment-regulations-no-2-2007.md#DLM972672) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2007 (SR 2007/265).
 - Schedule 1 *Land Transport (Road User) Rule 2004 (61001)*: amended, on 26 June 2008, by [regulation 4(2)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
 - Schedule 1 *Land Transport (Road User) Rule 2004 (61001)*: amended, on 26 June 2008, by [regulation 4(3)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
 - Schedule 1 *Land Transport (Road User) Rule 2004 (61001)*: amended, on 26 June 2008, by [regulation 4(4)](../2008/132-land-transport-offences-and-penalties-amendment-regulations-2008.md#DLM1340807) of the Land Transport (Offences and Penalties) Amendment Regulations 2008 (SR 2008/132).
@@ -300,6 +304,8 @@ rr [3](#DLM280128), [4](#DLM280135)
 | 79R | Person produces logbook with 6-10 omissions | – | – | 300 | – |
 | 79R | Person produces logbook with 11 or more omissions | – | – | 500 | – |
 | 79R | Person fails to produce log-book | – | – | 500 | – |
+| *Land Transport Management Act 2003* |  |  |  |  |  |
+| 54(1) | Person fails or refuses to pay toll | – | – | 40 | 40 |
 | Dangerous Goods 2005 (45001/1) |  |  |  |  |  |
 | 10.1(1) | Person or organisation involved in activity related to transport of dangerous goods must undertake activity safely and in compliance with Dangerous Goods rule | 2,500 | 10,000 | 500 | 1,000 |
 | 10.1(2) | Person or organisation not specified in sections 10.2 to 10.6 of the rules but involved in activity relating to transport of dangerous goods must comply with relevant requirements of Dangerous Goods rule | 2,500 | 10,000 | 500 | 1,000 |
@@ -1463,13 +1469,15 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is an eprint of the Land Transport (Offences and Penalties) Regulations 1999. It incorporates all the amendments to the Land Transport (Offences and Penalties) Regulations 1999 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Transport (Offences and Penalties) Regulations 1999. It incorporates all the amendments to the regulations as at 23 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2008](../2008/455-land-transport-offences-and-penalties-amendment-regulations-no-2-2008.md#DLM1776100) (SR 2008/455)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
