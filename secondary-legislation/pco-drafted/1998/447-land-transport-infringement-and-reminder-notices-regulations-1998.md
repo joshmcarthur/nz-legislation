@@ -10,9 +10,9 @@ gazetted: "1998-12-17"
 
 # Land Transport (Infringement and Reminder Notices) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/447/en/2007-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/447-land-transport-infringement-and-reminder-notices-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/447/en/2009-01-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2007
+**Version as at:** 23 January 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -54,15 +54,29 @@ An infringement notice for an overloading offence must be in the form set out in
 
 An infringement notice for a stationary vehicle offence must be in the form set out in Schedule [4](#DLM269968).
 
+<a id="DLM1805344"></a>
+
+#### 5A Toll offences
+
+An infringement notice for a toll offence must be in the form set out in [Schedule 6](#DLM1805352).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5A: inserted, on 23 January 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/454-land-transport-infringement-and-reminder-notices-amendment-regulations-2008.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2008 (SR 2008/454).
+
+</details>
+
 <a id="DLM269948"></a>
 
 #### 6 Reminder notice
 
-Where an infringement notice is issued in the form set out in Schedule [1](#DLM269951), [2](#DLM269957), [3](#DLM269962), or [4](#DLM269968), the appropriate reminder notice is the reminder notice set out in Schedule [5](#DLM269971).
+(1) If an infringement notice is issued in a form set out in [Schedule 1](#DLM269951), [2](#DLM269957), [3](#DLM269962), or [4](#DLM269968), a reminder notice must be in the form set out in [Schedule 5](#DLM269971).
+
+(2) If an infringement notice is issued in the form set out in [Schedule 6](#DLM1805352), a reminder notice must be in the form set out in [Schedule 7](#DLM1805354).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6 was substituted, as from 10 October 2006, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/244-land-transport-infringement-and-reminder-notices-amendment-regulations-2006.md) Land Transport (Infringement and Reminder Notices) Amendment Regulations 2006 (SR 2006/244).
+- Regulation 6: substituted, on 23 January 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/454-land-transport-infringement-and-reminder-notices-amendment-regulations-2008.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2008 (SR 2008/454).
 
 </details>
 
@@ -397,6 +411,272 @@ Paragraph [7](#DLM269971) relates only to *stationary* AND *moving* vehicle offe
 
 </details>
 
+<a id="DLM1805352"></a>
+
+## Schedule 6 Toll offence infringement notice
+
+r [5A](#DLM1805344)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: added, on 23 January 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/454-land-transport-infringement-and-reminder-notices-amendment-regulations-2008.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2008 (SR 2008/454).
+
+</details>
+
+<a id="DLM1805353"></a>
+
+### Form Toll offence infringement notice
+
+[Section 139](../../../act/public/1998/110-land-transport-act-1998.md#DLM435155), Land Transport Act 1998
+
+Toll road: \[*name of toll road*\]
+
+Enforcement authority:
+
+Address for correspondence:
+
+Infringement notice No:
+
+Issue date:
+
+###### To driver of vehicle/owner of vehicle\*
+
+|  |
+| --- |
+| \*Select one. |
+
+Forenames:
+
+Family name:
+
+Full address:
+
+Date of birth:
+
+Driver licence No:
+
+###### Alleged infringement offence details
+
+Owner of vehicle/Driver of vehicle\*
+
+|  |
+| --- |
+| \*Select one. |
+
+Date of offence:
+
+Time:
+
+Day:
+
+Vehicle: \[*type and make*\]
+
+Vehicle registration No:
+
+Toll road: \[*name of toll road*\]
+
+Location:
+
+Offence:
+
+Infringement fee payable: $\[*amount*\]
+
+Enforcement officer:
+
+###### Procedures for payment of infringement fee
+
+Cheques should be made out to \[*name of enforcement authority*\] and crossed and marked ““not negotiable””. Cheque payments must be made to the enforcement authority at the address shown above. Remittance advice must accompany all cheque payments. Refer to the remittance advice section below for other payment options.
+
+The last day for payment is \[*date*\], being 28 days after service of this notice.
+
+###### Remittance advice
+
+Infringement notice No:
+
+Enforcement authority's name:
+
+Enforcement authority's address:
+
+Toll road: \[*name of toll road*\]
+
+Vehicle registration No:
+
+Payment options: \[*specify payment options*\]
+
+Amount paid:
+
+###### Important
+
+Please read the following information section of this form.
+
+###### Information
+
+- (1) If you pay the infringement fee within 28 days after the service of this notice, no proceedings in respect of the infringement offence will be taken. Payment should be made to the enforcement authority at the address shown in this notice.
+- (2) You should write to the enforcement authority within 28 days after the service of this notice, if you wish to do any of the following things:
+  - (a) raise a matter concerning the circumstances of the offence for consideration by the enforcement authority; or
+  - (b) deny liability for the offence and request a court hearing; or
+  - (c) admit liability for the offence, but make written submissions to the District Court.
+- (3) If you do not do anything when you receive this notice, a reminder notice explaining fully how to defend the charge and containing a statement of your rights will be issued to you.
+
+###### Note
+
+All queries and all correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown for correspondence.
+
+<a id="DLM1805354"></a>
+
+## Schedule 7 Toll offence infringement reminder notice
+
+r [6](#DLM269948)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7: added, on 23 January 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/454-land-transport-infringement-and-reminder-notices-amendment-regulations-2008.md) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2008 (SR 2008/454).
+
+</details>
+
+<a id="DLM1805355"></a>
+
+### Form Infringement reminder notice
+
+[Section 140](../../../act/public/1998/110-land-transport-act-1998.md#DLM435156), Land Transport Act 1998
+
+Toll road:\[*name of toll road*\]
+
+Informant:
+
+Address for correspondence:
+
+Reminder notice No:
+
+Issue date:
+
+###### To defendant
+
+Forenames:
+
+Family name:
+
+Full address:
+
+Date of birth:
+
+Driver licence No:
+
+Vehicle: \[*type and make*\]
+
+Vehicle registration No:
+
+The informant shown above alleges that you committed an infringement offence on \[*specify date and time of offence*\] at \[*name of toll road*\] in that you, being—
+
+- (a) the driver of the vehicle described in this notice failed to pay the prescribed toll; or
+- (b) the registered owner of the vehicle at the time that the driver failed to pay the toll, failed to pay the toll and did not, within 28 days after being notified of the non-payment of the toll, supply to the toll operator, in a sworn statement in writing or a statutory declaration,—
+  - (i) the name and address of the driver of the vehicle at the time of the offence, or any other particulars within your knowledge that may have lead to the identification of the person who was in charge or control of the vehicle at the relevant time; or
+  - (ii) a statement that the vehicle was a stolen vehicle at the relevant time.
+
+This is an offence against [section 54(1)](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227560) of the Land Transport Management Act 2003, being a toll offence.
+
+###### Important
+
+If you wish to deny the offence or wish to have a court consider submissions in respect of the offence, follow the directions in paragraphs 2 to 4 of the notes to defendant on this form.
+
+###### Infringement offence details
+
+Infringement notice No:
+
+Infringement date:
+
+Infringement time:
+
+Infringement notice issued by:
+
+###### Service details
+
+Infringement notice served by ordinary post on: \[*date of service of infringement notice*\]
+
+Reminder notice served by ordinary post on: \[*date of service of reminder notice*\]
+
+At: \[*address*\]
+
+###### Infringement fee
+
+The infringement fee for this offence is: $\[*amount*\]
+
+Amount of infringement fee unpaid:
+
+Total payable: $\[*amount*\]
+
+###### Procedure for payment of infringement fee
+
+Cheques should be made out to \[*name of informant*\] and crossed and marked ““not negotiable””. Cheque payments must be made to the informant at the address shown above. Remittance advice must accompany all cheque payments. Refer to the remittance advice section below for other payment options.
+
+The last day for payment is \[*date*\], being 28 days after service of this notice.
+
+###### Remittance advice
+
+Reminder notice No:
+
+Informant's name:
+
+Informant's address:
+
+Toll road: \[*name of toll road*\]
+
+Vehicle registration No:
+
+Payment options: \[*specify payment options*\]
+
+Amount paid:
+
+###### Important
+
+In your own interests you should read the notes to defendant on this form.
+
+###### Notes to defendant Information about toll infringement offences under the Land Transport Act 1998
+
+If, after reading these notes, there is anything you do not understand in the notes, you should consult a lawyer immediately.
+
+Toll infringement offence notices may be issued under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
+
+If, under [section 21(3A)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) or (3C)(a) of the Summary Proceedings Act 1957, you enter or have entered into a time-to-pay arrangement with an informant in respect of an infringement fee payable by you, paragraphs 3 and 4 do not apply and you are not entitled either to request a hearing to deny liability or to ask the District Court to consider any submissions (as to penalty or otherwise) in respect of the infringement.
+
+###### Payment
+
+- (1) If you pay the infringement fee or the amount of the infringement fee remaining unpaid within 28 days after the service of this notice, no further enforcement action will be taken against you. Payments must be made to the informant at the address shown on the front page of this notice.
+
+###### Further action
+
+- (2) If you wish to raise any matter relating to the circumstances of the alleged offence, you should do so by writing to the informant at the address shown on the front page of this notice. Your submissions must be received by the informant within 28 days after the service of this notice.
+- (3) If you wish to deny liability in respect of the alleged offence, you must write to the informant at the address shown above requesting a hearing in respect of the offence. Your request must be received by the informant within 28 days after the service of this notice. The informant will then, if it decides to commence court proceedings in respect of the offence, serve you with a notice of hearing setting out the place and time at which the matter will be heard by the court.
+
+  **Note:** If the Court finds you guilty of the offence, costs may be imposed in addition to any penalty.
+
+- (4) If you admit liability in respect of the alleged offence but wish to have the Court consider submissions as to penalty or otherwise, you must—
+  - (a) write to the informant at the address shown on the front page of this notice requesting a hearing in respect of the offence; and
+  - (b) in that same letter admit liability in respect of the offence; and
+  - (c) set out the submissions that you would wish to be considered by the Court.
+- Your submission must be received by the informant within 28 days after the service of this notice. The informant will then, if it decides to commence proceedings in respect of the offence, file your letter with the Court. You are not entitled to make oral submissions to the Court if you follow this course of action.
+- **Note:** Costs may be imposed in addition to any penalty.
+
+###### Non-payment of fee
+
+- (5) If you do not pay the infringement fee or the amount of the infringement fee remaining unpaid and the informant does not receive from you a request for a hearing in respect of the alleged infringement offence within 28 days after the service of this notice, you will become liable to pay **costs in addition to a fine** (unless the informant decides not to commence court proceedings against you). The fine will be equal to the amount of the infringement fee or the amount of the infringement fee remaining unpaid.
+
+###### Information about toll offences
+
+- (6) [Section 54(1)](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227560) of the Land Transport Management Act 2003 provides that a person commits an offence if the person, without reasonable excuse, refuses or fails to pay a toll payable by that person. [Section 52](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM227558) of that Act provides that the driver of the vehicle is liable for payment of the toll when the motor vehicle reaches the toll payment point and, if the driver fails to pay, the registered owner of the motor vehicle is liable for payment.
+
+###### Defences
+
+- (7) You will have a complete defence against proceedings relating to the alleged offence if the infringement fee or the amount of the infringement fee remaining unpaid is paid to the informant at the address shown on the front page of this notice before or within 28 days after the service of this notice on you. Late payment or payment made to any other address will not constitute a defence to proceedings in respect of the alleged offence.
+
+###### Correspondence
+
+- (8) When writing, please include the date of the infringement, the reminder notice number, the vehicle registration number (if shown on the front of this form), and your address for replies.
+
+###### Note
+
+All payments, all queries, and all correspondence regarding this reminder notice must be directed to the informant at the address shown for correspondence.
+
 MARIE SHROFF,
 
 Clerk of the Executive Council.
@@ -417,12 +697,14 @@ Date of notification in *Gazette*: 17 December 1998.
 
 ### 1 General
 
-This is an eprint of the Land Transport (Infringement and Reminder Notices) Regulations 1998. It incorporates all the amendments to the Land Transport (Infringement and Reminder Notices) Regulations 1998 as at 1 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Transport (Infringement and Reminder Notices) Regulations 1998. It incorporates all the amendments to the regulations as at 23 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Land Transport (Infringement and Reminder Notices) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/454-land-transport-infringement-and-reminder-notices-amendment-regulations-2008.md) (SR 2008/454)
 
 [Land Transport (Infringement and Reminder Notices) Amendment Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/234-land-transport-infringement-and-reminder-notices-amendment-regulations-2007.md) (SR 2007/234)
