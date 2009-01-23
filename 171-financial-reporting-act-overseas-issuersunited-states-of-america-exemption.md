@@ -10,15 +10,21 @@ gazetted: "2007-06-26"
 
 # Financial Reporting Act (Overseas Issuers—United States of America) Exemption Notice 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/171-financial-reporting-act-overseas-issuersunited-states-of-america-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/171-financial-reporting-act-overseas-issuersunited-states-of-america-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/171-financial-reporting-act-overseas-issuersunited-states-of-america-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/171/en/2008-04-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/171-financial-reporting-act-overseas-issuersunited-states-of-america-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/171-financial-reporting-act-overseas-issuersunited-states-of-america-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/171-financial-reporting-act-overseas-issuersunited-states-of-america-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/171/en/2009-01-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 April 2008
+**Version as at:** 23 January 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 The Financial Reporting Act (Overseas Issuers—United States of America) Exemption Notice 2007 is administered by the Securities Commission.
+
+<details><summary>Amendment history</summary>
+
+- Financial Reporting Act (Overseas Issuers—United States of America) Exemption Notice 2007: revoked, on 23 January 2009, by clause 8 of the Financial Reporting Act (Overseas Issuers) Exemption Notice 2009 (SR 2009/2).
+
+</details>
 
 Pursuant to [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993, the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -35,10 +41,6 @@ This notice is the Financial Reporting Act (Overseas Issuers—United States of 
 #### 2 Commencement
 
 This notice comes into force on its notification in the *Gazette*.
-
-This notice expires on the close of 30 June 2012. 2012-07-01
-
-[expiry](#DLM971900)
 
 <a id="DLM971906"></a>
 
@@ -130,7 +132,7 @@ The Securities Commission considers that it is appropriate to grant the exemptio
 - the Commission is satisfied that the consolidated financial statements required to be prepared under United States financial reporting laws provide sufficient information to avoid any detriment to subscribers who invest in issuers incorporated in the United States; and
 - the exemptions address the particular difficulties experienced by United States issuers that issue securities in New Zealand. The exemptions are not broader than what is reasonably necessary to address these difficulties and still require that group financial statements be filed in New Zealand.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)\`.
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 26 June 2007.
 
@@ -138,7 +140,7 @@ Date of notification in *Gazette*: 26 June 2007.
 
 ### 1 General
 
-This is a reprint of the Financial Reporting Act (Overseas Issuers—United States of America) Exemption Notice 2007. The reprint incorporates all the amendments to the Financial Reporting Act (Overseas Issuers—United States of America) Exemption Notice 2007 as at 22 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Reporting Act (Overseas Issuers—United States of America) Exemption Notice 2007. The reprint incorporates all the amendments to the notice as at 23 January 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -178,3 +180,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Financial Reporting Act (Overseas Issuers) Exemption Notice 2009 (SR 2009/2): [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/2-financial-reporting-act-overseas-issuers-exemption-notice-2009.md)
