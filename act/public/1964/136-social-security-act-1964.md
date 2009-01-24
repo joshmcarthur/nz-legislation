@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2008
+**Version as at:** 24 January 2009
 
 **Assent:** 4 December 1964
 
@@ -5783,13 +5783,7 @@ While a domestic epidemic management notice is in force, and for any period afte
 
 </details>
 
-**Child** includes a still-born child as defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
-
-<details><summary>Amendment history</summary>
-
-- The reference to “section 2 of the Births, Deaths, and Marriages Registration Act 1995” was substituted, as from 1 September 1995, for a reference to “section 2 of the Births and Deaths Registration Act 1951” by section [96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
-
-</details>
+**Child** includes a still-born child as defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995
 
 **Non-assessable assets**, in relation to a deceased person, a spouse or partner, or the parents or any other person who was liable in law to maintain a deceased child on the date of death, are—
 
@@ -5812,6 +5806,8 @@ While a domestic epidemic management notice is in force, and for any period afte
 - Section 61D was substituted, as from 28 September 1982, by section [9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/16-social-security-amendment-act-1982.md) Social Security Amendment Act 1982 (1982 No 16).
 - Sections 61D to 61DE were substituted, as from 1 August 1991, by section [16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) Social Security Amendment Act (No 2) 1991 (1991 No 78)
 - As from 1 October 1998, references to “Director-General” were replaced by references to “chief executive”, pursuant to section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 61D(1) **child**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- The reference to “section 2 of the Births, Deaths, and Marriages Registration Act 1995” was substituted, as from 1 September 1995, for a reference to “section 2 of the Births and Deaths Registration Act 1951” by section [96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
 
 </details>
 
@@ -10677,6 +10673,25 @@ There shall from time to time be paid out of the Crown Bank Account out of money
 
 </details>
 
+<a id="DLM1811001"></a>
+
+#### 126AB Disclosure of personal information to Registrar-General for birth registration purposes
+
+(1) The purpose of this section is to authorise the disclosure of information by the department to the Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (called **the Registrar-General** in this section), in order to assist in locating and contacting the mothers of children whose births are unregistered, so that the births may be registered.
+
+(2) On request from the Registrar-General, the chief executive, or a person authorised by the chief executive, may supply to the Registrar-General, or a person authorised by the Registrar-General, the postal address and residential address (if different from the postal address) of a person in respect of whom that information is held for the purposes of this Act and who the Registrar-General has grounds to believe may be the mother of a child whose birth is unregistered.
+
+(3) No request may be made unless—
+
+- (a) there is an agreement between the department and the Registrar-General in accordance with [section 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993; and
+- (b) the request is in accordance with the agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 126AB: inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+
+</details>
+
 <a id="DLM365845"></a>
 
 #### 126B Certain grounds of discrimination in [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) not to apply
@@ -13510,7 +13525,7 @@ Date of notification in *Gazette*: 6 March 2008.
 
 ### 1 General
 
-This is an eprint of the Social Security Act 1964. It incorporates all the amendments to the Social Security Act 1964 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Social Security Act 1964. It incorporates all the amendments to the Act as at 24 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -13523,6 +13538,8 @@ Disability (United Nations Convention on the Rights of Persons with Disabilities
 Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2008 (SR 2008/121): [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/121-social-security-long-term-residential-care-amendment-regulations-no-3-2008.md)
 
 Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53): [clauses 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md) and [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/53-social-security-rates-of-benefits-and-allowances-order-2008.md)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 300](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172341)
 
