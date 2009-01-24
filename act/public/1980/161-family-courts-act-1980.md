@@ -9,9 +9,9 @@ assent: "1981-01-21"
 
 # Family Courts Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2007-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2007
+**Version as at:** 24 January 2009
 
 **Assent:** 21 January 1981
 
@@ -282,7 +282,7 @@ Notwithstanding anything in section [11](#DLM42279) of this Act, a District Cour
 (4) For the purposes of subsection [(2)(i)](#DLM42296), each of the following Acts is a specified Act:
 
 - (a) the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660):
-- (b) the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md):
+- (b) the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md):
 - (c) the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150):
 - (d) the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (da) the [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384):
@@ -299,6 +299,7 @@ Notwithstanding anything in section [11](#DLM42279) of this Act, a District Cour
 <details><summary>Amendment history</summary>
 
 - Section 16A was inserted, as from 13 September 2002, by section [5](../2000/65-family-courts-amendment-act-2000.md#DLM76829) Family Courts Amendment Act 2000 (2000 No 65). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/254-family-courts-amendment-act-commencement-order-2002.md#DLM142935) [Family Courts Amendment Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/254-family-courts-amendment-act-commencement-order-2002.md#DLM142930) (SR 2002/254).
+- Section 16A(4)(b): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Subsection (4)(da) was inserted, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102).
 - Subsection (4)(i) was amended, as from 1 July 2005, by section [151](../2004/90-care-of-children-act-2004.md#DLM317988) Care of Children Act 2004 (2004 No 90) by substituting the expression “Care of Children Act 2004” for the expression “Guardianship Act 1968”.
 - Subsection (4)(l) was amended, as from 13 September 2002, by section [64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) Property (Relationships) Amendment Act 2001 (2001 No 5) by substituting the expression “Property (Relationships) Act 1976” for the expression “Matrimonial Property Act 1976”. *See* section [64(7)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of that Act as to this amendment coming into force on the date that the [Family Courts Amendment Act 2000](../2000/65-family-courts-amendment-act-2000.md#DLM76812) (2000 No 65) comes into force.
@@ -349,13 +350,15 @@ Section [17](#DLM43501)
 
 ### 1 General
 
-This is an eprint of the Family Courts Act 1980. It incorporates all the amendments to the Family Courts Act 1980 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Family Courts Act 1980. It incorporates all the amendments to the Act as at 24 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 Wills Act 2007 (2007 No 36): [section 41](../2007/36-wills-act-2007.md#DLM413569)
 
