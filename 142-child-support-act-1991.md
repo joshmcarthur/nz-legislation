@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 24 January 2009
 
 **Assent:** 18 December 1991
 
@@ -434,7 +434,7 @@ child support may not be sought in respect of the child in relation to any perio
 
 (1) For the purposes of this Act, a person is a parent of a child if—
 
-- (a) The person's name is entered in the Register of Births pursuant to the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), or is entered in a register of births or parentage information kept under the law of any overseas jurisdiction, as a parent of the child; or
+- (a) The person's name is entered in the Register of Births pursuant to the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), or is entered in a register of births or parentage information kept under the law of any overseas jurisdiction, as a parent of the child; or
 - (b) The person is or was a party to a legal marriage and the child was conceived by or born to the person, or the other party to the marriage, during the legal marriage; or
 - (c) The person adopted the child under the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660) or under an adoption to which section [17](../1955/93-adoption-act-1955.md#DLM293196) of that Act applies and that adoption order has not been discharged; or
 - (d) A New Zealand Court, or a Court or public authority of any overseas jurisdiction, has at any time found that the person is a parent of the child, and the finding has not been cancelled or set aside; or
@@ -466,6 +466,7 @@ that person shall not be a parent of the child for the purposes of this Act.
 
 <details><summary>Amendment history</summary>
 
+- Section 7(1)(a): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Subsection (1)(a), (d), and (i) was amended, as from 26 September 2006, by section [5(1)](../2006/42-child-support-amendment-act-2006.md#DLM380679) Child Support Amendment Act 2006 (2006 No 42) by omitting the word “specified” in each place where it appears. *See* sections [46 to 49](../2006/42-child-support-amendment-act-2006.md#DLM381375) of that Act as to the transitional provisions.
 - Subsection (1)(e) was amended, as from 26 September 2006, by section [5(2)](../2006/42-child-support-amendment-act-2006.md#DLM380679) Child Support Amendment Act 2006 (2006 No 42) by substituting the words “court or public authority in an” for the words “specified court or public authority in a specified”. *See* sections [46 to 49](../2006/42-child-support-amendment-act-2006.md#DLM381375) of that Act as to the transitional provisions.
 - Subsection (4)(a) was amended, as from 1 July 2005, by section [16(a)](../2004/91-status-of-children-amendment-act-2004.md#DLM319234) Status of Children Amendment Act 2004 (2004 No 91) by substituting the words “AHR procedure to which Part 2 of the Status of Children Act 1969 applies” for the words “medical procedure to which the Status of Children Amendment Act 1987 applies”.
@@ -8214,7 +8215,7 @@ the repealed provision shall be deemed to continue in effect for the purpose of 
 
 ### 1 General
 
-This is an eprint of the Child Support Act 1991. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Child Support Act 1991. It incorporates all the amendments to the Act as at 24 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -8223,5 +8224,7 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
