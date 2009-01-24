@@ -10,9 +10,9 @@ gazetted: "1971-07-29"
 
 # Social Security (Monetary Benefits) Regulations 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1971/167-social-security-monetary-benefits-regulations-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1971/167-social-security-monetary-benefits-regulations-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1971/167-social-security-monetary-benefits-regulations-1971.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1971/167/en/2007-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1971/167-social-security-monetary-benefits-regulations-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1971/167-social-security-monetary-benefits-regulations-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1971/167-social-security-monetary-benefits-regulations-1971.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1971/167/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 September 2007
+**Version as at:** 24 January 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -101,10 +101,13 @@ In these regulations, unless the context otherwise requires—
 
 #### 6 Declarations
 
-In addition to persons authorised to receive declarations in accordance with section [9](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314584) of the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552), any declaration required for the purposes of the Act or these regulations may be made before any Registrar of Births and Deaths, his Deputy, or any Acting Registrar of Births and Deaths, any constable, any minister of religion, any member of the New Zealand Society of Accountants, any member of the Practising Accountants Association of New Zealand (Incorporated), any Commissioner, or any officer of the Department or of the Post Office approved for the purpose by the Commission.
+In addition to persons authorised to receive declarations in accordance with section [9](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314584) of the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552), any declaration required for the purposes of the Act or these regulations may be made before any any Registrar (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995), any constable, any minister of religion, any member of the New Zealand Society of Accountants, any member of the Practising Accountants Association of New Zealand (Incorporated), any Commissioner, or any officer of the Department or of the Post Office approved for the purpose by the Commission.
+
+Amendment has resulted in the word “any” being repeated. Added to queries database \[CW\]
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6: amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Regulation 6 was amended, as from 25 October 1974, by regulation 2 Social Security (Monetary Benefits) Regulations 1971, Amendment No 2 (SR 1974/257).
 
 </details>
@@ -345,12 +348,14 @@ Date of notification in *Gazette*: 29 July 1971.
 
 ### 1 General
 
-This is an eprint of the Social Security (Monetary Benefits) Regulations 1971. It incorporates all the amendments to the Social Security (Monetary Benefits) Regulations 1971 as at 24 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Social Security (Monetary Benefits) Regulations 1971. It incorporates all the amendments to the regulations as at 24 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 [Social Security (Monetary Benefits) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/229-social-security-monetary-benefits-regulations-2007.md) (SR 2007/229)
