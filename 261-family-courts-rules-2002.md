@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Courts Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2008-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2008
+**Version as at:** 24 January 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -128,7 +128,7 @@ As well as rule [239](#DLM147519) (which gives an overview of the Part), Part [5
 
 (1) Part [5](#DLM147518) contains no rules that apply to proceedings to be brought under the following family law Acts:
 
-- (a) [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md):
+- (a) [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md):
 - (ab) [Civil Union Act 2004](../../../act/public/2004/102-civil-union-act-2004.md#DLM323384):
 - (b) [Domestic Actions Act 1975](../../../act/public/1975/53-domestic-actions-act-1975.md#DLM434467):
 - (c) [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md#DLM292027).
@@ -137,6 +137,7 @@ As well as rule [239](#DLM147519) (which gives an overview of the Part), Part [5
 
 <details><summary>Amendment history</summary>
 
+- Rule 7(1)(a): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Subclause (1)(ab) was inserted, as from 26 April 2005, by section [46](../../../act/public/2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102).
 
 </details>
@@ -592,7 +593,7 @@ Every document or form to be filed must comply with applicable requirements stat
 
 (2) Subclause [(1)](#DLM144189) does not apply to the following appeals and applications (which must each be filed or made in the Court nearest the Registrar-General's office):
 
-- (a) appeals to the Court under section [15(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), section [17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), or section [18(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md):
+- (a) appeals to the Court under section [15A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), or [section 18(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995:
 - (b) applications to the Court under section [85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of that Act.
 
 (3) Part [5](#DLM147518) contains special rules about the proper Court for the following applications:
@@ -603,6 +604,12 @@ Every document or form to be filed must comply with applicable requirements stat
 - (d) applications under, and certain applications filed with or in relation to applications under, Part [IV](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40259) of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) (*see* rule [340](#DLM148280)); and
 - (e) applications under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944) (*see* rule [390](#DLM149189)); and
 - (f) applications under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) (*see* rule [407](#DLM150112)).
+
+<details><summary>Amendment history</summary>
+
+- Rule 28(2)(a): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+
+</details>
 
 ### How to file documents in Court
 
@@ -754,13 +761,14 @@ However, rule [36](#DLM144700) is modified by special rules in Part [5](#DLM1475
 
 If an application is made under 1 of the following family law Acts, rule [36](#DLM144700) is subject to provisions in that Act that affect who must be served with the application:
 
-- (a) [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) (*see*, for example, sections [15(7)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [18(7)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), and [85(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of that Act):
+- (a) [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) (*see*, for example, sections [15A(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)), [18(7)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), and [85(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of that Act):
 - (ab) [Civil Union Act 2004](../../../act/public/2004/102-civil-union-act-2004.md#DLM323384) (see, for example, section [20(2)](../../../act/public/2004/102-civil-union-act-2004.md#DLM323432) of that Act):
 - (b) [Domestic Actions Act 1975](../../../act/public/1975/53-domestic-actions-act-1975.md#DLM434467) (*see*, for example, section [10(1)](../../../act/public/1975/53-domestic-actions-act-1975.md#DLM435301) of that Act):
 - (c) [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md#DLM292027) (*see*, for example, section [19(2)](../../../act/public/1955/92-marriage-act-1955.md#DLM292302) of that Act).
 
 <details><summary>Amendment history</summary>
 
+- Rule 38(a): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Paragraph (ab) was inserted, as from 26 April 2005, by section [46](../../../act/public/2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102).
 
 </details>
@@ -2334,7 +2342,7 @@ SR 1992/109 r [218(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 (1) Rules [242 to 246](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) (which relate to service on party out of New Zealand) apply, so far as applicable and with all necessary modifications, to proceedings in a Court under the following Acts:
 
 - (a) [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660):
-- (b) [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md):
+- (b) [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md):
 - (c) [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
 - (d) [Domestic Actions Act 1975](../../../act/public/1975/53-domestic-actions-act-1975.md#DLM434467):
 - (e) [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
@@ -2356,6 +2364,7 @@ SR 1992/109 r [218(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 <details><summary>Amendment history</summary>
 
 - Rule 130 was substituted, as from 1 July 2004, by rule [3](../2004/165-family-courts-amendment-rules-2004.md#DLM264701) Family Courts Amendment Rules 2004 (SR 2004/165).
+- Rule 130(1)(b): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Subclause (3) was amended, as from 1 July 2005, by rule [16(1)](../2005/101-family-courts-amendment-rules-2005.md#DLM326623) Family Courts Amendment Rules 2005 (SR 2005/101) by inserting the word “of” after the expression “Rule 246”.
 - Subclause (3)(a) was substituted, as from 1 July 2005, by rule [16(2)](../2005/101-family-courts-amendment-rules-2005.md#DLM326623) Family Courts Amendment Rules 2005 (SR 2005/101).
 
@@ -7107,13 +7116,19 @@ SR 1996/148 r [94](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 425 Transfer of adoption records
 
-(1) The Minister of Justice may give written notice to a Registrar requiring the Registrar to transfer adoption records to the Registrar-General appointed under the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md).
+(1) The Minister of Justice may give written notice to a Registrar requiring the Registrar to transfer adoption records to the Registrar-General appointed under the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md).
 
 (2) A Registrar who receives a notice under subclause [(1)](#DLM150138) must deliver the records to the Registrar-General without delay.
 
 (3) The Registrar-General is responsible for adoption records received by him or her under this rule.
 
 SR 1959/109 r [5](../1959/109-adoption-regulations-1959.md#DLM13665)
+
+<details><summary>Amendment history</summary>
+
+- Rule 425(1): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+
+</details>
 
 <a id="DLM150139"></a>
 
@@ -10700,7 +10715,7 @@ Date of notification in *Gazette*: 19 September 2002.
 
 ### 1 General
 
-This is an eprint of the Family Courts Rules 2002. It incorporates all the amendments to the Family Courts Rules 2002 as at 26 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Family Courts Rules 2002. It incorporates all the amendments to the rules as at 24 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -10709,5 +10724,7 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Family Courts Amendment Rules (No 2) 2008](../2008/316-family-courts-amendment-rules-no-2-2008.md#DLM1608117) (SR 2008/316)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48) [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 [Family Courts Amendment Rules 2008](../2008/207-family-courts-amendment-rules-2008.md#DLM1425800) (SR 2008/207)
