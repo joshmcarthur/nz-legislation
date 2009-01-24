@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 24 January 2009
 
 **Assent:** 17 August 1993
 
@@ -194,7 +194,7 @@ This Act may be cited as the Electoral Act 1993.
 
 **Registrar**, in relation to any district, means the Registrar of Electors appointed for that district under [section 22](#DLM308175); and includes his or her deputy
 
-**Registrar of Births and Deaths** means Registrar within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995
+**Registrar of Births and Deaths** means Registrar within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995
 
 **residence** and **to reside** have the meanings assigned thereto by [section 72](#DLM308818)
 
@@ -270,6 +270,7 @@ he or she shall not by reason of that membership be deemed to be a public servan
 - Section 3(1) **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 3(1) **public servant** paragraph (b)(i): substituted, on 3 May 1997, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/8-state-sector-amendment-act-1997.md) of the State Sector Amendment Act 1997 (1997 No 8).
 - Section 3(1) **Registrar of Births and Deaths**: inserted, on 28 July 1997, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) of the Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
+- Section 3(1) **Registrar of Births and Deaths**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 3(1) **Returning Officer**: substituted, on 28 February 2002, by [section 3(6)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 3(1) **Speaker**: substituted, on 28 February 2002, by [section 3(7)](../2002/1-electoral-amendment-act-2002.md#DLM128680) of the Electoral Amendment Act 2002 (2002 No 1).
 
@@ -2591,9 +2592,9 @@ A registered elector who has changed his or her place of residence within an ele
 
 #### 92 Notification of death of registered elector
 
-(1) The Registrar-General of Births and Deaths must, as soon as is reasonably practicable after the registration of the death of any person of or over the age of 17 years, notify the information described in subsection (2) to the Chief Registrar of Electors.
+(1) The Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 must, as soon as is reasonably practicable after the registration of the death of any person of or over the age of 17 years, notify the information described in subsection (2) to the Chief Registrar of Electors.
 
-(2) The information referred to in subsection (1) is the fact of the death, together with any particulars known to the Registrar-General of Births and Deaths that may be required to enable the Chief Registrar and Chief Electoral Officer—
+(2) The information referred to in subsection (1) is the fact of the death, together with any particulars known to the Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 that may be required to enable the Chief Registrar and Chief Electoral Officer—
 
 - (a) to determine the electoral district in which the deceased person resided; and
 - (b) to take appropriate steps in relation to the roll and other records.
@@ -2601,6 +2602,8 @@ A registered elector who has changed his or her place of residence within an ele
 <details><summary>Amendment history</summary>
 
 - Section 92: substituted, on 18 March 2002, by [section 28(1)](../2002/1-electoral-amendment-act-2002.md#DLM130245) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 92(1): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 92(2): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
 
@@ -2622,11 +2625,11 @@ A registered elector who has changed his or her place of residence within an ele
 - (a) is registered as an elector of any district; or
 - (b) is a person of or over the age of 17 years who has made an application under [section 82(2)](#DLM308853) for registration as an elector of any district.
 
-(2) The person referred to in subsection (1), or the other party to the intended marriage or civil union, must provide to the Registrar (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995) the information requested by the Chief Registrar for the purposes of this section.
+(2) The person referred to in subsection (1), or the other party to the intended marriage or civil union, must provide to the Registrar (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) the information requested by the Chief Registrar for the purposes of this section.
 
 (3) The Chief Registrar may approve a form for the purposes of subsection (2).
 
-(4) The Registrar (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995) must transmit the information provided under subsection (2) to the Registrar for the district of which the person is registered as an elector.
+(4) The Registrar (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) must transmit the information provided under subsection (2) to the Registrar for the district of which the person is registered as an elector.
 
 (5) The Registrar who receives the information provided under subsection (2) must, after the date of the intended marriage or civil union, send by post to each of the parties to the intended marriage or civil union a notice inquiring whether, as a result of the marriage or civil union, any change is required in the name, address, and occupation under which he or she is or is to be registered on the roll.
 
@@ -2638,7 +2641,9 @@ A registered elector who has changed his or her place of residence within an ele
 
 - Section 93: substituted, on 18 March 2002, by [section 28(1)](../2002/1-electoral-amendment-act-2002.md#DLM130245) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 93(1): amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
+- Section 93(2): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 93(2): amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
+- Section 93(4): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 93(5): amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
 
 </details>
@@ -2655,9 +2660,9 @@ A registered elector who has changed his or her place of residence within an ele
 
 #### 94 Notification of change of name
 
-(1) This section applies if a person registers a change of his or her name under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995.
+(1) This section applies if a person registers a change of his or her name under [section 21B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
 
-(2) The Registrar-General must provide to the Chief Registrar the following information for the purposes of determining whether any change is required to the name and address under which that person is registered on the roll:
+(2) The Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 must provide to the Chief Registrar the following information for the purposes of determining whether any change is required to the name and address under which that person is registered on the roll:
 
 - (a) the old name and the new name of the person; and
 - (b) the person’s date of birth; and
@@ -2666,6 +2671,8 @@ A registered elector who has changed his or her place of residence within an ele
 <details><summary>Amendment history</summary>
 
 - Section 94: substituted, on 18 March 2002, by [section 28(1)](../2002/1-electoral-amendment-act-2002.md#DLM130245) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 94(1): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 94(2): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
 
@@ -4294,10 +4301,10 @@ Immediately after receiving a writ requiring an election to be held in a distric
 
 (2) Subject to the concurrence of the Chief Electoral Officer, the Returning Officer shall not accept the nomination of any constituency candidate if the Returning Officer is not satisfied, by such evidence (if any) as the Returning Officer requires, that the name under which the candidate is nominated is—
 
-- (a) the name under which the candidate’s birth was registered, with any alteration or addition made thereto under [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995; or
+- (a) the name under which the candidate’s birth was registered, with any alteration or addition made thereto under [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 or an earlier corresponding provision; or
 - (b) in the case of a person who has been adopted, the name conferred on that person by the adoption order; or
 - (c) the name by which the candidate was commonly known throughout the period of 12 months ending with the day on which the nomination paper is lodged with the Returning Officer; or
-- (d) the name which was adopted by the candidate by deed poll registered under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995 before the period of 12 months ending with the day on which the nomination paper is lodged with the Returning Officer and which was used by the candidate throughout that period.
+- (d) the name which was adopted by the candidate through a name change registered under [section 21B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (or an earlier corresponding provision) before the period of 12 months ending with the day on which the nomination paper is lodged with the Returning Officer and which was used by the candidate throughout that period.
 
 (3) Despite anything in subsection (2), in applying that subsection in the case of any constituency candidate who is, or has been, married to, or in a civil union with, another person, the other person’s surname may be substituted for the candidate’s surname in any of the cases specified in paragraphs (a) to (d) of that subsection, unless, if the other person were nominated as a constituency candidate under that surname, the Returning Officer would be required to reject his or her nomination under the provisions of that subsection.
 
@@ -4314,8 +4321,9 @@ Immediately after receiving a writ requiring an election to be held in a distric
 <details><summary>Amendment history</summary>
 
 - Section 145(1)(ca): inserted, on 20 December 2007, by [section 17](../2007/113-electoral-amendment-act-2007.md#DLM1093363) of the Electoral Amendment Act 2007 (2007 No 113).
+- Section 145(2)(a): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 145(2)(a): amended, on 1 September 1995, pursuant to [section 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
-- Section 145(2)(d): amended, on 1 September 1995, pursuant to [section 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
+- Section 145(2)(d): substituted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 145(3): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 145(4): repealed, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
@@ -8068,9 +8076,7 @@ shall, without further appointment, be deemed, as from the commencement of this 
 
 #### 271 Term of Parliament
 
-[Section 17](../1986/114-constitution-act-1986.md#DLM94241) of the Constitution Act 1986 is hereby amended by repealing subsection (2), and substituting the following subsection:
-
-> (2) Section 268 of the Electoral Act 1993 shall apply in respect of subsection (1).
+*Amendment(s) incorporated in the [Act(s)](../1986/114-constitution-act-1986.md#DLM94241).*
 
 ### Amendment to Civil List Act 1979
 
@@ -8078,18 +8084,7 @@ shall, without further appointment, be deemed, as from the commencement of this 
 
 #### 272 Questioned elections of members of Parliament
 
-The Civil List Act 1979 is hereby amended by repealing section 19, and substituting the following section:
-
-> #### 19 Questioned elections of members of Parliament
->
-> (1) Where, at the conclusion of the trial of an election petition, the High Court or the Court of Appeal determines that a person elected or returned was not duly elected or returned or that the election at which that person was elected or returned was void, the salary and allowance to which that person would have been entitled if that person had been duly elected and returned as a member of Parliament shall be paid to that person, in respect of the period commencing on the day after polling day and ending with the earlier of the following days:
->
-> - (a) the day on which the House of Representatives, pursuant to section 246(2) of the Electoral Act 1993, gives directions for the altering of the return:
-> - (b) the day on which the seat becomes vacant, by death or otherwise.
->
-> (2) Where, at the conclusion of the trial of an election petition, the High Court or the Court of Appeal determines that a person, other than the person who was elected or returned, was duly elected and the return, in accordance with directions given under section 246(2) of the Electoral Act 1993 is altered to carry out that determination, the salary and allowance to which the person declared elected pursuant to the altered writ or return would have been entitled if that person’s name had been endorsed on the writ or return when it was first returned shall, notwithstanding anything in subsection (1), be paid to that person.
->
-> (3) In this section the expression **polling day** has the meaning assigned to that term by section 18(5).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md).*
 
 ### Amendment to Remuneration Authority Act 1977
 
@@ -8103,16 +8098,11 @@ The Civil List Act 1979 is hereby amended by repealing section 19, and substitut
 
 #### 273 Officers whose remuneration is to be determined by Remuneration Authority
 
-[Schedule 4](../1977/110-higher-salaries-commission-act-1977.md#DLM16452) of the Remuneration Authority Act 1977 (as substituted by section 14 of the Remuneration Authority Amendment Act 1988) is hereby amended by inserting, after the item relating to the members and associate members of the Commerce Commission, the following item:
-
-> |  |
-> | --- |
-> | The members of the Electoral Commission |
+*Amendment(s) incorporated in the [Act(s)](../1977/110-higher-salaries-commission-act-1977.md#DLM16452).*
 
 <details><summary>Amendment history</summary>
 
 - Section 273 heading: amended, on 1 April 2003, pursuant to [section 3(3)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 273: amended, on 1 April 2003, pursuant to [section 3(3)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
 </details>
 
@@ -8722,7 +8712,7 @@ Signed in the presence of—
 
 [s 150](#DLM309641)
 
-![Sample ballot paper - see page source for all words appearing on it](87-electoral-act-1993/electoralsch2form11.jpg) OFFICIAL MARK<br>\[Consecutive Number\]<br>YOU HAVE 2 VOTES<br>PARTY VOTE<br>Explanation This vote decides the share of seats which each of the parties listed below will have in Parliament. Vote by putting a tick in the circle immediately after the party you choose.<br>Vote for only one party<br>Vote here<br>LABOUR<br>ACT NEW ZEALAND<br>NATIONAL<br>ALLIANCE<br>THE GREENS, THE GREEN PARTY OF AOTEAROA/NEW ZEALAND<br>NZ FIRST<br>ROC<br>CHRISTIAN DEMOCRATS<br>UNITED NZ<br>CHRISTIAN HERITAGE PARTY OF NEW ZEALAND<br>McGILLICUDDY SERIOUS<br>TE TAWHARAU<br>REPUBLICAN PARTY<br>DEMOCRATS<br>ADVANCE NZ<br>CONSERVATIVE<br>SOCIAL DEMOCRATS<br>SUPERANNUITANTS PARTY<br>\[Insert party logo (if registered) to the left of the name of the party.\]<br>ELECTORATE VOTE<br>Explanation This vote decides the candidate who will be elected Member of Parliament for the \[insert name\] ELECTORATE. Vote by putting a tick in the circle immediately before the candidate you choose.<br>Vote for only one candidate<br>Vote here<br>ALLEN, Fred LABOUR<br>BARKER, Mary ACT NEW ZEALAND<br>DENIS, Alistair NATIONAL<br>ELLIS, John ALLIANCE<br>GREIG, Tony THE GREENS, THE GREEN PARTY OF AOTEAROA/NEW ZEALAND<br>ILLOTT, Anne NZ FIRST<br>MARTIN, Hamish ROC<br>NEMETH, Elizabeth CHRISTIAN DEMOCRATS<br>OSBERT, Sebastian UNITED NZ<br>PEOPLES, Wendy CHRISTIAN HERITAGE PARTY OF NEW ZEALAND<br>QUENTIN, Oliver McGILLICUDDY SERIOUS<br>RAWIRI, Whare TE TAWHARAU<br>ROSS, Arthur REPUBLICAN PARTY<br>RUSCOE, Noel DEMOCRATS<br>SMITH, Eugene INDEPENDENT<br>TUPLIP, Belinda ADVANCE NZ<br>\[Insert party logo (if registered) to the right of the name of the candidate.\]<br>Final Directions<br>- 1. If you spoil this ballot paper, return it to the officer who issued it and apply for a new ballot paper.<br>- 2. After voting, fold this ballot paper so that its contents cannot be seen and place it in the ballot box.<br>- 3. You must not take this ballot paper out of the polling booth.
+![Image](87-electoral-act-1993/electoralsch2form11.jpg)
 
 |  |
 | --- |
@@ -8741,7 +8731,7 @@ Signed in the presence of—
 
 [s 150(18)](#DLM309641)
 
-![Sample ballot paper - top - see page source for all words appearing on it](87-electoral-act-1993/electoralsch2form12g1v2.jpg) Official Mark<br>\[Consecutive Number\]
+![Image](87-electoral-act-1993/electoralsch2form12g1v2.jpg)
 
 ###### **Election of member of Parliament for the** \[*insert name*\] **Electorate**
 
@@ -8749,7 +8739,7 @@ Signed in the presence of—
 
 Vote by putting a tick in the circle immediately before the name of the candidate you choose.
 
-![Sample ballot paper - bottom - see page source for all words appearing on it](87-electoral-act-1993/electoralsch2form12g2.jpg) Vote here<br>Vote for only one candidate<br>ARNOLD, Kristeena Wendy Jane<br>LABOUR<br>BABBINGTON, Santaana<br>NEW ZEALAND PARTY<br>CHRISTENSEN, Christopher<br>INDEPENDENT<br>HIGGINSON, Florence Joan<br>McGILLICUDDY SERIOUS<br>NIGHTINGALE, Kenneth<br>DEMOCRATS<br>O’SULLIVAN, Samantha<br>NATIONAL<br>PHILLIPS, Joshua<br>NEW LABOUR<br>SEARANKE, John<br>MANA MOTUHAKE<br>SHAW, Denis<br>IMPERIAL BRITISH CONSERVATIVE<br>Final directions<br>- (1.) If you spoil this ballot paper, return it to the officer who issued it and apply for a new ballot paper.<br>- (2.) After voting, fold this ballot paper so that its contents cannot be seen and place it in the ballot box.<br>- (3.) You must not take this ballot paper out of the polling booth.
+![Image](87-electoral-act-1993/electoralsch2form12g2.jpg)
 
 |  |
 | --- |
@@ -8768,7 +8758,7 @@ Vote by putting a tick in the circle immediately before the name of the candidat
 
 [s 150(14)](#DLM309641)
 
-![Image](87-electoral-act-1993/electoralsch2form13.jpg) Consecutive No<br>No on Roll:<br>(To be entered here only)<br>Page No Line No<br>Initials of Issuing Officer
+![Image](87-electoral-act-1993/electoralsch2form13.jpg)
 
 <details><summary>Amendment history</summary>
 
@@ -8897,7 +8887,7 @@ Dated at \_\_\_\_  this \_\_\_\_  day of \_\_\_\_  19 \_\_\_\_ .
 
 #### Acts and Regulations Publication Act 1989 (1989 No 142) (RS Vol 26, p 358)
 
-[Section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).*
 
 <a id="DLM1430151"></a>
 
@@ -8909,7 +8899,7 @@ Dated at \_\_\_\_  this \_\_\_\_  day of \_\_\_\_  19 \_\_\_\_ .
 
 #### Criminal Justice Act 1985 (1985 No 120)
 
-So much of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) as relates to the Electoral Act 1956.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md).*
 
 <a id="DLM1430153"></a>
 
@@ -9003,13 +8993,13 @@ So much of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 #### Foreign Affairs Act 1988 (1988 No 159)
 
-So much of the [Schedule](../1988/159-external-relations-act-1988.md#DLM138747) as relates to the Electoral Act 1956.
+*Amendment(s) incorporated in the [Act(s)](../1988/159-external-relations-act-1988.md#DLM138747).*
 
 <a id="DLM1430176"></a>
 
 #### Immigration Act 1987 (1987 No 74)
 
-So much of [Schedule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) as relates to the Electoral Act 1956.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).*
 
 <a id="DLM1430177"></a>
 
@@ -9021,13 +9011,13 @@ So much of [Schedule 4](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 #### Public Finance Act 1989 (1989 No 44)
 
-So much of [Schedule 1](../1989/44-public-finance-act-1989.md#DLM163182) as relates to the Electoral Act 1956.
+*Amendment(s) incorporated in the [Act(s)](../1989/44-public-finance-act-1989.md#DLM163182).*
 
 <a id="DLM1430179"></a>
 
 #### State-Owned Enterprises Act 1986 (1986 No 124)
 
-So much of [Schedule 3](../1986/124-state-owned-enterprises-act-1986.md#DLM98662) as relates to the Electoral Act 1956.
+*Amendment(s) incorporated in the [Act(s)](../1986/124-state-owned-enterprises-act-1986.md#DLM98662).*
 
 <details><summary>Amendment history</summary>
 
@@ -9037,63 +9027,11 @@ So much of [Schedule 3](../1986/124-state-owned-enterprises-act-1986.md#DLM98662
 
 </details>
 
-**Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008**
-
-2008-07-24
-
-see section 2
-
-<a id="DLM1500902"></a>
-
-#### 1 Title
-
-This Act is the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008.
-
-<a id="DLM1500903"></a>
-
-#### 2 Commencement
-
-This Act comes into force 6 months after the date on which it receives the Royal assent.
-
-## Part 2 Amendments to other enactments
-
-<a id="DLM1500904"></a>
-
-#### 47 Amendments to other Acts
-
-The Acts specified in [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) are amended in the manner set out in that schedule.
-
-## Schedule 3 Amendments to other Acts
-
-[s 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
-
-#### Electoral Act 1993 (1993 No 87)
-
-Definition of **Registrar of Births and Deaths** in [section 3(1)](#DLM307525): omit “Births, Deaths, and Marriages Registration Act 1995” and substitute “Births, Deaths, Marriages, and Relationships Registration Act 1995”.
-
-[Section 92(1)](#DLM308887): omit “of Births and Deaths” and substitute “appointed under section 79(1) of the Births, Deaths, Marriages, and Relationships Registration Act 1995”.
-
-[Section 92(2)](#DLM308887): omit “of Births and Deaths” and substitute “appointed under section 79(1) of the Births, Deaths, Marriages, and Relationships Registration Act 1995”.
-
-[Section 93(2)](#DLM308891): omit “Births, Deaths, and Marriages Registration Act 1995” and substitute “Births, Deaths, Marriages, and Relationships Registration Act 1995”.
-
-[Section 93(4)](#DLM308891): omit “Births, Deaths, and Marriages Registration Act 1995” and substitute “Births, Deaths, Marriages, and Relationships Registration Act 1995”.
-
-[Section 94(1)](#DLM308898): omit “section 21 of the Births, Deaths, and Marriages Registration Act 1995” and substitute “section 21B of the Births, Deaths, Marriages, and Relationships Registration Act 1995”.
-
-[Section 94(2)](#DLM308898): insert “appointed under section 79(1) of the Births, Deaths, Marriages, and Relationships Registration Act 1995” after “Registrar-General”.
-
-[Section 145(2)(a)](#DLM309600): omit “Births, Deaths, and Marriages Registration Act 1995” and substitute “Births, Deaths, Marriages, and Relationships Registration Act 1995 or an earlier corresponding provision”.
-
-[Section 145(2)(d)](#DLM309600): repeal and substitute:
-
-> - (d) the name which was adopted by the candidate through a name change registered under section 21B of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (or an earlier corresponding provision) before the period of 12 months ending with the day on which the nomination paper is lodged with the Returning Officer and which was used by the candidate throughout that period.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Electoral Act 1993. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electoral Act 1993. The reprint incorporates all the amendments to the Act as at 24 January 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -9135,6 +9073,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
