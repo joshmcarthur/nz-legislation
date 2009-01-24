@@ -2,6 +2,7 @@
 title: "Births and Deaths Registration (Forms) Regulations 1953"
 work: "secondary-legislation/pco-drafted/1953/69"
 number: "SR 1953/69"
+made: "1953-06-17"
 gazetted: "1953-06-18"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "1953-06-18"
 
 # Births and Deaths Registration (Forms) Regulations 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1953/69-births-and-deaths-registration-forms-regulations-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1953/69-births-and-deaths-registration-forms-regulations-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1953/69-births-and-deaths-registration-forms-regulations-1953.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1953/69/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1953/69-births-and-deaths-registration-forms-regulations-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1953/69-births-and-deaths-registration-forms-regulations-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1953/69-births-and-deaths-registration-forms-regulations-1953.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1953/69/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 January 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Department of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Births and Deaths Registration (Forms) Regulations 1953: revoked, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+
+</details>
 
 PURSUANT to the Births and Deaths Registration Act 1951, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -178,3 +191,17 @@ The effect of the amendment made by regulation [3](#DLM6335) is to permit the Re
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 18 June 1953.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Births and Deaths Registration (Forms) Regulations 1953. It incorporates all the amendments to the regulations as at 24 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
