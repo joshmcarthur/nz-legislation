@@ -9,9 +9,15 @@ assent: "1981-01-21"
 
 # Family Proceedings Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 January 2009
 
 **Assent:** 21 January 1981
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice and the Department for Courts
 
@@ -3434,7 +3440,7 @@ In this Part of this Act, a reference to a parent of a child includes a referenc
 - (a) A Court has declared him to be the father of the child; or
 - (b) A Court has appointed him to be a guardian of the child, or has declared him to be a guardian of the child, by reason of being a parent of the child; or
 - (c) A Court has, before or at the time of making a maintenance order against him, made a paternity order against him; or
-- (d) His name has at any time been entered pursuant to the Births and Deaths Registration Act 1951 in the Register of Births as the father of the child; or
+- (d) His name has at any time been entered pursuant to the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) in the Register of Births as the father of the child; or
 - (e) He has been declared to be the father of the child by an order made in a country outside New Zealand (being an order to which this section applies pursuant to subsection [(2)](#DLM41473) of this section); or
 - (f) He has, in any proceedings before the Court, or in writing signed by him, acknowledged that he is the father of the child.
 
@@ -3447,6 +3453,7 @@ In this Part of this Act, a reference to a parent of a child includes a referenc
 - Sections 145 and 146 were substituted, as from 1 July 1992, and sections 145A to 145J inserted, as from 1 July 1992, by section 21 Family Proceedings Amendment Act 1991 (1991 No 144).
 - Subsection (1) was amended, as from 26 April 2005, by section [44(1)](../2004/102-civil-union-act-2004.md#DLM323481) Civil Union Act 2004 (2004 No 102) by inserting the words “or civil union” after the word “marriage”.
 - Subsection (1) was amended, as from 26 April 2005, by section [44(2)](../2004/102-civil-union-act-2004.md#DLM323481) Civil Union Act 2004 (2004 No 102) by inserting the words “, or in a civil union with,” after the words “married to” in both places where they appear.
+- Section 145D(1)(d): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
 
@@ -4617,3 +4624,17 @@ Section [189(3)](#DLM42213)
 - 1974, No 83—The Domestic Proceedings Amendment Act 1974.
 - 1975, No 70—The Domestic Proceedings Amendment Act 1975.
 - 1976, No 87—The Domestic Proceedings Amendment Act 1976.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Family Proceedings Act 1980. It incorporates all the amendments to the Act as at 24 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
