@@ -9,9 +9,15 @@ assent: "1977-12-01"
 
 # Citizenship Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/61-citizenship-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/61-citizenship-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/61-citizenship-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/61/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/61-citizenship-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/61-citizenship-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/61-citizenship-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/61/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 January 2009
 
 **Assent:** 1 December 1977
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Internal Affairs
 
@@ -755,7 +761,7 @@ A person who ceases to be a New Zealand citizen shall not thereby be discharged 
 
 (5) The Secretary may disclose citizenship information to the chief executive only in accordance with Schedule [4](#DLM444014) and an agreement entered into under subsection [(2)](#DLM444014).
 
-(5A) Despite anything in this section, the Secretary may disclose information about a person's citizenship status or the citizenship status of a person's parent or parents to the Registrar-General appointed under section [79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) for the purpose of recording that person's citizenship status on his or her birth record.
+(5A) Despite anything in this section, the Secretary may disclose information about a person's citizenship status or the citizenship status of a person's parent or parents to the Registrar-General appointed under section [79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 for the purpose of recording that person's citizenship status on his or her birth record.
 
 (6) In this section,—
 
@@ -773,6 +779,7 @@ A person who ceases to be a New Zealand citizen shall not thereby be discharged 
 
 - Section 26A was inserted, as from 27 September 2001, by section [3](../2001/58-citizenship-amendment-act-2001.md#DLM110985) Citizenship Amendment Act 2001 (2001 No 58).
 - Subsection (5A) was inserted, as from 21 April 2005, by section [12(2)](../2005/43-citizenship-amendment-act-2005.md#DLM346757) Citizenship Amendment Act 2005 (2005 No 43).
+- Section 26A(5A): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
 
@@ -966,7 +973,7 @@ s [26A](#DLM444014)
 | --- | --- |
 | **Specified agency** | **Purpose** |
 | Department of Internal Affairs | To verify whether a person is eligible to hold a New Zealand passport |
-| Registrar-General appointed under section [79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) | For the Registrar-General to he satisfied whether or not a person is a New Zealand citizen |
+| Registrar-General appointed under section [79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 | For the Registrar-General to he satisfied whether or not a person is a New Zealand citizen |
 | Department of Inland Revenue | To verify the identity of a person to establish— |
 |  | (a) the tax file number of the person: |
 |  | (b) the details of an applicant for child support |
@@ -980,8 +987,23 @@ s [26A](#DLM444014)
 
 <details><summary>Amendment history</summary>
 
+- The item relating to the Registrar-General appointed under section 79(1) of the Births, Deaths, and Marriages Registration Act 1995 was inserted, as from 21 April 2005, by section [15](../2005/43-citizenship-amendment-act-2005.md#DLM346763) Citizenship Amendment Act 2005 (2005 No 43).
+- Schedule 4 Registrar-General: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - The item relating to the Department of Work and Income was substituted, as from 19 December 2002, by section [3(1)](../2002/62-citizenship-amendment-act-2002.md#DLM167883) Citizenship Amendment Act 2002 (2002 No 62).
 - The item relating to the Ministry of Education was inserted, as from 19 December 2002, by section [3(2)](../2002/62-citizenship-amendment-act-2002.md#DLM167883) Citizenship Amendment Act 2002 (2002 No 62).
-- The item relating to the Registrar-General appointed under section 79(1) of the Births, Deaths, and Marriages Registration Act 1995 was inserted, as from 21 April 2005, by section [15](../2005/43-citizenship-amendment-act-2005.md#DLM346763) Citizenship Amendment Act 2005 (2005 No 43).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Citizenship Act 1977. It incorporates all the amendments to the Act as at 24 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
