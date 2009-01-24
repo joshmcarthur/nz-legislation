@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2008
+**Version as at:** 24 January 2009
 
 **Assent:** 29 August 2006
 
@@ -166,7 +166,7 @@ In this Act, unless the context otherwise requires,—
 - (a) includes a part of a person (whether or not the person's identity is known when the part is discovered or is later determined)—
   - (i) without which no person can live; or
   - (ii) discovered in such circumstances or such a state that it is probable that the person is dead; and
-- (b) does not include a dead foetus or a still-born child (as those terms are defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995); and
+- (b) does not include a dead foetus or a still-born child (as those terms are defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995); and
 - (c) for the purposes of an authorisation for release under [section 42](#DLM377576), does not include any body part or bodily sample retained in accordance with [section 48(2)](#DLM377582)
 
 **body part**, in relation to a body,—
@@ -267,6 +267,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 9 **body** paragraph (b): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 9 **other investigating authority** paragraph (i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 9 **other investigating authority** paragraph (l): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 
@@ -337,7 +338,7 @@ This Act binds the Crown.
 
 **For which no doctor's certificate given**
 
-- (b) every death in respect of which no doctor has given a doctor's certificate (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995):
+- (b) every death in respect of which no doctor has given a doctor's certificate (as defined in [section 2(1)](../1964/75-burial-and-cremation-act-1964.md#DLM355084) of the Burial and Cremation Act 1964):
 
 **During medical, surgical, or dental operation, treatment, etc**
 
@@ -371,6 +372,12 @@ This Act binds the Crown.
 (3) Subsection (1)(e) and (f) and (h) to (j) apply to a death whether or not it occurred in the institution, residence, hospital, facility, or prison concerned.
 
 1988 No 111 [ss 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md), [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1)(b): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+
+</details>
 
 <a id="DLM377533"></a>
 
@@ -1255,7 +1262,7 @@ A coroner who opens an inquiry under any of [sections 60](#DLM377596), [62](#DLM
 
 (3) A coroner who has under subsection (2) postponed or adjourned an inquiry must not open or proceed with it until criminal proceedings against the person have been finally concluded (as defined in subsection (6)).
 
-(4) Subsections (2) and (3) do not limit or affect [sections 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) and [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995 (which require the coroner to notify a Registrar of the death).
+(4) Subsections (2) and (3) do not limit or affect [sections 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) and [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (which require the coroner to notify a Registrar of the death).
 
 (5) Despite subsection (3), a coroner who has under subsection (2) postponed or adjourned an inquiry may later open or resume it if satisfied that—
 
@@ -1265,6 +1272,12 @@ A coroner who opens an inquiry under any of [sections 60](#DLM377596), [62](#DLM
 (6) Criminal proceedings are **finally concluded** for the purposes of this section if no appeal (or, as the case requires, no further appeal) can be made in the course of the proceedings unless the High Court, Court of Appeal, or Supreme Court grants an extension of time.
 
 1988 No 111 [s 28(1), (2), (4), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 68(4): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+
+</details>
 
 <a id="DLM377807"></a>
 
@@ -2795,7 +2808,7 @@ Heading to [section 19](../2004/59-visiting-forces-act-2004.md#DLM302835): omit 
 
 ### 1 General
 
-This is a reprint of the Coroners Act 2006. The reprint incorporates all the amendments to the Act as at 1 November 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Coroners Act 2006. The reprint incorporates all the amendments to the Act as at 24 January 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2837,6 +2850,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
