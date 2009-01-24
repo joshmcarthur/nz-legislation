@@ -9,17 +9,19 @@ assent: "2003-04-09"
 
 # Social Workers Registration Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2007
+**Version as at:** 24 January 2009
 
 **Assent:** 9 April 2003
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 2
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-The Parliament of New Zealand enacts as follows:
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Social Development.
 
 <a id="DLM189918"></a>
 
@@ -35,12 +37,19 @@ This Act is the Social Workers Registration Act 2003.
 
 #### 2 Commencement
 
-(1) Sections [6 to 149](#DLM189970) and the schedules come into force on a date appointed by the Governor-General by Order in Council; and—
+(1) [Sections 6 to 149](#DLM189970) and the schedules come into force on a date appointed by the Governor-General by Order in Council; and—
 
 - (a) different dates may be appointed for different provisions; but
-- (b) the date appointed for any of sections [97 to 113](#DLM190283) or for Schedule [1](#DLM190656) must be no later than the day 12 months after the date on which this Act receives the Royal assent.
+- (b) the date appointed for any of [sections 97 to 113](#DLM190283) or for [Schedule 1](#DLM190656) must be no later than the day 12 months after the date on which this Act receives the Royal assent.
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): sections 97 to 113, 137, 141 to 149, Schedule 1, and Schedule 3 (except for the provision relating to the Health and Disability Commissioner Act 1994) brought into force, on 1 November 2003, by the [Social Workers Registration Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/250-social-workers-registration-act-commencement-order-2003.md#DLM211956) (SR 2003/250).
+- Section 2(1): so much of the Act as not in force immediately before the close of 30 September 2004 brought into force, on 1 October 2004, by the [Social Workers Registration Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/250-social-workers-registration-act-commencement-order-2003.md#DLM211956) (SR 2003/250).
+
+</details>
 
 <a id="DLM189921"></a>
 
@@ -51,7 +60,7 @@ The purpose of this Act is—
 - (a) to protect the safety of members of the public, by prescribing or providing for mechanisms to ensure that social workers are—
   - (i) competent to practise; and
   - (ii) accountable for the way in which they practise; and
-- (b) for the purposes of paragraph [(a)](#DLM189921), to create a framework for the registration of social workers in New Zealand, and—
+- (b) for the purposes of paragraph (a), to create a framework for the registration of social workers in New Zealand, and—
   - (i) establish a board to register social workers, and provide for its powers; and
   - (ii) establish a tribunal to consider complaints about registered social workers; and
 - (c) to provide for the Board to promote the benefits of registration of social workers—
@@ -65,59 +74,59 @@ The purpose of this Act is—
 
 In this Act, unless the context otherwise requires,—
 
-**Board** means the Social Workers Registration Board established by section [97](#DLM190283)
+**Board** means the Social Workers Registration Board established by [section 97](#DLM190283)
 
-**certificate of registration** means a certificate given under section [20](#DLM189987)
+**certificate of registration** means a certificate given under [section 20](#DLM189987)
 
-**code of conduct** means the code issued and maintained under section [105](#DLM190295)
+**code of conduct** means the code issued and maintained under [section 105](#DLM190295)
 
-**competence assessment** means an assessment set under section [42](#DLM190214)
+**competence assessment** means an assessment set under [section 42](#DLM190214)
 
 **direction** means written direction
 
-**Director of Proceedings** means the person for the time being designated under section [15(1)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333926) of the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) as the Director of Proceedings
+**Director of Proceedings** means the person for the time being designated under [section 15(1)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333926) of the Health and Disability Commissioner Act 1994 as the Director of Proceedings
 
-**Health and Disability Commissioner** means the Health and Disability Commissioner appointed under section [8](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333898) of the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583)
+**Health and Disability Commissioner** means the Health and Disability Commissioner appointed under [section 8](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333898) of the Health and Disability Commissioner Act 1994
 
 **health services or disability services** means health services or disability services within the meaning of the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583)
 
 **limited registration** means provisional or temporary registration
 
-**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section [114(1)(a)](48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the [Health Practitioners Competence Assurance Act 2003](48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of the profession of medicine.
-
-<details><summary>Amendment history</summary>
-
-- medical practitioner: this definition was substituted, as from 18 September 2004, by section [175(1)](48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
-
-</details>
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
-**particular condition**, in relation to a registered social worker, means a condition that is not a condition adopted under section [29](#DLM189998) in respect of all practising certificates, or the practising certificates of all registered social workers of a description that includes the social worker
+**particular condition**, in relation to a registered social worker, means a condition that is not a condition adopted under [section 29](#DLM189998) in respect of all practising certificates, or the practising certificates of all registered social workers of a description that includes the social worker
 
-**practising certificate** —
+**practising certificate**—
 
-- (a) means a practising certificate issued under section [28(1)](#DLM189997) or section [33(3)(b)](#DLM190202); and
-- (b) includes an interim practising certificate issued under section [33(3)(a)](#DLM190202) or section [37](#DLM190206)
+- (a) means a practising certificate issued under [section 28(1)](#DLM189997) or [section 33(3)(b)](#DLM190202); and
+- (b) includes an interim practising certificate issued under [section 33(3)(a)](#DLM190202) or [section 37](#DLM190206)
 
 **recognised New Zealand qualification** means a New Zealand educational qualification for the time being recognised by the Board as appropriate for social workers working in New Zealand
 
-**Register** means the register of social workers kept under section [121](#DLM190618)
+**Register** means the register of social workers kept under [section 121](#DLM190618)
 
-**registered social worker** means a person in respect of whom the information stated in section [123(1)](#DLM190620) is entered in the Register
+**registered social worker** means a person in respect of whom the information stated in [section 123(1)](#DLM190620) is entered in the Register
 
-**Registrar** means the Registrar of the Register of Social Workers for the time being holding office under section [137(1)](#DLM190636)
+**Registrar** means the Registrar of the Register of Social Workers for the time being holding office under [section 137(1)](#DLM190636)
 
-**registration** means the entry in the Register of the information stated in section [123(1)](#DLM190620) in respect of a person; and **re-registration** has a corresponding meaning
+**registration** means the entry in the Register of the information stated in [section 123(1)](#DLM190620) in respect of a person; and **re-registration** has a corresponding meaning
 
-**transition day** means the day 6 months after the commencement of Parts [2 to 4](#DLM189968)
+**transition day** means the day 6 months after the commencement of [Parts 2 to 4](#DLM189968)
 
-**Tribunal** means the Social Workers Complaints and Disciplinary Tribunal established by section [114](#DLM190609)
+**Tribunal** means the Social Workers Complaints and Disciplinary Tribunal established by [section 114](#DLM190609)
 
 **working day** means a day that—
 
 - (a) is not Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, Labour Day, or the Sovereign's birthday; and
 - (b) does not fall in a period commencing on 20 December in one year and ending with 15 January in the next year.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **medical practitioner**: substituted, on 18 September 2004, by [section 175(1)](48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+
+</details>
 
 <a id="DLM189967"></a>
 
@@ -137,10 +146,10 @@ This Act binds the Crown.
 
 A person who has a recognised New Zealand qualification is entitled to be registered if the Board is satisfied—
 
-- (a) that his or her competence to practise social work has been found satisfactory under Part [3](#DLM190207); and
+- (a) that his or her competence to practise social work has been found satisfactory under [Part 3](#DLM190207); and
 - (b) that he or she is a fit and proper person to practise social work; and
 - (c) that (whether because of the inclusion of an appropriate component in that qualification, or as a result of his or her satisfactory completion of a separate course or courses of training) he or she—
-  - (i) is competent to practise social work with Maori; and
+  - (i) is competent to practise social work with Māori; and
   - (ii) is competent to practise social work with different ethnic and cultural groups in New Zealand; and
 - (d) that he or she has enough practical experience in practising social work.
 
@@ -151,17 +160,17 @@ A person who has a recognised New Zealand qualification is entitled to be regist
 A person who does not have a recognised New Zealand qualification is entitled to be registered if the Board is satisfied that—
 
 - (a) he or she has an overseas qualification equivalent to a recognised New Zealand qualification (except to the extent that it may not include a component whose satisfactory completion ensures that its holder—
-  - (i) is competent to practise social work with Maori; and
+  - (i) is competent to practise social work with Māori; and
   - (ii) is competent to practise social work with different ethnic and cultural groups in New Zealand); and
 - (b) either—
   - (i) he or she is registered or licensed as a social worker, or as the practitioner of a profession equivalent to that of a social worker, in a State other than New Zealand (whether the State in which the equivalent qualification was obtained or some other State); or
   - (ii) there are good reasons for his or her not being so registered or licensed; and
 - (c) he or she has satisfactorily completed a course or courses of training ensuring that he or she—
-  - (i) is competent to practise social work with Maori; and
+  - (i) is competent to practise social work with Māori; and
   - (ii) is competent to practise social work with different ethnic and cultural groups in New Zealand; and
 - (d) he or she can speak and write English reasonably effectively, and understand spoken and written English reasonably well; and
 - (e) he or she has enough practical experience in practising social work; and
-- (f) his or her competence to practise social work has been found satisfactory under Part [3](#DLM190207); and
+- (f) his or her competence to practise social work has been found satisfactory under [Part 3](#DLM190207); and
 - (g) he or she is a fit and proper person to practise social work; and
 - (h) he or she intends to live and practise social work in New Zealand.
 
@@ -176,13 +185,13 @@ A person who does not have a recognised New Zealand qualification is entitled to
 (2) The application must be accompanied by—
 
 - (a) the application fee (if any) set by the Board; and
-- (b) any evidence of the matters referred to in section [6](#DLM189970) or section [7](#DLM189971) the Board requires.
+- (b) any evidence of the matters referred to in [section 6](#DLM189970) or [section 7](#DLM189971) the Board requires.
 
-(3) The application may be accompanied by any other material relating to the matters referred to in section [6](#DLM189970) or section [7](#DLM189971) the applicant wishes.
+(3) The application may be accompanied by any other material relating to the matters referred to in [section 6](#DLM189970) or [section 7](#DLM189971) the applicant wishes.
 
 (4) Promptly after receiving a valid application for registration, the Registrar must give it to the Board.
 
-(5) Sections [84(4)](#DLM190267) and [139(1)](#DLM190640) override subsection [(4)](#DLM189973).
+(5) [Sections 84(4)](#DLM190267) and [139(1)](#DLM190640) override subsection (4).
 
 <a id="DLM189974"></a>
 
@@ -204,9 +213,9 @@ Promptly after receiving a valid application for registration from the Registrar
 - (a) must always be registered subject to conditions appropriate to his or her circumstances; and
 - (b) may also be registered subject to restrictions.
 
-(2) The duration of any period of provisional registration of a person to whom section [14(2)](#DLM189980) applies (or of any period for which the provisional registration of such a person is renewed) must be such that, when it is added to the duration of any previous period or periods of provisional registration of the person, the total is no more than 8 years.
+(2) The duration of any period of provisional registration of a person to whom [section 14(2)](#DLM189980) applies (or of any period for which the provisional registration of such a person is renewed) must be such that, when it is added to the duration of any previous period or periods of provisional registration of the person, the total is no more than 8 years.
 
-(3) The duration of any period of provisional registration of a person to whom section [14(2)](#DLM189980) does not apply (or of any period for which the provisional registration of such a person is renewed)—
+(3) The duration of any period of provisional registration of a person to whom [section 14(2)](#DLM189980) does not apply (or of any period for which the provisional registration of such a person is renewed)—
 
 - (a) must be no more than 2 years; and
 - (b) must be such that, when it is added to the duration of any previous period or periods of limited registration of the person, the total is no more than 8 years.
@@ -231,7 +240,7 @@ Promptly after receiving a valid application for registration from the Registrar
 
 #### 12 Criteria for full registration
 
-The Board must decide that the applicant should be registered fully if, and only if, he or she meets the criteria in section [6](#DLM189970) or section [7](#DLM189971).
+The Board must decide that the applicant should be registered fully if, and only if, he or she meets the criteria in [section 6](#DLM189970) or [section 7](#DLM189971).
 
 <a id="DLM189979"></a>
 
@@ -242,13 +251,13 @@ The Board must decide that the applicant should be registered fully if, and only
 - (a) he or she has neither a recognised New Zealand qualification nor an overseas qualification equivalent to a recognised New Zealand qualification; but
 - (b) the Board is satisfied that—
   - (i) his or her practical experience in practising social work in New Zealand is enough to compensate for the lack of such a qualification; and
-  - (ii) his or her competence to practise social work has been found satisfactory under Part [3](#DLM190207); and
+  - (ii) his or her competence to practise social work has been found satisfactory under [Part 3](#DLM190207); and
   - (iii) he or she is a fit and proper person to practise social work; and
   - (iv) that (whether as a result of his or her satisfactory completion of a course or courses of training, or because his or her practical experience in practising social work in New Zealand is enough to compensate for not having completed such a course) he or she—
-    - (A) is competent to practise social work with Maori; and
+    - (A) is competent to practise social work with Māori; and
     - (B) is competent to practise social work with different ethnic and cultural groups in New Zealand.
 
-(2) Subsection [(1)](#DLM189979) overrides section [12](#DLM189978).
+(2) Subsection (1) overrides [section 12](#DLM189978).
 
 <a id="DLM189980"></a>
 
@@ -256,15 +265,12 @@ The Board must decide that the applicant should be registered fully if, and only
 
 (1) The Board must decide that the applicant should be registered provisionally if, and only if, satisfied—
 
-- (a) that the applicant's competence to practise social work has been found satisfactory under Part [3](#DLM190207); and
-- (b) that he or she is a fit and proper person to practise social work, meets some of the other criteria in section [6](#DLM189970) or section [7](#DLM189971), and—
+- (a) that the applicant's competence to practise social work has been found satisfactory under [Part 3](#DLM190207); and
+- (b) that he or she is a fit and proper person to practise social work, meets some of the other criteria in [section 6](#DLM189970) or [section 7](#DLM189971), and—
   - (i) is in the process of working towards meeting the rest of them; or
-  - (ii) if in the Board's opinion subsection [(2)](#DLM189980) applies to him or her, intends to work towards meeting the rest of them within a time frame set by the Board; and
+  - (ii) if in the Board's opinion subsection (2) applies to him or her, intends to work towards meeting the rest of them within a time frame set by the Board; and
 - (c) in the case of an applicant who has previously held a provisional certificate of registration, that he or she—
-  - (i) has already made satisfactory progress in working towards
-
-  meeting all the criteria in section [6](#DLM189970) or section [7](#DLM189971); or
-
+  - (i) has already made satisfactory progress in working towards meeting all the criteria in [section 6](#DLM189970) or [section 7](#DLM189971); or
   - (ii) has good reasons for not having made satisfactory progress in doing so.
 
 (2) This subsection applies to an applicant for registration if—
@@ -272,7 +278,7 @@ The Board must decide that the applicant should be registered fully if, and only
 - (a) he or she applied for registration within 3 months after the commencement of this section; and
 - (b) immediately before that commencement, he or she was practising social work, in any occupation or profession, in New Zealand.
 
-(3) The Board may consult an applicant's employer before setting a time frame under subsection [(1)(b)(ii)](#DLM189980).
+(3) The Board may consult an applicant's employer before setting a time frame under subsection (1)(b)(ii).
 
 <a id="DLM189981"></a>
 
@@ -289,9 +295,9 @@ The Board must decide that the applicant should be registered temporarily if, an
 
 #### 16 Applications by certain people previously registered
 
-(1) If the Tribunal has under section [84(1)(b)](#DLM190267) imposed conditions that a person must meet before being re-registered, the Board must not decide that the person should be registered unless satisfied that he or she has met the conditions.
+(1) If the Tribunal has under [section 84(1)(b)](#DLM190267) imposed conditions that a person must meet before being re-registered, the Board must not decide that the person should be registered unless satisfied that he or she has met the conditions.
 
-(2) Subsection [(1)](#DLM189982) overrides sections [6](#DLM189970), [7](#DLM189971), and [12 to 15](#DLM189978).
+(2) Subsection (1) overrides [sections 6](#DLM189970), [7](#DLM189971), and [12 to 15](#DLM189978).
 
 <a id="DLM189983"></a>
 
@@ -379,9 +385,9 @@ Promptly after the Board has decided that a person should not be registered, the
 - (a) renew the registration until a day (not more than 6 months after the day on which it would otherwise expire) stated in the notice; and
 - (b) give a further certificate of registration.
 
-(3) Subsection [(2)](#DLM189990) does not apply to a registered social worker whose registration is suspended.
+(3) Subsection (2) does not apply to a registered social worker whose registration is suspended.
 
-(4) Subsection [(2)](#DLM189990) is subject to subsection [(3)](#DLM189990), and to sections [10(2)](#DLM189975) and [139(1)](#DLM190640).
+(4) Subsection (2) is subject to subsection (3), and to [sections 10(2)](#DLM189975) and [139(1)](#DLM190640).
 
 <a id="DLM189991"></a>
 
@@ -389,14 +395,14 @@ Promptly after the Board has decided that a person should not be registered, the
 
 (1) The Board must not direct the renewal of provisional registration unless satisfied,—
 
-- (a) in the case of an applicant to whom section [14(2)](#DLM189980) applies, that he or she—
-  - (i) still intends to work towards meeting the criteria in section [6](#DLM189970) or section [7](#DLM189971) within the time frame originally set by the Board; or
-  - (ii) still intends to work towards meeting the criteria in section [6](#DLM189970) or section [7](#DLM189971), but within a time frame longer than that originally set by the Board, and has good reasons for needing the longer time frame; and
-- (b) in any other case, that the applicant is still in the process of working towards meeting the criteria in section [6](#DLM189970) or section [7](#DLM189971), and—
+- (a) in the case of an applicant to whom [section 14(2)](#DLM189980) applies, that he or she—
+  - (i) still intends to work towards meeting the criteria in [section 6](#DLM189970) or [section 7](#DLM189971) within the time frame originally set by the Board; or
+  - (ii) still intends to work towards meeting the criteria in [section 6](#DLM189970) or [section 7](#DLM189971), but within a time frame longer than that originally set by the Board, and has good reasons for needing the longer time frame; and
+- (b) in any other case, that the applicant is still in the process of working towards meeting the criteria in [section 6](#DLM189970) or [section 7](#DLM189971), and—
   - (i) has made satisfactory progress in doing so; or
   - (ii) has good reasons for not having made satisfactory progress in doing so.
 
-(2) The Board must not direct the renewal of temporary registration unless satisfied that the applicant still meets the criteria in section [15](#DLM189981).
+(2) The Board must not direct the renewal of temporary registration unless satisfied that the applicant still meets the criteria in [section 15](#DLM189981).
 
 <a id="DLM189992"></a>
 
@@ -406,7 +412,7 @@ The Board may at any time, in its absolute discretion, cancel a registered socia
 
 - (a) that the registration has been cancelled; and
 - (b) of the reasons for the cancellation; and
-- (c) that the holder is required by section [21(2)(a)](#DLM189988) to surrender his or her certificate of registration.
+- (c) that the holder is required by [section 21(2)(a)](#DLM189988) to surrender his or her certificate of registration.
 
 ### Practising certificates
 
@@ -433,12 +439,12 @@ No registered social worker may be employed or engaged as a social worker unless
 
 #### 27 Effect of making compliant application
 
-(1) If an application for a practising certificate complies with section [26](#DLM189995) and subsection [(3)](#DLM189996) does not apply to the applicant, the applicant must be treated as holding a practising certificate between the time the Registrar receives the application and the earlier of—
+(1) If an application for a practising certificate complies with [section 26](#DLM189995) and subsection (3) does not apply to the applicant, the applicant must be treated as holding a practising certificate between the time the Registrar receives the application and the earlier of—
 
 - (a) the time the Registrar issues a practising certificate to the applicant; and
 - (b) the time the Registrar notifies the applicant in writing that he or she refuses to issue a practising certificate.
 
-(2) If an application for a practising certificate complies with section [26](#DLM189995) but subsection [(3)](#DLM189996) applies to the applicant, the applicant does not hold a practising certificate until the Registrar issues one to him or her.
+(2) If an application for a practising certificate complies with [section 26](#DLM189995) but subsection (3) applies to the applicant, the applicant does not hold a practising certificate until the Registrar issues one to him or her.
 
 (3) This subsection applies to an applicant for a practising certificate if—
 
@@ -452,9 +458,9 @@ No registered social worker may be employed or engaged as a social worker unless
 
 #### 28 Issue of practising certificates
 
-(1) On receiving an application that complies with section [26](#DLM189995), the Registrar must issue a practising certificate to the applicant.
+(1) On receiving an application that complies with [section 26](#DLM189995), the Registrar must issue a practising certificate to the applicant.
 
-(2) Sections [30](#DLM189999) and [139](#DLM190640) override subsection [(1)](#DLM189997).
+(2) [Sections 30](#DLM189999) and [139](#DLM190640) override subsection (1).
 
 <a id="DLM189998"></a>
 
@@ -467,7 +473,7 @@ No registered social worker may be employed or engaged as a social worker unless
 - (a) working under supervision; or
 - (b) continuing professional development.
 
-(3) Subsection [(2)](#DLM189998) does not limit the generality of subsection [(1)](#DLM189998).
+(3) Subsection (2) does not limit the generality of subsection (1).
 
 <a id="DLM189999"></a>
 
@@ -495,7 +501,7 @@ No registered social worker may be employed or engaged as a social worker unless
 
 #### 31 Board to consider certain applications
 
-Promptly after the Registrar refers an application for a practising certificate to the Board, the Board must consider it in the light of the requirements of section [33](#DLM190202), and either—
+Promptly after the Registrar refers an application for a practising certificate to the Board, the Board must consider it in the light of the requirements of [section 33](#DLM190202), and either—
 
 - (a) direct the Registrar to issue a practising certificate to the applicant without particular conditions; or
 - (b) decide to consider whether to direct the Registrar to—
@@ -506,7 +512,7 @@ Promptly after the Registrar refers an application for a practising certificate 
 
 #### 32 Procedure for consideration
 
-(1) Subsections [(2)](#DLM190201) and [(3)](#DLM190201) apply if the Board decides that it should consider whether to direct the Registrar to—
+(1) Subsections (2) and (3) apply if the Board decides that it should consider whether to direct the Registrar to—
 
 - (a) issue a practising certificate subject to particular conditions; or
 - (b) refuse to issue a practising certificate.
@@ -524,7 +530,7 @@ Promptly after the Registrar refers an application for a practising certificate 
 
 (5) A person exercising his or her right to be heard personally is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
 
-(6) The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection [(5)](#DLM190201).
+(6) The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection (5).
 
 <a id="DLM190202"></a>
 
@@ -538,12 +544,12 @@ Promptly after the Registrar refers an application for a practising certificate 
   - (i) to refuse to issue a practising certificate to the applicant until he or she has met conditions stated by the Board (and must also direct the Registrar to issue any practising certificate to the applicant subject to particular conditions), if it is satisfied that the applicant will be competent to practise as a social worker in accordance with his or her registration only subject to those conditions; or
   - (ii) to refuse to issue a practising certificate to the applicant at all.
 
-(2) If the Board gives a direction under subsection [(1)(c)](#DLM190202),—
+(2) If the Board gives a direction under subsection (1)(c),—
 
 - (a) the direction must state the Board's reasons; and
 - (b) the Registrar must give the applicant notice of the direction and reasons.
 
-(3) If the Board gives a direction under subsection [(1)(c)(i)](#DLM190202),—
+(3) If the Board gives a direction under subsection (1)(c)(i),—
 
 - (a) it may also direct the Registrar to issue an interim practising certificate to the applicant; and
 - (b) if the conditions stated by the Board are later met, the Registrar may issue a practising certificate to the applicant and cancel the interim practising certificate.
@@ -556,8 +562,8 @@ Promptly after the Registrar refers an application for a practising certificate 
 
 (2) The period must be stated in the certificate, and must be—
 
-- (a) No longer than 4 months from the day the certificate is issued, in the case of an interim practising certificate; and
-- (b) No longer than 1 year from the day the certificate is issued, in any other case.
+- (a) no longer than 4 months from the day the certificate is issued, in the case of an interim practising certificate; and
+- (b) no longer than 1 year from the day the certificate is issued, in any other case.
 
 (3) If the holder of a practising certificate ceases to be a registered social worker, the certificate is cancelled.
 
@@ -586,12 +592,12 @@ Promptly after the Registrar refers an application for a practising certificate 
 (1) This subsection applies to a practising certificate if—
 
 - (a) it is cancelled or suspended; or
-- (b) it is required for endorsement under Part [3](#DLM190207); or
+- (b) it is required for endorsement under [Part 3](#DLM190207); or
 - (c) its holder's registration is—
-  - (i) cancelled under any of sections [24](#DLM189992), [83(1)(a)(i)](#DLM190266), [127](#DLM190624), [128](#DLM190625), [129](#DLM190627), [131](#DLM190629), [132](#DLM190630), and [133(6)(b)(ii)](#DLM190631); or
-  - (ii) suspended under any of sections [45(1)(b)(ii)](#DLM190217), [49(2)(b)](#DLM190225), [54](#DLM190231), [57(2)(b)(ii)](#DLM190234), [77(1)(a)](#DLM190260), [83(1)(a)(i)](#DLM190266), and [133(6)(b)(i)](#DLM190631).
+  - (i) cancelled under any of [sections 24](#DLM189992), [83(1)(a)(i)](#DLM190266), [127](#DLM190624), [128](#DLM190625), [129](#DLM190627), [131](#DLM190629), [132](#DLM190630), and [133(6)(b)(ii)](#DLM190631); or
+  - (ii) suspended under any of [sections 45(1)(b)(ii)](#DLM190217), [49(2)(b)](#DLM190225), [54](#DLM190231), [57(2)(b)(ii)](#DLM190234), [77(1)(a)](#DLM190260), [83(1)(a)(i)](#DLM190266), and [133(6)(b)(i)](#DLM190631).
 
-(2) If subsection [(1)](#DLM190205) applies to the holder of a practising certificate, he or she (or, in the case of a holder who has died, his or her personal representative) must deliver it to the Registrar within 14 days of receiving from the Registrar notice of the cancellation, suspension, or requirement for endorsement.
+(2) If subsection (1) applies to the holder of a practising certificate, he or she (or, in the case of a holder who has died, his or her personal representative) must deliver it to the Registrar within 14 days of receiving from the Registrar notice of the cancellation, suspension, or requirement for endorsement.
 
 <a id="DLM190206"></a>
 
@@ -599,7 +605,7 @@ Promptly after the Registrar refers an application for a practising certificate 
 
 (1) An interim practising certificate—
 
-- (a) may only be issued pursuant to a direction under section [33(3)(a)](#DLM190202); and
+- (a) may only be issued pursuant to a direction under [section 33(3)(a)](#DLM190202); and
 - (b) may be issued subject to any conditions the Board thinks fit.
 
 (2) An interim practising certificate is cancelled by the issue to its holder of a practising certificate that is not an interim practising certificate.
@@ -609,7 +615,7 @@ Promptly after the Registrar refers an application for a practising certificate 
 - (a) the cancellation of the certificate; and
 - (b) the reasons for the cancellation.
 
-(4) A cancellation under subsection [(3)](#DLM190206) takes effect when the holder receives the notice.
+(4) A cancellation under subsection (3) takes effect when the holder receives the notice.
 
 <a id="DLM190207"></a>
 
@@ -630,9 +636,9 @@ Promptly after the Registrar refers an application for a practising certificate 
   - (i) has the skill and knowledge required to practise social work in accordance with his or her registration (or proposed registration); and
   - (ii) meets the professional standards reasonably to be expected of a registered social worker.
 
-(2) The Board may direct the Registrar to arrange for the applicants for registration to complete competence assessments for the purposes of subsection [(1)(a)](#DLM190209).
+(2) The Board may direct the Registrar to arrange for the applicants for registration to complete competence assessments for the purposes of subsection (1)(a).
 
-(3) Subsection [(1)](#DLM190209) does not prevent the Board, when reviewing under section [39](#DLM190210) a person's competence to practise social work, from concluding, without the person's having completed a competence assessment, that it has no reason to believe that his or her competence may be unsatisfactory.
+(3) Subsection (1) does not prevent the Board, when reviewing under [section 39](#DLM190210) a person's competence to practise social work, from concluding, without the person's having completed a competence assessment, that it has no reason to believe that his or her competence may be unsatisfactory.
 
 <a id="DLM190210"></a>
 
@@ -640,7 +646,7 @@ Promptly after the Registrar refers an application for a practising certificate 
 
 (1) The Board may at any time review a registered social worker's competence to practise social work.
 
-(2) Promptly after being notified of a determination under section [71(1)(a)](#DLM190253) that the Board should review a registered social worker's competence to practise social work, the Board must review his or her competence to practise social work.
+(2) Promptly after being notified of a determination under [section 71(1)(a)](#DLM190253) that the Board should review a registered social worker's competence to practise social work, the Board must review his or her competence to practise social work.
 
 <a id="DLM190211"></a>
 
@@ -654,13 +660,13 @@ Promptly after the Registrar refers an application for a practising certificate 
   - (iii) stating that he or she has a reasonable opportunity to make written submissions and to be heard on the review, either personally or by a representative; and
 - (b) give him or her a reasonable opportunity to make written submissions and to be heard on the review, either personally or by a representative.
 
-(2) A statement under subsection [(1)(a)(i)](#DLM190211) must contain enough detail to inform the social worker clearly of the particular grounds for the review.
+(2) A statement under subsection (1)(a)(i) must contain enough detail to inform the social worker clearly of the particular grounds for the review.
 
 (3) A social worker exercising his or her right to be heard personally is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
 
-(4) The Board may permit a social worker exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection [(3)](#DLM190211).
+(4) The Board may permit a social worker exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection (3).
 
-(5) Except as provided in subsections [(1) to (4)](#DLM190211) and clause [33(1)](#DLM190946) of Schedule 1, the review may be conducted as the Board thinks fit.
+(5) Except as provided in subsections (1) to (4) and [clause 33(1)](#DLM190946) of Schedule 1, the review may be conducted as the Board thinks fit.
 
 <a id="DLM190212"></a>
 
@@ -670,7 +676,7 @@ Promptly after the Registrar refers an application for a practising certificate 
 
 (2) The Board may also direct the Registrar to place conditions on his or her registration, practising certificate, or both.
 
-(3) The Board may give a direction under subsection [(2)](#DLM190212)—
+(3) The Board may give a direction under subsection (2)—
 
 - (a) when directing the Registrar to arrange for the social worker to complete a competence assessment; or
 - (b) at any later time before the social worker has completed a competence assessment.
@@ -727,11 +733,11 @@ The Board must take all practicable steps to ensure that copies of all competenc
 - (a) the day 4 years and 9 months after the social worker last completed a competence assessment; and
 - (b) the day 5 years and 3 months after the social worker last completed a competence assessment.
 
-(2) The Registrar must arrange competence assessments, at times and places (determined by the Registrar) that are reasonable in all the circumstances, to enable registered social workers who hold practising certificates to comply with subsection [(1)](#DLM190216).
+(2) The Registrar must arrange competence assessments, at times and places (determined by the Registrar) that are reasonable in all the circumstances, to enable registered social workers who hold practising certificates to comply with subsection (1).
 
 (3) The Registrar must take all reasonably practicable steps to inform every registered social worker who holds a practising certificate and has not completed a competence assessment within the previous 4 years and 6 months of—
 
-- (a) the requirements of subsection [(1)](#DLM190216); and
+- (a) the requirements of subsection (1); and
 - (b) the times and places determined.
 
 (4) If a social worker satisfies the Registrar that the times and places determined are not suitable for the social worker, the Registrar must take all reasonably practicable steps to arrange a competence assessment at a time and place that is suitable for the social worker.
@@ -747,7 +753,7 @@ The Board must take all practicable steps to ensure that copies of all competenc
   - (i) make the social worker's registration or practising certificate, or both, subject to conditions stated by the Board; or
   - (ii) suspend the social worker's registration (if it is not already suspended) or practising certificate.
 
-(2) If the Board proposes to give a direction under subsection [(1)(b)](#DLM190217), it must give to the registered social worker concerned—
+(2) If the Board proposes to give a direction under subsection (1)(b), it must give to the registered social worker concerned—
 
 - (a) a copy of the proposed direction; and
 - (b) notice stating—
@@ -755,9 +761,9 @@ The Board must take all practicable steps to ensure that copies of all competenc
   - (ii) that he or she has a reasonable opportunity to make written submissions and to be heard on the matter, either personally or by a representative; and
 - (c) a copy of any information on which the Board is relying in proposing to give the direction.
 
-(3) The statement under subsection [(2)(b)(i)](#DLM190217) must contain enough detail to inform the person clearly of the particular grounds for the proposal to give the direction.
+(3) The statement under subsection (2)(b)(i) must contain enough detail to inform the person clearly of the particular grounds for the proposal to give the direction.
 
-(4) A direction under subsection [(1)(b)](#DLM190217) remains in effect until the person concerned has—
+(4) A direction under subsection (1)(b) remains in effect until the person concerned has—
 
 - (a) satisfied all the requirements of the competence assessment (in the case of a failure of a competence assessment); or
 - (b) undertaken a competence assessment (in the case of a failure or refusal to undertake a competence assessment).
@@ -768,7 +774,7 @@ The Board must take all practicable steps to ensure that copies of all competenc
 
 (7) A person exercising his or her right to be heard personally is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
 
-(8) The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection [(7)](#DLM190217).
+(8) The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection (7).
 
 <a id="DLM190218"></a>
 
@@ -782,9 +788,9 @@ The Board must take all practicable steps to ensure that copies of all competenc
   - (i) the Board has directed that the information be disclosed to the other person; or
   - (ii) the other person has asked for it.
 
-(2) Subsection [(1)](#DLM190218) does not affect the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(2) Subsection (1) does not affect the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
 
-(3) Subsection [(4)](#DLM190218) applies to all information, statements, and admissions relating to the conduct of a person undertaking a competence assessment (whether that conduct occurred before or during the assessment) that—
+(3) Subsection (4) applies to all information, statements, and admissions relating to the conduct of a person undertaking a competence assessment (whether that conduct occurred before or during the assessment) that—
 
 - (a) are supplied, disclosed, or made by the person during the assessment; and
 - (b) are not records made or kept by the person before the assessment is undertaken, and disclosed in the course of or for the purposes of the assessment.
@@ -802,7 +808,7 @@ The Board must take all practicable steps to ensure that copies of all competenc
 
 (1) The Board may find a person (the **subject**) is not a fit and proper person to practise social work if, and only if, it is satisfied that there are grounds on which a reasonable person would conclude that the subject is not a fit and proper person to practise social work.
 
-(2) For the purposes of subsection [(1)](#DLM190222), the Board may be satisfied that there are grounds on which a reasonable person would conclude that the subject is not a fit and proper person to practise social work if—
+(2) For the purposes of subsection (1), the Board may be satisfied that there are grounds on which a reasonable person would conclude that the subject is not a fit and proper person to practise social work if—
 
 - (a) the subject has been convicted, in New Zealand or overseas, of an offence punishable by imprisonment for 3 months or more, and the Board is satisfied that the nature and circumstances of the offence reflect adversely on his or her fitness to practise social work; or
 - (b) the Board is satisfied that the subject is unable to perform adequately the functions required to practise social work satisfactorily; or
@@ -823,33 +829,30 @@ The Board must take all practicable steps to ensure that copies of all competenc
 The Board must consider whether a person is a fit and proper person to practise social work—
 
 - (a) promptly after receiving from the Registrar a valid application for registration made by the person; and
-- (b) promptly after being notified of a determination under section [71(1)(a)](#DLM190253) that the Board should review his or her fitness.
+- (b) promptly after being notified of a determination under [section 71(1)(a)](#DLM190253) that the Board should review his or her fitness.
 
 <a id="DLM190225"></a>
 
 #### 49 Action if Board considers registered social worker not fit and proper
 
-(1) This section applies to a registered social worker if, after being notified of a determination under section [71(1)(a)](#DLM190253) that the Board should review his or her fitness, the Board—
+(1) This section applies to a registered social worker if, after being notified of a determination under [section 71(1)(a)](#DLM190253) that the Board should review his or her fitness, the Board—
 
-- (a) has considered whether he or she is a fit and proper person to
-
-practise social work; and
-
+- (a) has considered whether he or she is a fit and proper person to practise social work; and
 - (b) determines that he or she may not be a fit and proper person to practise social work.
 
 (2) If this section applies to a registered social worker, the Board may—
 
-- (a) make a complaint against the social worker under section [59](#DLM190238); or
+- (a) make a complaint against the social worker under [section 59](#DLM190238); or
 - (b) direct the Registrar to suspend the social worker's registration or practising certificate.
 
-(3) If the Board proposes to give a direction under subsection [(2)(b)](#DLM190225), it must give to the registered social worker concerned—
+(3) If the Board proposes to give a direction under subsection (2)(b), it must give to the registered social worker concerned—
 
 - (a) notice stating—
   - (i) why the Board proposes to give the direction; and
   - (ii) that he or she has a reasonable opportunity to make written submissions and to be heard on the matter, either personally or by a representative; and
 - (b) a copy of any information on which the Board is relying in proposing to give the direction.
 
-(4) The statement under subsection [(3)(a)(i)](#DLM190225) must contain enough detail to inform the person clearly of the particular grounds for the proposal to give the direction.
+(4) The statement under subsection (3)(a)(i) must contain enough detail to inform the person clearly of the particular grounds for the proposal to give the direction.
 
 (5) The Board must not direct the Registrar to suspend the social worker's registration or practising certificate unless—
 
@@ -862,11 +865,11 @@ practise social work; and
 
 (8) A person exercising his or her right to be heard personally is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
 
-(9) The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection [(8)](#DLM190225).
+(9) The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection (8).
 
 <a id="DLM190226"></a>
 
-#### 50 Board to ask police for information, and consider convictions
+#### 50 Board to ask Police for information, and consider convictions
 
 In order to help determine whether a person is a fit and proper person to practise social work for the purposes of this Act, the Board must—
 
@@ -883,21 +886,21 @@ In order to help determine whether a person is a fit and proper person to practi
 
 (2) No civil, criminal, or disciplinary proceedings may be taken against a person who, believing that a registered social worker may be unable to perform adequately the functions required to practise social work satisfactorily, has given the Registrar notice of the circumstances, unless the person has acted in bad faith.
 
-(3) Subsection [(2)](#DLM190228) applies even if the notice contains information relating to a person other than the registered social worker.
+(3) Subsection (2) applies even if the notice contains information relating to a person other than the registered social worker.
 
 <a id="DLM190229"></a>
 
 #### 52 Power to seek medical advice
 
-(1) A person who is considering notifying the Registrar under section [51](#DLM190228) may seek any medical advice, whether psychiatric or otherwise, he or she thinks appropriate to help him or her form an opinion.
+(1) A person who is considering notifying the Registrar under [section 51](#DLM190228) may seek any medical advice, whether psychiatric or otherwise, he or she thinks appropriate to help him or her form an opinion.
 
-(2) A notice under section [51](#DLM190228) must state any medical advice obtained.
+(2) A notice under [section 51](#DLM190228) must state any medical advice obtained.
 
 <a id="DLM190230"></a>
 
 #### 53 Notice to be put before chairperson
 
-When the Registrar receives a notice under section [51](#DLM190228),—
+When the Registrar receives a notice under [section 51](#DLM190228),—
 
 - (a) he or she must promptly put it before the chairperson of the Board; and
 - (b) the chairperson must put it before the Board at its next meeting.
@@ -908,7 +911,7 @@ When the Registrar receives a notice under section [51](#DLM190228),—
 
 (1) The chairperson of the Board may give the Registrar a direction to suspend the registration of a registered social worker for a period of not more than 10 working days from the date on which a copy of the direction is given to the social worker, if the chairperson—
 
-- (a) considers (whether or not as a result of a notice under section [51](#DLM190228)) that the social worker may be unable to perform adequately the functions required to practise social work satisfactorily; and
+- (a) considers (whether or not as a result of a notice under [section 51](#DLM190228)) that the social worker may be unable to perform adequately the functions required to practise social work satisfactorily; and
 - (b) after consulting with 2 other members of the Board (of whom at least 1 must be a registered social worker), is satisfied that it is desirable to do so, having regard to the need to protect the health and safety of members of the public.
 
 (2) The chairperson does not have to give the social worker notice that the chairperson intends to give the direction.
@@ -924,13 +927,13 @@ When the Registrar receives a notice under section [51](#DLM190228),—
 
 (5) The suspension does not take effect until the social worker is given a copy the direction.
 
-(6) The deputy or other acting chairperson may act under this section, section [53](#DLM190230), or section [57](#DLM190234) if there is no chairperson of the Board or the chairperson is unavailable.
+(6) The deputy or other acting chairperson may act under this section, [section 53](#DLM190230), or [section 57](#DLM190234) if there is no chairperson of the Board or the chairperson is unavailable.
 
 <a id="DLM190232"></a>
 
 #### 55 Power to order medical examination
 
-(1) If (whether or not as a result of a notice under section [51](#DLM190228)) the Board considers that a registered social worker may be unable to perform adequately the functions required to practise social work satisfactorily, it may give him or her written notice requiring him or her to submit himself or herself for examination by a medical practitioner chosen by the Board.
+(1) If (whether or not as a result of a notice under [section 51](#DLM190228)) the Board considers that a registered social worker may be unable to perform adequately the functions required to practise social work satisfactorily, it may give him or her written notice requiring him or her to submit himself or herself for examination by a medical practitioner chosen by the Board.
 
 (2) The Board must first consult the social worker as to who should undertake the examination, unless—
 
@@ -950,7 +953,7 @@ When the Registrar receives a notice under section [51](#DLM190228),—
 
 #### 56 Conduct and consequences of examination
 
-(1) The Board must give a medical practitioner who undertakes an examination under section [55](#DLM190232) notice of—
+(1) The Board must give a medical practitioner who undertakes an examination under [section 55](#DLM190232) notice of—
 
 - (a) its reasons for requiring the examination; and
 - (b) the fields of social work in which the social worker usually practises.
@@ -971,7 +974,7 @@ When the Registrar receives a notice under section [51](#DLM190228),—
 
 #### 57 Restrictions may be imposed because of condition
 
-(1) Subsection [(2)](#DLM190234) applies if a registered social worker has been given a notice under section [55](#DLM190232), and—
+(1) Subsection (2) applies if a registered social worker has been given a notice under [section 55](#DLM190232), and—
 
 - (a) either—
   - (i) the social worker submitted himself or herself for examination as required by the notice, and the Registrar has received a written report on the social worker's mental and physical condition from the medical practitioner named in it; or
@@ -1009,18 +1012,18 @@ When the Registrar receives a notice under section [51](#DLM190228),—
 
 (7) A person exercising his or her right to be heard personally is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
 
-(8) The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection [(7)](#DLM190234).
+(8) The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection (7).
 
 <a id="DLM190235"></a>
 
 #### 58 Revocation of restrictions
 
-(1) The Board may give the Registrar a direction to revoke a suspension imposed under section [54](#DLM190231) or section [57](#DLM190234) if it is satisfied that the social worker concerned—
+(1) The Board may give the Registrar a direction to revoke a suspension imposed under [section 54](#DLM190231) or [section 57](#DLM190234) if it is satisfied that the social worker concerned—
 
 - (a) was in fact able to practise social work satisfactorily; or
 - (b) is again able to practise social work satisfactorily.
 
-(2) The Board may give the Registrar a direction to revoke any conditions imposed under section [57](#DLM190234) if it is satisfied that they are no longer necessary.
+(2) The Board may give the Registrar a direction to revoke any conditions imposed under [section 57](#DLM190234) if it is satisfied that they are no longer necessary.
 
 (3) The Registrar must take all reasonably practicable steps to ensure that a copy of the direction is given to the social worker within 5 working days after the day on which it is given.
 
@@ -1050,29 +1053,29 @@ When the Registrar receives a notice under section [51](#DLM190228),—
 - (c) any other person in the service of the Crown acting in an official capacity; or
 - (d) any member of the Board or the Tribunal.
 
-(4) Subsection [(3)](#DLM190238) does not limit the generality of subsection [(1)](#DLM190238).
+(4) Subsection (3) does not limit the generality of subsection (1).
 
 <a id="DLM190239"></a>
 
 #### 60 Registrar to notify Tribunal of complaints
 
-The Registrar must notify the chairperson of the Tribunal in writing of a complaint under section [59(1)(b)](#DLM190238).
+The Registrar must notify the chairperson of the Tribunal in writing of a complaint under [section 59(1)(b)](#DLM190238).
 
 <a id="DLM190240"></a>
 
 #### 61 Registrar to notify Health and Disability Commissioner of certain complaints
 
-The Registrar must promptly notify the Health and Disability Commissioner in writing of a complaint about the provision of health services or disability services made to the Registrar under section [59(1)](#DLM190238).
+The Registrar must promptly notify the Health and Disability Commissioner in writing of a complaint about the provision of health services or disability services made to the Registrar under [section 59(1)](#DLM190238).
 
 <a id="DLM190241"></a>
 
 #### 62 Health and Disability Commissioner may notify Tribunal of complaints
 
-The Health and Disability Commissioner may notify the chairperson of the Tribunal in writing of a complaint about the provision of health services or disability services received under Part [4](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333950) of that Act that is made against or directly involves a registered social worker.
+The Health and Disability Commissioner may notify the chairperson of the Tribunal in writing of a complaint about the provision of health services or disability services received under [Part 4](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333950) of that Act that is made against or directly involves a registered social worker.
 
 <details><summary>Amendment history</summary>
 
-- Section 62 was amended, as from 18 September 2004, by section [175(1)](48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting “under section 38 of the Health and Disability Commissioner Act 1994”. *See* sections [178 to 227](48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Section 62: amended, on 1 October 2004, by [section 175(1)](48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
 
@@ -1091,14 +1094,14 @@ The registrar of a court in New Zealand in which a person whom the registrar kno
 - (a) the Health and Disability Commissioner notifies the chairperson of the Tribunal in writing—
   - (i) that the complaint is not to be investigated, or investigated further, under the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583); or
   - (ii) that the complaint has been resolved; or
-  - (iii) that the complaint has been investigated under the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) and the complaint is not to be referred to the Director of Proceedings under section [45(2)(f)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333992) of that Act; or
-- (b) the Director of Proceedings notifies the chairperson of the Tribunal in writing that the Director of Proceedings has decided under section [49](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334102) of the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) not to lay a charge under this Act in relation to the complaint.
+  - (iii) that the complaint has been investigated under the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) and the complaint is not to be referred to the Director of Proceedings under [section 45(2)(f)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333992) of that Act; or
+- (b) the Director of Proceedings notifies the chairperson of the Tribunal in writing that the Director of Proceedings has decided under [section 49](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334102) of the Health and Disability Commissioner Act 1994 not to lay a charge under this Act in relation to the complaint.
 
-(2) Subsection [(1)](#DLM190244) overrides section [65](#DLM190246).
+(2) Subsection (1) overrides [section 65](#DLM190246).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a)(iii) was amended, as from 18 September 2004, by section [175(1)](48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by substituting the expression “section 45(2)(f)” for the expression “section 45(f)”. *See* sections [178 to 227](48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Section 64(1)(a)(iii): amended, on 1 October 2004, by [section 175(1)](48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
 
@@ -1111,7 +1114,7 @@ The registrar of a court in New Zealand in which a person whom the registrar kno
 - (a) the chairperson and the Health and Disability Commissioner agree that it does not need to be pursued (in the case of a complaint relating to a matter over which the Tribunal and the Commissioner both have jurisdiction); or
 - (b) the chairperson is satisfied that it does not need to be pursued (in any other case).
 
-(2) The chairperson of the Tribunal must refer a notice of conviction given under section [63](#DLM190243) to a complaints assessment committee as soon as is reasonably practicable after receiving it.
+(2) The chairperson of the Tribunal must refer a notice of conviction given under [section 63](#DLM190243) to a complaints assessment committee as soon as is reasonably practicable after receiving it.
 
 (3) As soon as is reasonably practicable after the chairperson of the Tribunal has decided whether to refer a complaint to a complaints assessment committee, the Registrar must give the social worker concerned written notice of—
 
@@ -1134,7 +1137,7 @@ The registrar of a court in New Zealand in which a person whom the registrar kno
 (3) In appointing or reconstituting a complaints assessment committee, the chairperson of the Tribunal must have regard to—
 
 - (a) the desirability of the committee's including members with knowledge and expertise relevant to the complaint or conviction concerned; and
-- (b) whether it is desirable for Maori, or a particular ethnic or cultural group in New Zealand, to be represented on the committee.
+- (b) whether it is desirable for Māori, or a particular ethnic or cultural group in New Zealand, to be represented on the committee.
 
 (4) No member of the Board or the Tribunal may be a member of a complaints assessment committee.
 
@@ -1146,7 +1149,7 @@ The registrar of a court in New Zealand in which a person whom the registrar kno
 
 (1) A complaints assessment committee may regulate its procedure as it thinks fit.
 
-(2) Subsection [(1)](#DLM190249) is subject to—
+(2) Subsection (1) is subject to—
 
 - (a) the rules of natural justice; and
 - (b) this Act; and
@@ -1196,7 +1199,7 @@ As soon as is practicable after a complaint about, or a notice of conviction of,
 - (a) the Board should review the competence or fitness of the registered social worker concerned to practise social work (or both); or
 - (b) in the case of a complaint, the committee should submit it to conciliation; or
 - (c) the committee should submit the complaint or conviction to the Tribunal; or
-- (d) No further steps should be taken under this Act in relation to the complaint or conviction.
+- (d) no further steps should be taken under this Act in relation to the complaint or conviction.
 
 (2) In making its determination, the committee—
 
@@ -1209,10 +1212,7 @@ As soon as is practicable after a complaint about, or a notice of conviction of,
 
 - (a) the committee—
   - (i) must give the social worker a reasonable opportunity to make a written explanation or statement in relation to the complaint or conviction; and
-  - (ii) may, on the social worker's application or of its own motion,
-
-  give him or her a reasonable opportunity to appear before it to make an explanation or statement in relation to the complaint or conviction; and
-
+  - (ii) may, on the social worker's application or of its own motion, give him or her a reasonable opportunity to appear before it to make an explanation or statement in relation to the complaint or conviction; and
 - (b) in the case of a complaint, the committee—
   - (i) must give the complainant a reasonable opportunity to make a written statement in relation to it; and
   - (ii) may, on the complainant's application or of its own motion, give him or her a reasonable opportunity to appear before the committee to make a statement in relation to it.
@@ -1221,11 +1221,11 @@ As soon as is practicable after a complaint about, or a notice of conviction of,
 
 (5) A person exercising his or her right to appear before the committee to make a statement in relation to a complaint is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
 
-(6) The committee may permit a person exercising his or her right to appear before the committee to make a statement in relation to a complaint to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection [(5)](#DLM190253).
+(6) The committee may permit a person exercising his or her right to appear before the committee to make a statement in relation to a complaint to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection (5).
 
 (7) If the committee makes a determination that no further steps should be taken under this Act in relation to a complaint or conviction,—
 
-- (a) No further steps may be taken under this Act in relation to the complaint or conviction; and
+- (a) no further steps may be taken under this Act in relation to the complaint or conviction; and
 - (b) the committee must give the social worker (and, in the case of a complaint, the complainant) written notice of—
   - (i) the determination; and
   - (ii) the committee's reasons.
@@ -1239,7 +1239,7 @@ As soon as is practicable after a complaint about, or a notice of conviction of,
 - (a) the Board should review the competence or fitness of a registered social worker to practise as a social worker; or
 - (b) the committee should submit a complaint to conciliation.
 
-(2) If it makes a determination to which subsection [(1)](#DLM190254) applies, a complaints assessment committee must give written notice of the determination, and the reasons for it, to—
+(2) If it makes a determination to which subsection (1) applies, a complaints assessment committee must give written notice of the determination, and the reasons for it, to—
 
 - (a) the Registrar; and
 - (b) the social worker; and
@@ -1251,7 +1251,7 @@ As soon as is practicable after a complaint about, or a notice of conviction of,
 - (b) lay it before the Tribunal; and
 - (c) give written notice of it to the social worker and, in the case of a complaint, to the complainant.
 
-(4) On receiving notice under subsection [(2)(a)](#DLM190254) of a determination to which subsection [(1)(a)](#DLM190254) applies, the Registrar must promptly put the notice before the Board.
+(4) On receiving notice under subsection (2)(a) of a determination to which subsection (1)(a) applies, the Registrar must promptly put the notice before the Board.
 
 <a id="DLM190255"></a>
 
@@ -1264,7 +1264,7 @@ As soon as is practicable after a complaint about, or a notice of conviction of,
 (3) If the committee thinks that the complaint has not been successfully resolved by agreement, it must promptly determine whether—
 
 - (a) the committee should submit the complaint to the Tribunal; or
-- (b) No further steps should be taken under this Act in relation to the complaint.
+- (b) no further steps should be taken under this Act in relation to the complaint.
 
 (4) If it makes a determination to submit the complaint to the Tribunal, the committee must—
 
@@ -1276,7 +1276,7 @@ As soon as is practicable after a complaint about, or a notice of conviction of,
 
 (5) If the committee makes a determination that no further steps should be taken under this Act in relation to the complaint,—
 
-- (a) No further steps may be taken under this Act in relation to the complaint; and
+- (a) no further steps may be taken under this Act in relation to the complaint; and
 - (b) the committee must give the social worker and complainant written notice of—
   - (i) the determination; and
   - (ii) the committee's reasons.
@@ -1287,8 +1287,8 @@ As soon as is practicable after a complaint about, or a notice of conviction of,
 
 A complaints assessment committee that lays a charge before the Tribunal may recommend to the Tribunal that, pending the determination of the charge,—
 
-- (a) the registration of the social worker concerned be suspended under section [77](#DLM190260); or
-- (b) restrictions be imposed on the practice of social work by that social worker under section [77](#DLM190260).
+- (a) the registration of the social worker concerned be suspended under [section 77](#DLM190260); or
+- (b) restrictions be imposed on the practice of social work by that social worker under [section 77](#DLM190260).
 
 ### Procedure and decisions of Tribunal
 
@@ -1299,8 +1299,8 @@ A complaints assessment committee that lays a charge before the Tribunal may rec
 (1) A charge against a registered social worker may be laid before the Tribunal—
 
 - (a) by the Director of Proceedings under the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) if,—
-  - (i) after conducting an investigation under Part [4](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333950) of that Act, the Health and Disability Commissioner notifies the Tribunal of a complaint involving the provision of health and disability services by the social worker; and
-  - (ii) under section [49](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334102) of that Act, the Director of Proceedings decides that proceedings should be taken against the social worker under this Part; or
+  - (i) after conducting an investigation under [Part 4](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333950) of that Act, the Health and Disability Commissioner notifies the Tribunal of a complaint involving the provision of health and disability services by the social worker; and
+  - (ii) under [section 49](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334102) of that Act, the Director of Proceedings decides that proceedings should be taken against the social worker under this Part; or
 - (b) by a complaints assessment committee under this Part.
 
 (2) The charge must contain—
@@ -1335,13 +1335,13 @@ A complaints assessment committee that lays a charge before the Tribunal may rec
 
 (3) The notice must require the social worker to inform the Tribunal in writing, not later than a date specified in it (being not less than 10 working days after the date on which the social worker receives the notice), whether he or she wishes to be heard by the Tribunal, either personally or by a representative.
 
-(4) If the social worker fails to notify the Tribunal as required by subsection [(3)](#DLM190259), the social worker is entitled to appear and to be heard at the hearing, but only on conditions (as to payment of costs and expenses or otherwise) that the Tribunal thinks fit and orders.
+(4) If the social worker fails to notify the Tribunal as required by subsection (3), the social worker is entitled to appear and to be heard at the hearing, but only on conditions (as to payment of costs and expenses or otherwise) that the Tribunal thinks fit and orders.
 
 <a id="DLM190260"></a>
 
 #### 77 Interim suspension of registration or imposition of restrictions on practice
 
-(1) At any time after a notice has been given to a registered social worker under section [76(1)](#DLM190259), the Tribunal may, if it is satisfied that it is necessary or desirable to do so having regard to the need to protect the health or safety of members of the public, direct that, until the charge to which that notice related has been disposed of,—
+(1) At any time after a notice has been given to a registered social worker under [section 76(1)](#DLM190259), the Tribunal may, if it is satisfied that it is necessary or desirable to do so having regard to the need to protect the health or safety of members of the public, direct that, until the charge to which that notice related has been disposed of,—
 
 - (a) the registration of that social worker be suspended; or
 - (b) that social worker may practise as a social worker only in accordance with restrictions stated in the order.
@@ -1365,7 +1365,7 @@ A complaints assessment committee that lays a charge before the Tribunal may rec
 
 #### 78 Social worker may apply for revocation of direction
 
-(1) A registered social worker may at any time apply to the Tribunal for the revocation of a direction under section [77(1)](#DLM190260).
+(1) A registered social worker may at any time apply to the Tribunal for the revocation of a direction under [section 77(1)](#DLM190260).
 
 (2) The application must be in writing and delivered to the Registrar.
 
@@ -1374,11 +1374,11 @@ A complaints assessment committee that lays a charge before the Tribunal may rec
 - (a) must hear the application within 10 working days after it is received by the Registrar; and
 - (b) the Tribunal may, as it thinks fit,—
   - (i) grant or refuse the application; or
-  - (ii) in the case of restrictions imposed under section [77(1)(b)](#DLM190260), amend or replace the restrictions.
+  - (ii) in the case of restrictions imposed under [section 77(1)(b)](#DLM190260), amend or replace the restrictions.
 
 (4) The Registrar must promptly give the social worker notice of the Tribunal's decision.
 
-(5) The Tribunal may revoke a direction under section [77(1)](#DLM190260) of its own motion.
+(5) The Tribunal may revoke a direction under [section 77(1)](#DLM190260) of its own motion.
 
 (6) The Tribunal's decision takes effect immediately.
 
@@ -1386,7 +1386,7 @@ A complaints assessment committee that lays a charge before the Tribunal may rec
 
 #### 79 Hearings of Tribunal to be public
 
-(1) Except as provided in this section and in section [80](#DLM190263), every hearing of the Tribunal must be held in public.
+(1) Except as provided in this section and in [section 80](#DLM190263), every hearing of the Tribunal must be held in public.
 
 (2) If, after having regard to the interests of any person (including, without limitation, the privacy of any complainant) and to the public interest, the Tribunal is satisfied that it is desirable to do so, it may (on application by the person or body prosecuting the charge, the social worker concerned, a complainant, or a witness, or of its own motion) make any 1 or more of the following orders:
 
@@ -1395,20 +1395,20 @@ A complaints assessment committee that lays a charge before the Tribunal may rec
 - (c) an order prohibiting the publication of the whole or any part of any books, papers, or documents produced at a hearing:
 - (d) an order prohibiting the publication of the name, or any particulars of the affairs, of any person.
 
-(3) An application to the Tribunal for an order under subsection [(2)](#DLM190262) must be heard in private; but the other parties to the proceedings and any complainant are entitled to be present and to make submissions on it.
+(3) An application to the Tribunal for an order under subsection (2) must be heard in private; but the other parties to the proceedings and any complainant are entitled to be present and to make submissions on it.
 
-(4) If the Tribunal of its own motion proposes to make an order under subsection [(2)](#DLM190262), it must consider the matter in private; but the parties to the proceedings and any complainant are entitled to be present and to make submissions.
+(4) If the Tribunal of its own motion proposes to make an order under subsection (2), it must consider the matter in private; but the parties to the proceedings and any complainant are entitled to be present and to make submissions.
 
 (5) Even if a hearing of the Tribunal is otherwise held in private, the Tribunal may allow any particular person to attend it if satisfied that he or she has a particular interest in the matter to be heard.
 
 (6) An order made under this section continues in force—
 
 - (a) until a time specified in it; or
-- (b) if no time is specified, until revoked under section [81](#DLM190264).
+- (b) if no time is specified, until revoked under [section 81](#DLM190264).
 
 (7) This section does not prevent the Tribunal from deliberating in private as to its decision, or as to any question arising in the course of a hearing.
 
-(8) Orders cannot be made under paragraph [(c)](#DLM190262) or paragraph [(d)](#DLM190262) of subsection (2) in respect of—
+(8) Orders cannot be made under paragraph (c) or paragraph (d) of subsection (2) in respect of—
 
 - (a) any communication made by or on behalf of the Health and Disability Commissioner under the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) that does not contain information identifying, or capable of identifying, an individual; or
 - (b) the publication of the effect of any order.
@@ -1429,7 +1429,7 @@ A complaints assessment committee that lays a charge before the Tribunal may rec
 
 (3) If the witness wishes to give the evidence in private, the presiding officer must—
 
-- (a) ensure that only people referred to in subsection [(4)](#DLM190263) are present in the room in which the hearing is being held; and
+- (a) ensure that only people referred to in subsection (4) are present in the room in which the hearing is being held; and
 - (b) tell the witness that he or she has a right to request the presence of any person of his or her choice who agrees to be present; and
 - (c) tell the social worker that he or she has a right to request the presence of any person of his or her choice who agrees to be present.
 
@@ -1448,18 +1448,18 @@ A complaints assessment committee that lays a charge before the Tribunal may rec
 
 (5) The witness may object to the presence of a person of the social worker's choice (or a particular person of the social worker's choice); and in that case a person of the social worker's choice (or the particular person) may not be present in the room while the witness is giving the evidence.
 
-(6) If it thinks that the interests of the witness require it to do so, the Tribunal may make an order under section [79(2)(b)](#DLM190262) forbidding publication of any report or account of any part of the evidence relating to acts—
+(6) If it thinks that the interests of the witness require it to do so, the Tribunal may make an order under [section 79(2)(b)](#DLM190262) forbidding publication of any report or account of any part of the evidence relating to acts—
 
 - (a) that are alleged to have been performed on or in respect of the witness; or
 - (b) that the witness is alleged to have been compelled or induced to perform.
 
-(7) This section does not limit or affect section [79](#DLM190262).
+(7) This section does not limit or affect [section 79](#DLM190262).
 
 <a id="DLM190264"></a>
 
-#### 81 Application for revocation of order under section [79](#DLM190262)
+#### 81 Application for revocation of order under section 79
 
-(1) Any person may apply to the Tribunal that made an order under section [79](#DLM190262) for the revocation of the order.
+(1) Any person may apply to the Tribunal that made an order under [section 79](#DLM190262) for the revocation of the order.
 
 (2) The application may be made by a person who was a party to the proceedings in which the order was made, or any other person.
 
@@ -1469,7 +1469,7 @@ A complaints assessment committee that lays a charge before the Tribunal may rec
 
 #### 82 Grounds on which Tribunal may make order
 
-(1) The Tribunal may make an order under section [83](#DLM190266) in respect of a registered social worker if, after conducting a hearing on a charge laid against the social worker, it is satisfied that the social worker—
+(1) The Tribunal may make an order under [section 83](#DLM190266) in respect of a registered social worker if, after conducting a hearing on a charge laid against the social worker, it is satisfied that the social worker—
 
 - (a) has been guilty of professional misconduct; or
 - (b) has been guilty of conduct that—
@@ -1478,14 +1478,14 @@ A complaints assessment committee that lays a charge before the Tribunal may rec
 - (c) has been convicted by a court (in New Zealand or elsewhere) of an offence that—
   - (i) is punishable by imprisonment for a term of 3 months or longer; and
   - (ii) was committed in circumstances that reflect adversely on the social worker's fitness to practise as a social worker; or
-- (d) has failed to comply with restrictions on his or her registration, or restrictions stated under section [77(1)(b)](#DLM190260).
+- (d) has failed to comply with restrictions on his or her registration, or restrictions stated under [section 77(1)(b)](#DLM190260).
 
 (2) A registered social worker is guilty of professional misconduct if he or she—
 
 - (a) breaches the code of conduct; or
 - (b) while employed or engaged as a social worker, claims or holds himself or herself out to be registered while not holding a current practising certificate.
 
-(3) The Tribunal must not make an order under section [83](#DLM190266) in respect of an offence for which a registered social worker was convicted if, when the Board decided he or she should be registered, it was—
+(3) The Tribunal must not make an order under [section 83](#DLM190266) in respect of an offence for which a registered social worker was convicted if, when the Board decided he or she should be registered, it was—
 
 - (a) aware of the conviction; and
 - (b) adequately informed of the circumstances of the offence.
@@ -1496,7 +1496,7 @@ A complaints assessment committee that lays a charge before the Tribunal may rec
 
 #### 83 Penalties
 
-(1) If satisfied of any matter referred to in section [82(1)](#DLM190265), the Tribunal may make any or all of the following orders:
+(1) If satisfied of any matter referred to in [section 82(1)](#DLM190265), the Tribunal may make any or all of the following orders:
 
 - (a) an order that—
   - (i) the registration of the registered social worker concerned be cancelled, or suspended for a period of not more than 12 months; or
@@ -1514,7 +1514,7 @@ A complaints assessment committee that lays a charge before the Tribunal may rec
 
 (3) In dealing with a matter that constitutes an offence for which the social worker has been convicted by a court, the Tribunal must not impose a fine.
 
-(4) The Tribunal must have regard to the amount of any award of damages against the social worker under section [57](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334121) of the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) in respect of the conduct concerned, when determining—
+(4) The Tribunal must have regard to the amount of any award of damages against the social worker under [section 57](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334121) of the Health and Disability Commissioner Act 1994 in respect of the conduct concerned, when determining—
 
 - (a) whether to make an order that he or she pay a fine; or
 - (b) the amount of any fine.
@@ -1537,11 +1537,11 @@ A complaints assessment committee that lays a charge before the Tribunal may rec
 - (c) a condition that the person attend any specified course of treatment or therapy for alcohol or drug abuse:
 - (d) any other condition designed to address the matter that gave rise to the cancellation of the person's registration.
 
-(3) The Tribunal must not impose a condition under paragraph [(b)](#DLM190267) or paragraph of (c) subsection [(2)](#DLM190267) unless the person consents to the examination, treatment, counselling, or therapy concerned.
+(3) The Tribunal must not impose a condition under paragraph (b) or paragraph of (c) subsection (2) unless the person consents to the examination, treatment, counselling, or therapy concerned.
 
 (4) If the Tribunal fixes a date before which the person may not apply for registration again, no application for registration from him or her may be received or considered before that date.
 
-(5) Subsection [(2)](#DLM190267) does not limit subsection [(1)(b)](#DLM190267).
+(5) Subsection (2) does not limit subsection (1)(b).
 
 <a id="DLM190268"></a>
 
@@ -1571,17 +1571,17 @@ A complaints assessment committee that lays a charge before the Tribunal may rec
   - (i) all the costs of the Tribunal; and
   - (ii) all the costs of every complaints assessment committee; and
   - (iii) all costs of and incidental to any hearing before the Tribunal; but
-- (b) may use any money paid to it under an order under section [83(1)](#DLM190266) to reimburse itself for its payments.
+- (b) may use any money paid to it under an order under [section 83(1)](#DLM190266) to reimburse itself for its payments.
 
-(2) To fund the costs referred to in subsection [(1)(a)](#DLM190269) (less any payments made to it), the Board may impose a levy, to be called the disciplinary levy, under section [109](#DLM190601).
+(2) To fund the costs referred to in subsection (1)(a) (less any payments made to it), the Board may impose a levy, to be called the disciplinary levy, under [section 109](#DLM190601).
 
 <a id="DLM190270"></a>
 
 #### 87 Recovery of fines and costs
 
-(1) All costs and expenses of the Health and Disability Commissioner or Director of Proceedings ordered to be paid under subparagraph [(i)](#DLM190266) or subparagraph [(iii)](#DLM190266) of section 83(1)(e) are recoverable by the Health and Disability Commissioner as a debt due to the Health and Disability Commissioner.
+(1) All costs and expenses of the Health and Disability Commissioner or Director of Proceedings ordered to be paid under subparagraph (i) or subparagraph (iii) of [section 83(1)(e)](#DLM190266) are recoverable by the Health and Disability Commissioner as a debt due to the Health and Disability Commissioner.
 
-(2) All other fines, costs, and expenses ordered to be paid under section [83(1)](#DLM190266) are recoverable by the Board as a debt due to the Board.
+(2) All other fines, costs, and expenses ordered to be paid under [section 83(1)](#DLM190266) are recoverable by the Board as a debt due to the Board.
 
 <a id="DLM190271"></a>
 
@@ -1593,12 +1593,12 @@ A complaints assessment committee that lays a charge before the Tribunal may rec
 
 (1) A person may appeal to a District Court against any decision or direction of the Board under this Act that adversely affects him or her (not being a decision or direction affecting a person only because he or she is a person of a particular kind or description).
 
-(2) A person may appeal to a District Court against the whole or any part of a decision or order made in relation to him or her under Part [4](#DLM190236) (other than a determination of a complaints assessment committee).
+(2) A person may appeal to a District Court against the whole or any part of a decision or order made in relation to him or her under [Part 4](#DLM190236) (other than a determination of a complaints assessment committee).
 
-(3) For the purposes of subsection [(2)](#DLM190272),—
+(3) For the purposes of subsection (2),—
 
 - (a) a decision includes a decision to refuse to make an order; and
-- (b) an order includes a direction under section [77](#DLM190260); and
+- (b) an order includes a direction under [section 77](#DLM190260); and
 - (c) a decision or order made in relation to a charge laid by the Director of Proceedings or a complaints assessment committee is made in relation to the Director of Proceedings or a complaints assessment committee (as well as any other person).
 
 (4) The appeal—
@@ -1610,7 +1610,7 @@ A complaints assessment committee that lays a charge before the Tribunal may rec
 
 #### 89 Notice of right of appeal
 
-When notifying a person under this Act of any decision or order against which section [88](#DLM190272) gives him or her a right of appeal, the Registrar must also notify him or her in writing of the right of appeal, and the time within which an appeal must be lodged.
+When notifying a person under this Act of any decision or order against which [section 88](#DLM190272) gives him or her a right of appeal, the Registrar must also notify him or her in writing of the right of appeal, and the time within which an appeal must be lodged.
 
 <a id="DLM190274"></a>
 
@@ -1640,7 +1640,7 @@ A decision or order against which an appeal is lodged under this Part continues 
 
 (1) A District Court's decision on an appeal under this Part is final.
 
-(2) Subsection [(1)](#DLM190276) is subject to section [96](#DLM190280).
+(2) Subsection (1) is subject to [section 96](#DLM190280).
 
 <a id="DLM190277"></a>
 
@@ -1672,7 +1672,7 @@ On any appeal under this Part, a District Court may order the person or body who
 
 (1) On any appeal under this Part, a District Court may, if in its opinion it is proper to do so, prohibit the publication of the name or particulars of the affairs of a registered social worker or any other person.
 
-(2) In deciding whether to make an order under subsection [(1)](#DLM190279), the Court must have regard to—
+(2) In deciding whether to make an order under subsection (1), the court must have regard to—
 
 - (a) the interests of any person (including, without limitation, the privacy of any complainant); and
 - (b) the public interest.
@@ -1685,12 +1685,12 @@ On any appeal under this Part, a District Court may order the person or body who
 
 (2) The appeal must be heard and determined in accordance with rules of court.
 
-(3) Part [4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (together with the other provisions of that Act that are applied in that Part) applies to the appeal—
+(3) [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 (together with the other provisions of that Act that are applied in that Part) applies to the appeal—
 
 - (a) so far as it is applicable and with all necessary modifications; but
 - (b) only so far as it relates to appeals on questions of law.
 
-(4) Subsection [(3)](#DLM190280) overrides subsection [(2)](#DLM190280).
+(4) Subsection (3) overrides subsection (2).
 
 <a id="DLM190281"></a>
 
@@ -1704,13 +1704,14 @@ On any appeal under this Part, a District Court may order the person or body who
 
 (1) This section establishes the Social Workers Registration Board.
 
-(2) The Board is a Crown entity for the purposes of section [7](../2004/115-crown-entities-act-2004.md#DLM329641) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(2) The Board is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
 (3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Board except to the extent that this Act expressly provides otherwise.
 
 <details><summary>Amendment history</summary>
 
-- Subsections (2) and (3) were inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 97(2): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 97(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1720,7 +1721,7 @@ On any appeal under this Part, a District Court may order the person or body who
 
 <details><summary>Amendment history</summary>
 
-- Section 98 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 98: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1755,17 +1756,17 @@ On any appeal under this Part, a District Court may order the person or body who
 - (q) to provide administrative and related services for the Tribunal:
 - (r) any other functions conferred or imposed on it by or under this Act or any other enactment.
 
-(2) Subsection [(1)(h)](#DLM190287) does not limit or affect the functions or powers of any department of State.
+(2) Subsection (1)(h) does not limit or affect the functions or powers of any department of State.
 
-(3) Subsection [(1)(p)](#DLM190287) does not apply to information required by this Act to be kept confidential.
+(3) Subsection (1)(p) does not apply to information required by this Act to be kept confidential.
 
 <a id="DLM190288"></a>
 
-#### 100 Obligations of Board in relation to Maori
+#### 100 Obligations of Board in relation to Māori
 
-(1) In the exercise and performance of its powers and functions, the Board must ensure that the aims and aspirations of Maori as tangata whenua, and the need for the appropriate involvement of Maori as tangata whenua, are integral and ongoing priorities.
+(1) In the exercise and performance of its powers and functions, the Board must ensure that the aims and aspirations of Māori as tangata whenua, and the need for the appropriate involvement of Māori as tangata whenua, are integral and ongoing priorities.
 
-(2) The Board must maintain mechanisms (for example, appointing advisory committees or forming separate caucuses) to ensure that there are at all times readily accessible to it the views of Maori as tangata whenua.
+(2) The Board must maintain mechanisms (for example, appointing advisory committees or forming separate caucuses) to ensure that there are at all times readily accessible to it the views of Māori as tangata whenua.
 
 <a id="DLM190289"></a>
 
@@ -1780,11 +1781,11 @@ The Board—
 
 #### 102 Restriction on Ministerial direction
 
-The Minister may not give a direction under section [103](../2004/115-crown-entities-act-2004.md#DLM330351) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) relating to the registration of social workers.
+The Minister may not give a direction under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004 relating to the registration of social workers.
 
 <details><summary>Amendment history</summary>
 
-- Section 102 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 102: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1794,7 +1795,7 @@ The Minister may not give a direction under section [103](../2004/115-crown-enti
 
 <details><summary>Amendment history</summary>
 
-- Section 103 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 103: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1804,13 +1805,13 @@ The Minister may not give a direction under section [103](../2004/115-crown-enti
 
 #### 104 Review of operation of Act
 
-(1) As soon as is practicable after the expiry of the period of 3 years beginning on the commencement of section [99](#DLM190287), and then at intervals of not more than 5 years, the Board must—
+(1) As soon as is practicable after the expiry of the period of 3 years beginning on the commencement of [section 99](#DLM190287), and then at intervals of not more than 5 years, the Board must—
 
 - (a) review the operation of this Act, and its own operations, since—
   - (i) the commencement of this Part (in the case of the first review carried out under this paragraph); and
   - (ii) the date of the last review carried out under this paragraph (in the case of every later review); and
 - (b) consider—
-  - (i) the extent to which this Act, and the system of voluntary registration it provides for, are achieving the purposes stated in paragraphs [(a)](#DLM189921) and [(d)](#DLM189921) of section 3; and
+  - (i) the extent to which this Act, and the system of voluntary registration it provides for, are achieving the purposes stated in paragraphs (a) and (d) of [section 3](#DLM189921); and
   - (ii) whether any amendments to this Act are necessary or desirable; and
 - (c) report its findings to the Minister.
 
@@ -1839,13 +1840,13 @@ The Minister may not give a direction under section [103](../2004/115-crown-enti
 - (a) 6 registered social workers (not being registered social workers whose registration is suspended); and
 - (b) 4 other people.
 
-(2) Before the transition day, the references in subsection [(1)(a)](#DLM190296) and clause [37](#DLM190955) of Schedule 1 to registered social workers must be read as references to people engaged or employed as a social worker.
+(2) Before the transition day, the references in subsection (1)(a) and [clause 37](#DLM190955) of Schedule 1 to registered social workers must be read as references to people engaged or employed as a social worker.
 
 (3) Members of the Board are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 106(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1853,11 +1854,11 @@ The Minister may not give a direction under section [103](../2004/115-crown-enti
 
 #### 107 Additional information in annual report
 
-In addition to the information required by section [151](../2004/115-crown-entities-act-2004.md#DLM330553) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), the annual report of the Board under section [150](../2004/115-crown-entities-act-2004.md#DLM330552) of that Act must include a report on any other matters affecting the social work profession that the Board thinks fit.
+In addition to the information required by [section 151](../2004/115-crown-entities-act-2004.md#DLM330553) of the Crown Entities Act 2004, the annual report of the Board under [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of that Act must include a report on any other matters affecting the social work profession that the Board thinks fit.
 
 <details><summary>Amendment history</summary>
 
-- Section 107 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 107: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1893,13 +1894,13 @@ In addition to the information required by section [151](../2004/115-crown-entit
 
 #### 110 Further provisions relating to fees and levy
 
-(1) The Board may at any time, by notice in the *Gazette*, amend or revoke any notice published under section [108](#DLM190600) or section [109](#DLM190601).
+(1) The Board may at any time, by notice in the *Gazette*, amend or revoke any notice published under [section 108](#DLM190600) or [section 109](#DLM190601).
 
-(2) Every notice published under section [108](#DLM190600), section [109](#DLM190601), or this section comes into force on a day stated in it, being a day at least 28 days after the date of publication of the notice.
+(2) Every notice published under [section 108](#DLM190600), [section 109](#DLM190601), or this section comes into force on a day stated in it, being a day at least 28 days after the date of publication of the notice.
 
-(3) Every notice published under section [108](#DLM190600), section [109](#DLM190601), or this section is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but not for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+(3) Every notice published under [section 108](#DLM190600), [section 109](#DLM190601), or this section is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but not for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
-(4) Every fee set under section [108](#DLM190600) and every levy imposed under section [109](#DLM190601) is payable to the Board, and recoverable by the Board as a debt due to the Board.
+(4) Every fee set under [section 108](#DLM190600) and every levy imposed under [section 109](#DLM190601) is payable to the Board, and recoverable by the Board as a debt due to the Board.
 
 (5) The Registrar may decline to do or permit to be done any act in respect of which a fee is payable to the Board under this Act, until the fee is paid.
 
@@ -1909,7 +1910,7 @@ In addition to the information required by section [151](../2004/115-crown-entit
 
 <details><summary>Amendment history</summary>
 
-- Sections 111 and 112 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 111: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1921,7 +1922,7 @@ In addition to the information required by section [151](../2004/115-crown-entit
 
 <details><summary>Amendment history</summary>
 
-- Sections 111 and 112 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 112: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -1931,7 +1932,7 @@ In addition to the information required by section [151](../2004/115-crown-entit
 
 #### 113 Other provisions relating to Board
 
-The provisions set out in Schedule [1](#DLM190656) apply to the Board.
+The provisions set out in [Schedule 1](#DLM190656) apply to the Board.
 
 ### Social Workers Complaints and Disciplinary Tribunal
 
@@ -1969,14 +1970,14 @@ The Tribunal's functions are—
 
 #### 117 Suitability of certain people to be appointed
 
-In considering the suitability of any person to be appointed to the Tribunal under section [116(1)(a)(iii)](#DLM190611), the Board must—
+In considering the suitability of any person to be appointed to the Tribunal under [section 116(1)(a)(iii)](#DLM190611), the Board must—
 
 - (a) have regard not only to his or her qualifications but also to his or her knowledge and experience of matters likely to come before the Tribunal; and
 - (b) have regard to the need to ensure that the Tribunal has—
   - (i) enough members who are registered social workers (being registered social workers whose registration is not suspended); and
   - (ii) enough members who are not registered social workers; and
 - (c) have regard to the need to ensure that the Tribunal has—
-  - (i) enough people who represent Maori; and
+  - (i) enough people who represent Māori; and
   - (ii) enough people who represent different ethnic and cultural groups in New Zealand.
 
 <a id="DLM190613"></a>
@@ -1985,7 +1986,7 @@ In considering the suitability of any person to be appointed to the Tribunal und
 
 (1) The Board must remove a person from the Tribunal if—
 
-- (a) he or she is adjudged bankrupt under the Insolvency Act 2006; or
+- (a) he or she is adjudged bankrupt under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298); or
 - (b) 5 years has elapsed since the date on which he or she was appointed to the Tribunal; or
 - (c) he or she gives the Board written notice asking to be removed from the Tribunal.
 
@@ -1994,7 +1995,7 @@ In considering the suitability of any person to be appointed to the Tribunal und
 - (a) because the person is unable to perform his or her duties adequately; or
 - (b) for neglect of duty or misconduct, proved to the chairperson's satisfaction.
 
-(3) A person may not be removed from the Tribunal under paragraph [(b)](#DLM190613) or paragraph [(c)](#DLM190613) of subsection (1) until any hearings in respect of which that person was appointed to the Tribunal have concluded.
+(3) A person may not be removed from the Tribunal under paragraph (b) or paragraph (c) of subsection (1) until any hearings in respect of which that person was appointed to the Tribunal have concluded.
 
 (4) No person is entitled to compensation for removal from the Tribunal.
 
@@ -2011,9 +2012,9 @@ In considering the suitability of any person to be appointed to the Tribunal und
 (1) For the purposes of a particular hearing, the Tribunal comprises,—
 
 - (a) as presiding officer, the chairperson of the Tribunal or (if the chairperson so decides) a deputy chairperson chosen by the chairperson; and
-- (b) the member of the Tribunal appointed under section [116(1)(a)(ii)](#DLM190611) (or, if 2 or more members are appointed, 1 of those members chosen by the chairperson); and
-- (c) of the 5 members of the Tribunal appointed under section [116(1)(a)(iii)](#DLM190611), [2](#DLM189920) members chosen by the chairperson; and
-- (d) the member of the Tribunal appointed under section [116(1)(b)](#DLM190611) (or, if 2 or more members are appointed, 1 of those members chosen by the chairperson).
+- (b) the member of the Tribunal appointed under [section 116(1)(a)(ii)](#DLM190611) (or, if 2 or more members are appointed, 1 of those members chosen by the chairperson); and
+- (c) of the 5 members of the Tribunal appointed under [section 116(1)(a)(iii)](#DLM190611), 2 members chosen by the chairperson; and
+- (d) the member of the Tribunal appointed under [section 116(1)(b)](#DLM190611) (or, if 2 or more members are appointed, 1 of those members chosen by the chairperson).
 
 (2) A hearing of the Tribunal—
 
@@ -2026,7 +2027,7 @@ In considering the suitability of any person to be appointed to the Tribunal und
 
 #### 120 Other provisions relating to Tribunal
 
-The provisions set out in Schedule [2](#DLM190997) apply to the Tribunal.
+The provisions set out in [Schedule 2](#DLM190997) apply to the Tribunal.
 
 <a id="DLM190616"></a>
 
@@ -2046,9 +2047,9 @@ The Board must keep a register of social workers.
 
 The Registrar must keep the Register in 3 separate parts—
 
-- (a) 1 for information relating to people who do not hold limited registration; and
-- (b) 1 for information relating to people who hold provisional registration; and
-- (c) 1 for information relating to people who hold temporary registration.
+- (a) one for information relating to people who do not hold limited registration; and
+- (b) one for information relating to people who hold provisional registration; and
+- (c) one for information relating to people who hold temporary registration.
 
 <a id="DLM190620"></a>
 
@@ -2074,7 +2075,7 @@ The Registrar must keep the Register in 3 separate parts—
 - (c) if the person's registration is suspended,—
   - (i) the fact that it is suspended; and
   - (ii) any current conditions relating to its suspension:
-- (d) any current restrictions imposed under section [77(1)(b)](#DLM190260) or section [83(1)(a)(ii)](#DLM190266) on the person's ability to practise as a social worker:
+- (d) any current restrictions imposed under [section 77(1)(b)](#DLM190260) or [section 83(1)(a)(ii)](#DLM190266) on the person's ability to practise as a social worker:
 - (e) particulars of all practising certificates issued to the person:
 - (f) any particular conditions to which the person's current practising certificate is subject:
 - (g) if the person's current practising certificate is suspended,—
@@ -2083,8 +2084,8 @@ The Registrar must keep the Register in 3 separate parts—
 
 (4) The Registrar must make all amendments to the Register necessary to reflect—
 
-- (a) any changes in the information referred to in subsection [(1)(d)](#DLM190620) or subsection [(3)](#DLM190620):
-- (b) any changes notified to the Registrar in any other information referred to in subsection [(1)](#DLM190620).
+- (a) any changes in the information referred to in subsection (1)(d) or subsection (3):
+- (b) any changes notified to the Registrar in any other information referred to in subsection (1).
 
 <a id="DLM190621"></a>
 
@@ -2105,7 +2106,7 @@ On payment of the fee (if any) set by the Board, the Registrar must give a perso
 - (a) his or her new home address; or
 - (b) his or her work address.
 
-(2) A registered social worker whose work address is entered in the register must, within 1 month after starting to work at some other place, give the Registrar written notice of—
+(2) A registered social worker whose work address is entered in the Register must, within 1 month after starting to work at some other place, give the Registrar written notice of—
 
 - (a) his or her new work address; or
 - (b) his or her home address.
@@ -2122,7 +2123,7 @@ If satisfied that a registered social worker has changed his or her name, or tha
 
 (1) On the written application of a registered social worker, the Board may cancel the social worker's registration.
 
-(2) The Board must not cancel a social worker's registration under subsection [(1)](#DLM190624) if disciplinary action against the social worker under this Act has begun or is pending.
+(2) The Board must not cancel a social worker's registration under subsection (1) if disciplinary action against the social worker under this Act has begun or is pending.
 
 (3) The Registrar must make reasonable efforts to give a copy of the direction to the social worker.
 
@@ -2130,7 +2131,7 @@ If satisfied that a registered social worker has changed his or her name, or tha
 
 #### 128 Entry to be cancelled on death of social worker
 
-(1) Promptly after receiving a doctor's certificate relating to the death of a person who appears to have been a registered social worker, a registrar under the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) must give the Registrar written notice of the death, with particulars of its date and place.
+(1) Promptly after registering the death of a person who appears to have been a registered social worker, a Registrar (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) must give the Registrar written notice of the death, with particulars of its date and place.
 
 (2) If there is an entry in the Register relating to the person, the Registrar must, as soon as is practicable after receiving the notice, cancel it.
 
@@ -2138,7 +2139,14 @@ If satisfied that a registered social worker has changed his or her name, or tha
 
 (4) The Registrar must make reasonable efforts to give a copy of the direction to the social worker's personal representative.
 
-(5) In subsection [(1)](#DLM190625), **doctor's certificate** has the meaning given to that term by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md).
+(5) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 128(1): substituted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 128(5): repealed, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+
+</details>
 
 <a id="DLM190627"></a>
 
@@ -2156,13 +2164,13 @@ If satisfied that a registered social worker has changed his or her name, or tha
 
 (4) If the Registrar does not receive a reply to the letter within 6 months after it was posted, or if the letter is returned to the Registrar undelivered, the Board may cancel the social worker's registration.
 
-(5) The Registrar must make reasonable efforts to give a copy of a direction under subsection [(3)](#DLM190627) or subsection [(4)](#DLM190627) to the social worker concerned.
+(5) The Registrar must make reasonable efforts to give a copy of a direction under subsection (3) or subsection (4) to the social worker concerned.
 
 <a id="DLM190628"></a>
 
 #### 130 Restoration of entries
 
-(1) This section applies to a person if the entry in the Register relating to him or her has been cancelled under section [128(3)](#DLM190625), or subsection [(3)](#DLM190627) or subsection [(4)](#DLM190627) of section 129.
+(1) This section applies to a person if the entry in the Register relating to him or her has been cancelled under [section 128(3)](#DLM190625), or subsection (3) or subsection (4) of [section 129](#DLM190627).
 
 (2) On the written application of a person to whom this section applies, the Board must direct the Registrar to restore the entry in the Register relating to the person.
 
@@ -2170,7 +2178,7 @@ If satisfied that a registered social worker has changed his or her name, or tha
 
 #### 131 Cancellation of registration of overseas qualified person for non-residence in New Zealand
 
-(1) The Board may direct the Registrar to cancel the entry in the Register relating to a registered social worker who is registered by virtue of being entitled to registration under section [7](#DLM189971), if it believes on reasonable grounds that he or she—
+(1) The Board may direct the Registrar to cancel the entry in the Register relating to a registered social worker who is registered by virtue of being entitled to registration under [section 7](#DLM189971), if it believes on reasonable grounds that he or she—
 
 - (a) has in any period of 3 consecutive years since being registered resided outside New Zealand for a period of 6 consecutive months; and
 - (b) intends to continue to reside overseas.
@@ -2180,7 +2188,7 @@ If satisfied that a registered social worker has changed his or her name, or tha
 - (a) a period before the commencement of this section during which a person resided outside New Zealand; or
 - (b) any period of not more than 3 years during which a person resided outside New Zealand while undertaking post-graduate study in social work or a subject related to social work.
 
-(3) The Board must not give a direction under subsection [(1)](#DLM190629) unless—
+(3) The Board must not give a direction under subsection (1) unless—
 
 - (a) the Registrar has made reasonable efforts to give the social worker concerned—
   - (i) written notice of the Board's reasons for proposing to do so; and
@@ -2189,20 +2197,20 @@ If satisfied that a registered social worker has changed his or her name, or tha
   - (iv) written notice that the social worker has a reasonable opportunity to make written submissions and to be heard on the matter, either personally or by a representative; and
 - (b) if the Registrar has succeeded, the Board—
   - (i) has given the social worker a reasonable opportunity to make written submissions and to be heard on the matter, either personally or by a representative; and
-  - (ii) has considered any written or oral submissions made to it within a reasonable time of the social worker's being given the notice referred to in paragraph [(a)(iv)](#DLM190629).
+  - (ii) has considered any written or oral submissions made to it within a reasonable time of the social worker's being given the notice referred to in paragraph (a)(iv).
 
 (4) A person exercising his or her right to be heard personally is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
 
-(5) The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection [(4)](#DLM190629).
+(5) The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection (4).
 
-(6) The Registrar must make reasonable efforts to give a copy of a direction under subsection [(1)](#DLM190629) to the social worker concerned.
+(6) The Registrar must make reasonable efforts to give a copy of a direction under subsection (1) to the social worker concerned.
 
 (7) The Board must direct the Registrar to restore the entry in the Register relating to a registered social worker whose entry has been cancelled under this section if—
 
 - (a) the social worker applies to the Board in writing to have the entry restored; and
 - (b) the Board is satisfied that he or she intends to reside in New Zealand.
 
-(8) The direction to restore the entry may be made subject to the person's competence to practise social work being found satisfactory under Part [3](#DLM190207).
+(8) The direction to restore the entry may be made subject to the person's competence to practise social work being found satisfactory under [Part 3](#DLM190207).
 
 <a id="DLM190630"></a>
 
@@ -2213,7 +2221,7 @@ If satisfied that a registered social worker has changed his or her name, or tha
 - (a) obtained registration by making a false or misleading representation or declaration (whether oral or written); or
 - (b) was not entitled to be registered.
 
-(2) The Registrar must make reasonable efforts to give to the social worker concerned a copy of a direction under subsection [(1)](#DLM190630).
+(2) The Registrar must make reasonable efforts to give to the social worker concerned a copy of a direction under subsection (1).
 
 (3) If no appeal against the order has been made within the time provided by this Act, the Board may direct the Registrar to notify the cancellation in any publications the Board directs.
 
@@ -2221,7 +2229,7 @@ If satisfied that a registered social worker has changed his or her name, or tha
 
 #### 133 Removal of qualifications, or cancellation of registration, overseas
 
-(1) The Board may review the registration of a registered social worker who is registered by virtue of being entitled to registration under section [7](#DLM189971), if satisfied that—
+(1) The Board may review the registration of a registered social worker who is registered by virtue of being entitled to registration under [section 7](#DLM189971), if satisfied that—
 
 - (a) the educational establishment that gave him or her the overseas qualification equivalent to a recognised New Zealand qualification has cancelled or suspended it (or taken action equivalent to cancelling or suspending it); or
 - (b) an overseas authority that maintains a register of people registered or licensed as social workers (or as practitioners of a profession equivalent to that of a social worker) has—
@@ -2237,9 +2245,9 @@ If satisfied that a registered social worker has changed his or her name, or tha
 
 (3) A person exercising his or her right to be heard personally is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
 
-(4) The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection [(3)](#DLM190631).
+(4) The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection (3).
 
-(5) Except as provided in subsections [(2) to (4)](#DLM190631), the form of the review is at the Board's discretion.
+(5) Except as provided in subsections (2) to (4), the form of the review is at the Board's discretion.
 
 (6) After the review, the Board, if it thinks it appropriate to do so,—
 
@@ -2248,7 +2256,7 @@ If satisfied that a registered social worker has changed his or her name, or tha
   - (i) suspend the registered social worker's registration for any period it thinks fit, and direct the Registrar to note the suspension in the Register; or
   - (ii) direct the Registrar to cancel the entry in the Register relating to the registered social worker.
 
-(7) The Registrar must take all reasonably practicable steps to ensure that the registered social worker is given a copy of any direction under subsection [(6)](#DLM190631).
+(7) The Registrar must take all reasonably practicable steps to ensure that the registered social worker is given a copy of any direction under subsection (6).
 
 <a id="DLM190632"></a>
 
@@ -2268,7 +2276,7 @@ The cancellation or suspension of a registered social worker's registration does
 
 (4) The Board may publish the Register with some of the information it contains abbreviated, so long as all abbreviations are explained or easily understandable.
 
-(5) Subsections [(3)](#DLM190633) and [(4)](#DLM190633) do not limit the generality of subsection [(1)](#DLM190633).
+(5) Subsections (3) and (4) do not limit the generality of subsection (1).
 
 <a id="DLM190634"></a>
 
@@ -2298,8 +2306,8 @@ The cancellation or suspension of a registered social worker's registration does
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subsection (2) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by substituting “chief executive” for “secretary”.
+- Section 137(1): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 137(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2322,7 +2330,7 @@ The cancellation or suspension of a registered social worker's registration does
 
 (2) If the Board or the chairperson of the Board gives the Registrar a direction under this Act, he or she must promptly comply with it.
 
-(3) Section [139](#DLM190640) overrides subsection [(2)](#DLM190639).
+(3) [Section 139](#DLM190640) overrides subsection (2).
 
 <a id="DLM190640"></a>
 
@@ -2341,7 +2349,7 @@ The cancellation or suspension of a registered social worker's registration does
 - (a) issue a practising certificate to the person:
 - (b) refer to the Board an application for a practising certificate made by the person.
 
-(3) A person aggrieved by a refusal of the Registrar under subsection [(1)](#DLM190640) may, by written application to the Board, ask the Board to review the refusal; and in that case, the Board—
+(3) A person aggrieved by a refusal of the Registrar under subsection (1) may, by written application to the Board, ask the Board to review the refusal; and in that case, the Board—
 
 - (a) must promptly review the refusal; and
 - (b) must either confirm it or (as the case requires) direct the Registrar to issue a certificate of registration or practising certificate to, or renew the registration of, or refer to the Board the application made by, the person.
@@ -2380,11 +2388,11 @@ Nothing in this Act requires the Board to make available to any person any infor
 
 #### 143 Immunity of members and legal advisers of complaints assessment committees and other from civil liability to third parties
 
-Section [121(2)](../2004/115-crown-entities-act-2004.md#DLM330373) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies, with any necessary modifications, to a member of a complaints assessment committee and any legal adviser appointed to assist a complaints assessment committee as if he or she were an office holder.
+[Section 121(2)](../2004/115-crown-entities-act-2004.md#DLM330373) of the Crown Entities Act 2004 applies, with any necessary modifications, to a member of a complaints assessment committee and any legal adviser appointed to assist a complaints assessment committee as if he or she were an office holder.
 
 <details><summary>Amendment history</summary>
 
-- Section 143 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Section 143: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2396,12 +2404,12 @@ Section [121(2)](../2004/115-crown-entities-act-2004.md#DLM330373) of the [Crown
 
 (2) No act or proceeding of a body to which this section applies, or of a person acting as a member of a body to which this section applies, is invalid because—
 
-- (a) there was a defect in the appointment of a person acting as a member of the body, or
+- (a) there was a defect in the appointment of a person acting as a member of the body; or
 - (b) a person acting as a member of the body was incapable of being, or had ceased to be, a member of it.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by omitting “the Board,”.
+- Section 144(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2415,11 +2423,11 @@ Section [121(2)](../2004/115-crown-entities-act-2004.md#DLM330373) of the [Crown
 - (b) by sending it by pre-paid post addressed to the person at the person's usual or last known place of residence or business; or
 - (c) in any other manner a District Court Judge directs.
 
-(2) In the absence of proof to the contrary, a notice, document, or notification sent by post to a person in accordance with subsection [(1)(b)](#DLM190650) must be treated as having been given to the person when it would have been delivered in the ordinary course of the post; and in proving the delivery, it is enough to prove the letter was properly addressed and posted.
+(2) In the absence of proof to the contrary, a notice, document, or notification sent by post to a person in accordance with subsection (1)(b) must be treated as having been given to the person when it would have been delivered in the ordinary course of the post; and in proving the delivery, it is enough to prove the letter was properly addressed and posted.
 
-(3) If a person is absent from New Zealand, a notice, document, or notification given to the person's agent in New Zealand in accordance with subsection [(1)](#DLM190650) must be treated as having been given to him or her.
+(3) If a person is absent from New Zealand, a notice, document, or notification given to the person's agent in New Zealand in accordance with subsection (1) must be treated as having been given to him or her.
 
-(4) If a person has died, the notice, document, or notification may be given, in accordance with subsection [(1)](#DLM190650), to his or her personal representative.
+(4) If a person has died, the notice, document, or notification may be given, in accordance with subsection (1), to his or her personal representative.
 
 <a id="DLM190651"></a>
 
@@ -2442,9 +2450,9 @@ Section [121(2)](../2004/115-crown-entities-act-2004.md#DLM330373) of the [Crown
 - (b) the name of the social worker; and
 - (c) a summary of the proceedings in which the order was made.
 
-(4) There must not be published under subsection [(2)](#DLM190651) or subsection [(3)](#DLM190651) anything in respect of which an order has been made under section [79(2)](#DLM190262) or section [80(6)](#DLM190263).
+(4) There must not be published under subsection (2) or subsection (3) anything in respect of which an order has been made under [section 79(2)](#DLM190262) or [section 80(6)](#DLM190263).
 
-(5) Subsections [(2)](#DLM190651) and [(3)](#DLM190651) are subject to any order of a court.
+(5) Subsections (2) and (3) are subject to any order of a court.
 
 <a id="DLM190652"></a>
 
@@ -2472,7 +2480,7 @@ Section [121(2)](../2004/115-crown-entities-act-2004.md#DLM330373) of the [Crown
 - (a) he or she is not a registered social worker; or
 - (b) he or she is a registered social worker, but his or her registration is suspended.
 
-(3) Every registered social worker commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $10,000 or both, who is engaged or employed as a social worker contrary to section [25](#DLM189994).
+(3) Every registered social worker commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $10,000 or both, who is engaged or employed as a social worker contrary to [section 25](#DLM189994).
 
 (4) Every person commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $10,000 or both, who holds an employee or professional associate out as a registered social worker, knowing that the employee or associate—
 
@@ -2497,55 +2505,13 @@ Section [121(2)](../2004/115-crown-entities-act-2004.md#DLM330373) of the [Crown
 
 #### 149 Consequential amendments
 
-The enactments specified in Schedule [3](#DLM191216) are amended in the manner indicated in that schedule.
+The enactments specified in [Schedule 3](#DLM191216) are amended in the manner indicated in that schedule.
 
 <a id="DLM190656"></a>
 
 ## Schedule 1 Provisions applying to Social Workers Registration Board
 
-s [113](#DLM190607)
-
-|  |  |  |  |
-| --- | --- | --- | --- |
-| Contents |  |  |  |
-| 1 | Interpretation | 24 | Meaning of interested |
-|  | *Members' appointments* | 25 | Disclosure of interest |
-| 2 | Criteria for appointment | 26 | Consequences of disclosure |
-| 3 | Restrictions on people who may be members | 27 | Matters to be delegated to committee |
-| 4 | Method of appointment | 28 | Exceptions |
-| 5 | Members must consent and certify to appointment and disclose interests | 29 | Effect of non-compliance |
-|  | *Term of office* |  | *Use of information* |
-| 6 | Term of office | 30 | Restrictions on disclosure or use of information |
-| 7 | Limit on term | 31 | When member may rely on certain information and advice |
-| 8 | Position where concurrent office | 32 | When clause 31 applies |
-|  | *Vacation of office by members* |  | *Procedure of Board: general* |
-| 9 | Resignation | 33 | Procedure generally |
-| 10 | Vacation of office if status changes |  | *Procedure of Board: meetings* |
-| 11 | Removal from office | 34 | Ordinary meetings |
-|  | *Vacancies in Board's membership* | 35 | Special meetings |
-| 12 | Effect of vacancy in membership | 36 | Telephone conference meetings |
-|  | *Remuneration* | 37 | Quorum |
-| 13 | Remuneration of members | 38 | Chairperson to preside at meetings |
-|  | *Chairperson and deputy chairperson* | 39 | Voting |
-| 14 | Election | 40 | Resolution assented to by members |
-| 15 | Term of office | 41 | Method of contracting |
-| 16 | Removal |  | *Committees and delegations* |
-| 17 | Resignation | 42 | Committees |
-| 18 | Exercise of chairperson's functions, duties, and powers during vacancy, etc | 43 | Delegations to committees |
-|  | *Acts not to be called into question* | 44 | Effect of delegation |
-| 19 | Acts not to be called into question | 45 | Presumption of acting in accordance with delegation |
-|  | *Members representing other members* | 46 | Other matters relating to delegation |
-| 20 | Members representing other members | 47 | Expenses of Board |
-|  | *Duties of members* |  | *Employees* |
-| 21 | Duties of members | 48 | Appointment of secretary |
-|  | *Liability of members* | 49 | Appointment of other employees |
-| 22 | Liability of members and committee members | 50 | Liability of employees |
-|  | *Disclosure of interest* | 51 | Personnel policy |
-| 23 | Obligation to disclose interest | 52 | Equal employment opportunities |
-|  |  | 53 | Superannuation or retiring allowances |
-|  |  | 54 | Application of certain Acts to members and employees |
-|  |  | 55 | Legal advisers |
-|  |  | 56 | Common seal |
+[s 113](#DLM190607)
 
 <a id="DLM190658"></a>
 
@@ -2553,21 +2519,19 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clause 1 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 1: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM190660"></a>
-
-###### Members' appointments
+### *Members' appointments*
 
 <a id="DLM190661"></a>
 
 #### 2 Criteria for appointment
 
-(1) Members must be appointed by the Minister under section [28(1)(a)](../2004/115-crown-entities-act-2004.md#DLM329954) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) after consultation with organisations and individuals that, in the Minister's opinion, represent various sectors of the social work profession.
+(1) Members must be appointed by the Minister under [section 28(1)(a)](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004 after consultation with organisations and individuals that, in the Minister's opinion, represent various sectors of the social work profession.
 
 (2) The Minister—
 
@@ -2576,18 +2540,19 @@ s [113](#DLM190607)
   - (i) the social work profession (including social workers employed by Government and non-Government organisations); and
   - (ii) advocates for consumers of services provided by social workers; and
   - (iii) social work educators; and
-  - (iv) Maori; and
+  - (iv) Māori; and
   - (v) different ethnic and cultural groups in New Zealand.
 
-(3) Subclauses [(1)](#DLM190661) and [(2)](#DLM190661) do not limit section [29](../2004/115-crown-entities-act-2004.md#DLM329955) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(3) Subclauses (1) and (2) do not limit [section 29](../2004/115-crown-entities-act-2004.md#DLM329955) of the Crown Entities Act 2004.
 
-(4) In addition to the matters in section [30(2)](../2004/115-crown-entities-act-2004.md#DLM329956) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), a person employed by a department of State responsible for advising the Minister on the Board's performance is disqualified from being appointed as a member.
+(4) In addition to the matters in [section 30(2)](../2004/115-crown-entities-act-2004.md#DLM329956) of the Crown Entities Act 2004, a person employed by a department of State responsible for advising the Minister on the Board's performance is disqualified from being appointed as a member.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was amended, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115) by inserting “under section 28(1)(a) of the Crown Entities Act 2004” after “the Minister”.
-- Subclause (2)(a) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Subclauses (3) and (4) were inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 2(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 2(2)(a): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 2(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 2(4): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2597,7 +2562,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 3 to 6 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 3: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2609,7 +2574,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 3 to 6 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 4: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2621,15 +2586,13 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 3 to 6 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 5: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM190671"></a>
-
-###### Term of office
+### *Term of office*
 
 <a id="DLM190672"></a>
 
@@ -2637,7 +2600,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 3 to 6 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 6: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2651,13 +2614,13 @@ s [113](#DLM190607)
 
 (2) A member whose term of office has expired or who has resigned from office may continue in office for the purpose of completing any proceedings heard by the Board before the expiry or resignation concerned, whether or not his or her successor has come into office.
 
-(3) Subclause [(2)](#DLM190674) overrides subclause [(1)](#DLM190674).
+(3) Subclause (2) overrides subclause (1).
 
-(4) This clause applies despite sections [32(2)](../2004/115-crown-entities-act-2004.md#DLM329959) and [45](../2004/115-crown-entities-act-2004.md#DLM329972) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(4) This clause applies despite [sections 32(2)](../2004/115-crown-entities-act-2004.md#DLM329959) and [45](../2004/115-crown-entities-act-2004.md#DLM329972) of the Crown Entities Act 2004.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (4) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 7(4): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2667,15 +2630,13 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 8 and 9 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 8: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM190678"></a>
-
-###### Vacation of office by members
+### *Vacation of office by members*
 
 <a id="DLM190679"></a>
 
@@ -2683,7 +2644,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 8 and 9 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 9: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2704,11 +2665,11 @@ s [113](#DLM190607)
 
 (4) A member appointed before the transition day who was not then engaged or employed as a social worker vacates office if he or she becomes a registered social worker.
 
-(5) This clause does not limit section [45](../2004/115-crown-entities-act-2004.md#DLM329972) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(5) This clause does not limit [section 45](../2004/115-crown-entities-act-2004.md#DLM329972) of the Crown Entities Act 2004.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (5) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 10(5): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2718,19 +2679,17 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 11 to 19 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 11: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM190685"></a>
-
-###### Vacancies in Board's membership
+### *Vacancies in Board's membership*
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2740,19 +2699,17 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 11 to 19 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 12: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM190689"></a>
-
-###### Remuneration
+### *Remuneration*
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2762,19 +2719,17 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 11 to 19 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 13: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM190693"></a>
-
-###### Chairperson and deputy chairperson
+### *Chairperson and deputy chairperson*
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2784,7 +2739,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 11 to 19 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 14: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2796,7 +2751,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 11 to 19 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 15: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2808,7 +2763,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 11 to 19 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 16: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2820,7 +2775,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 11 to 19 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 17: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2832,19 +2787,17 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 11 to 19 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 18: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM190905"></a>
-
-###### Acts not to be called into question
+### *Acts not to be called into question*
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2854,21 +2807,19 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 11 to 19 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 19: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM190909"></a>
-
-###### Members representing other members
+### *Members representing other members*
 
 <a id="DLM190910"></a>
 
 #### 20 Members representing other members
 
-(1) A member of the Board (the **appointing member**) may give the Registrar notice appointing another member of the Board (the **representative**) to represent him or her at one or more meetings of the Board stated in the notice.
+(1) A member of the Board (the **appointing member**) may give the Registrar notice appointing another member of the Board (the **representative**) to represent him or her at 1 or more meetings of the Board stated in the notice.
 
 (2) The appointment of the representative ceases if—
 
@@ -2888,16 +2839,14 @@ s [113](#DLM190607)
   - (ii) cast a casting vote; or
   - (iii) witness the affixing of the Board's seal; and
 - (b) must be counted only once in determining whether the quorum necessary for transacting business at a meeting of the Board is present; and
-- (c) may not assent twice to a resolution under clause [40](#DLM190961); and
+- (c) may not assent twice to a resolution under [clause 40](#DLM190961); and
 - (d) may not vote twice on a matter being considered by a teleconference meeting.
 
-<a id="DLM190913"></a>
-
-###### Duties of members
+### *Duties of members*
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2907,19 +2856,17 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 21 to 32 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 21: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM190917"></a>
-
-###### Liability of members
+### *Liability of members*
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2929,15 +2876,19 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 21 to 32 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 22: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM190921"></a>
+### *Disclosure of interest*
 
-###### Disclosure of interest
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 January 2005, pursuant to [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+
+</details>
 
 <a id="DLM190922"></a>
 
@@ -2945,7 +2896,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 21 to 32 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 23: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2957,8 +2908,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 21 to 32 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-- Clause 24(1)(e) was to be amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting “spouse, civil union partner, or de facto partner” for “or spouse”. However, this amendment appears to be redundant as clause 24 had already been repealed, see above.
+- Schedule 1 clause 24: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2970,7 +2920,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 21 to 32 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 25: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2982,7 +2932,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 21 to 32 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 26: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2994,7 +2944,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 21 to 32 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 27: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3006,7 +2956,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 21 to 32 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 28: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3018,19 +2968,17 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 21 to 32 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 29: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM190937"></a>
-
-###### Use of information
+### *Use of information*
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Heading: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3040,7 +2988,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 21 to 32 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 30: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3052,7 +3000,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 21 to 32 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 31: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3060,19 +3008,17 @@ s [113](#DLM190607)
 
 <a id="DLM190943"></a>
 
-#### 32 When clause [31](#DLM190941) applies
+#### 32 When clause 31 applies
 
 <details><summary>Amendment history</summary>
 
-- Clauses 21 to 32 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 32: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM190945"></a>
-
-###### Procedure of Board: general
+### *Procedure of Board: General*
 
 <a id="DLM190946"></a>
 
@@ -3086,13 +3032,11 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Subclause (3) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 33(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
-<a id="DLM190948"></a>
-
-###### Procedure of Board: meetings
+### *Procedure of Board: Meetings*
 
 <a id="DLM190949"></a>
 
@@ -3100,7 +3044,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 34 to 36 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 34: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3112,7 +3056,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 34 to 36 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 35: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3124,7 +3068,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 34 to 36 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 36: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3139,11 +3083,11 @@ s [113](#DLM190607)
 - (a) at least 3 must be registered social workers; and
 - (b) at least 2 must not be registered social workers.
 
-(2) This clause applies despite clause [9(1)](../2004/115-crown-entities-act-2004.md#DLM331142) and [(2)](../2004/115-crown-entities-act-2004.md#DLM331142) of Schedule 5 of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(2) This clause applies despite [clause 9(1) and (2)](../2004/115-crown-entities-act-2004.md#DLM331142) of Schedule 5 of the Crown Entities Act 2004.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (2) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 37(2): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3153,7 +3097,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clause 38 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 38: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3167,11 +3111,12 @@ s [113](#DLM190607)
 
 (2) *\[Repealed\]*
 
-(3) A member of the Board must not be present or vote or otherwise participate (as a member of the Board or a representative under clause [20](#DLM190910)) at any part of a meeting of the Board where any matter relating to the member's registration, suspension, competence, fitness to practise, or discipline under this Act is being considered.
+(3) A member of the Board must not be present or vote or otherwise participate (as a member of the Board or a representative under [clause 20](#DLM190910)) at any part of a meeting of the Board where any matter relating to the member's registration, suspension, competence, fitness to practise, or discipline under this Act is being considered.
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (1) and (2) were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 39(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 39(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3181,7 +3126,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 40 to 42 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 40: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3193,15 +3138,13 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 40 to 42 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 41: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM190965"></a>
-
-###### Committees and delegations
+### *Committees and delegations*
 
 <a id="DLM190966"></a>
 
@@ -3209,7 +3152,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 40 to 42 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 42: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3221,11 +3164,11 @@ s [113](#DLM190607)
 
 (1) The Board may not delegate its functions, duties, and powers relating to registration.
 
-(2) In other respects, section [73](../2004/115-crown-entities-act-2004.md#DLM330308) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies.
+(2) In other respects, [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004 applies.
 
 <details><summary>Amendment history</summary>
 
-- Clause 43 was substituted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 43: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3235,7 +3178,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 44 to 54 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 44: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3247,7 +3190,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 44 to 54 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 45: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3259,7 +3202,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 44 to 54 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 46: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3271,15 +3214,13 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 44 to 54 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 47: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
 *\[Repealed\]*
 
-<a id="DLM190978"></a>
-
-###### Employees
+### *Employees*
 
 <a id="DLM190979"></a>
 
@@ -3287,7 +3228,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 44 to 54 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 48: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3299,7 +3240,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 44 to 54 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 49: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3311,7 +3252,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 44 to 54 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 50: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3323,7 +3264,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 44 to 54 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 51: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3335,7 +3276,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 44 to 54 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 52: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3347,7 +3288,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 44 to 54 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 53: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3359,7 +3300,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clauses 44 to 54 were repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 54: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3376,11 +3317,11 @@ s [113](#DLM190607)
 
 (2) The legal adviser must not be present during any deliberations of the Board.
 
-(3) Subclause [(1)](#DLM190993) does not limit sections [16](../2004/115-crown-entities-act-2004.md#DLM329930) and [17](../2004/115-crown-entities-act-2004.md#DLM329931) of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+(3) Subclause (1) does not limit [sections 16](../2004/115-crown-entities-act-2004.md#DLM329930) and [17](../2004/115-crown-entities-act-2004.md#DLM329931) of the Crown Entities Act 2004.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (3) was inserted, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 55(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3390,7 +3331,7 @@ s [113](#DLM190607)
 
 <details><summary>Amendment history</summary>
 
-- Clause 56 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 56: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3400,7 +3341,7 @@ s [113](#DLM190607)
 
 ## Schedule 2 Provisions applying to Social Workers Complaints and Disciplinary Tribunal
 
-s [120](#DLM190615)
+[s 120](#DLM190615)
 
 <a id="DLM190998"></a>
 
@@ -3417,7 +3358,7 @@ s [120](#DLM190615)
 
 (4) If there are 2 or more deputy chairpersons of the Tribunal,—
 
-- (a) the Board must from time to time, by written notice, nominate which of them is to perform and exercise the functions, duties, and powers of the chairperson of the Tribunal in the circumstances stated in subclause [(1)](#DLM190998); and
+- (a) the Board must from time to time, by written notice, nominate which of them is to perform and exercise the functions, duties, and powers of the chairperson of the Tribunal in the circumstances stated in subclause (1); and
 - (b) references in this clause to the deputy chairperson are references to the deputy chairperson for the time being nominated.
 
 <a id="DLM190999"></a>
@@ -3434,9 +3375,9 @@ s [120](#DLM190615)
 
 (3) A person whose term of office as chairperson or deputy chairperson of the Tribunal has expired or who has resigned from office as chairperson or as deputy chairperson of the Tribunal may continue in office for the purpose of completing any proceedings heard by the Tribunal before the expiry or resignation concerned, whether or not his or her successor has come into office.
 
-(4) Subclause [(1)(c)](#DLM190999) is subject to subclause [(2)](#DLM190999).
+(4) Subclause (1)(c) is subject to subclause (2).
 
-(5) Subclause [(3)](#DLM190999) overrides subclauses [(1)](#DLM190999) and [(2)](#DLM190999).
+(5) Subclause (3) overrides subclauses (1) and (2).
 
 <a id="DLM191200"></a>
 
@@ -3446,7 +3387,7 @@ s [120](#DLM190615)
 
 (2) The chairperson or a deputy chairperson of the Tribunal vacates office if he or she—
 
-- (a) is adjudged bankrupt under the Insolvency Act 2006; or
+- (a) is adjudged bankrupt under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298); or
 - (b) becomes a member of the Board.
 
 (3) The Board may, by written notice to the chairperson or a deputy chairperson of the Tribunal, remove him or her from office—
@@ -3498,11 +3439,11 @@ s [120](#DLM190615)
 
 (4) The [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462) applies to the Tribunal as if it were a court within the meaning of that Act.
 
-(5) Subclause [(4)](#DLM191203) is subject to subclauses [(1) to (3)](#DLM191203).
+(5) Subclause (4) is subject to subclauses (1) to (3).
 
 <details><summary>Amendment history</summary>
 
-- Subclause (4) was amended, as from 1 August 2007, by section [216](../2006/69-evidence-act-2006.md#DLM394552) Evidence Act 2006 (2006 No 69) by substituting “Evidence Act 2006” for “Evidence Act 1908”. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442435) [Evidence Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md#DLM442428) (SR 2007/190).
+- Schedule 2 clause 6(4): amended, on 1 August 2007, by [section 216](../2006/69-evidence-act-2006.md#DLM394552) of the Evidence Act 2006 (2006 No 69).
 
 </details>
 
@@ -3589,13 +3530,13 @@ s [120](#DLM190615)
 
 (3) Every person commits an offence who—
 
-- (a) wilfully obstructs or hinders the Tribunal or any member of it or any authorised person in any inspection or examination of papers, documents, records, or things pursuant to clause [7(1)(a)](#DLM191205); or
-- (b) without reasonable excuse, fails to comply with any requirement of the Tribunal or any authorised person made under paragraph [(b)](#DLM191205) or paragraph [(c)](#DLM191205) of clause 7(1); or
-- (c) without reasonable excuse, acts in contravention of, or fails to comply with, any order made by the Tribunal under clause [7(3)](#DLM191205) or any term or condition of such an order.
+- (a) wilfully obstructs or hinders the Tribunal or any member of it or any authorised person in any inspection or examination of papers, documents, records, or things pursuant to [clause 7(1)(a)](#DLM191205); or
+- (b) without reasonable excuse, fails to comply with any requirement of the Tribunal or any authorised person made under paragraph (b) or paragraph (c) of [clause 7(1)](#DLM191205); or
+- (c) without reasonable excuse, acts in contravention of, or fails to comply with, any order made by the Tribunal under [clause 7(3)](#DLM191205) or any term or condition of such an order.
 
 (4) Every person who commits an offence against this clause is liable on summary conviction to a fine not exceeding $1,500.
 
-(5) No person summoned to attend before the Tribunal may be convicted of an offence against subclause [(1)](#DLM191210) unless travelling expenses were tendered or paid to him or her in accordance with clause [10](#DLM191208).
+(5) No person summoned to attend before the Tribunal may be convicted of an offence against subclause (1) unless travelling expenses were tendered or paid to him or her in accordance with [clause 10](#DLM191208).
 
 <a id="DLM191211"></a>
 
@@ -3608,19 +3549,25 @@ s [120](#DLM190615)
 - (a) intentionally interrupts the proceedings of the Tribunal or otherwise misbehaves while the Tribunal is sitting; or
 - (b) intentionally and without lawful excuse disobeys an order or direction of a member of the Tribunal in the course of any proceedings before the Tribunal.
 
-(3) A member of the Tribunal may order the exclusion from a sitting of the Tribunal of any person whose behaviour, in the member's opinion, constitutes an offence against this section, whether or not the person is charged with the offence or any other offence; and any member of the police may take any steps reasonably necessary to enforce the exclusion.
+(3) A member of the Tribunal may order the exclusion from a sitting of the Tribunal of any person whose behaviour, in the member's opinion, constitutes an offence against this section, whether or not the person is charged with the offence or any other offence; and any constable may take any steps reasonably necessary to enforce the exclusion.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 13(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM191212"></a>
 
 #### 14 Power to amend charges
 
-The Tribunal may, at any time during the hearing of any charge laid under section [75](#DLM190258), amend the charge in any way.
+The Tribunal may, at any time during the hearing of any charge laid under [section 75](#DLM190258), amend the charge in any way.
 
 <a id="DLM191213"></a>
 
 #### 15 Adjournments
 
-If the Tribunal is of the opinion that the registered social worker concerned would be embarrassed in his or her defence by reason of an amendment made or proposed to be made under clause [14](#DLM191212), it may, at his or her request, adjourn the hearing.
+If the Tribunal is of the opinion that the registered social worker concerned would be embarrassed in his or her defence by reason of an amendment made or proposed to be made under [clause 14](#DLM191212), it may, at his or her request, adjourn the hearing.
 
 <a id="DLM191214"></a>
 
@@ -3648,62 +3595,87 @@ A member of the Tribunal is not personally liable for any act or omission done i
 
 ## Schedule 3 Consequential amendments
 
-s [149](#DLM190655)
+[s 149](#DLM190655)
 
-<a id="DLM191217"></a>
+<a id="DLM1918221"></a>
 
-###### [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) (1994 No 88)
+#### Health and Disability Commissioner Act 1994 (1994 No 88)
 
-<details><summary>Amendment history</summary>
+*Amendment(s) incorporated in the [Act(s)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583)*.
 
-- The item relating to the Health and Disability Commissioner Act 1994 was repealed, as from 18 September 2004, by section [175(1)](48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+<a id="DLM1918222"></a>
 
-</details>
+#### Ombudsmen Act 1975 (1975 No 9)
 
-<a id="DLM191219"></a>
+*Amendment(s) incorporated in the [Act(s)](../1975/9-ombudsmen-act-1975.md#DLM431204)*.
 
-###### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+<a id="DLM1918223"></a>
 
-*\[Repealed\]*
+#### Privacy Act 1993 (1993 No 28)
 
-<details><summary>Amendment history</summary>
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)*.
 
-- The item relating to the Ombudsmen Act 1975 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
+<a id="DLM1918224"></a>
 
-</details>
+#### Public Finance Act 1989 (1989 No 44)
 
-<a id="DLM191221"></a>
-
-###### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
-
-Add to Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
-
-> |  |  |
-> | --- | --- |
-> | Social Workers Registration Act 2003 | Part 7 |
-
-<a id="DLM191223"></a>
-
-###### [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) (1989 No 44)
-
-*\[Repealed\]*
-
-<details><summary>Amendment history</summary>
-
-- The item relating to the Public Finance Act 1989 was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-
-</details>
+*Amendment(s) incorporated in the [Act(s)](../1989/44-public-finance-act-1989.md#DLM160808)*.
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Social Workers Registration Act 2003. It incorporates all the amendments to the Social Workers Registration Act 2003 as at 3 December 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Social Workers Registration Act 2003. The reprint incorporates all the amendments to the Act as at 24 January 2009, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
+
+Evidence Act 2006 (2006 No 69): [section 216](../2006/69-evidence-act-2006.md#DLM394552)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
+
+Crown Entities Act 2004 (2004 No 115): section 200
+
+Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
+
+[Social Workers Registration Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/250-social-workers-registration-act-commencement-order-2003.md#DLM211956) (SR 2003/250)
