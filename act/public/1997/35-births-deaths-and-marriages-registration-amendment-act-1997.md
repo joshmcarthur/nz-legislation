@@ -9,9 +9,15 @@ assent: "1997-07-28"
 
 # Births, Deaths, and Marriages Registration Amendment Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/35/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/35/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 January 2009
 
 **Assent:** 28 July 1997
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Internal Affairs
 
@@ -45,15 +51,16 @@ This section substituted s [40(2)(b)(iii)](https://github.com/joshmcarthur/nz-le
 
 (2) This section amended s [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the principal Act by substituting the definition of the term **index**.
 
-(3) Subsections [(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) and [(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of section 74 of the principal Act do not—
+(3) *\[Repealed\]*
 
-- (a) Limit or effect—
-  - (i) The validity or effect of any index compiled before the commencement of the principal Act; or
-  - (ii) The Registrar-General's duty to maintain indexes; or
-  - (iii) The Registrar-General's duties under section [73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) or section [74(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the principal Act in relation to any index; or
-- (b) Require the Registrar-General to amend or augment, or compile another index in place of or in addition to, an index compiled before the commencement of the principal Act.
+(4) *\[Repealed\]*
 
-(4) Subsection [(3)](#DLM409953) does not prevent the Registrar-General from augmenting, or compiling another index in addition to, any index compiled at any time.
+<details><summary>Amendment history</summary>
+
+- Section 4(3): repealed, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 4(4): repealed, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+
+</details>
 
 <a id="DLM409954"></a>
 
@@ -96,3 +103,17 @@ Section [7](#DLM409956)
 - The item relating to the Pharmacy Act 1970 was omitted, as from 18 September 2004, by section [175(4)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Births, Deaths, and Marriages Registration Amendment Act 1997. It incorporates all the amendments to the Act as at 24 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
