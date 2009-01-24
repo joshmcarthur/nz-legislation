@@ -1,5 +1,5 @@
 ---
-title: "Friendly Societies And Credit Unions Act 1982"
+title: "Friendly Societies and Credit Unions Act 1982"
 work: "act/public/1982/118"
 number: "1982 No 118"
 assent: "1982-12-01"
@@ -7,11 +7,11 @@ assent: "1982-12-01"
 
 <a id="DLM59731"></a>
 
-# Friendly Societies And Credit Unions Act 1982
+# Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2008-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 October 2008
+**Version as at:** 24 January 2009
 
 **Assent:** 1 December 1982
 
@@ -841,7 +841,8 @@ Friendly Societies Act 1974, s 61 (UK)
 
 (1) A registered society or branch shall not pay any sum of money upon the death of a member or other person whose death is, or ought to be, entered in any register of deaths, except upon the production—
 
-- (a) Of a **death certificate** or **doctor's certificate** (within the meaning of section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)) relating to the death of the member or other person; or
+- (a) of a death certificate (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) relating to the death of the member or other person; or
+- (ab) of a doctor's certificate (within the meaning of [section 2(1)](../1964/75-burial-and-cremation-act-1964.md#DLM355084) of the Burial and Cremation Act 1964) relating to the death of the member or other person; or
 - (b) Of the grant of probate of the will of the member or other person or of letters of administration to his estate.
 
 (2) Subsection [(1)(a)](#DLM59876) of this section shall not apply to deaths at sea or out of New Zealand, nor to a death where the body cannot be found, nor to any death certified by a Coroner to be the subject of a pending inquiry, nor to any case where the Registrar, on being satisfied of the fact of death, grants an exemption from this section.
@@ -850,7 +851,9 @@ Friendly Societies Act 1974, s 61 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 45(1)(a): substituted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Subsection (1)(a) was substituted, as from 28 July 1997, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
+- Section 45(1)(ab): inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 45(2): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 
 </details>
@@ -3782,7 +3785,7 @@ Section [161(2)](#DLM61310)
 
 ### 1 General
 
-This is an eprint of the Friendly Societies And Credit Unions Act 1982. It incorporates all the amendments to the Act as at 30 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Friendly Societies and Credit Unions Act 1982. It incorporates all the amendments to the Act as at 24 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -3791,5 +3794,7 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Friendly Societies and Credit Unions (Maximum Gross Sum) Order 2008 (SR 2008/353): [clause 3](../../../secondary-legislation/pco-drafted/2008/353-friendly-societies-and-credit-unions-maximum-gross-sum-order-2008.md#DLM1611406)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 [Friendly Societies and Credit Unions Amendment Act 2007](../2007/59-friendly-societies-and-credit-unions-amendment-act-2007.md#DLM968292) (2007 No 59)
