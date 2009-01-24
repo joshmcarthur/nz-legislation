@@ -10,9 +10,9 @@ gazetted: "2005-04-07"
 
 # Civil Union (Prescribed Information, Fees, and Forms) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/81/en/2005-04-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/81/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 April 2005
+**Version as at:** 24 January 2009
 
 Silvia Cartwright, Governor-General
 
@@ -90,9 +90,16 @@ The forms set out in [Schedule 2](#DLM322413) are prescribed for the following p
 - (b) [form 2](#DLM322417) for a notice of intended civil union under [section 11](../../../act/public/2004/102-civil-union-act-2004.md#DLM323421) where both parties are ordinarily resident outside New Zealand:
 - (c) [form 3](#DLM322420) for a notice of intended civil union under [section 11](../../../act/public/2004/102-civil-union-act-2004.md#DLM323421) where the parties are currently married to each other and wish to change the form of their relationship into a civil union under [section 18](../../../act/public/2004/102-civil-union-act-2004.md#DLM323429):
 - (d) [form 4](#DLM322423) for a civil union licence under [section 12](../../../act/public/2004/102-civil-union-act-2004.md#DLM323422):
-- (e) subject to paragraph (f), [form 5](#DLM322425) for a form to be issued under [section 12](../../../act/public/2004/102-civil-union-act-2004.md#DLM323422) for the purpose of returning to a Registrar (under [section 62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995) information relating to civil unions solemnised by celebrants or exempt bodies:
-- (f) [form 6](#DLM322427) for an information return form to be issued under [section 12](../../../act/public/2004/102-civil-union-act-2004.md#DLM323422) for the purpose of returning to a Registrar (under [section 62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) and [62D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995) information relating to civil unions solemnised by celebrants or exempt bodies, that are a change in the form of relationship from marriage:
+- (e) subject to paragraph (f), [form 5](#DLM322425) for a form to be issued under [section 12](../../../act/public/2004/102-civil-union-act-2004.md#DLM323422) for the purpose of returning to a Registrar (under [section 62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) information relating to civil unions solemnised by celebrants or exempt bodies:
+- (f) [form 6](#DLM322427) for an information return form to be issued under [section 12](../../../act/public/2004/102-civil-union-act-2004.md#DLM323422) for the purpose of returning to a Registrar (under [section 62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) and [62D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) information relating to civil unions solemnised by celebrants or exempt bodies, that are a change in the form of relationship from marriage:
 - (g) [form 7](#DLM322429) for an application to become an exempt body under [Schedule 1](../../../act/public/2004/102-civil-union-act-2004.md#DLM323484) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(e): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Regulation 6(f): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+
+</details>
 
 <a id="DLM322411"></a>
 
@@ -168,16 +175,6 @@ The forms set out in [Schedule 2](#DLM322413) are prescribed for the following p
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM322432"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 26 April 2005, set out forms and fees to be paid under the [Civil Union Act 2004](../../../act/public/2004/102-civil-union-act-2004.md#DLM323384). They also set out required information for a certificate of no impediment to a civil union.
-
-The forms are similar to forms under the [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md#DLM292027) and the fees are the same as for equivalent matters under that Act.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 7 April 2005.
@@ -186,7 +183,7 @@ Date of notification in *Gazette*: 7 April 2005.
 
 ### 1 General
 
-This is a reprint of the Civil Union (Prescribed Information, Fees, and Forms) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 8 April 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Civil Union (Prescribed Information, Fees, and Forms) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 24 January 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -226,3 +223,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
