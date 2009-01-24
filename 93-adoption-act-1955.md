@@ -9,9 +9,15 @@ assent: "1955-10-27"
 
 # Adoption Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 January 2009
 
 **Assent:** 27 October 1955
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice
 
@@ -738,7 +744,7 @@ No application under this Act shall be heard or determined in open Court, and no
 
 (2) Adoption records are open to inspection by—
 
-- (a) any Registrar (as defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)) or marriage celebrant under the [Marriage Act 1955](92-marriage-act-1955.md#DLM292027) for the purpose of investigating forbidden degrees of relationship under the [Marriage Act 1955](92-marriage-act-1955.md#DLM292027); and
+- (a) any Registrar (as defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)) or marriage celebrant under the [Marriage Act 1955](92-marriage-act-1955.md#DLM292027) for the purpose of investigating forbidden degrees of relationship under the [Marriage Act 1955](92-marriage-act-1955.md#DLM292027); and
 - (b) any Registrar (as so defined) or civil union celebrant under the [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384) for the purpose of investigating prohibited degrees of civil union under the [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384).
 
 (2A) Adoption records are open to inspection by a Social Worker for the purpose of preparing a report required under section [23A(1)](#DLM293320).
@@ -755,6 +761,7 @@ No application under this Act shall be heard or determined in open Court, and no
 
 - Section 23 was substituted, as from 1 March 1986, by section [15](../1985/127-adult-adoption-information-act-1985.md#DLM80590) Adult Adoption Information Act 1985 (1985 No 127).
 - Subsection (2) was substituted, as from 26 April 2005, by section [40(2)](../2004/102-civil-union-act-2004.md#DLM323476) Civil Union Act 2004 (2004 No 102).
+- Section 23(2)(a): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Subsection (2A) was inserted, as from 15 November 2000, by section [3(1)](../2000/49-adoption-amendment-act-2000.md#DLM75089) Adoption Amendment Act 2000 (2000 No 49).
 - Subsection (3)(a) was amended, as from 15 November 2000, by section [3(2)](../2000/49-adoption-amendment-act-2000.md#DLM75089) Adoption Amendment Act 2000 (2000 No 49) by substituting the words “subsections (1), (2), or (2A)” for the words “subsection (1) or subsection (2)”.
 
@@ -951,3 +958,17 @@ Section [30](#DLM293343)
 - Schedule 2 was amended, as from 19 December 1989, by section [2(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/145-infants-act-repeal-act-1989.md) Infants Act Repeal Act 1989 (1989 No 145) by omitting the item relating to the “Infants Act 1908”.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Adoption Act 1955. It incorporates all the amendments to the Act as at 24 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
