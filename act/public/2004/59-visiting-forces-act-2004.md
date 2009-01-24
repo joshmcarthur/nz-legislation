@@ -9,9 +9,15 @@ assent: "2004-07-01"
 
 # Visiting Forces Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/59-visiting-forces-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/59-visiting-forces-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/59-visiting-forces-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/59/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/59-visiting-forces-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/59-visiting-forces-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/59-visiting-forces-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/59/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 January 2009
 
 **Assent:** 1 July 2004
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -77,7 +83,7 @@ The purpose of this Act is—
   - (i) the person is attached to the Armed Forces of New Zealand under section [23A](../1990/28-defence-act-1990.md#DLM206012) of the [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972); or
   - (ii) New Zealand and the sending State have mutually determined, under an agreement between them, that the person is not to be regarded as a member of a visiting force
 
-**Registrar** has the same meaning as in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+**Registrar** has the same meaning as in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995
 
 **sending State**, in relation to a visiting force, means the State to which the visiting force belongs
 
@@ -100,6 +106,12 @@ The purpose of this Act is—
 (2) For the purpose of subsection [(1)](#DLM302487), regulations made under section [23](#DLM302848) may set out the text of any status of forces agreement entered into between New Zealand and a sending State, but the fact that a status of forces agreement is not set out in regulations made under that section does not affect its validity as an applicable agreement under this Act.
 
 1939 No 36 s 2; [1950 No 54](../1950/54-crown-proceedings-act-1950.md#DLM261466) s [2](../1950/54-crown-proceedings-act-1950.md#DLM261472); Defence (Visiting Forces) Act 1963 (Aust) s 5
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **Registrar**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+
+</details>
 
 <a id="DLM302812"></a>
 
@@ -334,10 +346,10 @@ No proceedings in respect of the conditions of service of a member of a visiting
 
 (4) When a direction referred to in subsection [(3)](#DLM302835) takes effect, the following apply:
 
-- (a) the provisions of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), other than section [42(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) (which requires the notification of a Registrar before a body is removed from New Zealand):
+- (a) the provisions of the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), other than section [42(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) (which requires the notification of a Registrar before a body is removed from New Zealand):
 - (b) the provisions of the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056), except section [25](../2006/38-coroners-act-2006.md#DLM377546) (which relates to viewing, touching, or remaining with or near the body).
 
-(5) The [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) applies in relation to a death to which subsection [(1)](#DLM302835) applies only to the extent provided in subsection [(4)(a)](#DLM302835).
+(5) The [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) applies in relation to a death to which subsection [(1)](#DLM302835) applies only to the extent provided in subsection [(4)(a)](#DLM302835).
 
 (6) If a death has been reported to a coroner under section [15(2)(a)](../2006/38-coroners-act-2006.md#DLM377534) or section [16(2)(b)](../2006/38-coroners-act-2006.md#DLM377535) of the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056) and the coroner is informed that a member of a visiting force, a member of its civilian component, or a dependant has been or may be charged with an offence against the service law of the sending State relating to the death or its circumstances, then, unless the Attorney-General otherwise directs, the following provisions apply:
 
@@ -354,13 +366,16 @@ Visiting Forces Act 1952 (UK) s 7; Defence (Visiting Forces) Act 1963 (Aust) s 1
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 19 was amended, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38) by substituting “Inquiries” for “Inquests”.
-- Subsection (1) was amended, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38) by substituting “section 15(2)(a) or section 16(2)(b) of the Coroners Act 2006” for “section 5 of the Coroners Act 1988”.
-- Subsection (1)(a) and (b) was substituted, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38).
-- Subsection (4)(b) was substituted, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38).
-- Subsection (6) was amended, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38) by substituting “section 15(2)(a) or section 16(2)(b) of the Coroners Act 2006” for “section 5 of the Coroners Act 1988”.
-- Subsection (6)(a) was substituted, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38).
-- Subsection (6)(b) was amended, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38) by substituting “inquiry” for “inquest” in both places it occurs.
+- Section 19 heading: amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 19(1): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 19(1)(a): substituted, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 19(1)(b): substituted, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 19(4)(a): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 19(4)(b): substituted, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 19(5): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 19(6): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 19(6)(a): substituted, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 19(6)(b): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 
 </details>
 
@@ -706,12 +721,6 @@ Repeal section [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 *\[Repealed\]*
 
-<details><summary>Amendment history</summary>
-
-- Coroners Act 1988: this item was repealed, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38).
-
-</details>
-
 <a id="DLM302889"></a>
 
 ###### [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466) (1950 No 54)
@@ -803,16 +812,22 @@ Add to section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 > (4) Terms used in subsection (1)(b) and defined in section 4 of the Visiting Forces Act 2004 have the same meanings as in that section.
 
-**Legislative history**
+<details><summary>Amendment history</summary>
 
-17 November 2003 Introduction (Bill 89-1)
+- Schedule 2 **Coroners Act 1988**: repealed, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 
-20 November 2003 First reading and referral to Foreign Affairs, Defence and Trade Committee
+</details>
 
-31 March 2004 Reported from Foreign Affairs, Defence and Trade Committee (Bill 89-2)
+**Notes**
 
-11 May 2004 Second reading
+### 1 General
 
-12, 26 May, 17 June 2004 Committee of the whole House (Bill 89-3)
+This is an eprint of the Visiting Forces Act 2004. It incorporates all the amendments to the Act as at 24 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
-29 June 2004 Third reading
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
