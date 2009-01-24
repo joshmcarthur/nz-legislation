@@ -9,13 +9,19 @@ assent: "2001-05-29"
 
 # Local Electoral Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 January 2009
 
 **Assent:** 29 May 2001
 
-This Act is administered in the Department of Internal Affairs.
+**Commencement:** see section 2
 
-The Parliament of New Zealand enacts as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Department of Internal Affairs.
 
 <a id="DLM93304"></a>
 
@@ -28,6 +34,13 @@ This Act is the Local Electoral Act 2001.
 #### 2 Commencement
 
 This Act comes into force on a date to be appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made appointing different dates for different provisions.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: Local Electoral Act 2001 (except section 135) brought into force, on 1 July 2001, by the [Local Electoral Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49285) (SR 2001/144).
+- Section 2: section 135 brought into force, on 25 December 2002, by [section 42(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181920) of the Local Electoral Amendment Act 2002 (2002 No 85).
+
+</details>
 
 <a id="DLM93306"></a>
 
@@ -50,11 +63,11 @@ The purpose of this Act is to modernise the law governing the conduct of local e
   - (i) the particular electoral system to be used for local elections and polls; and
   - (ia) the regular review of representation arrangements for local authorities; and
   - (ii) the particular voting method to be used for local elections and polls; and
-- (d) implement the principles set out in section [4](#DLM93308).
+- (d) implement the principles set out in [section 4](#DLM93308).
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (c)(ia) was inserted, as from 25 December 2002, by section [3](../2002/85-local-electoral-amendment-act-2002.md#DLM179989) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 3(c)(ia): inserted, on 25 December 2002, by [section 3](../2002/85-local-electoral-amendment-act-2002.md#DLM179989) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -76,7 +89,7 @@ The purpose of this Act is to modernise the law governing the conduct of local e
   - (iv) the provision of transparent electoral systems and voting methods and the adoption of procedures that produce certainty in electoral outcomes:
   - (v) the provision of impartial mechanisms for resolving disputed elections and polls.
 
-(2) Local authorities, electoral officers, and other electoral officials must, in making decisions under this Act or any other enactment, take into account those principles specified in subsection [(1)](#DLM93308) that are applicable (if any), so far as is practicable in the circumstances.
+(2) Local authorities, electoral officers, and other electoral officials must, in making decisions under this Act or any other enactment, take into account those principles specified in subsection (1) that are applicable (if any), so far as is practicable in the circumstances.
 
 (3) This section does not override any other provision in this Act or any other enactment.
 
@@ -90,23 +103,11 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 
 (1) In this Act, unless the context otherwise requires,—
 
-**anonymous**, in relation to an electoral donation (as defined in section [104](#DLM94743)), means a donation that is made in such a way that the candidate concerned does not know who made the donation
-
-<details><summary>Amendment history</summary>
-
-- anonymous: this definition was inserted, as from 25 December 2002, by section [3](../2002/85-local-electoral-amendment-act-2002.md#DLM179989) Local Electoral Amendment Act 2002 (2002 No 85).
-
-</details>
+**anonymous**, in relation to an electoral donation (as defined in [section 104](#DLM94743)), means a donation that is made in such a way that the candidate concerned does not know who made the donation
 
 **census** means the census of population and dwellings carried out by Statistics New Zealand under the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md)
 
-<details><summary>Amendment history</summary>
-
-- census: this definition was inserted, as from 25 December 2002, by section [4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) Local Electoral Amendment Act 2002 (2002 No 85).
-
-</details>
-
-**Chief Registrar of Electors** means the person who is the Chief Registrar as defined in section [3(1)](../1993/87-electoral-act-1993.md#DLM307525) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518)
+**Chief Registrar of Electors** means the person who is the Chief Registrar as defined in [section 3(1)](../1993/87-electoral-act-1993.md#DLM307525) of the Electoral Act 1993
 
 **close of nominations**, in relation to any election, means 12 noon on nomination day
 
@@ -116,165 +117,60 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 - (b) if postal voting is the method of voting used at the election or poll, 12 noon on polling day:
 - (c) if any other method of voting is used at the election or poll, the prescribed time and day at which the period during which an elector may cast a vote at an election or poll ends
 
-**Commission** means the Local Government Commission continued by section [37V](../1974/66-local-government-act-1974.md#DLM416631) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) or section [28](../2002/84-local-government-act-2002.md#DLM171839) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
+**Commission** means the Local Government Commission continued by [section 37V](../1974/66-local-government-act-1974.md#DLM416631) of the Local Government Act 1974 or [section 28](../2002/84-local-government-act-2002.md#DLM171839) of the Local Government Act 2002
 
-<details><summary>Amendment history</summary>
+**community** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
-- Commission: this definition was inserted, as from 25 December 2002, by section [4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) Local Electoral Amendment Act 2002 (2002 No 85).
-
-</details>
-
-**community** has the same meaning as in section [5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
-
-<details><summary>Amendment history</summary>
-
-- community: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-
-</details>
-
-**community board** has the same meaning as in section [5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
-
-<details><summary>Amendment history</summary>
-
-- community board: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-
-</details>
+**community board** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
 **constituency** means a constituency established under this Act and resulting from the division, for electoral purposes, of a region
 
-<details><summary>Amendment history</summary>
-
-- constituency: this definition was inserted, as from 25 December 2002, by section [4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) Local Electoral Amendment Act 2002 (2002 No 85).
-
-</details>
-
 **counting program** is a computer application program used to implement the New Zealand method of counting single transferable votes that must operate within a particular operating environment
 
-<details><summary>Amendment history</summary>
-
-- counting program: this definition was inserted, as from 25 December 2002, by section [4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) Local Electoral Amendment Act 2002 (2002 No 85).
-
-</details>
-
 **district** means the district of a local authority; and includes a region
-
-<details><summary>Amendment history</summary>
-
-- district: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-
-</details>
 
 **election** means election to any office in, under, or in connection with any local authority, community board, or other body required by law to be filled by the election of the electors of any local government area
 
 **elector** means any person entitled under any law for the time being in force to vote at an election or poll, as the case may be, held under this Act
 
-**electoral officer** means a person appointed under section [12(1)](#DLM93444); and includes any person for the time being exercising all or any of the duties and powers of that person
+**electoral officer** means a person appointed under [section 12(1)](#DLM93444); and includes any person for the time being exercising all or any of the duties and powers of that person
 
-**electoral official** means an electoral officer, a deputy electoral officer, and any person authorised to exercise any power or perform any duty of an electoral officer under section [12(2)](#DLM93444)
+**electoral official** means an electoral officer, a deputy electoral officer, and any person authorised to exercise any power or perform any duty of an electoral officer under [section 12(2)](#DLM93444)
 
-**electoral system** means any of the following electoral systems that are prescribed for use at an election or poll
+**electoral system** means any of the following electoral systems that are prescribed for use at an election or poll:
 
 - (a) the system commonly known as First Past the Post:
 - (b) the system commonly known as Single Transferable Voting (STV) using the New Zealand method of counting single transferable votes
-
-<details><summary>Amendment history</summary>
-
-- electoral system: this definition was amended, as from 25 December 2002, by section [4(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “the New Zealand method of counting single transferable votes” for the words “Meek's method of counting votes”.
-
-</details>
 
 **electronic** includes electrical, digital, magnetic, optical, electromagnetic, biometric, and photonic
 
 **extraordinary vacancy** means a vacancy occurring in any elective office except for the purpose of any triennial or other general election
 
-**First Past the Post** means the electoral system that is described generally in section [5A](#DLM93433)
+**First Past the Post** means the electoral system that is described generally in [section 5A](#DLM93433)
 
-<details><summary>Amendment history</summary>
+**general constituency**, in relation to a region, means every constituency of the region that is not a Māori constituency
 
-- First Past the Post: this definition was inserted, as from 7 July 2004, by section [3(1)](../2004/62-local-electoral-amendment-act-2004.md#DLM303160) Local Electoral Amendment Act 2004 (2004 No 62).
+**general electoral population** has the same meaning as in [section 3(1)](../1993/87-electoral-act-1993.md#DLM307525) of the Electoral Act 1993
 
-</details>
-
-**general constituency**, in relation to a region, means every constituency of the region that is not a Maori constituency
-
-<details><summary>Amendment history</summary>
-
-- general constituency: this definition was inserted, as from 25 December 2002, by section [4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) Local Electoral Amendment Act 2002 (2002 No 85).
-
-</details>
-
-**general electoral population** has the same meaning as in section [3(1)](../1993/87-electoral-act-1993.md#DLM307525) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518)
-
-<details><summary>Amendment history</summary>
-
-- general electoral population: this definition was inserted, as from 25 December 2002, by section [4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) Local Electoral Amendment Act 2002 (2002 No 85).
-
-</details>
-
-**general ward**, in relation to the district of a territorial authority, means every ward of the district that is not a Maori ward
-
-<details><summary>Amendment history</summary>
-
-- general ward: this definition was inserted, as from 25 December 2002, by section [4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) Local Electoral Amendment Act 2002 (2002 No 85).
-
-</details>
+**general ward**, in relation to the district of a territorial authority, means every ward of the district that is not a Māori ward
 
 **local authority** means a territorial authority or regional council; and also includes any other elected or partly-elected body (other than a community board) to which this Act, or any of its predecessors, is applied or has been made to apply by any other enactment
 
 **local government area** means the area comprised within the jurisdiction of a local authority; and includes a subdivision of that area
 
-**Maori constituency** means a Maori constituency created in accordance with Schedule [1A](#DLM95358)
+**Māori constituency** means a Māori constituency created in accordance with [Schedule 1A](#DLM95358)
 
-<details><summary>Amendment history</summary>
+**Māori electoral district** has the same meaning as in [section 3(1)](../1993/87-electoral-act-1993.md#DLM307525) of the Electoral Act 1993
 
-- Maori constituency: this definition was inserted, as from 25 December 2002, by section [4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) Local Electoral Amendment Act 2002 (2002 No 85).
+**Māori electoral population** has the same meaning as in [section 3(1)](../1993/87-electoral-act-1993.md#DLM307525) of the Electoral Act 1993
 
-</details>
+**Māori ward** means a Māori ward created in accordance with [Schedule 1A](#DLM95358)
 
-**Maori electoral district** has the same meaning as in section [3(1)](../1993/87-electoral-act-1993.md#DLM307525) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518)
-
-<details><summary>Amendment history</summary>
-
-- Maori electoral district: this definition was inserted, as from 25 December 2002, by section [4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) Local Electoral Amendment Act 2002 (2002 No 85).
-
-</details>
-
-**Maori electoral population** has the same meaning as in section [3(1)](../1993/87-electoral-act-1993.md#DLM307525) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518)
-
-<details><summary>Amendment history</summary>
-
-- Maori electoral population: this definition was inserted, as from 25 December 2002, by section [4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) Local Electoral Amendment Act 2002 (2002 No 85).
-
-</details>
-
-**Maori ward** means a Maori ward created in accordance with Schedule [1A](#DLM95358)
-
-<details><summary>Amendment history</summary>
-
-- Maori ward: this definition was inserted, as from 25 December 2002, by section [4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) Local Electoral Amendment Act 2002 (2002 No 85).
-
-</details>
-
-**Meek's method of counting votes**
-
-<details><summary>Amendment history</summary>
-
-- Meek's method of counting votes: this definition was repealed, as from 25 December 2002, by section [4(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) Local Electoral Amendment Act 2002 (2002 No 85).
-
-</details>
-
-**member of a local authority**, in relation to a local authority, includes the Mayor
+**member of a local authority**, in relation to a local authority, includes the mayor
 
 **Minister** means the Minister of Local Government
 
-**New Zealand method of counting single transferable votes** means the method of counting votes described in Schedule [1A](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md#DLM57125) of the Local Electoral Regulations 2001
-
-<details><summary>Amendment history</summary>
-
-- New Zealand method of counting single transferable votes: this definition was inserted, as from 25 December 2002, by section [4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) Local Electoral Amendment Act 2002 (2002 No 85).
-- New Zealand method of counting single transferable votes: this definition was amended, as from 7 July 2004, by section [3(2)](../2004/62-local-electoral-amendment-act-2004.md#DLM303160) Local Electoral Amendment Act 2004 (2004 No 62) by substituting the words “Schedule 1A of the Local Electoral Regulations 2001” for the expression “Schedule 1”.
-
-</details>
+**New Zealand method of counting single transferable votes** means the method of counting votes described in [Schedule 1A](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md#DLM57125) of the Local Electoral Regulations 2001
 
 **nomination day** means the 50th day before polling day
 
@@ -292,43 +188,19 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 
 **polling day** means the day on which the voting period for an election or poll ends
 
-**region** has the same meaning as in section [5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
+**region** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
-<details><summary>Amendment history</summary>
+**regional council** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
-- region: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-
-</details>
-
-**regional council** has the same meaning as in section [5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
-
-<details><summary>Amendment history</summary>
-
-- regional council: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-
-</details>
-
-**Registrar of Electors** means a person who is a Registrar as defined in section [3(1)](../1993/87-electoral-act-1993.md#DLM307525) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518)
+**Registrar of Electors** means a person who is a Registrar as defined in [section 3(1)](../1993/87-electoral-act-1993.md#DLM307525) of the Electoral Act 1993
 
 **roll** or **roll of electors**, in relation to any local authority, means any list or roll made in a manner provided by law that contains the names of the persons entitled to vote at an election or poll
 
-**Single Transferable Voting** means the electoral system described generally in section [5B](#DLM93435)
-
-<details><summary>Amendment history</summary>
-
-- Single Transferable Voting: this definition was inserted, as from 7 July 2004, by section [3(3)](../2004/62-local-electoral-amendment-act-2004.md#DLM303160) Local Electoral Amendment Act 2004 (2004 No 62).
-
-</details>
+**Single Transferable Voting** means the electoral system described generally in [section 5B](#DLM93435)
 
 **subdivision** means a ward of a district of a territorial authority, a constituency of a region, or any other division of a local government area for electoral purposes or for the purposes of any poll
 
-**territorial authority** has the same meaning as in section [5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); but does not include the Minister of the Crown who is responsible for the administration of that Act
-
-<details><summary>Amendment history</summary>
-
-- territorial authority: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-
-</details>
+**territorial authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002; but does not include the Minister of the Crown who is responsible for the administration of that Act
 
 **voting document** includes, if appropriate provision for electronic voting is made in regulations under this Act,—
 
@@ -336,7 +208,7 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 - (b) any copy of that document or message (with or without the voter's vote recorded); and
 - (c) any record of that document or message with the voter's vote recorded
 
-**voting method** means any of the following methods of voting that are prescribed for use at an election or poll
+**voting method** means any of the following methods of voting that are prescribed for use at an election or poll:
 
 - (a) the method of voting commonly known as booth voting:
 - (b) the method of voting commonly known as postal voting:
@@ -347,16 +219,10 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 **voting period**, in relation to an election or poll, means—
 
 - (a) if booth voting is the method of voting used at the election or poll, the period between 9 am and 7 pm on polling day and any earlier prescribed period:
-- (b) if postal voting is the method of voting used at the election or poll, the period of 22 1/2 days ending with 12 noon on polling day:
-- (c) if any other method of voting is used at the election or poll, the prescribed period during which an elector may cast a vote at the election or poll.
+- (b) if postal voting is the method of voting used at the election or poll, the period of 22 and a half days ending with 12 noon on polling day:
+- (c) if any other method of voting is used at the election or poll, the prescribed period during which an elector may cast a vote at the election or poll
 
 **ward** means a ward established under this Act and resulting from the division, for electoral purposes, of the district of a territorial authority.
-
-<details><summary>Amendment history</summary>
-
-- ward: this definition was inserted, as from 25 December 2002, by section [4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) Local Electoral Amendment Act 2002 (2002 No 85).
-
-</details>
 
 (2) In this Act, every reference to the electoral officer is, unless the context otherwise requires, a reference to the electoral officer responsible for the conduct or undertaking of the election or poll or other thing to which the reference relates.
 
@@ -364,21 +230,51 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 
 1976 No 144 s 2
 
+<details><summary>Amendment history</summary>
+
+- Section 5(1) **anonymous**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) **census**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) **Commission**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) **community**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) **community board**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) **constituency**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) **counting program**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) **district**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) **electoral system** paragraph (b): amended, on 25 December 2002, by [section 4(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) **First Past the Post**: inserted, on 7 July 2004, by [section 3(1)](../2004/62-local-electoral-amendment-act-2004.md#DLM303160) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 5(1) **general constituency**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) **general electoral population**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) **general ward**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) **Māori constituency**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) **Māori electoral district**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) **Māori electoral population**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) **Māori ward**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) **Meek's method of counting votes**: repealed, on 25 December 2002, by [section 4(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) **New Zealand method of counting single transferable votes**: inserted, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) **New Zealand method of counting single transferable votes**: amended, on 7 July 2004, by [section 3(2)](../2004/62-local-electoral-amendment-act-2004.md#DLM303160) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 5(1) **region**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) **regional council**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) **Single Transferable Voting**: inserted, on 7 July 2004, by [section 3(3)](../2004/62-local-electoral-amendment-act-2004.md#DLM303160) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 5(1) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) **ward**: added, on 25 December 2002, by [section 4(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM179990) of the Local Electoral Amendment Act 2002 (2002 No 85).
+
+</details>
+
 <a id="DLM93433"></a>
 
 #### 5A General description of First Past the Post electoral system
 
 For local electoral purposes, the First Past the Post electoral system,—
 
-- (a) in the case of an election, has the following features:—
+- (a) in the case of an election, has the following features:
   - (i) voters may cast as many votes as there are positions to be filled:
   - (ii) where a single position is to be filled, the candidate who receives the highest number of votes is elected:
   - (iii) where more than 1 position is to be filled, the candidates equal to the number of positions who receive the highest number of votes are elected:
-- (b) in the case of a poll, has the features specified in paragraph [(a)](#DLM93433) as if, with all necessary modifications, every reference to a candidate were a reference to the matter or matters that are the subject of the poll.
+- (b) in the case of a poll, has the features specified in paragraph (a) as if, with all necessary modifications, every reference to a candidate were a reference to the matter or matters that are the subject of the poll.
 
 <details><summary>Amendment history</summary>
 
-- Sections 5A and 5B were inserted, as from 7 July 2004, by section [4](../2004/62-local-electoral-amendment-act-2004.md#DLM303165) Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 5A: inserted, on 7 July 2004, by [section 4](../2004/62-local-electoral-amendment-act-2004.md#DLM303165) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
@@ -388,26 +284,26 @@ For local electoral purposes, the First Past the Post electoral system,—
 
 For local electoral purposes, the Single Transferable Voting electoral system,—
 
-- (a) in the case of an election for multi-member vacancies, has the following features:—
+- (a) in the case of an election for multi-member vacancies, has the following features:
   - (i) voters express a first preference for 1 candidate and may express second and further preferences for other candidates:
   - (ii) a quota for election is calculated from the number of votes and positions to be filled:
   - (iii) the first preferences are counted and any candidate whose first preference votes equal or exceed the quota is elected:
-  - (iv) if insufficient candidates are elected under subparagraph [(iii)](#DLM93435), the proportion of an elected candidate's votes above the quota is redistributed according to voters' further preferences, and—
+  - (iv) if insufficient candidates are elected under subparagraph (iii), the proportion of an elected candidate's votes above the quota is redistributed according to voters' further preferences, and—
     - (A) candidates who then reach the quota are elected; and
     - (B) the candidate with the fewest votes is excluded:
   - (v) the excluded candidate's votes are redistributed according to voters' further preferences:
-  - (vi) if insufficient candidates are elected under subparagraphs [(iv)](#DLM93435) and [(v)](#DLM93435), the steps described in subparagraphs [(iv)](#DLM93435) and [(v)](#DLM93435) are repeated until all positions are filled:
-- (b) in the case of an election for a mayoral or single member vacancy, has the following features:—
+  - (vi) if insufficient candidates are elected under subparagraphs (iv) and (v), the steps described in subparagraphs (iv) and (v) are repeated until all positions are filled:
+- (b) in the case of an election for a mayoral or single member vacancy, has the following features:
   - (i) voters express a first preference for 1 candidate and may express second and further preferences for other candidates:
   - (ii) an absolute majority of votes for election is calculated from the number of votes and positions to be filled:
   - (iii) the first preferences are counted and, if a candidate's first preference votes equal or exceed the absolute majority of votes, that candidate is elected:
-  - (iv) if no candidate is elected under subparagraph [(iii)](#DLM93435), the candidate with the fewest votes is excluded and that candidate's votes are redistributed according to voters' further preferences:
-  - (v) if no candidate is elected under subparagraph [(iv)](#DLM93435), the steps described in subparagraph [(iv)](#DLM93435) are repeated until a candidate is elected:
-- (c) in the case of a poll, has the features specified in paragraphs [(a)](#DLM93435) and [(b)](#DLM93435) as if, with all necessary modifications, every reference to a candidate were a reference to the matter or matters that are the subject of the poll.
+  - (iv) if no candidate is elected under subparagraph (iii), the candidate with the fewest votes is excluded and that candidate's votes are redistributed according to voters' further preferences:
+  - (v) if no candidate is elected under subparagraph (iv), the steps described in subparagraph (iv) are repeated until a candidate is elected:
+- (c) in the case of a poll, has the features specified in paragraphs (a) and (b) as if, with all necessary modifications, every reference to a candidate were a reference to the matter or matters that are the subject of the poll.
 
 <details><summary>Amendment history</summary>
 
-- Sections 5A and 5B were inserted, as from 7 July 2004, by section [4](../2004/62-local-electoral-amendment-act-2004.md#DLM303165) Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 5B: inserted, on 7 July 2004, by [section 4](../2004/62-local-electoral-amendment-act-2004.md#DLM303165) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
@@ -423,7 +319,7 @@ This Act binds the Crown.
 
 This Act applies to—
 
-- (a) every election of the Mayor of a territorial authority; and
+- (a) every election of the mayor of a territorial authority; and
 - (b) every election of 1 or more members of a territorial authority; and
 - (c) every election of 1 or more members of a regional council; and
 - (d) every election of 1 or more members of a community board; and
@@ -431,8 +327,8 @@ This Act applies to—
 - (f) every election of 1 or more members of a district health board; and
 - (g) any other election to which this Act, or its predecessors, is applied by any other Act, to the extent provided in that Act; and
 - (h) every poll required by any Act to be taken under this Act, or its predecessors; and
-- (i) any other election conducted as a consequence of a direction under section [8](#DLM93439); and
-- (j) any referendum deemed to be a poll by section [9](#DLM93440).
+- (i) any other election conducted as a consequence of a direction under [section 8](#DLM93439); and
+- (j) any referendum deemed to be a poll by [section 9](#DLM93440).
 
 <a id="DLM93439"></a>
 
@@ -472,7 +368,7 @@ This Act applies to—
 
 (5) A referendum conducted as a consequence of a direction under this section is a poll to which this Act applies.
 
-(6) This section does not prevent a local authority from directing the conduct of a referendum otherwise than under this section on a matter or proposal referred to in subsection [(1)](#DLM93440), if that referendum is conducted separately from any election or poll.
+(6) This section does not prevent a local authority from directing the conduct of a referendum otherwise than under this section on a matter or proposal referred to in subsection (1), if that referendum is conducted separately from any election or poll.
 
 (7) The result of any referendum conducted as a consequence of a direction under this section is not binding on the local authority unless it resolves otherwise or any enactment provides otherwise.
 
@@ -482,7 +378,7 @@ This Act applies to—
 
 (1) The next triennial general election of members of every local authority and community board is on 13 October 2001.
 
-(2) A general election of members of every local authority or community board must be held on the second Saturday in October in every third year after the general election referred to in subsection [(1)](#DLM93441).
+(2) A general election of members of every local authority or community board must be held on the second Saturday in October in every third year after the general election referred to in subsection (1).
 
 1976 No 144 s 4
 
@@ -490,7 +386,7 @@ This Act applies to—
 
 #### 11 Triennial general election not necessary in certain cases
 
-Despite section [10](#DLM93441), if a general election of any local authority or community board is held within 12 months before the date of a triennial general election under that section, a triennial general election must not be held for that local authority or community board.
+Despite [section 10](#DLM93441), if a general election of any local authority or community board is held within 12 months before the date of a triennial general election under that section, a triennial general election must not be held for that local authority or community board.
 
 1976 No 144 s 5
 
@@ -530,7 +426,7 @@ Despite section [10](#DLM93441), if a general election of any local authority or
 
 (2) An electoral officer, deputy electoral officer, or other electoral official must not exercise any powers or carry out any duties under this Act or any regulations made under this Act unless he or she has made a declaration containing the prescribed details and the declaration is current.
 
-(3) For the purposes of subsection [(2)](#DLM93446), a declaration is current until,—
+(3) For the purposes of subsection (2), a declaration is current until,—
 
 - (a) in the case of a declaration made on or after 1 February in the year in which a triennial general election is to be held, the close of 31 January in the third year after the year in which the declaration is made:
 - (b) in the case of a declaration made at any other time, the close of 31 January in the year in which the next triennial general election is to be held.
@@ -542,11 +438,11 @@ Despite section [10](#DLM93441), if a general election of any local authority or
 
 (5) The chief executive of a local authority (however described) must not be appointed or act as an electoral officer, deputy electoral officer, or other electoral official, unless the local authority concerned is satisfied that no other course of action is reasonably practicable in the circumstances.
 
-(6) Subsection [(1)](#DLM93446) is subject to section [8(1)](#DLM93439) and section [9(1)](#DLM93440).
+(6) Subsection (1) is subject to [section 8(1)](#DLM93439) and [section 9(1)](#DLM93440).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (5) was amended, as from 25 December 2002, by section [5](../2002/85-local-electoral-amendment-act-2002.md#DLM181419) Local Electoral Amendment Act 2002 (2002 No 85) by omitting the words “principal administrative officer or”.
+- Section 14(5): amended, on 25 December 2002, by [section 5](../2002/85-local-electoral-amendment-act-2002.md#DLM181419) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -570,17 +466,17 @@ Despite section [10](#DLM93441), if a general election of any local authority or
 - (e) the processing and counting of votes:
 - (f) the declaration of results:
 - (g) receiving returns of electoral expenses:
-- (h) investigating possible offences and reporting alleged offences to the police.
+- (h) investigating possible offences and reporting alleged offences to the Police.
 
 (3) The electoral officer has all the powers and duties conferred on the electoral officer by this Act or any other enactment.
 
-(4) Subsections [(1)](#DLM93449) and [(2)](#DLM93449) are subject to sections [16 to 19](#DLM93450).
+(4) Subsections (1) and (2) are subject to [sections 16 to 19](#DLM93450).
 
 <a id="DLM93450"></a>
 
 #### 16 Conduct of elections and polls for territorial authorities and community boards
 
-Every election of 1 or more members of a territorial authority and its community boards (if any) or poll of electors of that territorial authority or those community boards must be conducted by an electoral officer as provided in section [15](#DLM93449).
+Every election of 1 or more members of a territorial authority and its community boards (if any) or poll of electors of that territorial authority or those community boards must be conducted by an electoral officer as provided in [section 15](#DLM93449).
 
 1976 No 144 s 5B(1)
 
@@ -588,25 +484,25 @@ Every election of 1 or more members of a territorial authority and its community
 
 #### 17 Conduct of elections and polls for local authorities that are not territorial authorities
 
-Every election of 1 or more members of a local authority that is not a territorial authority by the electors of a local government area or poll of those electors must be conducted by the electoral officer for the local authority as provided in section [15](#DLM93449) and either section [18](#DLM93452) or section [19](#DLM93454).
+Every election of 1 or more members of a local authority that is not a territorial authority by the electors of a local government area or poll of those electors must be conducted by the electoral officer for the local authority as provided in [section 15](#DLM93449) and either [section 18](#DLM93452) or [section 19](#DLM93454).
 
 <a id="DLM93452"></a>
 
 #### 18 Conduct of election or poll in conjunction with other election or poll
 
-If section [17](#DLM93451) applies, and the election of 1 or more members of a local authority that is not a territorial authority or a poll of the electors of that authority is to be conducted in conjunction with the election of 1 or more territorial authorities in the same local government area, for the purposes of the election of members of the local authority that is not a territorial authority or the poll of electors of that authority,—
+If [section 17](#DLM93451) applies, and the election of 1 or more members of a local authority that is not a territorial authority or a poll of the electors of that authority is to be conducted in conjunction with the election of 1 or more territorial authorities in the same local government area, for the purposes of the election of members of the local authority that is not a territorial authority or the poll of electors of that authority,—
 
 - (a) the electoral roll for the election or poll comprises the relevant part or parts of the electoral roll or rolls compiled by the electoral officer or officers of the territorial authority or authorities that are wholly or partly within the local government area of the local authority that is not a territorial authority and the relevant details of any other person qualified to vote at the election or poll; and
 - (b) it is not necessary for the electoral officer of the local authority that is not a territorial authority to compile and certify that electoral roll; and
 - (c) the electoral officer or officers of the territorial authority or authorities that are wholly or partly within the local government area of the local authority that is not a territorial authority are responsible for—
   - (i) issuing and receiving ordinary and special votes and other official documents; and
-  - (ii) carrying out any power or duty delegated to that officer or officers under section [12(2)(a)](#DLM93444); or
-  - (iii) carrying out any power or duty that the officer or officers have been appointed or engaged to carry out under section [12(2)(b)](#DLM93444); and
-- (d) if any electors at the election or poll are in a local government area that is not within the district of a territorial authority, the duties referred to in paragraph [(c)](#DLM93452) must, in respect of those electors, be carried out by 1 of the electoral officers referred to in that paragraph appointed by the local authority for whom the election is held or poll is taken.
+  - (ii) carrying out any power or duty delegated to that officer or officers under [section 12(2)(a)](#DLM93444); or
+  - (iii) carrying out any power or duty that the officer or officers have been appointed or engaged to carry out under [section 12(2)(b)](#DLM93444); and
+- (d) if any electors at the election or poll are in a local government area that is not within the district of a territorial authority, the duties referred to in paragraph (c) must, in respect of those electors, be carried out by one of the electoral officers referred to in that paragraph appointed by the local authority for whom the election is held or poll is taken.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (c) was substituted, as from 7 July 2004, by section [5](../2004/62-local-electoral-amendment-act-2004.md#DLM303168) Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 18(c): substituted, on 7 July 2004, by [section 5](../2004/62-local-electoral-amendment-act-2004.md#DLM303168) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
@@ -614,18 +510,18 @@ If section [17](#DLM93451) applies, and the election of 1 or more members of a l
 
 #### 19 Conduct of separate election or poll
 
-(1) If section [17](#DLM93451) applies, but the election of 1 or more members of a local authority that is not a territorial authority or the poll of the electors of that authority is not to be conducted in conjunction with an election of members of any territorial authority or a poll of electors of that authority, the electoral officer of the local authority that is not a territorial authority may—
+(1) If [section 17](#DLM93451) applies, but the election of 1 or more members of a local authority that is not a territorial authority or the poll of the electors of that authority is not to be conducted in conjunction with an election of members of any territorial authority or a poll of electors of that authority, the electoral officer of the local authority that is not a territorial authority may—
 
-- (a) carry out all duties required by section [15(2)](#DLM93449); or
-- (b) require the electoral officer or electoral officers of the territorial authorities wholly or partly within the local government area of the local authority that is not a territorial authority to take responsibility for carrying out any duty delegated to that person under section [12(2)](#DLM93444) by the electoral officer of the local authority for whom the election or poll is held or taken.
+- (a) carry out all duties required by [section 15(2)](#DLM93449); or
+- (b) require the electoral officer or electoral officers of the territorial authorities wholly or partly within the local government area of the local authority that is not a territorial authority to take responsibility for carrying out any duty delegated to that person under [section 12(2)](#DLM93444) by the electoral officer of the local authority for whom the election or poll is held or taken.
 
-(2) If any of the electors at the election or poll are in a local government area that is not within the district of a territorial authority and subsection [(1)(b)](#DLM93454) applies, the duties referred to in subsection [(1)(b)](#DLM93454) must, in respect of those electors, be carried out by 1 of the electoral officers referred to in that paragraph, appointed by the local authority for whom the election is held or poll is taken.
+(2) If any of the electors at the election or poll are in a local government area that is not within the district of a territorial authority and subsection (1)(b) applies, the duties referred to in subsection (1)(b) must, in respect of those electors, be carried out by one of the electoral officers referred to in that paragraph, appointed by the local authority for whom the election is held or poll is taken.
 
 ### Duties of programmers and certifiers
 
 <details><summary>Amendment history</summary>
 
-- This heading was inserted, as from 7 July 2004, by section [6](../2004/62-local-electoral-amendment-act-2004.md#DLM303169) Local Electoral Amendment Act 2004 (2004 No 62).
+- Heading: inserted, on 7 July 2004, by [section 6](../2004/62-local-electoral-amendment-act-2004.md#DLM303169) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
@@ -633,11 +529,11 @@ If section [17](#DLM93451) applies, and the election of 1 or more members of a l
 
 #### 19AA Duties of programmers
 
-Every person responsible for the design of a counting program intended to implement the New Zealand method of counting single transferable votes must take all reasonable steps to ensure that the program produces outcomes that are consistent with the process specified in Schedule [1A](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md#DLM57125) of the [Local Electoral Regulations 2001](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md#DLM49293).
+Every person responsible for the design of a counting program intended to implement the New Zealand method of counting single transferable votes must take all reasonable steps to ensure that the program produces outcomes that are consistent with the process specified in [Schedule 1A](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md#DLM57125) of the Local Electoral Regulations 2001.
 
 <details><summary>Amendment history</summary>
 
-- Sections 19AA and 19AB were inserted, as from 7 July 2004, by section [6](../2004/62-local-electoral-amendment-act-2004.md#DLM303169) Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 19AA: inserted, on 7 July 2004, by [section 6](../2004/62-local-electoral-amendment-act-2004.md#DLM303169) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
@@ -645,11 +541,11 @@ Every person responsible for the design of a counting program intended to implem
 
 #### 19AB Duties of certifiers
 
-A counting program may not be used at an election or poll under this Act, for the purpose of implementing the New Zealand method of counting single transferable votes, unless a certifier appointed for the purpose by the Secretary for Local Government has first certified that the program produces outcomes that are consistent with the process specified in Schedule [1A](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md#DLM57125) of the [Local Electoral Regulations 2001](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md#DLM49293)
+A counting program may not be used at an election or poll under this Act, for the purpose of implementing the New Zealand method of counting single transferable votes, unless a certifier appointed for the purpose by the Secretary for Local Government has first certified that the program produces outcomes that are consistent with the process specified in [Schedule 1A](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md#DLM57125) of the Local Electoral Regulations 2001.
 
 <details><summary>Amendment history</summary>
 
-- Sections 19AA and 19AB were inserted, as from 7 July 2004, by section [6](../2004/62-local-electoral-amendment-act-2004.md#DLM303169) Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 19AB: inserted, on 7 July 2004, by [section 6](../2004/62-local-electoral-amendment-act-2004.md#DLM303169) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
@@ -659,7 +555,7 @@ A counting program may not be used at an election or poll under this Act, for th
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Part 1A: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -669,11 +565,11 @@ A counting program may not be used at an election or poll under this Act, for th
 
 Every governing body of a territorial authority is to consist of not fewer than 6 members nor more than 30 members, including the mayor, who are the members of the territorial authority.
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101C](../1974/66-local-government-act-1974.md#DLM417660)
+1974 No 66 [s 101C](../1974/66-local-government-act-1974.md#DLM417660)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19A: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -687,7 +583,7 @@ Every governing body of a territorial authority is to consist of not fewer than 
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19B: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -705,11 +601,11 @@ Every governing body of a territorial authority is to consist of not fewer than 
 
 (5) If a district is divided into wards, each member of the territorial authority representing a ward must be elected by the electors of that ward.
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) ss [101D(1)](../1974/66-local-government-act-1974.md#DLM417667), [(3)](../1974/66-local-government-act-1974.md#DLM417667), [101E(1)](../1974/66-local-government-act-1974.md#DLM417671), [(3)](../1974/66-local-government-act-1974.md#DLM417671), [(4)](../1974/66-local-government-act-1974.md#DLM417671)
+1974 No 66 [ss 101D(1), (3)](../1974/66-local-government-act-1974.md#DLM417667), [101E(1), (3), (4)](../1974/66-local-government-act-1974.md#DLM417671)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19C: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -719,11 +615,11 @@ Every governing body of a territorial authority is to consist of not fewer than 
 
 Every governing body of a regional council is to consist of not fewer than 6 members nor more than 14 members, who are the members of the regional council.
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101CA](../1974/66-local-government-act-1974.md#DLM417664)
+1974 No 66 [s 101CA](../1974/66-local-government-act-1974.md#DLM417664)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19D: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -741,11 +637,11 @@ Every governing body of a regional council is to consist of not fewer than 6 mem
 
 (5) The members of the regional council representing the respective constituencies of the region must be elected by the electors of those constituencies respectively.
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) ss [101D(2)](../1974/66-local-government-act-1974.md#DLM417667), [(3)](../1974/66-local-government-act-1974.md#DLM417667), [101E(1)](../1974/66-local-government-act-1974.md#DLM417671), [(2)](../1974/66-local-government-act-1974.md#DLM417671)
+1974 No 66 [ss 101D(2), (3)](../1974/66-local-government-act-1974.md#DLM417667), [101E(1), (2)](../1974/66-local-government-act-1974.md#DLM417671)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19E: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -761,16 +657,16 @@ Every governing body of a regional council is to consist of not fewer than 6 mem
 
 (2) The number of appointed members is to be less than half the total number of members.
 
-(3) The persons who are appointed under subsection [(1)(c)](#DLM93473) as members of the community board must—
+(3) The persons who are appointed under subsection (1)(c) as members of the community board must—
 
 - (a) be members of, and must be appointed by, the territorial authority for the district in respect of which the community is constituted; and
 - (b) if the territorial authority is divided into wards, also be members of the territorial authority representing a ward in which the community is situated.
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101ZQ(1)](../1974/66-local-government-act-1974.md#DLM417913), [(2)](../1974/66-local-government-act-1974.md#DLM415539), [(5)](../1974/66-local-government-act-1974.md#DLM416151)
+1974 No 66 s [101ZQ(1), (2), (5)](../1974/66-local-government-act-1974.md#DLM417913)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19F: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -784,18 +680,18 @@ Every governing body of a regional council is to consist of not fewer than 6 mem
 
 (3) If a community comprises 2 or more whole wards, the elected members of the community board may be elected by the electors of each ward.
 
-(4) If the community is not subdivided for electoral purposes, the members of the community board must, unless they are to be elected in accordance with subsection [(3)](#DLM93475), be elected by the electors of the community as a whole.
+(4) If the community is not subdivided for electoral purposes, the members of the community board must, unless they are to be elected in accordance with subsection (3), be elected by the electors of the community as a whole.
 
-(5) If a community is subdivided for electoral purposes or if the members of the community board are to be elected in accordance with subsection [(3)](#DLM93475),—
+(5) If a community is subdivided for electoral purposes or if the members of the community board are to be elected in accordance with subsection (3),—
 
 - (a) each member of the community board who represents a subdivision must be elected by the electors of the subdivision; and
 - (b) each member of the community board who represents a ward must be elected by the electors of that ward.
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101E(5)](../1974/66-local-government-act-1974.md#DLM417671)
+1974 No 66 [s 101E(5)](../1974/66-local-government-act-1974.md#DLM417671)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19G: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -809,26 +705,26 @@ Every governing body of a regional council is to consist of not fewer than 6 mem
   - (i) by the electors of the district as a whole; or
   - (ii) by the electors of 2 or more wards; or
   - (iii) in some cases by the electors of the district as a whole and in the other cases by the electors of each ward of the district; and
-- (b) in any case to which paragraph [(a)(i)](#DLM93477) applies, the proposed number of members to be elected by the electors of the district as a whole; and
-- (c) in any case to which paragraph [(a)(iii)](#DLM93477) applies,—
+- (b) in any case to which paragraph (a)(i) applies, the proposed number of members to be elected by the electors of the district as a whole; and
+- (c) in any case to which paragraph (a)(iii) applies,—
   - (i) the proposed number of members to be elected by the electors of the district as a whole; and
   - (ii) the proposed number of members to be elected by the wards of the district; and
-- (d) in any case to which paragraph [(a)(ii)](#DLM93477) or paragraph [(a)(iii)](#DLM93477) applies,—
+- (d) in any case to which paragraph (a)(ii) or paragraph (a)(iii) applies,—
   - (i) the proposed name and the proposed boundaries of each ward; and
   - (ii) the number of members proposed to be elected by the electors of each ward.
 
-(2) The determination required by subsection [(1)](#DLM93477) must be made by a territorial authority,—
+(2) The determination required by subsection (1) must be made by a territorial authority,—
 
 - (a) on the first occasion, either in 2003 or in 2006; and
 - (b) subsequently, at least once in every period of 6 years after the first determination.
 
-(3) This section must be read in conjunction with section [19ZH](#DLM93938) and Schedule [1A](#DLM95358).
+(3) This section must be read in conjunction with [section 19ZH](#DLM93938) and [Schedule 1A](#DLM95358).
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101H(1)](../1974/66-local-government-act-1974.md#DLM417687)
+1974 No 66 [s 101H(1)](../1974/66-local-government-act-1974.md#DLM417687)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19H: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -842,18 +738,18 @@ Every governing body of a regional council is to consist of not fewer than 6 mem
 - (b) the proposed name and the proposed boundaries of each constituency; and
 - (c) the number of members proposed to be elected by the electors of each constituency.
 
-(2) The determination required by subsection [(1)](#DLM93479) must be made by the regional council,—
+(2) The determination required by subsection (1) must be made by the regional council,—
 
 - (a) on the first occasion, either in 2003 or in 2006; and
 - (b) subsequently, at least once in every period of 6 years after the first determination.
 
-(3) This section must be read in conjunction with section [19ZH](#DLM93938) and Schedule [1A](#DLM95358).
+(3) This section must be read in conjunction with [section 19ZH](#DLM93938) and [Schedule 1A](#DLM95358).
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101H(2)](../1974/66-local-government-act-1974.md#DLM417687)
+1974 No 66 [s 101H(2)](../1974/66-local-government-act-1974.md#DLM417687)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19I: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -861,12 +757,12 @@ Every governing body of a regional council is to consist of not fewer than 6 mem
 
 #### 19J Review of community boards
 
-(1) A territorial authority must, on every occasion on which it passes a resolution under section [19H](#DLM93477), determine by that resolution, and in accordance with this Part, not only the matters referred to in that section but also whether, in light of the principle set out in section [4(1)(a)](#DLM93308) (which relates to fair and effective representation for individuals and communities),—
+(1) A territorial authority must, on every occasion on which it passes a resolution under [section 19H](#DLM93477), determine by that resolution, and in accordance with this Part, not only the matters referred to in that section but also whether, in light of the principle set out in [section 4(1)(a)](#DLM93308) (which relates to fair and effective representation for individuals and communities),—
 
 - (a) there should be communities and community boards; and
 - (b) if so resolved, the nature of any community and the structure of any community board.
 
-(2) The resolution referred to in subsection [(1)](#DLM93481) must, in particular, determine—
+(2) The resolution referred to in subsection (1) must, in particular, determine—
 
 - (a) whether 1 or more communities should be constituted:
 - (b) whether any community should be abolished or united with another community:
@@ -879,17 +775,17 @@ Every governing body of a regional council is to consist of not fewer than 6 mem
   - (i) by the electors of the community as a whole; or
   - (ii) by the electors of 2 or more subdivisions; or
   - (iii) if the community comprises 2 or more whole wards, by the electors of each ward:
-- (i) in any case to which paragraph [(h)(ii)](#DLM93481) applies,—
+- (i) in any case to which paragraph (h)(ii) applies,—
   - (i) the proposed name and the proposed boundaries of each subdivision; and
   - (ii) the number of members proposed to be elected by the electors of each subdivision.
 
-(3) Nothing in this section limits the provisions of section [19F](#DLM93473).
+(3) Nothing in this section limits the provisions of [section 19F](#DLM93473).
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101ZR(3)](../1974/66-local-government-act-1974.md#DLM417919)
+1974 No 66 [s 101ZR(3)](../1974/66-local-government-act-1974.md#DLM417919)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19J: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -897,17 +793,17 @@ Every governing body of a regional council is to consist of not fewer than 6 mem
 
 #### 19K Requirements for resolution
 
-(1) Every resolution specified in subsection [(3)](#DLM93483) must include or be accompanied by a description of each proposed ward, constituency, community, or subdivision, and its proposed boundaries, so as to make each proposed ward, constituency, community, or subdivision readily identifiable to the public.
+(1) Every resolution specified in subsection (3) must include or be accompanied by a description of each proposed ward, constituency, community, or subdivision, and its proposed boundaries, so as to make each proposed ward, constituency, community, or subdivision readily identifiable to the public.
 
-(2) If any resolution under section [19H](#DLM93477) or section [19I](#DLM93479) or section [19J](#DLM93481) proposes any change to the basis of election, membership, or ward, constituency, community, or subdivision boundaries which applied at the last triennial general election of members of the territorial authority, regional council, or community board, that resolution must include an explanation of the reasons for the proposed change.
+(2) If any resolution under [section 19H](#DLM93477) or [section 19I](#DLM93479) or [section 19J](#DLM93481) proposes any change to the basis of election, membership, or ward, constituency, community, or subdivision boundaries which applied at the last triennial general election of members of the territorial authority, regional council, or community board, that resolution must include an explanation of the reasons for the proposed change.
 
-(3) Subsection [(1)](#DLM93483) applies to every resolution under section [19H(1)(a)(ii)](#DLM93477) or section [19H(1)(a)(iii)](#DLM93477) or section [19I(1)](#DLM93479) or section [19J(2)(a)](#DLM93481) or section [19J(2)(b)](#DLM93481) or section [19J(2)(c)](#DLM93481) or section [19J(2)(d)](#DLM93481) or section [19J(2)(e)](#DLM93481) or section [19J(2)(h)(iii)](#DLM93481).
+(3) Subsection (1) applies to every resolution under [section 19H(1)(a)(ii)](#DLM93477) or section 19H(1)(a)(iii) or [section 19I(1)](#DLM93479) or [section 19J(2)(a)](#DLM93481) or section 19J(2)(b) or section 19J(2)(c) or section 19J(2)(d) or section 19J(2)(e) or section 19J(2)(h)(iii).
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101H(3)](../1974/66-local-government-act-1974.md#DLM417687), [(4)](../1974/66-local-government-act-1974.md#DLM417687)
+1974 No 66 [s 101H(3), (4)](../1974/66-local-government-act-1974.md#DLM417687)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19K: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -915,7 +811,7 @@ Every governing body of a regional council is to consist of not fewer than 6 mem
 
 #### 19L Distribution of copies of resolution
 
-If a territorial authority or regional council makes a resolution under section [19H](#DLM93477) or section [19I](#DLM93479) or section [19J](#DLM93481), that territorial authority or regional council must, as soon as practicable after making that resolution,—
+If a territorial authority or regional council makes a resolution under [section 19H](#DLM93477) or [section 19I](#DLM93479) or [section 19J](#DLM93481), that territorial authority or regional council must, as soon as practicable after making that resolution,—
 
 - (a) send a copy of that resolution to—
   - (i) the Commission; and
@@ -925,11 +821,11 @@ If a territorial authority or regional council makes a resolution under section 
 - (b) in the case of a resolution made by a regional council, send a copy of that resolution to every territorial authority whose district or a part of whose district is within the region; and
 - (c) in the case of a resolution made by a territorial authority, send a copy of that resolution to any regional council for a region in which the district of the territorial authority or any part of that district is situated.
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101I](../1974/66-local-government-act-1974.md#DLM417691)
+1974 No 66 [s 101I](../1974/66-local-government-act-1974.md#DLM417691)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19L: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -937,31 +833,31 @@ If a territorial authority or regional council makes a resolution under section 
 
 #### 19M Public notice of proposals and responsibilities in relation to submissions
 
-(1) A territorial authority or regional council that makes a resolution under section [19H](#DLM93477) or section [19I](#DLM93479) or section [19J](#DLM93481) must, within 14 days after making the resolution (but, in the year immediately before the year of a triennial general election, not later than 8 September), give public notice of the proposals contained in the resolution.
+(1) A territorial authority or regional council that makes a resolution under [section 19H](#DLM93477) or [section 19I](#DLM93479) or [section 19J](#DLM93481) must, within 14 days after making the resolution (but, in the year immediately before the year of a triennial general election, not later than 8 September), give public notice of the proposals contained in the resolution.
 
 (2) The public notice must—
 
 - (a) include a statement about how persons interested in the proposals may inspect the full proposals; and
-- (b) specify the communities of interest considered by the territorial authority or regional council as required by section [19T](#DLM93901) and section [19V](#DLM93905) or, as the case may require, section [19U](#DLM93903) and section [19V](#DLM93905); and
-- (c) specify the ratio of population to proposed members for each proposed ward (if any) or constituency or subdivision (if any), and the reasons for those proposals in terms of section [19V(2)](#DLM93905) and, if applicable, section [19V(3)](#DLM93905); and
+- (b) specify the communities of interest considered by the territorial authority or regional council as required by [section 19T](#DLM93901) and [section 19V](#DLM93905) or, as the case may require, [section 19U](#DLM93903) and section 19V; and
+- (c) specify the ratio of population to proposed members for each proposed ward (if any) or constituency or subdivision (if any), and the reasons for those proposals in terms of [section 19V(2)](#DLM93905) and, if applicable, section 19V(3); and
 - (d) specify a period of not less than 1 month from the date of the first or only publication of the notice within which persons interested in the resolution may make submissions on the resolution to the territorial authority or regional council.
 
-(3) A territorial authority or regional council to whom subsection [(1)](#DLM93487) applies must—
+(3) A territorial authority or regional council to whom subsection (1) applies must—
 
-- (a) ensure that any person who makes a submission on the proposal within the period referred to in subsection [(2)(d)](#DLM93487)—
+- (a) ensure that any person who makes a submission on the proposal within the period referred to in subsection (2)(d)—
   - (i) is sent a written notice acknowledging receipt of that person's submission; and
   - (ii) is given a reasonable opportunity to be heard by the territorial authority or regional council (if that person so requests); and
-- (b) ensure that the notice given to a person under paragraph [(a)](#DLM93487) contains information—
+- (b) ensure that the notice given to a person under paragraph (a) contains information—
   - (i) advising that person of that person's opportunity to be heard; and
   - (ii) explaining how that person may exercise that person's opportunity to be heard; and
-- (c) ensure that, except as otherwise provided by Part [7](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123071) of the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241), every meeting at which submissions on a resolution referred to in subsection [(1)](#DLM93487) are heard or at which the territorial authority or regional council deliberates on the proposal is open to the public; and
+- (c) ensure that, except as otherwise provided by [Part 7](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123071) of the Local Government Official Information and Meetings Act 1987, every meeting at which submissions on a resolution referred to in subsection (1) are heard or at which the territorial authority or regional council deliberates on the proposal is open to the public; and
 - (d) subject to the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241), make all written submissions on a resolution of that kind available to the public.
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101J(1)](../1974/66-local-government-act-1974.md#DLM417694)
+1974 No 66 [s 101J(1)](../1974/66-local-government-act-1974.md#DLM417694)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19M: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -969,17 +865,17 @@ If a territorial authority or regional council makes a resolution under section 
 
 #### 19N Response to submissions
 
-(1) The territorial authority or regional council must, within 6 weeks after the end of the period allowed for the making of submissions and specified in the notice given under section [19M](#DLM93487),—
+(1) The territorial authority or regional council must, within 6 weeks after the end of the period allowed for the making of submissions and specified in the notice given under [section 19M](#DLM93487),—
 
-- (a) consider all submissions received and may, by resolution, make such amendments to the resolution made under section [19H](#DLM93477) or section [19I](#DLM93479) or section [19J](#DLM93481), as the case may be, as it thinks fit; and
+- (a) consider all submissions received and may, by resolution, make such amendments to the resolution made under [section 19H](#DLM93477) or [section 19I](#DLM93479) or [section 19J](#DLM93481), as the case may be, as it thinks fit; and
 - (b) give public notice of its proposals.
 
 (2) The public notice must—
 
-- (a) incorporate any amendments resolved under subsection [(1)(a)](#DLM93489); and
+- (a) incorporate any amendments resolved under subsection (1)(a); and
 - (b) state both the reasons for the amendments and the reasons for any rejection of submissions; and
-- (c) specify the right of appeal conferred by section [19O](#DLM93491), including the place and closing date for the receipt of appeals; and
-- (d) if the territorial authority or regional council has amended its proposals under subsection [(1)(a)](#DLM93489), specify the right of objection conferred by section [19P](#DLM93493), including the place and closing date for the receipt of objections.
+- (c) specify the right of appeal conferred by [section 19O](#DLM93491), including the place and closing date for the receipt of appeals; and
+- (d) if the territorial authority or regional council has amended its proposals under subsection (1)(a), specify the right of objection conferred by [section 19P](#DLM93493), including the place and closing date for the receipt of objections.
 
 (3) The territorial authority or regional council by which the public notice was given must—
 
@@ -991,11 +887,11 @@ If a territorial authority or regional council makes a resolution under section 
 - (b) if that notice was given by a territorial authority, send a copy of that notice to any regional council for a region in which the district of the territorial authority or any part of that district is situated; and
 - (c) if that notice was given by a regional council, send a copy of that notice to every territorial authority whose district or a part of whose district is within the region.
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101J(3)](../1974/66-local-government-act-1974.md#DLM417694), [(6)](../1974/66-local-government-act-1974.md#DLM417694)
+1974 No 66 [s 101J(3), (6)](../1974/66-local-government-act-1974.md#DLM417694)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19N: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1003,7 +899,7 @@ If a territorial authority or regional council makes a resolution under section 
 
 #### 19O Appeals
 
-(1) Any person who or organisation (including a community board) that has made submissions on a resolution made under section [19H](#DLM93477) or section [19I](#DLM93479) or section [19J](#DLM93481) may lodge a written appeal against the decision of the territorial authority or regional council at the principal office of the territorial authority or regional council on or before the date specified in the public notice of that decision.
+(1) Any person who or organisation (including a community board) that has made submissions on a resolution made under [section 19H](#DLM93477) or [section 19I](#DLM93479) or [section 19J](#DLM93481) may lodge a written appeal against the decision of the territorial authority or regional council at the principal office of the territorial authority or regional council on or before the date specified in the public notice of that decision.
 
 (2) That date—
 
@@ -1015,11 +911,11 @@ If a territorial authority or regional council makes a resolution under section 
 - (a) must identify the matters to which the appeal relates:
 - (b) may raise only those matters that were raised in the appellants' submissions.
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101J(4)](../1974/66-local-government-act-1974.md#DLM417694)
+1974 No 66 [s 101J(4)](../1974/66-local-government-act-1974.md#DLM417694)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19O: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1027,15 +923,15 @@ If a territorial authority or regional council makes a resolution under section 
 
 #### 19P Objections
 
-(1) If the territorial authority or regional council has, under section [19N(1)(a)](#DLM93489), amended the resolution made by it under section [19H](#DLM93477) or section [19I](#DLM93479) or section [19J](#DLM93481), any interested person or organisation (including a community board) may lodge a written objection to the amended resolution at the principal office of the territorial authority or regional council on or before the date specified in the public notice, which date must be the same date as that specified for the closing of receipt of appeals under section [19O](#DLM93491).
+(1) If the territorial authority or regional council has, under [section 19N(1)(a)](#DLM93489), amended the resolution made by it under [section 19H](#DLM93477) or [section 19I](#DLM93479) or [section 19J](#DLM93481), any interested person or organisation (including a community board) may lodge a written objection to the amended resolution at the principal office of the territorial authority or regional council on or before the date specified in the public notice, which date must be the same date as that specified for the closing of receipt of appeals under [section 19O](#DLM93491).
 
 (2) An objection lodged under this section must identify the matters to which the objection relates.
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101J(5)](../1974/66-local-government-act-1974.md#DLM417694)
+1974 No 66 [s 101J(5)](../1974/66-local-government-act-1974.md#DLM417694)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19P: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1043,19 +939,19 @@ If a territorial authority or regional council makes a resolution under section 
 
 #### 19Q Obligation to forward appeals and objections to Commission
 
-If the territorial authority or regional council receives any appeal under section [19O](#DLM93491) or any objection under section [19P](#DLM93493), the territorial authority or regional council must, as soon as practicable, but, in the year of a triennial general election, in no case later than 15 January, forward to the Commission—
+If the territorial authority or regional council receives any appeal under [section 19O](#DLM93491) or any objection under [section 19P](#DLM93493), the territorial authority or regional council must, as soon as practicable, but, in the year of a triennial general election, in no case later than 15 January, forward to the Commission—
 
-- (a) the resolution made under section [19H](#DLM93477) or section [19I](#DLM93479) or section [19J](#DLM93481) and any resolution made under section [19N(1)(a)](#DLM93489) that made amendments to the resolution made under section [19H](#DLM93477) or section [19I](#DLM93479) or section [19J](#DLM93481); and
-- (b) a copy of the public notice given under section [19N(1)(b)](#DLM93489); and
-- (c) every submission made to the territorial authority or regional council on the resolution made by the territorial authority or regional council under section [19H](#DLM93477) or section [19I](#DLM93479) or section [19J](#DLM93481); and
-- (d) every appeal and objection received by the territorial authority or regional council under section [19O](#DLM93491) or section [19P](#DLM93493); and
-- (e) such information concerning the communities of interest and population of the district or region or community, or any proposed ward or constituency or subdivision, as is held by the territorial authority or regional council and is necessary for the purposes of section [19R](#DLM93497).
+- (a) the resolution made under [section 19H](#DLM93477) or [section 19I](#DLM93479) or [section 19J](#DLM93481) and any resolution made under [section 19N(1)(a)](#DLM93489) that made amendments to the resolution made under section 19H or section 19I or section 19J; and
+- (b) a copy of the public notice given under [section 19N(1)(b)](#DLM93489); and
+- (c) every submission made to the territorial authority or regional council on the resolution made by the territorial authority or regional council under [section 19H](#DLM93477) or [section 19I](#DLM93479) or [section 19J](#DLM93481); and
+- (d) every appeal and objection received by the territorial authority or regional council under [section 19O](#DLM93491) or [section 19P](#DLM93493); and
+- (e) such information concerning the communities of interest and population of the district or region or community, or any proposed ward or constituency or subdivision, as is held by the territorial authority or regional council and is necessary for the purposes of [section 19R](#DLM93497).
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101J(7)](../1974/66-local-government-act-1974.md#DLM417694)
+1974 No 66 [s 101J(7)](../1974/66-local-government-act-1974.md#DLM417694)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19Q: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1065,24 +961,24 @@ If the territorial authority or regional council receives any appeal under secti
 
 (1) The Commission must—
 
-- (a) consider the resolutions, submissions, appeals, objections, and information forwarded to it under section [19Q](#DLM93495); and
-- (b) subject to sections [19T](#DLM93901) and [19V](#DLM93905) in the case of a territorial authority, and to sections [19U](#DLM93903) and [19V](#DLM93905) in the case of a regional council, determine,—
-  - (i) in the case of a territorial authority that has made a resolution under section [19H](#DLM93477), the matters specified in that section:
-  - (ii) in the case of a regional council that has made a resolution under section [19I](#DLM93479), the matters specified in that section:
-  - (iii) in the case of a territorial authority that has made a resolution under section [19J](#DLM93481), the matters specified in that section.
+- (a) consider the resolutions, submissions, appeals, objections, and information forwarded to it under [section 19Q](#DLM93495); and
+- (b) subject to [sections 19T](#DLM93901) and [19V](#DLM93905) in the case of a territorial authority, and to [sections 19U](#DLM93903) and 19V in the case of a regional council, determine,—
+  - (i) in the case of a territorial authority that has made a resolution under [section 19H](#DLM93477), the matters specified in that section:
+  - (ii) in the case of a regional council that has made a resolution under [section 19I](#DLM93479), the matters specified in that section:
+  - (iii) in the case of a territorial authority that has made a resolution under [section 19J](#DLM93481), the matters specified in that section.
 
-(2) For the purposes of making a determination under subsection [(1)(b)](#DLM93497), the Commission—
+(2) For the purposes of making a determination under subsection (1)(b), the Commission—
 
 - (a) may make any enquiries that it considers appropriate; and
 - (b) may hold, but is not obliged to hold, meetings with the territorial authority or regional council or any persons who have lodged an appeal or objection and have indicated a desire to be heard by the Commission in relation to that appeal or objection.
 
-(3) The Commission must, before 11 April in the year of a triennial general election, complete the duties it is required to carry out under subsection [(1)](#DLM93497).
+(3) The Commission must, before 11 April in the year of a triennial general election, complete the duties it is required to carry out under subsection (1).
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101K(1)](../1974/66-local-government-act-1974.md#DLM417698), [(2)](../1974/66-local-government-act-1974.md#DLM417698)
+1974 No 66 [s 101K(1), (2)](../1974/66-local-government-act-1974.md#DLM417698)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19R: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1090,22 +986,22 @@ If the territorial authority or regional council receives any appeal under secti
 
 #### 19S Determination of Commission
 
-(1) Notice in writing of every determination made under section [19R(1)(b)](#DLM93497), setting out the reasons for the determination, must be given by the Commission to the territorial authority or regional council concerned, and by public notice.
+(1) Notice in writing of every determination made under [section 19R(1)(b)](#DLM93497), setting out the reasons for the determination, must be given by the Commission to the territorial authority or regional council concerned, and by public notice.
 
-(2) As soon as practicable after the publication of a public notice under subsection [(1)](#DLM93499), the Commission must send a copy of that notice to—
+(2) As soon as practicable after the publication of a public notice under subsection (1), the Commission must send a copy of that notice to—
 
 - (a) the Surveyor-General; and
 - (b) the Government Statistician; and
 - (c) the Higher Salaries Commission or the Remuneration Authority; and
 - (d) the Secretary for Local Government.
 
-(3) Subject to Part [2AA](../1974/66-local-government-act-1974.md#DLM416656) of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) or Schedule [5](../2002/84-local-government-act-2002.md#DLM175622) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), the determination of the Commission made under section [19R(1)(b)](#DLM93497) is final and comes into force for the next triennial general election, and continues in effect until a subsequent determination under this Part comes into effect.
+(3) Subject to [Part 2AA](../1974/66-local-government-act-1974.md#DLM416656) of the Local Government Act 1974 or [Schedule 5](../2002/84-local-government-act-2002.md#DLM175622) of the Local Government Act 2002, the determination of the Commission made under [section 19R(1)(b)](#DLM93497) is final and comes into force for the next triennial general election, and continues in effect until a subsequent determination under this Part comes into effect.
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101K(3)-(5)](../1974/66-local-government-act-1974.md#DLM417698)
+1974 No 66 [s 101K(3)–(5)](../1974/66-local-government-act-1974.md#DLM417698)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19S: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1113,17 +1009,17 @@ If the territorial authority or regional council receives any appeal under secti
 
 #### 19T Requirement for effective representation and other factors in determination of membership and basis of election of territorial authorities
 
-In determining the matters specified in paragraphs [(a) to (d)](#DLM93477) of section 19H(1), the territorial authority and, where appropriate, the Commission must ensure—
+In determining the matters specified in paragraphs (a) to (d) of [section 19H(1)](#DLM93477), the territorial authority and, where appropriate, the Commission must ensure—
 
-- (a) that the election of members of the territorial authority (other than the mayor), in 1 of the ways specified in subparagraphs [(i) to (iii)](#DLM93477) of section 19H(1)(a), will provide effective representation of communities of interest within the district; and
+- (a) that the election of members of the territorial authority (other than the mayor), in one of the ways specified in subparagraphs (i) to (iii) of section 19H(1)(a), will provide effective representation of communities of interest within the district; and
 - (b) that ward boundaries coincide with the boundaries of the current statistical meshblock areas determined by Statistics New Zealand and used for parliamentary electoral purposes; and
 - (c) that, so far as is practicable, ward boundaries coincide with community boundaries.
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101L(2)](../1974/66-local-government-act-1974.md#DLM417802), [(4)](../1974/66-local-government-act-1974.md#DLM417802)
+1974 No 66 [s 101L(2), (4)](../1974/66-local-government-act-1974.md#DLM417802)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19T: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1131,17 +1027,17 @@ In determining the matters specified in paragraphs [(a) to (d)](#DLM93477) of se
 
 #### 19U Requirement for effective representation and other factors in determination of membership and basis of election of regional council
 
-In determining the matters specified in paragraphs [(a) to (c)](#DLM93479) of section 19I(1), the regional council and, where appropriate, the Commission must ensure—
+In determining the matters specified in paragraphs (a) to (c) of [section 19I(1)](#DLM93479), the regional council and, where appropriate, the Commission must ensure—
 
 - (a) that the number and boundaries of constituencies will provide effective representation of communities of interest within the region; and
 - (b) that constituency boundaries coincide with the boundaries of the current statistical meshblock areas determined by Statistics New Zealand and used for parliamentary electoral purposes; and
 - (c) that, so far as is practicable, constituency boundaries coincide with the boundaries of 1 or more territorial authority districts or the boundaries of wards.
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101L(1)](../1974/66-local-government-act-1974.md#DLM417802)
+1974 No 66 [s 101L(1)](../1974/66-local-government-act-1974.md#DLM417802)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19U: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1151,28 +1047,28 @@ In determining the matters specified in paragraphs [(a) to (c)](#DLM93479) of se
 
 (1) In determining the number of members to be elected by the electors of any ward or constituency or subdivision, the territorial authority or regional council and, where appropriate, the Commission must ensure that the electors of the ward or constituency or subdivision receive fair representation, having regard to the population of every district or region or community and every ward or constituency or subdivision within the district or region or community.
 
-(2) For the purposes of giving effect to subsection [(1)](#DLM93905), the territorial authority or regional council and, where appropriate, the Commission must ensure that the population of each ward or constituency or subdivision, divided by the number of members to be elected by that ward or constituency or subdivision, produces a figure no more than 10% greater or smaller than the population of the district or region or community divided by the total number of elected members (other than members elected by the electors of a territorial authority as a whole, if any, and the mayor, if any).
+(2) For the purposes of giving effect to subsection (1), the territorial authority or regional council and, where appropriate, the Commission must ensure that the population of each ward or constituency or subdivision, divided by the number of members to be elected by that ward or constituency or subdivision, produces a figure no more than 10% greater or smaller than the population of the district or region or community divided by the total number of elected members (other than members elected by the electors of a territorial authority as a whole, if any, and the mayor, if any).
 
-(3) Despite subsection [(2)](#DLM93905),—
+(3) Despite subsection (2),—
 
-- (a) if the territorial authority or the Commission considers that the effective representation of communities of interest within island communities or isolated communities situated within the district of the territorial authority so requires, wards and subdivisions of a community may be defined and membership distributed between them in a way that does not comply with subsection [(2)](#DLM93905):
-- (b) if the regional council or the Commission considers that effective representation of communities of interest so requires, constituencies may be defined and membership distributed between them in a way that does not comply with subsection [(2)](#DLM93905).
+- (a) if the territorial authority or the Commission considers that the effective representation of communities of interest within island communities or isolated communities situated within the district of the territorial authority so requires, wards and subdivisions of a community may be defined and membership distributed between them in a way that does not comply with subsection (2):
+- (b) if the regional council or the Commission considers that effective representation of communities of interest so requires, constituencies may be defined and membership distributed between them in a way that does not comply with subsection (2).
 
-(4) A regional council that decides under subsection [(3)(b)](#DLM93905) not to comply with subsection [(2)](#DLM93905) must refer that decision to the Commission together with the information specified in section [19Q(a) to (e)](#DLM93495).
+(4) A regional council that decides under subsection (3)(b) not to comply with subsection (2) must refer that decision to the Commission together with the information specified in [section 19Q(a) to (e)](#DLM93495).
 
-(5) A reference under subsection [(4)](#DLM93905) must be treated as if it were an appeal against the decision of the regional council, for the purposes of sections [19R](#DLM93497) (other than subsection [(1)(b)](#DLM93473)), 19S, and 19Y, which apply with any necessary modifications.
+(5) A reference under subsection (4) must be treated as if it were an appeal against the decision of the regional council, for the purposes of [sections 19R](#DLM93497) (other than subsection (1)(b)), [19S](#DLM93499), and [19Y](#DLM93912), which apply with any necessary modifications.
 
-(6) On receiving a reference under subsection [(4)](#DLM93905), the Commission must determine, under section [19R(1)](#DLM93497), whether—
+(6) On receiving a reference under subsection (4), the Commission must determine, under [section 19R(1)](#DLM93497), whether—
 
 - (a) to uphold the decision of the regional council; or
 - (b) to alter that decision.
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101L(3)](../1974/66-local-government-act-1974.md#DLM417802)
+1974 No 66 [s 101L(3)](../1974/66-local-government-act-1974.md#DLM417802)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
-- Subsection (2) was amended, as from 7 July 2004, by section [7](../2004/62-local-electoral-amendment-act-2004.md#DLM303173) Local Electoral Amendment Act 2004 (2004 No 62) by inserting the words “members elected by the electors of a territorial authority as a whole, if any, and” after the words “other than”.
+- Section 19V: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19V(2): amended, on 7 July 2004, by [section 7](../2004/62-local-electoral-amendment-act-2004.md#DLM303173) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
@@ -1180,17 +1076,17 @@ In determining the matters specified in paragraphs [(a) to (c)](#DLM93479) of se
 
 #### 19W Factors in determination of matters in relation to community boards
 
-In determining the matters specified in paragraphs [(a) to (i)](#DLM93481) of section 19J(2), the territorial authority and, where appropriate, the Commission must ensure—
+In determining the matters specified in paragraphs (a) to (i) of [section 19J(2)](#DLM93481), the territorial authority and, where appropriate, the Commission must ensure—
 
-- (a) that, in the case of the matters specified in paragraphs [(a) to (g)](#DLM93481) of section 19J(2), it has regard to such of the criteria as apply to reorganisation proposals under the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) or the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) as the territorial authority or the Commission considers appropriate in the circumstances; and
-- (b) that the election of members of the community board, in 1 of the ways specified in subparagraphs [(i) to (iii)](#DLM93481) of section 19J(2)(h), will provide effective representation of communities of interest within the community and fair representation of electors; and
+- (a) that, in the case of the matters specified in paragraphs (a) to (g) of [section 19J(2)](#DLM93481), it has regard to such of the criteria as apply to reorganisation proposals under the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) or the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) as the territorial authority or the Commission considers appropriate in the circumstances; and
+- (b) that the election of members of the community board, in one of the ways specified in subparagraphs (i) to (iii) of [section 19J(2)(h)](#DLM93481), will provide effective representation of communities of interest within the community and fair representation of electors; and
 - (c) that the boundaries of every community, and of every subdivision of a community, coincide with the boundaries of the current statistical meshblock areas determined by Statistics New Zealand and used for parliamentary electoral purposes.
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) ss [101ZH(2)](../1974/66-local-government-act-1974.md#DLM417883), [101ZL](../1974/66-local-government-act-1974.md#DLM417896)
+1974 No 66 [ss 101ZH(2)](../1974/66-local-government-act-1974.md#DLM417883), [101ZL](../1974/66-local-government-act-1974.md#DLM417896)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19W: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1198,18 +1094,18 @@ In determining the matters specified in paragraphs [(a) to (i)](#DLM93481) of se
 
 #### 19X Certificate of Government Statistician
 
-(1) For the purposes of sections [19H to 19W](#DLM93477), the certificate of the Government Statistician as to the population of any region, district, constituency, ward, community, or subdivision or any proposed constituency, ward, community, or subdivision is to be—
+(1) For the purposes of [sections 19H to 19W](#DLM93477), the certificate of the Government Statistician as to the population of any region, district, constituency, ward, community, or subdivision or any proposed constituency, ward, community, or subdivision is to be—
 
 - (a) a certificate of the ordinarily resident population as shown by the figures for the most recently published census (other than the figures for a census carried out in the year before a triennial general election of a territorial authority or regional council or the year in which such an election is to be held); or
 - (b) a certificate of the ordinarily resident population as assessed by the Government Statistician at any later date assessed by the Government Statistician.
 
-(2) Every territorial authority and every regional council must supply to the Government Statistician such information as may be required by the Government Statistician concerning the definition of any area to which any certificate of the kind referred to in subsection [(1)](#DLM93910) is to relate.
+(2) Every territorial authority and every regional council must supply to the Government Statistician such information as may be required by the Government Statistician concerning the definition of any area to which any certificate of the kind referred to in subsection (1) is to relate.
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101L(5)](../1974/66-local-government-act-1974.md#DLM417802)
+1974 No 66 [s 101L(5)](../1974/66-local-government-act-1974.md#DLM417802)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19X: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1217,9 +1113,9 @@ In determining the matters specified in paragraphs [(a) to (i)](#DLM93481) of se
 
 #### 19Y When determinations take effect
 
-(1) If there are no submissions on the proposal publicly notified under section [19M](#DLM93487) by a territorial authority or regional council, or if there are no appeals against, or objections to, a resolution publicly notified under section [19N(1)](#DLM93489) by a territorial authority or a regional council, the proposal or amended proposal, as the case may be, becomes the basis for election at the next triennial general election of the territorial authority or regional council or community board, and continues in effect until a subsequent determination under this Part comes into effect, and the territorial authority or regional council must give public notice accordingly of that basis for election.
+(1) If there are no submissions on the proposal publicly notified under [section 19M](#DLM93487) by a territorial authority or regional council, or if there are no appeals against, or objections to, a resolution publicly notified under [section 19N(1)](#DLM93489) by a territorial authority or a regional council, the proposal or amended proposal, as the case may be, becomes the basis for election at the next triennial general election of the territorial authority or regional council or community board, and continues in effect until a subsequent determination under this Part comes into effect, and the territorial authority or regional council must give public notice accordingly of that basis for election.
 
-(2) As soon as practicable after the publication of a public notice under subsection [(1)](#DLM93912), the territorial authority or regional council by which that notice was given must—
+(2) As soon as practicable after the publication of a public notice under subsection (1), the territorial authority or regional council by which that notice was given must—
 
 - (a) send a copy of that notice to—
   - (i) the Commission; and
@@ -1230,64 +1126,70 @@ In determining the matters specified in paragraphs [(a) to (i)](#DLM93481) of se
 - (b) if that notice was given by a territorial authority, send a copy of that notice to any regional council for a region in which the district of the territorial authority or a part of that district is situated; and
 - (c) if that notice was given by a regional council, send a copy of that notice to every territorial authority whose district or a part of whose district is within the region.
 
-(3) If a territorial authority or a regional council has, under subsection [(1)](#DLM93912), or the Commission has, under section [19S(1)](#DLM93499), given public notice of the basis of election for the next triennial general election for a territorial authority or regional council or community board, no such basis has effect unless—
+(3) If a territorial authority or a regional council has, under subsection (1), or the Commission has, under [section 19S(1)](#DLM93499), given public notice of the basis of election for the next triennial general election for a territorial authority or regional council or community board, no such basis has effect unless—
 
 - (a) a description or plan of each ward or constituency or community or subdivision has been sent to the Surveyor-General; and
 - (b) the Surveyor-General, or a person appointed by the Surveyor-General, certifies that the description or plan is sufficient to render the boundaries of each ward or constituency or community or subdivision capable of identification.
 
-(4) If the description of any ward or constituency or community or subdivision to which subsection [(3)](#DLM93912) applies is defective, but the Surveyor-General, or a person appointed by the Surveyor-General, certifies that it can be amended and the defect overcome without making any change in what was evidently intended to be the area comprised in the description, the description—
+(4) If the description of any ward or constituency or community or subdivision to which subsection (3) applies is defective, but the Surveyor-General, or a person appointed by the Surveyor-General, certifies that it can be amended and the defect overcome without making any change in what was evidently intended to be the area comprised in the description, the description—
 
 - (a) may be so amended by resolution; and
-- (b) if so amended, has effect as if the provisions of subsection [(3)](#DLM93912) had been complied with.
+- (b) if so amended, has effect as if the provisions of subsection (3) had been complied with.
 
-(5) The territorial authority or regional council must reimburse the Commission for any costs incurred by the Commission in obtaining the certificate required by subsection [(3)](#DLM93912) or must meet the cost of the production of that certificate if required to do so by the Surveyor-General.
+(5) The territorial authority or regional council must reimburse the Commission for any costs incurred by the Commission in obtaining the certificate required by subsection (3) or must meet the cost of the production of that certificate if required to do so by the Surveyor-General.
 
 (6) The following provisions apply to every determination of the Commission under this section:
 
 - (a) it is to come into force at the next triennial general election, except so far as may be necessary to provide for that election; and
 - (b) a copy must be kept at the office of the territorial authority or regional council, and must be available for inspection without fee by any person during normal office hours.
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101M](../1974/66-local-government-act-1974.md#DLM417806)
+1974 No 66 [s 101M](../1974/66-local-government-act-1974.md#DLM417806)
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19Y: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
-### Maori wards and Maori constituencies
+### Māori wards and Māori constituencies
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+
+</details>
 
 <a id="DLM93915"></a>
 
-#### 19Z Territorial authority or regional council may resolve to establish Maori wards or Maori constituencies
+#### 19Z Territorial authority or regional council may resolve to establish Māori wards or Māori constituencies
 
-(1) Any territorial authority may resolve that the district be divided into 1 or more Maori wards for electoral purposes.
+(1) Any territorial authority may resolve that the district be divided into 1 or more Māori wards for electoral purposes.
 
-(2) Any regional council may resolve that the region be divided into 1 or more Maori constituencies for electoral purposes.
+(2) Any regional council may resolve that the region be divided into 1 or more Māori constituencies for electoral purposes.
 
 (3) A resolution under this section,—
 
-- (a) if made after a triennial general election but no later than 23 November of the year that is 2 years before the next triennial general election, takes effect, subject to paragraph [(c)](#DLM93915), for the purposes of the next triennial general election of the territorial authority or regional council; and
-- (b) in any other case, takes effect, subject to paragraph [(c)](#DLM93915), for the purposes of the next but one triennial general election; and
+- (a) if made after a triennial general election but no later than 23 November of the year that is 2 years before the next triennial general election, takes effect, subject to paragraph (c), for the purposes of the next triennial general election of the territorial authority or regional council; and
+- (b) in any other case, takes effect, subject to paragraph (c), for the purposes of the next but one triennial general election; and
 - (c) in either case, takes effect for 2 triennial general elections of the territorial authority or regional council, and any associated election, and continues in effect after that until either—
   - (i) a further resolution under this section takes effect; or
-  - (ii) a poll of electors of the territorial authority or regional council held under section [19ZF](#DLM93934) takes effect.
+  - (ii) a poll of electors of the territorial authority or regional council held under [section 19ZF](#DLM93934) takes effect.
 
-(4) This section is subject to section [19ZE](#DLM93932) and to clauses [2(5)](#DLM95361) and [4(4)](#DLM95367) of Schedule 1A.
+(4) This section is subject to [section 19ZE](#DLM93932) and to [clauses 2(5)](#DLM95361) and [4(4)](#DLM95367) of Schedule 1A.
 
-(5) In this section and in sections [19ZB to 19ZG](#DLM93922), **associated election**, in relation to any 2 successive triennial general elections of a territorial authority or regional council, means—
+(5) In this section and in [sections 19ZB to 19ZG](#DLM93922), **associated election**, in relation to any 2 successive triennial general elections of a territorial authority or regional council, means—
 
 - (a) any election to fill an extraordinary vacancy in the membership of the body concerned that is held—
   - (i) between those elections; or
   - (ii) after the second of those elections but before the subsequent triennial general election:
-- (b) an election of the members of the body concerned under section [255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or Schedule [15](../2002/84-local-government-act-2002.md#DLM176403) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) that is held—
+- (b) an election of the members of the body concerned under [section 255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or [Schedule 15](../2002/84-local-government-act-2002.md#DLM176403) of the Local Government Act 2002 that is held—
   - (i) between those elections; or
   - (ii) after the second of those elections but before the subsequent triennial general election.
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
-- Subsection (4) was amended, as from 28 June 2006, by section [4](../2006/25-local-electoral-amendment-act-2006.md#DLM373905) Local Electoral Amendment Act 2006 (2006 No 25) by substituting the expression “clauses 2(5)” for the expression “clauses 2(4)”.
+- Section 19Z: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19Z(4): amended, on 28 June 2006, by [section 4](../2006/25-local-electoral-amendment-act-2006.md#DLM373905) of the Local Electoral Amendment Act 2006 (2006 No 25).
 
 </details>
 
@@ -1295,26 +1197,26 @@ In determining the matters specified in paragraphs [(a) to (i)](#DLM93481) of se
 
 #### 19ZA Public notice of right to demand poll
 
-(1) A territorial authority or regional council that passes a resolution under section [19Z](#DLM93915) must give public notice, not later than the required date, of the right to demand, under section [19ZB](#DLM93922), a poll on the question whether,—
+(1) A territorial authority or regional council that passes a resolution under [section 19Z](#DLM93915) must give public notice, not later than the required date, of the right to demand, under [section 19ZB](#DLM93922), a poll on the question whether,—
 
-- (a) in the case of a territorial authority, the district should be divided into 1 or more Maori wards; or
-- (b) in the case of a regional council, the region should be divided into 1 or more Maori constituencies.
+- (a) in the case of a territorial authority, the district should be divided into 1 or more Māori wards; or
+- (b) in the case of a regional council, the region should be divided into 1 or more Māori constituencies.
 
-(2) The public notice under subsection [(1)](#DLM93919) must include—
+(2) The public notice under subsection (1) must include—
 
-- (a) notice of the resolution under section [19Z](#DLM93915); and
+- (a) notice of the resolution under [section 19Z](#DLM93915); and
 - (b) a statement that a poll is required to countermand that resolution.
 
-(3) In subsection [(1)](#DLM93919), **required date** means,—
+(3) In subsection (1), **required date** means,—
 
-- (a) in the case of a resolution under section [19Z](#DLM93915) that is made after a triennial general election but not later than 23 November of the year that is 2 years before the next triennial general election, 30 November in that year:
-- (b) in the case of a resolution under section [19Z](#DLM93915) that is made at some other time, the date that is 7 days after the date of the resolution.
+- (a) in the case of a resolution under [section 19Z](#DLM93915) that is made after a triennial general election but not later than 23 November of the year that is 2 years before the next triennial general election, 30 November in that year:
+- (b) in the case of a resolution under section 19Z that is made at some other time, the date that is 7 days after the date of the resolution.
 
-(4) This section is subject to section [19ZE](#DLM93932).
+(4) This section is subject to [section 19ZE](#DLM93932).
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19ZA: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1324,20 +1226,20 @@ In determining the matters specified in paragraphs [(a) to (i)](#DLM93481) of se
 
 (1) A specified number of electors of a territorial authority or regional council may, at any time, demand that a poll be held on the question whether,—
 
-- (a) in the case of a territorial authority, the district should be divided into 1 or more Maori wards; or
-- (b) in the case of a regional council, the region should be divided into 1 or more Maori constituencies.
+- (a) in the case of a territorial authority, the district should be divided into 1 or more Māori wards; or
+- (b) in the case of a regional council, the region should be divided into 1 or more Māori constituencies.
 
-(2) This section is subject to section [19ZE](#DLM93932).
+(2) This section is subject to [section 19ZE](#DLM93932).
 
-(3) In this section and sections [19ZC](#DLM93928) and [19ZD](#DLM93930),—
+(3) In this section and [sections 19ZC](#DLM93928) and [19ZD](#DLM93930),—
 
-**demand** means a demand referred to in subsection [(1)](#DLM93922)
+**demand** means a demand referred to in subsection (1)
 
 **specified number of electors**, in relation to a territorial authority or regional council, means a number of electors equal to or greater than 5% of the number of electors enrolled as eligible to vote at the previous triennial general election of the territorial authority or regional council.
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19ZB: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1350,12 +1252,12 @@ In determining the matters specified in paragraphs [(a) to (i)](#DLM93481) of se
 - (a) signed by a specified number of electors; and
 - (b) delivered to the principal office of the territorial authority or regional council.
 
-(2) An elector may sign a demand and be treated as 1 of the specified number of electors only if,—
+(2) An elector may sign a demand and be treated as one of the specified number of electors only if,—
 
 - (a) in the case of a territorial authority, the name of the elector appears on the electoral roll of the territorial authority; or
 - (b) in the case of a regional council, the name of the elector appears on the electoral roll of a territorial authority and the elector's address as shown on that roll is within the region; or
-- (c) in a case where the name of an elector does not appear on a roll in accordance with paragraph [(a)](#DLM93928) or paragraph [(b)](#DLM93928),—
-  - (i) the name of the elector is included on the most recently published electoral roll for any electoral district under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) or is currently the subject of a direction by the Chief Registrar under section [115](../1993/87-electoral-act-1993.md#DLM309404) of that Act (which relates to unpublished names); and
+- (c) in a case where the name of an elector does not appear on a roll in accordance with paragraph (a) or paragraph (b),—
+  - (i) the name of the elector is included on the most recently published electoral roll for any electoral district under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) or is currently the subject of a direction by the Chief Registrar under [section 115](../1993/87-electoral-act-1993.md#DLM309404) of that Act (which relates to unpublished names); and
   - (ii) the address for which the elector is registered as a parliamentary elector is within the local government area of the territorial authority or regional council; or
 - (d) the address given by the elector who signed the demand—
   - (i) is confirmed by a Registrar of Electors as the address at which the elector is registered as a parliamentary elector; and
@@ -1371,15 +1273,15 @@ In determining the matters specified in paragraphs [(a) to (i)](#DLM93481) of se
 (4) If a valid demand is received after 28 February in the year before the next triennial general election, the poll required by the demand—
 
 - (a) must be held after 21 May in that year; and
-- (b) has effect in accordance with section [19ZG(4)](#DLM93936) (which provides that the poll has effect for the purposes of the next but one triennial general election and the subsequent triennial general election).
+- (b) has effect in accordance with [section 19ZG(4)](#DLM93936) (which provides that the poll has effect for the purposes of the next but one triennial general election and the subsequent triennial general election).
 
-(5) The chief executive of the territorial authority or regional council must, as soon as practicable, give notice to the electoral officer of every valid demand for a poll made in accordance with section [19ZB](#DLM93922) and this section.
+(5) The chief executive of the territorial authority or regional council must, as soon as practicable, give notice to the electoral officer of every valid demand for a poll made in accordance with [section 19ZB](#DLM93922) and this section.
 
-(6) This section is subject to section [19ZE](#DLM93932).
+(6) This section is subject to [section 19ZE](#DLM93932).
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19ZC: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1389,38 +1291,38 @@ In determining the matters specified in paragraphs [(a) to (i)](#DLM93481) of se
 
 (1) A territorial authority or regional council may, at any time, resolve that a poll be held on the question whether,—
 
-- (a) in the case of a territorial authority, the district should be divided into 1 or more Maori wards; or
-- (b) in the case of a regional council, the region should be divided into 1 or more Maori constituencies.
+- (a) in the case of a territorial authority, the district should be divided into 1 or more Māori wards; or
+- (b) in the case of a regional council, the region should be divided into 1 or more Māori constituencies.
 
-(2) A resolution under subsection [(1)](#DLM93930) may, but need not, specify the date on which the poll is to be held.
+(2) A resolution under subsection (1) may, but need not, specify the date on which the poll is to be held.
 
-(3) The date specified for the holding of a poll must not be a date that would require deferral of the poll under section [138A](#DLM95309).
+(3) The date specified for the holding of a poll must not be a date that would require deferral of the poll under [section 138A](#DLM95309).
 
-(4) The chief executive of the territorial authority or regional council must give notice to the electoral officer under subsection [(1)](#DLM93930),—
+(4) The chief executive of the territorial authority or regional council must give notice to the electoral officer under subsection (1),—
 
 - (a) if no date for the holding of the poll is specified in the resolution, as soon as is practicable:
-- (b) if a date for the holding of the poll is specified in the resolution, at an appropriate time that will enable the poll to be conducted in accordance with section [19ZF(3)](#DLM93934).
+- (b) if a date for the holding of the poll is specified in the resolution, at an appropriate time that will enable the poll to be conducted in accordance with [section 19ZF(3)](#DLM93934).
 
-(5) This section is subject to section [19ZE](#DLM93932).
+(5) This section is subject to [section 19ZE](#DLM93932).
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19ZD: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
 <a id="DLM93932"></a>
 
-#### 19ZE Limitation on division into Maori wards or Maori constituencies
+#### 19ZE Limitation on division into Māori wards or Māori constituencies
 
-Sections [19Z to 19ZD](#DLM93915) do not apply, in relation to a territorial authority or regional council, if—
+[Sections 19Z to 19ZD](#DLM93915) do not apply, in relation to a territorial authority or regional council, if—
 
-- (a) a poll on the proposal described in section [19ZB](#DLM93922) or section [19ZD](#DLM93930) held under section [19ZF](#DLM93934) took effect at the previous triennial general election of the territorial authority or regional council or takes effect at the next triennial general election of the territorial authority or regional council; or
-- (b) another enactment requires that the district be divided into 1 or more Maori wards or the region be divided into 1 or more Maori constituencies.
+- (a) a poll on the proposal described in [section 19ZB](#DLM93922) or [section 19ZD](#DLM93930) held under [section 19ZF](#DLM93934) took effect at the previous triennial general election of the territorial authority or regional council or takes effect at the next triennial general election of the territorial authority or regional council; or
+- (b) another enactment requires that the district be divided into 1 or more Māori wards or the region be divided into 1 or more Māori constituencies.
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19ZE: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1428,32 +1330,32 @@ Sections [19Z to 19ZD](#DLM93915) do not apply, in relation to a territorial aut
 
 #### 19ZF Poll of electors
 
-(1) If the electoral officer for a territorial authority or regional council receives notice under section [19ZC(5)](#DLM93928) or section [19ZD(4)](#DLM93930), the electoral officer must, as soon as practicable after receiving that notice, give public notice of the poll under section [52](#DLM94326).
+(1) If the electoral officer for a territorial authority or regional council receives notice under [section 19ZC(5)](#DLM93928) or [section 19ZD(4)](#DLM93930), the electoral officer must, as soon as practicable after receiving that notice, give public notice of the poll under [section 52](#DLM94326).
 
-(2) Despite subsection [(1)](#DLM93934), if an electoral officer for a territorial authority or regional council receives 1 or more notices under both section [19ZC(5)](#DLM93928) and section [19ZD(4)](#DLM93930), or more than 1 notice under either section, in any period between 2 triennial general elections, the polls required to be taken under each notice may, to the extent that those polls would, if combined, take effect at the same general election, and if it is practicable to combine those polls, be combined.
+(2) Despite subsection (1), if an electoral officer for a territorial authority or regional council receives 1 or more notices under both [section 19ZC(5)](#DLM93928) and [section 19ZD(4)](#DLM93930), or more than 1 notice under either section, in any period between 2 triennial general elections, the polls required to be taken under each notice may, to the extent that those polls would, if combined, take effect at the same general election, and if it is practicable to combine those polls, be combined.
 
 (3) A poll held under this section must be held not later than 82 days after the date on which—
 
-- (a) the notice referred to in subsection [(1)](#DLM93934) is received; or
-- (b) the last notice referred to in subsection [(2)](#DLM93934) is received.
+- (a) the notice referred to in subsection (1) is received; or
+- (b) the last notice referred to in subsection (2) is received.
 
-(4) Subsection [(3)](#DLM93934) is subject to subsection [(2)](#DLM93934), section [19ZC(4)](#DLM93928), and section [138A](#DLM95309).
+(4) Subsection (3) is subject to subsection (2), [section 19ZC(4)](#DLM93928), and [section 138A](#DLM95309).
 
 (5) Every poll under this section that is held in conjunction with a triennial general election or held after that date but not later than 21 May in the year immediately before the year in which the next triennial general election is to be held determines whether, for the next 2 triennial general elections for the territorial authority or regional council and any associated election,—
 
-- (a) the district of the territorial authority is to be divided into 1 or more Maori wards; or
-- (b) the region of the regional council is to be divided into 1 or more Maori constituencies.
+- (a) the district of the territorial authority is to be divided into 1 or more Māori wards; or
+- (b) the region of the regional council is to be divided into 1 or more Māori constituencies.
 
 (6) Every poll under this section that is held at some other time determines whether, for the next but one triennial general election and the following triennial general election for the territorial authority or regional council and any associated election,—
 
-- (a) the district of the territorial authority is to be divided into 1 or more Maori wards; or
-- (b) the region of the regional council is to be divided into 1 or more Maori constituencies.
+- (a) the district of the territorial authority is to be divided into 1 or more Māori wards; or
+- (b) the region of the regional council is to be divided into 1 or more Māori constituencies.
 
-(7) Subsections [(5)](#DLM93934) and [(6)](#DLM93934) are subject to clauses [2(5)](#DLM95361) and [4(4)](#DLM95367) of Schedule 1A.
+(7) Subsections (5) and (6) are subject to [clauses 2(5)](#DLM95361) and [4(4)](#DLM95367) of Schedule 1A.
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19ZF: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1461,27 +1363,27 @@ Sections [19Z to 19ZD](#DLM93915) do not apply, in relation to a territorial aut
 
 #### 19ZG Effect of poll
 
-(1) Subsection [(2)](#DLM93936) applies to a poll held in conjunction with a triennial general election or held after that election but not later than 21 May in the year immediately before the year in which the next triennial general election is to be held.
+(1) Subsection (2) applies to a poll held in conjunction with a triennial general election or held after that election but not later than 21 May in the year immediately before the year in which the next triennial general election is to be held.
 
-(2) If the result of a poll to which this subsection applies requires the division of the district of a territorial authority into 1 or more Maori wards, or the division of the region of a regional council into 1 or more Maori constituencies, that district or region must be divided into those wards or constituencies, as the case requires,—
+(2) If the result of a poll to which this subsection applies requires the division of the district of a territorial authority into 1 or more Māori wards, or the division of the region of a regional council into 1 or more Māori constituencies, that district or region must be divided into those wards or constituencies, as the case requires,—
 
 - (a) in the case of a territorial authority, for the next 2 triennial general elections of the territorial authority, and any associated election; and
 - (b) in the case of a regional council, for the next 2 triennial general elections of the regional council, and any associated election; and
-- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under section [255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or Schedule [15](../2002/84-local-government-act-2002.md#DLM176403) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), until a further resolution under section [19Z](#DLM93915) takes effect or a further poll held under section [19ZF](#DLM93934) takes effect, whichever occurs first.
+- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under [section 255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or [Schedule 15](../2002/84-local-government-act-2002.md#DLM176403) of the Local Government Act 2002, until a further resolution under [section 19Z](#DLM93915) takes effect or a further poll held under [section 19ZF](#DLM93934) takes effect, whichever occurs first.
 
-(3) Subsection [(4)](#DLM93936) applies to a poll held at some other time.
+(3) Subsection (4) applies to a poll held at some other time.
 
-(4) If the result of a poll to which this subsection applies requires the division of a territorial authority into 1 or more Maori wards, or the division of the region of a regional council into 1 or more Maori constituencies, that district or region must be divided into those wards or constituencies, as the case requires,—
+(4) If the result of a poll to which this subsection applies requires the division of a territorial authority into 1 or more Māori wards, or the division of the region of a regional council into 1 or more Māori constituencies, that district or region must be divided into those wards or constituencies, as the case requires,—
 
 - (a) in the case of a territorial authority, for the next but one triennial general election and the following triennial general election of the territorial authority, and any associated election; and
 - (b) in the case of a regional council, for the next but one triennial general election and the following triennial general election of the regional council, and any associated election; and
-- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under section [255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or Schedule [15](../2002/84-local-government-act-2002.md#DLM176403) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), until a further resolution under section [19Z](#DLM93915) takes effect or a further poll held under section [19ZF](#DLM93934) takes effect, whichever occurs first.
+- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under [section 255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or [Schedule 15](../2002/84-local-government-act-2002.md#DLM176403) of the Local Government Act 2002, until a further resolution under [section 19Z](#DLM93915) takes effect or a further poll held under [section 19ZF](#DLM93934) takes effect, whichever occurs first.
 
-(5) This section is subject to clauses [2(5)](#DLM95361) and [4(4)](#DLM95367) of Schedule 1A.
+(5) This section is subject to [clauses 2(5)](#DLM95361) and [4(4)](#DLM95367) of Schedule 1A.
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19ZG: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1491,28 +1393,36 @@ Sections [19Z to 19ZD](#DLM93915) do not apply, in relation to a territorial aut
 
 If, for the purpose of a triennial general election,—
 
-- (a) a district of a territorial authority is required to be divided into 1 or more Maori wards; or
-- (b) a region of a regional council is required to be divided into 1 or more Maori constituencies,—the provisions of this Part (other than those of sections [19B](#DLM93465), [19G](#DLM93475), and [19J](#DLM93481), and those of this section) are subject to the provisions of Schedule [1A](#DLM95358).
+- (a) a district of a territorial authority is required to be divided into 1 or more Māori wards; or
+- (b) a region of a regional council is required to be divided into 1 or more Māori constituencies,—
+
+the provisions of this Part (other than those of [sections 19B](#DLM93465), [19G](#DLM93475), and [19J](#DLM93481), and those of this section) are subject to the provisions of [Schedule 1A](#DLM95358).
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19ZH: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
 ### Guidelines
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+
+</details>
+
 <a id="DLM93941"></a>
 
 #### 19ZI Guidelines in relation to reviews of representation
 
-(1) The Commission must issue guidelines identifying factors and considerations for territorial authorities or regional councils to take into account in making determinations under any of the provisions of sections [19H to 19J](#DLM93477) and Schedule [1A](#DLM95358).
+(1) The Commission must issue guidelines identifying factors and considerations for territorial authorities or regional councils to take into account in making determinations under any of the provisions of [sections 19H to 19J](#DLM93477) and [Schedule 1A](#DLM95358).
 
-(2) The Commission may, from time to time, amend or revoke any guidelines issued under subsection [(1)](#DLM93941).
+(2) The Commission may, from time to time, amend or revoke any guidelines issued under subsection (1).
 
-(3) Any guidelines issued under subsection [(1)](#DLM93941) may relate to territorial authorities or regional councils generally or to a specific class of territorial authorities or regional councils.
+(3) Any guidelines issued under subsection (1) may relate to territorial authorities or regional councils generally or to a specific class of territorial authorities or regional councils.
 
-(4) The Commission must, as soon as practicable after issuing any guidelines under subsection [(1)](#DLM93941),—
+(4) The Commission must, as soon as practicable after issuing any guidelines under subsection (1),—
 
 - (a) send a copy of those guidelines to every territorial authority and every regional council; and
 - (b) publish in the *Gazette* a notice—
@@ -1524,11 +1434,11 @@ If, for the purpose of a triennial general election,—
 - (a) for inspection by members of the public free of charge; and
 - (b) for supply to members of the public either free of charge or for purchase at a reasonable price.
 
-(6) The provisions of subsections [(4)](#DLM93941) and [(5)](#DLM93941) apply, with all necessary modifications, in respect of any amendment or revocation of any guidelines issued under subsection [(1)](#DLM93941).
+(6) The provisions of subsections (4) and (5) apply, with all necessary modifications, in respect of any amendment or revocation of any guidelines issued under subsection (1).
 
 <details><summary>Amendment history</summary>
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section [6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [55](../2002/85-local-electoral-amendment-act-2002.md#DLM181942) of that Act as to certain determinations remaining in effect.
+- Section 19ZI: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1569,7 +1479,7 @@ Any elector may vote at an election or poll as a special voter if—
 
 - (a) the elector's name does not appear on the copy of the roll used for that election or poll or has been wrongly deleted from that copy; or
 - (b) in the case of an election or poll relating to a ward, community, or constituency, the elector has qualified as an elector and the name of the elector is entered on a roll for the territorial authority or other local authority in whose district or region the ward, community, or constituency is situated, but is not entered on a roll in respect of that ward, community, or constituency; or
-- (c) the elector is a person to whom, for any other reason, section [20(2)](#DLM93945) or (3) applies; or
+- (c) the elector is a person to whom, for any other reason, [section 20(2) or (3)](#DLM93945) applies; or
 - (d) the elector spoils, loses, or does not receive his or her voting documents; or
 - (e) the elector satisfies the electoral officer that it will not be possible or practicable for the elector to vote by casting an ordinary vote without incurring hardship or undue inconvenience.
 
@@ -1587,7 +1497,7 @@ Any elector may vote at an election or poll as a special voter if—
 
 Every parliamentary elector is qualified as a residential elector of a local government area if the address in respect of which the person is registered as a parliamentary elector is within the local government area.
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101F(1)](../1974/66-local-government-act-1974.md#DLM417675)
+1974 No 66 [s 101F(1)](../1974/66-local-government-act-1974.md#DLM417675)
 
 <a id="DLM93949"></a>
 
@@ -1598,47 +1508,55 @@ Every parliamentary elector is qualified as a residential elector of a local gov
 - (a) that person is identified in the appropriate valuation roll as the sole ratepayer in respect of a rating unit within the region, district, or community; or
 - (b) that person is nominated to be enrolled as a ratepayer elector in respect of a rating unit within the region, district, or community, owned by 1 or more ratepayers, none of whom is qualified as a residential elector within the region, district, or community.
 
-(2) Subsection [(1)](#DLM93949) does not authorise the nomination of different persons by the same ratepayer or ratepayers in respect of different properties within the same region, district, or community.
+(2) Subsection (1) does not authorise the nomination of different persons by the same ratepayer or ratepayers in respect of different properties within the same region, district, or community.
 
-[1974 No 66](../1974/66-local-government-act-1974.md#DLM415531) s [101F(2)](../1974/66-local-government-act-1974.md#DLM417675)
+1974 No 66 [s 101F(2)](../1974/66-local-government-act-1974.md#DLM417675)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was amended, as from 7 July 2004, by section [8(a)](../2004/62-local-electoral-amendment-act-2004.md#DLM303174) Local Electoral Amendment Act 2004 (2004 No 62) by substituting the words “rating unit” for the words “rateable property”.
-- Subsection (1)(b) was amended, as from 7 July 2004, by section [8(b)(i)](../2004/62-local-electoral-amendment-act-2004.md#DLM303174) Local Electoral Amendment Act 2004 (2004 No 62) by substituting the words “a rating unit” for the word “property”.
-- Subsection (1)(b) was amended, as from 7 July 2004, by section [8(b)(ii)](../2004/62-local-electoral-amendment-act-2004.md#DLM303174) Local Electoral Amendment Act 2004 (2004 No 62) by substituting the word “owned” for the word “occupied”.
+- Section 24(1)(a): amended, on 7 July 2004, by [section 8(a)](../2004/62-local-electoral-amendment-act-2004.md#DLM303174) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 24(1)(b): amended, on 7 July 2004, by [section 8(b)(i)](../2004/62-local-electoral-amendment-act-2004.md#DLM303174) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 24(1)(b): amended, on 7 July 2004, by [section 8(b)(ii)](../2004/62-local-electoral-amendment-act-2004.md#DLM303174) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
 <a id="DLM93953"></a>
 
-#### 24A Electors of Maori wards
+#### 24A Electors of Māori wards
 
 (1) In the case of a triennial general election, every residential elector of a district who, on the day before polling day for the election,—
 
-- (a) is registered as a parliamentary elector at an address within a Maori ward; and
-- (b) is registered as an elector of a Maori electoral district,—is, at that triennial general election, an elector of that Maori ward.
+- (a) is registered as a parliamentary elector at an address within a Māori ward; and
+- (b) is registered as an elector of a Māori electoral district,—
+
+is, at that triennial general election, an elector of that Māori ward.
 
 (2) In the case of a triennial general election, every person who, on the day before polling day for the election, is a ratepayer elector of a district—
 
-- (a) whose entitlement as an elector arises in respect of property in a Maori ward; and
-- (b) who is registered as an elector of a Maori electoral district,—is, at that general election, an elector of that Maori ward.
+- (a) whose entitlement as an elector arises in respect of property in a Māori ward; and
+- (b) who is registered as an elector of a Māori electoral district,—
 
-(3) In the case of an election to fill an extraordinary vacancy or an election called under section [255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or Schedule [15](../2002/84-local-government-act-2002.md#DLM176403) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), every residential elector of a district who, on the day before polling day for the election,—
+is, at that general election, an elector of that Māori ward.
 
-- (a) is registered as a parliamentary elector at an address within a Maori ward; and
-- (b) is registered as an elector of a Maori electoral district,—is, at that election, an elector of that Maori ward.
+(3) In the case of an election to fill an extraordinary vacancy or an election called under [section 255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or [Schedule 15](../2002/84-local-government-act-2002.md#DLM176403) of the Local Government Act 2002, every residential elector of a district who, on the day before polling day for the election,—
 
-(4) In the case of an election to fill an extraordinary vacancy or an election called under section [255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or Schedule [15](../2002/84-local-government-act-2002.md#DLM176403) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), every person who, on the day before polling day for the election, is a ratepayer elector of a district—
+- (a) is registered as a parliamentary elector at an address within a Māori ward; and
+- (b) is registered as an elector of a Māori electoral district,—
 
-- (a) whose entitlement as an elector arises in respect of property in a Maori ward; and
-- (b) who is registered as a elector of a Maori electoral district,—is, at the election, an elector of that Maori ward.
+is, at that election, an elector of that Māori ward.
 
-[2001 No 1 (L)](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85359) s [10(1)(a)](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85702), [(2)(a)](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85702)
+(4) In the case of an election to fill an extraordinary vacancy or an election called under [section 255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or [Schedule 15](../2002/84-local-government-act-2002.md#DLM176403) of the Local Government Act 2002, every person who, on the day before polling day for the election, is a ratepayer elector of a district—
+
+- (a) whose entitlement as an elector arises in respect of property in a Māori ward; and
+- (b) who is registered as a elector of a Māori electoral district,—
+
+is, at the election, an elector of that Māori ward.
+
+2001 No 1 (L) [s 10(1)(a), (2)(a)](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85702)
 
 <details><summary>Amendment history</summary>
 
-- Sections 24A to 24F were inserted, as from 25 December 2002, by section [7](../2002/85-local-electoral-amendment-act-2002.md#DLM181465) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 24A: inserted, on 25 December 2002, by [section 7](../2002/85-local-electoral-amendment-act-2002.md#DLM181465) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1646,70 +1564,78 @@ Every parliamentary elector is qualified as a residential elector of a local gov
 
 #### 24B Voting rights at triennial general election of territorial authority
 
-(1) A person who, under section [24A](#DLM93953), is an elector of a Maori ward of a territorial authority is, at a triennial general election,—
+(1) A person who, under [section 24A](#DLM93953), is an elector of a Māori ward of a territorial authority is, at a triennial general election,—
 
 - (a) entitled to vote—
   - (i) at the election of the mayor; and
-  - (ii) at the election of the member or members who will represent that Maori ward; and
+  - (ii) at the election of the member or members who will represent that Māori ward; and
   - (iii) at the election of the member or members (if any) to be elected to represent the whole of the district; and
-  - (iv) at the election of the member or members of the appropriate community board (if any) situated within or partly within the Maori ward; but
+  - (iv) at the election of the member or members of the appropriate community board (if any) situated within or partly within the Māori ward; but
 - (b) not entitled to vote at the election of the member or members who will represent any other ward of the territorial authority.
 
-(2) No other person is entitled, at a triennial general election, to vote at the election of the member or members who will represent that Maori ward of that territorial authority.
+(2) No other person is entitled, at a triennial general election, to vote at the election of the member or members who will represent that Māori ward of that territorial authority.
 
-[2001 No 1 (L)](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85359) s [11](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85703)
+2001 No 1 (L) [s 11](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85703)
 
 <details><summary>Amendment history</summary>
 
-- Sections 24A to 24F were inserted, as from 25 December 2002, by section [7](../2002/85-local-electoral-amendment-act-2002.md#DLM181465) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 24B: inserted, on 25 December 2002, by [section 7](../2002/85-local-electoral-amendment-act-2002.md#DLM181465) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
 <a id="DLM93957"></a>
 
-#### 24C Voting rights at election to fill extraordinary vacancy in respect of Maori ward
+#### 24C Voting rights at election to fill extraordinary vacancy in respect of Māori ward
 
-(1) A person who, under section [24A](#DLM93953), is an elector of a Maori ward of a territorial authority is, at any election to fill an extraordinary vacancy in the office of a member who represents that Maori ward, entitled to vote at that election.
+(1) A person who, under [section 24A](#DLM93953), is an elector of a Māori ward of a territorial authority is, at any election to fill an extraordinary vacancy in the office of a member who represents that Māori ward, entitled to vote at that election.
 
-(2) No other person is entitled to vote at any election to fill an extraordinary vacancy in the office of a member who will represent that Maori ward of that territorial authority.
+(2) No other person is entitled to vote at any election to fill an extraordinary vacancy in the office of a member who will represent that Māori ward of that territorial authority.
 
-[2001 No 1 (L)](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85359) s [12](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85704)
+2001 No 1 (L) [s 12](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85704)
 
 <details><summary>Amendment history</summary>
 
-- Sections 24A to 24F were inserted, as from 25 December 2002, by section [7](../2002/85-local-electoral-amendment-act-2002.md#DLM181465) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 24C: inserted, on 25 December 2002, by [section 7](../2002/85-local-electoral-amendment-act-2002.md#DLM181465) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
 <a id="DLM93959"></a>
 
-#### 24D Electors of Maori constituencies
+#### 24D Electors of Māori constituencies
 
 (1) In the case of a triennial general election, every residential elector of a region who, on the day before polling day for the election,—
 
-- (a) is registered as an elector at an address within a Maori constituency; and
-- (b) is registered as an elector of a Maori electoral district,—is, at that triennial general election, an elector of that Maori constituency.
+- (a) is registered as an elector at an address within a Māori constituency; and
+- (b) is registered as an elector of a Māori electoral district,—
+
+is, at that triennial general election, an elector of that Māori constituency.
 
 (2) In the case of a triennial general election, every person who, on the day before polling day for the election, is a ratepayer elector of a region—
 
-- (a) whose entitlement as an elector arises in respect of property in a Maori constituency; and
-- (b) who is registered as an elector of a Maori electoral district,—is, at that triennial general election, an elector of that Maori constituency.
+- (a) whose entitlement as an elector arises in respect of property in a Māori constituency; and
+- (b) who is registered as an elector of a Māori electoral district,—
 
-(3) In the case of an election to fill an extraordinary vacancy or an election called under section [255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or Schedule [15](../2002/84-local-government-act-2002.md#DLM176403) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), every residential elector of a region who, on the day before polling day for the election,—
+is, at that triennial general election, an elector of that Māori constituency.
 
-- (a) is registered as a parliamentary elector at an address within a Maori constituency; and
-- (b) is registered as an elector of a Maori electoral district,—is, at that election, an elector of that Maori constituency.
+(3) In the case of an election to fill an extraordinary vacancy or an election called under [section 255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or [Schedule 15](../2002/84-local-government-act-2002.md#DLM176403) of the Local Government Act 2002, every residential elector of a region who, on the day before polling day for the election,—
 
-(4) In the case of an election to fill an extraordinary vacancy or an election called under section [255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or Schedule [15](../2002/84-local-government-act-2002.md#DLM176403) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), every person who, on the day before polling day for the election, is a ratepayer elector of the region—
+- (a) is registered as a parliamentary elector at an address within a Māori constituency; and
+- (b) is registered as an elector of a Māori electoral district,—
 
-- (a) whose entitlement as an elector arises in respect of property in a Maori constituency; and
-- (b) who is registered as an elector of a Maori electoral district,—is, at that election, an elector of that Maori constituency.
+is, at that election, an elector of that Māori constituency.
 
-[2001 No 1 (L)](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85359) s [10(1)(a)](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85702), [(2)(a)](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85702)
+(4) In the case of an election to fill an extraordinary vacancy or an election called under [section 255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or [Schedule 15](../2002/84-local-government-act-2002.md#DLM176403) of the Local Government Act 2002, every person who, on the day before polling day for the election, is a ratepayer elector of the region—
+
+- (a) whose entitlement as an elector arises in respect of property in a Māori constituency; and
+- (b) who is registered as an elector of a Māori electoral district,—
+
+is, at that election, an elector of that Māori constituency.
+
+2001 No 1 (L) [s 10(1)(a), (2)(a)](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85702)
 
 <details><summary>Amendment history</summary>
 
-- Sections 24A to 24F were inserted, as from 25 December 2002, by section [7](../2002/85-local-electoral-amendment-act-2002.md#DLM181465) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 24D: inserted, on 25 December 2002, by [section 7](../2002/85-local-electoral-amendment-act-2002.md#DLM181465) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1717,34 +1643,34 @@ Every parliamentary elector is qualified as a residential elector of a local gov
 
 #### 24E Voting rights at triennial general election of regional council
 
-(1) A person who, under section [24D](#DLM93959), is an elector of a Maori constituency of a regional council is, at a triennial general election,—
+(1) A person who, under [section 24D](#DLM93959), is an elector of a Māori constituency of a regional council is, at a triennial general election,—
 
 - (a) entitled to vote at the election of the member or members who will represent that constituency; but
 - (b) not entitled to vote at the election of the member or members who will represent any other constituency of the regional council.
 
-(2) No other person is entitled, at a triennial general election, to vote at the election of the member or members who will represent that Maori constituency of that regional council.
+(2) No other person is entitled, at a triennial general election, to vote at the election of the member or members who will represent that Māori constituency of that regional council.
 
-[2001 No 1 (L)](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85359) s [11](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85703)
+2001 No 1 (L) [s 11](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85703)
 
 <details><summary>Amendment history</summary>
 
-- Sections 24A to 24F were inserted, as from 25 December 2002, by section [7](../2002/85-local-electoral-amendment-act-2002.md#DLM181465) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 24E: inserted, on 25 December 2002, by [section 7](../2002/85-local-electoral-amendment-act-2002.md#DLM181465) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
 <a id="DLM93963"></a>
 
-#### 24F Voting rights at election to fill extraordinary vacancy in respect of Maori constituency
+#### 24F Voting rights at election to fill extraordinary vacancy in respect of Māori constituency
 
-(1) A person who, under section [24D](#DLM93959), is an elector of a Maori constituency of a regional council is, at any election to fill an extraordinary vacancy in the office of a member who represents that Maori constituency, entitled to vote at that election.
+(1) A person who, under [section 24D](#DLM93959), is an elector of a Māori constituency of a regional council is, at any election to fill an extraordinary vacancy in the office of a member who represents that Māori constituency, entitled to vote at that election.
 
-(2) No other person is entitled to vote at any election to fill an extraordinary vacancy in the office of a member who will represent that Maori constituency of that regional council.
+(2) No other person is entitled to vote at any election to fill an extraordinary vacancy in the office of a member who will represent that Māori constituency of that regional council.
 
-[2001 No 1 (L)](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85359) s [12](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85704).
+2001 No 1 (L) [s 12](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85704)
 
 <details><summary>Amendment history</summary>
 
-- Sections 24A to 24F were inserted, as from 25 December 2002, by section [7](../2002/85-local-electoral-amendment-act-2002.md#DLM181465) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 24F: inserted, on 25 December 2002, by [section 7](../2002/85-local-electoral-amendment-act-2002.md#DLM181465) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1754,11 +1680,11 @@ Every parliamentary elector is qualified as a residential elector of a local gov
 
 (1) Every parliamentary elector is qualified to be a candidate at every election to be held under this Act if that person is a New Zealand citizen.
 
-(2) This section is subject to section [58](#DLM94343).
+(2) This section is subject to [section 58](#DLM94343).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 25 December 2002, by section [8](../2002/85-local-electoral-amendment-act-2002.md#DLM181472) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 25(1): substituted, on 25 December 2002, by [section 8](../2002/85-local-electoral-amendment-act-2002.md#DLM181472) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1766,7 +1692,7 @@ Every parliamentary elector is qualified as a residential elector of a local gov
 
 #### 26 Right to nominate candidate
 
-Two or more electors of a local government area or, in the case of an election in any subdivision, 2 or more electors of that subdivision, are qualified to nominate, in the manner provided in section [55](#DLM94331), 1 or more qualified persons as candidates at the election in that area or subdivision.
+Two or more electors of a local government area or, in the case of an election in any subdivision, 2 or more electors of that subdivision, are qualified to nominate, in the manner provided in [section 55](#DLM94331), 1 or more qualified persons as candidates at the election in that area or subdivision.
 
 1976 No 144 s 12(1)
 
@@ -1780,28 +1706,28 @@ Two or more electors of a local government area or, in the case of an election i
 
 (2) A resolution under this section—
 
-- (a) takes effect, subject to paragraph [(b)](#DLM93969), for the next 2 triennial general elections of the local authority and its community boards (if any), and any associated election; and
+- (a) takes effect, subject to paragraph (b), for the next 2 triennial general elections of the local authority and its community boards (if any), and any associated election; and
 - (b) continues in effect until either—
   - (i) a further resolution under this section takes effect; or
-  - (ii) a poll of electors of the local authority held under section [33](#DLM93995) takes effect.
+  - (ii) a poll of electors of the local authority held under [section 33](#DLM93995) takes effect.
 
-(3) This section is subject to section [32](#DLM93993).
+(3) This section is subject to [section 32](#DLM93993).
 
-(4) In this section, and in sections [28 to 34](#DLM93975), **associated election**, in relation to any 2 successive triennial general elections of a local authority (and its community boards (if any)), means—
+(4) In this section, and in [sections 28 to 34](#DLM93975), **associated election**, in relation to any 2 successive triennial general elections of a local authority (and its community boards (if any)), means—
 
 - (a) any election to fill an extraordinary vacancy in the membership of the body concerned that is held—
   - (i) between those elections; or
   - (ii) after the second of those elections but before the subsequent triennial general election:
-- (b) an election of the members of the body concerned called under section [255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or Schedule [15](../2002/84-local-government-act-2002.md#DLM176403) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) that is held—
+- (b) an election of the members of the body concerned called under [section 255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or [Schedule 15](../2002/84-local-government-act-2002.md#DLM176403) of the Local Government Act 2002 that is held—
   - (i) between those elections; or
   - (ii) after the second of those elections but before the subsequent triennial general election.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 25 December 2002, by section [9(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181473) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “the next 2 triennial general elections of the local authority and its community boards (if any), and any associated election,” for the words “that triennial general election”.
-- Subsection (2)(a) was substituted, as from 25 December 2002, by section [9(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181473) Local Electoral Amendment Act 2002 (2002 No 85).
-- Subsection (2)(b)(ii) was amended, as from 25 December 2002, by section [9(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181473) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “held under section 33 takes effect” for the words “is held under section 33”.
-- Subsection (4) was inserted, as from 25 December 2002, by section [9(4)](../2002/85-local-electoral-amendment-act-2002.md#DLM181473) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 27(1): amended, on 25 December 2002, by [section 9(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181473) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 27(2)(a): substituted, on 25 December 2002, by [section 9(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181473) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 27(2)(b)(ii): amended, on 25 December 2002, by [section 9(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181473) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 27(4): added, on 25 December 2002, by [section 9(4)](../2002/85-local-electoral-amendment-act-2002.md#DLM181473) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1809,22 +1735,22 @@ Two or more electors of a local government area or, in the case of an election i
 
 #### 28 Public notice of right to demand poll on electoral system
 
-(1) Every local authority must, not later than 19 September in the year that is 2 years before the year in which the next triennial general election is to be held, give public notice of the right to demand, under section [29](#DLM93979), a poll on the electoral system to be used for the elections of the local authority and its community boards (if any).
+(1) Every local authority must, not later than 19 September in the year that is 2 years before the year in which the next triennial general election is to be held, give public notice of the right to demand, under [section 29](#DLM93979), a poll on the electoral system to be used for the elections of the local authority and its community boards (if any).
 
-(2) If the local authority has passed a resolution under section [27](#DLM93969) that takes effect at the next triennial election, every notice under subsection [(1)](#DLM93975) must include—
+(2) If the local authority has passed a resolution under [section 27](#DLM93969) that takes effect at the next triennial election, every notice under subsection (1) must include—
 
 - (a) notice of that resolution; and
 - (b) a statement that a poll is required to countermand that resolution.
 
-(2A) Despite subsections [(1)](#DLM93975) and [(2)](#DLM93975), if, on or before the date referred to in subsection [(1)](#DLM93975), the local authority has passed a resolution under section [31](#DLM93989) and has specified a date for the holding of the poll that is on or before 21 May in the year before the next triennial general election, subsection [(1)](#DLM93975) does not apply.
+(2A) Despite subsections (1) and (2), if, on or before the date referred to in subsection (1), the local authority has passed a resolution under [section 31](#DLM93989) and has specified a date for the holding of the poll that is on or before 21 May in the year before the next triennial general election, subsection (1) does not apply.
 
-(3) This section is subject to section [32](#DLM93993).
+(3) This section is subject to [section 32](#DLM93993).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 25 December 2002, by section [10(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181475) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “elections of the local authority and its community boards (if any)” for the words “next 2 triennial general elections of the local authority and its community boards (if any)”.
-- Subsection (2) was amended, as from 25 December 2002, by section [10(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181475) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “that takes effect at” for the words “in respect of”.
-- Subsection (2A) was inserted, as from 25 December 2002, by section [10(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181475) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 28(1): amended, on 25 December 2002, by [section 10(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181475) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 28(2): amended, on 25 December 2002, by [section 10(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181475) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 28(2A): inserted, on 25 December 2002, by [section 10(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181475) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1834,17 +1760,17 @@ Two or more electors of a local government area or, in the case of an election i
 
 (1) A specified number of electors of a local authority may, at any time, demand that a poll be held on a proposal by those electors that a specified electoral system be used at the elections of the local authority and its community boards (if any).
 
-(2) This section is subject to section [32](#DLM93993).
+(2) This section is subject to [section 32](#DLM93993).
 
-(3) In this section and sections [30](#DLM93985) and [31](#DLM93989),—
+(3) In this section and [sections 30](#DLM93985) and [31](#DLM93989),—
 
-**demand** means a demand referred to in subsection [(1)](#DLM93979)
+**demand** means a demand referred to in subsection (1)
 
 **specified number of electors**, in relation to a local authority, means a number of electors equal to or greater than 5% of the number of electors enrolled as eligible to vote at the previous general election of the local authority.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 25 December 2002, by section [11](../2002/85-local-electoral-amendment-act-2002.md#DLM181476) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “, at any time, demand that a poll be held on a proposal by those electors that a specified electoral system be used at the elections of the local authority and its community boards (if any)” for the words “demand that a poll be held on a proposal by those electors that a specified electoral system be used at the next 2 triennial elections of the local authority and its community boards (if any)”. *See* section [54](../2002/85-local-electoral-amendment-act-2002.md#DLM181941) of that Act as to the transitional provision relating to polls on electoral systems.
+- Section 29(1): amended, on 25 December 2002, by [section 11](../2002/85-local-electoral-amendment-act-2002.md#DLM181476) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1857,13 +1783,13 @@ Two or more electors of a local government area or, in the case of an election i
 - (a) signed by a specified number of electors; and
 - (b) delivered to the principal office of the local authority.
 
-(2) An elector may sign a demand and be treated as 1 of the specified number of electors only if—
+(2) An elector may sign a demand and be treated as one of the specified number of electors only if—
 
 - (a) the name of that elector appears,—
   - (i) in the case of a territorial authority, on the electoral roll of the territorial authority; and
   - (ii) in the case of any other local authority, on the electoral roll of any territorial authority or other local authority as the name of a person eligible to vote in an election of that local authority; or
-- (b) in a case where the name of an elector does not appear on a roll in accordance with paragraph [(a)](#DLM93985),—
-  - (i) the name of the elector is included on the most recently published electoral roll for any electoral district under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) or is currently the subject of a direction by the Chief Registrar under section [115](../1993/87-electoral-act-1993.md#DLM309404) of that Act (which relates to unpublished names); and
+- (b) in a case where the name of an elector does not appear on a roll in accordance with paragraph (a),—
+  - (i) the name of the elector is included on the most recently published electoral roll for any electoral district under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) or is currently the subject of a direction by the Chief Registrar under [section 115](../1993/87-electoral-act-1993.md#DLM309404) of that Act (which relates to unpublished names); and
   - (ii) the address for which the elector is registered as a parliamentary elector is within the local government area of the local authority; or
 - (c) the address given by the elector who signed the demand is—
   - (i) confirmed by a Registrar of Electors as the address at which the elector is registered as a parliamentary elector; and
@@ -1878,17 +1804,17 @@ Two or more electors of a local government area or, in the case of an election i
 (3A) If a valid demand is received after 28 February in the year before the next triennial general election, the poll required by the demand—
 
 - (a) must be held after 21 May in that year; and
-- (b) has effect in accordance with section [34(2)](#DLM94300) (which provides that the poll has effect for the purposes of the next but one triennial general election of the local authority and the subsequent triennial general election).
+- (b) has effect in accordance with [section 34(2)](#DLM94300) (which provides that the poll has effect for the purposes of the next but one triennial general election of the local authority and the subsequent triennial general election).
 
-(4) The chief executive of the local authority must, as soon as is practicable, give notice to the electoral officer of every valid demand for a poll made in accordance with section [29](#DLM93979) and this section.
+(4) The chief executive of the local authority must, as soon as is practicable, give notice to the electoral officer of every valid demand for a poll made in accordance with [section 29](#DLM93979) and this section.
 
-(5) This section is subject to section [32](#DLM93993).
+(5) This section is subject to [section 32](#DLM93993).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) was substituted, as from 25 December 2002, by section [12(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181477) Local Electoral Amendment Act 2002 (2002 No 85).
-- Subsection (3A) was inserted, as from 25 December 2002, by section [12(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181477) Local Electoral Amendment Act 2002 (2002 No 85).
-- Subsection (4) was amended, as from 25 December 2002, by section [12(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181477) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “chief executive” for the words “principal administrative officer”.
+- Section 30(1)(b): substituted, on 25 December 2002, by [section 12(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181477) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 30(3A): inserted, on 25 December 2002, by [section 12(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181477) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 30(4): amended, on 25 December 2002, by [section 12(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181477) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1900,20 +1826,21 @@ Two or more electors of a local government area or, in the case of an election i
 
 (2) A resolution may, but need not, specify a date on which the poll is to be held.
 
-(2A) The date specified for the holding of a poll must not be a date that would require deferral of the poll under section [138A](#DLM95309).
+(2A) The date specified for the holding of a poll must not be a date that would require deferral of the poll under [section 138A](#DLM95309).
 
-(3) The chief executive of the local authority must give notice to the electoral officer of any resolution under subsection [(1)](#DLM93989),—
+(3) The chief executive of the local authority must give notice to the electoral officer of any resolution under subsection (1),—
 
 - (a) if no date for the holding of the poll is specified in the resolution, as soon as is practicable:
-- (b) if a date for the holding of the poll is specified in the resolution, at an appropriate time that enables the poll to be conducted in accordance with section [33(3)](#DLM93995).
+- (b) if a date for the holding of the poll is specified in the resolution, at an appropriate time that enables the poll to be conducted in accordance with [section 33(3)](#DLM93995).
 
-(4) This section is subject to section [32](#DLM93993).
+(4) This section is subject to [section 32](#DLM93993).
 
 <details><summary>Amendment history</summary>
 
-- Subsections (1) and (2) were substituted, as from 25 December 2002, by section [13(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181478) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [54](../2002/85-local-electoral-amendment-act-2002.md#DLM181941) of that Act as to the transitional provision relating to polls on electoral systems.
-- Subsection (2A) was inserted, as from 25 December 2002, by section [13(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181478) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [54](../2002/85-local-electoral-amendment-act-2002.md#DLM181941) of that Act as to the transitional provision relating to polls on electoral systems.
-- Subsection (3) was substituted, as from 25 December 2002, by section [13(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181478) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [54](../2002/85-local-electoral-amendment-act-2002.md#DLM181941) of that Act as to the transitional provision relating to polls on electoral systems. Section [262](../2002/84-local-government-act-2002.md#DLM174088)[Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) also proposed to substitute the words “chief executive” for the words “principal administrative officer”.
+- Section 31(1): substituted, on 25 December 2002, by [section 13(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181478) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 31(2): substituted, on 25 December 2002, by [section 13(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181478) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 31(2A): inserted, on 25 December 2002, by [section 13(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181478) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 31(3): substituted, on 25 December 2002, by [section 13(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181478) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1921,14 +1848,14 @@ Two or more electors of a local government area or, in the case of an election i
 
 #### 32 Limitation on change to electoral systems
 
-Sections [27 to 31](#DLM93969) do not apply if—
+[Sections 27 to 31](#DLM93969) do not apply if—
 
-- (a) a poll on the proposal described in section [29](#DLM93979) or section [31](#DLM93989) held under section [33](#DLM93995) took effect at the previous triennial general election of the local authority or takes effect at the next triennial general election of the local authority:
+- (a) a poll on the proposal described in [section 29](#DLM93979) or [section 31](#DLM93989) held under [section 33](#DLM93995) took effect at the previous triennial general election of the local authority or takes effect at the next triennial general election of the local authority:
 - (b) another enactment requires a particular electoral system to be used for the election of members of a local authority.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was substituted, as from 25 December 2002, by section [14](../2002/85-local-electoral-amendment-act-2002.md#DLM181479) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 32(a): substituted, on 25 December 2002, by [section 14](../2002/85-local-electoral-amendment-act-2002.md#DLM181479) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1936,39 +1863,40 @@ Sections [27 to 31](#DLM93969) do not apply if—
 
 #### 33 Poll of electors
 
-(1) If the electoral officer for a local authority receives notice under section [30(4)](#DLM93985) or section [31(3)](#DLM93989), the electoral officer must, as soon as is practicable after receiving that notice, give public notice of the poll under section [52](#DLM94326).
+(1) If the electoral officer for a local authority receives notice under [section 30(4)](#DLM93985) or [section 31(3)](#DLM93989), the electoral officer must, as soon as is practicable after receiving that notice, give public notice of the poll under [section 52](#DLM94326).
 
-(2) Despite subsection [(1)](#DLM93995), if an electoral officer for a local authority receives 1 or more notices under both sections [30(4)](#DLM93985) and [31(3)](#DLM93989), or more than 1 notice under either section, in any period between 2 triennial general elections, the polls required to be taken under each notice may, to the extent that the result of those polls would take effect at the same election, and if it is practicable to combine those polls, be combined.
+(2) Despite subsection (1), if an electoral officer for a local authority receives 1 or more notices under both [sections 30(4)](#DLM93985) and [31(3)](#DLM93989), or more than 1 notice under either section, in any period between 2 triennial general elections, the polls required to be taken under each notice may, to the extent that the result of those polls would take effect at the same election, and if it is practicable to combine those polls, be combined.
 
 (3) A poll held under this section must be held not later than 82 days after the date on which—
 
-- (a) the notice referred to in subsection [(1)](#DLM93995) is received; or
-- (b) the last notice referred to in subsection [(2)](#DLM93995) is received.
+- (a) the notice referred to in subsection (1) is received; or
+- (b) the last notice referred to in subsection (2) is received.
 
-(3A) Subsection [(3)](#DLM93995) is subject to subsection [(2)](#DLM93995), section [30(3A)](#DLM93985) and section [138A](#DLM95309).
+(3A) Subsection (3) is subject to subsection (2), [section 30(3A)](#DLM93985) and [section 138A](#DLM95309).
 
 (3B) Voters at a poll held under this section decide the proposal or proposals that are the subject of the poll by voting for one of the electoral systems named in the voting document or, as the case may require, expressing a preference in respect of each of the electoral systems named in the voting document.
 
 (4) Every poll under this section that is held in conjunction with a triennial general election or held after that election but not later than 21 May in the year immediately before the year in which the next triennial general election is to be held determines whether the electoral system to be used for the next 2 triennial general elections of the local authority and its community boards (if any) and any associated election is to be—
 
 - (a) the electoral system used at the previous general election of the local authority; or
-- (b) the electoral system specified in any resolution under section [27](#DLM93969); or
-- (c) the electoral system specified in any demand submitted within the appropriate period of which the electoral officer has received notice under section [30(4)](#DLM93985) and, if notice of more than 1 such demand is received, one of the systems specified in those demands and, if so, which one; or
-- (d) the electoral system specified in any resolution of which the electoral officer has received notice under section [31(3)](#DLM93989).
+- (b) the electoral system specified in any resolution under [section 27](#DLM93969); or
+- (c) the electoral system specified in any demand submitted within the appropriate period of which the electoral officer has received notice under [section 30(4)](#DLM93985) and, if notice of more than 1 such demand is received, one of the systems specified in those demands and, if so, which one; or
+- (d) the electoral system specified in any resolution of which the electoral officer has received notice under [section 31(3)](#DLM93989).
 
 (5) Every poll under this section that is held at some other time determines whether the electoral system to be used at the next but one triennial general election of the local authority and its community boards (if any) and any associated election is to be—
 
 - (a) the electoral system used at the previous general election of the local authority; or
-- (b) the electoral system specified in any resolution under section [27](#DLM93969); or
-- (c) the electoral system specified in any demand submitted within the appropriate period of which the electoral officer has received notice under section [30(4)](#DLM93985) and, if notice of more than 1 such demand is received, 1 of the systems specified in those demands and, if so, which one; or
-- (d) the electoral system specified in any resolution of which the electoral officer has received notice under section [31(3)](#DLM93989).
+- (b) the electoral system specified in any resolution under [section 27](#DLM93969); or
+- (c) the electoral system specified in any demand submitted within the appropriate period of which the electoral officer has received notice under [section 30(4)](#DLM93985) and, if notice of more than 1 such demand is received, one of the systems specified in those demands and, if so, which one; or
+- (d) the electoral system specified in any resolution of which the electoral officer has received notice under [section 31(3)](#DLM93989).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 25 December 2002, by section [15(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181480) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [54](../2002/85-local-electoral-amendment-act-2002.md#DLM181941) of that Act as to the transitional provision relating to polls on electoral systems.
-- Subsections (3A) and (3B) were inserted, as from 25 December 2002, by section [15(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181480) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [54](../2002/85-local-electoral-amendment-act-2002.md#DLM181941) of that Act as to the transitional provision relating to polls on electoral systems.
-- Subsection (4) was substituted, as from 25 December 2002, by section [15(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181480) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [54](../2002/85-local-electoral-amendment-act-2002.md#DLM181941) of that Act as to the transitional provision relating to polls on electoral systems.
-- Subsection (5) was inserted, as from 25 December 2002, by section [15(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181480) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [54](../2002/85-local-electoral-amendment-act-2002.md#DLM181941) of that Act as to the transitional provision relating to polls on electoral systems.
+- Section 33(2): substituted, on 25 December 2002, by [section 15(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181480) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 33(3A): inserted, on 25 December 2002, by [section 15(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181480) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 33(3B): inserted, on 25 December 2002, by [section 15(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181480) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 33(4): substituted, on 25 December 2002, by [section 15(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181480) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 33(5): added, on 25 December 2002, by [section 15(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181480) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -1976,21 +1904,21 @@ Sections [27 to 31](#DLM93969) do not apply if—
 
 #### 34 Effect of poll
 
-(1) If a poll is held under section [33](#DLM93995) in conjunction with a triennial general election or held after that election but not later than 21 May in the year immediately before the year in which the next triennial general election is to be held, the electoral system adopted or confirmed must be used—
+(1) If a poll is held under [section 33](#DLM93995) in conjunction with a triennial general election or held after that election but not later than 21 May in the year immediately before the year in which the next triennial general election is to be held, the electoral system adopted or confirmed must be used—
 
 - (a) for the next 2 triennial general elections:
 - (b) for any associated election:
-- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under section [255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or Schedule [15](../2002/84-local-government-act-2002.md#DLM176403) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), until a further resolution under section [27](#DLM93969) takes effect or a further poll held under section [33](#DLM93995) takes effect, whichever occurs first.
+- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under [section 255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or [Schedule 15](../2002/84-local-government-act-2002.md#DLM176403) of the Local Government Act 2002, until a further resolution under [section 27](#DLM93969) takes effect or a further poll held under section 33 takes effect, whichever occurs first.
 
-(2) If a poll is held under section [33](#DLM93995) at some other time, the electoral system adopted or confirmed must be used—
+(2) If a poll is held under [section 33](#DLM93995) at some other time, the electoral system adopted or confirmed must be used—
 
 - (a) for the next but one triennial general election and the following triennial general election:
 - (b) for any associated election:
-- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under section [255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or Schedule [15](../2002/84-local-government-act-2002.md#DLM176403) of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), until a further resolution under section [27](#DLM93969) takes effect or a further poll held under section [33](#DLM93995) takes effect, whichever occurs first.
+- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under [section 255(1)(b)](../2002/84-local-government-act-2002.md#DLM174077) or [Schedule 15](../2002/84-local-government-act-2002.md#DLM176403) of the Local Government Act 2002, until a further resolution under [section 27](#DLM93969) takes effect or a further poll held under section 33 takes effect, whichever occurs first.
 
 <details><summary>Amendment history</summary>
 
-- Section 34 was substituted, as from 25 December 2002, by section [16](../2002/85-local-electoral-amendment-act-2002.md#DLM181481) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 34: substituted, on 25 December 2002, by [section 16](../2002/85-local-electoral-amendment-act-2002.md#DLM181481) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -2007,7 +1935,7 @@ Sections [27 to 31](#DLM93969) do not apply if—
 
 (2) If a poll is to be conducted for a local authority and there is no applicable resolution, that poll must be conducted using the electoral system commonly known as First Past the Post.
 
-### Voting method
+### Voting methods
 
 <a id="DLM94305"></a>
 
@@ -2018,22 +1946,22 @@ Sections [27 to 31](#DLM93969) do not apply if—
 - (a) for the purposes of a particular election or poll; or
 - (b) for the purposes of more than 1 election or more than 1 poll, or both, that are to be conducted at the same time.
 
-(2) If an election or poll is to be conducted and there is no applicable resolution under subsection [(1)](#DLM94305), that election or poll must be conducted by postal voting.
+(2) If an election or poll is to be conducted and there is no applicable resolution under subsection (1), that election or poll must be conducted by postal voting.
 
-(3) Despite subsections [(1)](#DLM94305) and [(2)](#DLM94305),—
+(3) Despite subsections (1) and (2),—
 
 - (a) if any election or poll is to be conducted in conjunction with the election of 1 or more territorial authorities in the same local government area, the voting method to be used for that election or poll within the district of each territorial authority is the voting method or methods to be used for the election of that territorial authority:
-- (b) if 2 or more elections or 2 or more polls are to be conducted within the district of a territorial authority separately from any election of that territorial authority, and, as a consequence of the operation of subsection [(1)](#DLM94305) or subsection [(2)](#DLM94305), those elections and polls are required to be conducted using different voting methods,—
+- (b) if 2 or more elections or 2 or more polls are to be conducted within the district of a territorial authority separately from any election of that territorial authority, and, as a consequence of the operation of subsection (1) or subsection (2), those elections and polls are required to be conducted using different voting methods,—
   - (i) the local authorities concerned must determine which of those voting methods must be used to conduct the elections and polls; and
-  - (ii) if no agreement is reached under subparagraph [(i)](#DLM94305), those elections and polls must be conducted by postal voting.
+  - (ii) if no agreement is reached under subparagraph (i), those elections and polls must be conducted by postal voting.
 
 <a id="DLM94306"></a>
 
 #### 37 Consultation
 
-(1) Before passing any resolution under section [36(1)](#DLM94305) that will apply to elections or polls conducted for any other local authority, the local authority concerned must consult that local authority.
+(1) Before passing any resolution under [section 36(1)](#DLM94305) that will apply to elections or polls conducted for any other local authority, the local authority concerned must consult that local authority.
 
-(2) In determining what resolution is to be adopted under section [36](#DLM94305), the local authority concerned must have regard to the results of any consultation under subsection [(1)](#DLM94306).
+(2) In determining what resolution is to be adopted under [section 36](#DLM94305), the local authority concerned must have regard to the results of any consultation under subsection (1).
 
 ### Electoral rolls
 
@@ -2056,7 +1984,7 @@ is to be held within a district at any time other than in conjunction with a tri
 - (b) include any other prescribed details; and
 - (c) comply with any other prescribed requirements.
 
-(4) For the purposes of determining the names and other details of residential electors to be included in the electoral roll, the electoral officer must obtain from the Chief Registrar of Electors under section [113](../1993/87-electoral-act-1993.md#DLM309174) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) a computer-compiled list containing the specified information (as contained in that section) in respect of electors appearing to reside within the local government area of the local authority.
+(4) For the purposes of determining the names and other details of residential electors to be included in the electoral roll, the electoral officer must obtain from the Chief Registrar of Electors under [section 113](../1993/87-electoral-act-1993.md#DLM309174) of the Electoral Act 1993 a computer-compiled list containing the specified information (as contained in that section) in respect of electors appearing to reside within the local government area of the local authority.
 
 <a id="DLM94309"></a>
 
@@ -2068,13 +1996,13 @@ is to be held within a district at any time other than in conjunction with a tri
 - (b) must ensure that notice of the qualifications and procedures for enrolment or nomination as a ratepayer elector is delivered with the rates assessment or at least 1 rates invoice delivered by the territorial authority before September in each year in which a triennial general election is held; and
 - (c) may give any additional public notice and any specific notice of the qualifications and procedures for enrolment or nomination as a ratepayer elector that the electoral officer considers desirable.
 
-(2) Any public notice given under subsection [(1)](#DLM94309) may be given jointly by the electoral officers of 2 or more territorial authorities and, in determining whether that public notice is to be given jointly, each electoral officer must have regard to the effectiveness and cost of the public notice.
+(2) Any public notice given under subsection (1) may be given jointly by the electoral officers of 2 or more territorial authorities and, in determining whether that public notice is to be given jointly, each electoral officer must have regard to the effectiveness and cost of the public notice.
 
 1976 No 144 s 7BEB
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) was amended, as from 7 July 2004, by section [9](../2004/62-local-electoral-amendment-act-2004.md#DLM303175) Local Electoral Amendment Act 2004 (2004 No 62) by substituting the words “the rates assessment or at least 1 rates invoice delivered by the territorial” for the words “at least 1 rates assessment delivered by the local”.
+- Section 39(1)(b): amended, on 7 July 2004, by [section 9](../2004/62-local-electoral-amendment-act-2004.md#DLM303175) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
@@ -2088,17 +2016,18 @@ The name of any person must not appear more than once in the same electoral roll
 
 #### 41 Supply of information by Chief Registrar of Electors
 
-(1) If the electoral officer wishes to find out whether any person is qualified as a ratepayer elector under section [24](#DLM93949) and is registered as a parliamentary elector in respect of an address outside the region, district, or community, the Chief Registrar of Electors, on the request of the electoral officer, must inform the electoral officer whether that person is registered as a parliamentary elector in respect of that address.
+(1) If the electoral officer wishes to find out whether any person is qualified as a ratepayer elector under [section 24](#DLM93949) and is registered as a parliamentary elector in respect of an address outside the region, district, or community, the Chief Registrar of Electors, on the request of the electoral officer, must inform the electoral officer whether that person is registered as a parliamentary elector in respect of that address.
 
-(2) The electoral officer may request the Chief Registrar of Electors to inform the electoral officer if any person who is qualified as a ratepayer of a region, district, or community is registered as a parliamentary elector of a Maori electoral district.
+(2) The electoral officer may request the Chief Registrar of Electors to inform the electoral officer if any person who is qualified as a ratepayer of a region, district, or community is registered as a parliamentary elector of a Māori electoral district.
 
-(3) If the Chief Registrar of Electors receives a request under subsection [(2)](#DLM94312), the Chief Registrar must provide the information requested by the electoral officer, if the electoral officer has provided adequate identifying information.
+(3) If the Chief Registrar of Electors receives a request under subsection (2), the Chief Registrar must provide the information requested by the electoral officer, if the electoral officer has provided adequate identifying information.
 
 1976 No 144 s 7BF
 
 <details><summary>Amendment history</summary>
 
-- Subsections (2) and (3) were inserted, as from 25 December 2002, by section [17](../2002/85-local-electoral-amendment-act-2002.md#DLM181483) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 41(2): added, on 25 December 2002, by [section 17](../2002/85-local-electoral-amendment-act-2002.md#DLM181483) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 41(3): added, on 25 December 2002, by [section 17](../2002/85-local-electoral-amendment-act-2002.md#DLM181483) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -2125,17 +2054,17 @@ The name of any person must not appear more than once in the same electoral roll
 
 (1) The electoral officer must, at the request of any person, make the electoral roll available for public inspection, under the supervision of any person nominated by the electoral officer, at any meeting or hui.
 
-(2) A request made under subsection [(1)](#DLM94315) need not be granted unless the electoral officer is satisfied that a large number of persons are likely to attend the meeting or hui in respect of which the request is made.
+(2) A request made under subsection (1) need not be granted unless the electoral officer is satisfied that a large number of persons are likely to attend the meeting or hui in respect of which the request is made.
 
-(3) If a roll is made available for public inspection under subsection [(1)](#DLM94315), the roll must be made available at such times and places as the electoral officer thinks fit.
+(3) If a roll is made available for public inspection under subsection (1), the roll must be made available at such times and places as the electoral officer thinks fit.
 
-1993 No 87 s [111](../1993/87-electoral-act-1993.md#DLM309151)
+1993 No 87 [s 111](../1993/87-electoral-act-1993.md#DLM309151)
 
 <a id="DLM94316"></a>
 
 #### 44 Application for registration as parliamentary elector
 
-(1) Subsection [(2)](#DLM94316) applies to any person who claims to be qualified as a parliamentary elector in respect of an address within the district of a territorial authority but whose name—
+(1) Subsection (2) applies to any person who claims to be qualified as a parliamentary elector in respect of an address within the district of a territorial authority but whose name—
 
 - (a) does not appear on the electoral roll because it does not appear on the appropriate parliamentary roll; or
 - (b) is incorrectly recorded on the electoral roll; or
@@ -2149,7 +2078,7 @@ The name of any person must not appear more than once in the same electoral roll
 
 #### 45 Completion of electoral roll
 
-The electoral officer must, as soon as practicable after the closing of the electoral roll, obtain from the Chief Registrar of Electors under section [113](../1993/87-electoral-act-1993.md#DLM309174) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) a further computer-compiled list, and must complete the compilation of the electoral roll,—
+The electoral officer must, as soon as practicable after the closing of the electoral roll, obtain from the Chief Registrar of Electors under [section 113](../1993/87-electoral-act-1993.md#DLM309174) of the Electoral Act 1993 a further computer-compiled list, and must complete the compilation of the electoral roll,—
 
 - (a) in the case of residential electors, by using that list; or
 - (b) in the case of ratepayer electors, from the applications received until the closing of the electoral roll.
@@ -2172,7 +2101,7 @@ The electoral officer must, as soon as practicable after the closing of the elec
 
 (1) The electoral officer may, on the application of any person who is or claims to be entitled to be enrolled or any other person or otherwise, make any necessary corrections to any names, addresses, occupations, abbreviations, marks, or other details, appearing in the electoral roll.
 
-(2) Despite subsection [(1)](#DLM94319), the electoral officer must not amend any information received under section [113](../1993/87-electoral-act-1993.md#DLM309174) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) unless the electoral officer is satisfied that the elector is dead, in which case the electoral officer must remove the name of the elector from the electoral roll.
+(2) Despite subsection (1), the electoral officer must not amend any information received under [section 113](../1993/87-electoral-act-1993.md#DLM309174) of the Electoral Act 1993 unless the electoral officer is satisfied that the elector is dead, in which case the electoral officer must remove the name of the elector from the electoral roll.
 
 (3) If the electoral officer receives advice from the Chief Registrar of Electors that a person whose name is included on the electoral roll as a ratepayer elector is eligible to be included on the roll as a residential elector, the electoral officer must amend the roll accordingly.
 
@@ -2187,7 +2116,7 @@ The electoral officer must, as soon as practicable after the closing of the elec
 - (a) that any person entered on the roll as a ratepayer elector does not possess the necessary qualification for entry on the roll at the time when the objection is lodged; or
 - (b) that the person making the objection is not on the roll and possesses the necessary qualification to be entered on the roll as a ratepayer elector at the time when the objection is lodged.
 
-(2) Every objection must be lodged in writing with the electoral officer and, in the case of an objection under subsection [(1)(b)](#DLM94320), must, if an application for enrolment is required by regulations made under this Act, include a completed application for enrolment.
+(2) Every objection must be lodged in writing with the electoral officer and, in the case of an objection under subsection (1)(b), must, if an application for enrolment is required by regulations made under this Act, include a completed application for enrolment.
 
 (3) The electoral officer must—
 
@@ -2200,11 +2129,11 @@ The electoral officer must, as soon as practicable after the closing of the elec
 
 #### 49 Appeals to District Court in respect of roll
 
-(1) Any person aggrieved by any decision of the electoral officer under section [48](#DLM94320) may appeal to a District Court Judge against the decision.
+(1) Any person aggrieved by any decision of the electoral officer under [section 48](#DLM94320) may appeal to a District Court Judge against the decision.
 
 (2) The appeal may be brought by the appellant lodging a notice of appeal in the office of the District Court that is closest to the principal office of the local authority that appointed the electoral officer.
 
-(3) The notice of appeal must be lodged within 7 days after the date on which the appellant receives, under section [48(3)(b)](#DLM94320), written notice of the decision to which the appeal relates.
+(3) The notice of appeal must be lodged within 7 days after the date on which the appellant receives, under [section 48(3)(b)](#DLM94320), written notice of the decision to which the appeal relates.
 
 (4) Either before or immediately after lodging the notice of appeal, the appellant must serve a copy of the notice of appeal on the electoral officer.
 
@@ -2227,7 +2156,7 @@ The electoral officer must, as soon as practicable after the closing of the elec
 
 (2) No alteration or addition may be made in or to any electoral roll while it is closed, except—
 
-- (a) in cases where an appeal was pending under section [49](#DLM94321) when the roll was closed; or
+- (a) in cases where an appeal was pending under [section 49](#DLM94321) when the roll was closed; or
 - (b) for the purpose of complying with a claim for enrolment or of an application for the alteration of an entry in the electoral roll, delivered to the electoral officer before the closing of the roll; or
 - (c) if the electoral officer is satisfied that an elector is dead.
 
@@ -2271,7 +2200,7 @@ The electoral officer must, as soon as practicable after the closing of the elec
 - (g) *\[Repealed\]*
 - (h) containing any other information that is required or allowed to be included in the notice by regulations made under this Act.
 
-(2) Notice under subsection [(1)](#DLM94326) must be given not later than 28 days before the earlier of—
+(2) Notice under subsection (1) must be given not later than 28 days before the earlier of—
 
 - (a) the closing of the electoral roll; or
 - (b) the day and time by which nominations must be received.
@@ -2282,7 +2211,7 @@ The electoral officer must, as soon as practicable after the closing of the elec
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(g) was repealed, as from 25 December 2002, by section [18](../2002/85-local-electoral-amendment-act-2002.md#DLM181484) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 52(1)(g): repealed, on 25 December 2002, by [section 18](../2002/85-local-electoral-amendment-act-2002.md#DLM181484) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -2290,7 +2219,7 @@ The electoral officer must, as soon as practicable after the closing of the elec
 
 #### 53 Additional material to be included in notice in respect of election
 
-In the case of an election, a notice under section [52](#DLM94326) must also state—
+In the case of an election, a notice under [section 52](#DLM94326) must also state—
 
 - (a) the day and time by which nominations must be received; and
 - (b) the rights of a candidate to submit a candidate profile statement and the manner in which it may be submitted; and
@@ -2302,7 +2231,7 @@ In the case of an election, a notice under section [52](#DLM94326) must also sta
 
 #### 54 Additional material to be included in notice in respect of poll
 
-In the case of a poll, a notice under section [52](#DLM94326) must also—
+In the case of a poll, a notice under [section 52](#DLM94326) must also—
 
 - (a) state the proposal or subject matter of the poll; and
 - (b) in the case of a binding poll, state the consequences of each possible result of the poll; and
@@ -2321,32 +2250,32 @@ In the case of a poll, a notice under section [52](#DLM94326) must also—
 
 (2) An electoral officer must not accept the nomination of a candidate unless—
 
-- (a) the person nominated, by notice in writing, consents to nomination and certifies that he or she is qualified to be a candidate under section [25](#DLM93965) and is not disqualified under section [58](#DLM94343); and
+- (a) the person nominated, by notice in writing, consents to nomination and certifies that he or she is qualified to be a candidate under [section 25](#DLM93965) and is not disqualified under [section 58](#DLM94343); and
 - (b) the person nominated is qualified to be a candidate; and
 - (ba) each of the persons who nominated the candidate are persons other than the candidate; and
 - (c) the persons who nominated the candidate are qualified to nominate the candidate; and
-- (d) the nomination complies with subsections [(1)](#DLM94331) and [(4)](#DLM94331); and
+- (d) the nomination complies with subsections (1) and (4); and
 - (e) the electoral officer—
   - (i) receives the deposit prescribed for the applicable class of elections; and
   - (ii) receives that deposit before 12 noon on nomination day.
 
-(3) The consent and certification required by subsection [(2)(a)](#DLM94331)—
+(3) The consent and certification required by subsection (2)(a)—
 
 - (a) need not be given at the time when the nomination paper is lodged but, if given separately from the nomination paper, must be given before the close of nominations; and
 - (b) may be given in a manner other than in writing that is approved by the electoral officer, if the person concerned is outside New Zealand.
 
-(4) A nomination under subsection [(1)](#DLM94331) must state—
+(4) A nomination under subsection (1) must state—
 
 - (a) the name under which the candidate is seeking election:
 - (b) any organisation or group with which the candidate claims to be affiliated for the purposes of identifying that affiliation in the voting documents at the election:
-- (c) whether or not a candidate who does not claim any affiliation referred to in paragraph [(b)](#DLM94331) wishes to be identified in the voting documents at the election as an independent candidate.
+- (c) whether or not a candidate who does not claim any affiliation referred to in paragraph (b) wishes to be identified in the voting documents at the election as an independent candidate.
 
 (5) Any person may inspect any nomination or consent without payment of any fee at any time during ordinary office hours at the office of the electoral officer.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(ba) was inserted, as from 25 December 2002, by section [19(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181485) Local Electoral Amendment Act 2002 (2002 No 85).
-- Subsection (2)(e) was substituted, as from 25 December 2002, by section [19(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181485) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 55(2)(ba): inserted, on 25 December 2002, by [section 19(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181485) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 55(2)(e): substituted, on 25 December 2002, by [section 19(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181485) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -2357,7 +2286,7 @@ In the case of a poll, a notice under section [52](#DLM94326) must also—
 An electoral officer must not accept the nomination of a candidate if the electoral officer is not satisfied, by the evidence (if any) that the electoral officer requires, that the name under which the candidate is nominated is—
 
 - (a) the name under which the candidate's birth was registered; or
-- (b) the name which the candidate adopted by deed poll or by statutory declaration under section [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), at least 6 months before nomination day; or
+- (b) the name which the candidate adopted by deed poll or by statutory declaration under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995, at least 6 months before nomination day; or
 - (c) the name by which the candidate was commonly known during the 6 months before nomination day, not being a name that—
   - (i) might cause offence to a reasonable person; or
   - (ii) is unreasonably long; or
@@ -2366,7 +2295,8 @@ An electoral officer must not accept the nomination of a candidate if the electo
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (c)(iii) was substituted, as from 25 December 2002, by section [20](../2002/85-local-electoral-amendment-act-2002.md#DLM181486) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 56(b): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 56(c)(iii): substituted, on 25 December 2002, by [section 20](../2002/85-local-electoral-amendment-act-2002.md#DLM181486) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -2379,7 +2309,7 @@ An electoral officer must not accept the nomination of a candidate if the electo
 (2) If an electoral officer considers that the candidate is not eligible to claim an affiliation or that the affiliation claimed might cause offence to a reasonable person or is likely to cause confusion to or mislead electors,—
 
 - (a) the electoral officer must, after consultation with the candidate, allow the affiliation that the electoral officer and the candidate agree on to appear on voting documents in place of the affiliation specified in the notice of nomination; or
-- (b) if the consultation referred to in paragraph [(a)](#DLM94336) does not result in agreement or is not reasonably practicable to undertake, the electoral officer must not allow any affiliation in respect of that candidate to appear on voting documents.
+- (b) if the consultation referred to in paragraph (a) does not result in agreement or is not reasonably practicable to undertake, the electoral officer must not allow any affiliation in respect of that candidate to appear on voting documents.
 
 (3) In this section, an **affiliation** is an endorsement by any organisation or group (whether incorporated or unincorporated).
 
@@ -2391,7 +2321,7 @@ No person may, at the same time, be a candidate for election for more than 1 war
 
 <details><summary>Amendment history</summary>
 
-- Sections 57A and 57B were inserted, as from 25 December 2002, by section [21](../2002/85-local-electoral-amendment-act-2002.md#DLM181487) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 57A: inserted, on 25 December 2002, by [section 21](../2002/85-local-electoral-amendment-act-2002.md#DLM181487) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -2401,15 +2331,15 @@ No person may, at the same time, be a candidate for election for more than 1 war
 
 (1) No person may, at the same time, be a candidate for election in a ward and a candidate for election by the electors of the district as a whole as a member of the territorial authority of which that ward forms part.
 
-(2) Subsection [(1)](#DLM94340) does not apply to a person who is a candidate for election—
+(2) Subsection (1) does not apply to a person who is a candidate for election—
 
 - (a) as a member in a ward; and
 - (b) as mayor of the territorial authority of which that ward forms part.
 
 <details><summary>Amendment history</summary>
 
-- Sections 57A and 57B were inserted, as from 25 December 2002, by section [21](../2002/85-local-electoral-amendment-act-2002.md#DLM181487) Local Electoral Amendment Act 2002 (2002 No 85).
-- Subsection (2) was inserted, as from 7 July 2004, by section [10](../2004/62-local-electoral-amendment-act-2004.md#DLM303176) Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 57B: inserted, on 25 December 2002, by [section 21](../2002/85-local-electoral-amendment-act-2002.md#DLM181487) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 57B(2): added, on 7 July 2004, by [section 10](../2004/62-local-electoral-amendment-act-2004.md#DLM303176) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
@@ -2424,7 +2354,7 @@ No person may, at the same time, be a candidate for election for more than 1 war
 - (a) a territorial authority having jurisdiction over a constituent district; or
 - (b) a community board for a community that is wholly or partly within the region
 
-**member**, in relation to a constituent authority, includes a Mayor.
+**member**, in relation to a constituent authority, includes a mayor.
 
 (2) No person may, at the same time, be both a candidate for election to a regional council for a region and a candidate for election to a constituent authority of that region.
 
@@ -2432,9 +2362,9 @@ No person may, at the same time, be a candidate for election for more than 1 war
 
 (4) No member of a regional council for a region may be a candidate for election to a constituent authority of that region.
 
-(5) Subsections [(3)](#DLM94343) and [(4)](#DLM94343) do not apply if a general election of members of the regional council of a region is to be held concurrently with a general election of members of a constituent authority of that region.
+(5) Subsections (3) and (4) do not apply if a general election of members of the regional council of a region is to be held concurrently with a general election of members of a constituent authority of that region.
 
-1974 No 66 s [101GA](../1974/66-local-government-act-1974.md#DLM417684)
+1974 No 66 [s 101GA](../1974/66-local-government-act-1974.md#DLM417684)
 
 <a id="DLM94348"></a>
 
@@ -2442,11 +2372,11 @@ No person may, at the same time, be a candidate for election for more than 1 war
 
 (1) No member of a territorial authority may be a candidate for election as a member of a community board that is constituted in respect of part of the district of the territorial authority.
 
-(2) Subsection [(1)](#DLM94348) does not apply if a general election of members of the territorial authority is to be held at the same time as a general election of members of the community board.
+(2) Subsection (1) does not apply if a general election of members of the territorial authority is to be held at the same time as a general election of members of the community board.
 
 <details><summary>Amendment history</summary>
 
-- Section 58A was inserted, as from 25 December 2002, by section [22](../2002/85-local-electoral-amendment-act-2002.md#DLM181490) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 58A: inserted, on 25 December 2002, by [section 22](../2002/85-local-electoral-amendment-act-2002.md#DLM181490) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -2458,21 +2388,21 @@ No person may, at the same time, be a candidate for election for more than 1 war
 
 (2) The deposit must be returned to the person who paid it or, as the case may require, to his or her personal representatives if—
 
-- (a) subsection [(1)](#DLM94350) does not apply to the candidate or the candidate—
+- (a) subsection (1) does not apply to the candidate or the candidate—
   - (i) withdraws or retires; or
   - (ii) is elected without an election; or
   - (iii) dies before the close of voting; or
   - (iv) becomes incapable under this or any other Act of holding the office for which he or she was a candidate before the close of voting; and
-- (b) the candidate (other than a candidate who dies before the close of voting) complies with section [109](#DLM94759) (which requires candidates to file a return of election expenses).
+- (b) the candidate (other than a candidate who dies before the close of voting) complies with [section 109](#DLM94759) (which requires candidates to file a return of election expenses).
 
-(3) Subsection [(2)(a)](#DLM94350) overrides subsection [(1)](#DLM94350).
+(3) Subsection (2)(a) overrides subsection (1).
 
 1976 No 144 s 15
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 25 December 2002, by section [23](../2002/85-local-electoral-amendment-act-2002.md#DLM181492) Local Electoral Amendment Act 2002 (2002 No 85).
-- Subsection (3) was inserted, as from 25 December 2002, by section [23](../2002/85-local-electoral-amendment-act-2002.md#DLM181492) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 59(2): substituted, on 25 December 2002, by [section 23](../2002/85-local-electoral-amendment-act-2002.md#DLM181492) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 59(3): added, on 25 December 2002, by [section 23](../2002/85-local-electoral-amendment-act-2002.md#DLM181492) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -2482,7 +2412,7 @@ No person may, at the same time, be a candidate for election for more than 1 war
 
 (1) Any candidate at an election may, before the close of nominations, withdraw his or her nomination by written notice given to the electoral officer.
 
-(2) If the electoral officer receives notice under subsection [(1)](#DLM94353), the nomination must be treated in all respects as if it had not been made.
+(2) If the electoral officer receives notice under subsection (1), the nomination must be treated in all respects as if it had not been made.
 
 (3) If the electoral officer receives advice before the close of nominations that a candidate has died, that candidate's nomination must be treated in all respects as if it had not been made.
 
@@ -2496,29 +2426,29 @@ No person may, at the same time, be a candidate for election for more than 1 war
 
 #### 61 Candidate profile statements
 
-(1) Every candidate may provide to the electoral officer a candidate profile statement that complies with subsection [(2)](#DLM94355) and, if applicable, subsection [(3)](#DLM94355).
+(1) Every candidate may provide to the electoral officer a candidate profile statement that complies with subsection (2) and, if applicable, subsection (3).
 
 (2) A candidate profile statement,—
 
 - (a) if—
-  - (i) in English or Maori or both, must not exceed 150 words in each of the languages used in the statement:
-  - (ii) in a language other than English or Maori, must not exceed 150 words, or the equivalent, if the language uses symbols rather than words (including any translation of those words into another language provided by the candidate); and
+  - (i) in English or Māori or both, must not exceed 150 words in each of the languages used in the statement:
+  - (ii) in a language other than English or Māori, must not exceed 150 words, or the equivalent, if the language uses symbols rather than words (including any translation of those words into another language provided by the candidate); and
 - (b) must be provided to the electoral officer before 12 noon on nomination day; and
-- (c) must be confined to information concerning the candidate (including any group or organisation with which the candidate claims under section [55(4)](#DLM94331) to be affiliated, or his or her status as an independent candidate, and the candidate's contact details), and the candidate's policies and intentions if elected to office; and
+- (c) must be confined to information concerning the candidate (including any group or organisation with which the candidate claims under [section 55(4)](#DLM94331) to be affiliated, or his or her status as an independent candidate, and the candidate's contact details), and the candidate's policies and intentions if elected to office; and
 - (d) must comply with any prescribed requirements; and
 - (e) may include a recent photograph of the candidate alone.
 
-(3) If a candidate profile statement is submitted in Maori and English, the information contained in each language must be substantially consistent with the information contained in the other language.
+(3) If a candidate profile statement is submitted in Māori and English, the information contained in each language must be substantially consistent with the information contained in the other language.
 
-(4) If the electoral officer is not satisfied that a candidate profile statement complies with subsection [(2)](#DLM94355) or, if applicable, subsection [(3)](#DLM94355), the electoral officer must, as soon as practicable, return the statement to the candidate and must—
+(4) If the electoral officer is not satisfied that a candidate profile statement complies with subsection (2) or, if applicable, subsection (3), the electoral officer must, as soon as practicable, return the statement to the candidate and must—
 
 - (a) specify the concerns of the electoral officer and the reasons for those concerns; and
-- (b) unless the candidate profile statement does not comply with subsection [(2)(b)](#DLM94355), specify a period, which must not be less than 3 days from the date of return of the statement, during which the candidate may submit an amended candidate profile statement to the electoral officer.
+- (b) unless the candidate profile statement does not comply with subsection (2)(b), specify a period, which must not be less than 3 days from the date of return of the statement, during which the candidate may submit an amended candidate profile statement to the electoral officer.
 
-(5) A candidate is to be treated as having failed to provide a candidate profile statement, if subsection [(4)(b)](#DLM94355) applies to the candidate and the candidate—
+(5) A candidate is to be treated as having failed to provide a candidate profile statement, if subsection (4)(b) applies to the candidate and the candidate—
 
-- (a) fails to submit an amended candidate profile statement within the period specified in subsection [(4)(b)](#DLM94355); or
-- (b) submits an amended candidate profile statement that, in the opinion of the electoral officer, does not comply with subsection [(2)](#DLM94355) or, if applicable, subsection [(3)](#DLM94355).
+- (a) fails to submit an amended candidate profile statement within the period specified in subsection (4)(b); or
+- (b) submits an amended candidate profile statement that, in the opinion of the electoral officer, does not comply with subsection (2) or, if applicable, subsection (3).
 
 (6) An electoral officer—
 
@@ -2530,10 +2460,10 @@ No person may, at the same time, be a candidate for election for more than 1 war
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(b) was substituted, as from 25 December 2002, by section [24(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181493) Local Electoral Amendment Act 2002 (2002 No 85).
-- Subsection (2)(c) was amended, as from 25 December 2002, by section [24(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181493) Local Electoral Amendment Act 2002 (2002 No 85) by inserting the words “, and the candidate's contact details” after the words “independent candidate”.
-- Subsection (4)(b) was amended, as from 25 December 2002, by section [24(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181493) Local Electoral Amendment Act 2002 (2002 No 85) by inserting the words “unless the candidate profile statement does not comply with subsection (2)(b),” before the words “specify a period”.
-- Subsection (5) was amended, as from 25 December 2002, by section [24(4)](../2002/85-local-electoral-amendment-act-2002.md#DLM181493) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the expression “subsection (4)(b)” for the expression “subsection (4)”.
+- Section 61(2)(b): substituted, on 25 December 2002, by [section 24(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181493) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 61(2)(c): amended, on 25 December 2002, by [section 24(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181493) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 61(4)(b): amended, on 25 December 2002, by [section 24(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181493) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 61(5): amended, on 25 December 2002, by [section 24(4)](../2002/85-local-electoral-amendment-act-2002.md#DLM181493) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -2541,7 +2471,7 @@ No person may, at the same time, be a candidate for election for more than 1 war
 
 #### 62 Provision of candidate profile statements to electors
 
-(1) An electoral officer who receives a candidate profile statement in accordance with section [61](#DLM94355) must ensure that all prescribed requirements concerning the publication, display, or distribution of candidate profile statements to electors at the election are complied with.
+(1) An electoral officer who receives a candidate profile statement in accordance with [section 61](#DLM94355) must ensure that all prescribed requirements concerning the publication, display, or distribution of candidate profile statements to electors at the election are complied with.
 
 (2) Any failure by an electoral officer to comply with this section does not invalidate an election.
 
@@ -2553,7 +2483,7 @@ No person may, at the same time, be a candidate for election for more than 1 war
 
 (1) If, at the close of nominations for an election, the number of candidates does not exceed the number of vacancies to be filled, the electoral officer must, as soon as practicable after the close of nominations, declare all nominated candidates to be elected.
 
-(2) A declaration under subsection [(1)](#DLM94362) must be given by public notice in the prescribed manner.
+(2) A declaration under subsection (1) must be given by public notice in the prescribed manner.
 
 1976 No 144 s 18(1)
 
@@ -2564,7 +2494,7 @@ No person may, at the same time, be a candidate for election for more than 1 war
 If, at the close of nominations for an election, the number of candidates is less than the number of vacancies to be filled, a vacancy remaining unfilled—
 
 - (a) is an extraordinary vacancy; and
-- (b) is to be treated as occurring on polling day, even though on polling day any other member or members continue in office under section [116](#DLM94770).
+- (b) is to be treated as occurring on polling day, even though on polling day any other member or members continue in office under [section 116](#DLM94770).
 
 ### Further notice of election or poll
 
@@ -2574,24 +2504,24 @@ If, at the close of nominations for an election, the number of candidates is les
 
 (1) As soon as practicable after the close of nominations or the closing of the electoral roll, whichever is the later, the electoral officer must give further public notice of the election or poll, and of every other election and poll that will be conducted in conjunction with the election or poll.
 
-(2) Every notice under subsection [(1)](#DLM94365) must—
+(2) Every notice under subsection (1) must—
 
 - (a) state the date of the election or poll; and
 - (b) state the day and time at which the voting period begins and ends; and
 - (c) state the electoral system to be used for the election or poll; and
 - (d) state the voting method or voting methods to be used for the election or poll; and
-- (da) state whether a resolution has been made under section [79](#DLM94389) that voting documents are to be processed during the voting period; and.
+- (da) state whether a resolution has been made under [section 79](#DLM94389) that voting documents are to be processed during the voting period; and
 - (e) contain any other information that is required or allowed to be included in the notice by regulations made under this Act.
 
-(3) In the case of an election, a notice under subsection [(1)](#DLM94365) must also state the number of vacancies to be filled and the names and affiliations, if any, of the candidates.
+(3) In the case of an election, a notice under subsection (1) must also state the number of vacancies to be filled and the names and affiliations, if any, of the candidates.
 
-(4) A notice under subsection [(1)](#DLM94365) may also contain any other information relating to the conduct of the election or poll that the electoral officer considers desirable to encourage participation by electors in the election or poll.
+(4) A notice under subsection (1) may also contain any other information relating to the conduct of the election or poll that the electoral officer considers desirable to encourage participation by electors in the election or poll.
 
 1976 No 144 s 20(1)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(da) was inserted, as from 25 December 2002, by section [25](../2002/85-local-electoral-amendment-act-2002.md#DLM181494) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 65(2)(da): inserted, on 25 December 2002, by [section 25](../2002/85-local-electoral-amendment-act-2002.md#DLM181494) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -2607,13 +2537,13 @@ A candidate may, by notice in writing, appoint 1 or more scrutineers for the pur
 
 #### 67 Scrutineers at poll
 
-Any 10 or more electors who are in favour of or opposed to any 1 proposal at a poll may, by notice in writing, appoint 1 or more scrutineers for the purposes of the poll.
+Any 10 or more electors who are in favour of or opposed to any one proposal at a poll may, by notice in writing, appoint 1 or more scrutineers for the purposes of the poll.
 
 <a id="DLM94370"></a>
 
 #### 68 General rules affecting scrutineers
 
-(1) An appointment under section [66](#DLM94368) or section [67](#DLM94369) is not valid unless a copy of the notice of appointment is delivered by the candidate, or the 10 electors, as the case may be, to the electoral officer not less than 24 hours before the close of voting at the election or poll.
+(1) An appointment under [section 66](#DLM94368) or [section 67](#DLM94369) is not valid unless a copy of the notice of appointment is delivered by the candidate, or the 10 electors, as the case may be, to the electoral officer not less than 24 hours before the close of voting at the election or poll.
 
 (2) A person appointed as a scrutineer must not act in that capacity until he or she has made a declaration containing the prescribed details.
 
@@ -2623,25 +2553,25 @@ Any 10 or more electors who are in favour of or opposed to any 1 proposal at a p
 - (b) a member or employee of any local authority or community board for whom an election or poll is being conducted; or
 - (c) under the age of 18 years.
 
-(4) Not more than 1 scrutineer for any candidate or for or against any 1 proposal may be present at the same place, for the purposes of performing his or her duties as a scrutineer, at the same time.
+(4) Not more than 1 scrutineer for any candidate or for or against any one proposal may be present at the same place, for the purposes of performing his or her duties as a scrutineer, at the same time.
 
-(5) Subject to subsection [(4)](#DLM94370), any scrutineer—
+(5) Subject to subsection (4), any scrutineer—
 
 - (a) may be present when—
-  - (i) any step referred to in section [80](#DLM94394) is being completed after the close of voting; or
-  - (ii) a scrutiny to which section [83](#DLM94398) applies is being conducted; or
-  - (iii) votes are being counted under section [84](#DLM94700); and
-- (b) may, while votes are being counted under section [84](#DLM94700), inspect any voting documents (whether formal or informal) that are the subject of the count.
+  - (i) any step referred to in [section 80](#DLM94394) is being completed after the close of voting; or
+  - (ii) a scrutiny to which [section 83](#DLM94398) applies is being conducted; or
+  - (iii) votes are being counted under [section 84](#DLM94700); and
+- (b) may, while votes are being counted under section 84, inspect any voting documents (whether formal or informal) that are the subject of the count.
 
 (6) An electoral officer may, at the request of a scrutineer or candidate made before the close of voting at an election, or at the request of a scrutineer made before the close of voting at a poll, supply to that scrutineer or candidate the names of persons from whom voting documents have been received, either at no cost or for a reasonable price, and in a format that the electoral officer considers appropriate.
 
-1976 No 144 s 27(1)-(3)
+1976 No 144 s 27(1)–(3)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 25 December 2002, by section [26(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181495) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “24 hours before the close of voting at the election or poll” for the words “7 days before the commencement of the voting period at the election or poll”.
-- Subsection (5) was substituted, as from 25 December 2002, by section [26(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181495) Local Electoral Amendment Act 2002 (2002 No 85).
-- Subsection (6) was inserted, as from 25 December 2002, by section [26(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181495) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 68(1): amended, on 25 December 2002, by [section 26(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181495) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 68(5): substituted, on 25 December 2002, by [section 26(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181495) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 68(6): added, on 25 December 2002, by [section 26(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181495) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -2654,7 +2584,7 @@ Any 10 or more electors who are in favour of or opposed to any 1 proposal at a p
 A candidate may retire by delivering to the electoral officer a notice in writing indicating that he or she wishes to retire,—
 
 - (a) if an election is required to be held, at any time after the close of nominations and before polling day; or
-- (b) if an election is not required to be held, at any time before a declaration has been made under section [63](#DLM94362).
+- (b) if an election is not required to be held, at any time before a declaration has been made under [section 63](#DLM94362).
 
 1976 No 144 s 21(1)
 
@@ -2672,12 +2602,12 @@ A candidate may retire by delivering to the electoral officer a notice in writin
 (2) If it is practicable to do so before polling day, the electoral officer must, by public notice,—
 
 - (a) give notice of the death, or the incapacity, or the invalid nomination of the candidate; and
-- (b) countermand the notice of the election given under section [65](#DLM94365); and
+- (b) countermand the notice of the election given under [section 65](#DLM94365); and
 - (c) declare the election to be void.
 
 (3) Any votes in the election must not be counted but all other provisions of this Act and regulations made under this Act relating to the secrecy of the vote and security of election records apply in respect of that election.
 
-(4) A new election must be held and the provisions of section [102](#DLM94740) apply accordingly, with any necessary modifications.
+(4) A new election must be held and the provisions of [section 102](#DLM94740) apply accordingly, with any necessary modifications.
 
 1976 No 144 s 22
 
@@ -2685,9 +2615,9 @@ A candidate may retire by delivering to the electoral officer a notice in writin
 
 #### 71 Retirement, death, incapacity, or invalid nomination of candidate
 
-(1) This section and section [72](#DLM94380) apply if—
+(1) This section and [section 72](#DLM94380) apply if—
 
-- (a) the electoral officer receives notice under section [69](#DLM94375) of the retirement of a candidate in any election; or
+- (a) the electoral officer receives notice under [section 69](#DLM94375) of the retirement of a candidate in any election; or
 - (b) the electoral officer becomes aware, after the close of nominations but before the close of voting, that a candidate in any election other than a mayoral election—
   - (i) has died; or
   - (ii) has become incapable under any Act of holding the office for which the candidate was nominated; or
@@ -2700,16 +2630,16 @@ A candidate may retire by delivering to the electoral officer a notice in writin
 
 (4) Any failure by the electoral officer to ensure that an elector or electors do not vote for a candidate in ignorance of the retirement, death, incapacity, or invalid nomination of the candidate does not invalidate an election.
 
-(5) If the electoral system used at the election is First Past the Post, any vote cast for a retired, deceased, or incapacitated candidate, or for a candidate whose nomination is invalid, or for a candidate who is no longer available for election under section [84](#DLM94700), is void.
+(5) If the electoral system used at the election is First Past the Post, any vote cast for a retired, deceased, or incapacitated candidate, or for a candidate whose nomination is invalid, or for a candidate who is no longer available for election under [section 84](#DLM94700), is void.
 
-(6) If the electoral system used at the election is Single Transferable Voting, any preference recorded on a voting document for a retired, deceased, or incapacitated candidate, or for a candidate whose nomination is invalid, or for a candidate who is no longer available for election under section [84](#DLM94700), must not be recorded at the count as a preference for that person, but must instead be treated in accordance with regulations made under this Act.
+(6) If the electoral system used at the election is Single Transferable Voting, any preference recorded on a voting document for a retired, deceased, or incapacitated candidate, or for a candidate whose nomination is invalid, or for a candidate who is no longer available for election under [section 84](#DLM94700), must not be recorded at the count as a preference for that person, but must instead be treated in accordance with regulations made under this Act.
 
 1976 No 144 s 23(1), (2)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (5) was substituted, as from 25 December 2002, by section [27](../2002/85-local-electoral-amendment-act-2002.md#DLM181496) Local Electoral Amendment Act 2002 (2002 No 85).
-- Subsection (6) was inserted, as from 25 December 2002, by section [27](../2002/85-local-electoral-amendment-act-2002.md#DLM181496) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 71(5): substituted, on 25 December 2002, by [section 27](../2002/85-local-electoral-amendment-act-2002.md#DLM181496) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 71(6): added, on 25 December 2002, by [section 27](../2002/85-local-electoral-amendment-act-2002.md#DLM181496) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -2719,7 +2649,7 @@ A candidate may retire by delivering to the electoral officer a notice in writin
 
 (1) If the retirement, death, incapacity, or invalid nomination of a candidate means that the election is unnecessary, the electoral officer must, as soon as practicable after the close of nominations, give public notice declaring all remaining candidates to be elected in the prescribed manner.
 
-(2) If subsection [(1)](#DLM94380) applies, the votes in the election must not be counted, but all other provisions of this Act and regulations made under this Act relating to the secrecy of the vote and security of election records apply in respect of that election.
+(2) If subsection (1) applies, the votes in the election must not be counted, but all other provisions of this Act and regulations made under this Act relating to the secrecy of the vote and security of election records apply in respect of that election.
 
 1976 No 144 s 23(3)
 
@@ -2729,7 +2659,7 @@ A candidate may retire by delivering to the electoral officer a notice in writin
 
 #### 73 Adjournment of election or poll
 
-(1) This section applies if the electoral officer believes on reasonable grounds that electors are, or are likely to be, denied a reasonable opportunity to cast a valid vote at an election or poll because of
+(1) This section applies if the electoral officer believes on reasonable grounds that electors are, or are likely to be, denied a reasonable opportunity to cast a valid vote at an election or poll because of—
 
 - (a) natural disaster; or
 - (b) adverse weather conditions; or
@@ -2753,9 +2683,9 @@ The electoral officer must take all reasonable steps to ensure that—
 
 - (a) the security of voting documents and other electoral records is maintained; and
 - (b) voting documents and other electoral records are dealt with in the prescribed manner; and
-- (c) No electoral official, Justice of the Peace, or scrutineer discloses any information as to any candidate for whom, or the proposal for which, the voter is about to vote or has voted unless that disclosure—
+- (c) no electoral official, Justice of the Peace, or scrutineer discloses any information as to any candidate for whom, or the proposal for which, the voter is about to vote or has voted unless that disclosure—
   - (i) is required to conduct the count; or
-  - (ii) is otherwise authorised by law or any Court of competent jurisdiction; and
+  - (ii) is otherwise authorised by law or any court of competent jurisdiction; and
 - (d) the processing and counting of votes, and the scrutiny of the electoral roll, are conducted in a manner that facilitates checking of the processes adopted to conduct those duties (whether at a recount, inquiry, or otherwise).
 
 <a id="DLM94385"></a>
@@ -2818,7 +2748,7 @@ The electoral officer must take all reasonable steps to ensure that—
 
 #### 77 Approval of voting documents for use at elections and polls
 
-A voting document may not be used at an election or poll unless it is consistent with at least one of the general formats that have been approved for use by the Secretary for Local Government or a person appointed by the Secretary for the purpose of approving formats for voting documents under this section.
+A voting document may not be used at an election or poll unless it is consistent with at least 1 of the general formats that have been approved for use by the Secretary for Local Government or a person appointed by the Secretary for the purpose of approving formats for voting documents under this section.
 
 <a id="DLM94388"></a>
 
@@ -2836,18 +2766,18 @@ A voting document may not be used at an election or poll unless it is consistent
 
 (2) A local authority may determine, by resolution, that the voting documents in respect of any election or poll (other than a triennial general election or a poll conducted in conjunction with a triennial general election) are to be processed during the voting period.
 
-(3) Subsection [(2)](#DLM94389) does not limit subsection [(1)](#DLM94389).
+(3) Subsection (2) does not limit subsection (1).
 
 (4) For the purposes of this section, **local authority** means—
 
 - (a) a territorial authority; and
-- (b) a local authority that undertakes the processing of votes for the election to which a resolution under subsection [(1)](#DLM94389) or subsection [(2)](#DLM94389) relates.
+- (b) a local authority that undertakes the processing of votes for the election to which a resolution under subsection (1) or subsection (2) relates.
 
 <details><summary>Amendment history</summary>
 
-- Section 79 was substituted, as from 25 December 2002, by section [28](../2002/85-local-electoral-amendment-act-2002.md#DLM181497) Local Electoral Amendment Act 2002 (2002 No 85).
-- Subsection (1) was amended, as from 7 July 2004, by section [11(1)](../2004/62-local-electoral-amendment-act-2004.md#DLM303177) Local Electoral Amendment Act 2004 (2004 No 62) by substituting the word “local” for the word “territorial”.
-- Subsection (4) was inserted, as from 7 July 2004, by section [11(2)](../2004/62-local-electoral-amendment-act-2004.md#DLM303177) Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 79: substituted, on 25 December 2002, by [section 28](../2002/85-local-electoral-amendment-act-2002.md#DLM181497) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 79(1): amended, on 7 July 2004, by [section 11(1)](../2004/62-local-electoral-amendment-act-2004.md#DLM303177) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 79(4): added, on 7 July 2004, by [section 11(2)](../2004/62-local-electoral-amendment-act-2004.md#DLM303177) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
@@ -2855,9 +2785,9 @@ A voting document may not be used at an election or poll unless it is consistent
 
 #### 80 Processing before close of voting
 
-(1) If a local authority has made a determination under section [79](#DLM94389), the electoral officer must ensure that voting documents received before the close of voting are processed in the prescribed manner.
+(1) If a local authority has made a determination under [section 79](#DLM94389), the electoral officer must ensure that voting documents received before the close of voting are processed in the prescribed manner.
 
-(2) Subsection [(1)](#DLM94394) does not require the electoral officer to ensure the taking of any particular step (whether prescribed or otherwise) in relation to the processing of a voting document during the voting period if the electoral officer decides, on reasonable grounds, that it is not efficient to take that step in relation to that voting document in that period.
+(2) Subsection (1) does not require the electoral officer to ensure the taking of any particular step (whether prescribed or otherwise) in relation to the processing of a voting document during the voting period if the electoral officer decides, on reasonable grounds, that it is not efficient to take that step in relation to that voting document in that period.
 
 (3) Any step that, in relation to a voting document, is started but not completed at the close of voting must be completed after the close of voting in the prescribed manner.
 
@@ -2867,7 +2797,7 @@ A voting document may not be used at an election or poll unless it is consistent
 
 #### 81 Scrutineers' presence at processing prohibited before close of voting
 
-(1) No scrutineer may be present when any step referred to in section [80](#DLM94394) is being taken during the voting period.
+(1) No scrutineer may be present when any step referred to in [section 80](#DLM94394) is being taken during the voting period.
 
 (2) *\[Repealed\]*
 
@@ -2875,7 +2805,8 @@ A voting document may not be used at an election or poll unless it is consistent
 
 <details><summary>Amendment history</summary>
 
-- Subsections (2) and (3) were repealed, as from 25 December 2002, by section [29](../2002/85-local-electoral-amendment-act-2002.md#DLM181499) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 81(2): repealed, on 25 December 2002, by [section 29](../2002/85-local-electoral-amendment-act-2002.md#DLM181499) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 81(3): repealed, on 25 December 2002, by [section 29](../2002/85-local-electoral-amendment-act-2002.md#DLM181499) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -2883,29 +2814,29 @@ A voting document may not be used at an election or poll unless it is consistent
 
 #### 82 Justices of the Peace to observe processing before close of voting
 
-(1) The electoral officer must appoint at least 1 Justice of the Peace, and may appoint as many additional Justices as the electoral officer considers necessary, to observe the processing of voting documents under section [80](#DLM94394).
+(1) The electoral officer must appoint at least 1 Justice of the Peace, and may appoint as many additional Justices as the electoral officer considers necessary, to observe the processing of voting documents under [section 80](#DLM94394).
 
-(2) At least 1 Justice appointed under subsection [(1)](#DLM94397) must be present when any step referred to in section [80](#DLM94394) is being taken during the voting period or is being completed after the close of voting.
+(2) At least 1 Justice appointed under subsection (1) must be present when any step referred to in [section 80](#DLM94394) is being taken during the voting period or is being completed after the close of voting.
 
-(3) Every Justice appointed under subsection [(1)](#DLM94394) must give a certificate to the electoral officer stating whether or not the Justice is satisfied that section [80](#DLM94394) and the regulations prescribing the procedure for early processing of voting documents were complied with while the Justice was observing the processing of voting documents.
+(3) Every Justice appointed under subsection (1) must give a certificate to the electoral officer stating whether or not the Justice is satisfied that [section 80](#DLM94394) and the regulations prescribing the procedure for early processing of voting documents were complied with while the Justice was observing the processing of voting documents.
 
-(4) A Justice who gives a certificate stating that he or she is not satisfied that section [80](#DLM94394) or that the applicable regulations were complied with must attach a report to the certificate setting out any way in which the section or regulations, as the case may be, were not complied with.
+(4) A Justice who gives a certificate stating that he or she is not satisfied that [section 80](#DLM94394) or that the applicable regulations were complied with must attach a report to the certificate setting out any way in which the section or regulations, as the case may be, were not complied with.
 
 <a id="DLM94398"></a>
 
 #### 83 Scrutiny of roll
 
-(1) The electoral officer must, in the presence of those scrutineers who choose to be present and any Justice of the Peace appointed under section [82](#DLM94397) who chooses to be present, record, before the counting of the votes, the name of all electors who appear to have voted at the election or poll.
+(1) The electoral officer must, in the presence of those scrutineers who choose to be present and any Justice of the Peace appointed under [section 82](#DLM94397) who chooses to be present, record, before the counting of the votes, the name of all electors who appear to have voted at the election or poll.
 
 (2) If the electoral officer is satisfied that more than 1 vote has been cast in the name of any elector at the same election or poll, the electoral officer must disallow every vote cast in the name of that elector, in the prescribed manner.
 
-(3) Despite subsection [(2)](#DLM94398), if the electoral officer is satisfied that the elector cast only 1 vote and was not in any way involved with the casting of the other vote or votes, the electoral officer must allow the elector's vote and disallow the other vote or votes.
+(3) Despite subsection (2), if the electoral officer is satisfied that the elector cast only 1 vote and was not in any way involved with the casting of the other vote or votes, the electoral officer must allow the elector's vote and disallow the other vote or votes.
 
-(4) Subsection [(1)](#DLM94398) is subject to section [68(4)](#DLM94370).
+(4) Subsection (1) is subject to [section 68(4)](#DLM94370).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 7 July 2004, by section [12](../2004/62-local-electoral-amendment-act-2004.md#DLM303178) Local Electoral Amendment Act 2004 (2004 No 62) by omitting the words “or after”.
+- Section 83(1): amended, on 7 July 2004, by [section 12](../2004/62-local-electoral-amendment-act-2004.md#DLM303178) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
@@ -2913,32 +2844,35 @@ A voting document may not be used at an election or poll unless it is consistent
 
 #### 84 Counting of votes
 
-(1) Immediately after the close of voting, the electoral officer must, in the presence of those scrutineers who choose to be present and any Justice of the Peace appointed under section [82](#DLM94397) who chooses to be present, count the votes cast at the election or poll in accordance with—
+(1) Immediately after the close of voting, the electoral officer must, in the presence of those scrutineers who choose to be present and any Justice of the Peace appointed under [section 82](#DLM94397) who chooses to be present, count the votes cast at the election or poll in accordance with—
 
 - (a) the procedures prescribed for counting in respect of the electoral system used for the election or poll; and
 - (b) the procedures prescribed for counting in respect of the voting method or voting methods used at the election or poll.
 
-(2) Subsections [(3) to (5)](#DLM94700) apply if elections for the position of Mayor and a member or members of the territorial authority are held at the same time using either the Single Transferable Voting electoral system or the First Past the Post electoral system.
+(2) Subsections (3) to (5) apply if elections for the position of mayor and a member or members of the territorial authority are held at the same time using either the Single Transferable Voting electoral system or the First Past the Post electoral system.
 
-(3) If the electoral officer is satisfied, after the close of voting, that any person who is a candidate for the position of Mayor and is also a candidate at the election of the member or members of the territorial authority will be declared to be elected as Mayor, the electoral officer must endorse that opinion on the candidate's nomination form for the position of Mayor.
+(3) If the electoral officer is satisfied, after the close of voting, that any person who is a candidate for the position of mayor and is also a candidate at the election of the member or members of the territorial authority will be declared to be elected as mayor, the electoral officer must endorse that opinion on the candidate's nomination form for the position of mayor.
 
-(4) If the electoral officer makes an endorsement under subsection [(3)](#DLM94700), that candidate ceases to be available for election, and cannot be elected at the election of the member or members of the territorial authority.
+(4) If the electoral officer makes an endorsement under subsection (3), that candidate ceases to be available for election, and cannot be elected at the election of the member or members of the territorial authority.
 
-(5) If, for any reason, a person is declared to be elected as Mayor and that person is also elected to be a member of the territorial authority, section [88](#DLM94707) applies.
+(5) If, for any reason, a person is declared to be elected as mayor and that person is also elected to be a member of the territorial authority, [section 88](#DLM94707) applies.
 
-(5A) Subsections [(5B) to (5D)](#DLM94700) apply if elections for the position of a member or members of a territorial authority and a member or members of any of its community boards are held at the same time using either the Single Transferable Voting electoral system or the First Past the Post electoral system.
+(5A) Subsections (5B) to (5D) apply if elections for the position of a member or members of a territorial authority and a member or members of any of its community boards are held at the same time using either the Single Transferable Voting electoral system or the First Past the Post electoral system.
 
 (5B) If the electoral officer is satisfied, after the close of voting, that any person who is a candidate for the position of member of a territorial authority and is also a candidate at the election of the member or members of any of its community boards will be declared to be elected as a member of the territorial authority, the electoral officer must endorse that opinion on the candidate's nomination form for the position of member of the territorial authority.
 
-(5C) If the electoral officer makes an endorsement under subsection [(5B)](#DLM94700), that candidate ceases to be available for election, and cannot be elected at the election of the member or members of the community board.
+(5C) If the electoral officer makes an endorsement under subsection (5B), that candidate ceases to be available for election, and cannot be elected at the election of the member or members of the community board.
 
-(5D) If, for any reason, a person is declared to be elected as a member of the territorial authority and that person is also elected to be a member of a community board, section [88A](#DLM94710) applies.
+(5D) If, for any reason, a person is declared to be elected as a member of the territorial authority and that person is also elected to be a member of a community board, [section 88A](#DLM94710) applies.
 
-(6) Subsection [(1)](#DLM94700) is subject to section [68(4)](#DLM94370).
+(6) Subsection (1) is subject to [section 68(4)](#DLM94370).
 
 <details><summary>Amendment history</summary>
 
-- Subsections (5A) to (5D) were inserted, as from 25 December 2002, by section [30](../2002/85-local-electoral-amendment-act-2002.md#DLM181900) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 84(5A): inserted, on 25 December 2002, by [section 30](../2002/85-local-electoral-amendment-act-2002.md#DLM181900) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 84(5B): inserted, on 25 December 2002, by [section 30](../2002/85-local-electoral-amendment-act-2002.md#DLM181900) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 84(5C): inserted, on 25 December 2002, by [section 30](../2002/85-local-electoral-amendment-act-2002.md#DLM181900) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 84(5D): inserted, on 25 December 2002, by [section 30](../2002/85-local-electoral-amendment-act-2002.md#DLM181900) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -2950,7 +2884,7 @@ The electoral officer must, in accordance with the prescribed requirements, make
 
 <details><summary>Amendment history</summary>
 
-- Section 85 was substituted, as from 25 December 2002, by section [31](../2002/85-local-electoral-amendment-act-2002.md#DLM181901) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 85: substituted, on 25 December 2002, by [section 31](../2002/85-local-electoral-amendment-act-2002.md#DLM181901) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -2966,7 +2900,7 @@ The electoral officer conducting an election or poll must give public notice dec
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was repealed, as from 7 July 2004, by section [13](../2004/62-local-electoral-amendment-act-2004.md#DLM303179) Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 86(a): repealed, on 7 July 2004, by [section 13](../2004/62-local-electoral-amendment-act-2004.md#DLM303179) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
@@ -2978,8 +2912,8 @@ The electoral officer conducting an election or poll must give public notice dec
 
 - (a) a candidate in any election dies or becomes incapable under any Act of holding the office for which the candidate was nominated; and
 - (b) the death or incapacity occurs after the close of voting; and—
-  - (i) before the declaration of the result of the election under section [86](#DLM94704); or
-  - (ii) if an amended declaration of the result of the election is ordered under section [92(3)](#DLM94729), before that amended declaration has been given; and
+  - (i) before the declaration of the result of the election under [section 86](#DLM94704); or
+  - (ii) if an amended declaration of the result of the election is ordered under [section 92(3)](#DLM94729), before that amended declaration has been given; and
 - (c) that candidate would, had the death or incapacity not occurred, have been declared to be elected.
 
 (2) If the candidate is a candidate other than a candidate in a mayoral election,—
@@ -2990,45 +2924,45 @@ The electoral officer conducting an election or poll must give public notice dec
 (3) If the candidate is a candidate in a mayoral election, the electoral officer must, by public notice,—
 
 - (a) give notice of the death, or the incapacity, or the invalid nomination of the candidate; and
-- (b) countermand the notice of the election given under section [65](#DLM94365); and
+- (b) countermand the notice of the election given under [section 65](#DLM94365); and
 - (c) declare the election to be void.
 
-(4) If subsection [(3)](#DLM94706) applies, any votes in the election must not be counted, but all other provisions of this Act and regulations made under this Act relating to the secrecy of the vote and security of election records apply in respect of that election.
+(4) If subsection (3) applies, any votes in the election must not be counted, but all other provisions of this Act and regulations made under this Act relating to the secrecy of the vote and security of election records apply in respect of that election.
 
-(5) If subsection [(3)](#DLM94706) applies, a new election must be held and the provisions of section [102](#DLM94740) apply accordingly, with any necessary modifications.
+(5) If subsection (3) applies, a new election must be held and the provisions of [section 102](#DLM94740) apply accordingly, with any necessary modifications.
 
 1976 No 144 s 44
 
 <a id="DLM94707"></a>
 
-#### 88 What happens if same person elected as Mayor and another member
+#### 88 What happens if same person elected as mayor and another member
 
-(1) If, at any elections for the Mayor and a member or members of a territorial authority held at the same time, a person is declared to be elected as the Mayor and that person is also elected to be another member (and that person is not deprived of either office by a recount under section [92](#DLM94729) or on a petition under section [93](#DLM94731)), that person is to be treated as having vacated office as another member.
+(1) If, at any elections for the mayor and a member or members of a territorial authority held at the same time, a person is declared to be elected as the mayor and that person is also elected to be another member (and that person is not deprived of either office by a recount under [section 92](#DLM94729) or on a petition under [section 93](#DLM94731)), that person is to be treated as having vacated office as another member.
 
-(2) If subsection [(1)](#DLM94707) applies and the elections were conducted using the First Past the Post electoral system, then,—
+(2) If subsection (1) applies and the elections were conducted using the First Past the Post electoral system, then,—
 
-- (a) subject to paragraph [(b)](#DLM94707), the electoral officer conducting the election must give an amended declaration under section [86](#DLM94704) declaring the highest polling unelected candidate at the election to be elected; and
-- (b) if the district of the territorial authority is divided into wards for electoral purposes, the electoral officer conducting the election must give an amended declaration under section [86](#DLM94704) declaring the highest polling unelected candidate at the election in the ward at which the person elected as Mayor was also elected as another member to be elected.
+- (a) subject to paragraph (b), the electoral officer conducting the election must give an amended declaration under [section 86](#DLM94704) declaring the highest polling unelected candidate at the election to be elected; and
+- (b) if the district of the territorial authority is divided into wards for electoral purposes, the electoral officer conducting the election must give an amended declaration under [section 86](#DLM94704) declaring the highest polling unelected candidate at the election in the ward at which the person elected as mayor was also elected as another member to be elected.
 
-(3) If subsection [(1)](#DLM94707) applies and the elections were conducted using the Single Transferable Voting electoral system, then,—
+(3) If subsection (1) applies and the elections were conducted using the Single Transferable Voting electoral system, then,—
 
-- (a) subject to paragraph [(b)](#DLM94707), the electoral officer must—
-  - (i) determine, in accordance with any regulations made under this Act, the unelected candidate who would have been declared to be elected if the person elected as Mayor had not stood at the election; and
-  - (ii) give an amended declaration under section [86](#DLM94704) declaring that unelected candidate to be elected:
+- (a) subject to paragraph (b), the electoral officer must—
+  - (i) determine, in accordance with any regulations made under this Act, the unelected candidate who would have been declared to be elected if the person elected as mayor had not stood at the election; and
+  - (ii) give an amended declaration under [section 86](#DLM94704) declaring that unelected candidate to be elected:
 - (b) if the district of the territorial authority is divided into wards for electoral purposes, the electoral officer conducting the election must—
-  - (i) determine, in accordance with any regulations made under this Act, the unelected candidate who would have been declared to be elected at the election in the ward at which the person who was elected as Mayor was also elected as another member, if the person elected as Mayor had not stood at that election; and
-  - (ii) give an amended declaration under section [86](#DLM94704) declaring that unelected candidate to be elected.
+  - (i) determine, in accordance with any regulations made under this Act, the unelected candidate who would have been declared to be elected at the election in the ward at which the person who was elected as mayor was also elected as another member, if the person elected as mayor had not stood at that election; and
+  - (ii) give an amended declaration under section 86 declaring that unelected candidate to be elected.
 
-(4) In every case to which subsection [(2)](#DLM94707) or subsection [(3)](#DLM94707) applies, the period of 21 days referred to in section [93(2)](#DLM94731) in respect of the person declared by that amended declaration to be elected as a member, begins to run from the date of the amended declaration.
+(4) In every case to which subsection (2) or subsection (3) applies, the period of 21 days referred to in [section 93(2)](#DLM94731) in respect of the person declared by that amended declaration to be elected as a member, begins to run from the date of the amended declaration.
 
-(5) If there is no other candidate who may lawfully be declared to be elected by means of the amended declaration, an extraordinary vacancy in the office of member is to be treated as having occurred on the date on which the Mayor came into office as Mayor.
+(5) If there is no other candidate who may lawfully be declared to be elected by means of the amended declaration, an extraordinary vacancy in the office of member is to be treated as having occurred on the date on which the mayor came into office as mayor.
 
-1974 No 66 s [101W](../1974/66-local-government-act-1974.md#DLM417840)
+1974 No 66 [s 101W](../1974/66-local-government-act-1974.md#DLM417840)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3)(a)(i) was amended, as from 25 December 2002, by section [32(a)](../2002/85-local-electoral-amendment-act-2002.md#DLM181903) Local Electoral Amendment Act 2002 (2002 No 85) by inserting the words “, in accordance with any regulations made under this Act,” after the word “determine”.
-- Subsection (3)(b)(i) was amended, as from 25 December 2002, by section [32(b)](../2002/85-local-electoral-amendment-act-2002.md#DLM181903) Local Electoral Amendment Act 2002 (2002 No 85) by inserting the words “, in accordance with any regulations made under this Act,” after the word “determine”.
+- Section 88(3)(a)(i): amended, on 25 December 2002, by [section 32(a)](../2002/85-local-electoral-amendment-act-2002.md#DLM181903) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 88(3)(b)(i): amended, on 25 December 2002, by [section 32(b)](../2002/85-local-electoral-amendment-act-2002.md#DLM181903) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -3036,13 +2970,13 @@ The electoral officer conducting an election or poll must give public notice dec
 
 #### 88A What happens if same person elected to both territorial authority and community board
 
-(1) This section applies if, at any elections held at the same time for a member or members of a territorial authority and a member or members of a community board constituted in respect of part of the district of the territorial authority, a person is declared to be elected as a member of the territorial authority and that person is also declared to be elected as a member of the community board (and that person is not deprived of either office by a recount under section [92](#DLM94729) or on a petition under section [93](#DLM94731)).
+(1) This section applies if, at any elections held at the same time for a member or members of a territorial authority and a member or members of a community board constituted in respect of part of the district of the territorial authority, a person is declared to be elected as a member of the territorial authority and that person is also declared to be elected as a member of the community board (and that person is not deprived of either office by a recount under [section 92](#DLM94729) or on a petition under [section 93](#DLM94731)).
 
 (2) If this section applies, the person declared to be elected to both offices must be treated as having vacated office as a member of the community board.
 
 <details><summary>Amendment history</summary>
 
-- Sections 88A to 88F were inserted, as from 25 December 2002, by section [33](../2002/85-local-electoral-amendment-act-2002.md#DLM181904) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 88A: inserted, on 25 December 2002, by [section 33](../2002/85-local-electoral-amendment-act-2002.md#DLM181904) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -3050,15 +2984,15 @@ The electoral officer conducting an election or poll must give public notice dec
 
 #### 88B Amended declaration if election under First Past the Post electoral system
 
-If section [88A](#DLM94710) applies and the elections were conducted using the First Past the Post electoral system, then,—
+If [section 88A](#DLM94710) applies and the elections were conducted using the First Past the Post electoral system, then,—
 
-- (a) subject to paragraphs [(b)](#DLM94712) and [(c)](#DLM94712), the electoral officer conducting the election of members of the community board must give an amended declaration under section [86](#DLM94704) declaring the highest polling unelected candidate at the election to be elected; and
-- (b) if the part of the district in respect of which the community is constituted is divided into wards or subdivisions for electoral purposes, the electoral officer conducting the election must, subject to paragraph [(c)](#DLM94712), give an amended declaration under section [86](#DLM94704) declaring the highest polling unelected candidate at the election in the ward or subdivision (at which the person elected as a member of the territorial authority was also elected as a member of the community board) to be elected; and
-- (c) the electoral officer must, in determining for the purposes of paragraph [(a)](#DLM94712) or paragraph [(b)](#DLM94712) the person who is the highest polling unelected candidate, ignore any unelected candidate for membership of the community board who was elected as a member of the territorial authority.
+- (a) subject to paragraphs (b) and (c), the electoral officer conducting the election of members of the community board must give an amended declaration under [section 86](#DLM94704) declaring the highest polling unelected candidate at the election to be elected; and
+- (b) if the part of the district in respect of which the community is constituted is divided into wards or subdivisions for electoral purposes, the electoral officer conducting the election must, subject to paragraph (c), give an amended declaration under section 86 declaring the highest polling unelected candidate at the election in the ward or subdivision (at which the person elected as a member of the territorial authority was also elected as a member of the community board) to be elected; and
+- (c) the electoral officer must, in determining for the purposes of paragraph (a) or paragraph (b) the person who is the highest polling unelected candidate, ignore any unelected candidate for membership of the community board who was elected as a member of the territorial authority.
 
 <details><summary>Amendment history</summary>
 
-- Sections 88A to 88F were inserted, as from 25 December 2002, by section [33](../2002/85-local-electoral-amendment-act-2002.md#DLM181904) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 88B: inserted, on 25 December 2002, by [section 33](../2002/85-local-electoral-amendment-act-2002.md#DLM181904) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -3066,19 +3000,19 @@ If section [88A](#DLM94710) applies and the elections were conducted using the F
 
 #### 88C Amended declaration if election under Single Transferable Voting electoral system
 
-If section [88A](#DLM94710) applies and the elections were conducted using the Single Transferable Voting electoral system, then,—
+If [section 88A](#DLM94710) applies and the elections were conducted using the Single Transferable Voting electoral system, then,—
 
-- (a) subject to paragraphs [(b)](#DLM94714) and [(c)](#DLM94714), the electoral officer must—
+- (a) subject to paragraphs (b) and (c), the electoral officer must—
   - (i) determine, in accordance with any regulations made under this Act, the unelected candidate who would have been declared to be elected as a member of the community board if the person elected as a member of the territorial authority had not stood at the election; and
-  - (ii) give an amended declaration under section [86](#DLM94704) declaring that unelected candidate to be elected:
+  - (ii) give an amended declaration under [section 86](#DLM94704) declaring that unelected candidate to be elected:
 - (b) if the part of the district in respect of which the community is constituted is divided into wards or subdivisions for electoral purposes, the electoral officer conducting the election must—
   - (i) determine, in accordance with any regulations made under this Act, the unelected candidate who would have been declared to be elected (at the election in the ward or subdivision at which the person who was elected as a member of the territorial authority was also elected as a member of the community board) if the person elected as a member of the territorial authority had not stood at that election; and
-  - (ii) give an amended declaration under section [86](#DLM94704) declaring that unelected candidate to be elected:
-- (c) the electoral officer must, in determining for the purposes of paragraph [(a)](#DLM94714) or paragraph [(b)](#DLM94714) the unelected candidate who is to be declared b the amended declaration to be elected, treat all persons who were elected as members of the territorial authority as if they had never stood for election as members of the community board.
+  - (ii) give an amended declaration under [section 86](#DLM94704) declaring that unelected candidate to be elected:
+- (c) the electoral officer must, in determining for the purposes of paragraph (a) or paragraph (b) the unelected candidate who is to be declared by the amended declaration to be elected, treat all persons who were elected as members of the territorial authority as if they had never stood for election as members of the community board.
 
 <details><summary>Amendment history</summary>
 
-- Sections 88A to 88F were inserted, as from 25 December 2002, by section [33](../2002/85-local-electoral-amendment-act-2002.md#DLM181904) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 88C: inserted, on 25 December 2002, by [section 33](../2002/85-local-electoral-amendment-act-2002.md#DLM181904) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -3086,11 +3020,11 @@ If section [88A](#DLM94710) applies and the elections were conducted using the S
 
 #### 88D Application of provision relating to petition for inquiry
 
-In every case to which section [88B](#DLM94712) or section [88C](#DLM94714) applies, the period of 21 days referred to in section [93(2)](#DLM94731) in respect of the person declared by that amended declaration to be elected as a member of the community board begins to run from the date of the amended declaration.
+In every case to which [section 88B](#DLM94712) or [section 88C](#DLM94714) applies, the period of 21 days referred to in [section 93(2)](#DLM94731) in respect of the person declared by that amended declaration to be elected as a member of the community board begins to run from the date of the amended declaration.
 
 <details><summary>Amendment history</summary>
 
-- Sections 88A to 88F were inserted, as from 25 December 2002, by section [33](../2002/85-local-electoral-amendment-act-2002.md#DLM181904) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 88D: inserted, on 25 December 2002, by [section 33](../2002/85-local-electoral-amendment-act-2002.md#DLM181904) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -3098,13 +3032,13 @@ In every case to which section [88B](#DLM94712) or section [88C](#DLM94714) appl
 
 #### 88E What happens if no amended declaration can be made
 
-(1) This section applies if, in any case to which section [88A](#DLM94710) applies, there is no other candidate who may lawfully be declared to be elected by means of the amended declaration as a member of the community board.
+(1) This section applies if, in any case to which [section 88A](#DLM94710) applies, there is no other candidate who may lawfully be declared to be elected by means of the amended declaration as a member of the community board.
 
 (2) If this section applies, an extraordinary vacancy in the office of member of the community board is to be treated as having occurred on the date on which the person who was declared to be elected both as a member of the territorial authority and as a member of the community board came into office as a member of the territorial authority.
 
 <details><summary>Amendment history</summary>
 
-- Sections 88A to 88F were inserted, as from 25 December 2002, by section [33](../2002/85-local-electoral-amendment-act-2002.md#DLM181904) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 88E: inserted, on 25 December 2002, by [section 33](../2002/85-local-electoral-amendment-act-2002.md#DLM181904) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -3112,13 +3046,13 @@ In every case to which section [88B](#DLM94712) or section [88C](#DLM94714) appl
 
 #### 88F What happens if member of community board becomes member of territorial authority
 
-(1) This section applies if, at any election other than an election to which section [88A](#DLM94710) applies, a person who is a member of a community board constituted in respect of part of a district of a territorial authority is declared to be elected as a member of that territorial authority (and that person is not deprived of his or her office as a member of that territorial authority by a recount under section [92](#DLM94729) or a petition under section [93](#DLM94731)).
+(1) This section applies if, at any election other than an election to which [section 88A](#DLM94710) applies, a person who is a member of a community board constituted in respect of part of a district of a territorial authority is declared to be elected as a member of that territorial authority (and that person is not deprived of his or her office as a member of that territorial authority by a recount under [section 92](#DLM94729) or a petition under [section 93](#DLM94731)).
 
 (2) If this section applies, the person declared to be elected as a member of the territorial authority must be treated as having vacated office as a member of the community board.
 
 <details><summary>Amendment history</summary>
 
-- Sections 88A to 88F were inserted, as from 25 December 2002, by section [33](../2002/85-local-electoral-amendment-act-2002.md#DLM181904) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 88F: inserted, on 25 December 2002, by [section 33](../2002/85-local-electoral-amendment-act-2002.md#DLM181904) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -3128,16 +3062,16 @@ In every case to which section [88B](#DLM94712) or section [88C](#DLM94714) appl
 
 (1) As soon as practicable after the completion of the count, the electoral officer must secure all voting documents and specified materials in the prescribed manner.
 
-(2) The voting documents and materials referred to in subsection [(1)](#DLM94722) must be deposited with the Registrar of the District Court that, in the opinion of the electoral officer, is nearest to the principal office of the local authority.
+(2) The voting documents and materials referred to in subsection (1) must be deposited with the Registrar of the District Court that, in the opinion of the electoral officer, is nearest to the principal office of the local authority.
 
-(3) The Registrar of the District Court must ensure that the voting documents and materials received under subsection [(2)](#DLM94722)—
+(3) The Registrar of the District Court must ensure that the voting documents and materials received under subsection (2)—
 
 - (a) are kept securely—
   - (i) for a period of 21 days after public notice is given declaring the result of the election or poll; or
   - (ii) in a case where an application is made for a recount or a petition demanding an inquiry is filed, until the completion of the recount or inquiry; and
 - (b) are then destroyed.
 
-(4) Access to the voting documents and materials received under subsection [(2)](#DLM94722) must not be given to any person except—
+(4) Access to the voting documents and materials received under subsection (2) must not be given to any person except—
 
 - (a) on the order of a court of competent jurisdiction; or
 - (b) in accordance with regulations made under this Act.
@@ -3146,7 +3080,7 @@ In every case to which section [88B](#DLM94712) or section [88C](#DLM94714) appl
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 7 July 2004, by section [14](../2004/62-local-electoral-amendment-act-2004.md#DLM303180) Local Electoral Amendment Act 2004 (2004 No 62) by omitting the word “official”.
+- Section 89(1): amended, on 7 July 2004, by [section 14](../2004/62-local-electoral-amendment-act-2004.md#DLM303180) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
@@ -3164,22 +3098,22 @@ In every case to which section [88B](#DLM94712) or section [88C](#DLM94714) appl
 
 (2) Every application for a recount must be accompanied by the prescribed deposit.
 
-(3) If the District Court Judge is satisfied that the applicant has reasonable grounds to believe that the declaration is incorrect and that on a recount the applicant might be elected, the District Court Judge must, as soon as practicable after receiving the application, and the deposit required by sub-section [(2)](#DLM94727),—
+(3) If the District Court Judge is satisfied that the applicant has reasonable grounds to believe that the declaration is incorrect and that on a recount the applicant might be elected, the District Court Judge must, as soon as practicable after receiving the application, and the deposit required by subsection (2),—
 
 - (a) cause a recount of the votes to be made; and
-- (b) give notice in writing to the electoral officer and to each of the candidates and to each scrutineer appointed under section [66](#DLM94368) or section [91](#DLM94728) of the time and place at which the recount will be made.
+- (b) give notice in writing to the electoral officer and to each of the candidates and to each scrutineer appointed under [section 66](#DLM94368) or [section 91](#DLM94728) of the time and place at which the recount will be made.
 
-1976 No 144 s 43(1)-(3)
+1976 No 144 s 43(1)–(3)
 
 <a id="DLM94728"></a>
 
 #### 91 Scrutineers at recount
 
-(1) Each candidate may, by notice in writing, appoint 1 or more scrutineers for the recount, whether or not the candidate has already appointed 1 or more scrutineers under section [66](#DLM94368).
+(1) Each candidate may, by notice in writing, appoint 1 or more scrutineers for the recount, whether or not the candidate has already appointed 1 or more scrutineers under [section 66](#DLM94368).
 
-(2) Subsections [(2)](#DLM94728) and [(3)](#DLM94728) of section [68](#DLM94370) apply, with any necessary modifications, for the purposes of an appointment under this section.
+(2) Subsections (2) and (3) of [section 68](#DLM94370) apply, with any necessary modifications, for the purposes of an appointment under this section.
 
-(3) Not more than 1 scrutineer for any candidate (whether appointed under section [66](#DLM94368) or under this section) may be present at the same time at a recount.
+(3) Not more than 1 scrutineer for any candidate (whether appointed under [section 66](#DLM94368) or under this section) may be present at the same time at a recount.
 
 1976 No 144 s 43(4), (5)
 
@@ -3192,13 +3126,13 @@ In every case to which section [88B](#DLM94712) or section [88C](#DLM94714) appl
 (2) The recount must be made in the presence of the District Court Judge, or of an officer appointed by him or her for the purpose, and—
 
 - (a) must, as far as is practicable, be made in the manner provided in the case of the original count unless the District Court Judge orders otherwise; and
-- (b) section [74](#DLM94384) (relating to security and secrecy) applies, with any necessary modifications, to the recount.
+- (b) [section 74](#DLM94384) (relating to security and secrecy) applies, with any necessary modifications, to the recount.
 
-(3) If, on the recount, the District Court Judge finds that the public declaration was incorrect, the Judge must order the electoral officer to give an amended declaration under section [86](#DLM94704) of the result of the election.
+(3) If, on the recount, the District Court Judge finds that the public declaration was incorrect, the Judge must order the electoral officer to give an amended declaration under [section 86](#DLM94704) of the result of the election.
 
-(4) The District Court Judge may make any order as to the costs of, and incidental to, the recount that the Judge considers just and, subject to any order, must direct the deposit made under section [90](#DLM94727) to be returned to the person who made it.
+(4) The District Court Judge may make any order as to the costs of, and incidental to, the recount that the Judge considers just and, subject to any order, must direct the deposit made under [section 90](#DLM94727) to be returned to the person who made it.
 
-1976 No 144 s 43(6)-(9)
+1976 No 144 s 43(6)–(9)
 
 ### Inquiry into election or poll
 
@@ -3211,7 +3145,7 @@ In every case to which section [88B](#DLM94712) or section [88C](#DLM94714) appl
 - (a) an inquiry into the conduct of the election or poll; or
 - (b) an inquiry into the conduct of a candidate or any other person at the election or poll.
 
-(2) A petition under subsection [(1)](#DLM94731) must—
+(2) A petition under subsection (1) must—
 
 - (a) be filed within 21 days after public notice is given declaring the result or, as the case may be, the amended result of the election or poll; and
 - (b) be filed in the District Court to which the voting documents for the election or poll to be inquired into were forwarded; and
@@ -3219,7 +3153,7 @@ In every case to which section [88B](#DLM94712) or section [88C](#DLM94714) appl
 - (d) specify the specific grounds on which the complaint is based; and
 - (e) be heard and determined by a District Court Judge.
 
-(3) If a petition under subsection [(1)](#DLM94731) is filed at a District Court, the Registrar of that Court must immediately send a copy of the petition to the electoral officer.
+(3) If a petition under subsection (1) is filed at a District Court, the Registrar of that court must immediately send a copy of the petition to the electoral officer.
 
 1976 No 144 s 99
 
@@ -3229,12 +3163,12 @@ In every case to which section [88B](#DLM94712) or section [88C](#DLM94714) appl
 
 (1) No grounds other than those stated in the petition may be investigated, except with the leave of the District Court Judge hearing the petition.
 
-(2) Leave may be given under subsection [(1)](#DLM94732)—
+(2) Leave may be given under subsection (1)—
 
 - (a) only after reasonable notice has been given to any affected person; and
 - (b) on such terms and conditions (if any) that the District Court Judge considers just.
 
-(3) Despite subsection [(1)](#DLM94732),—
+(3) Despite subsection (1),—
 
 - (a) if the petition concerns an election, evidence may be given to prove that the election of any defeated candidate would be invalid in the same manner as if the petition had complained of the candidate's election:
 - (b) if the petition concerns a poll, evidence may be given to prove that a proposal other than that declared to be carried was—
@@ -3253,7 +3187,7 @@ In every case to which section [88B](#DLM94712) or section [88C](#DLM94714) appl
 - (b) any 10 electors, if the petition concerns a poll; or
 - (c) an electoral officer or other electoral official, if the petition complains of the conduct of the electoral officer or other electoral official.
 
-(2) The person or persons who file a notice under subsection [(1)](#DLM94733) are the respondent or respondents to the petition.
+(2) The person or persons who file a notice under subsection (1) are the respondent or respondents to the petition.
 
 1976 No 144 s 101
 
@@ -3274,7 +3208,7 @@ The inquiry must be commenced within 14 days after the filing of the petition, a
 - (a) has and may exercise all the powers of citing parties, compelling evidence, and maintaining order that the Judge would have in the Judge's ordinary civil jurisdiction; and
 - (b) may, in addition, at any time during the inquiry direct a recount or scrutiny of the votes given at the election or poll.
 
-(2) If a recount or scrutiny is conducted under subsection [(1)(b)](#DLM94735), the District Court Judge must disallow the vote of every person who—
+(2) If a recount or scrutiny is conducted under subsection (1)(b), the District Court Judge must disallow the vote of every person who—
 
 - (a) has voted, despite not being entitled to vote at the election or poll; or
 - (b) has voted more than once at the election or poll.
@@ -3297,14 +3231,14 @@ The District Court Judge must determine whether,—
 
 #### 99 Election or poll not void by reason of certain irregularities
 
-(1) If subsection [(2)](#DLM94737) applies, an election or poll must not be declared void on the ground of—
+(1) If subsection (2) applies, an election or poll must not be declared void on the ground of—
 
 - (a) any irregularity in any of the proceedings preliminary to the voting; or
 - (b) any failure to hold the election or poll at any place appointed for holding the election or poll; or
 - (c) a failure to comply with the directions contained in this Act or any regulations made under this Act as to the conduct of the election or poll or the counting of the votes; or
 - (d) by any mistake in the use of prescribed forms.
 
-(2) This subsection applies if the District Court Judge conducting an inquiry into the conduct of an election or poll, having taken account of whether the election or poll was conducted in accordance with the principles set out in section [4](#DLM93308), considers that the irregularity, failure, or mistake referred to in subsection [(1)](#DLM94737) did not affect the result of the election or poll.
+(2) This subsection applies if the District Court Judge conducting an inquiry into the conduct of an election or poll, having taken account of whether the election or poll was conducted in accordance with the principles set out in [section 4](#DLM93308), considers that the irregularity, failure, or mistake referred to in subsection (1) did not affect the result of the election or poll.
 
 1976 No 144 s 120
 
@@ -3319,7 +3253,7 @@ The District Court Judge must determine whether,—
 
 (2) The order has the same effect and may be enforced as a judgment for a debt obtained under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
 
-(3) Despite subsection [(1)](#DLM94738), no order may be made against any person who is not a party to the inquiry unless the person has been summoned to appear and give evidence at the inquiry.
+(3) Despite subsection (1), no order may be made against any person who is not a party to the inquiry unless the person has been summoned to appear and give evidence at the inquiry.
 
 1976 No 144 s 106(1)
 
@@ -3327,14 +3261,14 @@ The District Court Judge must determine whether,—
 
 #### 101 Return of deposit
 
-(1) The District Court Judge must direct that the deposit required by section [93(2)(c)](#DLM94731) be returned to the person who paid it unless, in the opinion of the Judge, the petitioner or petitioners have failed to establish—
+(1) The District Court Judge must direct that the deposit required by [section 93(2)(c)](#DLM94731) be returned to the person who paid it unless, in the opinion of the Judge, the petitioner or petitioners have failed to establish—
 
 - (a) the grounds of complaint specified in the petition; or
 - (b) any other grounds investigated with the leave of the Judge.
 
-(2) If paragraph [(a)](#DLM94739) or paragraph [(b)](#DLM94739) of subsection (1) applies, the deposit, or any part of the deposit remaining after any order under section [100](#DLM94738) is satisfied, is forfeited to the Crown.
+(2) If paragraph (a) or paragraph (b) of subsection (1) applies, the deposit, or any part of the deposit remaining after any order under [section 100](#DLM94738) is satisfied, is forfeited to the Crown.
 
-(3) This section applies subject to any order made under section [100](#DLM94738).
+(3) This section applies subject to any order made under [section 100](#DLM94738).
 
 1976 No 144 s 106(2)
 
@@ -3353,11 +3287,11 @@ The District Court Judge must determine whether,—
 
 (4) The electoral roll to be used for the new election or poll is the electoral roll used at the void election or poll, without any amendments or additions.
 
-(5) Despite subsections [(3)](#DLM94740) and [(4)](#DLM94740), if an election or poll is declared void as a result of an irregularity in the electoral roll, the District Court Judge may order that, for the purposes of the new election or poll,—
+(5) Despite subsections (3) and (4), if an election or poll is declared void as a result of an irregularity in the electoral roll, the District Court Judge may order that, for the purposes of the new election or poll,—
 
 - (a) specified amendments or additions or deletions be made to that roll; or
 - (b) specified kinds of amendments or additions or deletions be made to that roll; or
-- (c) an updated version of that roll be prepared incorporating 1 or more of the changes authorised under paragraphs [(a)](#DLM94740) or [(b)](#DLM94740).
+- (c) an updated version of that roll be prepared incorporating 1 or more of the changes authorised under paragraphs (a) or (b).
 
 (6) The only persons eligible to be nominated as candidates at the new election are the persons who were qualified to be nominated as candidates at the void election.
 
@@ -3417,13 +3351,13 @@ In this Part,—
 
 **population** means the population, as at the day that is 3 months before the close of polling day, of a local government area as specified in a certificate issued in respect of that area by the Government Statistician.
 
+1993 No 87 [ss 213(1)](../1993/87-electoral-act-1993.md#DLM310318), [214F](../1993/87-electoral-act-1993.md#DLM310369)
+
 <details><summary>Amendment history</summary>
 
-- population: this definition was amended, as from 25 December 2002, by section [34](../2002/85-local-electoral-amendment-act-2002.md#DLM181911) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “by the Government Statistician” for the words “under section 2(5) of the Local Government Act 1974”.
+- Section 104 **population**: amended, on 25 December 2002, by [section 34](../2002/85-local-electoral-amendment-act-2002.md#DLM181911) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
-
-[1993 No 87](../1993/87-electoral-act-1993.md#DLM307518) ss [213(1)](../1993/87-electoral-act-1993.md#DLM310318), [214F](../1993/87-electoral-act-1993.md#DLM310369)
 
 <a id="DLM94755"></a>
 
@@ -3433,7 +3367,7 @@ In this Part,—
 
 (2) All electoral expenses incurred by or on behalf of a candidate must be paid within 60 days after the day on which the successful candidates are declared to be elected.
 
-[1993 No 87](../1993/87-electoral-act-1993.md#DLM307518) s [206](../1993/87-electoral-act-1993.md#DLM310096)
+1993 No 87 [s 206](../1993/87-electoral-act-1993.md#DLM310096)
 
 <a id="DLM94756"></a>
 
@@ -3444,19 +3378,19 @@ In this Part,—
 - (a) the claim is a disputed claim; and
 - (b) the claimant may, if he or she thinks fit, within a further 30 days, bring an action for the disputed claim in any court of competent jurisdiction.
 
-(2) Any sum paid by the candidate to satisfy the judgment or order of the Court in any action referred to in subsection [(1)](#DLM94756) is to be treated as paid within the time allowed by this Act.
+(2) Any sum paid by the candidate to satisfy the judgment or order of the court in any action referred to in subsection (1) is to be treated as paid within the time allowed by this Act.
 
-[1993 No 87](../1993/87-electoral-act-1993.md#DLM307518) s [207](../1993/87-electoral-act-1993.md#DLM310099)
+1993 No 87 [s 207](../1993/87-electoral-act-1993.md#DLM310099)
 
 <a id="DLM94757"></a>
 
 #### 107 Leave to pay claim after time limited
 
-(1) A District Court may, on the application of the claimant or the candidate, grant leave to the candidate to pay a disputed claim, or to pay a claim for any electoral expenses, even though it is sent in after the time allowed by this Act, if the Court considers it in the interests of justice to grant that leave.
+(1) A District Court may, on the application of the claimant or the candidate, grant leave to the candidate to pay a disputed claim, or to pay a claim for any electoral expenses, even though it is sent in after the time allowed by this Act, if the court considers it in the interests of justice to grant that leave.
 
 (2) Any sum specified in the order granting that leave may be paid by the candidate and, when paid, is to be treated as paid within the time allowed by this Act.
 
-[1993 No 87](../1993/87-electoral-act-1993.md#DLM307518) s [208](../1993/87-electoral-act-1993.md#DLM310301)
+1993 No 87 [s 208](../1993/87-electoral-act-1993.md#DLM310301)
 
 <a id="DLM94758"></a>
 
@@ -3467,7 +3401,7 @@ Every payment made in respect of any electoral expenses must, except when it is 
 - (a) a bill stating the particulars; and
 - (b) a receipt.
 
-[1993 No 87](../1993/87-electoral-act-1993.md#DLM307518) s [209](../1993/87-electoral-act-1993.md#DLM310302)
+1993 No 87 [s 209](../1993/87-electoral-act-1993.md#DLM310302)
 
 <a id="DLM94759"></a>
 
@@ -3481,28 +3415,28 @@ Every payment made in respect of any electoral expenses must, except when it is 
   - (i) the amount of that donation; and
   - (ii) the fact that it has been received anonymously.
 
-(2) Every return under subsection [(1)](#DLM94759) must be in the form prescribed in Schedule [2](#DLM95376) or to similar effect.
+(2) Every return under subsection (1) must be in the form prescribed in [Schedule 2](#DLM95376) or to similar effect.
 
 (3) If the candidate is outside New Zealand on the day on which the successful candidates are declared to be elected, the return must be transmitted by the candidate to the electoral officer within 21 days after the date of the candidate's return to New Zealand.
 
 (4) It is the duty of every electoral officer to ensure that this section is complied with.
 
-[1993 No 87](../1993/87-electoral-act-1993.md#DLM307518) s [210(1)-(3)](../1993/87-electoral-act-1993.md#DLM310304)
+1993 No 87 [s 210(1)–(3)](../1993/87-electoral-act-1993.md#DLM310304)
 
 <a id="DLM94760"></a>
 
 #### 110 Return to be open for public inspection
 
-The electoral officer must keep every return under section [109](#DLM94759) in the electoral officer's office, or at some other convenient place to be appointed by the chief executive of the local authority, for a period of 7 years after the date of the election to which it relates, and—
+The electoral officer must keep every return under [section 109](#DLM94759) in the electoral officer's office, or at some other convenient place to be appointed by the chief executive of the local authority, for a period of 7 years after the date of the election to which it relates, and—
 
 - (a) during that period the return must be open to inspection by any person; and
 - (b) at the expiry of that period the electoral officer must ensure that the return is destroyed.
 
-[1993 No 87](../1993/87-electoral-act-1993.md#DLM307518) s [211](../1993/87-electoral-act-1993.md#DLM310313)
+1993 No 87 [s 211](../1993/87-electoral-act-1993.md#DLM310313)
 
 <details><summary>Amendment history</summary>
 
-- Section 110 was amended, as from 25 December 2002, by section [35](../2002/85-local-electoral-amendment-act-2002.md#DLM181912) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “chief executive of the local authority, for a period of 7 years after the date of the election to which it relates” for the words “principal administrative officer of the local authority, for a period of 6 months after it has been received by the electoral officer”.
+- Section 110: amended, on 25 December 2002, by [section 35](../2002/85-local-electoral-amendment-act-2002.md#DLM181912) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -3512,37 +3446,37 @@ The electoral officer must keep every return under section [109](#DLM94759) in t
 
 (1) The total electoral expenses (inclusive of goods and services tax) of a candidate must not—
 
-- (a) exceed $3,500 if any local government area over which the election is held has a population smaller than 5000:
-- (b) exceed $7,000 if any local government area over which the election is held has a population smaller than 10 000 and larger than 4999:
-- (c) exceed $14,000 if any local government area over which the election is held has a population smaller than 20000 and larger than 9999:
-- (d) exceed $20,000 if any local government area over which the election is held has a population smaller than 40000 and larger than 19999:
-- (e) exceed $30,000 if any local government area over which the election is held has a population smaller than 60000 and larger than 39999:
-- (f) exceed $40,000 if any local government area over which the election is held has a population smaller than 80000 and larger than 59999:
-- (g) exceed $50,000 if any local government area over which the election is held has a population smaller than 100000 and larger than 79999:
-- (h) exceed $55,000 if any local government area over which the election is held has a population smaller than 150000 and larger than 99999:
-- (i) exceed $60,000 if any local government area over which the election is held has a population smaller than 250000 and larger than 149999:
-- (j) exceed $70,000 if any local government area over which the election is held has a population of 250000 or more.
+- (a) exceed $3,500 if any local government area over which the election is held has a population smaller than 5 000:
+- (b) exceed $7,000 if any local government area over which the election is held has a population smaller than 10 000 and larger than 4 999:
+- (c) exceed $14,000 if any local government area over which the election is held has a population smaller than 20 000 and larger than 9 999:
+- (d) exceed $20,000 if any local government area over which the election is held has a population smaller than 40 000 and larger than 19 999:
+- (e) exceed $30,000 if any local government area over which the election is held has a population smaller than 60 000 and larger than 39 999:
+- (f) exceed $40,000 if any local government area over which the election is held has a population smaller than 80 000 and larger than 59 999:
+- (g) exceed $50,000 if any local government area over which the election is held has a population smaller than 100 000 and larger than 79 999:
+- (h) exceed $55,000 if any local government area over which the election is held has a population smaller than 150 000 and larger than 99 999:
+- (i) exceed $60,000 if any local government area over which the election is held has a population smaller than 250 000 and larger than 149 999:
+- (j) exceed $70,000 if any local government area over which the election is held has a population of 250 000 or more.
 
-(2) Despite subsection [(1)](#DLM94762), if a candidate is a candidate for more than 1 election held at the same time, the total electoral expenses (inclusive of goods and services tax) of that candidate must not exceed the highest amount permitted under subsection [(1)](#DLM94762) in respect of any 1 of the elections for which the person is a candidate.
+(2) Despite subsection (1), if a candidate is a candidate for more than 1 election held at the same time, the total electoral expenses (inclusive of goods and services tax) of that candidate must not exceed the highest amount permitted under subsection (1) in respect of any one of the elections for which the person is a candidate.
 
-[1993 No 87](../1993/87-electoral-act-1993.md#DLM307518) s [213(2)](../1993/87-electoral-act-1993.md#DLM310318)
+1993 No 87 [s 213(2)](../1993/87-electoral-act-1993.md#DLM310318)
 
 <a id="DLM94763"></a>
 
 #### 112 Apportionment of electoral expenses
 
-(1) If any activity of the kind described in paragraphs (a) to (d) of the definition of the term **electoral activity** (as set out in section [104](#DLM94743)) is, in relation to a candidate at an election, carried on both before and within the applicable period before the close of polling day,—
+(1) If any activity of the kind described in paragraphs (a) to (d) of the definition of the term electoral activity (as set out in [section 104](#DLM94743)) is, in relation to a candidate at an election, carried on both before and within the applicable period before the close of polling day,—
 
 - (a) the expenses incurred in respect of the activity (being expenses incurred by or on behalf of the candidate) must be properly apportioned so that a fair proportion of those expenses is attributed to the carrying on of the activity in the applicable period before the close of polling day; and
 - (b) the fair proportion of those expenses are electoral expenses.
 
 (2) If any election activity relates exclusively to campaigns for the election of 2 or more candidates, any electoral expenses in respect of that electoral activity must be apportioned equitably in relation to each of those candidates.
 
-[1993 No 87](../1993/87-electoral-act-1993.md#DLM307518) ss [213(4)](../1993/87-electoral-act-1993.md#DLM310318), [214(1)](../1993/87-electoral-act-1993.md#DLM310331)
+1993 No 87 [ss 213(4)](../1993/87-electoral-act-1993.md#DLM310318), [214(1)](../1993/87-electoral-act-1993.md#DLM310331)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 25 December 2002, by section [36](../2002/85-local-electoral-amendment-act-2002.md#DLM181913) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the word “equitably” for the word “equally”.
+- Section 112(2): amended, on 25 December 2002, by [section 36](../2002/85-local-electoral-amendment-act-2002.md#DLM181913) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -3550,33 +3484,33 @@ The electoral officer must keep every return under section [109](#DLM94759) in t
 
 #### 113 Advertisements for candidates
 
-(1) No person may publish or cause to be published in any newspaper, periodical, notice, poster, pamphlet, handbill, billboard, or card, or broadcast or permit to be broadcast over any radio or television station, any advertisement that is used or appears to be used to promote or procure the election of a candidate at an election, unless subsection [(2)](#DLM94765) or subsection [(4)](#DLM94765) applies.
+(1) No person may publish or cause to be published in any newspaper, periodical, notice, poster, pamphlet, handbill, billboard, or card, or broadcast or permit to be broadcast over any radio or television station, any advertisement that is used or appears to be used to promote or procure the election of a candidate at an election, unless subsection (2) or subsection (4) applies.
 
-(2) A person may publish or cause or permit to be published an advertisement of the kind described in subsection [(1)](#DLM94765) if—
+(2) A person may publish or cause or permit to be published an advertisement of the kind described in subsection (1) if—
 
 - (a) the publication of that advertisement is authorised in writing by the candidate or the candidate's agent or, in the case of an advertisement relating to more than 1 candidate, the candidates or an agent acting for all of those candidates; and
 - (b) the advertisement contains a statement setting out the true name of the person or persons for whom or at whose direction it is published and the address of his or her place of residence or business.
 
 (3) A candidate is not responsible for an act committed by an agent without the consent or connivance of the candidate.
 
-(4) A person may publish or cause or permit to be published an advertisement of the kind described in subsection [(1)](#DLM94765) if—
+(4) A person may publish or cause or permit to be published an advertisement of the kind described in subsection (1) if—
 
 - (a) the publication of the advertisement is endorsed by an organisation or body representing residents or ratepayers in the community or district in which the advertisement is published; and
 - (b) the advertisement contains a statement setting out—
   - (i) the true name of the person or persons for whom or at whose direction it is published and the address of his or her residence or place of business; and
   - (ii) the true name of the organisation or body that has endorsed the publication of the advertisement and the address of the place of business of that organisation or body.
 
-(5) This section does not restrict the publication of any news or comments relating to an election in a newspaper or other periodical, or on the Internet, or in any other medium of electronic communication accessible by the public, or in a radio or television broadcast made by a broadcaster within the meaning of section [2](../1989/25-broadcasting-act-1989.md#DLM155371) of the [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364).
+(5) This section does not restrict the publication of any news or comments relating to an election in a newspaper or other periodical, or on the Internet, or in any other medium of electronic communication accessible by the public, or in a radio or television broadcast made by a broadcaster within the meaning of [section 2](../1989/25-broadcasting-act-1989.md#DLM155371) of the Broadcasting Act 1989.
 
-[1993 No 87](../1993/87-electoral-act-1993.md#DLM307518) s [221](../1993/87-electoral-act-1993.md#DLM310407)
+1993 No 87 [s 221](../1993/87-electoral-act-1993.md#DLM310407)
 
 <a id="DLM94766"></a>
 
 #### 114 Use of public money
 
-Sections [111](#DLM94762) and [112](#DLM94763) do not validate any use of public money that would otherwise be unlawful.
+[Sections 111](#DLM94762) and [112](#DLM94763) do not validate any use of public money that would otherwise be unlawful.
 
-[1993 No 87](../1993/87-electoral-act-1993.md#DLM307518) s [213(5)](../1993/87-electoral-act-1993.md#DLM310318)
+1993 No 87 [s 213(5)](../1993/87-electoral-act-1993.md#DLM310318)
 
 <a id="DLM94767"></a>
 
@@ -3603,11 +3537,11 @@ Sections [111](#DLM94762) and [112](#DLM94763) do not validate any use of public
 - (a) in a case where the member's office is the subject of an election, when the members elected at the next election come into office:
 - (b) in a case where provision is made by any enactment to fill a vacancy by appointment, when the member's successor comes into office.
 
-(2) Despite subsection [(1)(a)](#DLM94770), if a member's office is the subject of an election, and neither the member nor any other person is elected at the election to that office, the member vacates office at the same time as any other member of the local authority who is not re-elected at the election.
+(2) Despite subsection (1)(a), if a member's office is the subject of an election, and neither the member nor any other person is elected at the election to that office, the member vacates office at the same time as any other member of the local authority who is not re-elected at the election.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was inserted, as from 25 December 2002, by section [37](../2002/85-local-electoral-amendment-act-2002.md#DLM181914) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 116(2): added, on 25 December 2002, by [section 37](../2002/85-local-electoral-amendment-act-2002.md#DLM181914) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -3621,24 +3555,24 @@ Sections [111](#DLM94762) and [112](#DLM94763) do not validate any use of public
 
 (2) If a vacancy occurs in the office of a member of a local authority or in the office of an elected member of a community board 12 months or less than 12 months before the next triennial general election, the chief executive of the local authority concerned must notify the local authority or community board of the vacancy immediately.
 
-(3) On receiving notice under subsection [(2)](#DLM94773), the local authority or community board must, at its next meeting (other than an extraordinary meeting) or, if that is not practicable, at its next subsequent meeting (other than an extraordinary meeting), determine by resolution—
+(3) On receiving notice under subsection (2), the local authority or community board must, at its next meeting (other than an extraordinary meeting) or, if that is not practicable, at its next subsequent meeting (other than an extraordinary meeting), determine by resolution—
 
 - (a) that the vacancy will be filled by the appointment by the local authority or community board of a person named in the resolution who is qualified to be elected as a member; or
 - (b) that the vacancy is not to be filled.
 
 (4) If for any reason the person specified in the resolution is unavailable, or otherwise unable to be notified of the appointment, a further vacancy occurs in that office.
 
-(5) Despite subsection [(3)](#DLM94773), if the vacancy is for the office of Mayor, the vacancy must not be left unfilled but must be filled by appointment of 1 of the other members of the local authority as Mayor.
+(5) Despite subsection (3), if the vacancy is for the office of mayor, the vacancy must not be left unfilled but must be filled by appointment of one of the other members of the local authority as mayor.
 
-(6) If any member is appointed or elected to fill a vacancy in the office of Mayor,—
+(6) If any member is appointed or elected to fill a vacancy in the office of mayor,—
 
 - (a) the person is to be treated as having vacated the office of a member; and
-- (b) the vacancy in the office of a member is an extraordinary vacancy and this section and sections [118 to 120](#DLM94778) apply.
+- (b) the vacancy in the office of a member is an extraordinary vacancy and this section and [sections 118 to 120](#DLM94778) apply.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended, as from 25 December 2002, by section [38](../2002/85-local-electoral-amendment-act-2002.md#DLM181915) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “chief executive” for the words “principal administrative officer”.
-- Subsection (3) was amended, as from 7 July 2004, by section [15](../2004/62-local-electoral-amendment-act-2004.md#DLM303181) Local Electoral Amendment Act 2004 (2004 No 62) by substituting the words “meeting (other than an extraordinary meeting)” for the words “ordinary meeting” in both places where they occur.
+- Section 117(2): amended, on 25 December 2002, by [section 38](../2002/85-local-electoral-amendment-act-2002.md#DLM181915) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 117(3): amended, on 7 July 2004, by [section 15](../2004/62-local-electoral-amendment-act-2004.md#DLM303181) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
@@ -3646,11 +3580,11 @@ Sections [111](#DLM94762) and [112](#DLM94763) do not validate any use of public
 
 #### 117A Power to fill by appointment extraordinary vacancy in community board
 
-If a local authority, despite complying with section [120](#DLM94782), is unable to fill by election an extraordinary vacancy in the office of an elected member of a community board (being an extraordinary vacancy to which section [117(1)](#DLM94773) applies), the community board may (instead of having the local authority conduct a further election in accordance with section [120](#DLM94782)) determine by resolution that the vacancy will be filled by the appointment by the community board of a person named in the resolution who is qualified to be elected as a member.
+If a local authority, despite complying with [section 120](#DLM94782), is unable to fill by election an extraordinary vacancy in the office of an elected member of a community board (being an extraordinary vacancy to which [section 117(1)](#DLM94773) applies), the community board may (instead of having the local authority conduct a further election in accordance with section 120) determine by resolution that the vacancy will be filled by the appointment by the community board of a person named in the resolution who is qualified to be elected as a member.
 
 <details><summary>Amendment history</summary>
 
-- Section 117A was inserted, as from 25 December 2002, by section [39](../2002/85-local-electoral-amendment-act-2002.md#DLM181916) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 117A: inserted, on 25 December 2002, by [section 39](../2002/85-local-electoral-amendment-act-2002.md#DLM181916) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -3658,20 +3592,20 @@ If a local authority, despite complying with section [120](#DLM94782), is unable
 
 #### 118 Notice of intention to fill vacancy by appointment
 
-(1) If, under section [117(3)(a)](#DLM94773) or section [117A](#DLM94776), a local authority or community board resolves that a vacancy will be filled by the appointment of a person by the local authority or community board, it must immediately, unless the vacancy is for the office of Mayor, give public notice of—
+(1) If, under [section 117(3)(a)](#DLM94773) or [section 117A](#DLM94776), a local authority or community board resolves that a vacancy will be filled by the appointment of a person by the local authority or community board, it must immediately, unless the vacancy is for the office of mayor, give public notice of—
 
 - (a) the resolution; and
 - (b) the process or criteria by which the person named in the resolution was selected for appointment.
 
-(2) The local authority or community board must, at a meeting held not later than the expiry of the prescribed period, by resolution confirm the appointment described in the resolution under subsection [(1)](#DLM94778); and the person appointed is for all purposes to be treated as having been elected to fill the vacancy on the date on which that resolution is made.
+(2) The local authority or community board must, at a meeting held not later than the expiry of the prescribed period, by resolution confirm the appointment described in the resolution under subsection (1); and the person appointed is for all purposes to be treated as having been elected to fill the vacancy on the date on which that resolution is made.
 
-(3) For the purposes of subsection [(2)](#DLM94778), the **expiry of the prescribed period** is 30 days after the date of notification of the resolution under subsection [(1)](#DLM94778).
+(3) For the purposes of subsection (2), the **expiry of the prescribed period** is 30 days after the date of notification of the resolution under subsection (1).
 
 (4) If for any reason the person specified in the resolution is unavailable or otherwise unable to be confirmed in the appointment, a further vacancy occurs in that office.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 25 December 2002, by section [40](../2002/85-local-electoral-amendment-act-2002.md#DLM181918) Local Electoral Amendment Act 2002 (2002 No 85) by inserting the expression “or section 117A” after the expression “section 117(3)(a)”.
+- Section 118(1): amended, on 25 December 2002, by [section 40](../2002/85-local-electoral-amendment-act-2002.md#DLM181918) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -3679,7 +3613,7 @@ If a local authority, despite complying with section [120](#DLM94782), is unable
 
 #### 119 Notice of intention to leave vacancy unfilled
 
-If, under section [117(3)(b)](#DLM94773), a local authority or community board resolves not to fill a vacancy, it must immediately give public notice of its decision.
+If, under [section 117(3)(b)](#DLM94773), a local authority or community board resolves not to fill a vacancy, it must immediately give public notice of its decision.
 
 <a id="DLM94782"></a>
 
@@ -3690,12 +3624,12 @@ If, under section [117(3)(b)](#DLM94773), a local authority or community board r
 - (a) the chief executive of the local authority concerned must give notice of the vacancy to the electoral officer; and
 - (b) the election must be held not later than 82 days after the date on which the electoral officer receives notice of the vacancy, and the provisions of this Act and any regulations made under this Act apply accordingly and with any necessary modifications.
 
-(2) If an election is to be held under subsection [(1)](#DLM94782), an election must be held at the same time to fill every extraordinary vacancy on the local authority or community board—
+(2) If an election is to be held under subsection (1), an election must be held at the same time to fill every extraordinary vacancy on the local authority or community board—
 
 - (a) that is unfilled at the time the extraordinary vacancy occurred; or
 - (b) that is created after the extraordinary vacancy occurred and before the election commences.
 
-(3) If the electoral officer receives notice of an extraordinary vacancy to which subsection [(2)(b)](#DLM94782) refers before the commencement of voting at the election, the electoral officer may—
+(3) If the electoral officer receives notice of an extraordinary vacancy to which subsection (2)(b) refers before the commencement of voting at the election, the electoral officer may—
 
 - (a) countermand the notice previously given in respect of the election to fill the first-mentioned vacancy or vacancies; and
 - (b) give fresh notice appointing the polling day for an election to fill all the vacancies.
@@ -3706,7 +3640,7 @@ If, under section [117(3)(b)](#DLM94773), a local authority or community board r
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(a) was amended, as from 25 December 2002, by section [41](../2002/85-local-electoral-amendment-act-2002.md#DLM181919) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “chief executive” for the words “principal administrative officer”.
+- Section 120(1)(a): amended, on 25 December 2002, by [section 41](../2002/85-local-electoral-amendment-act-2002.md#DLM181919) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -3739,7 +3673,7 @@ Every person commits an offence, and is liable on summary conviction to a fine n
   - (iii) in any way contains or suggests any such direction or indication or other matter likely to influence how any person votes:
 - (c) prints, publishes, or distributes any instruction on the method of marking the voting document that differs in any material way from the instructions required by this Act or any regulations made under this Act to accompany the voting document.
 
-(2) Despite subsection [(1)(b)](#DLM94786), it is not an offence under that subsection to print, publish, distribute, or deliver a card or leaflet (not being an imitation voting document) on which is printed—
+(2) Despite subsection (1)(b), it is not an offence under that subsection to print, publish, distribute, or deliver a card or leaflet (not being an imitation voting document) on which is printed—
 
 - (a) the names of all or any of the candidates and the elective offices for which they are candidates (with or without the name of the organisations or groups to which those candidates are affiliated, and including those who are independent); and
 - (b) nothing else.
@@ -3764,12 +3698,12 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 - (e) obtains or has possession of any voting document, other than one issued to that person under this Act or any regulations made under this Act for the purpose of recording his or her vote, without authority:
 - (f) intentionally destroys, opens, or otherwise interferes with any ballot box or box or parcel of voting documents without authority.
 
-(2) Every person who commits an offence against subsection [(1)](#DLM94787) is liable on conviction on indictment,—
+(2) Every person who commits an offence against subsection (1) is liable on conviction on indictment,—
 
 - (a) in the case of an electoral officer or other electoral official, to imprisonment for a term not exceeding 2 years:
 - (b) in the case of any other person, to imprisonment for a term not exceeding 6 months.
 
-1976 No 144 s 56(1)-(3)
+1976 No 144 s 56(1)–(3)
 
 <a id="DLM94788"></a>
 
@@ -3790,9 +3724,9 @@ Every person commits an offence, and is liable on conviction on indictment to im
 
 - (a) gives, lends, agrees to give or lend, offers, promises, or promises to obtain any money or valuable consideration to or for any elector, or to or for any person on behalf of any elector, or to or for any other person, in order to induce any elector to vote or refrain from voting; or
 - (b) gives or obtains, agrees to give or obtain, offers, promises, or promises to obtain or to try to obtain any office or place of employment to or for any elector, or to or for any person on behalf of any elector, or to or for any other person, in order to induce the elector to vote or refrain from voting; or
-- (c) corruptly does any act referred to in paragraph [(a)](#DLM94789) or paragraph [(b)](#DLM94789) on account of an elector having voted or refrained from voting; or
-- (d) makes any gift, loan, offer, promise, or agreement referred to in paragraph [(a)](#DLM94789) or paragraph [(b)](#DLM94789) for, or with, any person in order to induce that person to obtain or try to obtain the election of any person or the vote of any elector; or
-- (e) upon or as a consequence of any gift, loan, offer, promise, or agreement referred to in paragraph [(a)](#DLM94789) or paragraph [(b)](#DLM94789), obtains, or tries to obtain, the election of any person or the vote of any elector; or
+- (c) corruptly does any act referred to in paragraph (a) or paragraph (b) on account of an elector having voted or refrained from voting; or
+- (d) makes any gift, loan, offer, promise, or agreement referred to in paragraph (a) or paragraph (b) for, or with, any person in order to induce that person to obtain or try to obtain the election of any person or the vote of any elector; or
+- (e) upon or as a consequence of any gift, loan, offer, promise, or agreement referred to in paragraph (a) or paragraph (b), obtains, or tries to obtain, the election of any person or the vote of any elector; or
 - (f) advances or pays, or causes to be paid, any money to or for the use of any other person, intending that that money or any part of it will be used for bribery at any election or poll; or
 - (g) knowingly pays or causes to be paid any money to any person in discharge or repayment of any money wholly or partly used for bribery at any election or poll.
 
@@ -3817,12 +3751,12 @@ Every person commits an offence, and is liable on conviction on indictment to im
 
 (2) Every holder of a licence under the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) commits the offence of treating who knowingly supplies any food, drink, entertainment, or provision—
 
-- (a) to any person, if the supply is demanded for 1 or more of the purposes specified in subsection [(1)](#DLM94790); or
+- (a) to any person, if the supply is demanded for 1 or more of the purposes specified in subsection (1); or
 - (b) to any person, whether an elector or not, for the purpose of obtaining the election of a candidate or affecting the result of a poll, and without receiving payment for it at the time when it is supplied.
 
 (3) Every elector who corruptly accepts or takes any such food, drink, entertainment, or provision also commits the offence of treating.
 
-(4) Despite subsections [(1) to (3)](#DLM94789), the provision of light refreshments after any meeting relating to an election or poll does not constitute the offence of treating.
+(4) Despite subsections (1) to (3), the provision of light refreshments after any meeting relating to an election or poll does not constitute the offence of treating.
 
 (5) Every person who commits the offence of treating is liable on conviction or indictment to imprisonment for a term not exceeding 2 years.
 
@@ -3843,7 +3777,7 @@ Every person commits an offence, and is liable on conviction on indictment to im
 
 (2) Every person who commits the offence of undue influence is liable on conviction on indictment to imprisonment for a term not exceeding 2 years.
 
-1976 No 144 s 59; [1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1976 No 144 s 59; 1997 No 13 [s 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM94792"></a>
 
@@ -3857,7 +3791,7 @@ Every person commits an offence, and is liable on conviction on indictment to im
 
 (2) Every person who commits the offence of personation is liable on conviction on indictment to imprisonment for a term not exceeding 2 years.
 
-1976 No 144 s 60; [1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1976 No 144 s 60; 1997 No 13 [s 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM94793"></a>
 
@@ -3885,7 +3819,7 @@ Every person commits an offence, and is liable on conviction on indictment to im
 
 (5) Every person commits an offence who contravenes or fails to comply with this section.
 
-(6) Every person who commits an offence against subsection [(5)](#DLM94793) is liable on summary conviction to imprisonment for a term not exceeding 6 months.
+(6) Every person who commits an offence against subsection (5) is liable on summary conviction to imprisonment for a term not exceeding 6 months.
 
 1976 No 144 s 62
 
@@ -3898,9 +3832,9 @@ Every person commits an offence, and is liable on conviction on indictment to im
 - (a) makes known for what candidate or candidates or for which proposal any particular voter has voted for or against, except as provided by this Act or regulations made under this Act; or
 - (b) before the close of voting, makes known the state of the election or poll or gives or pretends to give any information by which the state of the election or poll may be known.
 
-(2) Subsection [(1)(b)](#DLM94794) does not prevent an electoral officer from disclosing the total number of voting documents so far returned at an election or poll at any time during the voting period.
+(2) Subsection (1)(b) does not prevent an electoral officer from disclosing the total number of voting documents so far returned at an election or poll at any time during the voting period.
 
-(3) A person who commits an offence against subsection [(1)](#DLM94794) is liable on summary conviction to a fine—
+(3) A person who commits an offence against subsection (1) is liable on summary conviction to a fine—
 
 - (a) not exceeding $5,000 for an electoral officer or deputy electoral officer:
 - (b) not exceeding $2,000 for any other person.
@@ -3919,11 +3853,11 @@ Every electoral officer, deputy electoral officer, or other electoral official c
 
 <a id="DLM94797"></a>
 
-#### 132 Payments in breach of section [105](#DLM94755)
+#### 132 Payments in breach of section 105
 
-(1) Every person commits an offence who makes a payment in contravention of section [105](#DLM94755).
+(1) Every person commits an offence who makes a payment in contravention of [section 105](#DLM94755).
 
-(2) Every person who commits an offence against subsection [(1)](#DLM94797) is liable on summary conviction to a fine not exceeding $5,000.
+(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $5,000.
 
 <a id="DLM94798"></a>
 
@@ -3931,9 +3865,9 @@ Every electoral officer, deputy electoral officer, or other electoral official c
 
 (1) Every candidate commits an offence who fails to transmit a return of electoral expenses in the prescribed form to the electoral officer within the prescribed period.
 
-(2) Every person who commits an offence against subsection [(1)](#DLM94797) is liable on summary conviction to a fine not exceeding $1,000 and, if he or she has been elected, to a further fine not exceeding $400 for every day on which he or she continues to act until the return is transmitted.
+(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $1,000 and, if he or she has been elected, to a further fine not exceeding $400 for every day on which he or she continues to act until the return is transmitted.
 
-1993 No 87 s [210(4)](../1993/87-electoral-act-1993.md#DLM310304)
+1993 No 87 [s 210(4)](../1993/87-electoral-act-1993.md#DLM310304)
 
 <a id="DLM94799"></a>
 
@@ -3948,16 +3882,15 @@ Every electoral officer, deputy electoral officer, or other electoral official c
 
 <a id="DLM95300"></a>
 
-#### 135 Unauthorised expenditure
+#### 135 Unauthorised advertisements
 
-(1) Every person commits an offence who wilfully contravenes section [113(1)](#DLM94765).
+(1) Every person commits an offence who wilfully contravenes [section 113(1)](#DLM94765).
 
-(2) Every person who commits an offence against subsection [(1)](#DLM95300) is liable on summary conviction to a fine not exceeding $1,000.
+(2) Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $1,000.
 
 <details><summary>Amendment history</summary>
 
-- This Act (apart from section 135) was brought into force, as from 1 July 2001, by clause [2](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49290) Local Electoral Act Commencement Order 2001 (SR 2001/144).
-- Section 135 was substituted, as from 25 December 2002, by section [42(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181920) Local Electoral Amendment Act 2002 (2002 No 85). *See* section [42(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181920) [Local Electoral Amendment Act 2002](../2002/85-local-electoral-amendment-act-2002.md#DLM179983) (2002 No 85) which brings section 135 into force, as from 25 December 2002, despite section [2](#DLM93305) of this Act.
+- Section 135: substituted, on 25 December 2002, by [section 42(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181920) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -3988,15 +3921,15 @@ In any proceedings for an offence in relation to any voting documents or other o
 - (a) receives a written complaint that an offence under this Part has been committed; or
 - (b) believes for any other reason that an offence under this Part may have been committed,—
 
-the electoral officer must report that matter to the police together with the results of any enquiries made by the electoral officer that he or she considers appropriate.
+the electoral officer must report that matter to the Police together with the results of any enquiries made by the electoral officer that he or she considers appropriate.
 
-(2) Subsection [(1)](#DLM95306) does not prevent any person from reporting an alleged offence to the police.
+(2) Subsection (1) does not prevent any person from reporting an alleged offence to the Police.
 
-(3) Despite subsection [(1)](#DLM95306), an electoral officer is not required to report the failure by a candidate at an election to file the return required by section [109(1)](#DLM94759) within the period prescribed in section [109](#DLM94759), if the candidate files that return promptly after being required by the electoral officer to file the return.
+(3) Despite subsection (1), an electoral officer is not required to report the failure by a candidate at an election to file the return required by [section 109(1)](#DLM94759) within the period prescribed in section 109, if the candidate files that return promptly after being required by the electoral officer to file the return.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was inserted, as from 25 December 2002, by section [43](../2002/85-local-electoral-amendment-act-2002.md#DLM181922) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 138(3): added, on 25 December 2002, by [section 43](../2002/85-local-electoral-amendment-act-2002.md#DLM181922) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -4008,17 +3941,19 @@ the electoral officer must report that matter to the police together with the re
 
 #### 138A Special provision in relation to certain elections to fill extraordinary vacancies and certain polls
 
-(1) Despite section [19ZF(3)](#DLM93934), section [33(3)](#DLM93995), and section [120(1)](#DLM94782),—
+(1) Despite [section 19ZF(3)](#DLM93934), [section 33(3)](#DLM93995), and [section 120(1)](#DLM94782),—
 
-- (a) if an electoral officer receives a notice under section [19ZC(5)](#DLM93928), section [19ZD(4)](#DLM93930), section [30(4)](#DLM93985), section [31(3)](#DLM93989), or section [120(1)(a)](#DLM94782) in the period that begins on 28 September in any year and ends with the close of 20 November in that year, the polling day for the poll under section [19ZF](#DLM93934) or section [33](#DLM93995), or for the election under section [120(1)](#DLM94782), must be a day not earlier than 10 February in the following year; and
-- (b) if an electoral officer receives a notice under section [19ZC(5)](#DLM93928), section [19ZD(4)](#DLM93930), section [30(4)](#DLM93985), section [31(3)](#DLM93989), or section [120(1)(a)](#DLM94782) in the period that begins on 21 November in any year and ends with the close of 15 December in that year, the polling day for the poll under section [19ZF](#DLM93934) or section [33](#DLM93995), or for the election under section [120(1)](#DLM94782), must be a day not earlier than 7 March in the following year; and
-- (c) if an electoral officer receives a notice under section [19ZC(5)](#DLM93928), section [19ZD(4)](#DLM93930), section [30(4)](#DLM93985), section [31(3)](#DLM93989), or section [120(1)(a)](#DLM94782) in the period that begins on 16 December in any year and ends with the close of 12 January in the following year, the polling day for the poll under section [19ZF](#DLM93934) or section [33](#DLM93995), or for the election under section [120(1)](#DLM94782), must be a day not earlier than 4 April in that following year.
+- (a) if an electoral officer receives a notice under [section 19ZC(5)](#DLM93928), [section 19ZD(4)](#DLM93930), [section 30(4)](#DLM93985), [section 31(3)](#DLM93989), or [section 120(1)(a)](#DLM94782) in the period that begins on 28 September in any year and ends with the close of 20 November in that year, the polling day for the poll under section 19ZF or section 33, or for the election under section 120(1), must be a day not earlier than 10 February in the following year; and
+- (b) if an electoral officer receives a notice under [section 19ZC(5)](#DLM93928), [section 19ZD(4)](#DLM93930), [section 30(4)](#DLM93985), [section 31(3)](#DLM93989), or [section 120(1)(a)](#DLM94782) in the period that begins on 21 November in any year and ends with the close of 15 December in that year, the polling day for the poll under [section 19ZF](#DLM93934) or [section 33](#DLM93995), or for the election under section 120(1), must be a day not earlier than 7 March in the following year; and
+- (c) if an electoral officer receives a notice under [section 19ZC(5)](#DLM93928), [section 19ZD(4)](#DLM93930), [section 30(4)](#DLM93985), [section 31(3)](#DLM93989), or [section 120(1)(a)](#DLM94782) in the period that begins on 16 December in any year and ends with the close of 12 January in the following year, the polling day for the poll under [section 19ZF](#DLM93934) or [section 33](#DLM93995), or for the election under section 120(1), must be a day not earlier than 4 April in that following year.
 
-(2) In any case to which paragraph [(a)](#DLM95309) or paragraph [(b)](#DLM95309) or paragraph [(c)](#DLM95309) of subsection (1) applies, the requirements of this Act apply as if the notice referred to in the paragraph had been received by the electoral officer on the last day of the period specified in that paragraph.
+(2) In any case to which paragraph (a) or paragraph (b) or paragraph (c) of subsection (1) applies, the requirements of this Act apply as if the notice referred to in the paragraph had been received by the electoral officer on the last day of the period specified in that paragraph.
+
+1976 No 144 s 50(1)
 
 <details><summary>Amendment history</summary>
 
-- Section 138A was inserted, as from 25 December 2002, by section [44](../2002/85-local-electoral-amendment-act-2002.md#DLM181923) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 138A: inserted, on 25 December 2002, by [section 44](../2002/85-local-electoral-amendment-act-2002.md#DLM181923) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -4029,7 +3964,7 @@ the electoral officer must report that matter to the police together with the re
 (1) The Governor-General may, by Order in Council, make regulations—
 
 - (a) prescribing the powers and duties of electoral officers or other electoral officials, either generally or in relation to any specified class of election or poll or in relation to any specified election or specified poll:
-- (b) authorising the use of 1 or both electoral systems in elections and polls, or any specified class of election or poll, or any specified election or poll, describing each authorised electoral system, and prescribing conditions, standards, performance measures, and forms for the operation of that system:
+- (b) authorising the use of one or both electoral systems in elections and polls, or any specified class of election or poll, or any specified election or poll, describing each authorised electoral system, and prescribing conditions, standards, performance measures, and forms for the operation of that system:
 - (c) authorising the use of 1 or more voting methods in elections and polls, or any specified class of election or poll, or any specified election or poll, describing each authorised voting method, and prescribing conditions, standards, performance measures, and forms for the operation of that method:
 - (d) prescribing conditions, standards, performance measures, procedures, and forms for the operation of special voting:
 - (e) authorising the use of special procedures for the casting of votes by any specified class of person, including (without limitation) persons with specified disabilities, and persons living or travelling overseas or living in remote locations:
@@ -4038,20 +3973,20 @@ the electoral officer must report that matter to the police together with the re
 - (h) prescribing standards, performance measures, procedures, and forms for the conduct of elections or polls, or any specified class of election or poll, or any specified election or poll, and regulating the conduct of those elections or polls:
 - (i) regulating the conduct of electoral officers, deputy electoral officers, other electoral officials, scrutineers, candidates, voters, electors, and any other person, at elections or polls, or at any specified class of election or poll, or at any specified election or poll:
 - (j) prescribing forms required for the purposes of this Act or in connection with the enrolment of electors or in connection with any election or poll:
-- (k) prescribing offences in respect of the contravention of, or non compliance with, any regulations made under this Act:
+- (k) prescribing offences in respect of the contravention of, or non-compliance with, any regulations made under this Act:
 - (l) prescribing penalties for offences against regulations made under this Act, not exceeding a fine of $2,000:
-- (la) regulating (in any way that is not inconsistent with Part [1A](#DLM93461) and Schedule [1A](#DLM95358)) the method of determining membership and the basis of election of local authorities:
+- (la) regulating (in any way that is not inconsistent with [Part 1A](#DLM93461) and [Schedule 1A](#DLM95358)) the method of determining membership and the basis of election of local authorities:
 - (m) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-(2) Regulations may not be made under subsection [(1)(c)](#DLM95311) authorising the use of a voting method (other than booth voting or postal voting or a combination of both methods) unless the Minister advises that he or she is satisfied that the voting method to be authorised for use will be able to operate in a manner consistent with the principles described in section [4](#DLM93308).
+(2) Regulations may not be made under subsection (1)(c) authorising the use of a voting method (other than booth voting or postal voting or a combination of both methods) unless the Minister advises that he or she is satisfied that the voting method to be authorised for use will be able to operate in a manner consistent with the principles described in [section 4](#DLM93308).
 
-(3) The Minister may not give the advice referred to in subsection [(2)](#DLM95311) unless he or she has first consulted with those organisations or bodies that the Minister considers to be representative of organisations or persons likely to be substantially affected by the regulations.
+(3) The Minister may not give the advice referred to in subsection (2) unless he or she has first consulted with those organisations or bodies that the Minister considers to be representative of organisations or persons likely to be substantially affected by the regulations.
 
 1976 No 144 s 123
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(la) was inserted, as from 25 December 2002, by section [45](../2002/85-local-electoral-amendment-act-2002.md#DLM181925) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 139(1)(la): inserted, on 25 December 2002, by [section 45](../2002/85-local-electoral-amendment-act-2002.md#DLM181925) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -4059,7 +3994,7 @@ the electoral officer must report that matter to the police together with the re
 
 #### 140 Powers and duties of electoral officers
 
-Regulations made under section [139(1)(a)](#DLM95311) may include (without limitation) provision for the following:
+Regulations made under [section 139(1)(a)](#DLM95311) may include (without limitation) provision for the following:
 
 - (a) 2 or more electoral officers to undertake specified duties or exercise specified powers in relation to the same election or poll:
 - (b) 1 or more electoral officers to issue directions to other electoral officers in relation to a specified class of election or poll, or any specified election or poll:
@@ -4069,10 +4004,10 @@ Regulations made under section [139(1)(a)](#DLM95311) may include (without limit
 
 #### 140A Electoral systems
 
-Regulations made under section [139(1)(b)](#DLM95311) may include (without limitation) provisions—
+Regulations made under [section 139(1)(b)](#DLM95311) may include (without limitation) provisions—
 
 - (a) authorising or requiring 1 counting program to be used for the purpose of implementing the New Zealand method of counting single transferable votes or authorising more than 1 counting program or authorising a class of counting programs to be used for that purpose:
-- (ab) for the purposes of assisting programmers and certifiers to perform the duties imposed by sections [19AA](#DLM93457) and [19AB](#DLM93459), describing the technical processes involved in the implementation of the New Zealand method of counting single transferable votes:
+- (ab) for the purposes of assisting programmers and certifiers to perform the duties imposed by [sections 19AA](#DLM93457) and [19AB](#DLM93459), describing the technical processes involved in the implementation of the New Zealand method of counting single transferable votes:
 - (b) regulating the certification of 1 or more counting programs or any class of counting programs for the purpose of implementing the New Zealand method of counting single transferable votes:
 - (c) regulating the operating environment in which any counting program can be used for the purpose of implementing the New Zealand method of counting single transferable votes:
 - (d) regulating the way in which any other computer program can be used for the purposes of an election or poll under this Act:
@@ -4080,8 +4015,8 @@ Regulations made under section [139(1)(b)](#DLM95311) may include (without limit
 
 <details><summary>Amendment history</summary>
 
-- Section 140A was inserted, as from 25 December 2002, by section [46](../2002/85-local-electoral-amendment-act-2002.md#DLM181926) Local Electoral Amendment Act 2002 (2002 No 85).
-- Paragraph (ab) was inserted, as from 7 July 2004, by section [16](../2004/62-local-electoral-amendment-act-2004.md#DLM303182) Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 140A: inserted, on 25 December 2002, by [section 46](../2002/85-local-electoral-amendment-act-2002.md#DLM181926) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 140A(ab): inserted, on 7 July 2004, by [section 16](../2004/62-local-electoral-amendment-act-2004.md#DLM303182) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
@@ -4089,7 +4024,7 @@ Regulations made under section [139(1)(b)](#DLM95311) may include (without limit
 
 #### 141 Voting methods
 
-Regulations made under section [139(1)(c)](#DLM95311) may include (without limitation) provisions prohibiting or regulating the use of the same or different voting methods for different elections or polls, or elections and polls,—
+Regulations made under [section 139(1)(c)](#DLM95311) may include (without limitation) provisions prohibiting or regulating the use of the same or different voting methods for different elections or polls, or elections and polls,—
 
 - (a) that are conducted—
   - (i) at the same or similar times; or
@@ -4101,7 +4036,7 @@ Regulations made under section [139(1)(c)](#DLM95311) may include (without limit
 
 #### 142 Electoral rolls
 
-Regulations made under section [139(1)(f)](#DLM95311) may include (without limitation)—
+Regulations made under [section 139(1)(f)](#DLM95311) may include (without limitation)—
 
 - (a) provision for different forms of electoral rolls for different classes of local government areas, including (without limitation) divided local government areas, and local government areas containing 1 or more communities:
 - (b) requirements for residential electors or ratepayer electors, or any class of residential elector or ratepayer elector, to complete and deliver specified information (whether as a condition of enrolment or otherwise):
@@ -4114,11 +4049,11 @@ Regulations made under section [139(1)(f)](#DLM95311) may include (without limit
 
 #### 143 Conduct of elections and polls
 
-(1) Regulations made under section [139(1)(h)](#DLM95311) may include (without limitation)—
+(1) Regulations made under [section 139(1)(h)](#DLM95311) may include (without limitation)—
 
 - (a) provisions—
   - (i) prescribing the method of conducting elections to fill extraordinary vacancies, and requiring any other class of election to be held using that method:
-  - (ii) varying the method of conducting polls prescribed in this Act if the poll is conducted under section [18](#DLM93452) or section [19](#DLM93454):
+  - (ii) varying the method of conducting polls prescribed in this Act if the poll is conducted under [section 18](#DLM93452) or [section 19](#DLM93454):
 - (b) provisions regulating—
   - (i) the nomination of candidates:
   - (ii) candidate profile statements:
@@ -4133,7 +4068,7 @@ Regulations made under section [139(1)(f)](#DLM95311) may include (without limit
   - (xi) the declaration of the result of the election or poll:
 - (c) provisions authorising or requiring electoral officers to publish, display, or distribute in the prescribed manner neutral information designed to assist voters to exercise an informed vote at polls conducted under this Act.
 
-(2) Without limiting the powers conferred by section [139(1)(h)](#DLM95311), different provision may be made for the matters referred to in subsection [(1)(b)](#DLM95319) in respect of—
+(2) Without limiting the powers conferred by [section 139(1)(h)](#DLM95311), different provision may be made for the matters referred to in subsection (1)(b) in respect of—
 
 - (a) each electoral system:
 - (b) each voting method:
@@ -4143,7 +4078,7 @@ Regulations made under section [139(1)(f)](#DLM95311) may include (without limit
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b)(x) was amended, as from 7 July 2004, by section [17](../2004/62-local-electoral-amendment-act-2004.md#DLM303183) Local Electoral Amendment Act 2004 (2004 No 62) by omitting the word “official”.
+- Section 143(1)(b)(x): amended, on 7 July 2004, by [section 17](../2004/62-local-electoral-amendment-act-2004.md#DLM303183) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
@@ -4151,20 +4086,19 @@ Regulations made under section [139(1)(f)](#DLM95311) may include (without limit
 
 #### 144 Transitional regulations
 
-Without limiting the powers conferred by section [139](#DLM95311), the Governor-General may, by Order in Council, make regulations—
+<details><summary>Amendment history</summary>
 
-- (a) prescribing transitional provisions concerning the coming into force of this Act or any of its provisions, which may be in addition to or in place of the transitional provisions of this Part:
-- (b) to facilitate the bringing into force of any regulations made under this Act:
-- (c) providing that, subject to such conditions as may be specified in the regulations, during a specified transitional period,—
-  - (i) specified provisions of this Act (including definitions) do not apply:
-  - (ii) specified terms have the meanings given to them by the regulations:
-  - (iii) specified provisions repealed or amended or revoked by this Act are to continue to apply.
+- Section 144: repealed, on 1 July 2002, by [section 145](#DLM95322).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM95322"></a>
 
-#### 145 Expiry of section [144](#DLM95321)
+#### 145 Expiry of section 144
 
-Section [144](#DLM95321) expires on the close of 30 June 2002 and on the close of that date is repealed.
+[Section 144](#DLM95321) expires on the close of 30 June 2002 and on the close of that date is repealed.
 
 <a id="DLM95323"></a>
 
@@ -4172,7 +4106,7 @@ Section [144](#DLM95321) expires on the close of 30 June 2002 and on the close o
 
 (1) The Local Government (Electoral) Regulations 1992 (SR 1992/62) are to be treated as regulations made under this Act.
 
-(2) The regulations specified in subsection [(1)](#DLM95323) may be amended from time to time under the corresponding empowering provision (if any) in this Act or (if there is no corresponding provision in this Act), as if this section contained the relevant empowering provision (as it read immediately before the commencement of this section).
+(2) The regulations specified in subsection (1) may be amended from time to time under the corresponding empowering provision (if any) in this Act or (if there is no corresponding provision in this Act), as if this section contained the relevant empowering provision (as it read immediately before the commencement of this section).
 
 <a id="DLM95324"></a>
 
@@ -4182,9 +4116,9 @@ Section [144](#DLM95321) expires on the close of 30 June 2002 and on the close o
 
 (2) If an electoral officer of a local authority conducts an election or poll using the services of any electoral official employed by or engaged by or on behalf of another local authority, the local authority for whom the election or poll is conducted must pay to the local authority whose employees or contractors have provided services the reasonable costs and expenses incurred by that local authority, as agreed by or on behalf of the local authorities concerned.
 
-(3) Any dispute about the amount to be paid under subsection [(2)](#DLM95324) must be determined by the Auditor-General after any inquiry that the Auditor-General thinks fit.
+(3) Any dispute about the amount to be paid under subsection (2) must be determined by the Auditor-General after any inquiry that the Auditor-General thinks fit.
 
-(4) The decision of the Auditor-General under subsection [(3)](#DLM95324) is final and binding on the local authorities concerned.
+(4) The decision of the Auditor-General under subsection (3) is final and binding on the local authorities concerned.
 
 (5) Nothing in this section limits the provisions of any other Act.
 
@@ -4194,7 +4128,7 @@ Section [144](#DLM95321) expires on the close of 30 June 2002 and on the close o
 
 #### 148 Validation of irregularities
 
-(1) The Governor-General may, by Order in Council published in the *Gazette*, do any of the things described in subsection [(2)](#DLM95325) if—
+(1) The Governor-General may, by Order in Council published in the *Gazette*, do any of the things described in subsection (2) if—
 
 - (a) anything is omitted to be done at the time required by or under this Act or any regulations made under this Act; or
 - (b) anything cannot be done at the time required by or under this Act or any regulations made under this Act; or
@@ -4209,15 +4143,15 @@ Section [144](#DLM95321) expires on the close of 30 June 2002 and on the close o
 - (c) to validate anything irregularly done in matter of form; or
 - (d) to make such other provision for the case as he or she thinks fit.
 
-1976 No 144 s 122; [1997 No 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1976 No 144 s 122; 1997 No 53 [s 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM95326"></a>
 
-#### 149 Amendments to section [101ZQ](../1974/66-local-government-act-1974.md#DLM417913) of [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531)
+#### 149 Amendments to section 101ZQ of Local Government Act 1974
 
 <details><summary>Amendment history</summary>
 
-- Section 149 was repealed, as from 25 December 2002, by section [53(c)](../2002/85-local-electoral-amendment-act-2002.md#DLM181940) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 149: repealed, on 25 December 2002, by [section 53(c)](../2002/85-local-electoral-amendment-act-2002.md#DLM181940) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -4225,37 +4159,33 @@ Section [144](#DLM95321) expires on the close of 30 June 2002 and on the close o
 
 <a id="DLM95328"></a>
 
-#### 150 Amendment to Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
+#### 150 Amendment to Schedule 2 of New Zealand Public Health and Disability Act 2000
 
-Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) is amended by inserting after clause [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), the following clause:
-
-> #### 9A Elections in 2004 and subsequently to be conducted using Single Transferable Voting
->
-> The elections of DHBs to be held at the triennial general election in 2004 and at every subsequent triennial general election must be conducted by the Single Transferable Voting electoral system (STV) using Meek's method of counting votes.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md).*
 
 <a id="DLM95330"></a>
 
 #### 151 Amendments to other enactments
 
-The enactments set out in Schedule [3](#DLM95378) are amended in the manner set out in that schedule.
+The enactments set out in [Schedule 3](#DLM95378) are amended in the manner set out in that schedule.
 
 <a id="DLM95331"></a>
 
 #### 152 Repeals and revocations
 
-(1) The enactments set out in Part [1](#DLM95801) of Schedule 4 are repealed.
+(1) The enactments set out in [Part 1](#DLM95801) of Schedule 4 are repealed.
 
-(2) The regulations set out in Part [2](#DLM95809) of Schedule 4 are revoked.
+(2) The regulations set out in [Part 2](#DLM95809) of Schedule 4 are revoked.
 
 <a id="DLM95332"></a>
 
 #### 153 Transitional provisions relating to electoral systems
 
-Sections [27 to 35](#DLM93969) (which relate to electoral systems for elections and polls) do not apply to the triennial general election to be held on 13 October 2001 or to any poll taken in conjunction with that election, and that election (and any poll taken in conjunction with that election), and any election to fill an extraordinary vacancy held before the triennial general election in October 2004, must be conducted using the First Past the Post electoral system.
+[Sections 27 to 35](#DLM93969) (which relate to electoral systems for elections and polls) do not apply to the triennial general election to be held on 13 October 2001 or to any poll taken in conjunction with that election, and that election (and any poll taken in conjunction with that election), and any election to fill an extraordinary vacancy held before the triennial general election in October 2004, must be conducted using the First Past the Post electoral system.
 
 <details><summary>Amendment history</summary>
 
-- Section 153 was amended, as from 25 December 2002, by section [47](../2002/85-local-electoral-amendment-act-2002.md#DLM181928) Local Electoral Amendment Act 2002 (2002 No 85) by inserting the words “, and any election to fill an extraordinary vacancy held before the triennial general election in October 2004,” after the words “(and any poll taken in conjunction with that election)”.
+- Section 153: amended, on 25 December 2002, by [section 47](../2002/85-local-electoral-amendment-act-2002.md#DLM181928) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -4265,13 +4195,13 @@ Sections [27 to 35](#DLM93969) (which relate to electoral systems for elections 
 
 (1) Every person who, immediately before the commencement of this Act, was the returning officer for a local authority is, without further appointment, the electoral officer for that local authority.
 
-(2) Despite section [14(2)](#DLM93446) and subsection [(1)](#DLM95334), a person who becomes an electoral officer by operation of subsection [(1)](#DLM95334) must complete a declaration of the appropriate kind as soon as practicable after the commencement of this section.
+(2) Despite [section 14(2)](#DLM93446) and subsection (1), a person who becomes an electoral officer by operation of subsection (1) must complete a declaration of the appropriate kind as soon as practicable after the commencement of this section.
 
 <a id="DLM95335"></a>
 
 #### 155 Transitional provisions relating to electoral rolls
 
-Sections [38 to 51](#DLM94308) (which relate to electoral rolls) do not apply to the triennial general election to be held on 13 October 2001 or to any poll taken in conjunction with that election.
+[Sections 38 to 51](#DLM94308) (which relate to electoral rolls) do not apply to the triennial general election to be held on 13 October 2001 or to any poll taken in conjunction with that election.
 
 <a id="DLM95336"></a>
 
@@ -4284,10 +4214,10 @@ Sections [38 to 51](#DLM94308) (which relate to electoral rolls) do not apply to
 
 (2) For the purposes of the triennial general election and any poll to be held on 13 October 2001:
 
-- (a) section 7BA of the Local Elections and Polls Act 1976 applies as if, after the words “[Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531)” in subsection (1), there appeared the words “or, as the case requires, section [23](#DLM93948) of the Local Electoral Act 2001”:
-- (b) section 7BB of the Local Elections and Polls Act 1976 applies as if, after the words “[Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531)” in subsection (1)(a), there appeared the words “or, as the case requires, section [24](#DLM93949) of the Local Electoral Act 2001”:
-- (c) section 7BE of the Local Elections and Polls Act 1976 applies as if, after the words “[Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531)” in subsection (1), there appeared the words “or, as the case requires, section [24](#DLM93949) of the Local Electoral Act 2001”:
-- (d) section 7BF of the Local Elections and Polls Act 1976 applies as if, after the words “[Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531)” in subsection (1), there appeared the words “or, as the case requires, section [24](#DLM93949) of the Local Electoral Act 2001”.
+- (a) section 7BA of the Local Elections and Polls Act 1976 applies as if, after the words “[Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531)” in subsection (1), there appeared the words “or, as the case requires, [section 23](#DLM93948) of the Local Electoral Act 2001”:
+- (b) section 7BB of the Local Elections and Polls Act 1976 applies as if, after the words “Local Government Act 1974” in subsection (1)(a), there appeared the words “or, as the case requires, [section 24](#DLM93949) of the Local Electoral Act 2001”:
+- (c) section 7BE of the Local Elections and Polls Act 1976 applies as if, after the words “Local Government Act 1974” in subsection (1), there appeared the words “or, as the case requires, section 24 of the Local Electoral Act 2001”:
+- (d) section 7BF of the Local Elections and Polls Act 1976 applies as if, after the words “Local Government Act 1974” in subsection (1), there appeared the words “or, as the case requires, section 24 of the Local Electoral Act 2001”.
 
 (3) For the purposes of the triennial general election and any poll to be held on 13 October 2001, section 7H of the Local Elections and Polls Act 1976 applies as if,—
 
@@ -4296,13 +4226,13 @@ Sections [38 to 51](#DLM94308) (which relate to electoral rolls) do not apply to
 
 (4) For the purposes of the triennial general election and any poll to be held on 13 October 2001, section 111 of the Local Elections and Polls Act 1976 applies as if,—
 
-- (a) for the words “sections [22](#DLM93947) and [107](#DLM94757) of this Act”, which appear in subsection (1), there were substituted the words “section [70](#DLM94376) of the Local Electoral Act 2001”; and
+- (a) for the words “[sections 22](#DLM93947) and [107](#DLM94757) of this Act”, which appear in subsection (1), there were substituted the words “[section 70](#DLM94376) of the Local Electoral Act 2001”; and
 - (b) for the words “4 o'clock in the afternoon of the 43rd day”, which appear in subsection (1), there were substituted the words “4 o'clock in the afternoon of 31 August 2001”; and
-- (c) for the words “paragraph (b) or paragraph (c) of section 37 of this Act”, which appear in subsection (2), there were substituted the words “section [20(2)](#DLM93945) or section [21](#DLM93946) of the Local Electoral Act 2001”.
+- (c) for the words “paragraph (b) or paragraph (c) of section 37 of this Act”, which appear in subsection (2), there were substituted the words “[section 20(2)](#DLM93945) or [section 21](#DLM93946) of the Local Electoral Act 2001”.
 
 (5) For the purposes of the triennial general election and any poll to be held on 13 October 2001, any power or duty conferred on the principal administrative officer of a local authority by sections 7B to 7K of the Local Elections and Polls Act 1976 may instead be exercised by the electoral officer of that authority.
 
-(6) This section overrides section [151](#DLM95330).
+(6) This section overrides [section 151](#DLM95330).
 
 <a id="DLM95337"></a>
 
@@ -4310,7 +4240,7 @@ Sections [38 to 51](#DLM94308) (which relate to electoral rolls) do not apply to
 
 For the purposes of the triennial general election and any poll to be held on 13 October 2001,—
 
-- (a) sections [75 to 77](#DLM94385) do not apply to voting documents:
+- (a) [sections 75 to 77](#DLM94385) do not apply to voting documents:
 - (b) sections 25 and 25A of the Local Elections and Polls Act 1976 apply to the voting documents to be used at the election and any poll, and those sections and the provisions referred to in those sections apply—
   - (i) as if every reference to a “voting paper” or “voting papers” were a reference to a “voting document” or “voting documents”, as the case may require; and
   - (ii) with any modifications specified in regulations made under this Act; and
@@ -4324,37 +4254,19 @@ s 5
 
 <details><summary>Amendment history</summary>
 
-- The heading to Schedule 1 was amended, as from 25 December 2002, by section [48(1)(a)](../2002/85-local-electoral-amendment-act-2002.md#DLM181929) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “**New Zealand method of counting single transferable votes**” for the words “**Meek's method of counting votes**”.
-- Schedule 1 was amended, as from 25 December 2002, by section [48(1)(b)](../2002/85-local-electoral-amendment-act-2002.md#DLM181929) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “*New Zealand method of counting single transferable votes*” for the words “*Meek's method of counting votes*” wherever they appear.
-- Schedule 1 was amended, as from 25 December 2002, by section [48(1)(c)](../2002/85-local-electoral-amendment-act-2002.md#DLM181929) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “the New Zealand method of counting single transferable votes” for the words “Meek's method of counting votes” wherever they appear.
-- Clause 1A was inserted, as from 25 December 2002, by section [48(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181929) Local Electoral Amendment Act 2002 (2002 No 85).
-- The heading above clause 7 was repealed, as from 25 December 2002, by section [48(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181929) Local Electoral Amendment Act 2002 (2002 No 85). It previously read “General description of Meek's method of counting votes”.
-- Clause 7 was repealed, as from 25 December 2002, by section [48(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181929) Local Electoral Amendment Act 2002 (2002 No 85).
-- The heading above clause 8 was inserted, as from 25 December 2002, by section [48(4)](../2002/85-local-electoral-amendment-act-2002.md#DLM181929) Local Electoral Amendment Act 2002 (2002 No 85).
-- Clause 8 was substituted, as from 25 December 2002, by section [48(4)](../2002/85-local-electoral-amendment-act-2002.md#DLM181929) Local Electoral Amendment Act 2002 (2002 No 85).
-- Clause 9 was amended, as from 25 December 2002, by section [48(5)(a)](../2002/85-local-electoral-amendment-act-2002.md#DLM181929) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “counting program” for the words “computer program”.
-- Clause 9 was amended, as from 25 December 2002, by section [48(5)(b)](../2002/85-local-electoral-amendment-act-2002.md#DLM181929) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “required modifications” for the words “authorised modifications”.
-- Clause 10 was amended, as from 25 December 2002, by section [48(6)(a)](../2002/85-local-electoral-amendment-act-2002.md#DLM181929) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “counting program” for the words “computer program”.
-- Clause 10 was amended, as from 25 December 2002, by section [48(6)(b)](../2002/85-local-electoral-amendment-act-2002.md#DLM181929) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “required modifications” for the words “authorised modifications”.
-- Clause 11 was amended, as from 25 December 2002, by section [48(7)(a)](../2002/85-local-electoral-amendment-act-2002.md#DLM181929) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “counting programs” for the words “computer programs”.
-- Clause 11 was amended, as from 25 December 2002, by section [48(7)(b)](../2002/85-local-electoral-amendment-act-2002.md#DLM181929) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “any or all of the modifications required” for the words “any or all of the modifications authorised”.
-- Clause 13(2) was inserted, as from 25 December 2002, by section [48(8)](../2002/85-local-electoral-amendment-act-2002.md#DLM181929) Local Electoral Amendment Act 2002 (2002 No 85).
-- Clause 13A was inserted, as from 25 December 2002, by section [48(9)](../2002/85-local-electoral-amendment-act-2002.md#DLM181929) Local Electoral Amendment Act 2002 (2002 No 85).
-- Clause 14(1) was amended, as from 25 December 2002, by section [48(10)](../2002/85-local-electoral-amendment-act-2002.md#DLM181929) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “beginning to count the votes” for the words “commencing the official count”.
-- Clause 18(1) was amended, as from 25 December 2002, by section [48(11)](../2002/85-local-electoral-amendment-act-2002.md#DLM181929) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words “Before beginning to count the votes” for the words “Before commencing the official count”.
-- Schedule 1 was repealed, as from 7 July 2004, by section [18](../2004/62-local-electoral-amendment-act-2004.md#DLM303184) Local Electoral Amendment Act 2004 (2004 No 62).
+- Schedule 1: repealed, on 7 July 2004, by [section 18](../2004/62-local-electoral-amendment-act-2004.md#DLM303184) of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 </details>
 
 <a id="DLM95358"></a>
 
-## Schedule 1A Provisions relating to Maori wards and Maori constituencies
+## Schedule 1A Provisions relating to Māori wards and Māori constituencies
 
-s [19ZH](#DLM93938)
+[s 19ZH](#DLM93938)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1A was inserted, as from 25 December 2002, by section [49](../2002/85-local-electoral-amendment-act-2002.md#DLM181935) Local Electoral Amendment Act 2002 (2002 No 85).
+- Schedule 1A: inserted, on 25 December 2002, by [section 49](../2002/85-local-electoral-amendment-act-2002.md#DLM181935) of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 </details>
 
@@ -4362,55 +4274,55 @@ s [19ZH](#DLM93938)
 
 #### 1 Review of representation arrangements for election of territorial authority
 
-(1) If, for the purposes of a triennial general election, a district of a territorial authority (being a district that is not already divided into 1 or more Maori wards) is required to be divided into 1 or more Maori wards, the territorial authority must, in the year immediately before the year in which the triennial general election is to be held, but not later than 31 August in the year immediately before the year in which the triennial general election is to be held, make a determination under section [19H](#DLM93477).
+(1) If, for the purposes of a triennial general election, a district of a territorial authority (being a district that is not already divided into 1 or more Māori wards) is required to be divided into 1 or more Māori wards, the territorial authority must, in the year immediately before the year in which the triennial general election is to be held, but not later than 31 August in the year immediately before the year in which the triennial general election is to be held, make a determination under [section 19H](#DLM93477).
 
-(2) That determination must be made as if the territorial authority were required by section [19H](#DLM93477) to determine by resolution, in accordance with Part [1A](#DLM93461),—
+(2) That determination must be made as if the territorial authority were required by [section 19H](#DLM93477) to determine by resolution, in accordance with [Part 1A](#DLM93461),—
 
 - (a) the proposed number of members of the territorial authority (other than the mayor); and
 - (b) whether—
-  - (i) all of the proposed members of the territorial authority (other than the mayor) are to be separately elected by the electors of 1 or more Maori wards and the electors of 1 or more general wards; or
-  - (ii) some of the proposed members of the territorial authority (other than the mayor) are to be elected by the electors of the district as a whole and some to be elected separately by the electors of 1 or more Maori wards and 1 or more general wards, and, if so, what number of members are to be elected by electors of the district as a whole, and what number are to be elected separately.
-- (c) the proposed number of members of the territorial authority to be elected by the electors of 1 or more Maori wards; and
+  - (i) all of the proposed members of the territorial authority (other than the mayor) are to be separately elected by the electors of 1 or more Māori wards and the electors of 1 or more general wards; or
+  - (ii) some of the proposed members of the territorial authority (other than the mayor) are to be elected by the electors of the district as a whole and some to be elected separately by the electors of 1 or more Māori wards and 1 or more general wards, and, if so, what number of members are to be elected by electors of the district as a whole, and what number are to be elected separately.
+- (c) the proposed number of members of the territorial authority to be elected by the electors of 1 or more Māori wards; and
 - (d) the proposed number of members of the territorial authority to be elected by electors of 1 or more general wards; and
 - (e) the proposed name and the proposed boundaries of each ward; and
-- (f) the number of members proposed to be elected by the electors of each Maori ward; and
+- (f) the number of members proposed to be elected by the electors of each Māori ward; and
 - (g) the number of members proposed to be elected by the electors of each general ward.
 
-(3) This clause does not limit section [19B(1)](#DLM93465).
+(3) This clause does not limit [section 19B(1)](#DLM93465).
 
-2001 No 1 (L) s [5](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85390)
+2001 No 1 (L) [s 5](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85390)
 
 <a id="DLM95361"></a>
 
-#### 2 Calculation of number of Maori and general ward members
+#### 2 Calculation of number of Māori and general ward members
 
-(1) The number of members to be elected by the electors of 1 or more Maori wards of the district of a territorial authority (**Maori ward members**) is to be determined in accordance with the following formula:
+(1) The number of members to be elected by the electors of 1 or more Māori wards of the district of a territorial authority (**Māori ward members**) is to be determined in accordance with the following formula:
 
 ![Image](35-local-electoral-act-2001/act_nzl_pub.2002_085_bdy_s.55_gph.9_v1.jpg)
 
 where—
 
-- (nmm) is the number of Maori ward members
-- (mepd) is the Maori electoral population of the district
+- (nmm) is the number of Māori ward members
+- (mepd) is the Māori electoral population of the district
 - (gepd) is the general electoral population of the district
-- (nm) is the proposed number of members of the territoria authority (other than the mayor).
+- (nm) is the proposed number of members of the territorial authority (other than the mayor).
 
-(2) If a determination is made under clause [1(2)(b)(ii)](#DLM95360), the definition of **nm** in the formula must be applied as if for the words “proposed number of members of the territorial authority (other than the mayor)” there were substituted the words “proposed number of members of the territorial authority (other than the mayor and the members to be elected by electors of the district as a whole)”.
+(2) If a determination is made under [clause 1(2)(b)(ii)](#DLM95360), the definition of nm in the formula must be applied as if for the words “proposed number of members of the territorial authority (other than the mayor)” there were substituted the words “proposed number of members of the territorial authority (other than the mayor and the members to be elected by electors of the district as a whole)”.
 
-(3) If the number of the Maori ward members (other than the mayor) calculated under subclause [(1)](#DLM95361) includes a fraction, the fraction must be disregarded unless it exceeds a half. If the fraction exceeds a half, the number of Maori ward members must be the next whole number above the number that includes the fraction.
+(3) If the number of the Māori ward members (other than the mayor) calculated under subclause (1) includes a fraction, the fraction must be disregarded unless it exceeds a half. If the fraction exceeds a half, the number of Māori ward members must be the next whole number above the number that includes the fraction.
 
-(4) The number of members to be elected by the electors of 1 or more general wards is to be determined by subtracting from the proposed number of members of the territorial authority (other than the mayor, or, if the case requires, other than the mayor and the members of the territorial authority to be elected by electors of the district as a whole) the number of Maori ward members, as calculated under subclauses [(1)](#DLM95361) and [(3)](#DLM95361).
+(4) The number of members to be elected by the electors of 1 or more general wards is to be determined by subtracting from the proposed number of members of the territorial authority (other than the mayor, or, if the case requires, other than the mayor and the members of the territorial authority to be elected by electors of the district as a whole) the number of Māori ward members, as calculated under subclauses (1) and (3).
 
-(5) Despite Part [1A](#DLM93461) and the provisions of this schedule, if the number of Maori ward members, as determined in accordance with the method of calculation in this clause, is zero (because the number of Maori ward members as so determined is a fraction of the whole number 1 that does not exceed one half),—
+(5) Despite [Part 1A](#DLM93461) and the provisions of this schedule, if the number of Māori ward members, as determined in accordance with the method of calculation in this clause, is zero (because the number of Māori ward members as so determined is a fraction of the whole number 1 that does not exceed one half),—
 
-- (a) the district must not be divided into 1 or more Maori wards and 1 or more general wards:
-- (b) the provisions of clauses [1](#DLM95360), [5](#DLM95372), and [6](#DLM95373) of this schedule must not be applied for the purposes of any determination under section [19H](#DLM93477) or section [19R](#DLM93497).
+- (a) the district must not be divided into 1 or more Māori wards and 1 or more general wards:
+- (b) the provisions of [clauses 1](#DLM95360), [5](#DLM95372), and [6](#DLM95373) of this schedule must not be applied for the purposes of any determination under [section 19H](#DLM93477) or [section 19R](#DLM93497).
 
-2001 No 1 (L) s [6](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85392)
+2001 No 1 (L) [s 6](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85392)
 
 <details><summary>Amendment history</summary>
 
-- Subclause (5) was amended, as from 28 June 2006, by section [5(1)](../2006/25-local-electoral-amendment-act-2006.md#DLM373906) Local Electoral Amendment Act 2006 (2006 No 25) by omitting the word “other”.
+- Schedule 1A clause 2(5): amended, on 28 June 2006, by [section 5(1)](../2006/25-local-electoral-amendment-act-2006.md#DLM373906) of the Local Electoral Amendment Act 2006 (2006 No 25).
 
 </details>
 
@@ -4418,48 +4330,48 @@ where—
 
 #### 3 Review of representation arrangements for election of regional council
 
-(1) If, for the purposes of a triennial general election, a region of a regional council (being a region that is not already divided into 1 or more Maori constituencies) is required to be divided into 1 or more Maori constituencies, the regional council must, in the year immediately before the year in which the triennial general election is to be held, but not later than 31 August in the year immediately before the year in which the triennial general election is to be held, make a determination under section [19I](#DLM93479).
+(1) If, for the purposes of a triennial general election, a region of a regional council (being a region that is not already divided into 1 or more Māori constituencies) is required to be divided into 1 or more Māori constituencies, the regional council must, in the year immediately before the year in which the triennial general election is to be held, but not later than 31 August in the year immediately before the year in which the triennial general election is to be held, make a determination under [section 19I](#DLM93479).
 
-(2) That determination must be made as if the regional council were required by section [19I](#DLM93479) to determine by resolution, in accordance with Part [1A](#DLM93461),—
+(2) That determination must be made as if the regional council were required by [section 19I](#DLM93479) to determine by resolution, in accordance with [Part 1A](#DLM93461),—
 
 - (a) the proposed number of members of the regional council; and
-- (b) the proposed number of members of the regional council to be elected by the electors of 1 or more Maori constituencies; and
+- (b) the proposed number of members of the regional council to be elected by the electors of 1 or more Māori constituencies; and
 - (c) the proposed number of members of the regional council to be elected by electors of 1 or more general constituencies; and
 - (d) the proposed name and the proposed boundaries of each constituency; and
-- (e) the number of members proposed to be elected by the electors of each Maori constituency; and
+- (e) the number of members proposed to be elected by the electors of each Māori constituency; and
 - (f) the number of members proposed to be elected by the electors of each general constituency.
 
-2001 No 1 (L) s [5](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85390)
+2001 No 1 (L) [s 5](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85390)
 
 <a id="DLM95367"></a>
 
-#### 4 Calculation of number of Maori and general constituency members
+#### 4 Calculation of number of Māori and general constituency members
 
-(1) The number of members to be elected by the electors of 1 or more Maori constituencies of a regional council (**Maori constituency members**) is to be determined in accordance with the following formula:
+(1) The number of members to be elected by the electors of 1 or more Māori constituencies of a regional council (**Māori constituency members**) is to be determined in accordance with the following formula:
 
 ![Image](35-local-electoral-act-2001/act_nzl_pub.2002_085_bdy_s.55_gph.10_v1.jpg)
 
 where—
 
-- (nmm) is the number of Maori constituency members
-- (mepr) is the Maori electoral population of the region
+- (nmm) is the number of Māori constituency members
+- (mepr) is the Māori electoral population of the region
 - (gepr) is the general electoral population of the region
-- (nm) is the proposed number of members of the regional council
+- (nm) is the proposed number of members of the regional council.
 
-(2) If the number of the Maori constituency members calculated under subclause [(1)](#DLM95367) includes a fraction, the fraction must be disregarded unless it exceeds a half. If the fraction exceeds a half, the number of Maori constituency members must be the next whole number above the number that includes the fraction.
+(2) If the number of the Māori constituency members calculated under subclause (1) includes a fraction, the fraction must be disregarded unless it exceeds a half. If the fraction exceeds a half, the number of Māori constituency members must be the next whole number above the number that includes the fraction.
 
-(3) The number of members to be elected by the electors of 1 or more general constituencies is to be determined by subtracting from the proposed number of members of the regional council the number of Maori constituency members, as calculated under subclauses [(1)](#DLM95367) and [(2)](#DLM95367).
+(3) The number of members to be elected by the electors of 1 or more general constituencies is to be determined by subtracting from the proposed number of members of the regional council the number of Māori constituency members, as calculated under subclauses (1) and (2).
 
-(4) Despite Part [1A](#DLM93461) and the provisions of this schedule, if the number of Maori constituency members, as determined in accordance with the method of calculation in this clause, is zero (because the number of Maori constituency members as so determined is a fraction of the whole number 1 that does not exceed one half),—
+(4) Despite [Part 1A](#DLM93461) and the provisions of this schedule, if the number of Māori constituency members, as determined in accordance with the method of calculation in this clause, is zero (because the number of Māori constituency members as so determined is a fraction of the whole number 1 that does not exceed one half),—
 
-- (a) the region must not be divided into 1 or more Maori constituencies and 1 or more general constituencies:
-- (b) the provisions of clauses [3](#DLM95366), [5](#DLM95372), and [6](#DLM95373) of this schedule must not be applied for the purposes of any determination under section [19I](#DLM93479) or section [19R](#DLM93497).
+- (a) the region must not be divided into 1 or more Māori constituencies and 1 or more general constituencies:
+- (b) the provisions of [clauses 3](#DLM95366), [5](#DLM95372), and [6](#DLM95373) of this schedule must not be applied for the purposes of any determination under [section 19I](#DLM93479) or [section 19R](#DLM93497).
 
-2001 No 1 (L) s [6](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85392)
+2001 No 1 (L) [s 6](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85392)
 
 <details><summary>Amendment history</summary>
 
-- Subclause (4) was amended, as from 28 June 2006, by section [5(12)](../2006/25-local-electoral-amendment-act-2006.md#DLM373906) Local Electoral Amendment Act 2006 (2006 No 25) by omitting the word “other”.
+- Schedule 1A clause 4(4): amended, on 28 June 2006, by [section 5(2)](../2006/25-local-electoral-amendment-act-2006.md#DLM373906) of the Local Electoral Amendment Act 2006 (2006 No 25).
 
 </details>
 
@@ -4467,28 +4379,28 @@ where—
 
 #### 5 Relationship with other provisions
 
-(1) In exercising its powers and duties under sections [19H to 19U](#DLM93477), and sections [19W to 19Y](#DLM93908), a territorial authority or regional council or, as the case may require, the Commission must ensure that any proposal, revised proposal, or determination made under any of those sections is,—
+(1) In exercising its powers and duties under [sections 19H to 19U](#DLM93477), and [sections 19W to 19Y](#DLM93908), a territorial authority or regional council or, as the case may require, the Commission must ensure that any proposal, revised proposal, or determination made under any of those sections is,—
 
-- (a) in the case of a territorial authority, consistent with the calculations required by clause [2](#DLM95361); and
-- (b) in the case of a regional council, consistent with the result of the calculations required by clause [4](#DLM95367).
+- (a) in the case of a territorial authority, consistent with the calculations required by [clause 2](#DLM95361); and
+- (b) in the case of a regional council, consistent with the result of the calculations required by [clause 4](#DLM95367).
 
-(2) If it is proposed to alter the proposed number of members of a territorial authority or regional council at any time after that number is first determined in accordance with clause [1](#DLM95360) or clause [3](#DLM95366), the territorial authority or regional council or, as the case may require, the Commission must again make, in accordance with the method of calculation specified in clause [2](#DLM95361) or the method of calculation specified in clause [4](#DLM95367), as the case may require, the determinations required by clause [1](#DLM95360) or clause [3](#DLM95366).
+(2) If it is proposed to alter the proposed number of members of a territorial authority or regional council at any time after that number is first determined in accordance with [clause 1](#DLM95360) or [clause 3](#DLM95366), the territorial authority or regional council or, as the case may require, the Commission must again make, in accordance with the method of calculation specified in [clause 2](#DLM95361) or the method of calculation specified in [clause 4](#DLM95367), as the case may require, the determinations required by clause 1 or clause 3.
 
-(3) Subclause [(2)](#DLM95372) does not limit subclause [(1)](#DLM95372).
+(3) Subclause (2) does not limit subclause (1).
 
-[2001 No 1 (L)](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85359) s [7](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85396)
+2001 No 1 (L) [s 7](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85396)
 
 <a id="DLM95373"></a>
 
 #### 6 Supplementary provisions regarding wards, constituencies, and boundaries
 
-In determining the number of wards and the boundaries of Maori wards, and the number of constituencies and the boundaries of Maori constituencies, a territorial authority or regional council or, as the case may require, the Commission must, in addition to satisfying the requirements of section [19T](#DLM93901) or section [19U](#DLM93903),—
+In determining the number of wards and the boundaries of Māori wards, and the number of constituencies and the boundaries of Māori constituencies, a territorial authority or regional council or, as the case may require, the Commission must, in addition to satisfying the requirements of [section 19T](#DLM93901) or [section 19U](#DLM93903),—
 
-- (a) ensure, to the extent that is reasonably practicable and is consistent with the requirements of paragraph [(b)](#DLM95373), that—
-  - (i) the ratio of members to Maori electoral population in each Maori ward produces a variance of no more than plus or minus 10% (if 2 or more Maori wards for the district are proposed); and
-  - (ii) the ratio of members to Maori electoral population in each Maori constituency produces a variance of no more than plus or minus 10% (if 2 or more Maori constituencies for the region are proposed):
+- (a) ensure, to the extent that is reasonably practicable and is consistent with the requirements of paragraph (b), that—
+  - (i) the ratio of members to Māori electoral population in each Māori ward produces a variance of no more than plus or minus 10% (if 2 or more Māori wards for the district are proposed); and
+  - (ii) the ratio of members to Māori electoral population in each Māori constituency produces a variance of no more than plus or minus 10% (if 2 or more Māori constituencies for the region are proposed):
 - (b) have regard to—
-  - (i) the boundaries of any existing Maori electoral district; and
+  - (i) the boundaries of any existing Māori electoral district; and
   - (ii) communities of interest and tribal affiliations.
 
 <a id="DLM95374"></a>
@@ -4497,359 +4409,326 @@ In determining the number of wards and the boundaries of Maori wards, and the nu
 
 (1) The Government Statistician must, at the request of a territorial authority or regional council or, if appropriate, the Commission, supply the territorial authority or regional council or the Commission with a certificate—
 
-- (a) specifying the Maori electoral population for the district or region; and
+- (a) specifying the Māori electoral population for the district or region; and
 - (b) the general electoral population of the district or region.
 
-(2) The numbers included in the certificate must be derived from information contained in the most recent report of the Government Statistician to the Surveyor-General and to the other members of the Representation Commission made under section [35(6)](../1993/87-electoral-act-1993.md#DLM308195) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518).
+(2) The numbers included in the certificate must be derived from information contained in the most recent report of the Government Statistician to the Surveyor-General and to the other members of the Representation Commission made under [section 35(6)](../1993/87-electoral-act-1993.md#DLM308195) of the Electoral Act 1993.
 
-(3) A certificate issued under subclause [(1)](#DLM95374) is conclusive evidence of the information contained in that certificate.
+(3) A certificate issued under subclause (1) is conclusive evidence of the information contained in that certificate.
 
-[2001 No 1 (L)](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85359) s [9](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85701)
+2001 No 1 (L) [s 9](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85701)
 
 <a id="DLM95375"></a>
 
-#### 8 This schedule to be read with [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) or [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) and other provisions of this Act
+#### 8 This schedule to be read with Local Government Act 1974 or Local Government Act 2002 and other provisions of this Act
 
-(1) This schedule is to be read in conjunction with the provisions of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) or the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) and the other provisions of this Act, and the provisions of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) or the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) and the other provisions of this Act and the provisions of any regulations made under either the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) or the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) or this Act apply accordingly and with any necessary modifications.
+(1) This schedule is to be read in conjunction with the provisions of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) or the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) and the other provisions of this Act, and the provisions of the Local Government Act 1974 or the Local Government Act 2002 and the other provisions of this Act and the provisions of any regulations made under either the Local Government Act 1974 or the Local Government Act 2002 or this Act apply accordingly and with any necessary modifications.
 
-(2) However, if there is any inconsistency between the provisions of this schedule and any provisions of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) or the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) or of this Act or of any regulations made under the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) or the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) or this Act, this schedule prevails.
+(2) However, if there is any inconsistency between the provisions of this schedule and any provisions of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) or the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) or of this Act or of any regulations made under the Local Government Act 1974 or the Local Government Act 2002 or this Act, this schedule prevails.
 
-[2001 No 1 (L)](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85359) s [4](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85385)
+2001 No 1 (L) [s 4](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85385)
 
 <a id="DLM95376"></a>
 
 ## Schedule 2 Return of electoral expenses and electoral donations
 
-s [109](#DLM94759)
+[s 109](#DLM94759)
 
-###### Under section [109](#DLM94759) of the Local Electoral Act 2001
+Under [section 109](#DLM94759) of the Local Electoral Act 2001
 
-|  |
-| --- |
-| I, A.B, a candidate at the election held on the \_\_\_\_  day of \_\_\_\_  20 \_\_\_\_ , make the following return of all electoral expenses incurred by me or on my behalf at the election and of all electoral donations made to me or to any person on my behalf. |
-| ELECTORAL EXPENSES |
-| (*Here set out separately the name and description of every person or body of persons to whom or which any sum was paid, and the reason for which it was paid. Sums paid for radio broadcasting, television broadcasting, newspaper advertising, posters, pamphlets, etc, must be set out separately and under separate headings.*) |
-| ELECTORAL DONATIONS |
-| (*Here set out the name and description of every person or body of persons from whom or which any donation (whether of money or of the equivalent of money or of goods or services or of a combination of those things) of a sum or value of more than $1,000 (such amount being inclusive of any goods and services tax and of a series of donations made by or on behalf of any one person that aggregate more than $1,000 (inclusive of any goods and services tax)) was received by the candidate or by any other person on the candidate's behalf for use by or on behalf of the candidate in the campaign for his or her election. The amount of each donation received is to be set out separately. If a donation of a sum of more than $1,000 was received from an anonymous person, the amount of the donation must be stated and the fact that the person who made the donation is anonymous must also be stated.*) |
-| Dated at \_\_\_\_  this \_\_\_\_  day of \_\_\_\_  20 \_\_\_\_ . |
-| A.B. |
+I, AB, a candidate at the election held on the \_\_\_\_  day of \_\_\_\_  20 \_\_\_\_ , make the following return of all electoral expenses incurred by me or on my behalf at the election and of all electoral donations made to me or to any person on my behalf.
+
+###### **Electoral expenses**
+
+\[*Here set out separately the name and description of every person or body of persons to whom or which any sum was paid, and the reason for which it was paid. Sums paid for radio broadcasting, television broadcasting, newspaper advertising, posters, pamphlets, etc, must be set out separately and under separate headings.*\]
+
+###### **Electoral donations**
+
+\[*Here set out the name and description of every person or body of persons from whom or which any donation (whether of money or of the equivalent of money or of goods or services or of a combination of those things) of a sum or value of more than $1,000 (such amount being inclusive of any goods and services tax and of a series of donations made by or on behalf of any one person that aggregate more than $1,000 (inclusive of any goods and services tax)) was received by the candidate or by any other person on the candidate's behalf for use by or on behalf of the candidate in the campaign for his or her election. The amount of each donation received is to be set out separately. If a donation of a sum of more than $1,000 was received from an anonymous person, the amount of the donation must be stated and the fact that the person who made the donation is anonymous must also be stated.*\]
+
+Dated at \_\_\_\_  this \_\_\_\_  day of \_\_\_\_  20 \_\_\_\_ .
+
+AB
 
 <a id="DLM95378"></a>
 
 ## Schedule 3 Enactments amended
 
-s [151](#DLM95330)
+[s 151](#DLM95330)
 
-<a id="DLM95379"></a>
+<a id="DLM2032603"></a>
 
-### 1 Acts amended
+### Part 1 Acts amended
 
-<a id="DLM95380"></a>
+<a id="DLM2032604"></a>
 
-###### [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) (1993 No 87)
+#### Electoral Act 1993 (1993 No 87)
 
-Omit from section [113(1)](../1993/87-electoral-act-1993.md#DLM309174) the words “principal administrative officer” and substitute the words “electoral officer”.
+*Amendment(s) incorporated in the [Act(s)](../1993/87-electoral-act-1993.md#DLM309174)*.
 
-Repeal section [113(6)](../1993/87-electoral-act-1993.md#DLM309174) and substitute:
+<a id="DLM2615944"></a>
 
-> - (6) If an electoral officer requires specified information for any purpose other than a purpose specified in subsection (1), and the latest information already available to the electoral officer is not suitable for the purpose, the electoral officer may make a special request to the Chief Registrar for the information, which must be supplied subject to, and in accordance with, any regulations made under section 267.
+#### Goods and Services Tax Act 1985 (1985 No 141)
 
-Repeal section [113(9)](../1993/87-electoral-act-1993.md#DLM309174) and substitute:
+*Amendment(s) incorporated in the Act(s).*
 
-> - (9) If an electoral official of a local authority (as defined in section 5 of the Local Electoral Act 2001) acting on behalf of that local authority wishes to obtain, for the purposes of compiling a roll of electors for the local authority and for no other purpose, any specified information, the Chief Registrar may, in accordance with regulations made under this Act, give that electoral official, on payment of the prescribed fee, a computer-compiled list or electronic storage medium containing that information.
+<a id="DLM2032605"></a>
 
-Omit from section [113(9A)](../1993/87-electoral-act-1993.md#DLM309174) the words “Any officer” and substitute the words “Any electoral official”.
+#### Human Rights Act 1993 (1993 No 82)
 
-Omit from section [113(10)](../1993/87-electoral-act-1993.md#DLM309174) the words “the principal administrative officer” and substitute the words “an electoral officer or electoral official”.
+*Amendment(s) incorporated in the [Act(s)](../1993/82-human-rights-act-1993.md#DLM304497)*.
 
-Repeal sections [274 to 281](../1993/87-electoral-act-1993.md#DLM310808).
+<a id="DLM2032606"></a>
 
-<a id="DLM95381"></a>
+#### Income Tax Act 1994 (1994 No 164)
 
-###### [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) (1993 No 82)
+*Amendment(s) incorporated in the Act(s).*
 
-Omit from section [31(c)](../1993/82-human-rights-act-1993.md#DLM304497) the expression “Local Elections and Polls Act 1976” and substitute the expression “Local Electoral Act 2001”.
+<a id="DLM2032607"></a>
 
-<a id="DLM95382"></a>
+#### Legal Services Act 2000 (2000 No 42)
 
-###### Income Tax Act 1994 (1994 No 164)
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)*.
 
-<a id="DLM95383"></a>
+<a id="DLM2032608"></a>
 
-###### [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) (2000 No 42)
+#### Local Government Act 1974 (1974 No 66)
 
-Omit from section [7(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) the expression “Local Elections and Polls Act 1976” and substitute the expression “Local Electoral Act 2001”.
+*Amendment(s) incorporated in the [Act(s)](../1974/66-local-government-act-1974.md#DLM415539)*.
 
-<a id="DLM95384"></a>
+<a id="DLM2032609"></a>
 
-###### [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) (1974 No 66)
+#### New Zealand Public Health and Disability Act 2000 (2000 No 91)
 
-Omit from the definition of **elector** in section [2(1)](../1974/66-local-government-act-1974.md#DLM415539) the words “section 101F of this Act” and substitute the words “section 23 or section 24 of the Local Electoral Act 2001”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)*.
 
-Repeal the definition of **general election** in section [2(1)](../1974/66-local-government-act-1974.md#DLM415539) and substitute:
+<a id="DLM2032610"></a>
 
-> **general election** means the triennial general election or a general election of members of a territorial authority or regional council held under the Local Electoral Act 2001
+#### Privacy Act 1993 (1993 No 28)
 
-.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)*.
 
-Omit from section [37ZZZE(3)](../1974/66-local-government-act-1974.md#DLM417139) the expression “Local Elections and Polls Act 1976” and substitute the expression “Local Electoral Act 2001”.
+<a id="DLM2032611"></a>
 
-Omit from section [37ZZZF](../1974/66-local-government-act-1974.md#DLM417146) the words “Returning Officer” wherever they appear and substitute in each case the words “electoral officer”.
+#### Public Works Act 1981 (1981 No 35)
 
-Repeal section [37ZZZG](../1974/66-local-government-act-1974.md#DLM417152) and substitute:
+*Amendment(s) incorporated in the [Act(s)](../1981/35-public-works-act-1981.md#DLM48175)*.
 
-> #### 37ZZZG Official result of poll
->
-> In addition to complying with section 86 of the Local Electoral Act 2001, the electoral officer must,—
->
-> - (a) when declaring the official result of the poll, state the total number of electors on the roll or rolls compiled for the purpose of the poll; and
-> - (b) as soon as practicable after declaring the result, notify the Secretary and Commission of that result.
+<a id="DLM2032612"></a>
 
-Repeal sections [101F](../1974/66-local-government-act-1974.md#DLM417675), [101G](../1974/66-local-government-act-1974.md#DLM417679), [101GA](../1974/66-local-government-act-1974.md#DLM417684), [101O](../1974/66-local-government-act-1974.md#DLM417814), [101Q(1)](../1974/66-local-government-act-1974.md#DLM417820), [101R](../1974/66-local-government-act-1974.md#DLM417825), and [101W](../1974/66-local-government-act-1974.md#DLM417840).
+#### Sale of Liquor Act 1989 (1989 No 63)
 
-Omit from section [101Q(2)](../1974/66-local-government-act-1974.md#DLM417820) the words “such mayor or chairperson” and substitute the words “Mayor or Chairperson of a territorial authority or regional council”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)*.
 
-Repeal section [101ZB(2)](../1974/66-local-government-act-1974.md#DLM417857) and substitute:
+<a id="DLM2032613"></a>
 
-> - (2) Sections 117 to 120 of the Local Electoral Act 2001 apply to every extraordinary vacancy.
+#### Summary Proceedings Act 1957 (1957 No 87)
 
-Repeal sections [101ZC](../1974/66-local-government-act-1974.md#DLM417862), [101ZD](../1974/66-local-government-act-1974.md#DLM417865), and [101ZE](../1974/66-local-government-act-1974.md#DLM417872).
+*Amendment(s) incorporated in the Act(s).*
 
-Omit from section [101ZH(3)](../1974/66-local-government-act-1974.md#DLM417883) the words “Returning Officer” and substitute the words “electoral officer”.
+<a id="DLM2032614"></a>
 
-Repeal section [101ZR(1)](../1974/66-local-government-act-1974.md#DLM417919) and substitute:
+### Part 2 Regulations amended
 
-> - (1) Elections of members of a community board must be conducted under the Local Electoral Act 2001.
+<a id="DLM2032615"></a>
 
-Insert in section [101ZR(2)](../1974/66-local-government-act-1974.md#DLM417919) after the words “the board shall”, the words “, subject to sections 117 to 120 of the Local Electoral Act 2001,”.
+#### Electoral Regulations 1996 (SR 1996/93)
 
-Omit from section [707ZZN(5)](../1974/66-local-government-act-1974.md#DLM424820) the expression “Local Elections and Polls Act 1976” and substitute the expression “Local Electoral Act 2001”.
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md#DLM210031).*
 
-Omit from Schedule [17](../1974/66-local-government-act-1974.md#DLM425772) the item relating to the Local Elections and Polls Act 1976 and substitute:
+<a id="DLM2032616"></a>
 
-> 2001 No 35—The Local Electoral Act 2001
+#### Sale of Liquor Regulations 1990 (SR 1990/61)
 
-.
-
-<a id="DLM95388"></a>
-
-###### [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) (2000 No 91)
-
-Omit from section [19(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) the words “Local Elections and Polls Act 1976” and substitute the words “Local Electoral Act 2001”.
-
-Omit from section [92(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) the word “returning” and substitute the word “electoral”.
-
-Omit from the definition of **triennial general election** in clause [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of Schedule 2 the words “Local Elections and Polls Act 1976” and substitute the words “Local Electoral Act 2001”.
-
-Omit from clause [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of Schedule 2 the word “Returning” in both places where it appears and substitute in each case the word “electoral”.
-
-Omit from the heading above clause [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of Schedule 2 the words “Local Election and Polls Act 1976” and substitute the words “Local Electoral Act 2001”.
-
-Omit from clause [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of Schedule 2 and the heading to that clause the words “Local Elections and Polls Act 1976” and substitute the words “Local Electoral Act 2001 and any regulations made under that Act”.
-
-Omit from clause [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of Schedule 2 the words “Local Elections and Polls Act 1976” and substitute the words “Local Electoral Act 2001”.
-
-Omit from clause [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of Schedule 2 the words “the roll of residential electors for that part of the territorial authority's district that is the same as” and substitute the words “the part of the roll containing the details of the residential electors on the roll for that territorial authority's district whose addresses are within”.
-
-Repeal clause [11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of Schedule 2 and substitute:
-
-> - (2) In any other case, the relevant parts of the rolls containing the details of the residential electors of the districts of the territorial authorities that are situated wholly or partly within the district of a DHB whose addresses are within the district of the DHB are the rolls of electors for the election of the DHB.
-
-Omit from clause [11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of Schedule 2 the words “principal administrative” and substitute the word “electoral”.
-
-Omit from clause [11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of Schedule 2 the word “residential”.
-
-Omit clause [12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of Schedule 2 and substitute:
-
-> - (2) The Local Electoral Act 2001 and any regulations made under that Act relating to postal voting apply, with all necessary modifications, to every election of a DHB as if the DHB concerned had determined, under section 36(1) of that Act, that the election be conducted by postal vote.
-
-Omit from clause [12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of Schedule 2 the word “returning” in both places where it appears and substitute in each case the word “electoral”.
-
-Omit from clause [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of Schedule 2 the words “section 6 of the Local Elections and Polls Act 1976”, and substitute the words “section 108 of the Local Electoral Act 2001”.
-
-Omit from clause [17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) the words “section 112 of the Local Elections and Polls Act 1976”, and substitute the words “section 25 of the Local Electoral Act 2001”.
-
-<a id="DLM95389"></a>
-
-###### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
-
-Omit from Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of Schedule 2 the item relating to the Local Elections and Polls Act 1976 and substitute:
-
-> |  |  |
-> | --- | --- |
-> | Local Electoral Act 2001 | sections 38 and 109 |
-
-.
-
-<a id="DLM95391"></a>
-
-###### [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) (1981 No 35)
-
-Repeal section [204(1)](../1981/35-public-works-act-1981.md#DLM48175) and substitute:
-
-> - (1) For the purpose of any poll under this Part, the electoral officer of each territorial authority whose district or part of it is included in the proposed irrigation district must, at the Minister's request, prepare a special roll of the ratepayers each of whom is a ratepayer in respect of land in the proposed irrigation district.
-
-Omit from section [207(2)](../1981/35-public-works-act-1981.md#DLM48179) the expression “by the Local Elections and Polls Act 1976” and substitute the expression “under the Local Electoral Act 2001”.
-
-<a id="DLM95392"></a>
-
-###### [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) (1989 No 63)
-
-Repeal section [194](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) and substitute:
-
-> #### 194 Conduct of elections
->
-> (1) Subject to this Part and any regulations made under this Act, every election of the members of a licensing trust must be conducted under the Local Electoral Act 2001.
->
-> (2) If a trust district is situated wholly within the district of any territorial authority, the electoral roll in respect of residential electors for that territorial authority is the roll of electors for elections of members of the licensing trust.
->
-> (3) In any other case, the electoral rolls in respect of the residential electors for the districts of the territorial authorities that are situated wholly or partly within the trust district, or within any ward of a divided trust district, are the rolls of electors for elections of members of the licensing trust.
->
-> (4) It is the duty of the electoral officer of each territorial authority within which the trust district is situated, or the electoral officer of the territorial authority situated wholly or partially within the trust district, to indicate on the electoral roll in respect of the residential electors of that territorial authority by appropriate words, abbreviations, or marks, the names of the persons entitled to vote at elections of members of the licensing trust. If the trust is divided into wards the electoral rolls must also show the ward in respect of which every person is entitled to vote.
-
-Repeal section [200(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md).
-
-Omit from section [202(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) the expression “Local Elections and Polls Act 1976” and substitute the expression “Local Electoral Act 2001”.
-
-Omit from section [202(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) the expression “Local Elections and Polls Act 1976” and substitute the expression “Local Electoral Act 2001”.
-
-Omit from section [202(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) the words “Section 51 of the Local Elections and Polls Act 1976” and substitute the words “Section 117 of the Local Electoral Act 2001”.
-
-<a id="DLM95394"></a>
-
-###### [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (1957 No 87)
-
-Omit from Part [2](../1957/87-summary-proceedings-act-1957.md#DLM314314) of Schedule 1 the item relating to the Local Elections and Polls Act 1976 and substitute:
-
-> |  |  |  |
-> | --- | --- | --- |
-> | The Local Electoral Act 2001 | 123 | Offences in respect of official documents and voting offences. |
-> | and |  |  |
-> | 124 |  |  |
-
-.
-
-<details><summary>Amendment history</summary>
-
-- The item relating to the Income Tax Act 1994 was repealed, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35).
-
-</details>
-
-<a id="DLM95397"></a>
-
-### 2 Regulations amended
-
-<a id="DLM95398"></a>
-
-###### [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md#DLM209677) (SR 1996/93)
-
-Revoke regulations [14(1)(a)](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md#DLM210031) and [(b)](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md#DLM210031) and substitute:
-
-> - (a) under section 113(9) of the Act by an electoral official of a local authority (as defined by section 5 of the Local Electoral Act 2001); or
-> - (b) under section 113 of the Act by an electoral officer of a local authority (as defined by section 2 of the Local Government Act 1974),—
-
-.
-
-<a id="DLM95399"></a>
-
-###### [Sale of Liquor Regulations 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) (SR 1990/61)
-
-Omit from regulation [39(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) the words “a Returning Officer” and substitute the words “an electoral officer”.
-
-Omit from regulation [39(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) the words “the Returning Officer” and substitute the words “the electoral officer”.
-
-Omit from regulation [39(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) the words “the Returning Officer” and substitute the words “the electoral officer”.
-
-Omit from regulation [39(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) the expression “Local Elections and Polls Act 1976” and substitute the expression “Local Electoral Act 2001”.
+*Amendment(s) incorporated in the [regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md).*
 
 <a id="DLM95800"></a>
 
 ## Schedule 4 Repeals and revocations
 
-s [152](#DLM95331)
+[s 152](#DLM95331)
 
-<a id="DLM95801"></a>
+<a id="DLM2032617"></a>
 
-### 1 Enactments repealed
+### Part 1 Enactments repealed
 
-<a id="DLM95802"></a>
+<a id="DLM2032618"></a>
 
-###### [Health Reforms (Transitional Provisions) Act 1993](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294914) (1993 No 23)
+#### Health Reforms (Transitional Provisions) Act 1993 (1993 No 23)
 
-So much of Schedule [4](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295712) 4 as relates to the Local Elections and Polls Act 1976.
+*Amendment(s) incorporated in the [Act(s)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295712).*
 
-<a id="DLM95803"></a>
+<a id="DLM2032619"></a>
 
-###### Local Elections and Polls Act 1976 (1976 No 144)
+#### Local Elections and Polls Act 1976 (1976 No 144)
 
-<a id="DLM95804"></a>
+<a id="DLM2032620"></a>
 
-###### [Local Government Amendment Act 1991](../1991/49-local-government-amendment-act-1991.md#DLM229840) (1991 No 49)
+#### Local Government Amendment Act 1991 (1991 No 49)
 
-Section [5](../1991/49-local-government-amendment-act-1991.md#DLM229852).
+*Amendment(s) incorporated in the [Act(s)](../1991/49-local-government-amendment-act-1991.md#DLM229852).*
 
-<a id="DLM95805"></a>
+<a id="DLM2032621"></a>
 
-###### [Local Government Amendment Act 1992](../1992/42-local-government-amendment-act-1992.md#DLM261626) (1992 No 42)
+#### Local Government Amendment Act 1992 (1992 No 42)
 
-Sections [11 to 13](../1992/42-local-government-amendment-act-1992.md#DLM261649).
+*Amendment(s) incorporated in the [Act(s)](../1992/42-local-government-amendment-act-1992.md#DLM261649).*
 
-<a id="DLM95806"></a>
+<a id="DLM2032622"></a>
 
-###### [Local Government Amendment Act (No 3) 1996](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394122) (1996 No 83)
+#### Local Government Amendment Act (No 3) 1996 (1996 No 83)
 
-So much of Schedule [2](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394164) as relates to the Local Elections and Polls Act 1976.
+*Amendment(s) incorporated in the [Act(s)](../1996/83-local-government-amendment-act-no-3-1996.md#DLM394164).*
 
-<a id="DLM95807"></a>
+<a id="DLM2032623"></a>
 
-###### [Postal Services Act 1998](../1998/2-postal-services-act-1998.md#DLM423257) (1998 No 2)
+#### Postal Services Act 1998 (1998 No 2)
 
-So much of the [Schedule](../1998/2-postal-services-act-1998.md#DLM423790) as relates to the Local Elections and Polls Act 1976.
+*Amendment(s) incorporated in the [Act(s)](../1998/2-postal-services-act-1998.md#DLM423790).*
 
-<a id="DLM95808"></a>
+<a id="DLM2504204"></a>
 
-###### Sale of Liquor Amendment Act 1991 (1991 No 52)
+#### Sale of Liquor Amendment Act 1991 (1991 No 52)
 
-Section 3.
+*Amendment(s) incorporated in the Act(s).*
 
-<a id="DLM95809"></a>
+<a id="DLM2504205"></a>
 
-### 2 Regulations revoked
+### Part 2 Regulations revoked
 
-<a id="DLM95810"></a>
+<a id="DLM2504206"></a>
 
-###### Harbour Boards Elections Regulations 1952 (SR 1952/16)
+#### Harbour Boards Elections Regulations 1952 (SR 1952/16)
 
-<a id="DLM95811"></a>
+<a id="DLM2504207"></a>
 
-###### Hospital Boards and Committees of Management Regulations 1959 (SR 1959/130)
+#### Hospital Boards and Committees of Management Regulations 1959 (SR 1959/130)
 
-<a id="DLM95812"></a>
+<a id="DLM2504208"></a>
 
-###### Local Elections and Polls (Postal Voting) Order 1971 (SR 1971/129)
+#### Local Elections and Polls (Postal Voting) Order 1971 (SR 1971/129)
 
-<a id="DLM95813"></a>
+<a id="DLM2504209"></a>
 
-###### Local Elections and Polls (Postal Voting) Order 1974 (SR 1974/113)
+#### Local Elections and Polls (Postal Voting) Order 1974 (SR 1974/113)
 
-<a id="DLM95814"></a>
+<a id="DLM2504210"></a>
 
-###### Local Elections and Polls (Postal Voting) Order (No 2) 1974 (SR 1974/132)
+#### Local Elections and Polls (Postal Voting) Order (No 2) 1974 (SR 1974/132)
 
-<a id="DLM95815"></a>
+<a id="DLM2504211"></a>
 
-###### Soil Conservation Combined District Election Regulations 1944 (SR 1944/17)
+#### Soil Conservation Combined District Election Regulations 1944 (SR 1944/17)
 
-**Legislative history**
+**Local Electoral Amendment Act 2002**
 
-28 November 2000 Introduction (Bill 88-1)
+2002-12-24
 
-13 December 2000 First reading and referral to Justice and Electoral Committee
+see section 2
 
-3 May 2001 Reported from Justice and Electoral Committee (Bill 88-2)
+<a id="DLM2615909"></a>
 
-15 May 2001 Second reading
+#### 1 Title
 
-17, 22, 23 May 2001 Committee of the whole House, third reading
+(1) This Act is the [Local Electoral Amendment Act 2002](../2002/85-local-electoral-amendment-act-2002.md#DLM179983).
 
-29 May 2001 Royal assent
+(2) In this Act, the Local Electoral Act 2001 is called “the principal Act”.
+
+<a id="DLM2615912"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which this Act receives the Royal assent.
+
+<a id="DLM2615921"></a>
+
+#### 50 Declaration of Single Transferable Voting to be electoral system
+
+(1) Single Transferable Voting is—
+
+- (a) deemed to have been prescribed for use at an election or poll conducted under the principal Act, with effect on and after 14 October 2001; and
+- (b) deemed to be an electoral system (within the meaning of that term as defined in section 5(1) of the principal Act), with effect on and after 14 October 2001.
+
+(2) No action taken by a local authority or any other person on or after 14 October 2001 in reliance or purported reliance on any provision of the principal Act or any regulations made under the principal Act is invalid by reason that Single Transferable Voting was not prescribed for use at an election or poll conducted under the principal Act at the time that the action was taken.
+
+(3) In this section, **Single Transferable Voting** means Single Transferable Voting using either—
+
+- (a) Meek's method of counting votes; or
+- (b) on and after the commencement of this section, the New Zealand method of counting single transferable votes.
+
+<a id="DLM2615924"></a>
+
+#### 54 Transitional provision relating to polls on electoral systems
+
+(1) Any valid demand under section 29(1) of the principal Act (as it read before the commencement of this section) in respect of which no poll has been held before the commencement of this section must be treated, on and after the commencement of this section, as if it had been made under section 29(1) of the principal Act (as amended by section 11 of this Act).
+
+(2) Any demand under section 29(1) of the principal Act made after the commencement of this section which refers to the proposal described in section 29(1) of the principal Act (as it read before the commencement of this section) must be treated as a demand referring to the proposal described in section 29(1) of the principal Act (as amended by section 11 of this Act).
+
+(3) Any resolution made under section 31(1) of the principal Act (as it read before the commencement of this section) in respect of which no poll has been held before the commencement of this section must be treated, on and after the commencement of this section, as if it had been made under section 31(1) of the principal Act (as substituted by section 13 of this Act).
+
+(4) On and after the commencement of this section, any poll held under section 33 of the principal Act (as it read before the commencement of this section) takes effect as if it had been held under section 33 of the principal Act (as amended by section 15 of this Act).
+
+<a id="DLM2615925"></a>
+
+#### 55 Certain determinations to remain in effect
+
+A determination that, immediately before the commencement of this section, was in effect under section 101K or section 101M of the Local Government Act 1974 continues in effect on and after the commencement of this section until a determination made under Part 1A of the principal Act replacing that determination comes into effect.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Local Electoral Act 2001. The reprint incorporates all the amendments to the Act as at 24 January 2009, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
+
+[Local Electoral Amendment Act 2006](../2006/25-local-electoral-amendment-act-2006.md#DLM373598) (2006 No 25)
+
+[Local Electoral Amendment Act 2004](../2004/62-local-electoral-amendment-act-2004.md#DLM303154) (2004 No 62)
+
+[Local Electoral Amendment Act 2002](../2002/85-local-electoral-amendment-act-2002.md#DLM179983) (2002 No 85)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+[Local Electoral Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49285) (SR 2001/144)
+
+Local Electoral Act 2001 (2001 No 35): [section 145](#DLM95322)
