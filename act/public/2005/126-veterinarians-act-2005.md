@@ -9,17 +9,19 @@ assent: "2005-12-21"
 
 # Veterinarians Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/126-veterinarians-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/126-veterinarians-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/126-veterinarians-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/126/en/2008-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/126-veterinarians-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/126-veterinarians-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/126-veterinarians-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/126/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 March 2008
+**Version as at:** 24 January 2009
 
 **Assent:** 21 December 2005
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 2
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-The Parliament of New Zealand enacts as follows:
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Agriculture and Foresty.
 
 <a id="DLM363862"></a>
 
@@ -31,7 +33,7 @@ This Act is the Veterinarians Act 2005.
 
 #### 2 Commencement
 
-(1) Section [104](#DLM364674) comes into force on 1 January 2006.
+(1) [Section 104](#DLM364674) comes into force on 1 January 2006.
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
@@ -59,36 +61,36 @@ The purpose of this Act is to protect the public interest by aiming to ensure th
 
 In this Act, unless the context otherwise requires,—
 
-**certificate of registration** —
+**certificate of registration**—
 
-- (a) means a certificate of registration issued by the Council under section [12(2)](#DLM364242); and
+- (a) means a certificate of registration issued by the Council under [section 12(2)](#DLM364242); and
 - (b) includes—
-  - (i) a certificate of limited registration issued by the Council under section [14(3)](#DLM364245); and
-  - (ii) a certificate of provisional registration issued by the Council under section [15(3)](#DLM364247)
+  - (i) a certificate of limited registration issued by the Council under [section 14(3)](#DLM364245); and
+  - (ii) a certificate of provisional registration issued by the Council under [section 15(3)](#DLM364247)
 
-**chairperson** means the chairperson of the Council elected under clause [7](#DLM364692) of Schedule 1
+**chairperson** means the chairperson of the Council elected under [clause 7](#DLM364692) of Schedule 1
 
-**competence assessment** means a competence assessment conducted under section [58](#DLM364611)
+**competence assessment** means a competence assessment conducted under [section 58](#DLM364611)
 
-**complaints assessment committee** means a complaints assessment committee appointed under section [82](#DLM364641)
+**complaints assessment committee** means a complaints assessment committee appointed under [section 82](#DLM364641)
 
-**conditions of practice** means conditions of practice that the Council may impose on a specified person under section [61](#DLM364616)
+**conditions of practice** means conditions of practice that the Council may impose on a specified person under [section 61](#DLM364616)
 
-**Council** means the Veterinary Council of New Zealand continued under section [73](#DLM364630)
+**Council** means the Veterinary Council of New Zealand continued under [section 73](#DLM364630)
 
-**disciplinary hearing** means a hearing by the Council conducted under sections [47 to 49](#DLM364294)
+**disciplinary hearing** means a hearing by the Council conducted under [sections 47 to 49](#DLM364294)
 
 **institution** means a university, veterinary college, or other institution providing tertiary education in veterinary science
 
-**judicial committee** means a judicial committee appointed under section [83](#DLM364642)
+**judicial committee** means a judicial committee appointed under [section 83](#DLM364642)
 
 **layperson** means a person other than a veterinarian, a registered person, or a person entitled to be registered under this Act
 
-**limited registration** means limited registration under section [14](#DLM364245)
+**limited registration** means limited registration under [section 14](#DLM364245)
 
-**medical assessment** means a medical assessment conducted under section [55](#DLM364607)
+**medical assessment** means a medical assessment conducted under [section 55](#DLM364607)
 
-**medical practitioner** has the same meaning as in section [5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311)
+**medical practitioner** has the same meaning as in [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
 
 **member** means a member of the Council
 
@@ -97,36 +99,36 @@ In this Act, unless the context otherwise requires,—
 - (a) any mental or physical impairment; and
 - (b) any condition or impairment caused by alcohol or drug abuse
 
-**minimum standards for practising** means the minimum standards for practising as a veterinarian prescribed by the Council under section [75(i)](#DLM364633)
+**minimum standards for practising** means the minimum standards for practising as a veterinarian prescribed by the Council under [section 75(i)](#DLM364633)
 
 **Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **oversight** means professional support and assistance provided to a veterinarian by another veterinarian for the purposes of professional development
 
-**practising certificate** means a practising certificate issued by the Council under section [26(1)](#DLM364262)
+**practising certificate** means a practising certificate issued by the Council under [section 26(1)](#DLM364262)
 
-**prescribed** means prescribed by the Council (using the procedure in section [88(1)](#DLM364649))
+**prescribed** means prescribed by the Council (using the procedure in [section 88(1)](#DLM364649))
 
-**provisional registration** means provisional registration under section [15](#DLM364247)
+**provisional registration** means provisional registration under [section 15](#DLM364247)
 
-**recognised**, in relation to an institution, degree, or diploma, means recognised by the Council under section [8(1)](#DLM364235)
+**recognised**, in relation to an institution, degree, or diploma, means recognised by the Council under [section 8(1)](#DLM364235)
 
-**register** means the register established and maintained by the Council under section [22(1)](#DLM364257)
+**register** means the register established and maintained by the Council under [section 22(1)](#DLM364257)
 
 **registered** means registered under this Act; and **registration** has a corresponding meaning
 
 **registered person**—
 
-- (a) means a person registered under section [12(2)](#DLM364242); and
-- (b) includes a person registered under section [14](#DLM364245) or section [15](#DLM364247)
+- (a) means a person registered under [section 12(2)](#DLM364242); and
+- (b) includes a person registered under [section 14](#DLM364245) or [section 15](#DLM364247)
 
-**Registrar** means the Registrar for the Council appointed under clause [20](#DLM364908) of Schedule 1
+**Registrar** means the Registrar for the Council appointed under [clause 20](#DLM364908) of Schedule 1
 
-**specialist** means a veterinarian who satisfies the requirements of section [7(2)](#DLM364234)
+**specialist** means a veterinarian who satisfies the requirements of [section 7(2)](#DLM364234)
 
 **specified period** includes a period ending on the occurrence of a specified event
 
-**specified person** has the meaning set out in section [34](#DLM364275)
+**specified person** has the meaning set out in [section 34](#DLM364275)
 
 **supervision** means the monitoring of, and reporting on, the performance of a veterinarian by another veterinarian
 
@@ -161,7 +163,7 @@ This Act binds the Crown.
   - (ii) a pass in an assessment programme approved by the Council:
   - (iii) a pass in post-graduate study or training approved by the Council.
 
-(2) Despite subsection [(1)](#DLM364233), no person is entitled to be registered unless the Council is satisfied that the person can communicate in and understand English to an appropriate standard for practising as a veterinarian in New Zealand.
+(2) Despite subsection (1), no person is entitled to be registered unless the Council is satisfied that the person can communicate in and understand English to an appropriate standard for practising as a veterinarian in New Zealand.
 
 1994 No 107 ss 9, 11(2)
 
@@ -178,7 +180,7 @@ This Act binds the Crown.
 (1) The Council may—
 
 - (a) designate any branch of veterinary science as a branch in respect of which a veterinarian may practise as a specialist:
-- (b) amend or revoke any designation under paragraph [(a)](#DLM364234).
+- (b) amend or revoke any designation under paragraph (a).
 
 (2) A veterinarian, on payment of the prescribed fee, is entitled to be registered as a specialist if the veterinarian satisfies the Council that, in relation to the branch of veterinary science in respect of which he or she seeks to be registered as a specialist, he or she—
 
@@ -200,18 +202,18 @@ This Act binds the Crown.
 
 (1) The Council must publish a notice in the *Gazette* declaring—
 
-- (a) the institutions and the degrees or diplomas offered by those institutions that are recognised for the purposes of section [6(1)(a)](#DLM364233); and
-- (b) the assessment programmes, and post-graduate study or training approved by the Council for the purposes of section [6(1)(b)](#DLM364233).
+- (a) the institutions and the degrees or diplomas offered by those institutions that are recognised for the purposes of [section 6(1)(a)](#DLM364233); and
+- (b) the assessment programmes, and post-graduate study or training approved by the Council for the purposes of [section 6(1)(b)](#DLM364233).
 
-(2) Before publishing a notice under subsection [(1)(a)](#DLM364235), the Council must satisfy itself that an institution provides a course of instruction in veterinary science that, in relation to each degree or diploma,—
+(2) Before publishing a notice under subsection (1)(a), the Council must satisfy itself that an institution provides a course of instruction in veterinary science that, in relation to each degree or diploma,—
 
 - (a) provides tuition at a level that is acceptable to the Council; and
 - (b) provides assessment or examination at a level that is acceptable to the Council; and
 - (c) leads to a degree or diploma in veterinary science that is acceptable to the Council.
 
-(3) If the Council considers that an institution, or a degree or diploma offered by the institution, included in a declaration under subsection [(1)(a)](#DLM364235) no longer satisfies the criteria in subsection [(2)](#DLM364235), the Council must, by notice in the *Gazette*, amend or revoke the declaration or relevant part of the declaration.
+(3) If the Council considers that an institution, or a degree or diploma offered by the institution, included in a declaration under subsection (1)(a) no longer satisfies the criteria in subsection (2), the Council must, by notice in the *Gazette*, amend or revoke the declaration or relevant part of the declaration.
 
-(4) Subsection [(3)](#DLM364235) does not affect the registration or continued registration of a person that the Council has accepted for registration on the basis of a degree or diploma from an institution prior to the revocation or amendment of the recognition status of the institution or the degree or diploma.
+(4) Subsection (3) does not affect the registration or continued registration of a person that the Council has accepted for registration on the basis of a degree or diploma from an institution prior to the revocation or amendment of the recognition status of the institution or the degree or diploma.
 
 1994 No 107 s 12
 
@@ -276,11 +278,11 @@ When considering an application for registration, the Council may, in relation t
 
 #### 12 Council to register applicant or decline application
 
-(1) Subsection [(2)](#DLM364242) applies if the Council is satisfied that—
+(1) Subsection (2) applies if the Council is satisfied that—
 
 - (a) the applicant—
-  - (i) is entitled under section [6](#DLM364233) to be registered; or
-  - (ii) is a veterinarian who is entitled under section [7(2)](#DLM364234) to be registered as a specialist; and
+  - (i) is entitled under [section 6](#DLM364233) to be registered; or
+  - (ii) is a veterinarian who is entitled under [section 7(2)](#DLM364234) to be registered as a specialist; and
 - (b) the applicant has paid the prescribed application fee.
 
 (2) The Council must—
@@ -307,7 +309,7 @@ When considering an application for registration, the Council may, in relation t
 (1) The Council may—
 
 - (a) prescribe the elements of veterinary practice, in terms of 1 or more scopes of practice, in respect of which a person may be registered as a person with limited registration; and
-- (b) amend or revoke any notice published for the purposes of paragraph [(a)](#DLM364244).
+- (b) amend or revoke any notice published for the purposes of paragraph (a).
 
 (2) A scope of practice may be described in any way the Council thinks fit, including, without limitation, in any 1 or more of the following ways:
 
@@ -331,9 +333,9 @@ When considering an application for registration, the Council may, in relation t
 
 #### 14 Application for limited registration
 
-(1) A person may apply to the Council for limited registration in terms of 1 or more scopes of practice notified under section [13](#DLM364244).
+(1) A person may apply to the Council for limited registration in terms of 1 or more scopes of practice notified under [section 13](#DLM364244).
 
-(2) Subsection [(3)](#DLM364245) applies if the Council is satisfied that the applicant—
+(2) Subsection (3) applies if the Council is satisfied that the applicant—
 
 - (a) is appropriately qualified to practise within the scope or scopes of practice in the notice; and
 - (ab) is a fit and proper person to be registered; and
@@ -348,7 +350,7 @@ When considering an application for registration, the Council may, in relation t
 - (b) notify the applicant in writing that he or she is registered; and
 - (c) issue the applicant with a certificate of limited registration.
 
-(4) If the Council is not satisfied that the applicant meets the requirements of subsection [(2)](#DLM364245), the Council must—
+(4) If the Council is not satisfied that the applicant meets the requirements of subsection (2), the Council must—
 
 - (a) decline the application; and
 - (b) notify the applicant in writing of—
@@ -371,7 +373,7 @@ When considering an application for registration, the Council may, in relation t
 
 (1) If an applicant is applying for the first time under this Act for registration (other than for limited registration), the Council may offer to the applicant a certificate of provisional registration pending a decision by the Council on the person's registration application.
 
-(2) Before making an offer, the Council must be satisfied on reasonable grounds that the applicant appears to be entitled under section [6](#DLM364233) to be registered.
+(2) Before making an offer, the Council must be satisfied on reasonable grounds that the applicant appears to be entitled under [section 6](#DLM364233) to be registered.
 
 (3) If the applicant accepts an offer by the Council, the Council must—
 
@@ -381,7 +383,7 @@ When considering an application for registration, the Council may, in relation t
   - (i) a certificate of provisional registration; and
   - (ii) a practising certificate for the period of the provisional registration (subject to the conditions of practice that the Council considers appropriate, if any).
 
-(4) Despite subsection [(3)(a)](#DLM364247), the Council may renew a person's certificate of provisional registration and practising certificate, once only, for a further period not exceeding 3 months.
+(4) Despite subsection (3)(a), the Council may renew a person's certificate of provisional registration and practising certificate, once only, for a further period not exceeding 3 months.
 
 (5) The Council may, at any time, cancel the registration of a person under this section, but must give the person written notice of and reasons for the cancellation.
 
@@ -391,7 +393,7 @@ When considering an application for registration, the Council may, in relation t
 
 #### 16 Change from provisional to full registration
 
-If the Council is satisfied that a person with provisional registration is fit for registration under section [12(2)](#DLM364242), the Council must—
+If the Council is satisfied that a person with provisional registration is fit for registration under [section 12(2)](#DLM364242), the Council must—
 
 - (a) register the person; and
 - (b) notify the person in writing of his or her change in registration status; and
@@ -407,18 +409,24 @@ If the Council is satisfied that a person with provisional registration is fit f
 
 - (a) the person requests the Council in writing to cancel his or her registration; or
 - (b) the Council is notified of the death of the person—
-  - (i) under subsection [(2)](#DLM364250); or
+  - (i) under subsection (2); or
   - (ii) by any other means; or
 - (c) the person has been registered as a result of an error and the Council is informed of or discovers the error.
 
-(2) On the registration of the death of any person who is stated to be a veterinarian, or who is registered under this Act, every Registrar (within the meaning of section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md))—
+(2) On the registration of the death of any person who is stated to be a veterinarian, or who is registered under this Act, every Registrar (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995)—
 
 - (a) must notify the Council in writing of the death of the person and particulars of the date and place of death; and
-- (b) may charge the Council a reasonable fee for a notification under paragraph [(a)](#DLM364250).
+- (b) may charge the Council a reasonable fee for a notification under paragraph (a).
 
-(3) This section does not limit the powers of the Council under Part [3](#DLM364273).
+(3) This section does not limit the powers of the Council under [Part 3](#DLM364273).
 
 1994 No 107 ss 19(1), 20, 21(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 17(2): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+
+</details>
 
 <a id="DLM364251"></a>
 
@@ -429,7 +437,7 @@ If the Council is satisfied that a person with provisional registration is fit f
 - (a) the specialist requests the Council in writing to amend his or her registration in this way; or
 - (b) the specialist has been registered as a specialist as a result of an error and the Council is informed of or discovers the error.
 
-(2) This section does not limit the powers of the Council under Part [3](#DLM364273).
+(2) This section does not limit the powers of the Council under [Part 3](#DLM364273).
 
 1994 No 107 s 19(2)
 
@@ -449,7 +457,7 @@ A person whose registration is cancelled or suspended must deliver his or her ce
 
 (2) At the end of a period of suspension, a person's registration is immediately reinstated and the Council must reissue to the person his or her certificate of registration.
 
-(3) Subsection [(1)](#DLM364253) applies in relation to the suspension of a person's registration unless the Council—
+(3) Subsection (1) applies in relation to the suspension of a person's registration unless the Council—
 
 - (a) cancels the person's registration before the end of the period of suspension; or
 - (b) reinstates the person's registration before the end of the period of suspension.
@@ -466,9 +474,9 @@ A person whose registration is cancelled or suspended must deliver his or her ce
 - (b) provides to the Council or makes use of any document knowing it to contain a declaration or representation that is false or misleading in relation to a material particular; or
 - (c) provides to the Council or makes use of any document knowing that it is not genuine.
 
-(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who claims to be registered under section [12(2)](#DLM364242) if he or she is registered under section [14](#DLM364245).
+(2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who claims to be registered under [section 12(2)](#DLM364242) if he or she is registered under [section 14](#DLM364245).
 
-(3) Every person who breaches section [19](#DLM364252) without reasonable excuse commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(3) Every person who breaches [section 19](#DLM364252) without reasonable excuse commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
 
 1994 No 107 ss 24, 62(2)
 
@@ -498,14 +506,14 @@ A person whose registration is cancelled or suspended must deliver his or her ce
 
 (3) The Registrar must ensure that the register is available to members of the public to inspect it free of charge.
 
-(4) Subsection [(3)](#DLM364257) is subject to any prohibition order made by the District Court under section [71](#DLM364627).
+(4) Subsection (3) is subject to any prohibition order made by the District Court under [section 71](#DLM364627).
 
 (5) The Registrar must, on payment of the prescribed fee,—
 
 - (a) issue a certificate of registration to any registered person:
 - (b) supply a certified copy of an entry in the register to any person requesting it.
 
-(6) Information entered in the register under subsection [(2)(c)](#DLM364257) and [(e)(iii)](#DLM364257) does not form part of the register for the purposes of subsection [(3)](#DLM364257) or subsection [(5)(b)](#DLM364257).
+(6) Information entered in the register under subsection (2)(c) and (e)(iii) does not form part of the register for the purposes of subsection (3) or subsection (5)(b).
 
 1994 No 107 ss 16, 22(6), 23(4), 61
 
@@ -522,12 +530,12 @@ A person whose registration is cancelled or suspended must deliver his or her ce
   - (i) the Council has cancelled the veterinarian's practising certificate:
   - (ii) the Council has suspended the veterinarian's practising certificate and the period of suspension has expired or ceased to apply, or the suspension is lifted by the Council, the District Court, or the High Court (as the case may be):
   - (iii) the Council has imposed conditions of practice on the veterinarian and the conditions have expired or ceased to apply, or are removed by the Council, the District Court, or the High Court (as the case may be):
-- (c) in relation to a specified person, in accordance with section [51(4)](#DLM364600).
+- (c) in relation to a specified person, in accordance with [section 51(4)](#DLM364600).
 
 (2) The Registrar may at any time amend the information in the register—
 
-- (a) after receiving any information under subsection [(3)](#DLM364258); or
-- (b) if the amendment is necessary for the purposes of section [22(2)](#DLM364257); or
+- (a) after receiving any information under subsection (3); or
+- (b) if the amendment is necessary for the purposes of [section 22(2)](#DLM364257); or
 - (c) if the Registrar considers, on reasonable grounds, that an amendment is necessary.
 
 (3) A veterinarian must—
@@ -535,9 +543,9 @@ A person whose registration is cancelled or suspended must deliver his or her ce
 - (a) notify the Registrar if he or she changes his or her name, contact address, or practice name (whether the practice name is the veterinarian's own or his or her employer's); and
 - (b) provide the Registrar with the relevant current information.
 
-(4) A notification under subsection [(3)](#DLM364258) must be in writing (which may include by way of fax, email, or other electronic means) and made no later than 1 month after the information in the register is no longer current.
+(4) A notification under subsection (3) must be in writing (which may include by way of fax, email, or other electronic means) and made no later than 1 month after the information in the register is no longer current.
 
-(5) Every person who breaches subsection [(3)](#DLM364258) without reasonable excuse commits an offence and is liable on summary conviction to a fine not exceeding $500.
+(5) Every person who breaches subsection (3) without reasonable excuse commits an offence and is liable on summary conviction to a fine not exceeding $500.
 
 1994 No 107 s 18
 
@@ -582,7 +590,7 @@ When considering an application for a practising certificate, the Council may, i
 
 #### 26 Council to issue certificate or decline application
 
-(1) The Council must issue to an applicant under section [24](#DLM364260) a practising certificate if the Council is satisfied that—
+(1) The Council must issue to an applicant under [section 24](#DLM364260) a practising certificate if the Council is satisfied that—
 
 - (a) the applicant is appropriately registered; and
 - (b) the applicant satisfies the practising requirements of the Act; and
@@ -590,7 +598,7 @@ When considering an application for a practising certificate, the Council may, i
 
 (2) A certificate is effective from the date stated on the certificate, and expires at the close of the practising year to which the certificate relates, unless stated otherwise on the certificate.
 
-(3) If the Council is not satisfied that the applicant meets the requirements of subsection [(1)](#DLM364262), the Council must—
+(3) If the Council is not satisfied that the applicant meets the requirements of subsection (1), the Council must—
 
 - (a) notify the applicant in writing of its decision (with reasons); and
 - (b) give the applicant a reasonable opportunity to make submissions and be heard on the matter (either personally or by counsel or agent); and
@@ -610,7 +618,7 @@ A practising certificate must state—
 - (a) the date of its expiry; and
 - (b) the section of this Act that the person is registered under; and
 - (c) whether any conditions of practice are currently imposed on the person; and
-- (d) if paragraph [(c)](#DLM364264) applies, where the public can find out, free of charge, what conditions are imposed on the person.
+- (d) if paragraph (c) applies, where the public can find out, free of charge, what conditions are imposed on the person.
 
 <a id="DLM364265"></a>
 
@@ -636,7 +644,7 @@ A person whose practising certificate is cancelled or suspended must deliver his
 
 (2) At the end of a period of suspension, a person's practising certificate is immediately reinstated and the Council must reissue to the person his or her practising certificate.
 
-(3) Subsection [(2)](#DLM364267) applies unless the Council—
+(3) Subsection (2) applies unless the Council—
 
 - (a) cancels the person's practising certificate before the end of the period of suspension; or
 - (b) reinstates the person's practising certificate before the end of the period of suspension.
@@ -649,7 +657,7 @@ A person whose practising certificate is cancelled or suspended must deliver his
 
 (1) Every registered person who practises as a veterinarian without holding a current practising certificate commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
 
-(2) Every person who breaches section [29](#DLM364266) without reasonable excuse commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(2) Every person who breaches [section 29](#DLM364266) without reasonable excuse commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
 
 1994 No 107 ss 6(2), 62(1)
 
@@ -663,11 +671,11 @@ A person whose practising certificate is cancelled or suspended must deliver his
 
 (1) No person, other than a veterinarian, may use in connection with his or her business, trade, employment, calling, or profession—
 
-- (a) the title **veterinarian** ; or
+- (a) the title “veterinarian”; or
 - (b) any words, initials, or abbreviations that are intended to cause, or that may reasonably cause, any person to believe that the person using those words, initials, or abbreviations is a veterinarian; or
 - (c) the word “veterinary” with any words, initials, or abbreviations that are intended to cause, or that may reasonably cause, any person to believe that the person using the word “veterinary” with those words, initials, or abbreviations is a veterinarian.
 
-(2) Every person who breaches subsection [(1)](#DLM364271) commits an offence, and is liable on summary conviction to a fine not exceeding $10,000.
+(2) Every person who breaches subsection (1) commits an offence, and is liable on summary conviction to a fine not exceeding $10,000.
 
 1994 No 107 s 4
 
@@ -675,9 +683,9 @@ A person whose practising certificate is cancelled or suspended must deliver his
 
 #### 33 Unlawful use of title of specialist
 
-(1) No person, other than a specialist, may use in connection with his or her business, trade, employment, calling, or profession any words, initials, or abbreviations of the title **specialist** that are intended to cause, or that may reasonably cause, any person to believe that the person using those words, initials, or abbreviations is a specialist.
+(1) No person, other than a specialist, may use in connection with his or her business, trade, employment, calling, or profession any words, initials, or abbreviations of the title “specialist” that are intended to cause, or that may reasonably cause, any person to believe that the person using those words, initials, or abbreviations is a specialist.
 
-(2) Every person who breaches subsection [(1)](#DLM364272) commits an offence, and is liable on summary conviction to a fine not exceeding $10,000.
+(2) Every person who breaches subsection (1) commits an offence, and is liable on summary conviction to a fine not exceeding $10,000.
 
 1994 No 107 s 5
 
@@ -747,7 +755,7 @@ In the performance and exercise of its decision-making functions and powers unde
 
 (2) A complaint must be in writing.
 
-(3) As soon as practicable after receiving a complaint, the Council must refer the complaint to a complaints assessment committee and the committee must investigate the complaint under section [40](#DLM364284).
+(3) As soon as practicable after receiving a complaint, the Council must refer the complaint to a complaints assessment committee and the committee must investigate the complaint under [section 40](#DLM364284).
 
 1994 No 107 s 25
 
@@ -760,7 +768,7 @@ In the performance and exercise of its decision-making functions and powers unde
 - (a) out of its own inquiries; or
 - (b) from information it receives.
 
-(2) The complaints assessment committee must investigate the matter under section [40](#DLM364284).
+(2) The complaints assessment committee must investigate the matter under [section 40](#DLM364284).
 
 ### Complaints assessment committee investigations
 
@@ -770,8 +778,8 @@ In the performance and exercise of its decision-making functions and powers unde
 
 (1) A complaints assessment committee must promptly investigate—
 
-- (a) every complaint referred to it under section [38(3)](#DLM364281); and
-- (b) every referral it receives under section [39(1)](#DLM364282).
+- (a) every complaint referred to it under [section 38(3)](#DLM364281); and
+- (b) every referral it receives under [section 39(1)](#DLM364282).
 
 (2) However, if at any time after receiving a complaint a committee considers, on reasonable grounds, that no further action is necessary in relation to the complaint, the committee—
 
@@ -786,42 +794,42 @@ In the performance and exercise of its decision-making functions and powers unde
 
 (5) The committee may require a complainant to support his or her complaint with any statutory declarations that the committee thinks fit.
 
-(6) Subsection [(1)](#DLM364284) is subject to section [46(1)](#DLM364292).
+(6) Subsection (1) is subject to [section 46(1)](#DLM364292).
 
-1994 No 107 s 26(1)-(4)
+1994 No 107 s 26(1)–(4)
 
 <a id="DLM364285"></a>
 
 #### 41 Power to call for information or documents
 
-(1) If the conditions set out in subsection [(2)](#DLM364285) are satisfied, a complaints assessment committee may, by written notice, require any person to provide to the committee any papers, documents, records, or things.
+(1) If the conditions set out in subsection (2) are satisfied, a complaints assessment committee may, by written notice, require any person to provide to the committee any papers, documents, records, or things.
 
 (2) The conditions are that—
 
-- (a) the committee believes, on reasonable grounds, that the exercise of the powers conferred under subsection [(1)](#DLM364285) is necessary to enable the committee to carry out its investigation; and
-- (b) the person to whom a notice under subsection [(1)](#DLM364285) is to be given has failed to comply with a previous request to provide to the committee, within a reasonable time, the papers, documents, records, or things required by the notice; and
+- (a) the committee believes, on reasonable grounds, that the exercise of the powers conferred under subsection (1) is necessary to enable the committee to carry out its investigation; and
+- (b) the person to whom a notice under subsection (1) is to be given has failed to comply with a previous request to provide to the committee, within a reasonable time, the papers, documents, records, or things required by the notice; and
 - (c) the committee believes, on reasonable grounds, that—
   - (i) it is not practicable to obtain the information required by the committee from another source; or
   - (ii) for the purposes of the investigation, it is necessary to obtain the papers, documents, records, or things to verify or refute information obtained from another source.
 
-[2003 No 48](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) s [77](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203883)
+2003 No 48 [s 77](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203883)
 
 <a id="DLM364286"></a>
 
 #### 42 Compliance with requirement to provide information or document
 
-(1) A person who receives a notice under section [41](#DLM364285) must, without charge, comply with the requirement stated in the notice in the manner and within the period (being not less than 10 working days after the notice is given to the person) specified in the notice.
+(1) A person who receives a notice under [section 41](#DLM364285) must, without charge, comply with the requirement stated in the notice in the manner and within the period (being not less than 10 working days after the notice is given to the person) specified in the notice.
 
-(2) Subsection [(1)](#DLM364286) does not require a person to provide any information or produce any document that would be privileged in a court of law.
+(2) Subsection (1) does not require a person to provide any information or produce any document that would be privileged in a court of law.
 
 (3) No person is required to produce to a committee any papers, records, documents, or things if compliance with that requirement would be in breach of an obligation of secrecy or non-disclosure imposed on the person by an enactment (other than the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)).
 
-(4) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, who, when required to comply with a notice given under section [41](#DLM364285),—
+(4) Every person commits an offence, and is liable on summary conviction to a fine not exceeding $10,000, who, when required to comply with a notice given under [section 41](#DLM364285),—
 
 - (a) refuses or fails without reasonable excuse to comply with the notice; or
 - (b) knowingly or recklessly provides information that is false or misleading in any material particular.
 
-[2003 No 48](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) s [78](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203884)
+2003 No 48 [s 78](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203884)
 
 <a id="DLM364287"></a>
 
@@ -831,18 +839,18 @@ In the performance and exercise of its decision-making functions and powers unde
 
 - (a) if the committee considers that the matter is a medical matter, recommending—
   - (i) that the specified person be required to undergo a medical assessment; and
-  - (ii) if necessary, that the Council exercise its powers under section [57](#DLM364609):
+  - (ii) if necessary, that the Council exercise its powers under [section 57](#DLM364609):
 - (b) if the committee considers that the matter is a competence matter, recommending—
   - (i) that the specified person be required to undergo a competence assessment; and
-  - (ii) if necessary, that the Council exercise its powers under section [60](#DLM364613):
+  - (ii) if necessary, that the Council exercise its powers under [section 60](#DLM364613):
 - (c) if the committee considers that the matter can be resolved by agreement with the specified person, recommending that the Council impose conditions of practice on the specified person:
 - (d) if the committee considers that the matter requires a disciplinary hearing, stating that the committee intends to lay 1 or more charges against the specified person:
 - (e) if the committee considers that the matter is any combination of medical, competence, and disciplinary matters,—
-  - (i) recommending that the Council take 2 or more of the actions set out in paragraphs [(a) to (c)](#DLM364287) as specified by the committee; or
-  - (ii) stating that the committee intends to lay 1 or more charges against the specified person and recommending that the Council require the specified person to undertake a medical assessment or a competence assessment, or both (and, if necessary, that the Council exercise its powers under section [57](#DLM364609) or section [60](#DLM364613), or both):
+  - (i) recommending that the Council take 2 or more of the actions set out in paragraphs (a) to (c) as specified by the committee; or
+  - (ii) stating that the committee intends to lay 1 or more charges against the specified person and recommending that the Council require the specified person to undertake a medical assessment or a competence assessment, or both (and, if necessary, that the Council exercise its powers under [section 57](#DLM364609) or [section 60](#DLM364613), or both):
 - (f) if the committee considers that the matter requires no further action, stating that it will be taking no further action in relation to the specified person.
 
-(2) However, if during the investigation the committee has acted under section [46](#DLM364292), the committee must provide to the Council a written statement (with reasons)—
+(2) However, if during the investigation the committee has acted under [section 46](#DLM364292), the committee must provide to the Council a written statement (with reasons)—
 
 - (a) stating whether—
   - (i) the complaint was settled between the parties and, if not, the matters on which agreement was reached between the parties (if any); or
@@ -874,17 +882,17 @@ In the performance and exercise of its decision-making functions and powers unde
 
 #### 44 Interim suspension pending medical assessment
 
-(1) A complaints assessment committee may, in addition to providing a statement about a specified person to the Council under section [43](#DLM364287), recommend to it that until the Council has conducted a medical assessment, the Council—
+(1) A complaints assessment committee may, in addition to providing a statement about a specified person to the Council under [section 43](#DLM364287), recommend to it that until the Council has conducted a medical assessment, the Council—
 
 - (a) suspend the specified person's practising certificate; or
 - (b) impose conditions of practice on the specified person.
 
-(2) The committee may make a recommendation under subsection [(1)(a)](#DLM364289) only if it is satisfied on reasonable grounds that—
+(2) The committee may make a recommendation under subsection (1)(a) only if it is satisfied on reasonable grounds that—
 
 - (a) the specified person cannot practise satisfactorily as a veterinarian because of a mental or physical condition; and
 - (b) because the specified person may continue to practise as a veterinarian, it is necessary in the public interest to suspend the specified person's practising certificate.
 
-(3) The committee may make a recommendation under subsection [(1)(b)](#DLM364289) only if it is satisfied that—
+(3) The committee may make a recommendation under subsection (1)(b) only if it is satisfied that—
 
 - (a) the specified person cannot practise satisfactorily as a veterinarian because of a mental or physical condition; but
 - (b) despite this it would not be contrary to the public interest to allow the specified person to continue to practise subject to conditions of practice.
@@ -899,16 +907,16 @@ In the performance and exercise of its decision-making functions and powers unde
 - (b) impose conditions of practice on the specified person if it is satisfied that—
   - (i) the specified person cannot practise satisfactorily as a veterinarian because of a mental or physical condition; but
   - (ii) despite this it would not be contrary to the public interest to allow the specified person to continue to practise subject to conditions of practice; or
-- (c) refuse to suspend or impose conditions of practice on the specified person, and require the committee to continue its procedure under section [43](#DLM364287).
+- (c) refuse to suspend or impose conditions of practice on the specified person, and require the committee to continue its procedure under [section 43](#DLM364287).
 
-(6) However, if the Council acts under subsection [(5)(a)](#DLM364289) or [(b)](#DLM364289), it must complete the medical assessment no later than 50 working days after the suspension or conditions take effect.
+(6) However, if the Council acts under subsection (5)(a) or (b), it must complete the medical assessment no later than 50 working days after the suspension or conditions take effect.
 
 (7) The suspension or conditions of practice, as the case may be, cease to apply—
 
 - (a) if the Council does not complete the medical assessment before the end of the 50-working day period; and
 - (b) without any further action being taken by the Council or the specified person.
 
-(8) A decision of the Council under subsection [(5)](#DLM364289) takes effect immediately, and the Council must ensure that the specified person, the complaints assessment committee, and the complainant (if any) are notified in writing (with reasons) as soon as practicable after the decision is made.
+(8) A decision of the Council under subsection (5) takes effect immediately, and the Council must ensure that the specified person, the complaints assessment committee, and the complainant (if any) are notified in writing (with reasons) as soon as practicable after the decision is made.
 
 1994 No 107 ss 41, 42
 
@@ -916,7 +924,7 @@ In the performance and exercise of its decision-making functions and powers unde
 
 #### 45 Interim suspension pending disciplinary hearing or competence assessment
 
-(1) A complaints assessment committee may, in addition to providing a statement about a specified person to the Council under section [43](#DLM364287), recommend to it that, until the Council has conducted a disciplinary hearing or a competence assessment, or both, the Council—
+(1) A complaints assessment committee may, in addition to providing a statement about a specified person to the Council under [section 43](#DLM364287), recommend to it that, until the Council has conducted a disciplinary hearing or a competence assessment, or both, the Council—
 
 - (a) suspend the specified person's practising certificate; or
 - (b) impose conditions of practice on the specified person.
@@ -928,16 +936,16 @@ In the performance and exercise of its decision-making functions and powers unde
 (4) After considering the committee's recommendation, the Council must—
 
 - (a) suspend the specified person's practising certificate or impose conditions of practice on the person, if it is satisfied on reasonable grounds that it is necessary in the public interest to do so; or
-- (b) refuse to suspend or impose conditions of practice on the specified person, and require the committee to continue its procedure under section [43](#DLM364287).
+- (b) refuse to suspend or impose conditions of practice on the specified person, and require the committee to continue its procedure under [section 43](#DLM364287).
 
-(5) However, if the Council acts under subsection [(4)(a)](#DLM364290), it must complete the disciplinary hearing or the competence assessment, or both, no later than 50 working days after the suspension or conditions take effect.
+(5) However, if the Council acts under subsection (4)(a), it must complete the disciplinary hearing or the competence assessment, or both, no later than 50 working days after the suspension or conditions take effect.
 
 (6) The suspension or conditions of practice, as the case may be, cease to apply—
 
 - (a) if the Council does not complete the disciplinary hearing or competence assessment, or both, before the end of the 50-working day period; and
 - (b) without any further action being taken by the Council or the specified person.
 
-(7) A decision of the Council under subsection [(4)](#DLM364290) takes effect immediately, and the Council must ensure that the specified person, the complaints assessment committee, and the complainant (if any) are notified in writing (with reasons) as soon as practicable after the decision is made.
+(7) A decision of the Council under subsection (4) takes effect immediately, and the Council must ensure that the specified person, the complaints assessment committee, and the complainant (if any) are notified in writing (with reasons) as soon as practicable after the decision is made.
 
 1994 No 107 s 28
 
@@ -952,7 +960,7 @@ In the performance and exercise of its decision-making functions and powers unde
 - (a) whether resolution of the complaint or part of the complaint may be reached by agreement between the complainant and the specified person and, if so, assist in such a resolution; and
 - (b) whether resolution of the complaint may be reached by conciliation between the complainant and the specified person and, if so, discuss the possibility with them.
 
-(2) For the purposes of subsection [(1)](#DLM364292), the committee may appoint or employ a mediator or conciliator to act on the committee's behalf.
+(2) For the purposes of subsection (1), the committee may appoint or employ a mediator or conciliator to act on the committee's behalf.
 
 (3) No evidence of any admission, information, or statement made to any person acting as a mediator or conciliator under this section is admissible in any proceedings before the Council, a court, or a tribunal.
 
@@ -970,8 +978,8 @@ In the performance and exercise of its decision-making functions and powers unde
 
 (2) The notice must include—
 
-- (a) a statement that a complaints assessment committee has reason to believe that 1 or more grounds exist entitling the Council to exercise its powers under section [50](#DLM364297) or section [61(1)](#DLM364616); and
-- (b) sufficient information to clearly inform the specified person of the grounds referred to in paragraph [(a)](#DLM364294); and
+- (a) a statement that a complaints assessment committee has reason to believe that 1 or more grounds exist entitling the Council to exercise its powers under [section 50](#DLM364297) or [section 61(1)](#DLM364616); and
+- (b) sufficient information to clearly inform the specified person of the grounds referred to in paragraph (a); and
 - (c) the hearing date on which the Council intends to hear the matter (being a date not less than 20 working days after the date on which the notice is served).
 
 (3) The notice may require the specified person to give written notice to the Council (being not later than a specified date before the hearing date) as to whether he or she will—
@@ -979,7 +987,7 @@ In the performance and exercise of its decision-making functions and powers unde
 - (a) attend the hearing; and
 - (b) speak at the hearing personally or by a representative.
 
-(4) A person who fails to comply with any requirement under subsection [(3)](#DLM364294) may still attend the hearing and be heard. However, in making any order under section [51](#DLM364600), the Council may take into account the fact of the non-compliance.
+(4) A person who fails to comply with any requirement under subsection (3) may still attend the hearing and be heard. However, in making any order under [section 51](#DLM364600), the Council may take into account the fact of the non-compliance.
 
 (5) The Council must inform the complainant (if any) in writing of the hearing date.
 
@@ -991,7 +999,7 @@ In the performance and exercise of its decision-making functions and powers unde
 
 #### 48 Council has powers of Commission of Inquiry
 
-For the purposes of a disciplinary hearing, the Council has the powers of a Commission under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) and the provisions of that Act, except sections [11](#DLM364240) and [12](#DLM364242) (which relate to costs) apply as if the hearing were an inquiry under that Act.
+For the purposes of a disciplinary hearing, the Council has the powers of a commission under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) and the provisions of that Act, except [sections 11](#DLM364240) and [12](#DLM364242) (which relate to costs) apply as if the hearing were an inquiry under that Act.
 
 1994 No 107 s 35
 
@@ -1010,11 +1018,11 @@ For the purposes of a disciplinary hearing, the Council has the powers of a Comm
   - (iii) the name of or any particulars about the specified person who is the subject of a hearing, or any other person:
 - (c) decide a hearing, including any question arising during the hearing, in private.
 
-(3) An order made under subsection [(2)(b)](#DLM364296) continues in force until the sooner of the date specified in the order (if any) or the date of its revocation. However, a person may apply at any time to the Council for the order to be revoked.
+(3) An order made under subsection (2)(b) continues in force until the sooner of the date specified in the order (if any) or the date of its revocation. However, a person may apply at any time to the Council for the order to be revoked.
 
-(4) Subsection [(2)(b)(iii)](#DLM364296) does not apply in relation to the publication of the effect of an order under section [54(2)](#DLM364604).
+(4) Subsection (2)(b)(iii) does not apply in relation to the publication of the effect of an order under [section 54(2)](#DLM364604).
 
-(5) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who, without lawful excuse, breaches any order made by the Council under subsection [(2)](#DLM364296).
+(5) Every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 who, without lawful excuse, breaches any order made by the Council under subsection (2).
 
 1994 No 107 s 34
 
@@ -1022,7 +1030,7 @@ For the purposes of a disciplinary hearing, the Council has the powers of a Comm
 
 #### 50 Grounds for discipline of specified person
 
-(1) The Council may take 1 or more of the actions set out in section [51](#DLM364600) against a specified person if, at the conclusion of a disciplinary hearing, it is satisfied that—
+(1) The Council may take 1 or more of the actions set out in [section 51](#DLM364600) against a specified person if, at the conclusion of a disciplinary hearing, it is satisfied that—
 
 - (a) both of the following matters apply:
   - (i) the specified person has been convicted within the last 7 years, whether before or after he or she was registered, by any court in New Zealand or elsewhere of—
@@ -1034,13 +1042,13 @@ For the purposes of a disciplinary hearing, the Council has the powers of a Comm
 - (c) the specified person has been guilty of professional misconduct because of any act or omission that, in the opinion of the Council, has brought or was likely to bring discredit to the profession; or
 - (d) the specified person has, for the purpose of obtaining registration (either for himself or herself or for any other person),—
   - (i) either orally or in writing, made any declaration or representation knowing it to be false or misleading in a material particular; or
-  - (ii) produced to the Council or made use of any document knowing it to contain a declaration or representation referred to in subparagraph [(i)](#DLM364297); or
+  - (ii) produced to the Council or made use of any document knowing it to contain a declaration or representation referred to in subparagraph (i); or
   - (iii) produced to the Council or made use of any document knowing that it was not genuine; or
 - (e) the specified person has been struck off the register of veterinarians or has otherwise been disciplined by a veterinary professional organisation in another country; or
 - (f) the specified person has breached any conditions of practice imposed on him or her; or
 - (g) the specified person has failed to comply with the minimum standards for practising.
 
-(2) However, the Council must not take any action against a specified person in relation to any matter in subsection [(1)](#DLM364297) that occurred before the specified person was registered, if the Council knew of the matter before the registration.
+(2) However, the Council must not take any action against a specified person in relation to any matter in subsection (1) that occurred before the specified person was registered, if the Council knew of the matter before the registration.
 
 1994 No 107 s 29
 
@@ -1054,7 +1062,7 @@ For the purposes of a disciplinary hearing, the Council has the powers of a Comm
 
 #### 51 Penalties
 
-(1) In any case to which section [50](#DLM364297) applies, the Council may—
+(1) In any case to which [section 50](#DLM364297) applies, the Council may—
 
 - (a) do either or both of the following things:
   - (i) cancel the specified person's registration and remove the person's name from the register:
@@ -1067,19 +1075,19 @@ For the purposes of a disciplinary hearing, the Council has the powers of a Comm
 - (g) order that the specified person be censured:
 - (h) order that the specified person may, for a period not exceeding 3 years, practise only subject to the conditions of practice specified in the order:
 - (i) order the specified person to pay,—
-  - (i) in any case to which section [50(1)(b)](#DLM364297) or [(c)](#DLM364297) applies, a fine not exceeding $30,000; and
-  - (ii) in any case to which section [50(1)(d)](#DLM364297) applies, a fine not exceeding $10,000:
+  - (i) in any case to which [section 50(1)(b) or (c)](#DLM364297) applies, a fine not exceeding $30,000; and
+  - (ii) in any case to which [section 50(1)(d)](#DLM364297) applies, a fine not exceeding $10,000:
 - (j) if the matter arises from a complaint, order—
   - (i) that any professional fee paid or owing to the specified person by the complainant be refunded, reduced, or waived:
   - (ii) that the specified person pay the complainant's costs and expenses for the hearing by the Council and any inquiries made by the complaints assessment committee.
 
-(2) No fine may be imposed under subsection [(1)(i)](#DLM364600) in relation to an act or omission that constitutes an offence for which the specified person has been convicted by a court.
+(2) No fine may be imposed under subsection (1)(i) in relation to an act or omission that constitutes an offence for which the specified person has been convicted by a court.
 
 (3) The Council may order that the specified person pay the costs and expenses of, and incidental to, the disciplinary hearing and any investigation made by the complaints assessment committee.
 
 (4) The Registrar must note the action taken by the Council in the register, and the Council may publicly notify the action in any other way it thinks fit.
 
-(5) An application by a specified person to whom subsection [(1)(a)(ii)](#DLM364600) applies to have his or her name restored to the register must be treated for the purposes of this Act as if it were an application under section [10](#DLM364239).
+(5) An application by a specified person to whom subsection (1)(a)(ii) applies to have his or her name restored to the register must be treated for the purposes of this Act as if it were an application under [section 10](#DLM364239).
 
 1994 No 107 ss 30, 31, 38, 39
 
@@ -1087,7 +1095,7 @@ For the purposes of a disciplinary hearing, the Council has the powers of a Comm
 
 #### 52 Non-payment of fines or costs
 
-If money payable by a specified person under section [51(1)(i)](#DLM364600), [(1)(j)](#DLM364600), or [(3)](#DLM364600) remains unpaid for 60 days or more, the Council may—
+If money payable by a specified person under [section 51(1)(i), (1)(j), or (3)](#DLM364600) remains unpaid for 60 days or more, the Council may—
 
 - (a) cancel the person's registration; or
 - (b) suspend the person's registration until the person pays the money and, if he or she does not do so within 12 months, cancel his or her registration; or
@@ -1100,7 +1108,7 @@ If money payable by a specified person under section [51(1)(i)](#DLM364600), [(1
 
 #### 53 Provisions relating to decisions and orders
 
-(1) A decision or an order of the Council made under section [51](#DLM364600) must—
+(1) A decision or an order of the Council made under [section 51](#DLM364600) must—
 
 - (a) be in writing (with reasons); and
 - (b) contain a statement of the specified person's right to appeal against the decision or order, and the time within which the notice of appeal must be given; and
@@ -1108,7 +1116,7 @@ If money payable by a specified person under section [51(1)(i)](#DLM364600), [(1
 
 (2) A copy of a decision or an order must be served on the specified person to whom it applies and takes effect from the date on which it is served or a later date as may be specified in the decision or order.
 
-(3) The Registrar must inform the complainant (if any) in writing of the effect of any decision or order made under section [51](#DLM364600).
+(3) The Registrar must inform the complainant (if any) in writing of the effect of any decision or order made under [section 51](#DLM364600).
 
 1994 No 107 s 36
 
@@ -1121,9 +1129,9 @@ If money payable by a specified person under section [51(1)(i)](#DLM364600), [(1
 - (a) the Council has made a decision or an order under this Part in relation to a specified person and the specified person has not appealed against the decision or order within the time allowed; or
 - (b) a court has made an order under this Act in relation to a specified person.
 
-(2) If subsection [(1)](#DLM364604) applies, the Council may publish a notice in 1 or more publications it thinks fit stating the effect of the decision or order.
+(2) If subsection (1) applies, the Council may publish a notice in 1 or more publications it thinks fit stating the effect of the decision or order.
 
-(3) Subsection [(2)](#DLM364604) is subject to sections [49](#DLM364296) and [71](#DLM364627).
+(3) Subsection (2) is subject to [sections 49](#DLM364296) and [71](#DLM364627).
 
 1994 No 107 s 63
 
@@ -1148,7 +1156,7 @@ If money payable by a specified person under section [51(1)(i)](#DLM364600), [(1
   - (ii) the date by which the examination is to take place (being a date not earlier than 5 working days after the notice is served on the specified person); and
 - (d) inform the specified person that—
   - (i) he or she may attend the examination with another person who may be a support person or an observer; and
-  - (ii) he or she may refuse to undertake the examination, but that the Council may, despite the refusal, act under section [57(1)](#DLM364609) in any event.
+  - (ii) he or she may refuse to undertake the examination, but that the Council may, despite the refusal, act under [section 57(1)](#DLM364609) in any event.
 
 (3) Before giving a notice under this section, the Council must endeavour to consult with the specified person about the medical practitioner who is to conduct the examination.
 
@@ -1159,18 +1167,18 @@ If money payable by a specified person under section [51(1)(i)](#DLM364600), [(1
 - (a) send a copy to the specified person; and
 - (b) give the specified person a reasonable opportunity to make submissions and be heard on the matter (either personally or by counsel or agent).
 
-1994 No 107 s 41(1)-(4)
+1994 No 107 s 41(1)–(4)
 
 <a id="DLM364608"></a>
 
 #### 56 Interim suspension by Council pending medical assessment
 
-(1) In addition to acting under section [55](#DLM364607), the Council may, on its own initiative, until it has conducted the medical assessment,—
+(1) In addition to acting under [section 55](#DLM364607), the Council may, on its own initiative, until it has conducted the medical assessment,—
 
 - (a) suspend the specified person's practising certificate; or
 - (b) impose conditions of practice on the specified person.
 
-(2) For the purposes of this section, section [44(5) to (7)](#DLM364289) applies, with all necessary modifications, as if the Council were acting under that section on the recommendation of a complaints assessment committee.
+(2) For the purposes of this section, [section 44(5) to (7)](#DLM364289) applies, with all necessary modifications, as if the Council were acting under that section on the recommendation of a complaints assessment committee.
 
 1994 No 107 ss 41, 42
 
@@ -1189,7 +1197,7 @@ If money payable by a specified person under section [51(1)(i)](#DLM364600), [(1
 
 (2) At any time the Council may cancel the suspension of a specified person's registration or practising certificate or remove any conditions of practice imposed on the specified person under this section.
 
-(3) However, the Council may act under subsection [(2)](#DLM364609) only if it is satisfied that the suspension is no longer required or the specified person can practise satisfactorily as a veterinarian (with or without conditions of practice being imposed).
+(3) However, the Council may act under subsection (2) only if it is satisfied that the suspension is no longer required or the specified person can practise satisfactorily as a veterinarian (with or without conditions of practice being imposed).
 
 1994 No 107 ss 41(5), (6), 42
 
@@ -1201,7 +1209,7 @@ If money payable by a specified person under section [51(1)(i)](#DLM364600), [(1
 
 (1) The Council may by notice, on the recommendation of a complaints assessment committee or of its own motion, require a specified person to undergo an assessment of the specified person's competence at the Council's expense.
 
-(2) An assessment must follow the procedure set out in section [55(2) to (5)](#DLM364607), and those provisions apply with all necessary modifications, as if the medical examination were an examination by a person qualified to assess the specified person's competence.
+(2) An assessment must follow the procedure set out in [section 55(2) to (5)](#DLM364607), and those provisions apply with all necessary modifications, as if the medical examination were an examination by a person qualified to assess the specified person's competence.
 
 <details><summary>Amendment history</summary>
 
@@ -1215,7 +1223,7 @@ If money payable by a specified person under section [51(1)(i)](#DLM364600), [(1
 
 For the purposes of a competence assessment, the Council may inspect a specified person's practice records, and the specified person must make the records available, without charge, for that purpose to any person authorised by the Council to receive them.
 
-[2003 No 48](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) s [42](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203822)
+2003 No 48 [s 42](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203822)
 
 <a id="DLM364613"></a>
 
@@ -1232,7 +1240,7 @@ For the purposes of a competence assessment, the Council may inspect a specified
 
 (2) At any time, the Council may cancel the suspension of a specified person's registration or practising certificate or remove any conditions of practice imposed on the specified person under this section.
 
-(3) However, the Council may act under subsection [(2)](#DLM364613) only if it is satisfied that the suspension is no longer required or that the specified person can practise satisfactorily as a veterinarian (with or without conditions of practice being imposed).
+(3) However, the Council may act under subsection (2) only if it is satisfied that the suspension is no longer required or that the specified person can practise satisfactorily as a veterinarian (with or without conditions of practice being imposed).
 
 <a id="DLM364614"></a>
 
@@ -1258,7 +1266,7 @@ For the purposes of a competence assessment, the Council may inspect a specified
 - (a) to be issued with a practising certificate; or
 - (b) to continue to hold a practising certificate.
 
-(3) Without limiting subsection [(1)](#DLM364616), conditions of practice may include 1 or more of the following:
+(3) Without limiting subsection (1), conditions of practice may include 1 or more of the following:
 
 - (a) a condition that the specified person practise subject to the supervision of 1 or more nominated veterinarians or classes of veterinarians:
 - (b) a condition that the specified person practise subject to the oversight of 1 or more nominated veterinarians or classes of veterinarians:
@@ -1302,15 +1310,15 @@ For the purposes of a competence assessment, the Council may inspect a specified
 
 (1) Any condition of practice imposed by the Council on a specified person ceases to apply on the earliest of the following dates:
 
-- (a) the date stated in the relevant notice under section [62(1)](#DLM364617):
-- (b) the date on which the Council is satisfied that the specified person has completed, in relation to the condition, the requirement or requirements stated in the relevant notice under section [62(1)](#DLM364617):
+- (a) the date stated in the relevant notice under [section 62(1)](#DLM364617):
+- (b) the date on which the Council is satisfied that the specified person has completed, in relation to the condition, the requirement or requirements stated in the relevant notice under [section 62(1)](#DLM364617):
 - (c) the date on which the Council is satisfied that the specified person is able to comply with the relevant minimum standards of practice without the imposition of the condition.
 
-(2) If subsection [(1)(b)](#DLM364618) or [(c)](#DLM364618) applies, the Council must give written notice to the specified person that the condition of practice is removed.
+(2) If subsection (1)(b) or (c) applies, the Council must give written notice to the specified person that the condition of practice is removed.
 
 (3) The notice must be served on the specified person and takes effect as from the date on which the notice is served.
 
-(4) Subsection [(1)](#DLM364618) is subject to sections [44(7)](#DLM364289), [45(6)](#DLM364290), and [56(2)](#DLM364608).
+(4) Subsection (1) is subject to [sections 44(7)](#DLM364289), [45(6)](#DLM364290), and [56(2)](#DLM364608).
 
 ### Appeals
 
@@ -1327,12 +1335,12 @@ For the purposes of a competence assessment, the Council may inspect a specified
 - (a) decline to issue a practising certificate to the person; or
 - (b) suspend or cancel his or her registration; or
 - (c) suspend or cancel his or her practising certificate; or
-- (d) impose 1 or more penalties on the person under Part [3](#DLM364273); or
+- (d) impose 1 or more penalties on the person under [Part 3](#DLM364273); or
 - (e) impose 1 or more conditions of practice on the person.
 
 (4) An appeal—
 
-- (a) must be brought to the Court by way of originating application in accordance with the rules of Court; and
+- (a) must be brought to the court by way of originating application in accordance with the rules of court; and
 - (b) must be lodged within 20 working days after notice of the decision or action is communicated to the appellant, or within any further time a District Court Judge allows on application made before or after that period expires.
 
 1994 No 107 ss 56, 57
@@ -1341,13 +1349,13 @@ For the purposes of a competence assessment, the Council may inspect a specified
 
 #### 65 Notice of right of appeal
 
-When notifying a person under this Act of any decision or action against which section [64](#DLM364620) gives him or her a right of appeal, the Council must also notify the person in writing of the right of appeal and the time within which an appeal must be lodged.
+When notifying a person under this Act of any decision or action against which [section 64](#DLM364620) gives him or her a right of appeal, the Council must also notify the person in writing of the right of appeal and the time within which an appeal must be lodged.
 
 <a id="DLM364622"></a>
 
 #### 66 Actions to have effect pending determination of appeal
 
-A decision or action against which an appeal is lodged under section [64](#DLM364620) continues in force unless the District Court orders otherwise.
+A decision or action against which an appeal is lodged under [section 64](#DLM364620) continues in force unless the District Court orders otherwise.
 
 1994 No 107 s 59
 
@@ -1355,7 +1363,7 @@ A decision or action against which an appeal is lodged under section [64](#DLM36
 
 #### 67 Procedure on appeal
 
-(1) An appeal under section [64](#DLM364620) must be heard as soon as is reasonably practicable after it is lodged.
+(1) An appeal under [section 64](#DLM364620) must be heard as soon as is reasonably practicable after it is lodged.
 
 (2) An appeal is by way of rehearing.
 
@@ -1363,9 +1371,9 @@ A decision or action against which an appeal is lodged under section [64](#DLM36
 
 - (a) confirm, reverse, or modify the decision or action appealed against:
 - (b) make any other decision or take any other action that the person or body that made the decision or took the action appealed against could have made or taken:
-- (c) refer the matter or an aspect of the matter back to the Council for reconsideration under section [69](#DLM364625).
+- (c) refer the matter or an aspect of the matter back to the Council for reconsideration under [section 69](#DLM364625).
 
-(4) The Court must not review—
+(4) The court must not review—
 
 - (a) any decision or action not appealed against; or
 - (b) any part of any decision or action not appealed against.
@@ -1378,7 +1386,7 @@ A decision or action against which an appeal is lodged under section [64](#DLM36
 
 (1) The decision of the District Court on an appeal under this Part is final.
 
-(2) Subsection [(1)](#DLM364624) is subject to section [72](#DLM364628).
+(2) Subsection (1) is subject to [section 72](#DLM364628).
 
 1994 No 107 s 60(1)
 
@@ -1388,29 +1396,29 @@ A decision or action against which an appeal is lodged under section [64](#DLM36
 
 (1) Instead of determining an appeal under this Part, the District Court may direct the Council to reconsider, either generally or in respect of any specified aspect, the whole or any part of the decision or action.
 
-(2) In giving a direction under subsection [(1)](#DLM364625), the Court—
+(2) In giving a direction under subsection (1), the court—
 
 - (a) must state its reasons for the direction; and
 - (b) may give any other directions it thinks just in relation to the matter referred back for reconsideration.
 
 (3) Upon being directed to reconsider a matter, the Council must reconsider the matter and, in doing so, must—
 
-- (a) take the Court's reasons into account; and
-- (b) give effect to the Court's directions.
+- (a) take the court's reasons into account; and
+- (b) give effect to the court's directions.
 
 <a id="DLM364626"></a>
 
 #### 70 Orders as to costs
 
-On an appeal under section [64](#DLM364620), the District Court may order any party to the appeal to pay to any other party to the appeal any or all of the costs incurred by the other party in respect of the appeal.
+On an appeal under [section 64](#DLM364620), the District Court may order any party to the appeal to pay to any other party to the appeal any or all of the costs incurred by the other party in respect of the appeal.
 
 <a id="DLM364627"></a>
 
 #### 71 Orders as to publication of names
 
-(1) On any appeal under section [64](#DLM364620), the District Court may, if in its opinion it is proper to do so, prohibit the publication of the name or particulars of the affairs of any person.
+(1) On any appeal under [section 64](#DLM364620), the District Court may, if in its opinion it is proper to do so, prohibit the publication of the name or particulars of the affairs of any person.
 
-(2) In deciding whether to make an order under subsection [(1)](#DLM364627), the Court must have regard to—
+(2) In deciding whether to make an order under subsection (1), the court must have regard to—
 
 - (a) the interests of any person (including, without limitation, the privacy of any complainant); and
 - (b) the public interest.
@@ -1419,16 +1427,16 @@ On an appeal under section [64](#DLM364620), the District Court may order any pa
 
 #### 72 Appeal on question of law
 
-(1) A party to an appeal under section [64](#DLM364620) may appeal to the High Court against any determination of law arising in the appeal.
+(1) A party to an appeal under [section 64](#DLM364620) may appeal to the High Court against any determination of law arising in the appeal.
 
-(2) The appeal must be heard and determined in accordance with the appropriate rules of Court.
+(2) The appeal must be heard and determined in accordance with the appropriate rules of court.
 
-(3) Part [4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (together with the other provisions of that Act that are applied in that Part) applies to the appeal—
+(3) [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 (together with the other provisions of that Act that are applied in that Part) applies to the appeal—
 
 - (a) so far as it is applicable and with all necessary modifications; but
 - (b) only so far as it relates to appeals on questions of law.
 
-(4) Subsection [(3)](#DLM364628) overrides subsection [(2)](#DLM364628).
+(4) Subsection (3) overrides subsection (2).
 
 1994 No 107 s 60
 
@@ -1462,31 +1470,31 @@ The Council's functions are—
 - (b) to advise the governing body of any New Zealand university in any matter relating to the education of veterinarians:
 - (c) to promote and encourage high standards of professional education and conduct among veterinarians:
 - (d) to consider reciprocal arrangements with registration bodies in other countries:
-- (e) to register persons, issue practising certificates, assess whether persons meet the requirements for continued registration or eligibility for a practising certificate, and perform the other functions relating to registration and practising requirements in accordance with Part [2](#DLM364231), including—
-  - (i) to determine the institutions and the degrees and diplomas offered by those institutions that are recognised for the purposes of section [6(1)(a)](#DLM364233); and
-  - (ii) to approve assessment programmes, post-graduate study, and post-graduate training for the purposes of section [6(1)(b)(ii)](#DLM364233) and [(iii)](#DLM364233); and
+- (e) to register persons, issue practising certificates, assess whether persons meet the requirements for continued registration or eligibility for a practising certificate, and perform the other functions relating to registration and practising requirements in accordance with [Part 2](#DLM364231), including—
+  - (i) to determine the institutions and the degrees and diplomas offered by those institutions that are recognised for the purposes of [section 6(1)(a)](#DLM364233); and
+  - (ii) to approve assessment programmes, post-graduate study, and post-graduate training for the purposes of [section 6(1)(b)(ii) and (iii)](#DLM364233); and
   - (iii) to designate branches of veterinary science as branches in which veterinarians may practise as specialists for the purposes of [section 7(1)](#DLM364234); and
-  - (iv) to determine the form and content of applications for the purposes of [sections 10(a)](#DLM364239) and (b) and [24(2)(a)](#DLM364260) and (b):
-- (f) to keep and maintain the register and carry out the other functions relating to the register in accordance with Part [2](#DLM364231):
-- (g) to receive, investigate, and hear complaints about, inquire into the conduct of, make assessments of, and discipline specified persons under Part [3](#DLM364273):
+  - (iv) to determine the form and content of applications for the purposes of [sections 10(a) and (b)](#DLM364239) and [24(2)(a) and (b)](#DLM364260):
+- (f) to keep and maintain the register and carry out the other functions relating to the register in accordance with [Part 2](#DLM364231):
+- (g) to receive, investigate, and hear complaints about, inquire into the conduct of, make assessments of, and discipline specified persons under [Part 3](#DLM364273):
 - (h) to investigate offences and bring prosecutions under the Act:
 - (i) to prescribe minimum standards for practising as a veterinarian, including standards relating to either or both of the following:
   - (i) a person's fitness to practise as a veterinarian:
   - (ii) the maintenance, examination, or improvement of the overall competence of a veterinarian to practise:
 - (j) to prescribe—
-  - (i) examinations for the purposes of section [6(1)(b)(i)](#DLM364233):
+  - (i) examinations for the purposes of [section 6(1)(b)(i)](#DLM364233):
   - (ii) *\[Repealed\]*
-  - (iii) the form of the register and the information to be contained in the register under section [22](#DLM364257):
+  - (iii) the form of the register and the information to be contained in the register under [section 22](#DLM364257):
   - (iv) *\[Repealed\]*
-- (k) to prescribe fees payable for the matters referred to in section [97](#DLM364663) in accordance with sections [98 to 100](#DLM364664).
+- (k) to prescribe fees payable for the matters referred to in [section 97](#DLM364663) in accordance with [sections 98 to 100](#DLM364664).
 
 1994 No 107 s 44
 
 <details><summary>Amendment history</summary>
 
 - Section 75(e)(ii): amended, on 27 March 2008, by [section 12(1)](../2008/19-veterinarians-amendment-act-2008.md#DLM1209216) of the Veterinarians Amendment Act 2008 (2008 No 19).
-- Section 75(e)(iii): inserted, on 27 March 2008, by [section 12(2)](../2008/19-veterinarians-amendment-act-2008.md#DLM1209216) of the Veterinarians Amendment Act 2008 (2008 No 19).
-- Section 75(e)(iv): inserted, on 27 March 2008, by [section 12(2)](../2008/19-veterinarians-amendment-act-2008.md#DLM1209216) of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 75(e)(iii): added, on 27 March 2008, by [section 12(2)](../2008/19-veterinarians-amendment-act-2008.md#DLM1209216) of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 75(e)(iv): added, on 27 March 2008, by [section 12(2)](../2008/19-veterinarians-amendment-act-2008.md#DLM1209216) of the Veterinarians Amendment Act 2008 (2008 No 19).
 - Section 75(j)(ii): repealed, on 27 March 2008, by [section 12(3)](../2008/19-veterinarians-amendment-act-2008.md#DLM1209216) of the Veterinarians Amendment Act 2008 (2008 No 19).
 - Section 75(j)(iv): repealed, on 27 March 2008, by [section 12(4)](../2008/19-veterinarians-amendment-act-2008.md#DLM1209216) of the Veterinarians Amendment Act 2008 (2008 No 19).
 
@@ -1499,7 +1507,7 @@ The Council's functions are—
 For the purpose of performing its functions, the Council has—
 
 - (a) full capacity to carry on or undertake any activity, do any act, or enter into any transaction; and
-- (b) for the purposes of paragraph [(a)](#DLM364634), full rights, powers, and privileges.
+- (b) for the purposes of paragraph (a), full rights, powers, and privileges.
 
 1994 No 107 s 43(2)
 
@@ -1509,9 +1517,9 @@ For the purpose of performing its functions, the Council has—
 
 The Council must have 7 members being—
 
-- (a) 3 veterinarians elected in accordance with regulations made under section [101](#DLM364668); and
-- (b) 2 laypersons appointed by the Minister by notice in the *Gazette* ; and
-- (c) 1 veterinarian appointed by the Minister by notice in the *Gazette* ; and
+- (a) 3 veterinarians elected in accordance with regulations made under [section 101](#DLM364668); and
+- (b) 2 laypersons appointed by the Minister by notice in the *Gazette*; and
+- (c) 1 veterinarian appointed by the Minister by notice in the *Gazette*; and
 - (d) the person for the time being responsible for the veterinary science academic programme at Massey University.
 
 1994 No 107 s 45
@@ -1520,7 +1528,7 @@ The Council must have 7 members being—
 
 #### 78 Further provisions as to Council and its members
 
-Schedule [1](#DLM364683) applies to the Council and its members.
+[Schedule 1](#DLM364683) applies to the Council and its members.
 
 ### Committees of Council
 
@@ -1530,8 +1538,8 @@ Schedule [1](#DLM364683) applies to the Council and its members.
 
 (1) The Council may, by resolution, appoint 1 or more committees to—
 
-- (a) perform any of the Council's functions or duties, or exercise any of the Council's powers, that are delegated to the committee under clause [17](#DLM364904) of Schedule 1:
-- (b) inquire into and report to the Council on any matters within the scope of the Council's functions, duties, or powers that are referred to the- committee by the Council.
+- (a) perform any of the Council's functions or duties, or exercise any of the Council's powers, that are delegated to the committee under [clause 17](#DLM364904) of Schedule 1:
+- (b) inquire into and report to the Council on any matters within the scope of the Council's functions, duties, or powers that are referred to the committee by the Council.
 
 (2) A committee is subject to the control of the Council and may at any time be discharged, altered, or reconstituted by the Council.
 
@@ -1555,11 +1563,11 @@ Subject to the Council's direction, a committee may regulate its own procedure.
 
 (1) The Council may appoint 1 or more complaints assessment committees.
 
-(2) Each committee must consist of 2 veterinarians and 1 layperson, 1 of whom must be appointed as the chairperson of the committee.
+(2) Each committee must consist of 2 veterinarians and 1 layperson, one of whom must be appointed as the chairperson of the committee.
 
 (3) The Council may at any time—
 
-- (a) revoke any appointment made under subsection [(2)](#DLM364641); or
+- (a) revoke any appointment made under subsection (2); or
 - (b) reconstitute a committee; or
 - (c) have more than 1 committee operating from time to time.
 
@@ -1573,7 +1581,7 @@ Subject to the Council's direction, a committee may regulate its own procedure.
 
 #### 83 Judicial committees
 
-(1) The Council may appoint 1 or more judicial committees to exercise 1 or more of the Council's functions and powers under Part [3](#DLM364273).
+(1) The Council may appoint 1 or more judicial committees to exercise 1 or more of the Council's functions and powers under [Part 3](#DLM364273).
 
 (2) A judicial committee must consist of a minimum of 3 and a maximum of 5 members.
 
@@ -1584,7 +1592,7 @@ Subject to the Council's direction, a committee may regulate its own procedure.
 - (c) a member of the Council; and
 - (d) a veterinarian with relevant experience.
 
-(4) For the purposes of subsection [(2)](#DLM364642), one member may satisfy 2 or more of the requirements of subsection [(3)](#DLM364642).
+(4) For the purposes of subsection (2), one member may satisfy 2 or more of the requirements of subsection (3).
 
 (5) A member of a judicial committee must not be appointed as a member of a complaints assessment committee that is considering, or that may consider, a matter that the member considered as part of the judicial committee.
 
@@ -1649,7 +1657,7 @@ Neither the Council nor any committee, member, committee member, employee, or ag
 
 <a id="DLM364650"></a>
 
-#### 89 *Gazette* notices are regulations under [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md)
+#### 89 *Gazette* notices are regulations under Regulations (Disallowance) Act 1989
 
 Every matter approved or prescribed under this Act that is required to be published in the *Gazette*—
 
@@ -1683,7 +1691,7 @@ A certificate as to any of the following matters, given in writing by any person
   - (ii) included the qualification in the details of registration of the person; or
 - (b) if a registering authority outside New Zealand informs the Council that it has lawfully removed the name of a person from a register of veterinarians maintained by the authority.
 
-(2) If subsection [(1)](#DLM364653) applies,—
+(2) If subsection (1) applies,—
 
 - (a) the Registrar must make a note in the entry of the register in relation to the person of the information provided by an institution or registering authority; and
 - (b) for the purposes of any assessment, investigation, or disciplinary hearing in relation to the person under this Act, the Council may, in the absence of proof to the contrary, use the findings of fact on which the institution or registration authority based its decision to remove the person's name from its register as sufficient evidence of the facts found.
@@ -1712,7 +1720,7 @@ A certificate as to any of the following matters, given in writing by any person
 - (b) are recoverable as a debt due to the Council from that person, whether or not he or she is or remains a veterinarian or registered person:
 - (c) may be applied by the Council (as it considers appropriate) in the performance of its functions and duties and the exercise of its powers under this Act.
 
-(2) For the purposes of this section, fine does not include a fine imposed for the commission of an offence against a provision of this Act.
+(2) For the purposes of this section, **fine** does not include a fine imposed for the commission of an offence against a provision of this Act.
 
 1994 No 107 s 68
 
@@ -1730,7 +1738,7 @@ The Crown is not liable to contribute towards the payment of any debts or liabil
 
 #### 95 References to veterinarians in other enactments
 
-References in any enactment to a veterinarian or a veterinary surgeon, or registered veterinarian or veterinary surgeon, or duly qualified veterinarian or veterinary surgeon are, unless the context otherwise requires, to be read as if they were references to a veterinarian within the meaning of section [4](#DLM363866) of this Act.
+References in any enactment to a veterinarian or a veterinary surgeon, or registered veterinarian or veterinary surgeon, or duly qualified veterinarian or veterinary surgeon are, unless the context otherwise requires, to be read as if they were references to a veterinarian within the meaning of [section 4](#DLM363866) of this Act.
 
 1994 No 107 s 70
 
@@ -1747,8 +1755,8 @@ References in any enactment to a veterinarian or a veterinary surgeon, or regist
 
 (2) A summons must,—
 
-- (a) if it is to be served under subsection [(1)(a)](#DLM364661), be served at least 48 hours before the attendance of the witness is required:
-- (b) if it is to be served under subsection [(1)(b)](#DLM364661), be served at least 10 days before the attendance of the witness is required.
+- (a) if it is to be served under subsection (1)(a), be served at least 48 hours before the attendance of the witness is required:
+- (b) if it is to be served under subsection (1)(b), be served at least 10 days before the attendance of the witness is required.
 
 (3) A document, notice, or summons that is posted is treated as having been served when it would have been delivered in the ordinary course of post.
 
@@ -1785,7 +1793,7 @@ References in any enactment to a veterinarian or a veterinary surgeon, or regist
 
 #### 98 Principles guiding prescribing of fees
 
-In prescribing fees under section [97](#DLM364663), the Council must be guided by the following principles:
+In prescribing fees under [section 97](#DLM364663), the Council must be guided by the following principles:
 
 - (a) fees must be fair and reasonable:
 - (b) the income from fees must provide the Council with adequate funding to carry out its functions:
@@ -1796,17 +1804,17 @@ In prescribing fees under section [97](#DLM364663), the Council must be guided b
 
 #### 99 Consultation with veterinarians and other registered persons on fee increases
 
-(1) The Council must take reasonable steps to consult all veterinarians and other registered persons before gazetting a notice under section [97](#DLM364663) that will increase any fees payable to the Council.
+(1) The Council must take reasonable steps to consult all veterinarians and other registered persons before gazetting a notice under [section 97](#DLM364663) that will increase any fees payable to the Council.
 
-(2) Subsection [(1)](#DLM364665) does not apply to a notice under section [97(1)(a)](#DLM364663) or [(h)](#DLM364663).
+(2) Subsection (1) does not apply to a notice under [section 97(1)(a) or (h)](#DLM364663).
 
 <a id="DLM364666"></a>
 
 #### 100 Further provisions relating to fees
 
-(1) The Council may amend or revoke a notice under section [97](#DLM364663), by notice in the *Gazette*, as if the amendment or revocation were itself a notice under section [97](#DLM364663).
+(1) The Council may amend or revoke a notice under [section 97](#DLM364663), by notice in the *Gazette*, as if the amendment or revocation were itself a notice under section 97.
 
-(2) The Council must ensure that a current version of each notice that the Council has published under section [97](#DLM364663) is—
+(2) The Council must ensure that a current version of each notice that the Council has published under [section 97](#DLM364663) is—
 
 - (a) available on the Council's website or by other electronic means; and
 - (b) available so that members of the public may—
@@ -1833,13 +1841,9 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 <a id="DLM364670"></a>
 
-#### 102 Amendment to Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+#### 102 Amendment to Schedule 2 of Privacy Act 1993
 
-Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of Schedule 2 of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) is amended by inserting, in the appropriate columns and in the appropriate alphabetical order, the following item:
-
-> |  |  |
-> | --- | --- |
-> | Veterinarians Act 2005 | Section 22 |
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).*
 
 ### Repeals and revocations
 
@@ -1858,13 +1862,13 @@ The Veterinarians Act 1994 (1994 No 107) is repealed.
 - (a) the Veterinarians (Elections) Regulations 1995 (SR 1995/134):
 - (b) the Veterinarians (Fees) Regulations 1999 (SR 1999/432).
 
-(2) Despite subsection [(1)(b)](#DLM364674), fees that became payable to the Council under the Veterinarians (Fees) Regulations 1999 before the commencement of this section continue to be due and payable as if those regulations had not been revoked.
+(2) Despite subsection (1)(b), fees that became payable to the Council under the Veterinarians (Fees) Regulations 1999 before the commencement of this section continue to be due and payable as if those regulations had not been revoked.
 
 <a id="DLM364675"></a>
 
 #### 105 Consequential amendments
 
-The enactments specified in Schedule [2](#DLM364911) are consequentially amended in the manner indicated in that schedule.
+The enactments specified in [Schedule 2](#DLM364911) are consequentially amended in the manner indicated in that schedule.
 
 ### Transitional provisions relating to existing veterinarians
 
@@ -1872,11 +1876,11 @@ The enactments specified in Schedule [2](#DLM364911) are consequentially amended
 
 #### 106 People entitled to retain registration
 
-(1) For the purposes of this section and sections [107 to 109](#DLM364679), the **1994 Act** means the Veterinarians Act 1994.
+(1) For the purposes of this section and [sections 107 to 109](#DLM364679), the **1994 Act** means the Veterinarians Act 1994.
 
 (2) Every person who is registered under the 1994 Act immediately before the commencement of this Act is to be treated as if he or she were registered under this Act and this Act applies to every such person.
 
-(3) The Registrar must, as soon as practicable after the commencement of this Act, enter on the register the names of the people to whom subsection [(2)](#DLM364677) applies.
+(3) The Registrar must, as soon as practicable after the commencement of this Act, enter on the register the names of the people to whom subsection (2) applies.
 
 <a id="DLM364679"></a>
 
@@ -1884,7 +1888,7 @@ The enactments specified in Schedule [2](#DLM364911) are consequentially amended
 
 Every current annual retention certificate issued under section 7 of the 1994 Act to a person who, immediately before the commencement of this Act, was registered as a veterinarian under that Act—
 
-- (a) is to be treated as if it were a practising certificate issued to the person under section [26](#DLM364262); and
+- (a) is to be treated as if it were a practising certificate issued to the person under [section 26](#DLM364262); and
 - (b) continues in full force and effect until the earlier of the following dates:
   - (i) the date that the certificate is cancelled under this Act; or
   - (ii) the date that the certificate would have expired under the 1994 Act.
@@ -1895,7 +1899,7 @@ Every current annual retention certificate issued under section 7 of the 1994 Ac
 
 #### 108 Existing matters and existing proceedings
 
-(1) Despite section [103](#DLM364673), the 1994 Act continues to apply in relation to any matters that were commenced, but not completed, under it before its repeal.
+(1) Despite [section 103](#DLM364673), the 1994 Act continues to apply in relation to any matters that were commenced, but not completed, under it before its repeal.
 
 (2) However,—
 
@@ -1919,18 +1923,18 @@ The persons holding office as members immediately before the commencement of thi
 
 ## Schedule 1 Further provisions applying to Council and its members
 
-s [78](#DLM364636)
+[s 78](#DLM364636)
 
 <a id="DLM364684"></a>
 
 #### 1 Term of appointment or election
 
-(1) A member elected under section [77(a)](#DLM364635)—
+(1) A member elected under [section 77(a)](#DLM364635)—
 
 - (a) holds office for 3 years; and
 - (b) may be re-elected.
 
-(2) A member appointed under section [77(b)](#DLM364635) or [(c)](#DLM364635)—
+(2) A member appointed under [section 77(b) or (c)](#DLM364635)—
 
 - (a) holds office for 3 years or for a shorter period stated in the notice of appointment; and
 - (b) may be reappointed; but
@@ -1941,9 +1945,9 @@ s [78](#DLM364636)
 - (a) the member is re-elected or reappointed; or
 - (b) the member's successor is elected or appointed.
 
-(4) This clause is subject to clause [4](#DLM364687).
+(4) This clause is subject to [clause 4](#DLM364687).
 
-1994 No 107 ss 46-48
+1994 No 107 ss 46–48
 
 <a id="DLM364685"></a>
 
@@ -1973,20 +1977,20 @@ The Minister may remove a member from office by written notice to the member (wi
 (1) A member ceases to hold office if he or she—
 
 - (a) dies; or
-- (b) resigns in accordance with clause [2](#DLM364685); or
-- (c) is removed from office in accordance with clause [3](#DLM364686) or any other enactment.
+- (b) resigns in accordance with [clause 2](#DLM364685); or
+- (c) is removed from office in accordance with [clause 3](#DLM364686) or any other enactment.
 
-(2) Without limiting subclause [(1)](#DLM364687),—
+(2) Without limiting subclause (1),—
 
-- (a) a member who is elected under section [77(a)](#DLM364635) or appointed under section [77(c)](#DLM364635) ceases to hold office if he or she ceases to be a veterinarian; and
-- (b) a member who is appointed under section [77(b)](#DLM364635) ceases to hold office if he or she becomes a veterinarian, a registered person, or a person entitled to be registered under this Act.
+- (a) a member who is elected under [section 77(a)](#DLM364635) or appointed under section 77(c) ceases to hold office if he or she ceases to be a veterinarian; and
+- (b) a member who is appointed under [section 77(b)](#DLM364635) ceases to hold office if he or she becomes a veterinarian, a registered person, or a person entitled to be registered under this Act.
 
-(3) If a vacancy is created under subclause [(1)](#DLM364687) or [(2)](#DLM364687),—
+(3) If a vacancy is created under subclause (1) or (2),—
 
 - (a) the vacancy must be filled in the same way as the original vacancy; and
-- (b) the person filling the vacancy (other than a person filling an appointment under section [77(b)](#DLM364635) or [(c)](#DLM364635)) must hold office for the remainder of the term of his or her predecessor.
+- (b) the person filling the vacancy (other than a person filling an appointment under [section 77(b) or (c)](#DLM364635)) must hold office for the remainder of the term of his or her predecessor.
 
-1994 No 107 s 49(2)-(4)
+1994 No 107 s 49(2)–(4)
 
 <a id="DLM364688"></a>
 
@@ -2001,9 +2005,7 @@ The Minister may remove a member from office by written notice to the member (wi
 
 1994 No 107 s 49(5)
 
-<a id="DLM364689"></a>
-
-###### Remuneration and allowances of members and others
+### *Remuneration and allowances of members and others*
 
 <a id="DLM364690"></a>
 
@@ -2013,9 +2015,7 @@ The Minister may remove a member from office by written notice to the member (wi
 
 (2) The Council may also approve payments for services to members of complaints assessment, judicial, or any other committees appointed by the Council in accordance with the same framework.
 
-<a id="DLM364691"></a>
-
-###### Chairperson and deputy chairperson
+### *Chairperson and deputy chairperson*
 
 <a id="DLM364692"></a>
 
@@ -2029,7 +2029,7 @@ At its first meeting each year the Council must elect one of its members as the 
 
 The chairperson and the deputy chairperson each holds office until—
 
-- (a) he or she is re-elected under clause [7](#DLM364692); or
+- (a) he or she is re-elected under [clause 7](#DLM364692); or
 - (b) his or her successor is elected; or
 - (c) he or she resigns from that office by written notice to the Council stating the date on which the resignation takes effect; or
 - (d) he or she ceases to hold office as a member.
@@ -2048,9 +2048,7 @@ The chairperson and the deputy chairperson each holds office until—
 
 If there is no chairperson or, for any reason, the chairperson is unable to perform his or her functions, duties, and powers as chairperson, the deputy chairperson has all the functions, duties, and powers of the chairperson.
 
-<a id="DLM364696"></a>
-
-###### Procedures of Council
+### *Procedures of Council*
 
 <a id="DLM364697"></a>
 
@@ -2061,7 +2059,7 @@ If there is no chairperson or, for any reason, the chairperson is unable to perf
 (2) However, the Council may hold a meeting by means of audio, or audio and visual, communication if—
 
 - (a) all reasonable efforts have been made to enable each member to participate in the meeting held in this manner; and
-- (b) the number of members participating constitutes a quorum for a meeting under clause [12(1)](#DLM364698); and
+- (b) the number of members participating constitutes a quorum for a meeting under [clause 12(1)](#DLM364698); and
 - (c) the members participating in the meeting can hear each other throughout the meeting.
 
 <a id="DLM364698"></a>
@@ -2082,7 +2080,7 @@ If there is no chairperson or, for any reason, the chairperson is unable to perf
 - (b) if there is no chairperson or he or she is not present, the deputy chairperson; or
 - (c) in any other case, a member chosen by the members present to be chairperson of the meeting.
 
-(2) A person chosen under subclause [(1)(c)](#DLM364699) may exercise all the functions, duties, and powers of the chairperson for the purposes of the meeting.
+(2) A person chosen under subclause (1)(c) may exercise all the functions, duties, and powers of the chairperson for the purposes of the meeting.
 
 <a id="DLM364900"></a>
 
@@ -2109,7 +2107,7 @@ If there is no chairperson or, for any reason, the chairperson is unable to perf
 
 (2) The resolution may consist of several documents containing the same resolution, each signed or assented to in writing by 1 or more members.
 
-(3) Subclause [(1)](#DLM364901) does not apply to a resolution passed in the exercise of a function or power of the Council under Part [3](#DLM364273) in relation to any matter that has been the subject of a disciplinary hearing.
+(3) Subclause (1) does not apply to a resolution passed in the exercise of a function or power of the Council under [Part 3](#DLM364273) in relation to any matter that has been the subject of a disciplinary hearing.
 
 <a id="DLM364902"></a>
 
@@ -2117,9 +2115,7 @@ If there is no chairperson or, for any reason, the chairperson is unable to perf
 
 Except as otherwise provided in this Act, the Council may regulate its own procedure.
 
-<a id="DLM364903"></a>
-
-###### Delegation
+### *Delegation*
 
 <a id="DLM364904"></a>
 
@@ -2127,7 +2123,7 @@ Except as otherwise provided in this Act, the Council may regulate its own proce
 
 (1) The Council may delegate (either generally or specifically) any of the functions, duties, and powers of the Council to a committee or the Registrar.
 
-(2) However, the Council may delegate its powers to hold a hearing, suspend or revoke a practising certificate or registration, or impose penalties or conditions under Part [3](#DLM364273) only to a judicial committee.
+(2) However, the Council may delegate its powers to hold a hearing, suspend or revoke a practising certificate or registration, or impose penalties or conditions under [Part 3](#DLM364273) only to a judicial committee.
 
 <details><summary>Amendment history</summary>
 
@@ -2139,11 +2135,11 @@ Except as otherwise provided in this Act, the Council may regulate its own proce
 
 #### 18 Effect of delegation
 
-(1) If any functions, duties, or powers are delegated under clause [17](#DLM364904), the delegate may, unless the delegation provides otherwise, perform the function or duty, or exercise the power, in the same manner, subject to the same restrictions and duties, and with the same effect as if the delegate were the Council.
+(1) If any functions, duties, or powers are delegated under [clause 17](#DLM364904), the delegate may, unless the delegation provides otherwise, perform the function or duty, or exercise the power, in the same manner, subject to the same restrictions and duties, and with the same effect as if the delegate were the Council.
 
 (2) A delegate who purports to perform a function or duty, or exercise a power, under a delegation is, in the absence of proof to the contrary, presumed to do so in accordance with the terms of that delegation.
 
-(3) A delegation under clause [17](#DLM364904)—
+(3) A delegation under [clause 17](#DLM364904)—
 
 - (a) may be revoked at will by resolution of the Council; and
 - (b) does not prevent the Council from performing the function or duty, or exercising the power.
@@ -2156,9 +2152,7 @@ Except as otherwise provided in this Act, the Council may regulate its own proce
 
 (2) A person purporting to execute any documentation on behalf of the Council under any authority is, in the absence of proof to the contrary, presumed to be acting in accordance with that authority.
 
-<a id="DLM364907"></a>
-
-###### Employees
+### *Employees*
 
 <a id="DLM364908"></a>
 
@@ -2185,164 +2179,151 @@ The Council, for the purpose of providing superannuation or retirement allowance
 
 ## Schedule 2 Consequential amendments to other enactments
 
-s [105](#DLM364675)
+[s 105](#DLM364675)
 
-<a id="DLM364912"></a>
+<a id="DLM1798105"></a>
 
-### 1 Amendments to Acts
+### Part 1 Amendments to Acts
 
-<a id="DLM364913"></a>
+<a id="DLM1798106"></a>
 
-###### [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576) (1997 No 87)
+#### Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87)
 
-Omit from the definition of **veterinarian** in section [2(1)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414583) the words “veterinary surgeon under the Veterinarians Act 1994” and substitute the words “veterinarian or a specialist within the meaning of section 4 of the Veterinarians Act 2005”.
+*Amendment(s) incorporated in the [Act(s)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414583).*
 
-Omit from the definition of **veterinary consultation** in section [87](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415187) the words “veterinary surgeon” wherever they appear and substitute in each case the word “veterinarian”.
+<a id="DLM1798107"></a>
 
-Repeal the definition of **veterinary surgeon** in section [87](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415187).
+#### Animal Welfare Act 1999 (1999 No 142)
 
-Omit from section [98(1)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415431) the words “veterinary surgeon” wherever they appear and substitute in each case the word “veterinarian”.
+*Amendment(s) incorporated in the [Act(s)](../1999/142-animal-welfare-act-1999.md#DLM49669).*
 
-<a id="DLM364914"></a>
+<a id="DLM1798108"></a>
 
-###### [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663) (1999 No 142)
+#### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
 
-Repeal the definition of **veterinarian** in section [2(1)](../1999/142-animal-welfare-act-1999.md#DLM49669) and substitute:
+*Amendment(s) incorporated in the [Act(s)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385462).*
 
-> **veterinarian** means a veterinarian or a specialist within the meaning of section 4 of the Veterinarians Act 2005
+<a id="DLM1798109"></a>
 
-.
+#### Meat Act 1981 (1981 No 56)
 
-Omit from section [89(1)(c)(x)](../1999/142-animal-welfare-act-1999.md#DLM51211) the expression “Veterinarians Act 1994” and substitute the expression “Veterinarians Act 2005”.
+*Amendment(s) incorporated in the Act(s).*
 
-Omit from section [96(2)(b)(x)](../1999/142-animal-welfare-act-1999.md#DLM51219) the expression “Veterinarians Act 1994” and substitute the expression “Veterinarians Act 2005”.
+<a id="DLM1798110"></a>
 
-<a id="DLM364917"></a>
+#### Medicines Act 1981 (1981 No 118)
 
-###### [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) (1996 No 30)
+*Amendment(s) incorporated in the [Act(s)](../1981/118-medicines-act-1981.md#DLM53795).*
 
-Repeal the definition of **veterinary surgeon** in section 183(1) and substitute:
+<a id="DLM1798111"></a>
 
-> **veterinarian** means a veterinarian or a specialist within the meaning of section 4 of the Veterinarians Act 2005.
+#### Misuse of Drugs Act 1975 (1975 No 116)
 
-Omit from section [185(d)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385478) the words “veterinary surgeon” in both places where they appear and substitute in each case the word “veterinarian”.
+*Amendment(s) incorporated in the [Act(s)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106).*
 
-Omit from section [187(4)(b)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385483) the words “veterinary surgeon” and substitute the word “veterinarian”.
+<a id="DLM1798112"></a>
 
-Omit from the heading to section [196](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385603) the words “**veterinary surgeons**” and substitute the word “veterinarians”.
+#### Public Bodies Contracts Act 1959 (1959 No 98)
 
-Omit from section [196](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385603) the words “veterinary surgeon” and substitute the word “**veterinarian**”.
+*Amendment(s) incorporated in the [Act(s)](../1959/98-public-bodies-contracts-act-1959.md#DLM324284).*
 
-<a id="DLM364920"></a>
+<a id="DLM1798113"></a>
 
-###### Meat Act 1981 (1981 No 56)
+#### Securities Act 1978 (1978 No 103)
 
-Repeal section 5(a) and substitute:
+*Amendment(s) incorporated in the [Act(s)](../1959/98-public-bodies-contracts-act-1959.md#DLM324631).*
 
-> - (a) is a veterinarian or a specialist within the meaning of section 4 of the Veterinarians Act 2005; or
+<a id="DLM1798114"></a>
 
-.
+### Part 2 Amendments to regulations
 
-<a id="DLM364921"></a>
+<a id="DLM1798115"></a>
 
-###### [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789) (1981 No 118)
+#### Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138)
 
-Omit from the definition of **veterinarian** in section [2(1)](../1981/118-medicines-act-1981.md#DLM53795) the words “under the Veterinarians Act 1994” and substitute the words “or specialist within the meaning of section 4 of the Veterinarians Act 2005”.
+*Amendment(s) incorporated in the regulations.*
 
-<a id="DLM364922"></a>
+<a id="DLM1798116"></a>
 
-###### [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100) (1975 No 116)
+#### Animal Welfare Export Certificate Regulations 1999 (SR 1999/393)
 
-Repeal the definition of **veterinary surgeon** in section [2(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106) and substitute:
+*Amendment(s) incorporated in the [regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/393-animal-welfare-export-certificate-regulations-1999.md).*
 
-> **veterinarian** means a veterinarian or a specialist within the meaning of section 4 of the Veterinarians Act 2005.
+<a id="DLM1798117"></a>
 
-Omit from section [8](../1975/116-misuse-of-drugs-act-1975.md#DLM436242) the words “veterinary surgeon” wherever they appear and substitute. in each case the word “veterinarian”.
+#### Biosecurity (Costs) Regulations 2003 (SR 2003/77)
 
-Omit from section [23](../1975/116-misuse-of-drugs-act-1975.md#DLM436458) the words “veterinary surgeon” wherever they appear and substitute in each case the word “veterinarian”.
+*Amendment(s) incorporated in the regulations.*
 
-Omit from section [23(2)(c)](../1975/116-misuse-of-drugs-act-1975.md#DLM436458) the words “Veterinary Surgeons Board” and substitute the words “Veterinary Council of New Zealand”.
+<a id="DLM1798118"></a>
 
-Omit from section [33](../1975/116-misuse-of-drugs-act-1975.md#DLM436528) the words “veterinary surgeon” in both places where they appear and substitute in each case the word “veterinarian”.
+#### Biosecurity (Deer and Other Testing Costs) Regulations 1998 (SR 1998/458)
 
-Omit from section [37(1)(g)](../1975/116-misuse-of-drugs-act-1975.md#DLM436563) the words “veterinary surgeons” and substitute the word “veterinarians”.
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1998/458-biosecurity-deer-and-other-testing-costs-regulations-1998.md#DLM271447).*
 
-<a id="DLM364925"></a>
+<a id="DLM1798119"></a>
 
-###### [Public Bodies Contracts Act 1959](../1959/98-public-bodies-contracts-act-1959.md#DLM324218) (1959 No 98)
+#### Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998 (SR 1998/179)
 
-Omit from Part [2](../1959/98-public-bodies-contracts-act-1959.md#DLM324284) of Schedule 1, from the item relating to the Veterinary Council of New Zealand, the words in the second column and substitute:
+*Amendment(s) incorporated in the [order(s)](../../../secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md#DLM251988).*
 
-> |  |
-> | --- |
-> | 2005, No 126—The Veterinarians Act 2005. |
+<a id="DLM1798120"></a>
 
-<a id="DLM364927"></a>
+#### Game Regulations 1975 (SR 1975/174)
 
-###### [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (1978 No 103)
+*Amendment(s) incorporated in the regulations.*
 
-Omit item 8 of Schedule [2](../1959/98-public-bodies-contracts-act-1959.md#DLM324631) and substitute:
+<a id="DLM1798121"></a>
 
-> - 8 A practising certificate under the Veterinarians Act 2005.
+#### Health (Needles and Syringes) Regulations 1998 (SR 1998/254)
 
-<a id="DLM364928"></a>
-
-### 2 Amendments to regulations
-
-<a id="DLM364929"></a>
-
-###### Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138)
-
-Omit from the definition of **non-veterinary verifier** in Note 3 of Part 6 of Schedule 1 the expression “Veterinarians Act 1994” and substitute the expression “Veterinarians Act 2005”.
-
-Omit from the definition of **veterinary verifier** in Note 3 of Part 6 of Schedule 1 the expression “Veterinarians Act 1994” and substitute the expression “Veterinarians Act 2005”.
-
-<a id="DLM364930"></a>
-
-###### [Animal Welfare Export Certificate Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/393-animal-welfare-export-certificate-regulations-1999.md) (SR 1999/393)
-
-Omit from the definition of **veterinarian** in regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/393-animal-welfare-export-certificate-regulations-1999.md) the words “under the Veterinarians Act 1994; and includes a holder of a provisional certificate of registration, and a holder of a certificate of temporary registration, under that Act” and substitute the words “or a specialist under the Veterinarians Act 2005”.
-
-<a id="DLM364931"></a>
-
-###### Biosecurity (Costs) Regulations 2003 (SR 2003/77)
-
-Omit from the definition of **veterinary inspector** in regulation 3 the words “veterinary surgeon under the Veterinarians Act 1994” and substitute the words “veterinarian or a specialist under the Veterinarians Act 2005”.
-
-<a id="DLM364932"></a>
-
-###### [Biosecurity (Deer and Other Testing Costs) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/458-biosecurity-deer-and-other-testing-costs-regulations-1998.md#DLM271442) (SR 1998/458)
-
-Omit from the definition of **veterinarian** in regulation [2(1)](../../../secondary-legislation/pco-drafted/1998/458-biosecurity-deer-and-other-testing-costs-regulations-1998.md#DLM271447) the words “in accordance with the Veterinarians Act 1994” and substitute the words “or a specialist under the Veterinarians Act 2005”.
-
-<a id="DLM364933"></a>
-
-###### [Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998](../../../secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md#DLM251983) (SR 1998/179)
-
-Omit from the definition of **veterinarian** in clause [2(1)](../../../secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md#DLM251988) the words “in accordance with the Veterinarians Act 1994” and substitute the words “or a specialist under the Veterinarians Act 2005”.
-
-<a id="DLM364934"></a>
-
-###### Game Regulations 1975 (SR 1975/174)
-
-Omit from the definition of **veterinary surgeon** in regulation 2(1) the words “under the Veterinarians Act 1994” and substitute the words “or a specialist under the Veterinarians Act 2005”.
-
-<a id="DLM364935"></a>
-
-###### [Health (Needles and Syringes) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/254-health-needles-and-syringes-regulations-1998.md#DLM258071) (SR 1998/254)
-
-Omit from the definition of **veterinarian** in regulation [2](../../../secondary-legislation/pco-drafted/1998/254-health-needles-and-syringes-regulations-1998.md#DLM258076) the words “under the Veterinarians Act 1994” and substitute the words “or a specialist under the Veterinarians Act 2005”.
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1998/254-health-needles-and-syringes-regulations-1998.md#DLM258076).*
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Veterinarians Act 2005. It incorporates all the amendments to the Veterinarians Act 2005 as at 27 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Veterinarians Act 2005. The reprint incorporates all the amendments to the Act as at 24 January 2009, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 [Veterinarians Amendment Act 2008](../2008/19-veterinarians-amendment-act-2008.md#DLM1209200) (2008 No 19)
