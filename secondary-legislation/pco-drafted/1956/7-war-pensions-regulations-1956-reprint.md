@@ -10,9 +10,9 @@ gazetted: "1956-02-02"
 
 # War Pensions Regulations 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1956/7/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1956/7/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 24 January 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -169,11 +169,12 @@ Provided that nothing in this subclause shall apply with respect to returns of l
 Any declaration that may be required for the purposes of the Act or these regulations may be made before—
 
 - (a) Any person authorised to take a statutory declaration; or
-- (b) The Secretary, the Deputy Secretary for War Pensions, any member of a Board, any Registrar or Deputy Registrar or Acting Registrar of Births and Deaths, any constable, any minister of religion, any member of the New Zealand Society of Accountants, any member of the Practising Accountants Association of New Zealand (Incorporated), or any Postmaster, or before any officer of the Department of Social Welfare or the Post Office approved for the purpose by the Secretary.
+- (b) The Secretary, the Deputy Secretary for War Pensions, any member of a Board, any Registrar (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995), any constable, any minister of religion, any member of the New Zealand Society of Accountants, any member of the Practising Accountants Association of New Zealand (Incorporated), or any Postmaster, or before any officer of the Department of Social Welfare or the Post Office approved for the purpose by the Secretary.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4 was amended, as from 24 August 1961, by regulation 2 War Pensions Regulations 1956, Amendment No 3 (SR 1961/98), and substituted, as from 11 August 1966, by regulation 3(1) War Pensions Regulations 1956, Amendment No 7 (SR 1966/135).
+- Regulation 4(b): amended, on 24 January 2009, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Para (b) was amended, as from 21 March 1975, by regulation 2 War Pensions Regulations 1956, Amendment No 15 (SR 1975/50) by inserting the words “any member of the Practising Accountants Association of New Zealand (Incorporated)”. Para (b) was amended, as from 1 April 1972, by regulation [30(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md) Department of Social Welfare Act 1971 (1971 No 60) by substituting the reference to the Department of Social Welfare for a reference to the Social Security Department.
 
 </details>
@@ -182,12 +183,13 @@ Any declaration that may be required for the purposes of the Act or these regula
 
 #### 5 Notification of death of pensioner
 
-(1) It shall be the duty of every Registrar of Births and Deaths to notify the Secretary in writing of the death of every person whom he believes to have been a pensioner under the Act.
+(1) It shall be the duty of every Registrar (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995) to notify the Secretary in writing of the death of every person whom he believes to have been a pensioner under the Act.
 
 (2) It shall be the duty of members of the Police to render such services as may, with the concurrence of the Commissioner of Police, be required by the Secretary in connection with the investigation of any claim or an inquiry under the Act. Prior authority to incur expenditure by any such officer on any occasion must be obtained from the Secretary.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 5(1): amended, on 24 January 2009, by [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Regulation 5(2) was amended, as from 1 December 1958, by section [66(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) Police Act 1958 (1958 No 109) by substituting the expression “the Police” for the expression “the Police Force”, and was amended, as from 1 June 1989, by regulation 6(a) War Pensions Regulations 1956, Amendment No 29 by omitting the words “, either direct or through any Registrar”.
 
 </details>
@@ -1469,12 +1471,14 @@ Date of notification of principal regulations in *Gazette*: 2 February 1956. Dat
 
 ### 1 General
 
-This is an eprint of the War Pensions Regulations 1956. It incorporates all the amendments to the War Pensions Regulations 1956 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the War Pensions Regulations 1956. It incorporates all the amendments to the regulations as at 24 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 [War Pensions Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/57-war-pensions-amendment-regulations-2008.md) (SR 2008/57)
