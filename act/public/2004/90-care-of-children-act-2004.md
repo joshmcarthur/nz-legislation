@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Care of Children Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 24 January 2009
 
 **Assent:** 21 November 2004
 
@@ -216,7 +216,7 @@ In this Act, unless the context otherwise requires,—
 - (b) any State or Territory of Australia; or
 - (c) any other country outside New Zealand that is declared by Order in Council to be a prescribed overseas country for the purposes of this Act; and, for the purposes of this paragraph, the Cook Islands, Niue, and Tokelau must each be treated as a country outside New Zealand
 
-**Registrar-General** has the meaning given to it by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+**Registrar-General** has the meaning given to it by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
 
 **role of providing day-to-day care for a child** —
 
@@ -237,6 +237,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 8 **lawyer**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 8 **Registrar-General**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - spouse or partner of a parent: this definition was inserted, as from 1 July 2005, by section [3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) Care of Children Amendment Act 2005 (2005 No 5).
 
 </details>
@@ -396,11 +397,15 @@ For the purposes of this Act, **guardianship** of a child means having (and ther
 
 #### 18 Father identified on birth certificate is guardian
 
-If a child's father is not a guardian of the child just because of section [17(2)](#DLM317418) or [(3)](#DLM317418), then he becomes a guardian of the child if his particulars are registered after the commencement of this Act as part of the child's birth information under 1 of the following sections of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md):
+(1) A child's father who is not a guardian of the child just because of [section 17(2)](#DLM317418) or (3) becomes a guardian of the child if his particulars are registered after the commencement of this section as part of the child's birth information because he and the child's mother both notified the birth as required by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
 
-- (a) section [15(2)(b)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) or [(3)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) (registration at the request of the child's mother and father):
-- (b) section [15(2)(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) or [(3)(a)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) (registration at the request of the child's mother, and on production of a notice in writing signed by the father, acknowledging that he is the child's father and consenting to the recording of information relating to him):
-- (c) section [15(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) or [(3)(b)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) (registration at the request of the child's father, and on the child's mother having confirmed that he is the child's father).
+(2) Subsection (1) does not change the guardianship status of a father who became a guardian before the commencement of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 18: substituted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+
+</details>
 
 <a id="DLM317422"></a>
 
@@ -4073,7 +4078,7 @@ Omit from paragraph (c)(ii) of the definition of **support person** in section [
 
 ### 1 General
 
-This is an eprint of the Care of Children Act 2004. It incorporates all the amendments to the Care of Children Act 2004 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Care of Children Act 2004. It incorporates all the amendments to the Act as at 24 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -4082,6 +4087,8 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 [Care of Children Amendment Act 2007](../2007/44-care-of-children-amendment-act-2007.md#DLM968099) (2007 No 44)
 
