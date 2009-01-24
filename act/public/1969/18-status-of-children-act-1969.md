@@ -9,21 +9,25 @@ assent: "1969-08-22"
 
 # Status of Children Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/18-status-of-children-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/18-status-of-children-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/18-status-of-children-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/18/en/2007-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/18-status-of-children-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/18-status-of-children-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/18-status-of-children-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/18/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 September 2007
+**Version as at:** 24 January 2009
 
 **Assent:** 22 August 1969
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Ministry of Justice.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Justice.
+
+Title
 
 <details><summary>Amendment history</summary>
 
-- The Title was repealed, as from 1 July 2005, by section [3](../2004/91-status-of-children-amendment-act-2004.md#DLM318340) Status of Children Amendment Act 2004 (2004 No 91).
+- Title: repealed, on 1 July 2005, by [section 3](../2004/91-status-of-children-amendment-act-2004.md#DLM318340) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
@@ -33,13 +37,13 @@ This Act is administered in the Ministry of Justice.
 
 (1) This Act may be cited as the Status of Children Act 1969.
 
-(2) This Act shall come into force on the 1st day of January 1970.
+(2) This Act shall come into force on 1 January 1970.
 
 <a id="DLM390660"></a>
 
 #### 2 Interpretation
 
-For the purposes of this Act (except the Schedule) **marriage** includes a void marriage; and **married** has a corresponding meaning.
+For the purposes of this Act (except the [Schedule](#DLM391218)) **marriage** includes a void marriage; and **married** has a corresponding meaning.
 
 <a id="DLM390663"></a>
 
@@ -47,7 +51,7 @@ For the purposes of this Act (except the Schedule) **marriage** includes a void 
 
 <details><summary>Amendment history</summary>
 
-- This heading was inserted, as from 1 July 2005, by section [4](../2004/91-status-of-children-amendment-act-2004.md#DLM318341) Status of Children Amendment Act 2004 (2004 No 91).
+- Part 1 heading: inserted, on 1 July 2005, by [section 4](../2004/91-status-of-children-amendment-act-2004.md#DLM318341) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
@@ -55,19 +59,19 @@ For the purposes of this Act (except the Schedule) **marriage** includes a void 
 
 <details><summary>Amendment history</summary>
 
-- This heading was inserted, as from 1 July 2005, by section [4](../2004/91-status-of-children-amendment-act-2004.md#DLM318341) Status of Children Amendment Act 2004 (2004 No 91).
+- Heading: inserted, on 1 July 2005, by [section 4](../2004/91-status-of-children-amendment-act-2004.md#DLM318341) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
 <a id="DLM390667"></a>
 
-#### 2A Purpose of sections [3](#DLM390669) and [4](#DLM390672)
+#### 2A Purpose of sections 3 and 4
 
-The purpose of sections [3](#DLM390669) and [4](#DLM390672) is to remove the legal disabilities of children born out of wedlock.
+The purpose of [sections 3](#DLM390669) and [4](#DLM390672) is to remove the legal disabilities of children born out of wedlock.
 
 <details><summary>Amendment history</summary>
 
-- Section 2A was inserted, as from 1 July 2005, by section [4](../2004/91-status-of-children-amendment-act-2004.md#DLM318341) Status of Children Amendment Act 2004 (2004 No 91).
+- Section 2A: inserted, on 1 July 2005, by [section 4](../2004/91-status-of-children-amendment-act-2004.md#DLM318341) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
@@ -79,7 +83,7 @@ The purpose of sections [3](#DLM390669) and [4](#DLM390672) is to remove the leg
 
 (2) The rule of construction whereby in any instrument words of relationship signify only legitimate relationship in the absence of a contrary expression of intention is abolished.
 
-(3) For the purpose of construing any instrument, the use, with reference to a relationship, of the words legitimate or lawful shall not of itself prevent the relationship from being determined in accordance with subsection [(1)](#DLM390669) of this section.
+(3) For the purpose of construing any instrument, the use, with reference to a relationship, of the words legitimate or lawful shall not of itself prevent the relationship from being determined in accordance with subsection (1).
 
 (4) This section shall apply in respect of every person, whether born before or after the commencement of this Act, and whether born in New Zealand or not, and whether or not his father or mother has ever been domiciled in New Zealand.
 
@@ -87,7 +91,7 @@ The purpose of sections [3](#DLM390669) and [4](#DLM390672) is to remove the leg
 
 <details><summary>Amendment history</summary>
 
-- This heading was inserted, as from 1 July 2005, by section [5](../2004/91-status-of-children-amendment-act-2004.md#DLM318345) Status of Children Amendment Act 2004 (2004 No 91).
+- Heading: inserted, on 1 July 2005, by [section 5](../2004/91-status-of-children-amendment-act-2004.md#DLM318345) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
@@ -97,7 +101,7 @@ The purpose of sections [3](#DLM390669) and [4](#DLM390672) is to remove the leg
 
 (1) All instruments executed before the commencement of this Act shall be governed by the enactments and the rules of construction and law which would have applied to them if this Act had not been passed.
 
-(2) Where any instrument to which subsection [(1)](#DLM390672) of this section applies creates a special power of appointment, nothing in this Act shall extend the class of persons in whose favour the appointment may be made, or cause the exercise of the power to be construed so as to include any person who is not a member of that class.
+(2) Where any instrument to which subsection (1) applies creates a special power of appointment, nothing in this Act shall extend the class of persons in whose favour the appointment may be made, or cause the exercise of the power to be construed so as to include any person who is not a member of that class.
 
 (3) The estates of all persons who have died intestate as to the whole or any part thereof before the commencement of this Act shall be distributed in accordance with the enactments and rules of law which would have applied to them if this Act had not been passed.
 
@@ -105,7 +109,7 @@ The purpose of sections [3](#DLM390669) and [4](#DLM390672) is to remove the leg
 
 <details><summary>Amendment history</summary>
 
-- This heading was inserted, as from 1 July 2005, by section [6](../2004/91-status-of-children-amendment-act-2004.md#DLM318347) Status of Children Amendment Act 2004 (2004 No 91).
+- Heading: inserted, on 1 July 2005, by [section 6](../2004/91-status-of-children-amendment-act-2004.md#DLM318347) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
@@ -115,13 +119,14 @@ The purpose of sections [3](#DLM390669) and [4](#DLM390672) is to remove the leg
 
 (1) A child born to a woman during her marriage, or within 10 months after the marriage has been dissolved by death or otherwise, shall, in the absence of evidence to the contrary, be presumed to be the child of its mother and her husband, or former husband, as the case may be.
 
-(2) Every question of fact that arises in applying subsection [(1)](#DLM390675) of this section shall be decided on a balance of probabilities.
+(2) Every question of fact that arises in applying subsection (1) shall be decided on a balance of probabilities.
 
 (3) This section shall apply in respect of every child, whether born before or after the commencement of this Act, and whether born in New Zealand or not, and whether or not his father or mother has ever been domiciled in New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- Subsections (2) and (3) were inserted, as from 12 December 1983, by section 2 Status of Children Amendment Act 1983 (1983 No 95).
+- Section 5(2): inserted, on 12 December 1983, by section 2 of the Status of Children Amendment Act 1983 (1983 No 95).
+- Section 5(3): inserted, on 12 December 1983, by section 2 of the Status of Children Amendment Act 1983 (1983 No 95).
 
 </details>
 
@@ -129,7 +134,7 @@ The purpose of sections [3](#DLM390669) and [4](#DLM390672) is to remove the leg
 
 <details><summary>Amendment history</summary>
 
-- This heading was inserted, as from 1 July 2005, by section [7](../2004/91-status-of-children-amendment-act-2004.md#DLM318349) Status of Children Amendment Act 2004 (2004 No 91).
+- Heading: inserted, on 1 July 2005, by [section 7](../2004/91-status-of-children-amendment-act-2004.md#DLM318349) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
@@ -137,30 +142,31 @@ The purpose of sections [3](#DLM390669) and [4](#DLM390672) is to remove the leg
 
 #### 5A Grant of letters of administration
 
-(1) Letters of administration with or without the will annexed in respect of the estate of any deceased person or any part thereof shall not be granted to any applicant thereof unless the applicant shows—
+(1) Letters of administration with or without the will annexed in respect of the estate of any deceased person or any part thereof shall not be granted to any applicant therefor unless the applicant shows—
 
-- (a) That he has made reasonable inquiries to determine whether there exists (in addition to any parent or child of the deceased person already known to him) any parent or child of the deceased person who could claim an interest in the estate or part by reason only of this Act and the provisions of the enactments governing the distribution of intestate estates or the provisions of the will (such parent or child being hereafter in this section referred to as any such claimant); or
-- (b) That no useful purpose would be served in the particular case by making the inquiries specified in paragraph [(a)](#DLM390679) of this subsection; or
-- (c) That the making of the inquiries specified in paragraph [(a)](#DLM390679) of this subsection would unduly delay the making of a grant of administration; or
-- (d) That the getting in or preservation of the assets of the estate requires the making of an immediate grant of administration.
+- (a) that he has made reasonable inquiries to determine whether there exists (in addition to any parent or child of the deceased person already known to him) any parent or child of the deceased person who could claim an interest in the estate or part by reason only of this Act and the provisions of the enactments governing the distribution of intestate estates or the provisions of the will (such parent or child being hereafter in this section referred to as **any such claimant**); or
+- (b) that no useful purpose would be served in the particular case by making the inquiries specified in paragraph (a); or
+- (c) that the making of the inquiries specified in paragraph (a) would unduly delay the making of a grant of administration; or
+- (d) that the getting in or preservation of the assets of the estate requires the making of an immediate grant of administration.
 
 (2) An applicant for a grant of letters of administration with or without the will annexed in respect of the estate of any deceased person or any part thereof shall be deemed to have made reasonable inquiries as to the existence of any such claimant to an interest in the estate or part if, acting in good faith, he has—
 
-- (a) Caused a search to be made of the register of instruments, declarations, and orders maintained by the Registrar-General pursuant to section [9](#DLM391012) of this Act and ascertained whether or not the existence of any such claimant to such an interest is revealed in the register; and
-- (b) Looked through any papers of the deceased person that have come to his notice in the course of searching for a testamentary disposition made by the deceased person, or otherwise howsoever, and ascertained whether or not the existence of any such claimant to such an interest is revealed in those papers.
+- (a) caused a search to be made of the register of instruments, declarations, and orders maintained by the Registrar-General pursuant to [section 9](#DLM391012) and ascertained whether or not the existence of any such claimant to such an interest is revealed in the register; and
+- (b) looked through any papers of the deceased person that have come to his notice in the course of searching for a testamentary disposition made by the deceased person, or otherwise howsoever, and ascertained whether or not the existence of any such claimant to such an interest is revealed in those papers.
 
-(3) Where subsection [(1)(a)](#DLM390679) of this section applies, an applicant for a grant of letters of administration in respect of the estate of any deceased person or any part thereof shall file an affidavit saying that he has made reasonable inquiries for the purposes of the Status of Children Act 1969 as to the existence of any such claimant to an interest in the estate or part (with a brief indication of the nature of those inquiries) and (if such is the case) that he does not know of the existence of any such claimant to an interest in the estate or part.
+(3) Where subsection (1)(a) applies, an applicant for a grant of letters of administration in respect of the estate of any deceased person or any part thereof shall file an affidavit saying that he has made reasonable inquiries for the purposes of the [Status of Children Act 1969](#DLM390653) as to the existence of any such claimant to an interest in the estate or part (with a brief indication of the nature of those inquiries) and (if such is the case) that he does not know of the existence of any such claimant to an interest in the estate or part.
 
-(4) Where, pursuant to this section, an applicant for letters of administration with or without the will annexed in respect of the estate of any deceased person or any part thereof complies with subsection [(1)](#DLM390679) of this section, nothing in the [Administration Act 1969](52-administration-act-1969.md#DLM392629) or the Code of Civil Procedure or the practice of the High Court relating to a grant of letters of administration shall be construed as requiring him to do anything further in connection with the application for the purposes of this Act.
+(4) Where, pursuant to this section, an applicant for letters of administration with or without the will annexed in respect of the estate of any deceased person or any part thereof complies with subsection (1), nothing in the [Administration Act 1969](52-administration-act-1969.md#DLM392629) or the Code of Civil Procedure or the practice of the High Court relating to a grant of letters of administration shall be construed as requiring him to do anything further in connection with the application for the purposes of this Act.
 
-(5) This section shall have no application in relation to any grant of administration to a trustee corporation within the meaning of section [2](52-administration-act-1969.md#DLM392635) of the [Administration Act 1969](52-administration-act-1969.md#DLM392629), either alone or jointly with another person; and nothing in the [Administration Act 1969](52-administration-act-1969.md#DLM392629), the Code of Civil Procedure, or the practice of the High Court shall require the trustee corporation or any other joint applicant for the grant to make inquiries, before the grant is made, as to the existence of any such claimant.
+(5) This section shall have no application in relation to any grant of administration to a trustee corporation within the meaning of [section 2](52-administration-act-1969.md#DLM392635) of the Administration Act 1969, either alone or jointly with another person; and nothing in the [Administration Act 1969](52-administration-act-1969.md#DLM392629), the Code of Civil Procedure, or the practice of the High Court shall require the trustee corporation or any other joint applicant for the grant to make inquiries, before the grant is made, as to the existence of any such claimant.
 
 (6) In this section **applicant** includes a person acting on behalf of the applicant, with the applicant's express or implied authority, for the purposes of obtaining the grant.
 
 <details><summary>Amendment history</summary>
 
-- Section 5A was inserted, as from 1 October 1978, by section 2 Status of Children Act 1978 (1978 No 8).
-- The words “High Court” referred to in subsections (4) and (5) were substituted, as from 1 April 1980, for the words “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 5A: inserted, on 1 October 1978, by section 2 of the Status of Children Amendment Act 1978 (1978 No 8).
+- Section 5A(4): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 5A(5): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -168,15 +174,15 @@ The purpose of sections [3](#DLM390669) and [4](#DLM390672) is to remove the leg
 
 #### 6 Reasonable inquiries to precede distribution
 
-(1) For the purposes of the distribution of any estate or of any property held upon trust, an executor, administrator, or trustee shall make reasonable inquiries to determine whether there exists any person (in addition to any person or persons already known to him) who could claim an interest in the estate or property by reason only of this Act and the provisions of the enactments governing the distribution of intestate estates or the provisions of the will, deed, or other document governing the distribution of the estate or property (such person being hereafter in this section and in section [6A](#DLM390685) and in section [6B](#DLM390687) of this Act referred to as any claimant).
+(1) For the purposes of the distribution of any estate or of any property held upon trust, an executor, administrator, or trustee shall make reasonable inquiries to determine whether there exists any person (in addition to any person or persons already known to him) who could claim an interest in the estate or property by reason only of this Act and the provisions of the enactments governing the distribution of intestate estates or the provisions of the will, deed, or other document governing the distribution of the estate or property (such person being hereafter in this section and in [section 6A](#DLM390685) and in [section 6B](#DLM390687) referred to as **any claimant**).
 
 (2) In the case of a continuing trust of income it shall be sufficient for the purposes of continuing distributions of income if reasonable inquiries as to the existence of any claimant are made before the first distribution after the commencement of this section of income under the trust.
 
-(3) Subject to subsection [(2)](#DLM390683) of this section and to subsections [(3)](#DLM390685) and [(4)](#DLM390685) of section 6A of this Act, it shall be sufficient if reasonable inquiries as to the existence of any claimant are made before the first distribution after the commencement of this section of the estate or property and before any subsequent distribution where a period of 3 years or more has elapsed since reasonable inquiries were last made.
+(3) Subject to subsection (2) and to subsections (3) and (4) of [section 6A](#DLM390685), it shall be sufficient if reasonable inquiries as to the existence of any claimant are made before the first distribution after the commencement of this section of the estate or property and before any subsequent distribution where a period of 3 years or more has elapsed since reasonable inquiries were last made.
 
 <details><summary>Amendment history</summary>
 
-- Section 6 was substituted, as from 1 October 1978, by section 2 Status of Children Act 1978 (1978 No 8).
+- Section 6: replaced, on 1 October 1978, by section 2 of the Status of Children Amendment Act 1978 (1978 No 8).
 
 </details>
 
@@ -184,29 +190,29 @@ The purpose of sections [3](#DLM390669) and [4](#DLM390672) is to remove the leg
 
 #### 6A Reasonable inquiries that comply
 
-(1) An executor, administrator, or trustee shall be deemed to have made reasonable inquiries for the purposes of section [6](#DLM390683) of this Act if, acting in good faith and subject to subsections [(2) to (4)](#DLM390685) of this section, he has—
+(1) An executor, administrator, or trustee shall be deemed to have made reasonable inquiries for the purposes of [section 6](#DLM390683) if, acting in good faith and subject to subsections (2) to (4), he has—
 
-- (a) Inquired about the existence of any claimant from at least one person whom he believes may have knowledge of the matter (except where no such person can readily be located) and obtained from that person (if he is willing to make it) a statutory declaration concerning the matter; and
-- (b) Caused a search to be made of the register of instruments, declarations, and orders maintained by the Registrar-General pursuant to section [9](#DLM391012) of this Act and ascertained whether or not the existence of any claimant is revealed in the register; and
-- (c) Looked through any papers that have come to his notice in the ordinary course of administration of the estate or property and ascertained whether or not the existence of any claimant is revealed in those papers; and
-- (d) In the case of the administration of the estate of any deceased person, inquired from the solicitor (if any) last known to him to have acted for the deceased person in his lifetime whether the solicitor knows of the existence of any claimant.
+- (a) inquired about the existence of any claimant from at least 1 person whom he believes may have knowledge of the matter (except where no such person can readily be located) and obtained from that person (if he is willing to make it) a statutory declaration concerning the matter; and
+- (b) caused a search to be made of the register of instruments, declarations, and orders maintained by the Registrar-General pursuant to [section 9](#DLM391012) and ascertained whether or not the existence of any claimant is revealed in the register; and
+- (c) looked through any papers that have come to his notice in the ordinary course of administration of the estate or property and ascertained whether or not the existence of any claimant is revealed in those papers; and
+- (d) in the case of the administration of the estate of any deceased person, inquired from the solicitor (if any) last known to him to have acted for the deceased person in his lifetime whether the solicitor knows of the existence of any claimant.
 
-(2) Compliance with the requirements of section [5A(2)(a)](#DLM390679) of this Act in respect of the estate of any deceased person or any part of such an estate constitutes compliance with the requirements of subsection [(1)(b)](#DLM390685) of this section in respect of the same estate or part thereof unless—
+(2) Compliance with the requirements of [section 5A(2)(a)](#DLM390679) in respect of the estate of any deceased person or any part of such an estate constitutes compliance with the requirements of subsection (1)(b) in respect of the same estate or part thereof unless—
 
-- (a) Compliance with the requirements of subsection [(1)(b)](#DLM390685) of this section is material—
-  - (i) Because a person other than a parent or child could claim; or
-  - (ii) For any other reason; or
-- (b) A period of 3 years or more has elapsed since the requirements of section [5A(2)(a)](#DLM390679) of this Act were complied with.
+- (a) compliance with the requirements of subsection (1)(b) is material—
+  - (i) because a person other than a parent or child could claim; or
+  - (ii) for any other reason; or
+- (b) a period of 3 years or more has elapsed since the requirements of [section 5A(2)(a)](#DLM390679) were complied with.
 
-(3) It shall not be necessary for an executor, administrator, or trustee to fulfil the requirements of subsection [(1)(c)](#DLM390685) of this section on more than one occasion in respect of the same estate or property:
+(3) It shall not be necessary for an executor, administrator, or trustee to fulfil the requirements of subsection (1)(c) on more than 1 occasion in respect of the same estate or property:
 
-Provided that where subsection [(3)](#DLM390683) of section 6 of this Act applies, the executor, administrator, or trustee shall, before each distribution subsequent to the first distribution mentioned in that subsection, look through the papers (if any) that have come to his notice in the ordinary course of the administration of the estate or property since the immediately preceding distribution of the estate or property.
+provided that where subsection (3) of [section 6](#DLM390683) applies, the executor, administrator, or trustee shall, before each distribution subsequent to the first distribution mentioned in that subsection, look through the papers (if any) that have come to his notice in the ordinary course of the administration of the estate or property since the immediately preceding distribution of the estate or property.
 
-(4) It shall not be necessary for an executor, administrator, or trustee to fulfil the requirements of subsection [(1)(d)](#DLM390685) of this section on more than one occasion in respect of the same estate.
+(4) It shall not be necessary for an executor, administrator, or trustee to fulfil the requirements of subsection (1)(d) on more than 1 occasion in respect of the same estate.
 
 <details><summary>Amendment history</summary>
 
-- Sections 6A to 6D were inserted, as from 1 October 1978, by section 2 Status of Children Act 1978 (1978 No 8).
+- Section 6A: inserted, on 1 October 1978, by section 2 of the Status of Children Amendment Act 1978 (1978 No 8).
 
 </details>
 
@@ -214,13 +220,13 @@ Provided that where subsection [(3)](#DLM390683) of section 6 of this Act applie
 
 #### 6B Protection of executors, administrators, and trustees
 
-No action shall lie against any executor of the will or administrator or trustee of the estate of any person, or the trustee under any instrument, by any person to enforce any claim arising by reason of the executor or administrator or trustee having made any distribution of the estate or the property held upon trust disregarding the claims of any claimant where at the time of making the distribution the executor, administrator, or trustee had no notice of the relationship on which the claim is based, if he has made reasonable inquiries in accordance with such of the provisions of section [6](#DLM390683) and section [6A](#DLM390685) of this Act as are applicable:
+No action shall lie against any executor of the will or administrator or trustee of the estate of any person, or the trustee under any instrument, by any person to enforce any claim arising by reason of the executor or administrator or trustee having made any distribution of the estate or the property held upon trust disregarding the claims of any claimant where at the time of making the distribution the executor, administrator, or trustee had no notice of the relationship on which the claim is based, if he has made reasonable inquiries in accordance with such of the provisions of [section 6](#DLM390683) and [section 6A](#DLM390685) as are applicable:
 
-Provided that if it appears to the Court that an executor, administrator, or trustee is or may be personally liable for having failed to comply with those provisions, in whole or in part, but has acted honestly, and ought fairly to be excused for his failure, the Court may relieve him either wholly or partly from personal liability for the same.
+provided that if it appears to the court that an executor, administrator, or trustee is or may be personally liable for having failed to comply with those provisions, in whole or in part, but has acted honestly, and ought fairly to be excused for his failure, the court may relieve him either wholly or partly from personal liability for the same.
 
 <details><summary>Amendment history</summary>
 
-- Sections 6A to 6D were inserted, as from 1 October 1978, by section 2 Status of Children Act 1978 (1978 No 8).
+- Section 6B: inserted, on 1 October 1978, by section 2 of the Status of Children Amendment Act 1978 (1978 No 8).
 
 </details>
 
@@ -228,19 +234,18 @@ Provided that if it appears to the Court that an executor, administrator, or tru
 
 #### 6C Warning notices
 
-(1) Where an executor, administrator, or trustee is aware of the existence of any claimant or potential claimant who has not, in the opinion of the executor, administrator, or trustee, been able to establish the relationship of father and child, or any other relationship traced in any degree through that relationship, pursuant to paragraph [(a)](#DLM390699) or paragraph [(b)](#DLM390699) of subsection (1) of section 7 of this Act but who may be able to do so pursuant to the provisions of paragraph [(c)](#DLM390699) of subsection (1) of that section, he shall serve on that claimant or potential claimant or on any other person on whom notice is required to be served in accordance with section [6D(1)](#DLM390694) of this Act, a notice—
+(1) Where an executor, administrator, or trustee is aware of the existence of any claimant or potential claimant who has not, in the opinion of the executor, administrator, or trustee, been able to establish the relationship of father and child, or any other relationship traced in any degree through that relationship, pursuant to paragraph (a) or paragraph (b) of subsection (1) of [section 7](#DLM390699) but who may be able to do so pursuant to the provisions of paragraph (c) of subsection (1), he shall serve on that claimant or potential claimant or on any other person on whom notice is required to be served in accordance with [section 6D(1)](#DLM390694), a notice—
 
-- (a) advising the person served of his or her right to seek to establish the relationship in question by applying to a Family Court or to the High Court under section [10](#DLM391022) for a declaration of paternity; and
-- (b) Warning the person served that, unless such an application to a Family Court or to the High Court is made within 3 months from the date of the service of the notice and thereafter prosecuted with all due diligence, the estate or the property held in trust may be distributed disregarding the claims of the claimant or potential claimant.
+- (a) advising the person served of his or her right to seek to establish the relationship in question by applying to a Family Court or to the High Court under [section 10](#DLM391022) for a declaration of paternity; and
+- (b) warning the person served that, unless such an application to a Family Court or to the High Court is made within 3 months from the date of the service of the notice and thereafter prosecuted with all due diligence, the estate or the property held in trust may be distributed disregarding the claims of the claimant or potential claimant.
 
-(2) Where a person on whom such a notice has been served in accordance with subsection [(1)](#DLM390689) of this section fails to apply as aforesaid for the relevant declaration of paternity, or fails to prosecute with all due diligence an application for such a declaration that is made within the said 3 months, no action shall lie against the executor, administrator, or trustee by reason of his having thereafter made any distribution of the estate or property or any part thereof before it is shown to him that the relevant declaration of paternity has been made.
+(2) Where a person on whom such a notice has been served in accordance with subsection (1) fails to apply as aforesaid for the relevant declaration of paternity, or fails to prosecute with all due diligence an application for such a declaration that is made within the said 3 months, no action shall lie against the executor, administrator, or trustee by reason of his having thereafter made any distribution of the estate or property or any part thereof before it is shown to him that the relevant declaration of paternity has been made.
 
 <details><summary>Amendment history</summary>
 
-- Sections 6A to 6D were inserted, as from 1 October 1978, by section 2 Status of Children Act 1978 (1978 No 8).
-- The words “High Court” referred to in subsection (1)(a) were substituted, as from 1 April 1980, for the words “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- Subsection (1)(a) was substituted, as from 1 July 2005, by section [8(1)](../2004/91-status-of-children-amendment-act-2004.md#DLM318351) Status of Children Amendment Act 2004 (2004 No 91).
-- Subsection (1)(b) was amended, as from 1 July 2005, by section [8(2)](../2004/91-status-of-children-amendment-act-2004.md#DLM318351) Status of Children Amendment Act 2004 (2004 No 91) by substituting the words “a Family Court or to the High Court” for the words “the Court”.
+- Section 6C: inserted, on 1 October 1978, by section 2 of the Status of Children Amendment Act 1978 (1978 No 8).
+- Section 6C(1)(a): replaced, on 1 July 2005, by [section 8(1)](../2004/91-status-of-children-amendment-act-2004.md#DLM318351) of the Status of Children Amendment Act 2004 (2004 No 91).
+- Section 6C(1)(b): amended, on 1 July 2005, by [section 8(2)](../2004/91-status-of-children-amendment-act-2004.md#DLM318351) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
@@ -248,19 +253,20 @@ Provided that if it appears to the Court that an executor, administrator, or tru
 
 #### 6D Service of warning notices
 
-(1) Where an executor, administrator, or trustee desires to serve a notice under section [6C(1)](#DLM390689) of this Act on any person who is not of full age and capacity, the notice shall not be served on that person but shall be served on the parent or guardian of that person or on the manager of his estate or on such other person as the High Court may direct.
+(1) Where an executor, administrator, or trustee desires to serve a notice under [section 6C(1)](#DLM390689) on any person who is not of full age and capacity, the notice shall not be served on that person but shall be served on the parent or guardian of that person or on the manager of his estate or on such other person as the High Court may direct.
 
-(2) Any notice under section [6C(1)](#DLM390689) of this Act may be served,—
+(2) Any notice under [section 6C(1)](#DLM390689) may be served—
 
-- (a) Either by delivering it to the person for whom it is intended or by sending it by post in a registered letter addressed to that person at his usual or last known place of abode or business; or
-- (b) In such other manner as may be directed by an order of the High Court.
+- (a) either by delivering it to the person for whom it is intended or by sending it by post in a registered letter addressed to that person at his usual or last known place of abode or business; or
+- (b) in such other manner as may be directed by an order of the High Court.
 
 (3) Where a notice is sent by post as aforesaid it shall be deemed to be served at the time at which the letter would have been delivered in the ordinary course of post.
 
 <details><summary>Amendment history</summary>
 
-- Sections 6A to 6D were inserted, as from 1 October 1978, by section 2 Status of Children Act 1978 (1978 No 8).
-- The words “High Court” referred to in subsections (1) and (2) were substituted, as from 1 April 1980, for the words “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 6D: inserted, on 1 October 1978, by section 2 of the Status of Children Amendment Act 1978 (1978 No 8).
+- Section 6D(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 6D(2)(b): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -268,7 +274,7 @@ Provided that if it appears to the Court that an executor, administrator, or tru
 
 <details><summary>Amendment history</summary>
 
-- This heading was inserted, as from 1 July 2005, by section [9](../2004/91-status-of-children-amendment-act-2004.md#DLM318352) Status of Children Amendment Act 2004 (2004 No 91).
+- Heading: inserted, on 1 July 2005, by [section 9](../2004/91-status-of-children-amendment-act-2004.md#DLM318352) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
@@ -278,35 +284,36 @@ Provided that if it appears to the Court that an executor, administrator, or tru
 
 (1) The relationship of father and child, and any other relationship traced in any degree through that relationship shall, for any purpose related to succession to property or to the construction of any will or other testamentary disposition or of any instrument creating a trust, or for the purpose of any claim under the [Family Protection Act 1955](../1955/88-family-protection-act-1955.md#DLM291745) be recognised only if—
 
-- (a) The father and the mother of the child were married to each other at the time of its conception or at some subsequent time; or
-- (b) Subject to paragraph [(c)](#DLM390699) of this subsection, paternity has been admitted (expressly or by implication) by or established against the father in his lifetime (whether before or after the birth of the child and whether by one or more of the types of evidence specified by section [8](#DLM391005) of this Act or otherwise) and, if that purpose is for the benefit of the father, paternity has been so admitted or established either before the birth of the child or in its lifetime; or
-- (c) Paternity has been established by means of a declaration of paternity made under section [10](#DLM391022) of this Act—
-  - (i) After the death of the father; or
-  - (ii) If that purpose is for the benefit of the father, after the death of the child.
+- (a) the father and the mother of the child were married to each other at the time of its conception or at some subsequent time; or
+- (b) subject to paragraph (c), paternity has been admitted (expressly or by implication) by or established against the father in his lifetime (whether before or after the birth of the child and whether by 1 or more of the types of evidence specified by [section 8](#DLM391005) or otherwise) and, if that purpose is for the benefit of the father, paternity has been so admitted or established either before the birth of the child or in its lifetime; or
+- (c) paternity has been established by means of a declaration of paternity made under [section 10](#DLM391022)—
+  - (i) after the death of the father; or
+  - (ii) if that purpose is for the benefit of the father, after the death of the child.
 
-(2) In any case where by reason of subsection [(1)](#DLM390699) of this section, the relationship of father and child is not recognised for certain purposes at the time the child is born, the occurrence of any act, event, or conduct that enables that relationship, and any other relationship traced in any degree through it, to be recognised shall not—
+(2) In any case where by reason of subsection (1), the relationship of father and child is not recognised for certain purposes at the time the child is born, the occurrence of any act, event, or conduct that enables that relationship, and any other relationship traced in any degree through it, to be recognised shall not—
 
-- (a) Affect any estate, right, or interest in any real or personal property, or any part thereof, if the executor, administrator, or trustee has, by a distribution that is properly paid or applied in terms of subsection [(3)](#DLM390699) of this section, placed the property or part beyond the possession and control of the executor, administrator, or trustee (in his capacity as such) to or for the benefit of other beneficiaries otherwise entitled thereto before the act, event, or conduct occurred; or
-- (b) Disturb a distribution that is properly paid or applied in terms of subsection [(3)](#DLM390699) of this section:
+- (a) affect any estate, right, or interest in any real or personal property, or any part thereof, if the executor, administrator, or trustee has, by a distribution that is properly paid or applied in terms of subsection (3), placed the property or part beyond the possession and control of the executor, administrator, or trustee (in his capacity as such) to or for the benefit of other beneficiaries otherwise entitled thereto before the act, event, or conduct occurred; or
+- (b) disturb a distribution that is properly paid or applied in terms of subsection (3):
 
-  Provided that, on any further distribution of the real or personal property or any part thereof after the occurrence, event, or conduct enabling the recognition of the relationship, the earlier distributions shall, so far as possible, be brought into account in determining the respective estates, rights, and interests of the persons then entitled to the property that has not been distributed.
+  provided that, on any further distribution of the real or personal property or any part thereof after the occurrence, event, or conduct enabling the recognition of the relationship, the earlier distributions shall, so far as possible, be brought into account in determining the respective estates, rights, and interests of the persons then entitled to the property that has not been distributed.
 
-(3) For the purposes of subsection [(2)](#DLM390699) of this section, a distribution shall be properly paid or applied if—
+(3) For the purposes of subsection (2), a distribution shall be properly paid or applied if—
 
-- (a) It is made in accordance with any trust, power, or authority which is subsisting when the distribution is made and which, irrespective of subsequent events, justifies the distribution at the time when it is made; and
-- (b) It is made either—
-  - (i) Without notice of the existence of a person who is entitled by reason only of this Act and the provisions of the enactments governing the distribution of intestate estates or the provisions of the will, deed, or other document governing the distribution of the estate or property; or
-  - (ii) after the expiration of any notice under section [6C(1)](#DLM390689) and without notice of any declaration of paternity made by a Family Court or by the High Court under section [10](#DLM391022).
+- (a) it is made in accordance with any trust, power, or authority which is subsisting when the distribution is made and which, irrespective of subsequent events, justifies the distribution at the time when it is made; and
+- (b) it is made either—
+  - (i) without notice of the existence of a person who is entitled by reason only of this Act and the provisions of the enactments governing the distribution of intestate estates or the provisions of the will, deed, or other document governing the distribution of the estate or property; or
+  - (ii) after the expiration of any notice under [section 6C(1)](#DLM390689) and without notice of any declaration of paternity made by a Family Court or by the High Court under [section 10](#DLM391022).
 
-(4) No action shall lie against an executor, administrator, or trustee for any decision that he makes in applying the proviso to paragraph [(b)](#DLM390699) of subsection (2) of this section if he establishes that in making that decision he acted honestly.
+(4) No action shall lie against an executor, administrator, or trustee for any decision that he makes in applying the proviso to paragraph (b) of subsection (2) if he establishes that in making that decision he acted honestly.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) was substituted, and subsection (1)(c) was inserted, as from 1 October 1978, by section 3(1) Status of Children Amendment Act 1978 (1978 No 8).
-- Subsection (2) was substituted, as from 1 October 1978, by section 3(2) Status of Children Amendment Act 1978 (1978 No 8).
-- Subsections (3) and (4) were inserted, as from 1 October 1978, by section 3(2) Status of Children Amendment Act 1978 (1978 No 8).
-- The words “High Court” referred to in subsection (3) were substituted, as from 1 April 1980, for the words “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- Subsection (3)(b)(ii) was substituted, as from 1 July 2005, by section [10](../2004/91-status-of-children-amendment-act-2004.md#DLM318354) Status of Children Amendment Act 2004 (2004 No 91).
+- Section 7(1)(b): replaced, on 1 October 1978, by section 3(1) of the Status of Children Amendment Act 1978 (1978 No 8).
+- Section 7(1)(c): inserted, on 1 October 1978, by section 3(1) of the Status of Children Amendment Act 1978 (1978 No 8).
+- Section 7(2): replaced, on 1 October 1978, by section 3(2) of the Status of Children Amendment Act 1978 (1978 No 8).
+- Section 7(3): inserted, on 1 October 1978, by section 3(2) of the Status of Children Amendment Act 1978 (1978 No 8).
+- Section 7(3)(b)(ii): replaced, on 1 July 2005, by [section 10](../2004/91-status-of-children-amendment-act-2004.md#DLM318354) of the Status of Children Amendment Act 2004 (2004 No 91).
+- Section 7(4): inserted, on 1 October 1978, by section 3(2) of the Status of Children Amendment Act 1978 (1978 No 8).
 
 </details>
 
@@ -316,29 +323,31 @@ Provided that if it appears to the Court that an executor, administrator, or tru
 
 (1) If, pursuant to—
 
-- (a) Any provision of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) or the corresponding provision of any former Act (within the meaning of that Act); or
-- (b) Any provision of any law of any country to which section [44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) of the [Evidence Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) applies,—
+- (a) any provision of the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) or the corresponding provision of any former Act (within the meaning of that Act); or
+- (b) any provision of any law of any country to which [section 141](../2006/69-evidence-act-2006.md#DLM393984), or any of [sections 145 to 149](../2006/69-evidence-act-2006.md#DLM393989) of the Evidence Act 2006 applies,—
 
-the name of the father of the child to whom an entry relates has been entered (whether before or after the commencement of this Act) in the Register of Births, or, in the case of any country to which section [44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) of the [Evidence Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) applies, in a register of that country relating to births, a certified copy of the entry made or given and purporting to be signed or sealed in accordance with that Act or that law shall be prima facie evidence that the person named as the father is the father of the child.
+the name of the father of the child to whom an entry relates has been entered (whether before or after the commencement of this Act) in the Register of Births, or, in the case of any country to which [section 141](../2006/69-evidence-act-2006.md#DLM393984), or any of [sections 145 to 149](../2006/69-evidence-act-2006.md#DLM393989) of the Evidence Act 2006 applies, in a register of that country relating to births, a certified copy of the entry made or given and purporting to be signed or sealed in accordance with that Act or that law shall be prima facie evidence that the person named as the father is the father of the child.
 
 (2) Any instrument signed by the mother of a child and by any person acknowledging that he is the father of the child shall, if executed as a deed or by each of those persons in the presence of a solicitor, be prima facie evidence that the person named as the father is the father of the child.
 
 (3) A paternity order within the meaning of the Domestic Proceedings Act 1968 (or an affiliation order under any corresponding former Act) shall, subject to section 52 of that Act, be prima facie evidence of paternity in any subsequent proceedings, whether or not between the same parties.
 
-(4) Subject to subsection [(1)](#DLM390699) of section 7 of this Act, a declaration made under section [10](#DLM391022) of this Act shall, for all purposes, be conclusive proof of the matters contained in it.
+(4) Subject to subsection (1) of [section 7](#DLM390699), a declaration made under [section 10](#DLM391022) shall, for all purposes, be conclusive proof of the matters contained in it.
 
-(5) An order made in any country outside New Zealand declaring a person to be the father of a child, being an order to which this subsection applies pursuant to subsection [(6)](#DLM391005) of this section, shall be prima facie evidence that the person declared the father is the father of the child.
+(5) An order made in any country outside New Zealand declaring a person to be the father of a child, being an order to which this subsection applies pursuant to subsection (6), shall be prima facie evidence that the person declared the father is the father of the child.
 
-(6) The Governor-General may from time to time, by Order in Council, declare that subsection [(5)](#DLM391005) of this section applies with respect to orders made by any Court or public authority in any specified country outside New Zealand or by any specified Court or public authority in any such country. For the purposes of this subsection, the Cook Islands, Niue, and Tokelau shall be deemed to be countries outside New Zealand.
+(6) The Governor-General may from time to time, by Order in Council, declare that subsection (5) applies with respect to orders made by any court or public authority in any specified country outside New Zealand or by any specified court or public authority in any such country. For the purposes of this subsection, the Cook Islands, Niue, and Tokelau shall be deemed to be countries outside New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 13 December 1979, by section 2 Status of Children Amendment Act 1979 by inserting the words “or subsection (2)”.
-- Subsection (1) was substituted, as from 19 March 1990, by section 2 Status of Children Amendment Act 1990 (1990 No 15).
-- Subsection (1)(a) was substituted, as from 1 September 1995, by section [95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
-- Subsection (3) was amended, as from 8 December 1971, by section 2 Status of Children Amendment Act 1971 (1971 No 132) by inserting, after the word “shall”, the words “, subject to section 52 of that Act,”.
-- Subsection (3) was further amended, as from 4 October 1980, by section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) Evidence Amendment Act (No 2) 1980 (1980 No 27) by inserting the words “(or an affiliation order under any corresponding former Act)”.
-- The word “Tokelau” in subsection (6) was substituted, as from 9 December 1976, for the words “Tokelau Islands” pursuant to section [3(8)](../1976/122-tokelau-amendment-act-1976.md#DLM439964) Tokelau Amendment Act 1976 (1976 No 122).
+- Section 8(1): replaced, on 19 March 1990, by section 2 of the Status of Children Amendment Act 1990 (1990 No 15).
+- Section 8(1): amended, on 1 August 2007, by [section 216](../2006/69-evidence-act-2006.md#DLM394552) of the Evidence Act 2006 (2006 No 69).
+- Section 8(1)(a): replaced, on 1 September 1995, by [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
+- Section 8(1)(a): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 8(1)(b): amended, on 1 August 2007, by [section 216](../2006/69-evidence-act-2006.md#DLM394552) of the Evidence Act 2006 (2006 No 69).
+- Section 8(3): amended, on 1 January 1981 (applying for the purposes of any proceeding commenced on or after 1 January 1981, but shall not apply for the purposes of any proceeding commenced before that date or any appeal, review, or other proceeding relating to the determination of any such proceeding), by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) of the Evidence Amendment Act (No 2) 1980 (1980 No 27).
+- Section 8(3): amended, on 8 December 1971, by section 2 of the Status of Children Amendment Act 1971 (1971 No 132).
+- Section 8(6): amended, on 9 December 1976, pursuant to [section 3(8)](../1976/122-tokelau-amendment-act-1976.md#DLM439964) of the Tokelau Amendment Act 1976 (1976 No 122).
 
 </details>
 
@@ -346,36 +355,34 @@ the name of the father of the child to whom an entry relates has been entered (w
 
 #### 9 Instruments of acknowledgment may be filed with Registrar-General
 
-(1) Any instrument of the kind described in subsection [(2)](#DLM391005) of section 8 of this Act, or a duplicate or attested copy of any such instrument, may in the prescribed manner and on payment of the prescribed fee (if any) be filed in the office of the Registrar-General, but it shall not be necessary to file any such instrument.
+(1) Any instrument of the kind described in subsection (2) of [section 8](#DLM391005), or a duplicate or attested copy of any such instrument, may in the prescribed manner and on payment of the prescribed fee (if any) be filed in the office of the Registrar-General, but it shall not be necessary to file any such instrument.
 
-(2) The Registrar-General shall cause indexes of all instruments and duplicates and copies of instruments filed with him under subsection [(1)](#DLM391012) of this section to be made and kept in his office, and shall, upon the request of any person and on payment of any prescribed fee or fees—
+(2) The Registrar-General shall cause indexes of all instruments and duplicates and copies of instruments filed with him under subsection (1) to be made and kept in his office, and shall, upon the request of any person and on payment of any prescribed fee or fees—
 
-- (a) Cause a search of any index to be made:
-- (b) Permit any such person to inspect any such instrument or any such duplicate or copy:
-- (c) Issue any such person with a certified copy of—
-  - (i) Any such instrument; or
-  - (ii) Any such duplicate or copy:
-- (d) Issue any such person with a certificate setting out the result of a search pursuant to paragraph [(a)](#DLM391012) of this subsection.
+- (a) cause a search of any index to be made:
+- (b) permit any such person to inspect any such instrument or any such duplicate or copy:
+- (c) issue any such person with a certified copy of—
+  - (i) any such instrument; or
+  - (ii) any such duplicate or copy:
+- (d) issue any such person with a certificate setting out the result of a search pursuant to paragraph (a).
 
 (2A) *\[Repealed\]*
 
-(3) If a Family Court or the High Court makes a declaration under section [10(2)](#DLM391022) or [(3)](#DLM391022), or a Family Court makes a paternity order under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722),—
+(3) If a Family Court or the High Court makes a declaration under [section 10(2) or (3)](#DLM391022), or a Family Court makes a paternity order under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722),—
 
-- (a) the Registrar of the Court must forward a copy of the declaration or order, as the case may require, to the Registrar-General for filing in his or her office under this section; and
-- (b) on receipt of any such copy, the Registrar-General must file it accordingly as if it were an instrument of the kind described in section [8(2)](#DLM391005).
+- (a) the Registrar of the court must forward a copy of the declaration or order, as the case may require, to the Registrar-General for filing in his or her office under this section; and
+- (b) on receipt of any such copy, the Registrar-General must file it accordingly as if it were an instrument of the kind described in [section 8(2)](#DLM391005).
 
-(4) For the purposes of this section, **Registrar-General** has the same meaning as in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md).
+(4) For the purposes of this section, **Registrar-General** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 13 December 1979, by section 3 Status of Children Amendment Act 1979 (1979 No 112).
-- Subsection (2) was amended, as from 1 April 1987, by section [25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) Official Information Amendment Act 1987 (1987 No 8) by omitting the words “who, in the opinion of the Registrar-General, has a proper interest in the matter,”.
-- Subsection (2A) was inserted, as from 13 December 1979, by section 3 Status of Children Amendment Act 1979 (1979 No 112).
-- Subsection (2A) was repealed, as from 1 April 1987, by section [25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) Official Information Amendment Act 1987 (1987 No 8).
-- Subsection (3) was amended, as from 1 October 1978, by section 4 Status of Children Amendment Act 1978 (1978 No 8) by omitting the words “of paternity”.
-- The words “High Court” and “District Court” referred to in subsection (3) were substituted, as from 1 April 1980, for the words “Supreme Court” and “Magistrate's Court”, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124) and section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
-- Subsection (3) was substituted, as from 1 July 2005, by section [11](../2004/91-status-of-children-amendment-act-2004.md#DLM318355) Status of Children Amendment Act 2004 (2004 No 91).
-- Subsection (4) was substituted, as from 1 September 1995, by section [95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
+- Section 9(2): replaced, on 13 December 1979, by section 3 of the Status of Children Amendment Act 1979 (1979 No 112).
+- Section 9(2): amended, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 9(2A): repealed, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 9(3): replaced, on 1 July 2005, by [section 11](../2004/91-status-of-children-amendment-act-2004.md#DLM318355) of the Status of Children Amendment Act 2004 (2004 No 91).
+- Section 9(4): replaced, on 1 September 1995, by [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
+- Section 9(4): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
 
@@ -391,25 +398,23 @@ the name of the father of the child to whom an entry relates has been entered (w
 
 (2) A Family Court or the High Court may make a declaration of paternity (whether the alleged father or the alleged child or both of them are living or dead) if—
 
-- (a) an eligible person applies to the Court for the declaration; and
-- (b) it is proved to the Court's satisfaction that the relationship exists.
+- (a) an eligible person applies to the court for the declaration; and
+- (b) it is proved to the court's satisfaction that the relationship exists.
 
-(3) A Court considering an application under subsection [(2)](#DLM391022) may, either on its own initiative or on an application for the purpose by a party to the proceedings, make a declaration of non-paternity (whether the alleged father or the alleged child or both of them are living or dead) if it is proved to the Court's satisfaction that the relationship does not exist.
+(3) A court considering an application under subsection (2) may, either on its own initiative or on an application for the purpose by a party to the proceedings, make a declaration of non-paternity (whether the alleged father or the alleged child or both of them are living or dead) if it is proved to the court's satisfaction that the relationship does not exist.
 
-(4) If a declaration of paternity under subsection [(2)](#DLM391022) is made after the death of the father or of the child, the Court may, at the same or any later time, make a declaration determining, for the purposes of section [7(1)(b)](#DLM390699), whether any of the requirements of section [7(1)(b)](#DLM390699) have been satisfied.
+(4) If a declaration of paternity under subsection (2) is made after the death of the father or of the child, the court may, at the same or any later time, make a declaration determining, for the purposes of [section 7(1)(b)](#DLM390699), whether any of the requirements of section 7(1)(b) have been satisfied.
 
-(5) If an application under subsection [(2)](#DLM391022) is made—
+(5) If an application under subsection (2) is made—
 
-- (a) to a Family Court, the provisions of the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) (except sections [47 to 50](../1980/94-family-proceedings-act-1980.md#DLM40439)) apply to the application as if it were an application for a paternity order under section [47](../1980/94-family-proceedings-act-1980.md#DLM40439) of that Act:
+- (a) to a Family Court, the provisions of the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) (except [sections 47 to 50](../1980/94-family-proceedings-act-1980.md#DLM40439)) apply to the application as if it were an application for a paternity order under [section 47](../1980/94-family-proceedings-act-1980.md#DLM40439) of that Act:
 - (b) to the High Court, the provisions of the [Declaratory Judgments Act 1908](../1908/220-declaratory-judgments-act-1908.md#DLM176192) apply to the application.
 
-(6) Every question of fact that arises in applying any of subsections [(2) to (4)](#DLM391022) must be decided on a balance of probabilities.
+(6) Every question of fact that arises in applying any of subsections (2) to (4) must be decided on a balance of probabilities.
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” referred to in subsection (1) were substituted, as from 1 April 1980, for the words “Supreme Court” pursuant to section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- Subsection (4) was inserted, as from 15 December 1994, by section 2 Status of Children Amendment Act 1994 (1994 No 160).
-- Section 10 was substituted, as from 1 July 2005, by section [12](../2004/91-status-of-children-amendment-act-2004.md#DLM318356) Status of Children Amendment Act 2004 (2004 No 91).
+- Section 10: replaced, on 1 July 2005, by [section 12](../2004/91-status-of-children-amendment-act-2004.md#DLM318356) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
@@ -417,7 +422,7 @@ the name of the father of the child to whom an entry relates has been entered (w
 
 <details><summary>Amendment history</summary>
 
-- This heading was inserted, as from 1 July 2005, by section [13](../2004/91-status-of-children-amendment-act-2004.md#DLM318359) Status of Children Amendment Act 2004 (2004 No 91).
+- Heading: inserted, on 1 July 2005, by [section 13](../2004/91-status-of-children-amendment-act-2004.md#DLM318359) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
@@ -427,10 +432,10 @@ the name of the father of the child to whom an entry relates has been entered (w
 
 (1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) Prescribing fees and forms for the purposes of this Act:
-- (b) Providing for such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
+- (a) prescribing fees and forms for the purposes of this Act:
+- (b) providing for such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
-(2) Where the Registrar-General (as defined in subsection [(4)](#DLM391012) of section 9 of this Act) is empowered to do any act for which a fee is payable, he may refuse to do the act until the fee is paid.
+(2) Where the Registrar-General (as defined in subsection (4) of [section 9](#DLM391012)) is empowered to do any act for which a fee is payable, he may refuse to do the act until the fee is paid.
 
 (3) Notwithstanding the provisions of any regulations under this Act, the Registrar-General (as so defined) may dispense with the payment of any fee payable under this Act.
 
@@ -440,22 +445,28 @@ the name of the father of the child to whom an entry relates has been entered (w
 
 (1) The Legitimation Act 1939 and the Deaths by Accidents Compensation Amendment Act 1956 are hereby repealed.
 
-(2) The enactments specified in the Schedule to this Act are hereby consequentially amended in the manner indicated in that Schedule.
+(2) The enactments specified in the [Schedule](#DLM391218) are hereby consequentially amended in the manner indicated in that schedule.
 
-(3) Except as provided in subsections [(1)](#DLM391030) and [(2)](#DLM391030) of this section, nothing in this Act shall—
+(3) Except as provided in subsections (1) and (2), nothing in this Act shall—
 
-- (a) Limit or affect any enactment or rule of law relating to the domicile of any person and every such enactment or rule of law shall continue to apply as if this Act had not been passed:
-- (b) Limit or affect any of the provisions of the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660) which determine the relationship to any other person of a person who has been adopted.
+- (a) limit or affect any enactment or rule of law relating to the domicile of any person and every such enactment or rule of law shall continue to apply as if this Act had not been passed:
+- (b) limit or affect any of the provisions of the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660) which determine the relationship to any other person of a person who has been adopted.
 
 <a id="DLM391031"></a>
 
 ## Part 2 Status of children conceived as result of AHR procedures
 
+<details><summary>Amendment history</summary>
+
+- Part 2: inserted, on 1 July 2005, by [section 14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) of the Status of Children Amendment Act 2004 (2004 No 91).
+
+</details>
+
 ### Preliminary provisions
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 13 to 27) was inserted, as from 1 July 2005, by section [14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) Status of Children Amendment Act 2004 (2004 No 91).
+- Heading: inserted, on 1 July 2005, by [section 14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
@@ -470,7 +481,7 @@ The purpose of this Part is to—
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 13 to 27) was inserted, as from 1 July 2005, by section [14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) Status of Children Amendment Act 2004 (2004 No 91).
+- Section 13: inserted, on 1 July 2005, by [section 14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
@@ -480,15 +491,7 @@ The purpose of this Part is to—
 
 (1) In this Part, unless the context otherwise requires,—
 
-**AHR procedure** has the meaning given to it by section 15
-
-**de facto partner**
-
-<details><summary>Amendment history</summary>
-
-- partner: this definition was repealed, as from 1 July 2005, by section [6(1)](../2005/3-relationships-statutory-references-act-2005.md#DLM333789) Relationships (Statutory References) Act 2005 (2005 No 3).
-
-</details>
+**AHR procedure** has the meaning given to it by [section 15](#DLM391051)
 
 **partner**,—
 
@@ -496,23 +499,11 @@ The purpose of this Part is to—
 - (b) in relation to a woman (**woman A**) who is married or in a civil union but is living with a man, or with another woman, as a de facto partner, means the man or other woman who is living with woman A as a de facto partner (and so does not mean woman A's husband or civil union partner); and
 - (c) in relation to a woman (**woman A**) who is not married or in a civil union but is living with a man, or with another woman, as a de facto partner, means the man or other woman who is living with woman A as a de facto partner
 
-<details><summary>Amendment history</summary>
-
-- partner: this definition was substituted, as from 1 July 2005, by section [6(1)](../2005/3-relationships-statutory-references-act-2005.md#DLM333789) Relationships (Statutory References) Act 2005 (2005 No 3).
-
-</details>
-
 **partnered woman** means a woman who—
 
 - (a) is married or in a civil union; or
 - (b) is married or in a civil union, but is living with a man, or with another woman, as a de facto partner; or
 - (c) is not married or in a civil union but is living with a man, or with another woman, as a de facto partner
-
-<details><summary>Amendment history</summary>
-
-- partnered woman: this definition was substituted, as from 1 July 2005, by section [6(1)](../2005/3-relationships-statutory-references-act-2005.md#DLM333789) Relationships (Statutory References) Act 2005 (2005 No 3).
-
-</details>
 
 **woman acting alone** means a woman—
 
@@ -521,14 +512,17 @@ The purpose of this Part is to—
 
 (2) A woman who is not the birth mother of a child but who, by operation of this Part, is a parent of the child must, for the purposes of an enactment or rule of law (other than this Part) that refers to, or contemplates, a mother and a father of, or 2 parents of, a child, be treated so far as practicable in the same manner as the father of, or as the other parent of, the child.
 
-(3) A reference in any of sections [17 to 22](#DLM391081) to “any child of the pregnancy” is a reference to “any child of the pregnancy (whether born or unborn)”.
+(3) A reference in any of [sections 17 to 22](#DLM391081) to “any child of the pregnancy” is a reference to “any child of the pregnancy (whether born or unborn)”.
 
 1987 No 185 s 2
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 13 to 27) was inserted, as from 1 July 2005, by section [14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) Status of Children Amendment Act 2004 (2004 No 91).
+- Section 14: inserted, on 1 July 2005, by [section 14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) of the Status of Children Amendment Act 2004 (2004 No 91).
 - Section 14(1) **AHR procedure**: amended, on 20 September 2007, by [section 4](../2007/83-status-of-children-amendment-act-2007.md#DLM968572) of the Status of Children Amendment Act 2007 (2007 No 83).
+- Section 14(1) **de facto partner**: repealed, on 1 July 2005, by [section 6(1)](../2005/3-relationships-statutory-references-act-2005.md#DLM333789) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 14(1) **partner**: replaced, on 1 July 2005, by [section 6(1)](../2005/3-relationships-statutory-references-act-2005.md#DLM333789) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 14(1) **partnered woman**: replaced, on 1 July 2005, by [section 6(1)](../2005/3-relationships-statutory-references-act-2005.md#DLM333789) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -576,7 +570,7 @@ The purpose of this Part is to—
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 13 to 27) was inserted, as from 1 July 2005, by section [14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) Status of Children Amendment Act 2004 (2004 No 91).
+- Section 15: inserted, on 1 July 2005, by [section 14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
@@ -584,12 +578,12 @@ The purpose of this Part is to—
 
 #### 16 Application of Part
 
-(1) This Part applies in respect of a pregnancy referred to in any of sections [17 to 22](#DLM391081),—
+(1) This Part applies in respect of a pregnancy referred to in any of [sections 17 to 22](#DLM391081),—
 
 - (a) whether the pregnancy occurred before or after the commencement of this Part:
 - (b) whether or not the pregnancy resulted from a procedure carried out in New Zealand.
 
-(2) This Part applies in respect of a child born of a pregnancy referred to in any of sections [17 to 22](#DLM391081),—
+(2) This Part applies in respect of a child born of a pregnancy referred to in any of [sections 17 to 22](#DLM391081),—
 
 - (a) whether the child was born before or after the commencement of this Part:
 - (b) whether or not the child was born in New Zealand.
@@ -600,11 +594,17 @@ The purpose of this Part is to—
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 13 to 27) was inserted, as from 1 July 2005, by section [14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) Status of Children Amendment Act 2004 (2004 No 91).
+- Section 16: inserted, on 1 July 2005, by [section 14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
 ### Rule about maternity
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2005, by [section 14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) of the Status of Children Amendment Act 2004 (2004 No 91).
+
+</details>
 
 <a id="DLM391081"></a>
 
@@ -619,11 +619,17 @@ The purpose of this Part is to—
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 13 to 27) was inserted, as from 1 July 2005, by section [14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) Status of Children Amendment Act 2004 (2004 No 91).
+- Section 17: inserted, on 1 July 2005, by [section 14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
 ### Rule about when non-donor partner is parent
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2005, by [section 14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) of the Status of Children Amendment Act 2004 (2004 No 91).
+
+</details>
 
 <a id="DLM391086"></a>
 
@@ -639,11 +645,17 @@ The purpose of this Part is to—
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 13 to 27) was inserted, as from 1 July 2005, by section [14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) Status of Children Amendment Act 2004 (2004 No 91).
+- Section 18: inserted, on 1 July 2005, by [section 14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
 ### Rules about donors of genetic material
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2005, by [section 14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) of the Status of Children Amendment Act 2004 (2004 No 91).
+
+</details>
 
 <a id="DLM391090"></a>
 
@@ -658,7 +670,7 @@ The purpose of this Part is to—
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 13 to 27) was inserted, as from 1 July 2005, by section [14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) Status of Children Amendment Act 2004 (2004 No 91).
+- Section 19: inserted, on 1 July 2005, by [section 14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
@@ -671,11 +683,11 @@ The purpose of this Part is to—
 - (a) a woman acting alone (**woman A**) becomes pregnant as a result of an AHR procedure:
 - (b) the ovum or embryo used for the procedure was produced by or derived from an ovum produced by another woman (**woman B**) who is not woman A's partner.
 
-(2) In that situation, woman B is not, for any purpose, a parent of any child of the pregnancy unless woman B becomes, after the time of conception, woman A's partner (in which case the rights and liabilities of woman B, and of any child of the pregnancy, are determined in accordance with section [23](#DLM391205)).
+(2) In that situation, woman B is not, for any purpose, a parent of any child of the pregnancy unless woman B becomes, after the time of conception, woman A's partner (in which case the rights and liabilities of woman B, and of any child of the pregnancy, are determined in accordance with [section 23](#DLM391205)).
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 13 to 27) was inserted, as from 1 July 2005, by section [14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) Status of Children Amendment Act 2004 (2004 No 91).
+- Section 20: inserted, on 1 July 2005, by [section 14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
@@ -692,7 +704,7 @@ The purpose of this Part is to—
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 13 to 27) was inserted, as from 1 July 2005, by section [14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) Status of Children Amendment Act 2004 (2004 No 91).
+- Section 21: inserted, on 1 July 2005, by [section 14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
@@ -705,28 +717,34 @@ The purpose of this Part is to—
 - (a) a woman acting alone becomes pregnant as a result of an AHR procedure:
 - (b) the semen used for the procedure was produced by a man (**man A**) who is not her partner.
 
-(2) In that situation, man A is not, for any purpose, a parent of any child of the pregnancy unless man A becomes, after the time of conception, the woman's partner (in which case the rights and liabilities of man A, and of any child of the pregnancy, are determined in accordance with section [24](#DLM391207)).
+(2) In that situation, man A is not, for any purpose, a parent of any child of the pregnancy unless man A becomes, after the time of conception, the woman's partner (in which case the rights and liabilities of man A, and of any child of the pregnancy, are determined in accordance with [section 24](#DLM391207)).
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 13 to 27) was inserted, as from 1 July 2005, by section [14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) Status of Children Amendment Act 2004 (2004 No 91).
+- Section 22: inserted, on 1 July 2005, by [section 14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
-### Rights and liabilities if non partner donor later becomes mother's partner
+### Rights and liabilities if non-partner donor later becomes mother's partner
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2005, by [section 14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) of the Status of Children Amendment Act 2004 (2004 No 91).
+
+</details>
 
 <a id="DLM391205"></a>
 
 #### 23 Non-partner ovum donor
 
-If, in the situation to which section [20](#DLM391094) applies, woman B becomes, after the time of conception, woman A's partner,—
+If, in the situation to which [section 20](#DLM391094) applies, woman B becomes, after the time of conception, woman A's partner,—
 
 - (a) woman B has, in relation to any child of the pregnancy, the rights and liabilities of a parent of the child, but, in the absence of agreement to the contrary, those liabilities do not include liabilities incurred before woman B becomes woman A's partner:
 - (b) any child of the pregnancy has, in relation to woman B, the rights and liabilities of a child of woman B, but, in the absence of agreement to the contrary, those liabilities do not include liabilities incurred before woman B becomes woman A's partner.
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 13 to 27) was inserted, as from 1 July 2005, by section [14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) Status of Children Amendment Act 2004 (2004 No 91).
+- Section 23: inserted, on 1 July 2005, by [section 14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
@@ -734,7 +752,7 @@ If, in the situation to which section [20](#DLM391094) applies, woman B becomes,
 
 #### 24 Non-partner semen donor
 
-If, in the situation to which section [22](#DLM391201) applies, man A becomes, after the time of conception, the woman's partner,—
+If, in the situation to which [section 22](#DLM391201) applies, man A becomes, after the time of conception, the woman's partner,—
 
 - (a) man A has, in relation to any child of the pregnancy, the rights and liabilities of a parent of the child, but, in the absence of agreement to the contrary, those liabilities do not include liabilities incurred before man A becomes the woman's partner:
 - (b) any child of the pregnancy has, in relation to man A, the rights and liabilities of a child of man A, but, in the absence of agreement to the contrary, those liabilities do not include liabilities incurred before man A becomes the woman's partner.
@@ -743,7 +761,7 @@ If, in the situation to which section [22](#DLM391201) applies, man A becomes, a
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 13 to 27) was inserted, as from 1 July 2005, by section [14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) Status of Children Amendment Act 2004 (2004 No 91).
+- Section 24: inserted, on 1 July 2005, by [section 14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
@@ -751,31 +769,37 @@ If, in the situation to which section [22](#DLM391201) applies, man A becomes, a
 
 #### 25 Only first non-partner donor to later become mother's partner becomes parent
 
-Despite sections [20(2)](#DLM391094) and [22(2)](#DLM391201), a person cannot become a parent of a child under one of those provisions if another person has already done so through the application of the other of those provisions.
+Despite [sections 20(2)](#DLM391094) and [22(2)](#DLM391201), a person cannot become a parent of a child under one of those provisions if another person has already done so through the application of the other of those provisions.
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 13 to 27) was inserted, as from 1 July 2005, by section [14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) Status of Children Amendment Act 2004 (2004 No 91).
+- Section 25: inserted, on 1 July 2005, by [section 14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
 ### Miscellaneous provisions
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2005, by [section 14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) of the Status of Children Amendment Act 2004 (2004 No 91).
+
+</details>
+
 <a id="DLM391212"></a>
 
 #### 26 Conflicting evidence of paternity
 
-Sections [18](#DLM391086), [21](#DLM391098), and [22](#DLM391201) have effect despite—
+[Sections 18](#DLM391086), [21](#DLM391098), and [22](#DLM391201) have effect despite—
 
-- (a) any conflicting evidence under section [8](#DLM391005) that the man who produced the semen was the father of the child of the pregnancy:
-- (b) any conflicting declaration of paternity made under section [10](#DLM391022) that the man who produced the semen was the father of the child of the pregnancy:
+- (a) any conflicting evidence under [section 8](#DLM391005) that the man who produced the semen was the father of the child of the pregnancy:
+- (b) any conflicting declaration of paternity made under [section 10](#DLM391022) that the man who produced the semen was the father of the child of the pregnancy:
 - (c) any other evidence that the man who produced the semen was the father of the child of the pregnancy.
 
 1987 No 185 s 16
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 13 to 27) was inserted, as from 1 July 2005, by section [14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) Status of Children Amendment Act 2004 (2004 No 91).
+- Section 26: inserted, on 1 July 2005, by [section 14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
@@ -785,13 +809,13 @@ Sections [18](#DLM391086), [21](#DLM391098), and [22](#DLM391201) have effect de
 
 (1) In proceedings in which this Part is relevant, the consent of a partner (**partner A**) to the carrying out on his or her partner (**partner B**) of an AHR procedure that involves genetic material from a person who is not partner A, is, in the absence of evidence to the contrary, presumed.
 
-(2) Every question of fact that arises in applying subsection [(1)](#DLM391214) must be decided on a balance of probabilities.
+(2) Every question of fact that arises in applying subsection (1) must be decided on a balance of probabilities.
 
-1987 No 185 s 17.
+1987 No 185 s 17
 
 <details><summary>Amendment history</summary>
 
-- Part 2 (comprising sections 13 to 27) was inserted, as from 1 July 2005, by section [14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) Status of Children Amendment Act 2004 (2004 No 91).
+- Section 27: inserted, on 1 July 2005, by [section 14](../2004/91-status-of-children-amendment-act-2004.md#DLM318361) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
 
@@ -799,52 +823,217 @@ Sections [18](#DLM391086), [21](#DLM391098), and [22](#DLM391201) have effect de
 
 ## Schedule Enactments amended
 
-Section [12(2)](#DLM391030)
+[s 12(2)](#DLM391030)
 
-| Title of Act | Amendment |
-| --- | --- |
-| 1908, No 56-The [Evidence Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md). (Reprinted 1965, Vol 3, p 1387) | This amendment has been incorporated in the reprint of the [Evidence Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) (1979, RS Vol 2, p 346). |
-| 1952, No 35-The [Deaths by Accidents Compensation Act 1952](../1952/35-deaths-by-accidents-compensation-act-1952.md#DLM265835). (1957 Reprint, Vol 3, p 845) | By omitting from the definition of the term **child**, and also from the definition of the term **parent**, in subsection [(1)](../1952/35-deaths-by-accidents-compensation-act-1952.md#DLM265841) of section 2 the words “; and includes a person who bears or is deemed to bear any such relationship to the deceased person illegitimately or under the provisions of the Adoption Act 1955 or in consequence of a legal adoption outside New Zealand either before or after the commencement of this Act”.<br>By repealing subsection [(2)](../1952/35-deaths-by-accidents-compensation-act-1952.md#DLM265841) of section 2. |
-| 1954, No 54-The [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md). (1957 Reprint, Vol 16, p 477) | This amendment has been incorporated in the reprint of the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) (1970, Vol 3, p 2664). |
-| 1955, No 30-The Births and Deaths Registration Amendment Act 1955. (1957 Reprint, Vol 1, p 621) | This amendment has been incorporated in the reprint of the Births and Deaths Registration Amendment Act 1955 (1979, RS Vol 1, p 369). |
-|  |  |
-| 1955, No 92-The [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027). (1957 Reprint, Vol 9, p 365) | By repealing subsection [(2)](../1955/92-marriage-act-1955.md#DLM292097) of section 18, and substituting the following subsection:<br>(2) Subject to the provisions of this section, consents to the marriage of a minor shall be obtained in accordance with the following provisions:<br>- (a) If both the minor's parents are alive and living together, consents shall be obtained from both parents:<br>- (b) If the minor's parents are living apart and he is living with one parent, consent shall be obtained from the parent with whom he is living:<br>- (c) If the parents are living apart and the minor is not living with either, consent shall be obtained:<br>- (i) From both parents in any case where they are, or have been, married to each other, unless the consent of one parent is dispensed with by a District Court Judge:<br>- (ii) From the mother in any case where the parents have never been married:<br>- (d) If one of the parents is dead and the parents had at any time been married to each other, consent shall be obtained from the surviving parent and any other person who is the legal guardian of the minor:<br>- (e) If both parents are dead and they had at any time been married to each other, consent shall be obtained from any person who is the legal guardian of the minor:<br>- (f) If the minor's parents had never been married to each other and one or both of them is dead, consent shall be obtained from the mother if she is alive and from any person who is the legal guardian of the minor if she is dead.<br>By omitting from clause [3](../1955/92-marriage-act-1955.md#DLM292642) of Schedule 2, the words “and whether the relationship is legitimate or illegitimate”. |
-| 1955, No 93-The [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660). (1957 Reprint, Vol 1, p 79) | These amendments have been incorporated in ss [2](../1955/93-adoption-act-1955.md#DLM292666) and [7](../1955/93-adoption-act-1955.md#DLM293138) and Schedule [1](../1955/93-adoption-act-1955.md#DLM293344) of the reprinted [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660) (1979, RS Vol 1, p 35). |
-| 1955, No 94-The [Wills Amendment Act 1955](../1955/94-wills-amendment-act-1955.md#DLM293352). (Reprinted 1968, Vol 4) | These amendments have been incorporated in the reprint of the [Wills Amendment Act 1955](../1955/94-wills-amendment-act-1955.md#DLM293352) (1977, Vol 4, p 3713). |
-| 1956, No 62-The Workers' Compensation Act 1956. (Reprinted 1966, Vol 4, p 3323) | By omitting from the definition of the term **child** in subsection (1) of section 2 the words “and an illegitimate child”.<br>By omitting from the definition of the term **relative** in subsection (1) of section 2 the words “,and, in respect of an illegitimate worker, includes his mother, and his brothers and sisters, whether legitimate or illegitimate, by the same father and mother”. |
-| 1959, No 25-The Births and Deaths Registration Amendment Act 1959 | This amendment has been incorporated in the reprint of the Births and Deaths Registration Amendment Act 1959 (1979, RS Vol 1, p 370). |
-| 1961, No 23-The Births and Deaths Registration Amendment Act 1961 | This amendment has been incorporated in the reprint of the Births and Deaths Registration Amendment Act 1961 (1979, RS Vol 1, p 371). |
-|  |  |
-| 1963, No 71-The Matrimonial Proceedings Act 1963 | By repealing section 8. |
-| 1964, No 136-The [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | These amendments have been incorporated in the reprint of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (1975, Vol 4, p 2951). |
-| 1967, No 43-The Family Protection Amendment Act 1967. (Reprinted 1968, Vol 2, p 1580) | This amendment has been incorporated in the reprint of the Family Protection Amendment Act 1967 (1979, RS Vol 2, p 460). |
-| 1969, No 1-The Mental Health Act 1969 | By omitting from the definition of the term **child** in section 82 the words “whether the relationship is legitimate or illegitimate”. |
+<a id="DLM4093200"></a>
 
-<details><summary>Amendment history</summary>
+#### Administration Act 1952 (1952 No 56) (1957 Reprint, Vol 1, p 40)
 
-- An item relating to the Administration Act 1952 was repealed, as from 1 January 1971, by section [84(1)](52-administration-act-1969.md#DLM393346) Administration Act 1969 (1969 No 52).
-- An item relating to the Births and Deaths Registration Act 1951 was omitted, as from 1 September 1995, by section [96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
-- An item relating to the British Nationality and New Zealand Citizenship Act 1948 was repealed, as from 1 January 1978, by section [30(2)](../1977/61-citizenship-act-1977.md#DLM444037) Citizenship Act 1977 (1977 No 61).
-- An item relating to the Child Welfare Act 1925 was repealed, as from 1 April 1975, by section 109 Children and Young Persons Act 1974 (1974 No 72).
-- The item relating to the Crimes Act 1961 was repealed, as from 20 May 2005, by section [11](../2005/41-crimes-amendment-act-2005.md#DLM346420) Crimes Amendment Act 2005 (2005 No 41).
-- An item relating to the Evidence Amendment Act 1945 was repealed, as from 1 January 1981, by section [36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) Evidence Amendment Act (No 2) 1980 (1980 No 27).
-- The items relating to sections 2(1), 3(1)(e), and 4(3)(a) Family Protection Act 1955 were repealed, as from 1 February 2002, by section [8](../2001/8-family-protection-amendment-act-2001.md#DLM88518) Family Protection Amendment Act 2001 (2001 No 8).
-- An item relating to the Maori Affairs Amendment Act 1967 was repealed, as from 1 January 1975, by section 25 Maori Affairs Amendment Act 1974 (1974 No 73).
-- In the item relating to the Marriage Act 1955, the words “District Court Judge” were substituted, as from 1 April 1980, for the words “Magistrate” pursuant to section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 125).
-- An item relating to section 21(3)(a) Social Security Act 1964 was repealed, as from 11 October 1987, by section [7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/58-social-security-amendment-act-1978.md) Social Security Amendment Act 1978 (1978 No 58).
+*Amendment(s) incorporated in the Act(s).*
 
-</details>
+<a id="DLM3144974"></a>
+
+#### Adoption Act 1955 (1955 No 93) (1957 Reprint, Vol 1, p 79)
+
+*Amendment(s) incorporated in the [Act(s)](../1955/93-adoption-act-1955.md#DLM292660).*
+
+<a id="DLM4093201"></a>
+
+#### Births and Deaths Registration Act 1951 (1951 No 22) (1957 Reprint, Vol. 1, p 591)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3144975"></a>
+
+#### Births and Deaths Registration Amendment Act 1955 (1955 No 30) (1957 Reprint, Vol 1, p 621)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3144976"></a>
+
+#### Births and Deaths Registration Amendment Act 1959 (1959 No 25)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3144977"></a>
+
+#### Births and Deaths Registration Amendment Act 1961 (1961 No 23)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4093202"></a>
+
+#### British Nationality and New Zealand Citizenship Act 1948 (1948 No 15) (Reprinted 1967, Vol 3, p 1645)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4093203"></a>
+
+#### British Nationality and New Zealand Citizenship Amendment Act 1965 (1965 No 72) (Reprinted 1967, Vol 3, p 1671)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4093204"></a>
+
+#### Child Welfare Act 1925 (1925 No 22) (1957 Reprint, Vol 2, p 4)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4093205"></a>
+
+#### Crimes Act 1961 (1961 No 43)
+
+*Amendment(s) incorporated in the [Act(s)](../1961/43-crimes-act-1961.md#DLM327381).*
+
+<a id="DLM3144978"></a>
+
+#### Deaths by Accidents Compensation Act 1952 (1952 No 35) (1957 Reprint, Vol 3, p 845)
+
+*Amendment(s) incorporated in the [Act(s)](../1952/35-deaths-by-accidents-compensation-act-1952.md#DLM265835).*
+
+<a id="DLM3144979"></a>
+
+#### Evidence Act 1908 (1908 No 56) (Reprinted 1965, Vol 3, p 1387)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md).*
+
+<a id="DLM4093206"></a>
+
+#### Evidence Amendment Act 1945 (1945 No 16) (Reprinted 1965, Vol 3, p 1422)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/16-evidence-amendment-act-1945.md).*
+
+<a id="DLM4093207"></a>
+
+#### Family Protection Act 1955 (1955 No 88) (Reprinted 1968, Vol 2, p 1569)
+
+*Amendment(s) incorporated in the [Act(s)](../1955/88-family-protection-act-1955.md#DLM291745).*
+
+<a id="DLM3144980"></a>
+
+#### Family Protection Amendment Act 1967 (1967 No 43) (Reprinted 1968, Vol 2, p 1580)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM4093208"></a>
+
+#### Maori Affairs Amendment Act 1967 (1967 No 124) (Reprinted 1968, Vol 3)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3144981"></a>
+
+#### Marriage Act 1955 (1955 No 92) (1957 Reprint, Vol 9, p 365)
+
+*Amendment(s) incorporated in the [Act(s)](../1955/92-marriage-act-1955.md#DLM292027).*
+
+<a id="DLM3144982"></a>
+
+#### Matrimonial Proceedings Act 1963 (1963 No 71)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3144983"></a>
+
+#### Mental Health Act 1969 (1969 No 16)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM3144984"></a>
+
+#### Social Security Act 1964 (1964 No 136)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).*
+
+<a id="DLM3144985"></a>
+
+#### War Pensions Act 1954 (1954 No 54) (1957 Reprint, Vol 16, p 477)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md).*
+
+<a id="DLM3144986"></a>
+
+#### Wills Amendment Act 1955 (1955 No 94) (Reprinted 1968, Vol 4)
+
+*Amendment(s) incorporated in the [Act(s)](../1955/94-wills-amendment-act-1955.md#DLM293352).*
+
+<a id="DLM3144987"></a>
+
+#### Workers' Compensation Act 1956 (1956 No 62) (Reprinted 1966, Vol 4, p 3323)
+
+*Amendment(s) incorporated in the Act(s).*
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Status of Children Act 1969. It incorporates all the amendments to the Status of Children Act 1969 as at 20 September 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Status of Children Act 1969. The reprint incorporates all the amendments to the Act as at 24 January 2009, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 [Status of Children Amendment Act 2007](../2007/83-status-of-children-amendment-act-2007.md#DLM968565) (2007 No 83)
+
+Evidence Act 2006 (2006 No 69): [section 216](../2006/69-evidence-act-2006.md#DLM394552)
+
+Relationships (Statutory References) Act 2005 (2005 No 3): [section 6](../2005/3-relationships-statutory-references-act-2005.md#DLM333789)
+
+[Status of Children Amendment Act 2004](../2004/91-status-of-children-amendment-act-2004.md#DLM318333) (2004 No 91)
+
+Births, Deaths, and Marriages Registration Act 1995 (1995 No 16): [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+
+Status of Children Amendment Act 1990 (1990 No 15)
+
+Official Information Amendment Act 1987 (1987 No 8): [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353)
+
+Status of Children Amendment Act 1983 (1983 No 95)
+
+Evidence Amendment Act (No 2) 1980 (1980 No 27): [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md)
+
+Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
+
+Status of Children Amendment Act 1979 (1979 No 112)
+
+Status of Children Amendment Act 1978 (1978 No 8)
+
+Tokelau Amendment Act 1976 (1976 No 122): [section 3(8)](../1976/122-tokelau-amendment-act-1976.md#DLM439964)
+
+Status of Children Amendment Act 1971 (1971 No 132)
