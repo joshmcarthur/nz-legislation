@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 24 January 2009
 
 **Assent:** 24 October 1957
 
@@ -7432,7 +7432,7 @@ Section [6](#DLM311147)
 | The Aviation Crimes Act 1972 | [11](../1972/137-aviation-crimes-act-1972.md#DLM409201) | Taking firearms, explosives, etc, on to aircraft |
 | The Bankruptcy Act 1908 |  |  |
 | [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) | 154(f), (g), (h), (i), (j), (k), (l), (m) | Offences relating to dealings with goods in contravention of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) and failure to comply with specified provisions of that Act |
-| The Births and Deaths Registration Act 1951 | 48 | Making false statement |
+| [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) | [89(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), (b), (c) | Offences relating to making a false statement or tampering with information under the Births, Deaths, Marriages, and Relationships Registration Act 1995 |
 | The [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767) | 29 | Contravention of provisions as to minimum subscription by founding members |
 |  |  |  |
 |  | 132 | Offences in relation to property of building societies |
@@ -7678,6 +7678,8 @@ Section [6](#DLM311147)
 - Schedule 1 Part 2 Aviation Crimes Act 1972: inserted, on 26 June 2008, by [section 14(5)(a)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - The reference to the Bankruptcy Act 1908 was inserted by section 3(2)(a) Summary Proceedings Amendment Act 1961 (1961 No 44). This reference was repealed by section [170(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) Insolvency Act 1967 (1967 No 54).
 - The reference to the Biosecurity Act 1993 was inserted, as from 26 November 1997, by section [127(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM417042) Biosecurity Amendment Act 1997 (1997 No 89).
+- Schedule 1 Part 2 Births and Deaths Registration Act 1951: repealed, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Schedule 1 Part 2 Births, Deaths, Marriages, and Relationships Registration Act 1995: inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - The reference to the Building Societies Act 1965 (1965 No 22) was inserted by section [134](../1965/22-building-societies-act-1965.md#DLM372502) of that Act, and amended section [41(3)](../1987/175-building-societies-amendment-act-1987.md#DLM124106) Building Societies Amendment Act 1987 (1987 No 175) by omitting as much as relates to sections 30, 64 and 70.
 - The reference to the Burial and Cremation Act 1964 (1964 No 75) was inserted by section [56(4)](../1964/75-burial-and-cremation-act-1964.md#DLM355877) of that Act.
 - The reference to the Casino Control Act 1990 (1990 No 62) was inserted by section 119 of that Act.
@@ -8229,7 +8231,7 @@ This Act is the Summary Proceedings Amendment Act (No 2) 2008.
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Summary Proceedings Act 1957 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 24 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -8238,6 +8240,8 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 [Summary Proceedings Amendment Act (No 2) 2008](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379706) (2008 No 41)
 
