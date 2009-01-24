@@ -9,11 +9,19 @@ assent: "2000-11-14"
 
 # Referenda (Postal Voting) Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/48-referenda-postal-voting-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/48/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/48-referenda-postal-voting-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/48/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 January 2009
 
 **Assent:** 14 November 2000
 
-The Parliament of New Zealand enacts as follows:
+**Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Justice.
 
 <a id="DLM73884"></a>
 
@@ -37,43 +45,37 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (1) In this Act, unless the context otherwise requires,—
 
-**applicant**, in Part [6](#DLM74638), means a group that makes an application
+**applicant**, in [Part 6](#DLM74638), means a group that makes an application
 
-**application** means an application under section [52](#DLM74640)
+**application** means an application under [section 52](#DLM74640)
 
 **Chief Registrar**—
 
-- (a) means the Chief Registrar of Electors referred to in section [10(1)](#DLM74575); and
+- (a) means the Chief Registrar of Electors referred to in [section 10(1)](#DLM74575); and
 - (b) includes the Chief Registrar's deputy; and
-- (c) includes any person acting under a delegation under section [11(2)](#DLM74576)
+- (c) includes any person acting under a delegation under [section 11(2)](#DLM74576)
 
 **citizens initiated referendum** means an indicative referendum—
 
 - (a) that a person promotes under the [Citizens Initiated Referenda Act 1993](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317192); and
-- (b) that is specified in an Order in Council made under section [5(b)](#DLM74568) as an indicative referendum that must be conducted by postal voting
+- (b) that is specified in an Order in Council made under [section 5(b)](#DLM74568) as an indicative referendum that must be conducted by postal voting
 
 **Clerk of the House** means the Clerk of the House of Representatives
 
-**Court**, in Part [6](#DLM74638), means the High Court
+**court**, in [section 6](#DLM74638), means the High Court
 
 **district** means a General electoral district or a Maori electoral district constituted under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518)
 
 **elector** means a person whose name lawfully appears on the referendum roll or the supplementary referendum roll
 
-**electoral roll**, in relation to any district, and subject to sections [101](../1993/87-electoral-act-1993.md#DLM309133) and [103](../1993/87-electoral-act-1993.md#DLM309138) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518),—
+**electoral roll**, in relation to any district, and subject to [sections 101](../1993/87-electoral-act-1993.md#DLM309133) and [103](../1993/87-electoral-act-1993.md#DLM309138) of the Electoral Act 1993,—
 
 - (a) means the forms that the Registrar keeps of applications for registration of persons registered under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) as electors of that district; and
-- (b) includes the forms deemed by [83A](../1993/87-electoral-act-1993.md#DLM308860) and [83D](../1993/87-electoral-act-1993.md#DLM308866) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) to be applications for registration as an elector
-
-<details><summary>Amendment history</summary>
-
-- electoral roll: this definition was amended, as from 18 March 2002, by section [101(3)](../2002/1-electoral-amendment-act-2002.md#DLM131138) Electoral Amendment Act 2002 (2002 No 1) by substituting the expression “83A and 83D” for the expression “83(6)”.
-
-</details>
+- (b) includes the forms deemed by [section 83A](../1993/87-electoral-act-1993.md#DLM308860) and [83D](../1993/87-electoral-act-1993.md#DLM308866) of the Electoral Act 1993 to be applications for registration as an elector
 
 **electorate code** means a number indicating the district for which any elector is qualified to be enrolled
 
-**give public notice** means to do both of the following
+**give public notice** means to do both of the following:
 
 - (a) publish a notice in the *Gazette*; and
 - (b) issue a press statement
@@ -81,7 +83,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 **government initiated referendum** means an indicative referendum—
 
 - (a) that the New Zealand Government initiates; and
-- (b) that is specified in an Order in Council made under section [5(a)](#DLM74568) as an indicative referendum that must be conducted by postal voting
+- (b) that is specified in an Order in Council made under [section 5(a)](#DLM74568) as an indicative referendum that must be conducted by postal voting
 
 **hearing** means the hearing of an application
 
@@ -100,28 +102,28 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **postal voting** means the system provided by this Act for holding a referendum
 
-**preliminary referendum roll** means the list of electors described in section [14(1)](#DLM74582)
+**preliminary referendum roll** means the list of electors described in [section 14(1)](#DLM74582)
 
-**processed** means processed under section [42](#DLM74618)
+**processed** means processed under [section 42](#DLM74618)
 
-**proposal** means a proposal specified by an Order in Council made under section [6(1)](#DLM74570)
+**proposal** means a proposal specified by an Order in Council made under [section 6(1)](#DLM74570)
 
-**question** means a precise question determined by the Clerk of the House under section [11](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318467) of the [Citizens Initiated Referenda Act 1993](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317192)
+**question** means a precise question determined by the Clerk of the House under [section 11](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318467) of the Citizens Initiated Referenda Act 1993
 
 **referendum** means a government initiated referendum or a citizens initiated referendum
 
 **referendum material** means material that is prepared by the panel and presented to electors for the purpose of informing them about each proposal that is the subject of the referendum
 
-**referendum roll** means the list of electors described in section [21(1)](#DLM74591)
+**referendum roll** means the list of electors described in [section 21(1)](#DLM74591)
 
 **Registrar**, in relation to any district,—
 
-- (a) means the Registrar of Electors appointed for that district under section [22](../1993/87-electoral-act-1993.md#DLM308175) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518); and
+- (a) means the Registrar of Electors appointed for that district under [section 22](../1993/87-electoral-act-1993.md#DLM308175) of the Electoral Act 1993; and
 - (b) includes the Registrar of Elector's deputy
 
-**Registrar of Births and Deaths** means a registrar within the meaning of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
+**Registrar of Births and Deaths** means a registrar within the meaning of the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
 
-**Registrar of the Court** means the Registrar of the High Court in Wellington
+**Registrar of the court** means the Registrar of the High Court in Wellington
 
 **respondent** means a respondent to an application
 
@@ -131,34 +133,41 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **Returning Officer**—
 
-- (a) means the Returning Officer referred to in section [8(1)](#DLM74573); and
+- (a) means the Returning Officer referred to in [section 8(1)](#DLM74573); and
 - (b) includes the Returning Officer's deputy; and
-- (c) includes any person acting under a delegation under section [11(1)](#DLM74576)
+- (c) includes any person acting under a delegation under [section 11(1)](#DLM74576)
 
-**returning officer's copy of the roll** means the copy of the referendum roll and the supplementary referendum roll supplied under section [24](#DLM74594)
+**Returning Officer's copy of the roll** means the copy of the referendum roll and the supplementary referendum roll supplied under [section 24](#DLM74594)
 
 **roll identifier number** means the randomly generated number assigned to each elector by the Chief Registrar
 
-**supplementary referendum roll** means the list of electors described in section [22(1)](#DLM74592)
+**supplementary referendum roll** means the list of electors described in [section 22(1)](#DLM74592)
 
 **voting paper**,—
 
-- (a) when used in the definition of **returned**, and in sections [7(3)(b)](#DLM74571) and [39 to 50](#DLM74614), means the detachable part of a voting paper in the prescribed form:
-- (b) when used in sections [66](#DLM74659), [68](#DLM74661), [74](#DLM74668), [77](#DLM74672), and [80(1)(c)](#DLM74676), means—
+- (a) when used in the definition of returned, and in [sections 7(3)(b)](#DLM74571) and [39 to 50](#DLM74614), means the detachable part of a voting paper in the prescribed form:
+- (b) when used in [sections 66](#DLM74659), [68](#DLM74661), [74](#DLM74668), [77](#DLM74672), and [80(1)(c)](#DLM74676), means—
   - (i) the detachable part of a voting paper in the prescribed form; or
   - (ii) a voting paper in the prescribed form:
 - (c) when used elsewhere in this Act, means a voting paper in the prescribed form
 
-**voting period** means the voting period for a referendum described in section [30](#DLM74603)
+**voting period** means the voting period for a referendum described in [section 30](#DLM74603)
 
 **working day** means any day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 - (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
-(2) A reference to a numbered form is a reference to the form so numbered in Schedule [1](#DLM75070).
+(2) A reference to a numbered form is a reference to the form so numbered in [Schedule 1](#DLM75070).
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 3(1) **electoral roll** paragraph (b): amended, on 18 March 2002, by [section 101(3)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 3(1) **Registrar of Births and Deaths**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+
+</details>
 
 <a id="DLM74567"></a>
 
@@ -188,7 +197,7 @@ This Act applies if the Governor-General makes an Order in Council—
 
 (1) The wording of each proposal to be put to electors in a government initiated referendum is specified by the Governor-General by Order in Council. The Order in Council must also specify the wording of each response for which electors may vote.
 
-(2) The wording of the question to be put to electors in a citizens initiated referendum is the wording of which notice is given under section [13](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318470) of the [Citizens Initiated Referenda Act 1993](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317192).
+(2) The wording of the question to be put to electors in a citizens initiated referendum is the wording of which notice is given under [section 13](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318470) of the Citizens Initiated Referenda Act 1993.
 
 <a id="DLM74571"></a>
 
@@ -208,18 +217,18 @@ This Act applies if the Governor-General makes an Order in Council—
     - (A) the referendum material, if any, accompanying the voting paper that summarises the subject of the referendum; and
     - (B) the title and date of government publications, if any, intended to provide electors with a full description of the subject of the referendum; and
 - (c) must also—
-  - (i) set out the proposal and responses worded as specified in an Order in Council made under section [6(1)](#DLM74570); and
+  - (i) set out the proposal and responses worded as specified in an Order in Council made under [section 6(1)](#DLM74570); and
   - (ii) set out instructions on how to vote and how to return the voting paper; and
   - (iii) provide a space for electors to indicate the response for which they wish to vote; and
   - (iv) set out the following numbers:
-  - (A) the elector's roll identifier number, which must be unique to that elector:
-  - (B) the elector's electorate code:
-  - (C) the voting paper's number, which must be a number in a consecutive sequence that starts at 1; and
+    - (A) the elector's roll identifier number, which must be unique to that elector:
+    - (B) the elector's electorate code:
+    - (C) the voting paper's number, which must be a number in a consecutive sequence that starts at 1; and
   - (v) be in the prescribed form.
 
-(2) The voting paper used in a citizens initiated referendum must be in the form prescribed in section [28](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318636) of the [Citizens Initiated Referenda Act 1993](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317192).
+(2) The voting paper used in a citizens initiated referendum must be in the form prescribed in [section 28](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318636) of the Citizens Initiated Referenda Act 1993.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74572"></a>
 
@@ -229,13 +238,13 @@ This Act applies if the Governor-General makes an Order in Council—
 
 #### 8 Returning Officer
 
-(1) The Chief Electoral Officer referred to in section [18](../1993/87-electoral-act-1993.md#DLM308159) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) is the Returning Officer for a referendum.
+(1) The Chief Electoral Officer referred to in [section 18](../1993/87-electoral-act-1993.md#DLM308159) of the Electoral Act 1993 is the Returning Officer for a referendum.
 
-(2) The Returning Officer is, under the direction of the Secretary for Justice, charged with the duty of implementing this Act, except Part [4](#DLM74578).
+(2) The Returning Officer is, under the direction of the Secretary for Justice, charged with the duty of implementing this Act, except [Part 4](#DLM74578).
 
-(3) The Returning Officer must, as his or her first duty, make a declaration in form [1](#DLM75071) before a Justice of the Peace or a solicitor.
+(3) The Returning Officer must, as his or her first duty, make a declaration in [form 1](#DLM75071) before a Justice of the Peace or a solicitor.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74574"></a>
 
@@ -243,24 +252,24 @@ This Act applies if the Governor-General makes an Order in Council—
 
 (1) The Returning Officer may employ or engage such persons as the Returning Officer considers are required for the purposes of a referendum.
 
-(2) A person engaged under subsection [(1)](#DLM74574) may employ or engage such persons as the person considers are required for the purposes of the referendum.
+(2) A person engaged under subsection (1) may employ or engage such persons as the person considers are required for the purposes of the referendum.
 
-(3) Every person employed or engaged under subsection [(1)](#DLM74574) or subsection [(2)](#DLM74574)—
+(3) Every person employed or engaged under subsection (1) or subsection (2)—
 
 - (a) is under the direction of the Returning Officer; and
-- (b) must, as the person's first duty, make a declaration in form [1](#DLM75071) before the Returning Officer, a Justice of the Peace, or a solicitor.
+- (b) must, as the person's first duty, make a declaration in [form 1](#DLM75071) before the Returning Officer, a Justice of the Peace, or a solicitor.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74575"></a>
 
 #### 10 Chief Registrar of Electors
 
-(1) The Chief Registrar of Electors referred to in section [21](../1993/87-electoral-act-1993.md#DLM308173) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) is, under the direction of the Minister, charged with the duty of implementing Part [4](#DLM74578).
+(1) The Chief Registrar of Electors referred to in [section 21](../1993/87-electoral-act-1993.md#DLM308173) of the Electoral Act 1993 is, under the direction of the Minister, charged with the duty of implementing [Part 4](#DLM74578).
 
-(2) For the purposes of implementing Part [4](#DLM74578), the Chief Registrar may, both in that capacity and in the capacity of the Chief Executive of New Zealand Post Limited, provide such computer and other services, and such facilities, as the Chief Registrar thinks necessary.
+(2) For the purposes of implementing [Part 4](#DLM74578), the Chief Registrar may, both in that capacity and in the capacity of the Chief Executive of New Zealand Post Limited, provide such computer and other services, and such facilities, as the Chief Registrar thinks necessary.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74576"></a>
 
@@ -268,8 +277,8 @@ This Act applies if the Governor-General makes an Order in Council—
 
 (1) The Returning Officer may, either generally or particularly, delegate any of the Returning Officer's functions, powers, rights, and duties, except this power of delegation, to—
 
-- (a) any specified person employed or engaged under section [9](#DLM74574); or
-- (b) persons of a specified class employed or engaged under section [9](#DLM74574).
+- (a) any specified person employed or engaged under [section 9](#DLM74574); or
+- (b) persons of a specified class employed or engaged under [section 9](#DLM74574).
 
 (2) The Chief Registrar may, either generally or particularly, delegate any of the Chief Registrar's functions, powers, rights, and duties, except this power of delegation, to—
 
@@ -278,13 +287,13 @@ This Act applies if the Governor-General makes an Order in Council—
 
 (3) A delegation under this section must be made in writing, and the document must be signed by the maker of the delegation.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74577"></a>
 
 #### 12 Provisions applying to delegations
 
-(1) The provisions of this section apply to a delegation under section [11](#DLM74576).
+(1) The provisions of this section apply to a delegation under [section 11](#DLM74576).
 
 (2) Subject to any general or particular directions given or conditions imposed from time to time by the maker of the delegation, the delegate may exercise the functions, powers, rights, or duties in the same manner and with the same effect as if they had been conferred on that person directly by this Act and not by delegation.
 
@@ -298,7 +307,7 @@ This Act applies if the Governor-General makes an Order in Council—
 
 (7) The maker, or a successor, may revoke the delegation at any time by written notice to the delegate.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74578"></a>
 
@@ -310,14 +319,14 @@ This Act applies if the Governor-General makes an Order in Council—
 
 #### 13 Purposes of rolls
 
-(1) Every preliminary referendum roll printed under section [14(3)](#DLM74582) has the following purposes:
+(1) Every preliminary referendum roll printed under [section 14(3)](#DLM74582) has the following purposes:
 
 - (a) it is, for the purposes of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518), the main roll for the district for the year in which it is printed; and
 - (b) it facilitates the holding of a referendum.
 
 (2) The purpose of every unprinted preliminary referendum roll, the referendum roll, and the supplementary referendum roll is to facilitate the holding of a referendum.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 ### Preliminary referendum rolls
 
@@ -331,15 +340,15 @@ This Act applies if the Governor-General makes an Order in Council—
 
 (3) The Registrar of each district must print the preliminary referendum roll for the district as soon as practicable after that date.
 
-(4) No printed preliminary referendum roll is to list any person whose details are not published or available under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) as a result of a direction by the Chief Registrar under section [115](../1993/87-electoral-act-1993.md#DLM309404) of that Act.
+(4) No printed preliminary referendum roll is to list any person whose details are not published or available under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) as a result of a direction by the Chief Registrar under [section 115](../1993/87-electoral-act-1993.md#DLM309404) of that Act.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74583"></a>
 
 #### 15 Form of printed preliminary referendum rolls
 
-(1) Although every printed preliminary referendum roll is the main roll for the district, section [106](../1993/87-electoral-act-1993.md#DLM309142) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518), relating to the form of the main roll and supplementary rolls, does not apply to any printed referendum roll and this section applies instead.
+(1) Although every printed preliminary referendum roll is the main roll for the district, [section 106](../1993/87-electoral-act-1993.md#DLM309142) of the Electoral Act 1993, relating to the form of the main roll and supplementary rolls, does not apply to any printed referendum roll and this section applies instead.
 
 (2) Every printed preliminary referendum roll must show, in alphabetical order of surnames, the following details for each person listed:
 
@@ -351,15 +360,15 @@ This Act applies if the Governor-General makes an Order in Council—
 
 (4) The pages of every printed preliminary referendum roll must be numbered consecutively, beginning with the number 1 for the first page.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74584"></a>
 
-#### 16 Section [110](../1993/87-electoral-act-1993.md#DLM309150) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) not to apply to printed preliminary referendum rolls
+#### 16 Section 110 of the Electoral Act 1993 not to apply to printed preliminary referendum rolls
 
-Although every printed preliminary referendum roll is the main roll for the district, section [110](../1993/87-electoral-act-1993.md#DLM309150) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) does not apply to any printed preliminary referendum roll and sections [17](#DLM74585) and [18](#DLM74586) apply instead.
+Although every printed preliminary referendum roll is the main roll for the district, [section 110](../1993/87-electoral-act-1993.md#DLM309150) of the Electoral Act 1993 does not apply to any printed preliminary referendum roll and [sections 17](#DLM74585) and [18](#DLM74586) apply instead.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74585"></a>
 
@@ -375,13 +384,13 @@ Although every printed preliminary referendum roll is the main roll for the dist
 
 (3) Copies of the printed preliminary referendum roll must also be kept at such other places within the district as the Minister or the Chief Registrar directs.
 
-(4) Any person may inspect the printed preliminary referendum roll, without payment, at a place at which it is kept as a result of a direction under subsection [(3)](#DLM74585).
+(4) Any person may inspect the printed preliminary referendum roll, without payment, at a place at which it is kept as a result of a direction under subsection (3).
 
-(5) Every person holding a copy of a printed preliminary referendum roll as a result of a direction under subsection [(3)](#DLM74585) must return it to the office of the Registrar for the district before 4 pm on the day before the first day of the voting period.
+(5) Every person holding a copy of a printed preliminary referendum roll as a result of a direction under subsection (3) must return it to the office of the Registrar for the district before 4 pm on the day before the first day of the voting period.
 
-(6) The right of inspection conferred by subsections [(2)](#DLM74585) and [(4)](#DLM74585) does not include the rights to copy or purchase the whole or any part of the printed preliminary referendum roll.
+(6) The right of inspection conferred by subsections (2) and (4) does not include the rights to copy or purchase the whole or any part of the printed preliminary referendum roll.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74586"></a>
 
@@ -397,30 +406,30 @@ Although every printed preliminary referendum roll is the main roll for the dist
 
 - (a) complete a form, provided by the Chief Registrar, applying for a copy; and
 - (b) state in the form that—
-  - (i) the roll is required for the purposes set out in subsection [(1)](#DLM74586); and
+  - (i) the roll is required for the purposes set out in subsection (1); and
   - (ii) the roll will not be used for any other purpose.
 
 (3) If a person applies for a copy of a roll and completes the form, the Chief Registrar must supply that copy to that person without charge.
 
-(4) Every person holding a copy of a printed preliminary referendum roll as a result of an application under subsection [(2)](#DLM74586) must return it to the office of the Chief Registrar before 4 pm on the day before the first day of the voting period.
+(4) Every person holding a copy of a printed preliminary referendum roll as a result of an application under subsection (2) must return it to the office of the Chief Registrar before 4 pm on the day before the first day of the voting period.
 
-(5) The right to use a printed preliminary referendum roll conferred by subsection [(1)](#DLM74586) does not include the right to copy the whole or any part of it.
+(5) The right to use a printed preliminary referendum roll conferred by subsection (1) does not include the right to copy the whole or any part of it.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74587"></a>
 
-#### 19 Supply of electoral information under [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518)
+#### 19 Supply of electoral information under Electoral Act 1993
 
 Nothing in this Act prevents the making of a request for electoral information under the following sections of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518):
 
-- (a) section [111](../1993/87-electoral-act-1993.md#DLM309151) (inspection of rolls at hui):
-- (b) section [112](../1993/87-electoral-act-1993.md#DLM309170) (supply of information on age and Maori descent):
-- (c) section [114](../1993/87-electoral-act-1993.md#DLM309195) (supply of electronic information to candidates, political parties, and members of Parliament).
+- (a) [section 111](../1993/87-electoral-act-1993.md#DLM309151) (inspection of rolls at hui):
+- (b) [section 112](../1993/87-electoral-act-1993.md#DLM309170) (supply of information on age and Maori descent):
+- (c) [section 114](../1993/87-electoral-act-1993.md#DLM309195) (supply of electronic information to candidates, political parties, and members of Parliament).
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (c) was substituted, as from 18 March 2002, by section [101(3)](../2002/1-electoral-amendment-act-2002.md#DLM131138) Electoral Amendment Act 2002 (2002 No 1).
+- Section 19(c): substituted, on 18 March 2002, by [section 101(3)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
 
@@ -428,13 +437,13 @@ Nothing in this Act prevents the making of a request for electoral information u
 
 #### 20 Objections to registration
 
-(1) A person registered as an elector under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518), or qualified to be registered, may object to the name of any person being on the preliminary referendum roll for any district on the ground that that person is not qualified to be registered under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) as an elector of that district.
+(1) A person registered as an elector under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518), or qualified to be registered, may object to the name of any person being on the preliminary referendum roll for any district on the ground that that person is not qualified to be registered under the Electoral Act 1993 as an elector of that district.
 
-(2) An objection must be made before the date appointed for the closing of the referendum roll under section [21(2)](#DLM74591).
+(2) An objection must be made before the date appointed for the closing of the referendum roll under [section 21(2)](#DLM74591).
 
-(3) Sections [95(2)](../1993/87-electoral-act-1993.md#DLM309106), [95A to 95D](../1993/87-electoral-act-1993.md#DLM309108), and [97](../1993/87-electoral-act-1993.md#DLM309120) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) apply, as far as they are applicable and with any necessary modifications, to an objection.
+(3) [Sections 95(2)](../1993/87-electoral-act-1993.md#DLM309106), [95A to 95D](../1993/87-electoral-act-1993.md#DLM309108), and [97](../1993/87-electoral-act-1993.md#DLM309120) of the Electoral Act 1993 apply, as far as they are applicable and with any necessary modifications, to an objection.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 ### Referendum roll and supplementary referendum roll
 
@@ -448,7 +457,7 @@ Nothing in this Act prevents the making of a request for electoral information u
 
 (3) The Chief Registrar must compile the referendum roll as soon as practicable after that date.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74592"></a>
 
@@ -460,14 +469,14 @@ Nothing in this Act prevents the making of a request for electoral information u
 - (b) the person makes an application, that is received before the commencement of the voting period, under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) for registration as an elector of a district; and
 - (c) the person is qualified, at the time of making the application, to be registered as an elector of a district under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518).
 
-(2) For the purposes of subsection [(1)(b)](#DLM74592), an application is received before the commencement of the voting period if—
+(2) For the purposes of subsection (1)(b), an application is received before the commencement of the voting period if—
 
 - (a) the application, or the envelope in which it is contained, bears a postmark or date stamp impressed at any New Zealand Post Limited outlet or agency before the commencement of the voting period; or
 - (b) the applicant produces a receipt that relates to the application and that was issued by any New Zealand Post Limited outlet or agency before the commencement of the voting period.
 
 (3) The Chief Registrar must compile the supplementary referendum roll as soon as practicable after the commencement of the voting period.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74593"></a>
 
@@ -485,7 +494,7 @@ The referendum roll and the supplementary referendum roll must—
   - (vi) electorate code:
   - (vii) roll identifier number.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74594"></a>
 
@@ -493,7 +502,7 @@ The referendum roll and the supplementary referendum roll must—
 
 At the request of the Returning Officer, the Chief Registrar must supply the Returning Officer with a copy of the referendum roll and the supplementary referendum roll.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74595"></a>
 
@@ -509,18 +518,18 @@ At the request of the Returning Officer, the Chief Registrar must supply the Ret
 - (a) to be listed in the referendum roll or the supplementary referendum roll as an elector of the district; and
 - (b) to be registered as an elector of the district on the day on which the person becomes qualified to be registered, without making any further application.
 
-(3) For the purposes of subsection [(1)(b)](#DLM74595), an application is received before the commencement of the voting period if—
+(3) For the purposes of subsection (1)(b), an application is received before the commencement of the voting period if—
 
 - (a) the application, or the envelope in which it is contained, bears a postmark or date stamp impressed at any New Zealand Post Limited outlet or agency before the commencement of the voting period; or
 - (b) the applicant produces a receipt that relates to the application and that was issued by any New Zealand Post Limited outlet or agency before the commencement of the voting period.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74596"></a>
 
 #### 26 Persons who, at commencement of voting period, are dead or disqualified or removed from roll
 
-(1) The Chief Registrar must supply the Returning Officer with the roll identifier number of every elector who is on the referendum roll or the supplementary referendum roll but who, at the commencement of the voting period, falls into a category described in subsections [(2) to (4)](#DLM74596).
+(1) The Chief Registrar must supply the Returning Officer with the roll identifier number of every elector who is on the referendum roll or the supplementary referendum roll but who, at the commencement of the voting period, falls into a category described in subsections (2) to (4).
 
 (2) The first category is every elector—
 
@@ -530,12 +539,12 @@ At the request of the Returning Officer, the Chief Registrar must supply the Ret
   - (ii) by the father, mother, spouse, civil union partner, or de facto partner of the elector or by a sister or brother of the elector; and
 - (c) of whose identity the Registrar is satisfied.
 
-(3) The second category is every elector who is disqualified from registration as an elector under section [80](../1993/87-electoral-act-1993.md#DLM308839) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518).
+(3) The second category is every elector who is disqualified from registration as an elector under [section 80](../1993/87-electoral-act-1993.md#DLM308839) of the Electoral Act 1993.
 
 (4) The third category is every elector whose name has been removed from a roll under—
 
-- (a) section [95B](../1993/87-electoral-act-1993.md#DLM309111) or section [96](../1993/87-electoral-act-1993.md#DLM309117) or section [97](../1993/87-electoral-act-1993.md#DLM309120) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518); or
-- (b) section [20(3)](#DLM74589).
+- (a) [section 95B](../1993/87-electoral-act-1993.md#DLM309111) or [section 96](../1993/87-electoral-act-1993.md#DLM309117) or [section 97](../1993/87-electoral-act-1993.md#DLM309120) of the Electoral Act 1993; or
+- (b) [section 20(3)](#DLM74589).
 
 (5) The Chief Registrar must supply the roll identifier number—
 
@@ -544,12 +553,11 @@ At the request of the Returning Officer, the Chief Registrar must supply the Ret
 
 (6) The Returning Officer must make a mark on the Returning Officer's copy of the roll, by the elector's name, to indicate that the elector is dead, disqualified, or removed from a roll.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(b)(ii) was amended, as from 1 January 2002, by section [66](../2001/96-human-rights-amendment-act-2001.md#DLM122572) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words “spouse, or de facto partner (whether of the same or different sex)” for the words “or spouse”.
-- Subsection (2)(b)(ii) was substituted, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 26(2)(b)(ii): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -559,40 +567,40 @@ At the request of the Returning Officer, the Chief Registrar must supply the Ret
 
 (1) The referendum roll and the supplementary referendum roll must not be printed or made available for purchase or public inspection in any form.
 
-(2) Every person who has a copy of the referendum roll or the supplementary referendum roll must, as soon as practicable after the declaration of the result of the referendum under section [49](#DLM74634),—
+(2) Every person who has a copy of the referendum roll or the supplementary referendum roll must, as soon as practicable after the declaration of the result of the referendum under [section 49](#DLM74634),—
 
-- (a) erase from any electronic storage medium held by that person, and delete from any electronic system used by that person, any copy of the whole or any part of the referendum roll and the supplementary referendum roll and any mark made under any of sections [26(6)](#DLM74596), [34(3)(b)](#DLM74608), [35(5)](#DLM74609), or [42(2)(b)](#DLM74618); and
-- (b) make a declaration to the Chief Registrar in the prescribed form that he or she has complied with paragraph [(a)](#DLM74599).
+- (a) erase from any electronic storage medium held by that person, and delete from any electronic system used by that person, any copy of the whole or any part of the referendum roll and the supplementary referendum roll and any mark made under any of [sections 26(6)](#DLM74596), [34(3)(b)](#DLM74608), [35(5)](#DLM74609), or [42(2)(b)](#DLM74618); and
+- (b) make a declaration to the Chief Registrar in the prescribed form that he or she has complied with paragraph (a).
 
-(3) Subsection [(2)](#DLM74599) does not apply to the Returning Officer acting under section [50(1)(b)](#DLM74635) or to the Clerk of the House acting under section [50(2)](#DLM74635).
+(3) Subsection (2) does not apply to the Returning Officer acting under [section 50(1)(b)](#DLM74635) or to the Clerk of the House acting under [section 50(2)](#DLM74635).
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74600"></a>
 
 #### 28 Supply and protection of information used for any official publicity campaign
 
-(1) At the request in writing of the panel, the Chief Registrar must supply to the panel in electronic form the information described in subsection [(2)](#DLM74600).
+(1) At the request in writing of the panel, the Chief Registrar must supply to the panel in electronic form the information described in subsection (2).
 
-(2) The information is a list of every person whose name appears on the referendum roll or supplementary referendum roll, except any person whose details are not published or available under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) as a result of a direction by the Chief Registrar under section [115](../1993/87-electoral-act-1993.md#DLM309404) of that Act, that shows the following details for each person listed:
+(2) The information is a list of every person whose name appears on the referendum roll or supplementary referendum roll, except any person whose details are not published or available under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) as a result of a direction by the Chief Registrar under [section 115](../1993/87-electoral-act-1993.md#DLM309404) of that Act, that shows the following details for each person listed:
 
 - (a) full name:
 - (b) postal address:
 - (c) preferred honorific, if any.
 
-(3) The panel may supply to any person, for the purposes of a task required for the official publicity campaign, any or all of the information supplied under subsection [(1)](#DLM74600) or the original or a copy of any electronic storage medium on which the information was supplied.
+(3) The panel may supply to any person, for the purposes of a task required for the official publicity campaign, any or all of the information supplied under subsection (1) or the original or a copy of any electronic storage medium on which the information was supplied.
 
 (4) As soon as practicable after the conclusion of the official publicity campaign, the panel must—
 
-- (a) erase from any electronic storage medium held by the panel, and delete from any electronic system used by the panel, any information supplied under subsection [(1)](#DLM74600); and
-- (b) make a declaration to the Chief Registrar in the prescribed form that it has complied with paragraph [(a)](#DLM74600).
+- (a) erase from any electronic storage medium held by the panel, and delete from any electronic system used by the panel, any information supplied under subsection (1); and
+- (b) make a declaration to the Chief Registrar in the prescribed form that it has complied with paragraph (a).
 
-(5) As soon as practicable after completing every task for which information was supplied under subsection [(3)](#DLM74600), the person must—
+(5) As soon as practicable after completing every task for which information was supplied under subsection (3), the person must—
 
-- (a) erase from any electronic storage medium held by that person, and delete from any electronic system used by that person, any information supplied under subsection [(3)](#DLM74600); and
-- (b) make a declaration to the Chief Registrar in the prescribed form that the person has complied with paragraph [(a)](#DLM74600).
+- (a) erase from any electronic storage medium held by that person, and delete from any electronic system used by that person, any information supplied under subsection (3); and
+- (b) make a declaration to the Chief Registrar in the prescribed form that the person has complied with paragraph (a).
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74601"></a>
 
@@ -604,7 +612,7 @@ At the request of the Returning Officer, the Chief Registrar must supply the Ret
 
 Every elector is qualified to vote at the referendum.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74603"></a>
 
@@ -612,21 +620,21 @@ Every elector is qualified to vote at the referendum.
 
 (1) The voting period commences at the start of the 21st day before the day appointed under this section for the close of the voting period.
 
-(2) The voting period closes at 7 pm on a Friday to be appointed by the Governor-General by Order in Council.
+(2) The voting period closes at 7 pm on a Friday to be appointed by the Governor-General by [Order in Council](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/308-referenda-postal-voting-order-2008.md).
 
 (3) The Governor-General may, from time to time, before the commencement of the voting period, by Order in Council,—
 
-- (a) revoke an Order in Council made under subsection [(2)](#DLM74603) and appoint a later Friday:
-- (b) revoke any Order in Council made under section [21(2)](#DLM74591) and appoint a later date for the closing of the referendum roll.
+- (a) revoke an Order in Council made under subsection (2) and appoint a later Friday:
+- (b) revoke any Order in Council made under [section 21(2)](#DLM74591) and appoint a later date for the closing of the referendum roll.
 
-(4) The Governor-General may not make an Order in Council under subsection [(3)](#DLM74603) if, in relation to a citizens initiated referendum,—
+(4) The Governor-General may not make an Order in Council under subsection (3) if, in relation to a citizens initiated referendum,—
 
-- (a) the House of Representatives has passed a resolution of a kind described in section [22AB(4)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318492) or [(6)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318492) of the [Citizens Initiated Referenda Act 1993](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317192); or
-- (b) the Governor-General has exercised the power in section [22AB(8)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318492) of that Act.
+- (a) the House of Representatives has passed a resolution of a kind described in [section 22AB(4) or (6)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318492) of the Citizens Initiated Referenda Act 1993; or
+- (b) the Governor-General has exercised the power in [section 22AB(8)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318492) of that Act.
 
-(5) This section is affected by section [22AB](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318492) of the [Citizens Initiated Referenda Act 1993](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317192).
+(5) This section is affected by [section 22AB](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318492) of the Citizens Initiated Referenda Act 1993.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 ### Dispatching voting papers
 
@@ -636,11 +644,11 @@ Every elector is qualified to vote at the referendum.
 
 A voting paper is dispatched by the Returning Officer to an elector when,—
 
-- (a) if the voting paper is posted under section [33](#DLM74607) or section [34](#DLM74608), the Returning Officer places it in the custody of New Zealand Post Limited:
-- (b) if the voting paper is faxed under section [35(4)(a)](#DLM74609), the Returning Officer's fax machine generates a record of the transmission of the voting paper to the elector's fax number:
-- (c) if the relevant parts of the voting paper are dictated under section [35(4)(b)](#DLM74609), the Returning Officer is satisfied that the elector has heard every word dictated.
+- (a) if the voting paper is posted under [section 33](#DLM74607) or [section 34](#DLM74608), the Returning Officer places it in the custody of New Zealand Post Limited:
+- (b) if the voting paper is faxed under [section 35(4)(a)](#DLM74609), the Returning Officer's fax machine generates a record of the transmission of the voting paper to the elector's fax number:
+- (c) if the relevant parts of the voting paper are dictated under [section 35(4)(b)](#DLM74609), the Returning Officer is satisfied that the elector has heard every word dictated.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74606"></a>
 
@@ -648,7 +656,7 @@ A voting paper is dispatched by the Returning Officer to an elector when,—
 
 The Returning Officer may dispatch voting papers at any time after the start of the voting period but not later than midnight on the day before the voting period ends.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74607"></a>
 
@@ -656,9 +664,9 @@ The Returning Officer may dispatch voting papers at any time after the start of 
 
 (1) As soon as practicable after the commencement of the voting period, the Returning Officer must post each elector 1 voting paper addressed to the elector at the address shown against the elector's name on the Returning Officer's copy of the roll.
 
-(2) In order to carry out his or her duty under subsection [(1)](#DLM74607), the Returning Officer may place voting papers in the custody of New Zealand Post Limited on the day before the first day of the voting period.
+(2) In order to carry out his or her duty under subsection (1), the Returning Officer may place voting papers in the custody of New Zealand Post Limited on the day before the first day of the voting period.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74608"></a>
 
@@ -681,7 +689,7 @@ The Returning Officer may dispatch voting papers at any time after the start of 
 - (b) make a mark on the Returning Officer's copy of the roll, by the elector's name, to indicate that the Returning Officer posted a replacement voting paper to the elector; and
 - (c) provide the Chief Registrar with the name, date of birth, and current postal address of the elector, if the current postal address is different from the postal address shown on the Returning Officer's copy of the roll.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74609"></a>
 
@@ -717,30 +725,30 @@ The Returning Officer may dispatch voting papers at any time after the start of 
 - (a) be made before noon on the third to last day of the voting period; and
 - (b) be made in the prescribed manner.
 
-(4) If the Returning Officer is satisfied that subsection [(1)](#DLM74609) or subsection [(2)](#DLM74609) applies to an elector, the Returning Officer may, in accordance with regulations made under this Act, if any,—
+(4) If the Returning Officer is satisfied that subsection (1) or subsection (2) applies to an elector, the Returning Officer may, in accordance with regulations made under this Act, if any,—
 
 - (a) fax the voting paper to the elector; or
 - (b) dictate the relevant parts of the voting paper to the elector.
 
-(5) The Returning Officer must make a mark on the Returning Officer's copy of the roll, by the elector's name, to indicate that the voting paper has been faxed, or its relevant parts dictated, to the elector under subsection [(4)](#DLM74609).
+(5) The Returning Officer must make a mark on the Returning Officer's copy of the roll, by the elector's name, to indicate that the voting paper has been faxed, or its relevant parts dictated, to the elector under subsection (4).
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74610"></a>
 
 #### 36 Envelopes and information accompanying voting papers
 
-(1) When the Returning Officer posts a voting paper under section [33](#DLM74607) or section [34](#DLM74608), the Returning Officer must post with it an envelope of 1 of the following kinds:
+(1) When the Returning Officer posts a voting paper under [section 33](#DLM74607) or [section 34](#DLM74608), the Returning Officer must post with it an envelope of one of the following kinds:
 
 - (a) a postage-paid envelope addressed to the Returning Officer, if the address shown against the elector's name on the Returning Officer's copy of the roll is an address in New Zealand; or
 - (b) an envelope addressed to the Returning Officer, if the address shown against the elector's name on the Returning Officer's copy of the roll is an address outside New Zealand.
 
-(2) When the Returning Officer posts under section [33](#DLM74607) or section [34](#DLM74608) or faxes under section [35(4)(a)](#DLM74609) a voting paper, the Returning Officer—
+(2) When the Returning Officer posts under [section 33](#DLM74607) or [section 34](#DLM74608) or faxes under [section 35(4)(a)](#DLM74609) a voting paper, the Returning Officer—
 
 - (a) must post or fax with it a copy of the referendum material, if any; and
 - (b) may post or fax with it information, in any language or languages, on how to vote and how to return the voting paper.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74611"></a>
 
@@ -764,14 +772,14 @@ The Returning Officer may dispatch voting papers at any time after the start of 
 - (a) public notice of every extension of the voting period; and
 - (b) such other notice of the extension as he or she thinks fit.
 
-(5) Subsection [(6)](#DLM74611) applies even though the Returning Officer extends the voting period in relation to—
+(5) Subsection (6) applies even though the Returning Officer extends the voting period in relation to—
 
 - (a) an area or areas of New Zealand; or
 - (b) any or all of Tokelau, Campbell Island, Raoul Island, or the Ross Dependency.
 
 (6) The Returning Officer may, after the voting period has closed in the rest of New Zealand, from time to time give public notice of the results of voting in the whole or part of the rest of New Zealand.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 ### Marking and returning voting papers
 
@@ -781,7 +789,7 @@ The Returning Officer may dispatch voting papers at any time after the start of 
 
 (1) The elector votes by marking the voting paper with a tick within the space provided for the response for which the elector wishes to vote.
 
-(2) The voting paper may be marked in the manner described in subsection [(3)](#DLM74613) if an elector—
+(2) The voting paper may be marked in the manner described in subsection (3) if an elector—
 
 - (a) is visually impaired; or
 - (b) is unable to read or write for any reason; or
@@ -792,15 +800,15 @@ The Returning Officer may dispatch voting papers at any time after the start of 
 - (a) by the elector, with the assistance of a person authorised by the elector; or
 - (b) by a person authorised by the elector, in accordance with the elector's instructions.
 
-(4) An elector to whom the Returning Officer has dictated the relevant parts of the voting paper under section [35(4)(b)](#DLM74609) may, in accordance with regulations made under this Act, if any, dictate his or her vote to the Returning Officer. The Returning Officer must mark the voting paper in accordance with the elector's instructions.
+(4) An elector to whom the Returning Officer has dictated the relevant parts of the voting paper under [section 35(4)(b)](#DLM74609) may, in accordance with regulations made under this Act, if any, dictate his or her vote to the Returning Officer. The Returning Officer must mark the voting paper in accordance with the elector's instructions.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74614"></a>
 
 #### 39 Return of voting papers to Returning Officer
 
-(1) An elector to whom a voting paper was faxed under section [35(4)(a)](#DLM74609) must, if returning the voting paper, return it by fax to the office of the Returning Officer.
+(1) An elector to whom a voting paper was faxed under [section 35(4)(a)](#DLM74609) must, if returning the voting paper, return it by fax to the office of the Returning Officer.
 
 (2) Any other elector may return the voting paper by—
 
@@ -809,14 +817,14 @@ The Returning Officer may dispatch voting papers at any time after the start of 
 
 (3) The voting paper may be, but does not have to be, enclosed in an envelope addressed to the Returning Officer.
 
-(4) An elector to whom section [38(2)](#DLM74613) applies may ask the authorised person to either—
+(4) An elector to whom [section 38(2)](#DLM74613) applies may ask the authorised person to either—
 
-- (a) assist the elector to comply with subsection [(1)](#DLM74614); or
+- (a) assist the elector to comply with subsection (1); or
 - (b) comply with that subsection on behalf of the elector.
 
-(5) When an elector votes in accordance with section [38(4)](#DLM74613), the voting paper is returned when the Returning Officer marks the voting paper.
+(5) When an elector votes in accordance with [section 38(4)](#DLM74613), the voting paper is returned when the Returning Officer marks the voting paper.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74615"></a>
 
@@ -828,23 +836,23 @@ The Returning Officer may dispatch voting papers at any time after the start of 
 
 - (a) it is returned before noon on the fourth day after the last day of the voting period; and
 - (b) it bears a postmark or date stamp, either on its envelope (if any) or on the voting paper itself, that was impressed—
-  - (i) on a day during the voting period, by a postal operator registered under section [27](../1998/2-postal-services-act-1998.md#DLM423734) of the [Postal Services Act 1998](../1998/2-postal-services-act-1998.md#DLM423257); or
+  - (i) on a day during the voting period, by a postal operator registered under [section 27](../1998/2-postal-services-act-1998.md#DLM423734) of the Postal Services Act 1998; or
   - (ii) before or on the second to last day of the voting period, in any country outside of New Zealand.
 
-(3) A voting paper returned under section [39(4)](#DLM74614) must be returned before 7 pm on the last day of the voting period.
+(3) A voting paper returned under [section 39(4)](#DLM74614) must be returned before 7 pm on the last day of the voting period.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74616"></a>
 
 #### 41 Voting papers returned late
 
-If any voting papers or envelopes containing voting papers are returned, but not in accordance with section [40](#DLM74615), the Returning Officer must—
+If any voting papers or envelopes containing voting papers are returned, but not in accordance with [section 40](#DLM74615), the Returning Officer must—
 
 - (a) enclose them in 1 or more parcels; and
 - (b) seal each parcel and mark it “Disallowed, received late”.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 ### Progressive processing of voting papers
 
@@ -852,7 +860,7 @@ If any voting papers or envelopes containing voting papers are returned, but not
 
 #### 42 Processing of voting papers
 
-(1) As soon as practicable after any voting paper is returned in accordance with section [40](#DLM74615), the Returning Officer must deal with it under subsection [(2)](#DLM74618) of this section.
+(1) As soon as practicable after any voting paper is returned in accordance with [section 40](#DLM74615), the Returning Officer must deal with it under subsection (2).
 
 (2) The Returning Officer must, in a manner that preserves the secrecy of the vote,—
 
@@ -862,9 +870,9 @@ If any voting papers or envelopes containing voting papers are returned, but not
 - (d) if the voting paper is invalid, record the voting paper as invalid and the reasons for its invalidity; and
 - (e) place the voting paper in secure storage under the control of the Returning Officer.
 
-(3) The Returning Officer may carry out the duties in subsection [(2)](#DLM74618) by any method and procedure he or she thinks fit, including the use of computer technology.
+(3) The Returning Officer may carry out the duties in subsection (2) by any method and procedure he or she thinks fit, including the use of computer technology.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74619"></a>
 
@@ -872,7 +880,7 @@ If any voting papers or envelopes containing voting papers are returned, but not
 
 A voting paper is informal if the Returning Officer is satisfied that the voting paper does not clearly indicate the response for which the elector wished to vote.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74620"></a>
 
@@ -881,20 +889,20 @@ A voting paper is informal if the Returning Officer is satisfied that the voting
 A voting paper is invalid if the Returning Officer is satisfied that the voting paper—
 
 - (a) is a forgery or a copy; or
-- (b) was dispatched by the Returning Officer to a person whose roll identifier number was supplied to the Returning Officer under section [26](#DLM74596); or
-- (c) was posted to an elector under section [33](#DLM74607), if—
-  - (i) a voting paper was also posted under section [34](#DLM74608) or faxed under section [35(4)(a)](#DLM74609) to the elector; or
-  - (ii) the relevant parts of the voting paper were also dictated to the elector under section [35(4)(b)](#DLM74609); or
+- (b) was dispatched by the Returning Officer to a person whose roll identifier number was supplied to the Returning Officer under [section 26](#DLM74596); or
+- (c) was posted to an elector under [section 33](#DLM74607), if—
+  - (i) a voting paper was also posted under [section 34](#DLM74608) or faxed under [section 35(4)(a)](#DLM74609) to the elector; or
+  - (ii) the relevant parts of the voting paper were also dictated to the elector under [section 35(4)(b)](#DLM74609); or
 - (d) was marked by a person other than—
   - (i) the elector intended to receive the voting paper; or
-  - (ii) if section [38(2)](#DLM74613) applies, a person authorised by the elector to mark the voting paper; or
-  - (iii) if section [38(4)](#DLM74613) applies, the Returning Officer; or
-- (e) was marked in breach of section [74(2)](#DLM74668) or section [75(1)](#DLM74669); or
-- (f) was not returned in accordance with section [40](#DLM74615); or
+  - (ii) if [section 38(2)](#DLM74613) applies, a person authorised by the elector to mark the voting paper; or
+  - (iii) if [section 38(4)](#DLM74613) applies, the Returning Officer; or
+- (e) was marked in breach of [section 74(2)](#DLM74668) or [section 75(1)](#DLM74669); or
+- (f) was not returned in accordance with [section 40](#DLM74615); or
 - (g) if returned by fax, is not a true copy of the original voting paper marked by the elector; or
 - (h) is damaged in such a way as to prevent it being processed.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74621"></a>
 
@@ -904,13 +912,13 @@ A voting paper is invalid if the Returning Officer is satisfied that the voting 
 
 - (a) the processing of voting papers is conducted at the office of the Returning Officer or in premises authorised by the Returning Officer; and
 - (b) when the office of the Returning Officer or any other premises are being used for the processing of voting papers, a sign is placed outside the office or premises stating that this is the case and that entry is prohibited without the express authorisation of the Returning Officer; and
-- (c) No person, without the express authorisation of the Returning Officer, enters the office of the Returning Officer or any other premises when the sign is in place.
+- (c) no person, without the express authorisation of the Returning Officer, enters the office of the Returning Officer or any other premises when the sign is in place.
 
-(2) The Returning Officer must take all reasonable steps to ensure the safe custody of all returned voting papers until they have been sent to the Clerk of the House under section [50](#DLM74635).
+(2) The Returning Officer must take all reasonable steps to ensure the safe custody of all returned voting papers until they have been sent to the Clerk of the House under [section 50](#DLM74635).
 
-(3) Despite section [46(1)](#DLM74622), the Returning Officer may from time to time during the voting period assess the feasibility of any method chosen to calculate the result of the referendum if the assessment does not compromise the secrecy of voting or the result of the referendum.
+(3) Despite [section 46(1)](#DLM74622), the Returning Officer may from time to time during the voting period assess the feasibility of any method chosen to calculate the result of the referendum if the assessment does not compromise the secrecy of voting or the result of the referendum.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [43(1)(a)-(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 43(1)(a)–(c), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74622"></a>
 
@@ -918,9 +926,9 @@ A voting paper is invalid if the Returning Officer is satisfied that the voting 
 
 (1) The Returning Officer must ensure that the result of voting is not calculated, whether partially or finally, before 7 pm on the last day of the voting period.
 
-(2) Despite subsection [(1)](#DLM74622), the Returning Officer may from time to time during the voting period issue a press statement giving the total number of votes received at a date specified in the statement, but not the number of votes received for each response.
+(2) Despite subsection (1), the Returning Officer may from time to time during the voting period issue a press statement giving the total number of votes received at a date specified in the statement, but not the number of votes received for each response.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [43(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 43(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74623"></a>
 
@@ -930,9 +938,9 @@ A voting paper is invalid if the Returning Officer is satisfied that the voting 
 
 **duty** means the duty to observe the processing of voting papers
 
-**Judge** means a person appointed under subsection [(2)](#DLM74623)
+**Judge** means a person appointed under subsection (2)
 
-**Justice** means a person appointed under subsection [(3)](#DLM74623)
+**Justice** means a person appointed under subsection (3)
 
 **place** means the place at which voting papers are processed.
 
@@ -949,7 +957,7 @@ A voting paper is invalid if the Returning Officer is satisfied that the voting 
 
 (6) A Justice must not finally determine whether or not any voting paper is valid or informal.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 ### Announcing results
 
@@ -961,23 +969,23 @@ As soon as practicable after 7 pm on the last day of the voting period, the Retu
 
 - (a) calculate the number of votes received for each response from the voting papers processed as at 7 pm on the last day of the voting period; and
 - (b) issue a press statement giving the numbers; and
-- (c) complete the processing of voting papers returned in accordance with section [40](#DLM74615).
+- (c) complete the processing of voting papers returned in accordance with [section 40](#DLM74615).
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74634"></a>
 
 #### 49 Declaration of result of referendum
 
-When all the voting papers returned in accordance with section [40](#DLM74615) have been processed, the Returning Officer must—
+When all the voting papers returned in accordance with [section 40](#DLM74615) have been processed, the Returning Officer must—
 
 - (a) calculate the total number of votes received for each response; and
-- (b) declare the result of the referendum by giving public notice of it in form [2](#DLM75072); and
+- (b) declare the result of the referendum by giving public notice of it in [form 2](#DLM75072); and
 - (c) give public notice of the following for each district:
   - (i) the votes received for each response; and
   - (ii) the number of informal votes.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74635"></a>
 
@@ -997,9 +1005,9 @@ When all the voting papers returned in accordance with section [40](#DLM74615) h
 - (b) keep the parcels safely for 6 months unopened, unless a court of competent jurisdiction or the House of Representatives orders them, or any of them, to be opened; and
 - (c) ensure that at the end of 6 months the parcels are destroyed unopened in the presence of the Clerk of the House.
 
-(3) Section [190](../1993/87-electoral-act-1993.md#DLM310028) of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) applies, as far as is applicable and with any necessary modifications, to everything kept by the Clerk of the House under subsection [(2)](#DLM74635).
+(3) [Section 190](../1993/87-electoral-act-1993.md#DLM310028) of the Electoral Act 1993 applies, as far as is applicable and with any necessary modifications, to everything kept by the Clerk of the House under subsection (2).
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 ### Advertising
 
@@ -1014,7 +1022,7 @@ When all the voting papers returned in accordance with section [40](#DLM74615) h
   - (i) the panel; or
   - (ii) the Returning Officer; or
   - (iii) the Chief Registrar; and
-- (c) containing a statement or symbol indicating that the advertisement has been authorised by 1 of those persons.
+- (c) containing a statement or symbol indicating that the advertisement has been authorised by one of those persons.
 
 (2) This section does not apply to the publication or broadcast of any news or comments relating to any aspect of a referendum.
 
@@ -1034,7 +1042,7 @@ When all the voting papers returned in accordance with section [40](#DLM74615) h
 
 (2) A group may make an application only if it has at least 200 members.
 
-[1993 No 101](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317192) s [48(1)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318813)
+1993 No 101 [s 48(1)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318813)
 
 ### Respondents
 
@@ -1052,7 +1060,7 @@ When all the voting papers returned in accordance with section [40](#DLM74615) h
 
 (5) A group filing such a notice within that time becomes a respondent to the application or applications.
 
-[1993 No 101](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317192) s [49](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318817)
+1993 No 101 [s 49](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318817)
 
 <a id="DLM74643"></a>
 
@@ -1061,12 +1069,12 @@ When all the voting papers returned in accordance with section [40](#DLM74615) h
 The person complained of is a respondent to the application if the person is—
 
 - (a) the Returning Officer; or
-- (b) a person employed or engaged under section [9](#DLM74574); or
+- (b) a person employed or engaged under [section 9](#DLM74574); or
 - (c) the Chief Registrar; or
 - (d) an employee of New Zealand Post Limited; or
-- (e) a person acting under a delegation under section [11](#DLM74576).
+- (e) a person acting under a delegation under [section 11](#DLM74576).
 
-[1993 No 101](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317192) s [48(2)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318813)
+1993 No 101 [s 48(2)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318813)
 
 ### Making of application
 
@@ -1074,11 +1082,11 @@ The person complained of is a respondent to the application if the person is—
 
 #### 55 Application form
 
-(1) The application must be in form [3](#DLM75073), or in a similar form.
+(1) The application must be in [form 3](#DLM75073), or in a similar form.
 
 (2) The application must state the specific grounds on which the applicant is dissatisfied with the result of the referendum.
 
-[1993 No 101](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317192) s [48(3)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318813), [(4)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318458)
+1993 No 101 [s 48(3), (4)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318813)
 
 <a id="DLM74646"></a>
 
@@ -1086,35 +1094,35 @@ The person complained of is a respondent to the application if the person is—
 
 An applicant makes its application by filing the application in the High Court in Wellington.
 
-[1993 No 101](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317192) s [48(4)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318813)
+1993 No 101 [s 48(4)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318813)
 
 <a id="DLM74647"></a>
 
 #### 57 Time for making application
 
-An applicant must make its application within 20 working days after the Returning Officer has declared the result of the referendum under section [49(b)](#DLM74634).
+An applicant must make its application within 20 working days after the Returning Officer has declared the result of the referendum under [section 49(b)](#DLM74634).
 
-[1993 No 101](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317192) s [48(1)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318813)
+1993 No 101 [s 48(1)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318813)
 
 <a id="DLM74648"></a>
 
 #### 58 Application to be sent to Returning Officer
 
-The Registrar of the Court must send a copy of the application to the Returning Officer as soon as practicable after it is filed.
+The Registrar of the court must send a copy of the application to the Returning Officer as soon as practicable after it is filed.
 
-[1993 No 101](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317192) s [48(4)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318813)
+1993 No 101 [s 48(4)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318813)
 
 <a id="DLM74649"></a>
 
 #### 59 Application to be served on respondents
 
-(1) An application must be served on a group that becomes a respondent under section [53](#DLM74642) as soon as practicable after the group files its notice.
+(1) An application must be served on a group that becomes a respondent under [section 53](#DLM74642) as soon as practicable after the group files its notice.
 
 (2) An application that asks for an inquiry into the conduct of a person connected with the referendum must be served on the person complained of as soon as practicable after it is made.
 
 (3) An application must be served in a manner as close as possible to that in which a statement of claim is served.
 
-[1993 No 101](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317192) s [48(5)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318813)
+1993 No 101 [s 48(5)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318813)
 
 ### Hearing of application
 
@@ -1122,46 +1130,46 @@ The Registrar of the Court must send a copy of the application to the Returning 
 
 #### 60 Matters to be inquired into at hearing
 
-(1) At the hearing, the Court has jurisdiction to inquire into and adjudicate on any matter relating to the application in any manner that the Court thinks fit.
+(1) At the hearing, the court has jurisdiction to inquire into and adjudicate on any matter relating to the application in any manner that the court thinks fit.
 
-(2) The Court may give leave for grounds other than those stated in the application to be inquired into. The leave may be given on any terms and conditions that the Court considers just.
+(2) The court may give leave for grounds other than those stated in the application to be inquired into. The leave may be given on any terms and conditions that the court considers just.
 
-(3) Evidence may be given to prove that the total number of valid votes recorded for each of the 2 answers to the precise question was other than that declared, without any applicant having to state that as a ground of dissatisfaction or the Court having to give leave for that ground to be inquired into.
+(3) Evidence may be given to prove that the total number of valid votes recorded for each of the 2 answers to the precise question was other than that declared, without any applicant having to state that as a ground of dissatisfaction or the court having to give leave for that ground to be inquired into.
 
-(4) The sections of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) described in subsection [(5)](#DLM74651) of this section, as far as they are applicable and with the necessary modifications, apply to a hearing of an application for an inquiry under this Part of this Act or an incidental matter.
+(4) The sections of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) described in subsection (5) of this section, as far as they are applicable and with the necessary modifications, apply to a hearing of an application for an inquiry under this Part or an incidental matter.
 
-(5) The sections of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) referred to in subsection [(4)](#DLM74651) of this section are sections [232 to 234](../1993/87-electoral-act-1993.md#DLM310434), [235](../1993/87-electoral-act-1993.md#DLM310438), [236(1)](../1993/87-electoral-act-1993.md#DLM310439), [(2)](../1993/87-electoral-act-1993.md#DLM310439), [(4) to (7)](../1993/87-electoral-act-1993.md#DLM310439), [240](../1993/87-electoral-act-1993.md#DLM310443), [241](../1993/87-electoral-act-1993.md#DLM310444), [242](../1993/87-electoral-act-1993.md#DLM310445), [247 to 255](../1993/87-electoral-act-1993.md#DLM310451), [256(1)(a)](../1993/87-electoral-act-1993.md#DLM310463) and [(b)](../1993/87-electoral-act-1993.md#DLM310463), and [257](../1993/87-electoral-act-1993.md#DLM310464).
+(5) The sections of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) referred to in subsection (4) of this section are [sections 232 to 234](../1993/87-electoral-act-1993.md#DLM310434), [235](../1993/87-electoral-act-1993.md#DLM310438), [236(1), (2), (4) to (7)](../1993/87-electoral-act-1993.md#DLM310439), [240](../1993/87-electoral-act-1993.md#DLM310443), [241](../1993/87-electoral-act-1993.md#DLM310444), [242](../1993/87-electoral-act-1993.md#DLM310445), [247 to 255](../1993/87-electoral-act-1993.md#DLM310451), [256(1)(a) and (b)](../1993/87-electoral-act-1993.md#DLM310463), and [257](../1993/87-electoral-act-1993.md#DLM310464).
 
-[1993 No 101](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317192) s [48(3)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318813)
+1993 No 101 [s 48(3)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318813)
 
 ### Court's decision
 
 <a id="DLM74653"></a>
 
-#### 61 Decision of Court as to result of referendum
+#### 61 Decision of court as to result of referendum
 
-At the end of a hearing, the Court must do one of the following:
+At the end of a hearing, the court must do one of the following:
 
 - (a) it must determine the total number of valid votes recorded for each response; or
-- (b) it must determine whether the referendum is void because of some irregularity that in the Court's opinion materially affected the result of the referendum.
+- (b) it must determine whether the referendum is void because of some irregularity that in the court's opinion materially affected the result of the referendum.
 
-[1993 No 101](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317192) s [50](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318819)
+1993 No 101 [s 50](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318819)
 
 <a id="DLM74654"></a>
 
 #### 62 Fresh referendum
 
-(1) If the Court declares a referendum void under section [61](#DLM74653), a fresh referendum must be held in the manner specified by this Act.
+(1) If the court declares a referendum void under [section 61](#DLM74653), a fresh referendum must be held in the manner specified by this Act.
 
-(2) The Registrar of the Court must notify the Returning Officer that the referendum has been declared void.
+(2) The Registrar of the court must notify the Returning Officer that the referendum has been declared void.
 
-(3) Despite section [30](#DLM74603), the voting period for the fresh referendum must commence at the start of the 21st day before the day appointed for the close of the voting period under subsection [(4)](#DLM74603) and no later than 30 working days after the date on which the Returning Officer is notified under subsection [(2)](#DLM74654).
+(3) Despite [section 30](#DLM74603), the voting period for the fresh referendum must commence at the start of the 21st day before the day appointed for the close of the voting period under subsection (4) and no later than 30 working days after the date on which the Returning Officer is notified under subsection (2).
 
 (4) The voting period for a fresh referendum closes at 7 pm on a Friday to be appointed by the Returning Officer by notice in the *Gazette*.
 
 (5) At the fresh referendum the same roll of electors must be used as was used at the voided referendum.
 
-[1993 No 101](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317192) s [51](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318822)
+1993 No 101 [s 51](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318822)
 
 <a id="DLM74655"></a>
 
@@ -1174,16 +1182,16 @@ At the end of a hearing, the Court must do one of the following:
 (1) This section applies to the following persons:
 
 - (a) the Returning Officer:
-- (b) any person employed or engaged under section [9](#DLM74574):
+- (b) any person employed or engaged under [section 9](#DLM74574):
 - (c) the Chief Registrar:
 - (d) any employee of New Zealand Post Limited:
-- (e) any person acting under a delegation under section [11](#DLM74576).
+- (e) any person acting under a delegation under [section 11](#DLM74576).
 
-(2) Every such person commits an offence if the person uses or discloses information acquired in connection with the referendum by that person in the capacity described in subsection [(1)](#DLM74656), knowing that the use or disclosure is not required or permitted for the performance of that person's official duty.
+(2) Every such person commits an offence if the person uses or discloses information acquired in connection with the referendum by that person in the capacity described in subsection (1), knowing that the use or disclosure is not required or permitted for the performance of that person's official duty.
 
 (3) Every person who commits an offence against this section is guilty of a corrupt practice for the purposes of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518).
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74657"></a>
 
@@ -1191,36 +1199,36 @@ At the end of a hearing, the Court must do one of the following:
 
 (1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,000—
 
-- (a) who removes a copy of a printed preliminary referendum roll from any place where it is kept under section [17(1)](#DLM74585) or [(3)](#DLM73887), except for the purpose of returning it to the Registrar for the district; or
-- (b) who fails, without reasonable excuse, to comply with section [17(5)](#DLM74585); or
-- (c) who fails, without reasonable excuse, to comply with section [18(4)](#DLM74586).
+- (a) who removes a copy of a printed preliminary referendum roll from any place where it is kept under [section 17(1) or (3)](#DLM74585), except for the purpose of returning it to the Registrar for the district; or
+- (b) who fails, without reasonable excuse, to comply with [section 17(5)](#DLM74585); or
+- (c) who fails, without reasonable excuse, to comply with [section 18(4)](#DLM74586).
 
 (2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $50,000—
 
 - (a) who knowingly copies the whole or any part of a copy of a printed preliminary referendum roll; or
-- (b) who knowingly supplies or receives the whole or any part of a copy of a printed preliminary referendum roll, except for the purposes of section [17(3)](#DLM74585) or section [18(3)](#DLM74586); or
+- (b) who knowingly supplies or receives the whole or any part of a copy of a printed preliminary referendum roll, except for the purposes of [section 17(3)](#DLM74585) or [section 18(3)](#DLM74586); or
 - (c) who knowingly uses the whole or any part of a copy of a printed preliminary referendum roll, except for the purposes of—
   - (i) checking that persons qualified to be on it are on it:
   - (ii) checking that persons not qualified to be on it are not on it:
   - (iii) encouraging persons qualified to be on it, whether or not they are, to apply for registration as electors under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518); or
-- (d) who fails, without reasonable excuse, to comply with section [27(2)](#DLM74599).
+- (d) who fails, without reasonable excuse, to comply with [section 27(2)](#DLM74599).
 
 (3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 who, except for the purposes of the referendum, knowingly copies, supplies, receives, or uses—
 
-- (a) the whole or any part of an unprinted preliminary referendum roll, the referendum roll, or the supplementary referendum roll, including any mark made under any of sections [26(6)](#DLM74596), [34(3)(b)](#DLM74608), [35(5)](#DLM74609), or [42(2)(b)](#DLM74618); or
-- (b) the whole or any part of any copy of an unprinted preliminary referendum roll, the referendum roll, or the supplementary referendum roll, including any mark made under any of sections [26(6)](#DLM74596), [34(3)(b)](#DLM74608), [35(5)](#DLM74609), or [42(2)(b)](#DLM74618).
+- (a) the whole or any part of an unprinted preliminary referendum roll, the referendum roll, or the supplementary referendum roll, including any mark made under any of [sections 26(6)](#DLM74596), [34(3)(b)](#DLM74608), [35(5)](#DLM74609), or [42(2)(b)](#DLM74618); or
+- (b) the whole or any part of any copy of an unprinted preliminary referendum roll, the referendum roll, or the supplementary referendum roll, including any mark made under any of [sections 26(6)](#DLM74596), [34(3)(b)](#DLM74608), [35(5)](#DLM74609), or [42(2)(b)](#DLM74618).
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74658"></a>
 
 #### 65 Official publicity campaign
 
-(1) Every person who knowingly copies, supplies, receives, or uses any information supplied under section [28(1)](#DLM74600) or [(3)](#DLM73887), except for the purposes of the official publicity campaign, commits an offence and is liable on summary conviction to a fine not exceeding $100,000.
+(1) Every person who knowingly copies, supplies, receives, or uses any information supplied under [section 28(1)](#DLM74600) or (3), except for the purposes of the official publicity campaign, commits an offence and is liable on summary conviction to a fine not exceeding $100,000.
 
-(2) Every person who fails, without reasonable excuse, to comply with section [28(4)](#DLM74600) or [(5)](#DLM74568) commits an offence and is liable on summary conviction to a fine not exceeding $50,000.
+(2) Every person who fails, without reasonable excuse, to comply with [section 28(4) or (5)](#DLM74600)commits an offence and is liable on summary conviction to a fine not exceeding $50,000.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74659"></a>
 
@@ -1238,18 +1246,18 @@ At the end of a hearing, the Court must do one of the following:
 - (a) for the purposes of the official publicity campaign; or
 - (b) for the purposes of the referendum, by—
   - (i) the Returning Officer; or
-  - (ii) a person employed or engaged under section [9](#DLM74574); or
-  - (iii) a person acting under a delegation under section [11](#DLM74576).
+  - (ii) a person employed or engaged under [section 9](#DLM74574); or
+  - (iii) a person acting under a delegation under [section 11](#DLM74576).
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74660"></a>
 
 #### 67 Advertisers
 
-Every person to whom section [51](#DLM74637) applies commits an offence and is liable on summary conviction to a fine not exceeding $20,000 who fails, without reasonable excuse, to comply with that section.
+Every person to whom [section 51](#DLM74637) applies commits an offence and is liable on summary conviction to a fine not exceeding $20,000 who fails, without reasonable excuse, to comply with that section.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74661"></a>
 
@@ -1266,12 +1274,12 @@ Every person to whom section [51](#DLM74637) applies commits an offence and is l
 
 (2) Every person who commits an offence against this section is liable on conviction on indictment,—
 
-- (a) if the Returning Officer, or any person employed or engaged under section [9](#DLM74574), or any person acting under a delegation under section [11](#DLM74576), to imprisonment for a term not exceeding 2 years:
+- (a) if the Returning Officer, or any person employed or engaged under [section 9](#DLM74574), or any person acting under a delegation under [section 11](#DLM74576), to imprisonment for a term not exceeding 2 years:
 - (b) if any other person, to imprisonment for a term not exceeding 6 months.
 
 (3) Every person who commits an offence against this section is guilty of a corrupt practice for the purposes of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518).
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74662"></a>
 
@@ -1302,10 +1310,10 @@ Every person to whom section [51](#DLM74637) applies commits an offence and is l
 - (a) gives any money to, or gets any office for, an elector in order to induce the elector to vote or refrain from voting at the referendum; or
 - (b) gives any money to, or gets any office for, a person, on behalf of an elector, in order to induce the elector to vote or refrain from voting at the referendum; or
 - (c) gives any money to, or gets any office for, a person in order to induce an elector to vote or refrain from voting at the referendum; or
-- (d) corruptly does an act described in any of paragraphs [(a) to (c)](#DLM74662) on account of an elector having voted or refrained from voting at the referendum; or
+- (d) corruptly does an act described in any of paragraphs (a) to (c) on account of an elector having voted or refrained from voting at the referendum; or
 - (e) makes a gift to, or gets an office for, a person in order to induce that person to get, or try to get, the vote of any elector at the referendum.
 
-(4) A person commits the offence described in subsection [(3)](#DLM74662) whether he or she does the act described there—
+(4) A person commits the offence described in subsection (3) whether he or she does the act described there—
 
 - (a) directly or indirectly:
 - (b) on his or her own or through another person.
@@ -1317,7 +1325,7 @@ Every person to whom section [51](#DLM74637) applies commits an offence and is l
 
 (6) Every person who commits the offence of bribery is guilty of a corrupt practice for the purposes of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518).
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) ss [55(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md), [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md), [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md), [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [ss 55(1), (4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md), [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74663"></a>
 
@@ -1328,14 +1336,14 @@ Every person to whom section [51](#DLM74637) applies commits an offence and is l
 - (a) any person having voted or refrained from voting at the referendum; or
 - (b) any person having induced any other person to vote or refrain from voting at the referendum.
 
-(2) A person commits the offence described in subsection [(1)](#DLM74663) whether he or she does the act described there—
+(2) A person commits the offence described in subsection (1) whether he or she does the act described there—
 
 - (a) directly or indirectly:
 - (b) on his or her own or through another person.
 
 (3) Every person who commits the offence of bribery is guilty of a corrupt practice for the purposes of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518).
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [55(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md), [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 55(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74664"></a>
 
@@ -1348,7 +1356,7 @@ Every person to whom section [51](#DLM74637) applies commits an offence and is l
 - (a) voting or agreeing to vote at the referendum; or
 - (b) refraining or agreeing to refrain from voting at the referendum.
 
-(3) An elector commits the offence described in subsection [(2)](#DLM74664) whether he or she does the act described there—
+(3) An elector commits the offence described in subsection (2) whether he or she does the act described there—
 
 - (a) before or during the voting period:
 - (b) directly or indirectly:
@@ -1356,7 +1364,7 @@ Every person to whom section [51](#DLM74637) applies commits an offence and is l
 
 (4) Every elector who commits the offence of bribery is guilty of a corrupt practice for the purposes of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518).
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) ss [55(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md), [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md), [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [ss 55(3), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md), [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74666"></a>
 
@@ -1367,7 +1375,7 @@ Every person to whom section [51](#DLM74637) applies commits an offence and is l
 - (a) for the purpose of corruptly influencing that person or any other person to vote or refrain from voting at a referendum; or
 - (b) on account of that person or any other person having voted or refrained from voting, or being about to vote or refrain from voting, at a referendum.
 
-(2) A person commits the offence described in subsection [(1)](#DLM74666) whether he or she does the act described there—
+(2) A person commits the offence described in subsection (1) whether he or she does the act described there—
 
 - (a) before, during, or after the voting period:
 - (b) directly or indirectly:
@@ -1382,7 +1390,7 @@ Every person to whom section [51](#DLM74637) applies commits an offence and is l
 
 (5) Every person who commits the offence of treating is guilty of a corrupt practice for the purposes of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518).
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74667"></a>
 
@@ -1394,7 +1402,7 @@ Every person to whom section [51](#DLM74637) applies commits an offence and is l
 - (b) on account of that person having voted for any response; or
 - (c) on account of that person having voted or refrained from voting at a referendum.
 
-(2) A person commits the offence described in subsection [(1)](#DLM74667) whether he or she does an act described there—
+(2) A person commits the offence described in subsection (1) whether he or she does an act described there—
 
 - (a) directly or indirectly:
 - (b) on his or her own or through another person.
@@ -1406,7 +1414,7 @@ Every person to whom section [51](#DLM74637) applies commits an offence and is l
 
 (4) Every person who commits the offence of undue influence is guilty of a corrupt practice for the purposes of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518).
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74668"></a>
 
@@ -1414,19 +1422,19 @@ Every person to whom section [51](#DLM74637) applies commits an offence and is l
 
 (1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who—
 
-- (a) is present in accordance with section [38(3)](#DLM74613) when a voter votes; and
+- (a) is present in accordance with [section 38(3)](#DLM74613) when a voter votes; and
 - (b) communicates at any time to any person any information obtained as to the response for which the voter is about to vote or has voted.
 
 (2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000—
 
 - (a) who—
-  - (i) is authorised by a voter to mark the voting paper under section [38(3)(b)](#DLM74613); or
-  - (ii) is the Returning Officer or a person acting under a delegation under section [11(1)](#DLM74576) and marks a voting paper under section [38(4)](#DLM74613); and
+  - (i) is authorised by a voter to mark the voting paper under [section 38(3)(b)](#DLM74613); or
+  - (ii) is the Returning Officer or a person acting under a delegation under [section 11(1)](#DLM74576) and marks a voting paper under [section 38(4)](#DLM74613); and
 - (b) who does not mark the voting paper in accordance with the voter's instructions.
 
 (3) Every person who, except for a lawful purpose, interferes with or attempts to interfere with a voter marking his or her voting paper at the referendum commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74669"></a>
 
@@ -1438,28 +1446,28 @@ Every person to whom section [51](#DLM74637) applies commits an offence and is l
 - (b) dictates a vote knowing that he or she is not the person to whom the relevant parts of the voting paper were intended to be dictated; or
 - (c) having returned a voting paper, returns another voting paper with the intention of returning an additional valid voting paper, whether or not any voting paper he or she returns is valid.
 
-(2) If the Returning Officer believes that any person has committed an offence against this section, the Returning Officer must report the facts on which that belief is based to the police.
+(2) If the Returning Officer believes that any person has committed an offence against this section, the Returning Officer must report the facts on which that belief is based to the Police.
 
 (3) Every person who commits, or aids, abets, counsels, or procures the commission of, the offence of personation is guilty of a corrupt practice for the purposes of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518).
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74670"></a>
 
 #### 76 Processing
 
-(1) Every person who, without the express authorisation of the Returning Officer, enters the office of the Returning Officer or any other premises when the sign referred to in section [45(1)(b)](#DLM74621) is in place commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(1) Every person who, without the express authorisation of the Returning Officer, enters the office of the Returning Officer or any other premises when the sign referred to in [section 45(1)(b)](#DLM74621) is in place commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
 
-(2) If the Returning Officer, or a person acting under a delegation under section [11(1)](#DLM74576), fails to take all reasonable steps as required by section [45(2)](#DLM74621), with the result that any returned voting paper is removed from his or her custody, he or she commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+(2) If the Returning Officer, or a person acting under a delegation under [section 11(1)](#DLM74576), fails to take all reasonable steps as required by [section 45(2)](#DLM74621), with the result that any returned voting paper is removed from his or her custody, he or she commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
 
 (3) Every person commits an offence who is present at the processing of voting papers and—
 
 - (a) fails to maintain and aid in maintaining the secrecy of the voting; or
 - (b) communicates any information obtained at the processing of voting papers as to the response for which any vote is given in any particular voting paper.
 
-(4) Every person who commits an offence against subsection [(3)](#DLM74670) is guilty of a corrupt practice for the purposes of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518).
+(4) Every person who commits an offence against subsection (3) is guilty of a corrupt practice for the purposes of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518).
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 ### Miscellaneous
 
@@ -1469,7 +1477,7 @@ Every person to whom section [51](#DLM74637) applies commits an offence and is l
 
 In any prosecution for an offence in relation to any voting paper or any envelope containing any voting paper, the property in the voting paper or envelope may be stated as being in the Returning Officer.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74673"></a>
 
@@ -1479,7 +1487,7 @@ In any prosecution for an offence in relation to any voting paper or any envelop
 
 #### 78 Validation of irregularities
 
-(1) In the circumstances described in subsection [(2)](#DLM74674), the Governor-General may, by Order in Council, do any of the things described in subsection [(3)](#DLM74674).
+(1) In the circumstances described in subsection (2), the Governor-General may, by Order in Council, do any of the things described in subsection (3).
 
 (2) The circumstances are—
 
@@ -1496,7 +1504,7 @@ In any prosecution for an offence in relation to any voting paper or any envelop
 - (c) to validate anything irregularly done in matter of form; or
 - (d) to make such other provision for the case as the Governor-General thinks fit.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74675"></a>
 
@@ -1512,22 +1520,22 @@ Two or more referenda may be held during the same voting period or during overla
 
 - (a) prescribing forms for the purposes of this Act:
 - (b) prescribing the manner in which an application for a replacement voting paper must be made:
-- (c) providing for the faxing of voting papers under section [35(4)(a)](#DLM74609):
-- (d) providing for the dictation of the relevant parts of voting papers under section [35(4)(b)](#DLM74609) and the dictation of votes under section [38(4)](#DLM74613):
+- (c) providing for the faxing of voting papers under [section 35(4)(a)](#DLM74609):
+- (d) providing for the dictation of the relevant parts of voting papers under [section 35(4)(b)](#DLM74609) and the dictation of votes under [section 38(4)](#DLM74613):
 - (e) applying, with or without modifications, for the purposes of this Act, the provisions of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) and any regulations made under that Act:
 - (f) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
 (2) Rules of court may be made in the manner prescribed by the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) for the purposes of this Part.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74677"></a>
 
 #### 81 Enactments amended
 
-The enactments specified in Schedule [2](#DLM75074) are amended in the manner indicated in that schedule.
+The enactments specified in [Schedule 2](#DLM75074) are amended in the manner indicated in that schedule.
 
-[1997 No 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md) s [64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+1997 No 13 [s 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <a id="DLM74678"></a>
 
@@ -1535,300 +1543,75 @@ The enactments specified in Schedule [2](#DLM75074) are amended in the manner in
 
 <a id="DLM74679"></a>
 
-#### 82 Part to be part of the [Citizens Initiated Referenda Act 1993](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317192)
+#### 82 Part to be part of the Citizens Initiated Referenda Act 1993
 
-This Part is part of the [Citizens Initiated Referenda Act 1993](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317192) (in this Part referred to as the principal Act).
+This Part is part of the [Citizens Initiated Referenda Act 1993](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317192) (in this Part referred to as “the principal Act”).
 
 <a id="DLM74680"></a>
 
 #### 83 Interpretation
 
-Section [2](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317198) of the principal Act is amended by inserting, in their appropriate alphabetical order, the following definitions:
-
-> **applicant** means a group that makes an application
->
-> **application** means an application under section 47
->
-> **Court**, in Part 4, means the High Court
->
-> **hearing** means the hearing of an application
->
-> **person complained of** means a person named in an application as a person connected with the referendum, into whose conduct the application asks for an inquiry
->
-> **postal voting** has the same meaning as it has in the Referenda (Postal Voting) Act 2000
->
-> **Registrar of the Court** means the Registrar of the High Court where an application is filed
->
-> **respondent** means a respondent to an application
->
-> **voting period** has the same meaning as it has in the Referenda (Postal Voting) Act 2000.
+*Amendment(s) incorporated in the [Act(s)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317198).*
 
 <a id="DLM74699"></a>
 
 #### 84 Part heading substituted
 
-The principal Act is amended by repealing the heading above section [3](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318457), and substituting the following Part heading:
-
-> ## Part 1 Indicative referendum petition.
+*Amendment(s) incorporated in the [Act(s)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318457).*
 
 <a id="DLM75001"></a>
 
 #### 85 Prohibitions
 
-Section [4](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318458) of the principal Act is amended by omitting the words “a petition under section 48 of”, and substituting the words “an application under”.
+*Amendment(s) incorporated in the [Act(s)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318458).*
 
 <a id="DLM75002"></a>
 
 #### 86 New sections 22 to 22AB substituted
 
-The principal Act is amended by repealing section [22](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318486), and substituting the following sections:
-
-> #### 22 Date of, or voting period for, indicative referendum
->
-> (1) This section applies when a petition that has been certified correct under section 18(1)(a) is presented to the House of Representatives under section 21.
->
-> (2) Within 1 month after the date on which the indicative referendum petition is presented to the House of Representatives, the Governor-General must either—
->
-> - (a) make an Order in Council appointing, in accordance with section 22AA, the date on which the indicative referendum is to be held under this Act; or
-> - (b) make an Order in Council under section 5(b) of the Referenda (Postal Voting) Act 2000 specifying the indicative referendum as a referendum that must be conducted by postal voting.
->
-> #### 22AA Date of indicative referendum not conducted by postal voting
->
-> (1) The date appointed under section 22(2)(a) for holding the indicative referendum under this Act must be a date within 12 months after the date on which the indicative referendum petition is presented to the House of Representatives.
->
-> (2) However, subsection (1) does not apply in the circumstances described in subsection (3) or subsection (5).
->
-> (3) The circumstances referred to in subsection (2) are that—
->
-> - (a) the House of Representatives passes a resolution deferring the holding of the indicative referendum; and
-> - (b) the resolution is passed within 3 months after the date on which the petition is presented to the House of Representatives; and
-> - (c) the resolution is passed by a majority of 75% of all the members; and
-> - (d) the House of Representatives fixes a date for the holding of the indicative referendum, and the date is not earlier than 12 months, and not later than 24 months, after the date on which the indicative referendum petition is presented to the House of Representatives.
->
-> (4) In the circumstances described in subsection (3), the date on which the indicative referendum is held is the date fixed by the House of Representatives.
->
-> (5) The circumstances referred to in subsection (2) are that—
->
-> - (a) a general election must be held on a date that is within 12 months after the date on which the indicative referendum petition is presented to the House of Representatives (because of section 17 of the Constitution Act 1986); and
-> - (b) the House of Representatives passes a resolution requiring the indicative referendum to be held on the polling day for the general election.
->
-> (6) In the circumstances described in subsection (5), the indicative referendum is held on polling day.
->
-> (7) If a writ for a general election is issued under section 126 of the Electoral Act 1993 after an Order in Council has been made under section 22(2)(a), the Governor-General may, by Order in Council, revoke the former Order in Council and appoint the polling day for the general election as the day on which the indicative referendum is to be held.
->
-> #### 22AB Date of indicative referendum conducted by postal voting
->
-> (1) This section applies when the Governor-General makes an Order in Council in accordance with section 22(2)(b) specifying that the indicative referendum be conducted by postal voting.
->
-> (2) The Friday appointed by the Governor-General under section 30(2) of the Referenda (Postal Voting) Act 2000 must be within 12 months after the date on which the indicative referendum petition is presented to the House of Representatives.
->
-> (3) However, subsection (2) does not apply in the circumstances described in subsection (4) or subsection (6).
->
-> (4) The circumstances are that—
->
-> - (a) the House of Representatives passes a resolution deferring the holding of the indicative referendum; and
-> - (b) the resolution is passed within 3 months after the date on which the petition is presented to the House of Representatives; and
-> - (c) the resolution is passed by a majority of 75% of all the members; and
-> - (d) the House of Representatives fixes a date for the closing of the voting period, and the date is not earlier than 12 months, and not later than 24 months, after the date on which the indicative referendum petition is presented to the House of Representatives.
->
-> (5) In the circumstances described in subsection (4),—
->
-> - (a) the Governor-General does not appoint a Friday under section 30(2) of the Referenda (Postal Voting) Act 2000; and
-> - (b) the date on which the voting period closes is the date fixed by the House of Representatives.
->
-> (6) The circumstances referred to in subsection (3) are that—
->
-> - (a) a general election must be held on a date that is within 12 months after the date on which the indicative referendum petition is presented to the House of Representatives (because of section 17 of the Constitution Act 1986); and
-> - (b) the House of Representatives passes a resolution requiring the voting period to close on the polling day for the general election.
->
-> (7) In the circumstances described in subsection (6), the date on which the voting period closes is polling day.
->
-> (8) If a writ for a general election is issued under section 126 of the Electoral Act 1993 after an Order in Council has been made in accordance with section 22(2)(b), the Governor-General may, by Order in Council, revoke the former Order in Council and appoint the polling day for the general election as the day on which the voting period closes.
+*Amendment(s) incorporated in the [Act(s)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318486).*
 
 <a id="DLM75006"></a>
 
 #### 87 Part heading substituted
 
-The principal Act is amended by repealing the heading above section [24](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318602), and substituting the following Part heading:
-
-> ## Part 2 Indicative referendum
+*Amendment(s) incorporated in the [Act(s)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318602).*
 
 <a id="DLM75008"></a>
 
 #### 88 New sections 24 to 26C substituted
 
-The principal Act is amended by repealing sections [24 to 26A](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318602), and substituting the following sections:
-
-> #### 24 Application of Electoral Act 1993 to indicative referendum not conducted by postal voting
->
-> (1) This section applies when the Governor-General makes an Order in Council under section 22(2)(a) appointing the date on which the indicative referendum is to be held under this Act.
->
-> (2) This section is subject to the provisions of this Act and of any regulations made under this Act.
->
-> (3) The indicative referendum is taken in the manner prescribed by the Electoral Act 1993 for the taking of an electoral poll.
->
-> (4) The provisions of the Electoral Act 1993 and of any regulations made under that Act, as far as they are applicable and with the necessary modifications, apply to the indicative referendum as if it were an electoral poll.
->
-> (5) However, the sections of the Electoral Act 1993 that do not apply to an indicative referendum are sections 4 to 15, 28 to 38, 41 to 45(8), 46 to 59, 62 to 71, 113, 125 to 140, 143 to 146, 148 to 154, 157(3), 160(1), (2), and (6), 165(1)(b), 168(1) to (3), 170(6), 174(1)(e), 178(8), 179(4), 180(1) to (5), 180(7)(e), 181, 183, 185, 186, 191 to 193, 196(g), 197 to 199, 203, 204, 206 to 214A, 221, 221A, 229 to 231, 236(3), 236(8), 237 to 239, 243 to 246, 256(1)(c), 256(2), 256(3), 258 to 262, 264, 267, 268, and 269 to 284.
->
-> #### 24A Application of Electoral Act 1993 to indicative referendum conducted by postal voting
->
-> (1) This section applies when the Governor-General makes an Order in Council in accordance with section 22(2)(b) specifying that the indicative referendum be conducted by postal voting.
->
-> (2) The provisions of the Electoral Act 1993 and of any regulations made under that Act apply to the indicative referendum to the extent provided by the Referenda (Postal Voting) Act 2000. The provisions invoked by the Referenda (Postal Voting) Act 2000 apply to the indicative referendum as far as they are applicable and with the necessary modifications.
->
-> (3) However, the sections of the Electoral Act 1993 that do not apply to an indicative referendum conducted by postal voting are sections 4 to 15, 28 to 38, 41 to 45(8), 46 to 59, 61 to 71, 113, 125 to 177, 178(8), 179(4), 180(1) to (5), 180(7)(e), 181 to 199, 203, 204, 206 to 214A, 215 to 219, 221, 221A, 229 to 231, 236(3), 236(8), 237 to 239, 243 to 246, 256(1)(c), 256(2), 256(3), 258 to 262, 264, and 266 to 284.
->
-> #### 24B Application of this Act to indicative referendum conducted by postal voting
->
-> (1) This section applies when the Governor-General makes an Order in Council in accordance with section 22(2)(b) specifying that the indicative referendum be conducted by postal voting.
->
-> (2) Sections 27, 29 to 38, 40A, 40B, 48 to 51G, 52, 53, 54, and 58 do not apply to the indicative referendum.
->
-> #### 25 Governor-General's warrant for issue of writ: indicative referendum not conducted by postal voting
->
-> (1) This section applies when the Governor-General makes an Order in Council under section 22(2)(a) appointing the date on which the indicative referendum is to be held under this Act.
->
-> (2) At least 28 days before the date appointed for the holding of the indicative referendum, the Governor-General must direct the Clerk of the Writs to proceed immediately to issue writs for the holding of the indicative referendum.
->
-> (3) The Governor-General must give the direction by signing and issuing a warrant in form 1 in the Schedule.
->
-> #### 25A Governor-General's warrant for issue of writ: indicative referendum conducted by postal voting
->
-> (1) This section applies when the Governor-General makes an Order in Council in accordance with section 22(2)(b) specifying that the indicative referendum be conducted by postal voting.
->
-> (2) At least 28 days before the commencement of the voting period, the Governor-General must direct the Clerk of the Writs to proceed immediately to issue a writ to the Returning Officer for the holding of the indicative referendum.
->
-> (3) The Governor-General must give the direction by signing and issuing a warrant that is as set out in form 1 in the Schedule except for the substitution of the words “a writ” for the word “writs”.
->
-> (4) In this section, **Returning Officer** has the same meaning as in the Referenda (Postal Voting) Act 2000.
->
-> #### 26 Writ for indicative referendum not conducted by postal voting
->
-> (1) This section applies if section 25 applies.
->
-> (2) The Clerk of the Writs must, within 3 days after receiving the Governor-General's warrant, issue a writ in form 2 in the Schedule to the Returning Officer for each electoral district.
->
-> (3) The latest day for the return of the writ must be stated in the writ.
->
-> (4) The latest day must be the 50th day after the issue of the writ.
->
-> #### 26A Writ for indicative referendum conducted by postal voting
->
-> (1) This section applies if section 25A applies.
->
-> (2) The Clerk of the Writs must, within 3 days after receiving the Governor-General's warrant, issue a writ in form 2A in the Schedule to the Returning Officer.
->
-> (3) The latest day for the return of the writ must be stated in the writ.
->
-> (4) The latest day must be the 50th day after the issue of the writ.
->
-> (5) In this section, **Returning Officer** has the same meaning as in the Referenda (Postal Voting) Act 2000.
->
-> #### 26B Notice of issue of writ for indicative referendum not conducted by postal voting
->
-> (1) This section applies if section 26 applies.
->
-> (2) The Clerk of the Writs must, immediately after signing a writ for an indicative referendum to be held in any district, cause a notice of the issue of the writ to be sent to—
->
-> - (a) the Registrar of Electors for the district; and
-> - (b) the Clerk of the House of Representatives; and
-> - (c) the promoter of the indicative referendum petition seeking the holding of the indicative referendum.
->
-> #### 26C Notice of issue of writ for indicative referendum conducted by postal voting
->
-> (1) This section applies if section 26A applies.
->
-> (2) The Clerk of the Writs must, immediately after signing a writ for an indicative referendum to be conducted by postal voting, cause a notice of the issue of the writ to be sent to—
->
-> - (a) the Returning Officer; and
-> - (b) the Clerk of the House of Representatives; and
-> - (c) the promoter of the indicative referendum petition seeking the holding of the indicative referendum.
->
-> (3) In this section, **Returning Officer** has the same meaning as in the Referenda (Postal Voting) Act 2000.
+*Amendment(s) incorporated in the [Act(s)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318602).*
 
 <a id="DLM75021"></a>
 
 #### 89 Endorsement and return of the writ
 
-Section [39](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318659) of the principal Act is amended by adding the following subsection:
-
-> (5) In the case of an indicative referendum conducted by postal voting, **Returning Officer**, in subsection (1), has the same meaning as in the Referenda (Postal Voting) Act 2000.
+*Amendment(s) incorporated in the [Act(s)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318659).*
 
 <a id="DLM75022"></a>
 
 #### 90 New sections 40 and 40AA substituted
 
-The principal Act is amended by repealing section [40](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318662), and substituting the following sections:
-
-> #### 40 Declaration of result of indicative referendum not conducted by postal voting
->
-> (1) This section applies when the Governor-General makes an Order in Council under section 22(2)(a) appointing the date on which the indicative referendum is to be held under this Act.
->
-> (2) As soon as practicable after the return of the writs, the Clerk of the Writs must ascertain the total number of valid votes recorded for each of the 2 answers to the precise question.
->
-> (3) The Clerk of the Writs—
->
-> - (a) must notify in the *Gazette*—
->   - (i) the total number of valid votes recorded for each of the 2 answers to the precise question; and
->   - (ii) in respect of each electoral district, the total number of valid votes recorded for each of the 2 answers to the precise question; and
-> - (b) must give to the Minister of Justice written notice of the numbers notified in the *Gazette* under paragraph (a).
->
-> (4) The Minister of Justice must, as soon as practicable, present to the House of Representatives a copy of the notice given to the Minister of Justice under subsection (3)(b).
->
-> (5) The Clerk of the Writs must forward to the Clerk of the House of Representatives the writs that have been returned.
->
-> #### 40AA Declaration of result of indicative referendum conducted by postal voting
->
-> (1) This section applies when the Governor-General makes an Order in Council in accordance with section 22(2)(b) specifying that the indicative referendum be conducted by postal voting.
->
-> (2) The result of an indicative referendum conducted by postal voting must be declared under section 49 of the Referenda (Postal Voting) Act 2000.
+*Amendment(s) incorporated in the [Act(s)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318662).*
 
 <a id="DLM75025"></a>
 
 #### 91 New Part heading substituted
 
-The principal Act is amended by repealing the heading above section [41](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318674), and substituting the following Part heading:
-
-> ## Part 3 Publicity.
+*Amendment(s) incorporated in the [Act(s)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318674).*
 
 <a id="DLM75027"></a>
 
 #### 92 Publicity for indicative referendum
 
-Section [41(1)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318674) of the principal Act is amended by inserting, after the words “at any time in the indicative referendum period,” the words “or, in the case of a indicative referendum conducted by postal voting, at any time during the voting period,”.
+*Amendment(s) incorporated in the [Act(s)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318674).*
 
 <a id="DLM75028"></a>
 
 #### 93 Returns in relation to advertisements
 
-(1) Section [43](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318680) of the principal Act is amended by repealing subsections [(1)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318680) and [(2)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318680), and substituting the following subsections:
-
-> (1) In this section,—
->
-> **advertisement** means an advertisement in relation to an indicative referendum petition or an advertisement promoting one of the answers to the precise question to be put to voters in an indicative referendum
->
-> **advertiser** means a person for whom, or at whose direction, an advertisement is published or broadcast
->
-> **appropriate official** means,—
->
-> - (a) in the case of an indicative referendum conducted by postal voting, the Returning Officer within the meaning of the Referenda (Postal Voting) Act 2000:
-> - (b) in the case of any other indicative referendum, the Chief Electoral Officer:
->
-> **return** means a document that—
->
-> - (a) lists where every advertisement was published or broadcast; and
-> - (b) states the cost of every advertisement.
->
-> (1A) Every advertiser must make a return to the appropriate official as follows:
->
-> - (a) if the petition finally lapses under this Act, within 1 month after the date on which the petition finally lapses; or
-> - (b) if the result of the indicative referendum is notified in the *Gazette* under section 40(3)(a), within 1 month after the date on which the result is notified; or
-> - (c) if the result is declared under section 49 of the Referenda (Postal Voting) Act 2000, within 1 month after the date on which the result is declared.
-
-(2) Section [43(3)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318680) of the principal Act is amended by omitting the expression “subsection (1) of this section”, and substituting the expression “subsection (1A)”.
-
-(3) Section [43(4)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318680) of the principal Act is amended by omitting the expression “subsection (1) of this section”, and substituting the expression “subsection (1A)”.
+*Amendment(s) incorporated in the [Act(s)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318680).*
 
 <a id="DLM75037"></a>
 
@@ -1836,7 +1619,7 @@ Section [41(1)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318674) 
 
 <details><summary>Amendment history</summary>
 
-- Sections 94 and 95 were repealed, as from 28 February 2002, by section [102(5)](../2002/1-electoral-amendment-act-2002.md#DLM131139) Electoral Amendment Act 2002 (2002 No 1).
+- Section 94: repealed, on 28 February 2002, by [section 101(5)](../2002/1-electoral-amendment-act-2002.md#DLM131139) of the Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
 
@@ -1848,7 +1631,7 @@ Section [41(1)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318674) 
 
 <details><summary>Amendment history</summary>
 
-- Sections 94 and 95 were repealed, as from 28 February 2002, by section [102(5)](../2002/1-electoral-amendment-act-2002.md#DLM131139) Electoral Amendment Act 2002 (2002 No 1).
+- Section 95: repealed, on 28 February 2002, by [section 101(5)](../2002/1-electoral-amendment-act-2002.md#DLM131139) of the Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
 
@@ -1858,155 +1641,37 @@ Section [41(1)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318674) 
 
 #### 96 Part heading substituted
 
-The principal Act is amended by repealing the heading above section [47](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318810), and substituting the following Part heading:
-
-> ## Part 4 Application for inquiry into conduct of indicative referendum
+*Amendment(s) incorporated in the [Act(s)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318810).*
 
 <a id="DLM75043"></a>
 
 #### 97 New headings and sections 48 to 51G substituted
 
-The principal Act is amended by repealing sections [48 to 51](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318813), and substituting the following headings and sections:
-
-> ### Applicants
->
-> #### 48 Who may be applicants
->
-> If a group of at least 50 electors in an electoral district is dissatisfied with the result of the indicative referendum in that district, the group may apply to the High Court for an inquiry into the conduct of the referendum or of any person connected with it.
->
-> 1993 No 101 s 48(1)
->
-> ### Respondents
->
-> #### 49 Who may be respondents
->
-> (1) Any group of at least 6 electors in the electoral district to which an application relates may file notice of its intention to oppose the application or, if there is more than 1, to oppose specified applications.
->
-> (2) The notice must be in the prescribed form.
->
-> (3) Such a notice must be filed at least 3 working days before the day fixed for the start of the hearing.
->
-> (4) A group filing such a notice within that time becomes a respondent to the application or applications.
->
-> 1993 No 101 s 49
->
-> #### 50 Who may be respondents
->
-> The person complained of is a respondent to the application if the person is—
->
-> - (a) the Returning Officer; or
-> - (b) the Registrar of Electors.
->
-> 1993 No 101 s 48(2)
->
-> ### Making of application
->
-> #### 51 Application form
->
-> (1) The application must be in form 6 in the Schedule, or in a similar form.
->
-> (2) The application must state the specific grounds on which the applicant is dissatisfied with the result of the referendum.
->
-> 1993 No 101 s 48(3), (4)
->
-> #### 51A Application to be filed in High Court
->
-> An applicant makes its application by filing the application in the High Court nearest to the place where the spokesperson for the applicant lives.
->
-> 1993 No 101 s 48(4)
->
-> #### 51B Time for making application
->
-> An applicant must make its application within 20 working days after the Returning Officer has declared the result of the indicative referendum under section 179(1) of the Electoral Act 1993 (as applied by this Act).
->
-> 1993 No 101 s 48(1)
->
-> #### 51C Application to be sent to Returning Officer
->
-> The Registrar of the Court must send a copy of the application to the Returning Officer as soon as practicable after it is filed.
->
-> 1993 No 101 s 48(4)
->
-> #### 51D Application to be served on respondents
->
-> (1) An application must be served on a group that becomes a respondent under section 49 as soon as practicable after the group files its notice.
->
-> (2) An application that asks for an inquiry into the conduct of a person connected with the indicative referendum must be served on the person complained of as soon as practicable after it is made.
->
-> (3) An application must be served in a manner as close as possible to that in which a statement of claim is served.
->
-> 1993 No 101 s 48(5)
->
-> #### 51E Matters to be inquired into at hearing
->
-> (1) At the hearing, the Court has jurisdiction to inquire into and adjudicate on any matter relating to the application in any manner that the Court thinks fit.
->
-> (2) The Court may give leave for grounds other than those stated in the application to be inquired into. The leave may be given on any terms and conditions that the Court considers just.
->
-> (3) Evidence may be given to prove that the total number of valid votes recorded for each of the 2 answers to the precise question was other than that declared, without any applicant having to state that as a ground of dissatisfaction or the Court having to give leave for that ground to be inquired into.
->
-> 1993 No 101 s 48(3)
->
-> ### Court's decision
->
-> #### 51F Decision of Court as to result of indicative referendum
->
-> At the end of a hearing, the Court must do 1 of the following:
->
-> - (a) it must determine the total number of valid votes recorded for each of the 2 answers to the precise question; or
-> - (b) it must determine whether the indicative referendum is void because of some irregularity that in the Court's opinion materially affected the result of the indicative referendum.
->
-> 1993 No 101 s 50
->
-> #### 51G Fresh indicative referendum
->
-> (1) When the Court declares a indicative referendum void, a fresh indicative referendum must be held in the manner specified by this Act.
->
-> (2) The Registrar of the Court must notify the Returning Officer that the indicative referendum has been declared void.
->
-> (3) The Returning Officer must, by notice in the *Gazette*, fix a day for the holding of the fresh indicative referendum, which must be no later than 30 working days after the date on which the Returning Officer is notified under subsection (2).
->
-> (4) At the fresh indicative referendum the same roll of electors must be used as was used at the voided indicative referendum.
->
-> 1993 No 101 s 51.
+*Amendment(s) incorporated in the [Act(s)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318813).*
 
 <a id="DLM75059"></a>
 
 #### 98 New Part heading substituted
 
-The principal Act is amended by repealing the heading above section [52](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318843), and substituting the following Part heading:
-
-> ## Part 5 Offences
+*Amendment(s) incorporated in the [Act(s)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318843).*
 
 <a id="DLM75061"></a>
 
 #### 99 Part heading substituted
 
-The principal Act is amended by repealing the heading above section [55](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318858), and substituting the following Part heading:
-
-> ## Part 6 Miscellaneous provisions
+*Amendment(s) incorporated in the [Act(s)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318858).*
 
 <a id="DLM75063"></a>
 
 #### 100 New section 55 substituted
 
-The principal Act is amended by repealing section [55](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318858), and substituting the following section:
-
-> #### 55 Two or more referenda
->
-> (1) Two or more indicative referenda may be held on the same day.
->
-> (2) One or more indicative referenda may be held during the voting period for 1 or more referenda (within the meaning of the Referenda (Postal Voting) Act 2000).
+*Amendment(s) incorporated in the [Act(s)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318858).*
 
 <a id="DLM75065"></a>
 
 #### 101 New section 58A inserted
 
-The principal Act is amended by inserting after section [58](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318862), the following section:
-
-> #### 58A Rules of court
->
-> Rules of court may be made in the manner prescribed in the Judicature Act 1908 for the purposes of Part 6.
+*Amendment(s) incorporated in the [Act(s)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318862).*
 
 <a id="DLM75067"></a>
 
@@ -2014,11 +1679,11 @@ The principal Act is amended by inserting after section [58](../1993/101-citizen
 
 (1) *\[Repealed\]*
 
-(2) The Schedule of the principal Act is amended by repealing form [6](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318885), and substituting the form [6](#DLM75080) in Schedule 4.
+(2) *Amendment(s) incorporated in the [Act(s)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318885).*
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was repealed, as from 28 February 2002, by section [102(5)](../2002/1-electoral-amendment-act-2002.md#DLM131139) Electoral Amendment Act 2002 (2002 No 1).
+- Section 102(1): repealed, on 28 February 2002, by [section 101(5)](../2002/1-electoral-amendment-act-2002.md#DLM131139) of the Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
 
@@ -2026,9 +1691,7 @@ The principal Act is amended by inserting after section [58](../1993/101-citizen
 
 #### 103 Consequential repeals
 
-(1) Sections 5, 6, and 12 of the Citizens Initiated Referenda Amendment Act 1994 are consequentially repealed.
-
-(2) Sections 8 and 9 of the Citizens Initiated Referenda Amendment Act 1995 are consequentially repealed.
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM75070"></a>
 
@@ -2038,81 +1701,110 @@ The principal Act is amended by inserting after section [58](../1993/101-citizen
 
 ### 1 Declaration by Returning Officer or by person employed or engaged for purposes of referendum
 
-s [8(3)](#DLM74573), [9(3)(b)](#DLM74574)
+[ss 8(3)](#DLM74573), [9(3)(b)](#DLM74574)
 
-| I, A.B., \[*Insert residence and occupation*\], solemnly and sincerely declare— |  |
-| --- | --- |
-| \*(a) | that I will well and truly serve in the office of the Returning Officer, and will not do anything prohibited by sections [63](#DLM74656), [64](#DLM74657), [68](#DLM74661), [74](#DLM74668), and [76(2) to (3)](#DLM74670) of the Referenda (Postal Voting) Act 2000†: |
-| \*(b) | that I will well and truly serve in the position for which I am employed under section [9](#DLM74574) of the Referenda (Postal Voting) Act 2000, and will not do anything prohibited by sections [63](#DLM74656), [64](#DLM74657), [68](#DLM74661), [74](#DLM74668), and [76(2) to (3)](#DLM74670) of that Act: |
-| \*(c) | that I will well and truly serve in the position for which I am engaged under section [9](#DLM74574) of the Referenda (Postal Voting) Act 2000, and will not do anything prohibited by sections [63](#DLM74656), [64](#DLM74657), [68](#DLM74661), [74](#DLM74668), and [76(2) to (3)](#DLM74670) of that Act. |
-| Declared at \[*Place*\] on \[*Day*\] \[*Month*\]\[*Year*\] |  |
-| before me: |  |
-| \_\_\_\_ |  |
-| CD |  |
-| \*Justice of the Peace |  |
-| \*Solicitor |  |
-| \*‡Returning Officer |  |
-| NOTE: |  |
-| \*Delete if inapplicable. |  |
-| † sections [63](#DLM74656), [64](#DLM74657), [68](#DLM74661), [74](#DLM74668), and [76(2) to (3)](#DLM74670) of the Referenda (Postal Voting) Act 2000 are printed on the back of this form and must be read by or to the declarants to whom they apply. |  |
-| ‡ A declaration by the Returning Officer must be made before a Justice of the Peace or a solicitor. |  |
+I, AB, \[*insert residence and occupation*\], solemnly and sincerely declare—
+
+- (\*(a) that I will well and truly serve in the office of the Returning Officer, and will not do anything prohibited by [sections 63](#DLM74656), [64](#DLM74657), [68](#DLM74661), [74](#DLM74668), and [76(2) to (3)](#DLM74670) of the Referenda (Postal Voting) Act 2000†:
+- (\*(b) that I will well and truly serve in the position for which I am employed under [section 9](#DLM74574) of the Referenda (Postal Voting) Act 2000, and will not do anything prohibited by [sections 63](#DLM74656), [64](#DLM74657), [68](#DLM74661), [74](#DLM74668), and [76(2) to (3)](#DLM74670) of that Act†:
+- (\*(c) that I will well and truly serve in the position for which I am engaged under [section 9](#DLM74574) of the Referenda (Postal Voting) Act 2000, and will not do anything prohibited by [sections 63](#DLM74656), [64](#DLM74657), [68](#DLM74661), [74](#DLM74668), and [76(2) to (3)](#DLM74670) of that Act†.
+
+Declared at \[*place*\] on \[*day*\] \[*month*\]\[*year*\]
+
+before me:
+
+CD
+
+\*Justice of the Peace
+
+\*Solicitor
+
+\*‡Returning Officer
+
+**Note**:
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+| †[Sections 63](#DLM74656), [64](#DLM74657), [68](#DLM74661), [74](#DLM74668), and [76(2) to (3)](#DLM74670) of the Referenda (Postal Voting) Act 2000 are printed on the back of this form and must be read by or to the declarants to whom they apply. |
+| ‡A declaration by the Returning Officer must be made before a Justice of the Peace or a solicitor. |
 
 <a id="DLM75072"></a>
 
 ### 2 Declaration of result of referendum
 
-s [49](#DLM74634)
+[s 49](#DLM74634)
 
-| I declare the result of the referendum taken over the period commencing on \[*Date*\] and ending on \[*Date*\] on the \*proposal \*precise question— |  |
-| --- | --- |
-| \[*Specify proposal or precise question*\] |  |
-| to be as follows: |  |
-| †Votes received for the response \[*Identify response*\]: \[*Number*\] |  |
-| Dated at \[*Place*\] on \[*Day*\] \[*Month*\]\[*Year*\] |  |
-|  | A.B. |
-|  | Returning Officer |
-| NOTE: |  |
-| \*Delete if inapplicable. |  |
-| †Repeat for each response. |  |
+I declare the result of the referendum taken over the period commencing on \[*date*\] and ending on \[*date*\] on the \*proposal \*precise question—
+
+\[*Specify proposal or precise question*\]
+
+to be as follows:
+
+†Votes received for the response \[*identify response*\]: \[*number*\]
+
+Dated at \[*place*\] on \[*day*\] \[*month*\]\[*year*\]
+
+AB<br>Returning Officer
+
+**Note**:
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+| †Repeat for each response. |
 
 <a id="DLM75073"></a>
 
 ### 3 Application for inquiry into result of referendum
 
-s [55](#DLM74645)
+[s 55](#DLM74645)
 
-| In the High Court of New Zealand |  | No |
-| --- | --- | --- |
-| Wellington Registry |  |  |
-| In the matter of a referendum held on \[*Date*\] on \[*Describe proposal or question*\]. |  |  |
-| **Applicant** |  |  |
-| 1. The applicant is a group of \[*Number in group*\] electors who are dissatisfied with the result of the referendum. |  |  |
-| 2. The names, addresses, electoral districts, and signatures of each member of the group are set out in the appendix to this application. |  |  |
-| 3. The spokesperson for the group is \[*Name of spokesperson*\] of \[*Address of spokesperson*\]. |  |  |
-| 4. The applicant acts— |  |  |
-| (a) through a solicitor, who is \[*Name of solicitor*\], of \[*Address of solicitor*\]; or |  |  |
-| (b) through its spokesperson. |  |  |
-| \[*Delete one*\] |  |  |
-| **Application** |  |  |
-| 5. The applicant asks for an inquiry into— |  |  |
-|  | (a) the conduct of the referendum: |  |
-|  | (b) the conduct of \[*Name of person complained of*\], \[*Office described in section [54](#DLM74643), if relevant*\], of \[*Address of person complained of*\], who was connected with the referendum. |  |
-| \[*Delete those which are inapplicable*\] |  |  |
-| 6. The specific grounds on which the applicant is dissatisfied with the result of the referendum are as follows: \[*State specific grounds*\]. |  |  |
-| 7. The applicant asks the court to— |  |  |
-|  | (a) determine the total number of valid votes recorded for each response; or |  |
-|  | (b) declare the referendum void. |  |
-| \[*Delete one*\] |  |  |
-| **Address for service** |  |  |
-| 8. The applicant's address for service is \[*Address*\]. |  |  |
-|  | **Signature** |  |
-| 9. | Spokesperson for applicant; or |  |
-|  | Person on behalf of spokesperson for applicant |  |
-| \[*Delete one*\] |  |  |
+|  |  |
+| --- | --- |
+| In the High Court of New Zealand<br>Wellington Registry | No \_\_\_\_ |
 
-**APPENDIX**
+In the matter of a referendum held on \[*date*\] on \[*describe proposal or question*\].
 
-**Members of applicant group**
+###### Applicant
+
+- (1) The applicant is a group of \[*number in group*\] electors who are dissatisfied with the result of the referendum.
+- (2) The names, addresses, electoral districts, and signatures of each member of the group are set out in the appendix to this application.
+- (3) The spokesperson for the group is \[*name of spokesperson*\] of \[*address of spokesperson*\].
+- (4) The applicant acts—
+  - (a) through a solicitor, who is \[*name of solicitor*\], of \[*address of solicitor*\]; or
+  - (b) through its spokesperson.
+
+\[*Delete one*\]
+
+###### Application
+
+- (5) The applicant asks for an inquiry into—
+  - (a) the conduct of the referendum:
+  - (b) the conduct of \[*name of person complained of*\], \[*office described in* [section 54](#DLM74643)*, if relevant*\], of \[*address of person complained of*\], who was connected with the referendum.
+
+\[*Delete those which are inapplicable*\]
+
+- (6) The specific grounds on which the applicant is dissatisfied with the result of the referendum are as follows: \[*state specific grounds*\].
+- (7) The applicant asks the court to—
+  - (a) determine the total number of valid votes recorded for each response; or
+  - (b) declare the referendum void.
+
+\[*Delete one*\]
+
+###### Address for service
+
+- (8) The applicant's address for service is \[*address*\].
+
+###### Signature
+
+- (9) \_\_\_\_
+- Spokesperson for applicant; or
+- Person on behalf of spokesperson for applicant
+
+\[*Delete one*\]
+
+###### Appendix Members of applicant group
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -2122,43 +1814,23 @@ s [55](#DLM74645)
 
 ## Schedule 2 Enactments amended
 
-s [81](#DLM74677)
+[s 81](#DLM74677)
 
-**Summary Proceedings Act 1957** (1957 No 87)
+<a id="DLM2086058"></a>
 
-Omit from Part [2](../1957/87-summary-proceedings-act-1957.md#DLM314314) of Schedule 1 the item relating to the Electoral Act 1956 and substitute the following item:
+#### Summary Proceedings Act 1957 (1957 No 87)
 
-> |  |  |  |
-> | --- | --- | --- |
-> | The Electoral Act 1993 | 215 | Personation |
-> |  | 216 | Bribery |
-> |  | 217 | Treating |
-> |  | 218 | Undue influence |
-> |  | 219 | Payments for exhibition of election notices |
-> |  | 220 | Providing money for illegal purposes |
-> |  | 221 | Advertisements for candidates and political parties |
-> |  | 221A | Electoral advertisements |
-> |  | 222 | Procurement of voting by unqualified voters |
-
-.
-
-Insert in Part [2](../1957/87-summary-proceedings-act-1957.md#DLM314314) of Schedule 1, in its appropriate alphabetical order, the following item:
-
-> |  |  |  |
-> | --- | --- | --- |
-> | The Referenda (Postal Voting) Act 2000 | 68(2) | Voting papers |
-
-.
+*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM310742).*
 
 <a id="DLM75077"></a>
 
 ## Schedule 3 New form inserted
 
-s [102(1)](#DLM75067)
+[s 102(1)](#DLM75067)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 was repealed, as from 28 February 2002, by section [102(5)](../2002/1-electoral-amendment-act-2002.md#DLM131139) Electoral Amendment Act 2002 (2002 No 1).
+- Schedule 3: repealed, on 28 February 2002, by [section 101(5)](../2002/1-electoral-amendment-act-2002.md#DLM131139) of the Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
 
@@ -2166,73 +1838,57 @@ s [102(1)](#DLM75067)
 
 ## Schedule 4 New form substituted
 
-s [102(2)](#DLM75067)
+[s 102(2)](#DLM75067)
 
-<a id="DLM75080"></a>
+*Amendment(s) incorporated in the [Act(s)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318885).*
 
-### 6 Application for inquiry into result of indicative referendum
+**Notes**
 
-s [50](#DLM74635)
+### 1 General
 
-|  |  |
-| --- | --- |
-| In the High Court of New Zealand | No |
-| \_\_\_\_  Registry |  |
+This is a reprint of the Referenda (Postal Voting) Act 2000. The reprint incorporates all the amendments to the Act as at 24 January 2009, as specified in the list of amendments at the end of these notes.
 
-In the matter of an indicative referendum held on \[*Date*\] on \[*Describe question*\].
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-**Applicant**
+### 2 Status of reprints
 
-- (1.) The applicant is a group of \[*Number in group*\] electors who are dissatisfied with the result of the indicative referendum in their electoral district.
-- (2.) The names, addresses, electoral districts, and signatures of each member of the group are set out in the appendix to this application.
-- (3.) The spokesperson for the group is \[*Name of spokesperson*\] of \[*Address of spokesperson*\].
-- (4.) The applicant acts—
-  - (a) through a solicitor, who is \[*Name of solicitor*\], of \[*Address of solicitor*\]; or
-  - (b) through its spokesperson.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-  \[*Delete one*\]
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-**Application**
+### 3 How reprints are prepared
 
-- (5.) The applicant asks for an inquiry into—
-  - (a) the conduct of the indicative referendum:
-  - (b) the conduct of \[*Name of person complained of*\], \[*Office described in* section 49, *if relevant*\], of \[*Address of person complained of*\], who was connected with the indicative referendum.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
-  \[*Delete those which are inapplicable*\]
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
-- (6.) The specific grounds on which the applicant is dissatisfied with the result of the indicative referendum are as follows: \[*State specific grounds*\].
-- (7.) The applicant asks the court to—
-  - (a) determine the total number of valid votes recorded for each of the 2 answers to the question; or
-  - (b) declare the indicative referendum void.
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
 
-  \[*Delete one*\]
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
 
-**Address for service**
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
 
-- (8.) The applicant's address for service is \[*Address*\].
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
-**Signature**
+### 5 List of amendments incorporated in this reprint (most recent first)
 
-|  |
-| --- |
-| \_\_\_\_ |
-| Spokesperson for applicant; or |
-| Person on behalf of spokesperson for applicant |
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
-\[*Delete one*\]
+Relationships (Statutory References) Act 2000 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| **APPENDIX** |  |  |  |
-| **Members of applicant group** |  |  |  |
-| Name | Address | Electoral District | Signature |
-
-**Legislative history**
-
-5 October 1999 Introduction (Bill 326-1)
-
-22 February 2000 First reading and referral to Justice and Electoral Committee.
-
-15 August 2000 Reported from Justice and Electoral Committee (Bill 326-2)
-
-7 November 2000 Second reading, third reading
+Electoral Amendment Act 2002 (2002 No 1): [section 101(3), (5)](../2002/1-electoral-amendment-act-2002.md#DLM131138)
