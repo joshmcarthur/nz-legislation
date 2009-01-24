@@ -9,9 +9,15 @@ assent: "1955-10-27"
 
 # Marriage Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/92-marriage-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/92-marriage-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/92-marriage-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/92/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/92-marriage-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/92-marriage-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/92-marriage-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/92/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 January 2009
 
 **Assent:** 27 October 1955
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Justice
 
@@ -62,9 +68,9 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 **Service marriage** means a marriage solemnised outside New Zealand at a time when the person who solemnised it, and at least one party to it, is a member of a naval, military, or air force raised in New Zealand, and the person who solemnised it—
 
 - (a) Is both a chaplain and a marriage celebrant; or
-- (b) In the case only of a marriage solemnised before the commencement of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), is a person duly authorised to solemnise it.
+- (b) In the case only of a marriage solemnised before 1 September 1995, is a person duly authorised to solemnise it.
 
-(2) In this Act, unless the context otherwise requires, the terms **Registrar-General**, **Deputy Registrar-General**, and **Registrar** have the meanings assigned to them by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md).
+(2) In this Act, unless the context otherwise requires, the terms **Registrar-General**, **Deputy Registrar-General**, and **Registrar** have the meanings assigned to them by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
 
 <details><summary>Amendment history</summary>
 
@@ -73,6 +79,8 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 - New Zealand representative: this definition in the original section 2 was substituted, as from 8 March 1985, by section 2 Marriage Amendment Act 1985 (1985 No 27).
 - Registrar: this definition in the original section 2 was amended by section [2(2)](../1982/81-marriage-amendment-act-1982.md#DLM59717) Marriage Amendment Act 1982 (1982 No 81) by inserting the words “; and except in section 5 of this Act, includes a Deputy Registrar appointed under this Act”
 - Section 2 was substituted, as from 1 September 1995, by section [92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
+- Section 2(1) **service marriage** paragraph (b): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2(2): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
 
@@ -1610,3 +1618,17 @@ Section [67(2)](#DLM292636)
 53 & 54 Vict., ch 47—The Marriage Act 1890.
 
 54 & 55 Vict., ch 74—The Foreign Marriage Act 1891.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Marriage Act 1955. It incorporates all the amendments to the Act as at 24 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
