@@ -9,9 +9,9 @@ assent: "1947-10-24"
 
 # District Courts Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2008-12-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/16-magistrates-courts-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/16/en/2009-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 December 2008
+**Version as at:** 1 February 2009
 
 **Assent:** 24 October 1947
 
@@ -2217,6 +2217,26 @@ and for any fees and costs paid or allowed in connection with the obtaining and 
 
 </details>
 
+### Determination of questions concerning rules
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 February 2009, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
+
+</details>
+
+<a id="DLM1820602"></a>
+
+#### 70A Application of rules
+
+If, in any civil proceeding, any question arises as to the application of any provision of rules made under [section 122](#DLM244468) or the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), the Court may, either on the application of a party or on its own initiative, determine the question and give any directions it thinks fit in the interests of justice.
+
+<details><summary>Amendment history</summary>
+
+- Section 70A: inserted, on 1 February 2009, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
+
+</details>
+
 <a id="DLM243781"></a>
 
 ## Part 5 Appeals
@@ -2825,11 +2845,14 @@ the net earnings or any benefit of the judgment debtor are reduced below the pro
 
 (2) In the prosecution for an offence against subsection [(1)](#DLM243995) of this section in which it is proved that the employer, within 6 months after the serving on the employer of an attachment order in respect of any employee, dismissed the employee or altered the employee's position in the employer's business or undertaking to the employee's prejudice, it shall be deemed to be proved that the action was taken by reason of the order having been served on the employer unless the employer proves to the contrary.
 
+(3) This section also applies to attachment orders made in the High Court.
+
 1957 No 87 s [106](../1957/87-summary-proceedings-act-1957.md#DLM312616); 1980 No 94 s [116](../1980/94-family-proceedings-act-1980.md#DLM41277); 1987 No 165 s [14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235)
 
 <details><summary>Amendment history</summary>
 
 - Sections 84A to 84Q and the preceding heading were inserted, as from 1 January 1990, by section 9 District Courts Amendment Act 1989 (1989 No 107).
+- Section 84K(3): added, on 1 February 2009, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) of the Judicature (High Court Rules) Amendment Act 2008 (2008 No 90).
 
 </details>
 
@@ -4306,13 +4329,15 @@ Date of notification in *Gazette*: 17 July 2008.
 
 ### 1 General
 
-This is an eprint of the District Courts Act 1947. It incorporates all the amendments to the Act as at 25 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 14 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the District Courts Act 1947. It incorporates all the amendments to the Act as at 1 February 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 14 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Judicature (High Court Rules) Amendment Act 2008 (2008 No 90): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md)
 
 Policing Act 2008 (2008 No 72): [section 118](../2008/72-policing-act-2008.md#DLM1351225)
 
