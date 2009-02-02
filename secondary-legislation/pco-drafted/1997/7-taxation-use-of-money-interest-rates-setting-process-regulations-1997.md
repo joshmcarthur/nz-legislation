@@ -10,9 +10,9 @@ gazetted: "1997-01-23"
 
 # Taxation (Use of Money Interest Rates Setting Process) Regulations 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/7-taxation-use-of-money-interest-rates-setting-process-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/7-taxation-use-of-money-interest-rates-setting-process-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/7-taxation-use-of-money-interest-rates-setting-process-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/7/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/7-taxation-use-of-money-interest-rates-setting-process-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/7-taxation-use-of-money-interest-rates-setting-process-regulations-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1997/7-taxation-use-of-money-interest-rates-setting-process-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/7/en/2009-02-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 2 February 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -55,7 +55,13 @@ PURSUANT to section [120H(a)](../../../act/public/1994/166-tax-administration-ac
 
 #### 2 Taxpayer's paying rate
 
-For the purposes of section [120E(1)(a)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355143) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342) (as inserted by section [36(1)](../../../act/public/1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of the [Tax Administration Amendment Act (No 2) 1996](../../../act/public/1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392948)), the taxpayer's paying rate shall be set at the Reserve Bank of New Zealand business base lending rate series plus 200 basis points.
+For the purposes of [section 120E(1)(a)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355143) of the Tax Administration Act 1994, the taxpayer's paying rate must be set at the 90-day bank bill rate plus 450 basis points.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2: substituted, on 2 February 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/6-taxation-use-of-money-interest-rates-setting-process-amendment-regulations-2009.md) of the Taxation (Use of Money Interest Rates Setting Process) Amendment Regulations 2009 (SR 2009/6).
+
+</details>
 
 <a id="DLM227607"></a>
 
@@ -88,12 +94,14 @@ Date of notification in *Gazette*: 23 January 1997.
 
 ### 1 General
 
-This is an eprint of the Taxation (Use of Money Interest Rates Setting Process) Regulations 1997. It incorporates all the amendments to the Taxation (Use of Money Interest Rates Setting Process) Regulations 1997 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Taxation (Use of Money Interest Rates Setting Process) Regulations 1997. It incorporates all the amendments to the regulations as at 2 February 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+[Taxation (Use of Money Interest Rates Setting Process) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/6-taxation-use-of-money-interest-rates-setting-process-amendment-regulations-2009.md) (SR 2009/6)
+
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176)
