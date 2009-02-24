@@ -9,9 +9,9 @@ assent: "1956-10-25"
 
 # Government Superannuation Fund Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2009-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 24 February 2009
 
 **Assent:** 25 October 1956
 
@@ -1125,32 +1125,6 @@ The following must from time to time be paid out of the Fund:
 
 - Sections 15A to 15O were inserted, as from 2 October 2001, by section [7(1)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98825) Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* section [2(3)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98392) and [2(4)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98392) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the [Government Superannuation Fund Amendment Act 2001](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98387) was assented) and 2 October 2001. *See* section [28](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98886) of that Act, which allows the Minister to enter into transitional agreements. *See* Part [2](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98878) of that Act as to various miscellaneous provisions.
 - Subsection (2) was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-### Investment of fund
-
-<details><summary>Amendment history</summary>
-
-- The heading “Investment of Fund” was inserted, as from 2 October 2001, by section [7(1)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98825) Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* section [2(3)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98392) and [2(4)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98392) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the [Government Superannuation Fund Amendment Act 2001](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98387) was assented) and 2 October 2001. *See* section [28](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98886) of that Act, which allows the Minister to enter into transitional agreements. *See* Part [2](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98878) of that Act as to various miscellaneous provisions.
-
-</details>
-
-<a id="DLM446319"></a>
-
-#### 15J Investment of Fund
-
-(1) The Authority is responsible for investing the Fund.
-
-(2) The Authority must invest the Fund on a prudent, commercial basis and, in doing so, must manage and administer the Fund in a manner consistent with—
-
-- (a) best-practice portfolio management; and
-- (b) maximising return without undue risk to the Fund as a whole; and
-- (c) avoiding prejudice to New Zealand's reputation as a responsible member of the world community.
-
-<details><summary>Amendment history</summary>
-
-- Sections 15A to 15O were inserted, as from 2 October 2001, by section [7(1)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98825) Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* section [2(3)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98392) and [2(4)](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98392) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the [Government Superannuation Fund Amendment Act 2001](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98387) was assented) and 2 October 2001. *See* section [28](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98886) of that Act, which allows the Minister to enter into transitional agreements. *See* Part [2](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98878) of that Act as to various miscellaneous provisions.
 
 </details>
 
@@ -8149,7 +8123,7 @@ whichever is the earlier.
 (2) Any surviving spouse or partner to whom this section applies may elect to surrender the right to a proportion of the annuity and to receive instead payment out of the Fund of a sum equal to—
 
 - (a) In the case of an annuity payable to the spouse or partner of a person who was a contributor under Part [2A](#DLM446842), Part [3A](#DLM447122), Part [4](#DLM447249), Part [5A](#DLM447398), Part [6A](#DLM447722), or Part [6B](#DLM447789) of this Act, 12 times the amount by which the annuity is reduced by the surrender:
-- (b) In the case of an annuity payable to the spouse or partner of a person who was a contributor under any other Part of this Act (other than Part [6](#DLM447560)), Part [2](../1962/130-superannuation-amendment-act-1962.md#DLM340793) of the [Government Superannuation Fund Amendment Act 1962](../1962/130-superannuation-amendment-act-1962.md#DLM340765), or Part [2](../1970/116-superannuation-amendment-act-1970.md#DLM395754) of the [Government Superannuation Fund Amendment Act 1970](../1970/116-superannuation-amendment-act-1970.md#DLM395723), 9 times the amount by which the annuity is reduced by the surrender.
+- (b) In the case of an annuity payable to the spouse or partner of a person who was a contributor under any other Part of this Act (other than Part [6](#DLM447560)), Part [2](../1962/130-superannuation-amendment-act-1962.md#DLM340793) of the [Government Superannuation Fund Amendment Act 1962](../1962/130-superannuation-amendment-act-1962.md#DLM340765), or Part [2](../1970/116-superannuation-amendment-act-1970.md#DLM395754) of the [Government Superannuation Fund Amendment Act 1970](../1970/116-superannuation-amendment-act-1970.md#DLM395723), 10.8 times the amount by which the annuity is reduced by the surrender.
 
 (2A) *\[Repealed\]*
 
@@ -8170,6 +8144,7 @@ whichever is the earlier.
 - Subsection (2) was substituted, as from 25 December 1986, by section [27(1)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100529) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
 - Subsection (2)(a) was amended, as from 1 April 1988, by section [5(1)](../1989/23-government-superannuation-fund-amendment-act-1989.md#DLM147083) Government Superannuation Fund Amendment Act 1989 (1989 No 23) by substituting the expression “Part 5A” for the expression “Part 5”.
 - Subsection (2)(a) was amended, as from 1 April 1990, by section [30(1)](../1990/30-government-superannuation-fund-amendment-act-1990.md#DLM207574) Government Superannuation Fund Amendment Act 1990 (1990 No 30) by substituting the expression “12” for the expression “10”.
+- Section 91A(2)(b): amended (with effect from 1 April 1990), on 24 February 2009, by [section 5(2)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575423) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
 - Subsection (2)(b) was amended, as from 1 April 1987, by section [4(1)](../1987/187-government-superannuation-fund-amendment-act-1987.md#DLM125349) Government Superannuation Fund Amendment Act 1987 (1987 No 187) by inserting the words “(other than Part 6)”.
 - Subsection (2A) was inserted, as from 21 July 1987, by clause 5 Parliamentary Superannuation Determination 1987 (SR 1987/209). It was repealed before coming into effect, as from 1 April 1987, by section [4(2)](../1987/187-government-superannuation-fund-amendment-act-1987.md#DLM125349) Government Superannuation Fund Amendment Act 1987 (1987 No 187).
 - Subsection (3) was amended, as from 2 October 2001, by section [21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) Government Superannuation Fund Amendment Act 2001 (2001 No 47) by substituting the word “Authority” for the word “Superintendent”.
@@ -9747,13 +9722,15 @@ The board may delegate any of the functions or powers of the board or the Author
 
 ### 1 General
 
-This is an eprint of the Government Superannuation Fund Act 1956. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Government Superannuation Fund Act 1956. It incorporates all the amendments to the Act as at 24 February 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Government Superannuation Fund Amendment Act 2009 (2009 No 2): [section 5(2)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575423)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
