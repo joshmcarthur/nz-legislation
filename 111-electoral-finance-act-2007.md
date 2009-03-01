@@ -9,9 +9,9 @@ assent: "2007-12-19"
 
 # Electoral Finance Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/111-electoral-finance-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/111-electoral-finance-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/111/en/2008-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/111-electoral-finance-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/111-electoral-finance-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/111-electoral-finance-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/111/en/2009-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2008
+**Version as at:** 1 March 2009
 
 **Assent:** 19 December 2007
 
@@ -22,6 +22,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 The Electoral Finance Act 2007 is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Electoral Finance Act 2007: repealed, on 1 March 2009, by [section 15](../2009/1-electoral-amendment-act-2009.md#DLM1833699) of the Electoral Amendment Act 2009 (2009 No 1).
+
+</details>
 
 <a id="DLM1092813"></a>
 
@@ -817,7 +823,7 @@ The Electoral Commission—
 - (a) a member or employee or other person engaged by the Electoral Commission:
 - (b) a donor or contributor and any officer, employee, relative, adviser, or agent of the donor or contributor:
 - (c) any other person to whom the identifying details must be supplied to enable the donation to be made (eg, an employee of a bank who processes a cheque by which the donation is made):
-- (d) any person to whom the identifying details must be supplied to comply with one or more of the Inland Revenue Acts (within the meaning of [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994):
+- (d) any person to whom the identifying details must be supplied to comply with 1 or more of the Inland Revenue Acts (within the meaning of [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994):
 - (e) the Auditor-General:
 - (f) any other person entitled to the information in question in accordance with any search warrant, summons, or any process under rules of court, or in the course of any proceedings.
 
@@ -878,12 +884,12 @@ The Electoral Commission—
 
 - (a) the date the donation or contribution was received; and
 - (b) the amount of the donation or contribution; and
-- (c) the amount paid to the overseas person or to the Chief Electoral Officer under [section 32(2) or (3)](#DLM1093013) , and the date that payment was made.
+- (c) the amount paid to the overseas person or to the Chief Electoral Officer under [section 32(2) or (3)](#DLM1093013), and the date that payment was made.
 
 (6) Every return filed under subsection (1) must be in the form required by the Chief Electoral Officer and include a statutory declaration made by the financial agent and the candidate, each declaring that, to the best of his or her knowledge and belief,—
 
 - (a) the return correctly sets out all the details required by subsections (2) to (5); and
-- (b) a fair assessment has been made of the reasonable market value of donations, if any, of the kind described in paragraph (a)(i) or (ii) of the definition of **candidate donation** in [section 21(2)](#DLM1092876).
+- (b) a fair assessment has been made of the reasonable market value of donations, if any, of the kind described in paragraph (a)(i) or (ii) of the definition of candidate donation in [section 21(2)](#DLM1092876).
 
 <a id="DLM1093036"></a>
 
@@ -987,7 +993,7 @@ As soon as practicable after receiving a return filed under [section 45](#DLM109
 
 - (a) in the form required by the Electoral Commission and include a statutory declaration made by the financial agent and the party secretary, each declaring that, to the best of his or her knowledge and belief,—
   - (i) the return correctly sets out all the details required by subsections (2) to (6); and
-  - (ii) a fair assessment has been made of the reasonable market value of donations, if any, of the kind described in paragraph (a)(i) or (ii) of the definition of **party donation** in [section 21(2)](#DLM1092876); and
+  - (ii) a fair assessment has been made of the reasonable market value of donations, if any, of the kind described in paragraph (a)(i) or (ii) of the definition of party donation in [section 21(2)](#DLM1092876); and
 - (b) accompanied by an auditor's report obtained under [section 52](#DLM1093043).
 
 (8) Despite anything in subsection (1), where a financial agent is required to file under that subsection a return of party donations that relates to the year in which the party became registered under [Part 4](../1993/87-electoral-act-1993.md#DLM308569) of the Electoral Act 1993, that return is to relate to the period beginning with the date of registration of the party and ending with 31 December of that year.
@@ -1136,7 +1142,7 @@ Where a financial agent considers there is no relevant information to disclose u
 (7) Every return filed under subsection (1) must be in the form required by the Electoral Commission and include a statutory declaration made by the financial agent and the person who made the application for the third party listing, each declaring that, to the best of his or her or its knowledge and belief,—
 
 - (a) the return correctly sets out all the details required by subsections (2) to (6); and
-- (b) a fair assessment has been made of the reasonable market value of donations, if any, of the kind described in paragraph (a)(i) or (ii) of the definition of **third party donation** in [section 21(2)](#DLM1092876).
+- (b) a fair assessment has been made of the reasonable market value of donations, if any, of the kind described in paragraph (a)(i) or (ii) of the definition of third party donation in [section 21(2)](#DLM1092876).
 
 <a id="DLM1093052"></a>
 
@@ -2465,7 +2471,7 @@ Part 2 of Schedule 1: insert after the items relating to the Electoral Act 1993:
 
 ### 1 General
 
-This is a reprint of the Electoral Finance Act 2007. The reprint incorporates all the amendments to the Electoral Finance Act 2007 as at 20 May 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electoral Finance Act 2007. The reprint incorporates all the amendments to the Act as at 1 March 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2505,3 +2511,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Electoral Amendment Act 2009 (2009 No 1): [section 15](../2009/1-electoral-amendment-act-2009.md#DLM1833699)
