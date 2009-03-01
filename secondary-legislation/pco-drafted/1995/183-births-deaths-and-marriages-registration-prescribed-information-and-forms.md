@@ -10,17 +10,35 @@ gazetted: "1995-09-07"
 
 # Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/183/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/183/en/2009-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2009
+**Version as at:** 1 March 2009
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Former title:** Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Regulations 1995
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Catherine A Tizard, Governor-General
 
-These regulations are administered in the Department of Justice.
+**Order in Council**
 
-PURSUANT to section [88(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+At Wellington this 4th day of September 1995
+
+Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Regulations name: amended, on 24 January 2009, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+
+</details>
+
+Pursuant to [section 88(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+
+**Regulations**
 
 <a id="DLM204033"></a>
 
@@ -46,12 +64,12 @@ PURSUANT to section [88(1)(b)](https://github.com/joshmcarthur/nz-legislation/bl
 
 **contact details** for a person includes a contact telephone number and, if the Registrar-General has approved use of electronic means for provision of information, a contact email address
 
-**Disposal**, in relation to a body that has been cremated, means the cremation itself, (not the putting or scattering of the resulting ashes in any place); and **disposed of** has a corresponding meaning
+**disposal**, in relation to a body that has been cremated, means the cremation itself, (not the putting or scattering of the resulting ashes in any place); and **disposed of** has a corresponding meaning
 
-**Full name** means—
+**full name** means—
 
-- (a) First or given name or names; and
-- (b) Surname or family name (if any).
+- (a) first or given name or names; and
+- (b) surname or family name (if any).
 
 (2) *\[Revoked\]*
 
@@ -63,9 +81,7 @@ PURSUANT to section [88(1)(b)](https://github.com/joshmcarthur/nz-legislation/bl
 
 </details>
 
-<a id="DLM204042"></a>
-
-## Part Prescribed information
+### Prescribed information
 
 <a id="DLM204043"></a>
 
@@ -73,17 +89,41 @@ PURSUANT to section [88(1)(b)](https://github.com/joshmcarthur/nz-legislation/bl
 
 (1) There is hereby prescribed for the purposes of preliminary notices of birth under [section 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act the following information:
 
-- (a) The date and place of the birth:
-- (b) The sex, birth weight, and length of gestation of the child:
-- (c) Whether the child was stillborn:
-- (d) The full name, usual residential address, and postal address of the mother.
+- (a) the date and place of the birth:
+- (b) the sex, birth weight, and length of gestation of the child:
+- (ba) if the birth was a multiple birth, the fact that it was such a birth and the child's birth order:
+- (c) whether the child was stillborn:
+- (d) the full name, usual residential address, and postal address of the mother:
+- (e) the mother's full name at birth (if different from the current name provided under paragraph (d)) and her date of birth, but only if this information has been provided to the hospital, doctor, midwife, or the occupier of the premises where the birth took place or where the mother was admitted immediately after the birth, as the case may be:
+- (f) the mother's alternative postal address (if different from the usual residential address and postal address provided under paragraph (d)), her daytime telephone number, and her email address (if available), but only if—
+  - (i) this information has been provided to the hospital, doctor, midwife, or the occupier of the premises where the birth took place or where the mother was admitted immediately after the birth, as the case may be; and
+  - (ii) the mother agrees that this information may be provided in the notice:
+- (g) the full name (if different from the full name of the person giving the notice), telephone number, and email address (if available) of the doctor or midwife who—
+  - (i) was present at the birth; or
+  - (ii) had responsibility for the care of the mother and child immediately after the birth (if no doctor or midwife was present at the birth).
+
+(1A) If a preliminary notice of birth is given by an electronic means approved by the Registrar-General in accordance with [section 89A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act, it must also include the following information:
+
+- (a) the unique identifier of the hospital, doctor, or midwife giving the notice:
+- (b) if a unique identifier has been allocated to the record of the child's birth (other than the national health index number of the child or mother), that unique identifier.
+
+(1B) For the purposes of subclause (1A)(a), the Registrar-General may require a hospital to allocate a separate unique identifier for each person in the hospital who is authorised to give a preliminary notice of birth on its behalf.
 
 (2) A preliminary notice of birth may also require the full name and occupation of the person giving the notice, his or her signature, and the date that the notice was signed.
+
+(3) A preliminary notice of birth may also require the person giving the notice to provide the serial number of the standard form issued by the Registrar-General for the purposes of the notification of birth for registration under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act that was given to the child's parent (if the serial number is known).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1): amended, on 24 January 2009, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Regulation 3(1)(ba): inserted, on 1 March 2009, by [regulation 4(1)](../2008/415-births-deaths-marriages-and-relationships-registration-prescribed-information.md#DLM1689144) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2008 (SR 2008/415).
+- Regulation 3(1)(e): added, on 1 March 2009, by [regulation 4(2)](../2008/415-births-deaths-marriages-and-relationships-registration-prescribed-information.md#DLM1689144) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2008 (SR 2008/415).
+- Regulation 3(1)(f): added, on 1 March 2009, by [regulation 4(2)](../2008/415-births-deaths-marriages-and-relationships-registration-prescribed-information.md#DLM1689144) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2008 (SR 2008/415).
+- Regulation 3(1)(g): added, on 1 March 2009, by [regulation 4(2)](../2008/415-births-deaths-marriages-and-relationships-registration-prescribed-information.md#DLM1689144) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2008 (SR 2008/415).
+- Regulation 3(1A): inserted, on 1 March 2009, by [regulation 4(3)](../2008/415-births-deaths-marriages-and-relationships-registration-prescribed-information.md#DLM1689144) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2008 (SR 2008/415).
+- Regulation 3(1B): inserted, on 1 March 2009, by [regulation 4(3)](../2008/415-births-deaths-marriages-and-relationships-registration-prescribed-information.md#DLM1689144) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2008 (SR 2008/415).
 - Regulation 3(2): added, on 24 January 2009, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Regulation 3(3): added, on 1 March 2009, by [regulation 4(4)](../2008/415-births-deaths-marriages-and-relationships-registration-prescribed-information.md#DLM1689144) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2008 (SR 2008/415).
 
 </details>
 
@@ -95,7 +135,7 @@ A notification of birth for registration under [section 11](https://github.com/j
 
 - (a) the information required for a birth certificate under [regulation 6](#DLM204049) (as applicable); and
 - (b) in relation to the child,—
-  - (i) whether the child was still-born:
+  - (i) whether the child was stillborn:
   - (ii) whether the child is a descendant of a New Zealand Maori (if known):
   - (iii) the ethnic group or groups to which the child belongs; and
 - (c) in relation to the parents (subject to [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act),—
@@ -118,25 +158,25 @@ A notification of birth for registration under [section 11](https://github.com/j
 
 #### 4 Manner of deposit with Registrar-General of death certificate issued outside New Zealand
 
-A death certificate issued outside New Zealand shall be deposited with the Registrar-General under section [52(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act by posting or giving it to the Registrar-General together with—
+A death certificate issued outside New Zealand shall be deposited with the Registrar-General under [section 52(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)  of the Act by posting or giving it to the Registrar-General together with—
 
-- (a) Notice in writing of as much of the information prescribed by regulation [7(a)](#DLM204054) of these regulations to be contained in death certificates (not being information contained in the certificate) as is known to the person depositing the certificate:
-- (b) Notice in writing of as much of the following information relating to the person to whom the certificate relates (not being information contained in the certificate) as is known to the person depositing the certificate):
-  - (i) Nationality:
-  - (ii) Last known place of residence in New Zealand (if any):
-  - (iii) How long resident in New Zealand (if at all):
-  - (iv) When last resident in New Zealand (if at all):
-- (c) Notice in writing of the following information relating to the person depositing the certificate:
-  - (i) Full name:
-  - (ii) Usual residential address:
-  - (iii) Relationship (if any) to the person to whom the certificate relates:
-  - (iv) Length of acquaintance (if any) with the person to whom the certificate relates.
+- (a) notice in writing of as much of the information prescribed by [regulation 7(a)](#DLM204054) to be contained in death certificates (not being information contained in the certificate) as is known to the person depositing the certificate:
+- (b) notice in writing of as much of the following information relating to the person to whom the certificate relates (not being information contained in the certificate) as is known to the person depositing the certificate):
+  - (i) nationality:
+  - (ii) last known place of residence in New Zealand (if any):
+  - (iii) how long resident in New Zealand (if at all):
+  - (iv) when last resident in New Zealand (if at all):
+- (c) notice in writing of the following information relating to the person depositing the certificate:
+  - (i) full name:
+  - (ii) usual residential address:
+  - (iii) relationship (if any) to the person to whom the certificate relates:
+  - (iv) length of acquaintance (if any) with the person to whom the certificate relates.
 
 <a id="DLM204045"></a>
 
 #### 5 Information relating to solemnisation of marriage
 
-The following information is prescribed for the purposes of sections [55 to 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), and [62D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act:
+The following information is prescribed for the purposes of [sections 55 to 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), and [62D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act:
 
 - (a) in relation to both the bride and bridegroom,—
   - (i) full name:
@@ -153,7 +193,7 @@ The following information is prescribed for the purposes of sections [55 to 57](
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5 was substituted, as from 26 April 2005, by regulation [3](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322440) Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
+- Regulation 5: substituted, on 26 April 2005, by [regulation 3](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322440) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
 
 </details>
 
@@ -161,7 +201,7 @@ The following information is prescribed for the purposes of sections [55 to 57](
 
 #### 5A Information relating to solemnisation of civil union
 
-The following information is prescribed for the purposes of sections [62B to 62D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act:
+The following information is prescribed for the purposes of [sections 62B to 62D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act:
 
 - (a) in relation to both parties to the civil union,—
   - (i) full name:
@@ -179,7 +219,7 @@ The following information is prescribed for the purposes of sections [62B to 62D
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5A was inserted, as from 26 April 2005, by regulation [3](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322440) Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
+- Regulation 5A: inserted, on 26 April 2005, by [regulation 3](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322440) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
 
 </details>
 
@@ -218,23 +258,23 @@ The form required for the transfer of charge of a body under [section 46F](../..
 
 There is hereby prescribed to be contained in a birth certificate relating to any person's birth,—
 
-- (a) In all cases,—
-  - (i) The person's full name as registered on the initial registration of the birth:
-  - (ii) Details of all changes of the person's name registered after the initial registration of the birth:
-  - (iii) The person's sex:
-  - (iv) The date of the birth:
-  - (v) The place of the birth:
-  - (vi) Where the birth was a multiple birth, the fact that it was such a birth and the person's birth order:
-  - (vii) In relation to the person's parents, full name; date of birth; age at the time of the child's birth; and place of birth; and full name at birth (if not the full name on initial registration of the birth); as registered on the initial registration of the birth:
-- (viii) the person's citizenship by birth status, if the person was born on or after 1 January 2006:
-- (b) In the case of birth in respect of which the information was expressly recorded,—
-  - (i) The kainga (residence), iwi (tribe), and ahuatanga (description) of the person's mother:
-  - (ii) The kainga, iwi, and ahuatanga of the person's father.
+- (a) in all cases,—
+  - (i) the person's full name as registered on the initial registration of the birth:
+  - (ii) details of all changes of the person's name registered after the initial registration of the birth:
+  - (iii) the person's sex:
+  - (iv) the date of the birth:
+  - (v) the place of the birth:
+  - (vi) where the birth was a multiple birth, the fact that it was such a birth and the person's birth order:
+  - (vii) in relation to the person's parents, full name; date of birth; age at the time of the child's birth; and place of birth; and full name at birth (if not the full name on initial registration of the birth); as registered on the initial registration of the birth:
+  - (viii) the person's citizenship by birth status, if the person was born on or after 1 January 2006:
+- (b) in the case of birth in respect of which the information was expressly recorded,—
+  - (i) the kainga (residence), iwi (tribe), and ahuatanga (description) of the person's mother:
+  - (ii) the kainga, iwi, and ahuatanga of the person's father.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a)(vii) was amended, as from 26 April 2005, by regulation [4](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322443) Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82) by omitting the words “usual occupation, profession, or job;”.
-- Paragraph (a)(viii) was inserted, as from 1 January 2006, by regulation [3](../2005/298-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM359421) Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations (No 2) 2005 (SR 2005/298).
+- Regulation 6(a)(vii): amended, on 26 April 2005, by [regulation 4](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322443) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
+- Regulation 6(a)(viii): added, on 1 January 2006, by [regulation 3](../2005/298-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM359421) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations (No 2) 2005 (SR 2005/298).
 
 </details>
 
@@ -254,7 +294,6 @@ A notification of death for registration under [section 47](https://github.com/j
 <details><summary>Amendment history</summary>
 
 - Regulation 6A: substituted, on 24 January 2009, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Regulation 6A was inserted, as from 26 April 2005, by regulation [5](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322444) Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
 
 </details>
 
@@ -264,50 +303,54 @@ A notification of death for registration under [section 47](https://github.com/j
 
 (1) There is hereby prescribed to be contained in a death certificate relating to any person—
 
-- (a) In all cases,—
-  - (i) The person's full name:
-  - (ii) The person's full name at birth (if not the person's full name at death):
-  - (iii) The date of the death:
-  - (iv) The place of the death:
-  - (v) The person's usual residential address:
-  - (vi) The person's usual occupation, profession, or job:
-  - (vii) The person's sex:
-  - (viii) The person's date of birth and age at death:
-  - (ix) Where the person was born:
-  - (x) In the case of a person born outside New Zealand who died in New Zealand, how long the person had been in New Zealand before death:
-  - (xi) In relation to the person's parents, full name; and full name at birth (if not full name at death):
+- (a) in all cases,—
+  - (i) the person's full name:
+  - (ii) the person's full name at birth (if not the person's full name at death):
+  - (iii) the date of the death:
+  - (iv) the place of the death:
+  - (v) the person's usual residential address:
+  - (vi) the person's usual occupation, profession, or job:
+  - (vii) the person's sex:
+  - (viii) the person's date of birth and age at death:
+  - (ix) where the person was born:
+  - (x) in the case of a person born outside New Zealand who died in New Zealand, how long the person had been in New Zealand before death:
+  - (xi) in relation to the person's parents, full name; and full name at birth (if not full name at death):
   - (xii) relationship status immediately before death:
   - (xiia) in respect of each time (if any) that the person entered a civil union, the person's age at the time of the civil union, the place of solemnisation of the civil union, the civil union partner's full name at that time, and the sex and age of the partner when the person died (if still living at that time):
   - (xiib) in respect of each time (if any) that the person married, the person's age at the time of the marriage, the place of solemnisation of the marriage, the spouse's full name at that time, and the sex and age of the spouse when the person died (if still living at that time):
   - (xiic) in respect of each time (if any) that the person entered a de facto relationship, the partner's full name, and the sex and age of the partner when the person died (if still living at that time):
-  - (xiid) the sex and age of the person's children when the person died (if still living at that time).
-  - (xiii) The cause or causes of the person's death, and (if more than 1, in respect of each) the interval between onset and death:
+  - (xiid) the sex and age of the person's children when the person died (if still living at that time):
+  - (xiii) the cause or causes of the person's death, and (if more than 1, in respect of each) the interval between onset and death:
   - (xiv) the name of the doctor who certified the death and the date on which the person was last attended by the doctor or, as the case requires, the name of the doctor who completed a doctor's certificate in respect of the death:
-  - (xv) The date on which and place where the person's body was buried, cremated, or otherwise disposed of; and
-- (b) In the case of death in respect of which the information was expressly recorded,—
-  - (i) The person's kainga (residence), iwi (tribe) or sub-tribe, and ahuatanga (description):
-  - (ii) The degree of Maori ancestry of the person:
-  - (iii) The kainga, iwi or subtribe, ahuatanga, and degree of Maori ancestry (if any) of the person's father:
-  - (iv) The kainga, iwi or subtribe, ahuatanga, and degree of Maori ancestry (if any) of the person's mother; and
-- (c) In the case of a death in respect of which information has been recorded under section [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act, or a corresponding provision of any former Act,—
-  - (i) The name of the force or unit in which the person concerned was serving at the time of death:
-  - (ii) The person's official number (if any) and rank at the time of death:
-  - (iii) The person's last occupation, profession, or job, and usual residential address, before departure from New Zealand:
-  - (iv) The source or sources of information from which particulars of the place, time, date, and cause, of the death, and the place in which the person's body was buried, cremated, or otherwise disposed of, were obtained.
+  - (xv) the date on which and place where the person's body was buried, cremated, or otherwise disposed of; and
+- (b) in the case of death in respect of which the information was expressly recorded,—
+  - (i) the person's kainga (residence), iwi (tribe) or subtribe, and ahuatanga (description):
+  - (ii) the degree of Maori ancestry of the person:
+  - (iii) the kainga, iwi or subtribe, ahuatanga, and degree of Maori ancestry (if any) of the person's father:
+  - (iv) the kainga, iwi or subtribe, ahuatanga, and degree of Maori ancestry (if any) of the person's mother; and
+- (c) in the case of a death in respect of which information has been recorded under [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act, or a corresponding provision of any former Act,—
+  - (i) the name of the force or unit in which the person concerned was serving at the time of death:
+  - (ii) the person's official number (if any) and rank at the time of death:
+  - (iii) the person's last occupation, profession, or job, and usual residential address, before departure from New Zealand:
+  - (iv) the source or sources of information from which particulars of the place, time, date, and cause, of the death, and the place in which the person's body was buried, cremated, or otherwise disposed of, were obtained.
 
 (2) The number of a person's legal relationships for which details must be contained in a death certificate is limited to the 4 most recent relationships before death.
 
-(3) In subclause [(2)](#DLM204054), **legal relationship** means a marriage, civil union, or de facto relationship.
+(3) In subclause (2), **legal relationship** means a marriage, civil union, or de facto relationship.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(a)(xi) was amended, as from 26 April 2005, by regulation [6(1)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82) by omitting the words “usual occupation, profession, or job;”.
-- Subclause (1)(a)(xii) was substituted, as from 26 April 2005, by regulation [6(2)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
-- Subclause (1)(a)(xiia) to (xiid) were inserted, as from 26 April 2005, by regulation [6(2)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
-- Subclause (1)(a)(xiv) was substituted, as from 26 April 2005, by regulation [6(3)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
+- Regulation 7(1)(a)(xi): amended, on 26 April 2005, by [regulation 6(1)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
+- Regulation 7(1)(a)(xii): substituted, on 26 April 2005, by [regulation 6(2)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
+- Regulation 7(1)(a)(xiia): inserted, on 26 April 2005, by [regulation 6(2)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
+- Regulation 7(1)(a)(xiib): inserted, on 26 April 2005, by [regulation 6(2)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
+- Regulation 7(1)(a)(xiic): inserted, on 26 April 2005, by [regulation 6(2)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
+- Regulation 7(1)(a)(xiid): inserted, on 26 April 2005, by [regulation 6(2)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
+- Regulation 7(1)(a)(xiv): substituted, on 26 April 2005, by [regulation 6(3)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
 - Regulation 7(1)(a)(xv): amended, on 24 January 2009, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Regulation 7(1)(c)(iv): amended, on 24 January 2009, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Subclauses (2) and (3) were inserted, as from 26 April 2005, by regulation [6(4)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
+- Regulation 7(2): added, on 26 April 2005, by [regulation 6(4)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
+- Regulation 7(3): added, on 26 April 2005, by [regulation 6(4)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
 
 </details>
 
@@ -317,28 +360,29 @@ A notification of death for registration under [section 47](https://github.com/j
 
 There is hereby prescribed to be contained in a marriage certificate—
 
-- (a) In relation to both the bride and bridegroom,—
-  - (i) Full name:
-  - (ii) Full name at birth (if different from full name on marriage):
-  - (iii) Date of birth, and age at the time of the marriage:
-  - (iv) Usual occupation, profession, or job:
+- (a) in relation to both the bride and bridegroom,—
+  - (i) full name:
+  - (ii) full name at birth (if different from full name on marriage):
+  - (iii) date of birth, and age at the time of the marriage:
+  - (iv) usual occupation, profession, or job:
   - (v) relationship status immediately before the marriage including, in the case where the couple have changed the form of their relationship from civil union to marriage, the fact of the change being effected and the date and place of the earlier civil union:
   - (vi) if previously married or in a civil union, how and when the most recent marriage or civil union was dissolved:
-  - (vii) Place of birth:
-  - (viii) Usual residential address (in full):
-  - (ix) Any new names or change of name included (under section [62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act or any corresponding provision of a former Act) in the information relating to the person's birth recorded under the Act or any former Act:
-  - (x) Details (relating to any dissolution of marriage or conviction for bigamy) recorded under section [59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) or section [60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act or any corresponding provision of a former Act:
+  - (vii) place of birth:
+  - (viii) usual residential address (in full):
+  - (ix) any new names or change of name included (under [section 62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act or any corresponding provision of a former Act) in the information relating to the person's birth recorded under the Act or any former Act:
+  - (x) details (relating to any dissolution of marriage or conviction for bigamy) recorded under [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) or [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act or any corresponding provision of a former Act:
   - (xi) in relation to a couple who have changed the form of their relationship from marriage to civil union, the fact of that change being effected and the date and place of the civil union:
-- (b) In relation to the parents of the bride and bridegroom, full name; and surname or family name at birth (if not the current surname or family name):
-- (c) Date of marriage:
-- (d) Place of marriage.
+- (b) in relation to the parents of the bride and bridegroom, full name; and surname or family name at birth (if not the current surname or family name):
+- (c) date of marriage:
+- (d) place of marriage.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was amended, as from 26 April 2005, by regulation [7(1)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322448) Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82) by substituting the word “both” for the words “both to”.
-- Paragraph (a)(v) and (a)(vi) were substituted, as from 26 April 2005, by regulation [7(2)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322448) Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
-- Paragraph (a)(xi) was inserted, as from 26 April 2005, by regulation [7(3)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322448) Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
-- Paragraph (b) was amended, as from 26 April 2005, by regulation [7(4)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322448) Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82) by omitting the words “usual occupation, profession, or job;”.
+- Regulation 8(a): amended, on 26 April 2005, by [regulation 7(1)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322448) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82) .
+- Regulation 8(a)(v): substituted, on 26 April 2005, by [regulation 7(2)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322448) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
+- Regulation 8(a)(vi): substituted, on 26 April 2005, by [regulation 7(2)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322448) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
+- Regulation 8(a)(xi): added, on 26 April 2005, by[regulation 7(3)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322448) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
+- Regulation 8(b): amended, on 26 April 2005, by [regulation 7(4)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322448) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
 
 </details>
 
@@ -358,8 +402,8 @@ The following information is prescribed to be contained in a civil union certifi
   - (vii) if previously in a civil union or previously married, how and when the most recent civil union or marriage was dissolved:
   - (viii) place of birth:
   - (ix) usual residential address (in full):
-  - (x) new names or changes of name included (under section [62G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act) in the information relating to the person's birth recorded under the Act:
-  - (xi) details (relating to any dissolution of civil union or conviction for bigamy) recorded under section [62E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) or section [62F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act:
+  - (x) new names or changes of name included (under [section 62G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act) in the information relating to the person's birth recorded under the Act:
+  - (xi) details (relating to any dissolution of civil union or conviction for bigamy) recorded under [section 62E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) or [section 62F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act:
   - (xii) in relation to a couple who have changed the form of their relationship from civil union to marriage, the fact of that change being effected and the date and place of the marriage:
 - (b) in relation to the parents of the parties, full name, and surname or family name at birth (if different from current surname or family name):
 - (c) date of civil union:
@@ -367,13 +411,11 @@ The following information is prescribed to be contained in a civil union certifi
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8A was inserted, as from 26 April 2005, by regulation [8](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322449) Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
+- Regulation 8A: inserted, on 26 April 2005, by [regulation 8](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322449) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
 
 </details>
 
-<a id="DLM204068"></a>
-
-## Part Prescribed forms
+### Prescribed forms
 
 <details><summary>Amendment history</summary>
 
@@ -403,7 +445,7 @@ The following information must be contained in a name change certificate, in rel
 
 ## Schedule Prescribed forms
 
-Reg [9](#DLM204069)
+[r 9](#DLM204069)
 
 <details><summary>Amendment history</summary>
 
@@ -411,17 +453,7 @@ Reg [9](#DLM204069)
 
 </details>
 
-MARIE SHROFF,
-
-Clerk of the Executive Council.
-
-<a id="DLM204095"></a>
-
-## Explanatory Note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force the day after notification in the *Gazette*, prescribe the information to be notified, and certain forms to be used, under the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md).
+Marie Shroff,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -431,12 +463,51 @@ Date of notification in *Gazette*: 7 September 1995.
 
 ### 1 General
 
-This is an eprint of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Regulations 1995. It incorporates all the amendments to the regulations as at 24 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Regulations 1995. The reprint incorporates all the amendments to the regulations as at 1 March 2009, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2008](../2008/415-births-deaths-marriages-and-relationships-registration-prescribed-information.md#DLM1689137) (SR 2008/415)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
+
+[Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations (No 2) 2005](../2005/298-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM359414) (SR 2005/298)
+
+[Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322433) (SR 2005/82)
