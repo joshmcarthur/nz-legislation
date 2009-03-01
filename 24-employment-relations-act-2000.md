@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2008-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2009-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2008
+**Version as at:** 1 March 2009
 
 **Assent:** 19 August 2000
 
@@ -1851,18 +1851,72 @@ The object of this Part is—
 
 #### 67 Probationary arrangements
 
-(1) Where the parties to an employment agreement agree as part of the agreement that an employee will serve a period of probation or trial after the commencement of the employment,—
+(1) Where the parties to an employment agreement agree as part of the agreement that an employee will serve a period of probation after the commencement of the employment,—
 
-- (a) the fact of the probation or trial period must be specified in writing in the employment agreement; and
-- (b) neither the fact that the probation or trial period is specified, nor what is specified in respect of it, affects the application of the law relating to unjustifiable dismissal to a situation where the employee is dismissed in reliance on that agreement during or at the end of the probation or trial period.
+- (a) the fact of the probation period must be specified in writing in the employment agreement; and
+- (b) neither the fact that the probation period is specified, nor what is specified in respect of it, affects the application of the law relating to unjustifiable dismissal to a situation where the employee is dismissed in reliance on that agreement during or at the end of the probation period.
 
 (2) Failure to comply with subsection [(1)(a)](#DLM59164) does not affect the validity of the employment agreement between the parties.
 
-(3) However, if the employer does not comply with subsection [(1)(a)](#DLM59164), the employer may not rely on any term agreed under subsection [(1)](#DLM59164) that the employee serve a period of probation or trial if the employee elects, at any time, to treat that term as ineffective.
+(3) However, if the employer does not comply with subsection [(1)(a)](#DLM59164), the employer may not rely on any term agreed under subsection [(1)](#DLM59164) that the employee serve a period of probation if the employee elects, at any time, to treat that term as ineffective.
 
 <details><summary>Amendment history</summary>
 
+- Section 67(1): amended, on 1 March 2009, by [section 6](../2008/106-employment-relations-amendment-act-2008.md#DLM1765616) of the Employment Relations Amendment Act 2008 (2008 No 106).
+- Section 67(1)(a): amended, on 1 March 2009, by [section 6](../2008/106-employment-relations-amendment-act-2008.md#DLM1765616) of the Employment Relations Amendment Act 2008 (2008 No 106).
+- Section 67(1)(b): amended, on 1 March 2009, by [section 6](../2008/106-employment-relations-amendment-act-2008.md#DLM1765616) of the Employment Relations Amendment Act 2008 (2008 No 106).
 - Subsections (2) and (3) were inserted, as from 1 December 2004, by section [28](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315967) Employment Relations Amendment Act (No 2) 2004 (2004 No 86). *See* section [73](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316478) of that Act for the transitional provisions.
+- Section 67(3): amended, on 1 March 2009, by [section 6](../2008/106-employment-relations-amendment-act-2008.md#DLM1765616) of the Employment Relations Amendment Act 2008 (2008 No 106).
+
+</details>
+
+<a id="DLM1867204"></a>
+
+#### 67A When employment agreement may contain provision for trial period for 90 days or less
+
+(1) An employment agreement containing a trial provision, as defined in subsection (2), may be entered into by an employee, as defined in subsection (3), and an employer as defined in subsection (4).
+
+(2) **Trial provision** means a written provision in an employment agreement that states, or is to the effect, that—
+
+- (a) for a specified period (not exceeding 90 days), starting at the beginning of the employee's employment, the employee is to serve a trial period; and
+- (b) during that period the employer may dismiss the employee; and
+- (c) if the employer does so, the employee is not entitled to bring a personal grievance or other legal proceedings in respect of the dismissal.
+
+(3) **Employee** means an employee who has not been previously employed by the employer.
+
+(4) **Employer** means an employer who, at the beginning of the day on which the employment agreement is entered into, employs fewer than 20 employees.
+
+(5) To avoid doubt, a trial provision may be included in an employment agreement under—
+
+- (a) [section 61(1)(a)](#DLM59142), but subject to section 61(1)(b):
+- (b) [section 63(2)(b)](#DLM59147).
+
+<details><summary>Amendment history</summary>
+
+- Section 67A: inserted, on 1 March 2009, by [section 7](../2008/106-employment-relations-amendment-act-2008.md#DLM1765617) of the Employment Relations Amendment Act 2008 (2008 No 106).
+
+</details>
+
+<a id="DLM1867208"></a>
+
+#### 67B Effect of trial provision under section 67A
+
+(1) This section applies if an employer terminates an employment agreement containing a trial provision under [section 67A](#DLM1867204) by giving the employee notice of the termination before the end of the trial period, whether the termination takes effect before, at, or after the end of the trial period.
+
+(2) An employee whose employment agreement is terminated in accordance with subsection (1) may not bring a personal grievance or legal proceedings in respect of the dismissal.
+
+(3) Neither this section nor a trial provision prevents an employee from bringing a personal grievance or legal proceedings on any of the grounds specified in [section 103(1)(b)](#DLM60322) to (g).
+
+(4) An employee whose employment agreement contains a trial provision is, in all other respects (including access to mediation services), to be treated no differently from an employee whose employment agreement contains no trial provision or contains a trial provision that has ceased to have effect.
+
+(5) Subsection (4) applies subject to the following provisions:
+
+- (a) in observing the obligation in [section 4](#DLM58328) of dealing in good faith with the employee, the employer is not required to comply with section 4(1A)(c) in making a decision whether to terminate an employment agreement under this section; and
+- (b) the employer is not required to comply with a request under [section 120](#DLM60360) that relates to terminating an employment agreement under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 67B: inserted, on 1 March 2009, by [section 7](../2008/106-employment-relations-amendment-act-2008.md#DLM1765617) of the Employment Relations Amendment Act 2008 (2008 No 106).
 
 </details>
 
@@ -9545,7 +9599,7 @@ This Act is the Employment Relations (Breaks, Infant Feeding, and Other Matters)
 
 ### 1 General
 
-This is an eprint of the Employment Relations Act 2000. It incorporates all the amendments to the Act as at 16 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Employment Relations Act 2000. It incorporates all the amendments to the Act as at 1 March 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
