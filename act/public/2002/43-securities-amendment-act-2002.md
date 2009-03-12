@@ -9,9 +9,15 @@ assent: "2002-11-26"
 
 # Securities Amendment Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/43-securities-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/43-securities-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/43/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/43-securities-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/43-securities-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/43/en/2009-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 March 2009
 
 **Assent:** 26 November 2002
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -27,13 +33,19 @@ The Parliament of New Zealand enacts as follows:
 
 #### 2 Commencement
 
-(1) Except as provided in subsection [(2)](#DLM160447), this Act comes into force on 1 December 2002.
+(1) Except as provided in subsection (2), this Act comes into force on 1 December 2002.
 
-(2) Section [25](#DLM161326) comes into force on a date to be appointed by the Governor-General by Order in Council.
+(2) [Section 25](#DLM161326) comes into force on a date to be appointed by the Governor-General by Order in Council.
 
 OIC SR 2009/10 2009-03-12
 
 [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): section 25 brought into force, on 12 March 2009, by the [Securities Amendment Act 2002 Commencement Order 2009](../../../secondary-legislation/pco-drafted/2009/10-securities-amendment-act-2002-commencement-order-2009.md#DLM1827200) (SR 2009/10).
+
+</details>
 
 <a id="DLM160448"></a>
 
@@ -918,6 +930,16 @@ The principal Act is amended by repealing Part [III](https://github.com/joshmcar
 
 Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) of the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) is amended by inserting in the definition of the term unit trust, after the words “whether made before or after the commencement of this Act,”, the words “that is established under New Zealand law and”.
 
-**Legislative history**
+**Notes**
 
-19 November 2002 Divided from Securities Markets and Institutions Bill (Bill 170-2), third reading
+### 1 General
+
+This is an eprint of the Securities Amendment Act 2002. It incorporates all the amendments to the Act as at 12 March 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Securities Amendment Act 2002 Commencement Order 2009](../../../secondary-legislation/pco-drafted/2009/10-securities-amendment-act-2002-commencement-order-2009.md#DLM1827200) (SR 2009/10)
