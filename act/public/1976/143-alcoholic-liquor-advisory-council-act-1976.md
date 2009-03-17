@@ -9,9 +9,15 @@ assent: "1976-12-09"
 
 # Alcohol Advisory Council Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/143-alcoholic-liquor-advisory-council-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/143-alcoholic-liquor-advisory-council-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/143-alcoholic-liquor-advisory-council-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/143/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/143-alcoholic-liquor-advisory-council-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/143-alcoholic-liquor-advisory-council-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/143-alcoholic-liquor-advisory-council-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/143/en/2009-03-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 17 March 2009
 
 **Assent:** 9 December 1976
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Health.
 
@@ -91,17 +97,6 @@ The purpose of this Act is to—
 
 </details>
 
-**Basic unit of liquor** means—
-
-- (a) In relation to beer, fortified wine, and unfortified wine, a litre:
-- (b) In relation to spirits, a litre of alcohol:
-
-<details><summary>Amendment history</summary>
-
-- Basic unit of liquor: paragraph (b) substituted, as from 25 October 1989, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/96-alcoholic-liquor-advisory-council-amendment-act-1989.md) Alcoholic Liquor Advisory Council Amendment Act 1989 (1989 No 96).
-
-</details>
-
 **Beer** means the product of the alcoholic fermentation by yeast of liquid derived from a mash of drinking water and malt grains with hops or their extracts that on analysis is found to contain more than 1.15 percent volume of alcohol
 
 <details><summary>Amendment history</summary>
@@ -126,6 +121,8 @@ The purpose of this Act is to—
 - Chairperson: this definition was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
 
 </details>
+
+**class of liquor** means a class of liquor as identified in the table in the [Schedule](#DLM1913142)
 
 **Collector of Customs** or **Collector**
 
@@ -157,31 +154,6 @@ The purpose of this Act is to—
 
 - Financial year: this definition was amended, as from 21 December 1992, by section [42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) Public Finance Amendment Act 1992 (1992 No 142) by substituting the word “July” for the word “April”.
 - Financial year: this definition was repealed, as from 25 January 2005, by section [200](../2004/115-crown-entities-act-2004.md#DLM331111) Crown Entities Act 2004 (2004 No 115).
-
-</details>
-
-**Fortified wine** means any product that, if imported, would be admissible for the time being under any of the headings 22.04, 22.05, and 22.06 of the Tariff of New Zealand and that exceeds in strength 14 percent alcohol by volume
-
-<details><summary>Amendment history</summary>
-
-- Fortified wine: this definition was inserted, as from 25 October 1989, by section [2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/96-alcoholic-liquor-advisory-council-amendment-act-1989.md) Alcoholic Liquor Advisory Council Amendment Act 1989 (1989 No 96).
-- Fortified wine: this definition was amended, as from 20 August 2000, by section [6(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/25-alcohol-advisory-council-amendment-act-2000.md) Alcohol Advisory Council Amendment Act 2000 (2000 No 25) by omitting the word “Customs”.
-
-</details>
-
-**Fruit wine** means wine manufactured in New Zealand from any product other than grapes
-
-<details><summary>Amendment history</summary>
-
-- Fruit wine: this definition was substituted, as from 25 October 1989, by section [2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/96-alcoholic-liquor-advisory-council-amendment-act-1989.md) Alcoholic Liquor Advisory Council Amendment Act 1989 (1989 No 96).
-
-</details>
-
-**Grape wine** means wine manufactured in New Zealand from grapes
-
-<details><summary>Amendment history</summary>
-
-- Grape wine: this definition was substituted, as from 25 October 1989, by section [2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/96-alcoholic-liquor-advisory-council-amendment-act-1989.md) Alcoholic Liquor Advisory Council Amendment Act 1989 (1989 No 96).
 
 </details>
 
@@ -228,15 +200,11 @@ The purpose of this Act is to—
 
 </details>
 
-**Preceding statistical year** means the latest complete period of 12 consecutive months in respect of which, at any material time, the following information is available to the Minister, that is the total number of litres of beer, spirits, and wine imported into, and manufactured in, New Zealand during that period
-
-<details><summary>Amendment history</summary>
-
-- Preceding statistical year: this definition was amended, as from 13 July 1978, by section 2(3) Alcoholic Liquor Advisory Council Amendment Act 1978 (1978 No 7) by omitting the word “proof”.
-
-</details>
+**preceding statistical year** means the latest complete period of 12 consecutive months in respect of which, at any material time, the following information is available to the Minister, that is the total number of litres of each class of liquor imported into, and manufactured in, New Zealand during that period
 
 **Primary objective**, in relation to the Council, means the primary objective of the Council as set out in section [7](#DLM440210) of this Act
+
+**rate**, when referring to a rate for a class of liquor, means the percentage figure, set out in the fourth column of the table in the [Schedule](#DLM1913142), that is used to calculate the levy for that class of liquor
 
 **Spirits** means ethyl alcohol, whether denatured or not, and any spirituous beverages, including brandy, gin, rum, vodka, whisky, and every other description of spirituous liquor derived from ethyl alcohol
 
@@ -246,14 +214,14 @@ The purpose of this Act is to—
 
 </details>
 
-**Wine** means all products that, if imported, would be admissible for the time being under any of the headings 22.04, 22.05, and 22.06 of the Tariff of New Zealand
+**wine** means the product of the complete or partial fermentation of any fruit (including grapes), vegetable, or honey, and—
 
-<details><summary>Amendment history</summary>
-
-- Wine: this definition was substituted, as from 25 October 1989, by section [2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/96-alcoholic-liquor-advisory-council-amendment-act-1989.md) Alcoholic Liquor Advisory Council Amendment Act 1989 (1989 No 96).
-- Wine: this definition was amended, as from 20 August 2000, by section [6(3)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/25-alcohol-advisory-council-amendment-act-2000.md) Alcohol Advisory Council Amendment Act 2000 (2000 No 25) by omitting the word “Customs”.
-
-</details>
+- (a) includes—
+  - (i) cider, perry, and mead; and
+  - (ii) fortified wines such as sherry, port, and fruit or vegetable-based liquors; but
+- (b) does not include—
+  - (i) beer or spirits; or
+  - (ii) any liquor containing no more than 1.15% volume of alcohol
 
 **Wine Institute's trustee**
 
@@ -272,36 +240,42 @@ The purpose of this Act is to—
 
 </details>
 
-(2) For the purposes of section [26(2)](#DLM440296) of this Act, the number of alcohol units of beer or spirits, or fortified wine, or unfortified wine, imported into or manufactured in New Zealand during any statistical year shall be calculated by multiplying the total number of litres of that class of liquor so imported or manufactured during that year—
-
-- (a) By 3, in the case of beer:
-- (b) By 42, in the case of spirits:
-- (c) By 18, in the case of fortified wine:
-- (d) By 11, in the case of unfortified wine.
+(2) *\[Repealed\]*
 
 (2A) *\[Repealed\]*
 
 (2B) *\[Repealed\]*
 
-(2C) For the purposes of the said section [26(2)](#DLM440296), and of subsection [(2)](#DLM439978) of this section, the total number of litres of spirits manufactured in or imported into New Zealand during any statistical year shall be calculated in accordance with the following formula:
+(2C) *\[Repealed\]*
 
-![Image](143-alcoholic-liquor-advisory-council-act-1976/act_nzl_pub.1976_143_bdy_s.2_ss.2c_eqn.206_gph.207_v1.jpg) Total number of litres =PL x 4/3,
+(2D) For the purposes of [sections 26(2)](#DLM440296) and [28](#DLM440299), where any wine manufactured in New Zealand is sold to another winemaker for blending with other wine, the wine so sold is deemed to be manufactured by the person who blends it, and not by its original maker.
 
-where PL is the total number of proof litres of spirits manufactured in or imported into New Zealand during that statistical year.
+(3) For the purposes of [section 26(2)](#DLM440296), the total number of litres of wine manufactured in New Zealand during any statistical year is deemed to be the same as the total number of litres of wine sold by winemakers during that year.
 
-(2D) For the purposes of sections [26(2)](#DLM440296) and [28](#DLM440299), and of subsection [(2)](#DLM439978) of this section, where any wine manufactured in New Zealand is sold to another winemaker for blending with other wine, the wine so sold is deemed to be manufactured by the person who blends it, and not by its original maker.
+(4) For the purposes of [sections 28](#DLM440299) and [29A](#DLM440306), the total number of litres of wine sold in New Zealand during any financial year is deemed to be the same as the total number of litres of wine sold in New Zealand during the preceding statistical year.
 
-(3) For the purposes of section [26(2)](#DLM440296), and of subsection [(2)](#DLM439978) of this section, the total number of litres of wine manufactured in New Zealand during any statistical year is deemed to be the same as the total number of litres of wine sold by winemakers during that year.
-
-(4) For the purposes of sections [28](#DLM440299) and [29A](#DLM440306), the total number of litres of wine sold in New Zealand during any financial year is deemed to be the same as the total number of litres of wine sold in New Zealand during the preceding statistical year.
+(5) For the purposes of [section 26(2)](#DLM440296) and the [Schedule](#DLM1913142), liquor that is exported from New Zealand during the preceding statistical year is not to be treated as liquor that is imported into or manufactured in New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- Subsections (2A) and (2B) were inserted, as from 13 July 1978, by section 2(6) Alcoholic Liquor Advisory Council Amendment Act 1978 (1978 No 7), and repealed, as from 1 April 1990, by section [230(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) Sale of Liquor Act 1989 (1989 No 63).
-- Subsections (2C) and (2D) were inserted, as from 13 July 1978, by section 2(6) Alcoholic Liquor Advisory Council Amendment Act 1978 (1978 No 7).
+- Section 2(1): **basic unit of liquor**: repealed, on 17 March 2009, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/4-alcohol-advisory-council-amendment-act-2009.md) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+- Section 2(1): **class of liquor**: inserted, on 17 March 2009, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/4-alcohol-advisory-council-amendment-act-2009.md) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+- Section 2(1): **fortified wine**: repealed, on 17 March 2009, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/4-alcohol-advisory-council-amendment-act-2009.md) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+- Section 2(1): **fruit wine**: repealed, on 17 March 2009, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/4-alcohol-advisory-council-amendment-act-2009.md) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+- Section 2(1): **grape wine**: repealed, on 17 March 2009, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/4-alcohol-advisory-council-amendment-act-2009.md) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+- Section 2(1): **preceding statistical year**: amended, on 17 March 2009, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/4-alcohol-advisory-council-amendment-act-2009.md) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+- Preceding statistical year: this definition was amended, as from 13 July 1978, by section 2(3) Alcoholic Liquor Advisory Council Amendment Act 1978 (1978 No 7) by omitting the word “proof”.
+- Section 2(1): **rate**: inserted, on 17 March 2009, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/4-alcohol-advisory-council-amendment-act-2009.md)of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+- Section 2(1): **wine**: substituted, on 17 March 2009, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/4-alcohol-advisory-council-amendment-act-2009.md) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+- Section 2(2): repealed, on 17 March 2009, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/4-alcohol-advisory-council-amendment-act-2009.md) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+- Subsections (2A) and (2B) were repealed, as from 1 April 1990, by section [230(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) Sale of Liquor Act 1989 (1989 No 63).
+- Section 2(2C): repealed, on 17 March 2009, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/4-alcohol-advisory-council-amendment-act-2009.md) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
 - Subsections (2D) and (3) were substituted, as from 1 January 2004, by section [124(1)](../2003/114-wine-act-2003.md#DLM223292) Wine Act 2003 (2003 No 114).
+- Section 2(2D): amended, on 17 March 2009, by [section 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/4-alcohol-advisory-council-amendment-act-2009.md) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+- Section 2(3): amended, on 17 March 2009, by [section 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/4-alcohol-advisory-council-amendment-act-2009.md) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
 - Subsection (4) was inserted, as from 9 December 1977, by section 2 Alcoholic Liquor Advisory Council Amendment Act 1977 (1977 No 78). The proviso was inserted, as from 13 July 1978, by section 2(7) Alcoholic Advisory Council Amendment Act 1978 (1978 No 7).
 - Subsection (4) was substituted, as from 1 January 2004, by section [124(1)](../2003/114-wine-act-2003.md#DLM223292) Wine Act 2003 (2003 No 114).
+- Section 2(5): added, on 17 March 2009, by [section 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/4-alcohol-advisory-council-amendment-act-2009.md) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
 
 </details>
 
@@ -805,44 +779,54 @@ All fees, salaries, allowances, and other expenditure payable or incurred under 
 
 <a id="DLM440296"></a>
 
-#### 26 Minister to fix proportion of aggregate levy figure to be borne by various classes of liquor
+#### 26 Minister to determine amounts of levy for each class of liquor
 
-(1) Having assessed the aggregate levy figure in respect of any financial year under section [25](#DLM440292) of this Act, the Minister shall, in accordance with subsection [(2)](#DLM440296) of this section, determine the proportion of the aggregate levy figure that is to be borne for that year by each of the following classes of liquor:
+(1) After assessing the aggregate levy figure in respect of any financial year, the Minister must determine, in accordance with subsection (2), the amounts of the levies payable under [section 28](#DLM440299), in respect of each class of liquor, in order to yield an amount equivalent to the aggregate levy figure.
 
-- (a) Beer:
-- (b) Spirits:
-- (c) Fortified wine:
-- (d) Unfortified wine.
+(2) The process for determining the amounts of levy is as follows:
 
-(2) In every financial year the proportion of the aggregate levy figure that is to be borne by each of those classes of liquor shall be fixed by the Minister in the same ratio as the number of alcohol units of that class of liquor imported into or manufactured in New Zealand during the preceding statistical year bears to the total number of alcohol units of all those classes of liquor imported into or manufactured in New Zealand during that statistical year.
+- (a) *Step 1*—for each class of liquor, determine the total number of litres of that class of liquor that was imported into or manufactured in New Zealand during the preceding statistical year:
+- (b) *Step 2*—for each class of liquor, multiply the result of step 1 by the appropriate rate, as set out in the table in the [Schedule](#DLM1913142). This gives the (nominal) total number of litres of alcohol for each class of liquor:
+- (c) *Step 3*—for each class of liquor, divide the number of litres of alcohol for that class by the total number of litres of alcohol for all classes. This gives the proportion of the aggregate levy figure that is to be borne by that class of liquor in the next financial year:
+- (d) *Step 4*—for each class of liquor, multiply the result of step 3 by the aggregate levy figure. This gives the amount of levy to be borne by each class of liquor in the next financial year:
+- (e) *Step 5*—for each class of liquor, divide the result of step 4 by the result of step 1. This gives the amount of levy payable on each litre of liquor of that class in the next financial year.
 
-(3) Notwithstanding anything in subsection [(2)](#DLM440296) of this section, no liquor that was exported from New Zealand during the preceding statistical year shall be taken into account for the purposes of that subsection.
+(3) If a rate for a class of liquor is described in the table in the [Schedule](#DLM1913142) as a variable rate, the Minister must—
+
+- (a) determine the rate to be applied to that class of liquor; and
+- (b) in making that determination, use the method for determining variable rates that is described in the [Schedule](#DLM1913142).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was inserted, as from 9 December 1977, by section 5 Alcoholic Liquor Advisory Council Amendment Act 1977 (1977 No 78).
+- Section 26: substituted, on 17 March 2009, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/4-alcohol-advisory-council-amendment-act-2009.md) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
 
 </details>
 
 <a id="DLM440298"></a>
 
-#### 27 Minister to fix rate of levy payable in respect of various classes of liquor
+#### 27 Rate of levy fixed by Order in Council
 
-(1) Having assessed the proportion of the aggregate levy figure to be borne in any financial year by each of the classes of liquor referred to in section [26](#DLM440296) of this Act in accordance with the provisions of that section, the Minister shall, by notice in the *Gazette*, and in accordance with the provisions of subsection [(2)](#DLM440298) of this section, fix the rate at which the levy imposed by section [28](#DLM440299) of this Act is to be payable on each basic unit of liquor of each such class.
+(1) The Governor-General may, by Order in Council, fix for the next financial year, by reference to each class of liquor, the amount of levy payable under [section 28](#DLM440299).
 
-(2) In respect of every financial year the Minister shall fix the rate of the levy payable in respect of each class of liquor as the rate that, in the opinion of the Minister, is likely to yield, during that financial year, an amount equal to the proportion of the aggregate levy figure to be borne, pursuant to section [26](#DLM440296) of this Act, by that class of liquor.
+(2) The amount of levy for each class of liquor must be as determined by the Minister in accordance with [section 26(2)](#DLM440296).
+
+(3) If a rate for a class of liquor is described in the table in the [Schedule](#DLM1913142) as a variable rate, the Order in Council must identify the rate determined by the Minister under [section 26(3)](#DLM440296) and used for the purpose of section 26(2).
+
+<details><summary>Amendment history</summary>
+
+- Section 27: substituted, on 17 March 2009, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/4-alcohol-advisory-council-amendment-act-2009.md) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+
+</details>
 
 <a id="DLM440299"></a>
 
 #### 28 Levies payable by importers and manufacturers of liquor
 
-(1) In every financial year there shall be payable by every person who—
+(1) In every financial year a levy of the amount set by Order in Council made under [section 27](#DLM440298) is payable by every person who—
 
-- (a) Enters for home consumption in New Zealand any imported liquor of any of the classes referred to in section [26](#DLM440296) of this Act; or
-- (b) Manufactures in New Zealand any beer or spirits; or
-- (c) Sells any fortified wine or unfortified wine manufactured by that person in New Zealand,—
-
-a levy at the rate for the time being fixed by the Minister in accordance with section [27](#DLM440298) of this Act.
+- (a) enters for home consumption (as that expression is used in the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) any imported liquor that contains more than 1.15% volume of alcohol; or
+- (b) manufactures in New Zealand any beer or spirits; or
+- (c) sells any wine manufactured by that person in New Zealand.
 
 (2) Notwithstanding anything in subsection [(1)](#DLM440299) of this section, no levy shall be payable under this Act in respect of any liquor that is not subject to or is exempt from Customs duty under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
 
@@ -853,6 +837,7 @@ a levy at the rate for the time being fixed by the Minister in accordance with s
 <details><summary>Amendment history</summary>
 
 - Section 28 was substituted, as from 25 October 1989, by section [9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/96-alcoholic-liquor-advisory-council-amendment-act-1989.md) Alcoholic Liquor Advisory Council Amendment Act 1989 (1989 No 96).
+- Section 28(1): substituted, on 17 March 2009, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/4-alcohol-advisory-council-amendment-act-2009.md) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
 - Subsection (2) was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27) by substituting the words “the Customs and Excise Act 1996” for the words “any of the Customs Acts”.
 - Subsection (3) was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27) by substituting the words “the Customs and Excise Act 1996” for the words “any of the Customs Acts”.
 - Subsection (4) was substituted, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27).
@@ -1037,11 +1022,24 @@ Where, pursuant to the terms of any will or other instrument creating a trust, a
 
 #### 39 Regulations
 
-The Governor-General may from time to time by Order in Council make regulations for all or any of the following purposes:
+(1) The Governor-General may from time to time by Order in Council make regulations for all or any of the following purposes:
 
 - (a) Providing for returns to be made by persons importing into or manufacturing in New Zealand any liquor, or any class or kind of liquor, for the purpose of ascertaining the amount of any levy payable under this Act, and providing for the verification of such returns:
+- (ba) amending or replacing the table in the [Schedule](#DLM1913142), and amending, omitting, or reinserting the description of the method for determining variable rates:
 - (b) Exempting any person or class of persons from paying any levy that would otherwise be payable under this Act in any case where the cost of assessing or collecting the levy exceeds the amount payable by way of the levy:
 - (c) Providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for the due administration thereof.
+
+(2) Regulations under subsection (1)(ba) may be made only—
+
+- (a) for the purpose of aligning the rates for classes of liquor under this Act with the classification system applied to alcoholic beverages under Part B of [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996; and
+- (b) after consultation with the Minister of Customs.
+
+<details><summary>Amendment history</summary>
+
+- Section 39(1)(ba): inserted, on 17 March 2009, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/4-alcohol-advisory-council-amendment-act-2009.md) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+- Section 39(2): added, on 17 March 2009, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/4-alcohol-advisory-council-amendment-act-2009.md) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+
+</details>
 
 <a id="DLM440348"></a>
 
@@ -1054,3 +1052,70 @@ The Governor-General may from time to time by Order in Council make regulations 
 </details>
 
 *\[Repealed\]*
+
+<a id="DLM1913142"></a>
+
+## Schedule Classes of liquor and rates for each class
+
+[s 2(1)](#DLM439978)
+
+<details><summary>Amendment history</summary>
+
+- Schedule: added, on 17 March 2009, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/4-alcohol-advisory-council-amendment-act-2009.md) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+
+</details>
+
+| **Class** | **Legal definition of class**<br>*Liquor which, if imported, would be classified within the following tariff items* | **Indicative description**<br>*Percentage of alcohol by volume in most items in class* | **Rate** |
+| --- | --- | --- | --- |
+| A | 2203.00.12, 2206.00.37, 2208.70.30, 2208.90.56 | More than 1.15% but not more than 2.5% | 1.5% |
+| B | 2203.00.22, 2203.00.31, 2203.00.39, 2206.00.47, 2208.70.40, 2208.90.60 | More than 2.5% but not more than 6% | Variable |
+| C | 2206.00.57, 2208.70.50, 2208.90.67 | More than 6% but not more than 9% | 8% |
+| D | 2204.10.01, 2204.10.18, 2204.21.18, 2204.29.18, 2205.10.19, 2205.10.38, 2205.90.19, 2205.90.38, 2206.00.08, 2206.00.68, 2208.70.60, 2208.90.79 | More than 9% but not more than 14% | 10% |
+| E | 2204.21.13, 2204.29.13, 2205.10.12, 2205.10.33, 2205.90.12, 2205.90.33, 2206.00.17, 2206.00.78, 2208.70.71, 2208.90.06, 2208.90.88 | More than 14% but not more than 23% | Variable |
+| F | 2206.00.28, 2206.00.89, 2208.20.04, 2208.20.08, 2208.20.19, 2208.20.29, 2208.30.04, 2208.30.08, 2208.30.19, 2208.40.04, 2208.40.08, 2208.40.19, 2208.50.04, 2208.50.08, 2208.50.19, 2208.60.19, 2208.60.29, 2208.60.99, 2208.70.80, 2208.90.08, 2208.90.48, 2208.90.99 | More than 23% | Variable |
+
+<a id="DLM1913144"></a>
+
+###### Method for determining variable rates
+
+For a given financial year, the variable rate for a class is the average alcohol content by volume of all the liquor of that class that was imported into or manufactured in New Zealand in the preceding statistical year.
+
+**Alcohol Advisory Council Amendment Act 2009**
+
+2009-03-16
+
+see section 2
+
+<a id="DLM1913156"></a>
+
+#### 1 Title
+
+This Act is the Alcohol Advisory Council Amendment Act 2009.
+
+<a id="DLM1913157"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+## Part 2 Transitional provision
+
+<a id="DLM1913158"></a>
+
+#### 9 Transitional provision
+
+Section 28(1) of the principal Act, as in force immediately before the commencement of this Act, continues to apply with respect to the whole of the financial year to which the last *Gazette* notice given under section 27(1) of the principal Act (as in force immediately before the commencement of this Act) applies.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Alcohol Advisory Council Act 1976. It incorporates all the amendments to the Act as at 17 March 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Alcohol Advisory Council Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/4-alcohol-advisory-council-amendment-act-2009.md) (2009 No 4)
