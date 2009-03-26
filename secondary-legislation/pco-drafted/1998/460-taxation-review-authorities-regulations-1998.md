@@ -10,17 +10,27 @@ gazetted: "1998-12-22"
 
 # Taxation Review Authorities Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/460/en/2008-05-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/460/en/2009-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 May 2008
+**Version as at:** 26 March 2009
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Michael Hardie Boys, Governor-General
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+**Order in Council**
 
-These regulations are administered in the Inland Revenue Department.
+At Wellington this 18th day of December 1998
 
-PURSUANT to section [30](../../../act/public/1994/165-taxation-review-authorities-act-1994.md#DLM348338) of the [Taxation Review Authorities Act 1994](../../../act/public/1994/165-taxation-review-authorities-act-1994.md#DLM347443), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
+Present:<br>The Right Hon Jenny Shipley presiding in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Inland Revenue Department.
+
+Pursuant to [section 30](../../../act/public/1994/165-taxation-review-authorities-act-1994.md#DLM348338) of the Taxation Review Authorities Act 1994, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
+
+**Regulations**
 
 <a id="DLM271859"></a>
 
@@ -40,61 +50,61 @@ PURSUANT to section [30](../../../act/public/1994/165-taxation-review-authoritie
 
 In these regulations, unless the context otherwise requires,—
 
-**Appeal** means a proceeding before an Authority under the Inland Revenue Department Act 1974 for the determination of an objection to an assessment of tax or duty or to a decision or determination of the Commissioner of Inland Revenue
+**appeal** means a proceeding before an Authority under the Inland Revenue Department Act 1974 for the determination of an objection to an assessment of tax or duty or to a decision or determination of the Commissioner of Inland Revenue
 
 **Authority** means a Taxation Review Authority
 
-**Challenge** means proceedings brought under Part [8A](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355922) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342) challenging a disputable decision
+**challenge** means proceedings brought under [Part 8A](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355922) of the Tax Administration Act 1994 challenging a disputable decision
 
 **Commissioner** means the Commissioner of Inland Revenue appointed or deemed to have been appointed under the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342); and includes any person for the time being authorised to exercise or perform any of the powers, duties, or functions of the Commissioner
 
-**Commissioner's statement of position** means the statement of position that the Commissioner issues under section [89M](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353308) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342) pursuant to a disclosure notice; and includes any additional information the Commissioner provides in respect of the statement under section [89M](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353308) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342) pursuant to a disclosure notice; and includes any additional information the Commissioner provides in respect of the statement under section [89M(8)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353308) or section [89M(11)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353308) of that Act
+**Commissioner's statement of position** means the statement of position that the Commissioner issues under [section 89M](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353308) of the Tax Administration Act 1994 pursuant to a disclosure notice; and includes any additional information the Commissioner provides in respect of the statement under section 89M of the Tax Administration Act 1994 pursuant to a disclosure notice; and includes any additional information the Commissioner provides in respect of the statement under section 89M(8) or section 89M(11) of that Act
 
-**Disclosure notice** means a disclosure notice issued by the Commissioner to a disputant under section [89M](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353308) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342)
+**disclosure notice** means a disclosure notice issued by the Commissioner to a disputant under [section 89M](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353308) of the Tax Administration Act 1994
 
-**disputable decision** has the meaning given to it by section [3](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348353) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342)
+**disputable decision** has the meaning given to it by [section 3](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
 
-<details><summary>Amendment history</summary>
+**disputant** means a person—
 
-- disputable decision: this definition was substituted, as from 1 April 2005, by section [165](../../../act/public/2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326468) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-
-</details>
-
-**Disputant** means a person—
-
-- (a) Who may issue a notice of proposed adjustment to the Commissioner; or
-- (b) To whom the Commissioner issues a notice of proposed adjustment or an assessment; or
-- (c) Who may challenge a disputable decision—
+- (a) who may issue a notice of proposed adjustment to the Commissioner; or
+- (b) to whom the Commissioner issues a notice of proposed adjustment or an assessment; or
+- (c) who may challenge a disputable decision—
 
 under a tax law
 
-**Disputant's statement of position** means the statement of position that a disputant provides under section [89M(6)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353308) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342) in response to a disclosure notice; and includes any additional information the disputant provides in respect of the statement under section [89M(11)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353308)
+**disputant's statement of position** means the statement of position that a disputant provides under [section 89M(6)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353308) of the Tax Administration Act 1994 in response to a disclosure notice; and includes any additional information the disputant provides in respect of the statement under section 89M(11)
 
-**Inland Revenue Acts** means the Acts specified in the [Schedule](../../../act/public/1994/166-tax-administration-act-1994.md#DLM359333) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342); and includes any Acts (whether repealed or not) that, before the commencement of that Act, were specified in Schedule 1 of the Inland Revenue Department Act 1974
+**Inland Revenue Acts** means the Acts specified in the [Schedule](../../../act/public/1994/166-tax-administration-act-1994.md#DLM359333) of the Tax Administration Act 1994; and includes any Acts (whether repealed or not) that, before the commencement of that Act, were specified in Schedule 1 of the Inland Revenue Department Act 1974
 
-**Interlocutory application** means an application to the Authority in any challenge or objection for an order relating to a matter of procedure; and includes an application for a rehearing under section [20(2)](../../../act/public/1994/165-taxation-review-authorities-act-1994.md#DLM348307) of the [Taxation Review Authorities Act 1994](../../../act/public/1994/165-taxation-review-authorities-act-1994.md#DLM347443) and an application to review an order made, or a direction given, on any interlocutory application
+**interlocutory application** means an application to the Authority in any challenge or objection for an order relating to a matter of procedure; and includes an application for a rehearing under [section 20(2)](../../../act/public/1994/165-taxation-review-authorities-act-1994.md#DLM348307) of the Taxation Review Authorities Act 1994 and an application to review an order made, or a direction given, on any interlocutory application
 
-**Notice of claim** means a document in the form prescribed by regulation [7](#DLM272204) for filing a challenge in the general jurisdiction or small claims jurisdiction of an Authority
+**notice of claim** means a document in the form prescribed by [regulation 7](#DLM272204) for filing a challenge in the general jurisdiction or small claims jurisdiction of an Authority
 
-**Notice of proposed adjustment** means a notice of proposed adjustment issued by the Commissioner under section [89B](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353143) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342) or by the disputant under section [89D](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353160) of that Act
+**notice of proposed adjustment** means a notice of proposed adjustment issued by the Commissioner under [section 89B](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353143) of the Tax Administration Act 1994 or by the disputant under [section 89D](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353160) of that Act
 
-**Objector** means the person by whom any objection to an assessment of tax or duty or to a decision or determination of the Commissioner of Inland Revenue has been made
+**objector** means the person by whom any objection to an assessment of tax or duty or to a decision or determination of the Commissioner of Inland Revenue has been made
 
 **Registrar** means a Registrar or Deputy Registrar of an Authority
 
-**Response notice** means a response notice issued under section [89G](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353182) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342)
+**response notice** means a response notice issued under [section 89G](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353182) of the Tax Administration Act 1994
 
-**Tax law** means—
+**tax law** means—
 
-- (a) A provision of the Inland Revenue Acts or an Act that an Inland Revenue Act replaces:
-- (b) An Order in Council or a regulation made under another tax law:
-- (c) A non-disputable decision:
-- (d) In relation to an obligation to provide a tax return or a tax form, a provision of the Accident Rehabilitation and Compensation Insurance Act 1992 or a regulation made under that Act:
+- (a) a provision of the Inland Revenue Acts or an Act that an Inland Revenue Act replaces:
+- (b) an Order in Council or a regulation made under another tax law:
+- (c) a non-disputable decision:
+- (d) in relation to an obligation to provide a tax return or a tax form, a provision of the Accident Rehabilitation and Compensation Insurance Act 1992 or a regulation made under that Act
 
-**Working day** means any day except—
+**working day** means any day except—
 
-- (a) A Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
-- (b) A day in the period commencing on 20 December in each year and ending on 15 January in the next succeeding year.
+- (a) a Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
+- (b) a day in the period commencing on 20 December in each year and ending on 15 January in the next succeeding year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2 **disputable decision**: substituted, on 1 April 2005, by [section 165](../../../act/public/2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326468) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+
+</details>
 
 <a id="DLM271899"></a>
 
@@ -102,8 +112,8 @@ under a tax law
 
 A person may bring proceedings before an Authority—
 
-- (a) Under Part [8](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355624) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342) (which relates to objections) by serving a notice of the objector's points of objection; or
-- (b) Under Part [8A](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355922) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342) (which relates to challenges) by filing a notice of claim.
+- (a) under [Part 8](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355624) of the Tax Administration Act 1994 (which relates to objections) by serving a notice of the objector's points of objection; or
+- (b) under [Part 8A](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355922) of the Tax Administration Act 1994 (which relates to challenges) by filing a notice of claim.
 
 <a id="DLM272200"></a>
 
@@ -131,7 +141,7 @@ The parties to a challenge are the disputant and the Commissioner.
 
 #### 7 Form
 
-(1) A notice of claim filed in either the general jurisdiction or the small claims jurisdiction must be in form 1 in the [Schedule](#DLM272241).
+(1) A notice of claim filed in either the general jurisdiction or the small claims jurisdiction must be in [form 1](#DLM272242) of the Schedule.
 
 (2) Variations to the notice of claim may be made if required by the circumstances of the challenge.
 
@@ -141,15 +151,15 @@ The parties to a challenge are the disputant and the Commissioner.
 
 (1) A notice of claim must contain,—
 
-- (a) If the Commissioner issued a disclosure notice relating to the disputable decision being challenged,—
-  - (i) The Commissioner's statement of position; and
-  - (ii) The disputant's statement of position; and
-  - (iii) Any written notice by the Commissioner of the disputable decision and the reasons for the disputable decision; and
-  - (iv) The disputant's address for service; or
-- (b) In any other case,—
-  - (i) Any written notice by the Commissioner of the disputable decision and the reasons for the disputable decision; and
-  - (ii) Such information as the disputant would have had to include in the disputant's statement of position, had such a disclosure notice been served; and
-  - (iii) The disputant's address for service.
+- (a) if the Commissioner issued a disclosure notice relating to the disputable decision being challenged,—
+  - (i) the Commissioner's statement of position; and
+  - (ii) the disputant's statement of position; and
+  - (iii) any written notice by the Commissioner of the disputable decision and the reasons for the disputable decision; and
+  - (iv) the disputant's address for service; or
+- (b) in any other case,—
+  - (i) any written notice by the Commissioner of the disputable decision and the reasons for the disputable decision; and
+  - (ii) such information as the disputant would have had to include in the disputant's statement of position, had such a disclosure notice been served; and
+  - (iii) the disputant's address for service.
 
 (2) The disputant must, within 10 working days of filing the notice of claim, serve a copy on the Commissioner.
 
@@ -157,7 +167,16 @@ The parties to a challenge are the disputant and the Commissioner.
 
 #### 9 Filing
 
-A disputant must file 3 copies of a notice of claim with the Registrar of the Authority by delivering them to the Taxation Review Authority, Tribunals Division, Department for Courts, 5th Floor, District Court Building, 49 Balance Street, Wellington, or by posting to the Taxation Review Authority, Tribunals Division, Department for Courts, PO Box 5027, Wellington.
+A disputant must file 3 copies of a notice of claim with the Registrar of the Authority by—
+
+- (a) delivering them to the Taxation Review Authority at the offices of the Tribunals Unit, AMP Building, 86 Customhouse Quay, Wellington; or
+- (b) posting them to the Taxation Review Authority, Tribunals Unit, Private Bag 32001, Wellington 6146.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9: substituted, on 26 March 2009, by [regulation 4](../2009/31-taxation-review-authorities-amendment-regulations-2009.md#DLM1837807) of the Taxation Review Authorities Amendment Regulations 2009 (SR 2009/31).
+
+</details>
 
 <a id="DLM272207"></a>
 
@@ -188,7 +207,7 @@ The disputant must pay a filing fee of $400 to the Registrar at the time of fili
 
 - (a) the disputant has been granted legal aid in respect of the matter for which the fee is payable; or
 - (b) the disputant has not been granted legal aid in respect of the matter for which the fee is payable and the disputant—
-  - (i) is dependent for the payment of his or her living expenses on a benefit of a kind specified in any of paragraphs (a) to (e), or (j) of the definition of **income-tested benefit** in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
+  - (i) is dependent for the payment of his or her living expenses on a benefit of a kind specified in any of paragraphs (a) to (e), or (j) of the definition of income-tested benefit in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
   - (ii) is wholly dependent for the payment of his or her living expenses on New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran's pension under the [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md); or
   - (iii) would otherwise suffer undue financial hardship if he or she paid the fee.
 
@@ -268,8 +287,8 @@ The disputant must pay a filing fee of $400 to the Registrar at the time of fili
 
 (2) The notice of defence must be filed and served by the Commissioner,—
 
-- (a) In the case of a challenge in the general jurisdiction, within 40 working days of service of the notice of claim; or
-- (b) In the case of a challenge in the small claims jurisdiction, within 20 working days of service of the notice of claim.
+- (a) in the case of a challenge in the general jurisdiction, within 40 working days of service of the notice of claim; or
+- (b) in the case of a challenge in the small claims jurisdiction, within 20 working days of service of the notice of claim.
 
 <a id="DLM272209"></a>
 
@@ -279,25 +298,25 @@ The disputant must pay a filing fee of $400 to the Registrar at the time of fili
 
 (2) A party to a challenge in the small claims jurisdiction of an Authority may not make an interlocutory application, except as follows:
 
-- (a) The Commissioner may apply to the Authority to transfer a challenge to the general jurisdiction of the Authority under section [138N(2)(a)(i)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355994) or section [138O(1)(e)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355996) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342):
-- (b) Either party may apply to the Authority for a rehearing under section [20(2)](../../../act/public/1994/165-taxation-review-authorities-act-1994.md#DLM348307) of the [Taxation Review Authorities Act 1994](../../../act/public/1994/165-taxation-review-authorities-act-1994.md#DLM347443), which relates to the determination or dismissal of proceedings in the absence of a party.
+- (a) the Commissioner may apply to the Authority to transfer a challenge to the general jurisdiction of the Authority under [section 138N(2)(a)(i)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355994) or [section 138O(1)(e)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355996) of the Tax Administration Act 1994:
+- (b) either party may apply to the Authority for a rehearing under [section 20(2)](../../../act/public/1994/165-taxation-review-authorities-act-1994.md#DLM348307) of the Taxation Review Authorities Act 1994, which relates to the determination or dismissal of proceedings in the absence of a party.
 
 (3) The applicant must file a written application with the Registrar and serve a copy on the other party.
 
-(4) Subclause [(3)](#DLM272209) does not apply to the issue of a notice to admit facts or the issue of a witness summons.
+(4) Subclause (3) does not apply to the issue of a notice to admit facts or the issue of a witness summons.
 
-(5) An applicant for an order directing a party to supply further information to the applicant must satisfy the Authority that the order is justified in the circumstances and in light of the purposes of Part [4](../../../act/public/1994/166-tax-administration-act-1994.md#DLM352408) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342).
+(5) An applicant for an order directing a party to supply further information to the applicant must satisfy the Authority that the order is justified in the circumstances and in light of the purposes of [Part 4](../../../act/public/1994/166-tax-administration-act-1994.md#DLM352408) of the Tax Administration Act 1994.
 
-(6) Subclause [(5)](#DLM272209) is subject to section [138G](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355961) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342).
+(6) Subclause (5) is subject to [section 138G](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355961) of the Tax Administration Act 1994.
 
 <a id="DLM272210"></a>
 
 #### 13 Personal service
 
-Every notice, application, or other document required by these regulations to be served under this Part or Part [3](#DLM272211) must be served,—
+Every notice, application, or other document required by these regulations to be served under this Part or [Part 3](#DLM272211) must be served,—
 
-- (a) In the case of service on the Commissioner, by personally delivering the document to the Director, Litigation Management, at the offices of the Litigation Management Unit, 8 Gilmer Terrace, Wellington; or
-- (b) In the case of service on the disputant, by personally delivering the document to the disputant.
+- (a) in the case of service on the Commissioner, by personally delivering the document to the Director, Litigation Management, at the offices of the Litigation Management Unit, 8 Gilmer Terrace, Wellington; or
+- (b) in the case of service on the disputant, by personally delivering the document to the disputant.
 
 <details><summary>Amendment history</summary>
 
@@ -319,7 +338,7 @@ This Part applies to a challenge filed in the small claims jurisdiction of an Au
 
 #### 15 Transfer to general jurisdiction
 
-If an Authority transfers a challenge to the general jurisdiction of the Authority under section [138N](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355994) or section [138O](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355996) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342), the Authority may at that time make any order concerning the conduct of the challenge that it could make at a directions hearing for a challenge filed in the general jurisdiction of the Authority.
+If an Authority transfers a challenge to the general jurisdiction of the Authority under [section 138N](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355994) or section [138O](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355996) of the Tax Administration Act 1994, the Authority may at that time make any order concerning the conduct of the challenge that it could make at a directions hearing for a challenge filed in the general jurisdiction of the Authority.
 
 <a id="DLM272214"></a>
 
@@ -331,7 +350,7 @@ If the parties consent, an Authority may determine a challenge on the basis of t
 
 #### 17 Hearing on oral evidence
 
-(1) If regulation [16](#DLM272214) does not apply, the Registrar must appoint a time and place for hearing the challenge, having due regard to the convenience of the parties.
+(1) If [regulation 16](#DLM272214) does not apply, the Registrar must appoint a time and place for hearing the challenge, having due regard to the convenience of the parties.
 
 (2) The Registrar must give reasonable notice to the parties of the time and place for hearing the challenge.
 
@@ -341,33 +360,33 @@ If the parties consent, an Authority may determine a challenge on the basis of t
 
 (1) A decision of an Authority acting in its small claims jurisdiction must be based on—
 
-- (a) Tax laws and relevant case authorities, excluding a decision by an Authority in its small claims jurisdiction; and
-- (b) Any other legal principles that the Authority considers appropriate.
+- (a) tax laws and relevant case authorities, excluding a decision by an Authority in its small claims jurisdiction; and
+- (b) any other legal principles that the Authority considers appropriate.
 
 (2) An Authority acting in its small claims jurisdiction must endeavour to—
 
-- (a) Give a decision orally at the end of the hearing and issue a written minute as soon as practicable after the hearing; or
-- (b) Issue a written decision as soon as practicable after the hearing.
+- (a) give a decision orally at the end of the hearing and issue a written minute as soon as practicable after the hearing; or
+- (b) issue a written decision as soon as practicable after the hearing.
 
 (3) The decision of an Authority acting in its small claims jurisdiction may contain—
 
-- (a) A brief summary of the facts; and
-- (b) The relevant tax laws; and
-- (c) The relevant legal issues; and
-- (d) The Authority's reasoning in reaching its decision.
+- (a) a brief summary of the facts; and
+- (b) the relevant tax laws; and
+- (c) the relevant legal issues; and
+- (d) the Authority's reasoning in reaching its decision.
 
 (4) An Authority is not required to publish or authorise the publication of details of any challenge brought before the Authority in its small claims jurisdiction or any decision of a challenge given by the Authority in that jurisdiction.
 
 (5) A determination of a challenge by an Authority acting in its small claims jurisdiction may not be—
 
-- (a) Appealed; or
-- (b) Cited as a precedent in any proceedings or for any other purpose.
+- (a) appealed; or
+- (b) cited as a precedent in any proceedings or for any other purpose.
 
-(6) In subclause [(5)](#DLM272216), **precedent** means a decision of the Authority that affects or may affect the outcome of a separate and unrelated dispute between the Commissioner and a taxpayer other than the disputant.
+(6) In subclause (5), **precedent** means a decision of the Authority that affects or may affect the outcome of a separate and unrelated dispute between the Commissioner and a taxpayer other than the disputant.
 
 <details><summary>Amendment history</summary>
 
-- Subclause (6) was inserted, as from 21 December 2004, by section [166](../../../act/public/2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326471) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005.
+- Regulation 18(6): added, on 21 December 2004, by [section 166(1)](../../../act/public/2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326471) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
 
@@ -387,9 +406,9 @@ The parties to an appeal are the objector and the Commissioner.
 
 (1) The points of objection must state with sufficient particularity so as to fairly inform the Commissioner and the Authority of—
 
-- (a) The facts relied on; and
-- (b) The propositions of law (if any) relied on; and
-- (c) The issues the objector considers require to be determined.
+- (a) the facts relied on; and
+- (b) the propositions of law (if any) relied on; and
+- (c) the issues the objector considers require to be determined.
 
 (2) Copies of any documents on which the objector intends to rely must be annexed to the points of objection, except where the documents are numerous, in which case a list of those documents may be annexed instead of copies of the actual documents.
 
@@ -401,14 +420,14 @@ The parties to an appeal are the objector and the Commissioner.
 
 (2) Service must be within 60 working days after—
 
-- (a) The date the objector gives notice; or
-- (b) If either of the parties has unsuccessfully sought to have the objection referred directly to the High Court, the date specified in subclause [(3)](#DLM272222).
+- (a) the date the objector gives notice; or
+- (b) if either of the parties has unsuccessfully sought to have the objection referred directly to the High Court, the date specified in subclause (3).
 
-(3) If subclause [(2)(b)](#DLM272222) applies, the date referred to in that subclause is,—
+(3) If subclause (2)(b) applies, the date referred to in that subclause is,—
 
-- (a) In the case where the objector sought referral of the objection to the High Court, the date on which the objector gave notice in writing to the Commissioner desiring the stating of a case for the High Court; or
-- (b) In the case where the Commissioner sought direct referral of the objection to the High Court, a date agreed between the Commissioner and the objector (being a date not earlier than that on which the Commissioner notified the objector of the Commissioner's intention to seek referral to the High Court); or
-- (c) Such other date specified by the High Court when declining leave for the objection to be heard and determined by that Court.
+- (a) in the case where the objector sought referral of the objection to the High Court, the date on which the objector gave notice in writing to the Commissioner desiring the stating of a case for the High Court; or
+- (b) in the case where the Commissioner sought direct referral of the objection to the High Court, a date agreed between the Commissioner and the objector (being a date not earlier than that on which the Commissioner notified the objector of the Commissioner's intention to seek referral to the High Court); or
+- (c) such other date specified by the High Court when declining leave for the objection to be heard and determined by that court.
 
 (4) If the objector fails to serve the points of objection on the Commissioner within 60 working days, or within such further period as may be allowed, the objection is deemed to be withdrawn.
 
@@ -420,21 +439,21 @@ The parties to an appeal are the objector and the Commissioner.
 
 (2) The case must comprise of—
 
-- (a) A notice in the prescribed form containing—
-  - (i) Particulars of the assessment made by the Commissioner to which the objection has been made; and
-  - (ii) The grounds of objection given by the objector; and
-  - (iii) The question for the determination of the Authority; and
-- (b) The points of objection served by the objector; and
-- (c) A notice in the prescribed form stating—
-  - (i) Any further facts which the Commissioner considers are relevant to the issues to be determined by the Authority; and
-  - (ii) The issues which the Commissioner requires to be determined by the Authority.
+- (a) a notice in the prescribed form containing—
+  - (i) particulars of the assessment made by the Commissioner to which the objection has been made; and
+  - (ii) the grounds of objection given by the objector; and
+  - (iii) the question for the determination of the Authority; and
+- (b) the points of objection served by the objector; and
+- (c) a notice in the prescribed form stating—
+  - (i) any further facts which the Commissioner considers are relevant to the issues to be determined by the Authority; and
+  - (ii) the issues which the Commissioner requires to be determined by the Authority.
 
 (3) The case must be filed, together with 1 copy, with the Registrar.
 
-(4) If the Commissioner fails to file a case within the time specified in subclause [(1)](#DLM272223), or within such further time as may be allowed, the objector may apply to the Authority for an order directing the Commissioner to allow the objector's objection, and the Authority—
+(4) If the Commissioner fails to file a case within the time specified in subclause (1), or within such further time as may be allowed, the objector may apply to the Authority for an order directing the Commissioner to allow the objector's objection, and the Authority—
 
-- (a) Must make such an order accordingly, unless it is satisfied that there are reasonable grounds for the failure to file the case:
-- (b) May, if it refuses to make such an order, make such other orders as in the circumstances it thinks fit, whether relating to the filing of the case, or otherwise.
+- (a) must make such an order accordingly, unless it is satisfied that there are reasonable grounds for the failure to file the case:
+- (b) may, if it refuses to make such an order, make such other orders as in the circumstances it thinks fit, whether relating to the filing of the case, or otherwise.
 
 (5) The contents of the case are not conclusive as to the matters contained in the case either against the objector or the Commissioner, except so far as agreed to in writing by or on behalf of the objector and the Commissioner.
 
@@ -444,8 +463,8 @@ The parties to an appeal are the objector and the Commissioner.
 
 Every notice, case stated, application, or other document required under this Part to be served must be served,—
 
-- (a) In the case of service on the Commissioner, by personally delivering the document to the Director, Litigation Management, at the offices of the Litigation Management Unit, 8 Gilmer Terrace, Wellington; or
-- (b) In the case of service on the objector, by personally delivering the document to the objector.
+- (a) in the case of service on the Commissioner, by personally delivering the document to the Director, Litigation Management, at the offices of the Litigation Management Unit, 8 Gilmer Terrace, Wellington; or
+- (b) in the case of service on the objector, by personally delivering the document to the objector.
 
 <details><summary>Amendment history</summary>
 
@@ -459,8 +478,8 @@ Every notice, case stated, application, or other document required under this Pa
 
 At any time before a case stated is set down for hearing,—
 
-- (a) The Commissioner may file an amended case and serve a copy on the objector:
-- (b) The objector may serve on the Commissioner amended points of objection.
+- (a) the Commissioner may file an amended case and serve a copy on the objector:
+- (b) the objector may serve on the Commissioner amended points of objection.
 
 <a id="DLM272226"></a>
 
@@ -468,8 +487,8 @@ At any time before a case stated is set down for hearing,—
 
 (1) The Authority may, on the written application of the objector or the Commissioner,—
 
-- (a) Extend the time for service by the objector on the Commissioner of the points of objection; or
-- (b) Extend the time for the filing of the case by the Commissioner,—
+- (a) extend the time for service by the objector on the Commissioner of the points of objection; or
+- (b) extend the time for the filing of the case by the Commissioner,—
 
 until such time as the Authority thinks fit, whether the application is made before or after the expiry of the time limit.
 
@@ -501,9 +520,9 @@ This Part applies to challenge proceedings in both the general jurisdiction and 
 
 The time for a directions hearing must be,—
 
-- (a) In the case of challenge proceedings in an Authority's general jurisdiction, the earliest practicable date, being a date not less than 90 working days after filing of the notice of claim or a date agreed by the parties; or
-- (b) In the case of challenge proceedings in an Authority's small claims jurisdiction, as soon as reasonably practicable in all the circumstances; or
-- (c) In the case of objection proceedings, as soon as practicable after the filing of the case by the Commissioner.
+- (a) in the case of challenge proceedings in an Authority's general jurisdiction, the earliest practicable date, being a date not less than 90 working days after filing of the notice of claim or a date agreed by the parties; or
+- (b) in the case of challenge proceedings in an Authority's small claims jurisdiction, as soon as reasonably practicable in all the circumstances; or
+- (c) in the case of objection proceedings, as soon as practicable after the filing of the case by the Commissioner.
 
 <a id="DLM272231"></a>
 
@@ -511,13 +530,13 @@ The time for a directions hearing must be,—
 
 At the directions hearing, the Authority may do all or any of the following (without limitation):
 
-- (a) Obtain estimates of time for the duration of the challenge or objection:
-- (b) Make any appropriate direction concerning the way in which evidence is to be given at the challenge or objection:
-- (c) In the case of a directions hearing in relation to a challenge, make any appropriate direction concerning a fact, evidence, issue, or proposition of law that is not included in the Commissioner's statement of position or the disputant's statement of position but that the Commissioner or the disputant wishes to raise in the challenge:
-- (d) Define the issues to be determined:
-- (e) Make any appropriate direction arising from any interlocutory applications:
-- (f) Make any appropriate direction appearing to promote the resolution of the proceedings in a just, expeditious, and economical way:
-- (g) Fix a hearing date, if appropriate.
+- (a) obtain estimates of time for the duration of the challenge or objection:
+- (b) make any appropriate direction concerning the way in which evidence is to be given at the challenge or objection:
+- (c) in the case of a directions hearing in relation to a challenge, make any appropriate direction concerning a fact, evidence, issue, or proposition of law that is not included in the Commissioner's statement of position or the disputant's statement of position but that the Commissioner or the disputant wishes to raise in the challenge:
+- (d) define the issues to be determined:
+- (e) make any appropriate direction arising from any interlocutory applications:
+- (f) make any appropriate direction appearing to promote the resolution of the proceedings in a just, expeditious, and economical way:
+- (g) fix a hearing date, if appropriate.
 
 <a id="DLM272232"></a>
 
@@ -525,7 +544,7 @@ At the directions hearing, the Authority may do all or any of the following (wit
 
 (1) The Authority may permit a disputant or objector, or their legal representative, or any other person representing the disputant or objector, to attend the directions hearing by way of a telephone conference linkup and may direct whether the cost be met by the disputant or objector or by the Authority.
 
-(2) If a disputant or objector fails to attend the directions hearing, the challenge or objection is deemed to be withdrawn and the disputant or objector may not proceed with the challenge or objection without the consent of the Authority under regulation [32](#DLM272234) or regulation [33](#DLM272235), as the case may be.
+(2) If a disputant or objector fails to attend the directions hearing, the challenge or objection is deemed to be withdrawn and the disputant or objector may not proceed with the challenge or objection without the consent of the Authority under [regulation 32](#DLM272234) or [regulation 33](#DLM272235), as the case may be.
 
 <a id="DLM272233"></a>
 
@@ -541,15 +560,15 @@ As soon as practicable after the directions hearing, the Registrar must send to 
 
 (2) The Authority may grant leave to proceed—
 
-- (a) If the disputant satisfies the Authority that the disputant had a good reason for failing to attend the directions hearing, and the application is filed with the Registrar within 20 working days after the date fixed for the directions hearing; or
-- (b) If the disputant satisfies the Authority that exceptional circumstances apply.
+- (a) if the disputant satisfies the Authority that the disputant had a good reason for failing to attend the directions hearing, and the application is filed with the Registrar within 20 working days after the date fixed for the directions hearing; or
+- (b) if the disputant satisfies the Authority that exceptional circumstances apply.
 
 (3) On receiving an application for leave to proceed with a challenge, the Registrar must deliver to the Commissioner at the National Office of the Inland Revenue Department at Wellington—
 
-- (a) A copy of the application; and
-- (b) Written notice of a date by which the Commissioner may make written submissions on the application.
+- (a) a copy of the application; and
+- (b) written notice of a date by which the Commissioner may make written submissions on the application.
 
-(4) The date given in a notice required by subclause [(3)(b)](#DLM272234) must be not less than 15 working days after the date of delivery of the notice.
+(4) The date given in a notice required by subclause (3)(b) must be not less than 15 working days after the date of delivery of the notice.
 
 <a id="DLM272235"></a>
 
@@ -559,8 +578,8 @@ As soon as practicable after the directions hearing, the Registrar must send to 
 
 (2) The Authority may grant leave to proceed—
 
-- (a) If the objector satisfies the Authority that the objector had a good reason for failing to attend the directions hearing, and the application is filed with the Registrar within 20 working days after the date fixed for the directions hearing; or
-- (b) If the disputant satisfies the Authority that exceptional circumstances apply.
+- (a) if the objector satisfies the Authority that the objector had a good reason for failing to attend the directions hearing, and the application is filed with the Registrar within 20 working days after the date fixed for the directions hearing; or
+- (b) if the disputant satisfies the Authority that exceptional circumstances apply.
 
 (3) On receiving an application for leave to proceed with a challenge, the Registrar must deliver to the Commissioner at the National Office of the Inland Revenue Department at Wellington a copy of the application.
 
@@ -596,18 +615,18 @@ As soon as practicable after the directions hearing, the Registrar must send to 
 
 (2) A report may not contain—
 
-- (a) The name of the disputant or objector; or
-- (b) Any other particular likely to identify the disputant or objector, unless the Authority considers that omission of the particular will affect the usefulness or value of the report.
+- (a) the name of the disputant or objector; or
+- (b) any other particular likely to identify the disputant or objector, unless the Authority considers that omission of the particular will affect the usefulness or value of the report.
 
 (3) An Authority may at any time prohibit the publication of any report of a matter brought before it or any report of a decision if the Authority is satisfied that publication would enable the identity of a party other than the Commissioner to be ascertained.
 
 (4) An order prohibiting publication may—
 
-- (a) Apply to the whole or part of a matter or decision; and
-- (b) Be subject to conditions at the discretion of the Authority; and
-- (c) Be revoked or varied by the Authority at any time.
+- (a) apply to the whole or part of a matter or decision; and
+- (b) be subject to conditions at the discretion of the Authority; and
+- (c) be revoked or varied by the Authority at any time.
 
-(5) Neither the delivery to a publisher of a report authorised by this regulation nor the publication of such a report is a breach of section [81](../../../act/public/1994/166-tax-administration-act-1994.md#DLM352409) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342) or of any declaration of fidelity and secrecy given under that Act.
+(5) Neither the delivery to a publisher of a report authorised by this regulation nor the publication of such a report is a breach of [section 81](../../../act/public/1994/166-tax-administration-act-1994.md#DLM352409) of the Tax Administration Act 1994 or of any declaration of fidelity and secrecy given under that Act.
 
 <a id="DLM272240"></a>
 
@@ -619,78 +638,170 @@ The Taxation Review Authority Regulations 1994 (SR 1994/41) are consequentially 
 
 ## Schedule
 
-Reg [7(1)](#DLM272204)
+[r 7(1)](#DLM272204)
 
 <a id="DLM272242"></a>
 
-### 1 Notice of claim
+### Form 1 Notice of claim
+
+In the Taxation Review Authority
 
 |  |  |  |
 | --- | --- | --- |
-| In the Taxation Review Authority |  |  |
-|  | No | / . |
-| *Jurisdiction* | \[*Specify General or Small Claims*\] |  |
-| *In the Matter of* | \[*Specify the appropriate Act(s), for example the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the Income Tax Act 2007, or the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034)*\] |  |
-| *Between* | \[*Full name, address, and occupation*\] |  |
-|  | Disputant |  |
-| *And* | **THE COMMISSIONER OF INLAND REVENUE** |  |
-|  | Defendant |  |
-|  |  |  |
-|  | **NOTICE OF CLAIM** |  |
-|  | Dated: \_\_\_\_\_\_ |  |
+|  | No \_\_\_\_ | / \_\_\_\_ . |
+| *Jurisdiction* | \[*specify general or small claims*\] |  |
+| *In the matter of* | \[*specify the appropriate Act(s), for example the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), the [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512300), or the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034)*\] |  |
+| *Between* | \[*full name, address, and occupation*\] |  |
+|  | **Disputant** |  |
+| *And* | **the Commissioner of Inland Revenue** |  |
+|  | **Defendant** |  |
 |  |  |  |
 |  |  |  |
-| If you are being represented by an agent (for example, a lawyer or accountant), include their details. It is recommended that the agent should prepare the notice of claim. |  |  |
-| If you are not being represented by an agent, include your full name, address, occupation, and telephone number. |  |  |
-| **CLAIM** |  |  |
-| The disputant says that: |  |  |
-| 1. \[*Set out the claim in numbered paragraphs. Either give such particulars of time, place, amounts, names of persons, nature, and dates of instruments and other circumstances as will enable the Authority and the Commissioner of Inland Revenue to be sufficiently informed about the claim or, if statements of position have been issued under section [89M](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353308) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342), attach a copy of both the disputant's and the Commissioner's statements of position, and state which of the propositions in them are accepted and which are not accepted.*\] |  |  |
-| 2. On \[*Date*\], the Commissioner made a disputable decision, namely \[*Provide details*\]. A written notice of this disputable decision is attached. |  |  |
-| 3. The disputant challenges this disputable decision on the following grounds: \[*Specify the grounds of challenge. Note that where a disclosure notice has been issued, section [138G](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355961) of the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342) prevents the introduction of facts, evidence, issues, and propositions of law which have not been disclosed in either the disputant's or the Commissioner's statement of position.*\] |  |  |
-| **ATTACHMENTS** |  |  |
-| A. Commissioner's statement of position \[*If applicable*\]. |  |  |
-| B. Disputant's statement of position \[*If applicable*\]. |  |  |
-| C. Commissioner's notice of disputable decision. |  |  |
-| **ADDRESS FOR SERVICE** |  |  |
-| This document is filed by \[*Name*\], on behalf of the disputant whose address for service is \[*Describe geographical address and any other acceptable arrangements for service, for example, PO box or fax number.*\] |  |  |
+|  |  |  |
+| **NOTICE OF CLAIM** |  |  |
+| Dated: \_\_\_\_\_\_ |  |  |
+|  |  |  |
+
+|  |
+| --- |
+| If you are being represented by an agent (for example, a lawyer or accountant), include their details. It is recommended that the agent should prepare the notice of claim. |
+| If you are not being represented by an agent, include your full name, address, occupation, and telephone number. |
+
+###### Claim
+
+The disputant says that:
+
+- (1) \[*Set out the claim in numbered paragraphs. Either give such particulars of time, place, amounts, names of persons, nature, and dates of instruments and other circumstances as will enable the Authority and the Commissioner of Inland Revenue to be sufficiently informed about the claim or, if statements of position have been issued under [section 89M](../../../act/public/1994/166-tax-administration-act-1994.md#DLM353308) of the Tax Administration Act 1994, attach a copy of both the disputant's and the Commissioner's statements of position, and state which of the propositions in them are accepted and which are not accepted.*\]
+- (2) On \[*date*\], the Commissioner made a disputable decision, namely \[*provide details*\]. A written notice of this disputable decision is attached.
+- (3) The disputant challenges this disputable decision on the following grounds: \[*specify the grounds of challenge. Note that where a disclosure notice has been issued, [section 138G](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355961) of the Tax Administration Act 1994 prevents the introduction of facts, evidence, issues, and propositions of law which have not been disclosed in either the disputant's or the Commissioner's statement of position.*\]
+
+###### Attachments
+
+- (A) Commissioner's statement of position \[*if applicable*\].
+- (B) Disputant's statement of position \[*if applicable*\].
+- (C) Commissioner's notice of disputable decision.
+
+###### Address for service
+
+This document is filed by \[*name*\], on behalf of the disputant whose address for service is \[*describe geographical address and any other acceptable arrangements for service, for example, PO box or fax number.*\]
 
 <details><summary>Amendment history</summary>
 
-- Schedule form 1: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Form 1 was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 1994, the Income Tax Act 2004” for the words “Income Tax Act 1976, the Income Tax Act 1994”.
+- Schedule form 1: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
-MARIE SHROFF,
-
-Clerk of the Executive Council.
-
-<a id="DLM272245"></a>
-
-## Explanatory Note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on the 28th day after the date of their notification in the *Gazette*, provide for challenge procedures. They also incorporate objection procedures which were previously provided for in the Taxation Review Authority Regulations 1994, which are consequentially revoked.
+Marie Shroff,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 22 December 1998.
 
+**Taxation (Venture Capital and Miscellaneous Provisions) Act 2004**
+
+2004-12-21
+
+see section 2
+
+#### 1 Title
+
+This Act is the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004.
+
+#### 2 Commencement
+
+(1) This Act comes into force on the date on which it receives the Royal assent, except as provided in this section.
+
+(2) Sections 22 and 81(13)(a)(i) are treated as coming into force on 20 May 1999.
+
+(3) Section 77 is treated as coming into force on 1 April 2000, subject to subsection (4).
+
+(4) Subsection (3) does not apply to an employer in relation to a period for which the employer has, before 29 March 2004, filed a fringe benefit tax return that relies on section ND 12 as that section was before the enactment of section 77.
+
+(5) Section 152 is treated as coming into force on 10 October 2000.
+
+(6) Section 81(19) is treated as coming into force on 1 July 2002.
+
+(7) Sections 31, 49, 52 to 54, 55(1) and (4), 56, 81(34) and 124 are treated as coming into force on 1 April 2003.
+
+(8) Section 51 is treated as coming into force on 1 October 2003.
+
+(9) Sections 5, 40, 81(35), 90, 109 and 162 are treated as coming into force on 25 November 2003.
+
+(10) Sections 70 to 73 are treated as coming into force on 15 January 2004.
+
+(11) Sections 20, 21, 26, 27, 33, 81(3), 81(20), 81(28), 136 and 156 are treated as coming into force on 1 February 2004.
+
+(12) Sections 4, 81(29) and 82 are treated as coming into force on 1 April 2004.
+
+(13) Sections 34, 36 to 43, 46, 47, 69, 81(4) and (39), 112 and 137 come into force on 1 October 2004.
+
+(14) Sections 145 and 151 come into force on 1 January 2005.
+
+(15) Sections 13, 87, 88(3), and (5), 111, 115, 134, 138, 139, 165, 250 to 260, 261(3), 261(4), 261(8), 261(17), 261(19), 261(22), 261(36) and 265 to 269 come into force on 1 April 2005.
+
+(16) Sections 168 to 249, 261(2), 261(5) to (7), 261(9) to (16), 261(18), 261(21), 261(23) to (35) and 262 to 264 come into force on 1 October 2005.
+
+## Part 3 Amendments to other Acts and regulations
+
+### Amendments to Taxation Review Authorities Regulations 1998
+
+#### 166 Decisions
+
+(1) *Amendment(s) incorporated in the regulations*.
+
+(2) Subsection (1) applies to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Taxation Review Authorities Regulations 1998. It incorporates all the amendments to the Taxation Review Authorities Regulations 1998 as at 23 May 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Taxation Review Authorities Regulations 1998. The reprint incorporates all the amendments to the regulations as at 26 March 2009, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Taxation Review Authorities Amendment Regulations 2009](../2009/31-taxation-review-authorities-amendment-regulations-2009.md#DLM1837800) (SR 2009/31)
 
 [Taxation Review Authorities Amendment Regulations (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/126-taxation-review-authorities-amendment-regulations-no-2-2008.md) (SR 2008/126)
 
 [Taxation Review Authorities Amendment Regulations 2008](../2008/83-taxation-review-authorities-amendment-regulations-2008.md#DLM1221200) (SR 2008/83)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176)
+
+Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111): [sections 165](../../../act/public/2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326468), [166(1)](../../../act/public/2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326471)
