@@ -10,9 +10,9 @@ gazetted: "2008-10-23"
 
 # Copyright (New Technologies) Amendment Act 2008 Commencement Order (No 2) 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/411-copyright-new-technologies-amendment-act-2008-commencement-order-no-2-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/411-copyright-new-technologies-amendment-act-2008-commencement-order-no-2-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/411-copyright-new-technologies-amendment-act-2008-commencement-order-no-2-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/411/en/2009-02-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/411-copyright-new-technologies-amendment-act-2008-commencement-order-no-2-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/411-copyright-new-technologies-amendment-act-2008-commencement-order-no-2-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/411-copyright-new-technologies-amendment-act-2008-commencement-order-no-2-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/411/en/2009-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 February 2009
+**Version as at:** 26 March 2009
 
 Anand Satyanand, Governor-General
 
@@ -49,7 +49,7 @@ This order is the Copyright (New Technologies) Amendment Act 2008 Commencement O
 - (c) [sections 49 to 84](../../../act/public/2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122637):
 - (d) [sections 86 to 96](../../../act/public/2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122715).
 
-(2) Despite subclause (1)(c), section 92A of the Copyright Act 1994, as inserted by [section 53](../../../act/public/2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122643) of the Copyright (New Technologies) Amendment Act 2008, comes into force on 27 March 2009.
+(2) However, the commencement by subclause (1)(c) of [section 53](../../../act/public/2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122643) of the Copyright (New Technologies) Amendment Act 2008 does not bring section 92A of the Copyright Act 1994 into force.
 
 2008-10-31
 
@@ -57,15 +57,9 @@ This order is the Copyright (New Technologies) Amendment Act 2008 Commencement O
 
 Except ss 19(2), 48, 85 and the part of s 53 that inserts new 92A into the Copyright Act 1994.
 
-2009-03-27
-
-[Copyright (New Technologies) Amendment Act 2008](../../../act/public/2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122500)
-
-Section 53 of the amendment Act: but only that part that inserts new s 92A into the Copyright Act 1994
-
 <details><summary>Amendment history</summary>
 
-- Clause 2(2): amended, on 27 February 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/15-copyright-new-technologies-amendment-act-2008-commencement-amendment-order-2009.md) of the Copyright (New Technologies) Amendment Act 2008 Commencement Amendment Order 2009 (SR 2009/15).
+- Clause 2(2): substituted, on 26 March 2009, by [clause 4](../2009/51-copyright-new-technologies-amendment-act-2008-commencement-amendment-order-no-2.md#DLM1915307) of the Copyright (New Technologies) Amendment Act 2008 Commencement Amendment Order (No 2) 2009 (SR 2009/51).
 
 </details>
 
@@ -85,7 +79,7 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 ### 1 General
 
-This is a reprint of the Copyright (New Technologies) Amendment Act 2008 Commencement Order (No 2) 2008. The reprint incorporates all the amendments to the order as at 27 February 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Copyright (New Technologies) Amendment Act 2008 Commencement Order (No 2) 2008. The reprint incorporates all the amendments to the order as at 26 March 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -126,4 +120,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Copyright (New Technologies) Amendment Act 2008 Commencement Amendment Order 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/15-copyright-new-technologies-amendment-act-2008-commencement-amendment-order-2009.md) (SR 2009/15)
+[Copyright (New Technologies) Amendment Act 2008 Commencement Amendment Order (No 2) 2009](../2009/51-copyright-new-technologies-amendment-act-2008-commencement-amendment-order-no-2.md#DLM1915300) (SR 2009/51)
