@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2008-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2009-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2008
+**Version as at:** 30 March 2009
 
 **Assent:** 20 December 1994
 
@@ -1298,7 +1298,7 @@ for the purposes of one or more return periods; and, where the context permits, 
 - (d) if the notice is a notice of proposed adjustment not relating solely to a claim for an amount of tax credit under section LH 2 of the Income Tax Act 2007 that is issued by a taxpayer under [section 89DA](#DLM353169) and the initiating notice is a notice of assessment issued by the taxpayer, the 4-month period starting on the date on which the taxpayer's notice of assessment is received at an office of the Department:
 - (e) if the notice is a notice of proposed adjustment relating solely to a claim for an amount of tax credit under section LH 2 of the Income Tax Act 2007 that is issued by a taxpayer under [section 89DA](#DLM353169) and the initiating notice is a notice of assessment issued by the taxpayer,—
   - (i) the 2-year period starting on the date on which the taxpayer's notice of assessment is received at an office of the Department, if the taxpayer is not a member of an internal software development group and not a partner in a partnership to which [section 68E](#DLM1189157) applies; or
-  - (ii) the period starting on the date on which the taxpayer's notice of assessment is received at an office of the Department and ending on the day that is 1 year after the latest day for any member of the taxpayer's internal software development group or for the taxpayer's partnership to furnish a return of income or joint return of income for the relevant tax year under [section 37](#DLM351161)
+  - (ii) the period starting on the date on which the taxpayer's notice of assessment is received at an office of the Department and ending on the day that is 2 years after the latest day for any member of the taxpayer's internal software development group or for the taxpayer's partnership to furnish a return of income or joint return of income for the relevant tax year under [section 37](#DLM351161)
 
 **responsible department**, in sections [81(4)(f)](#DLM352409) and [(o)](#DLM352409), [82](#DLM352455) and [85](#DLM352681), means—
 
@@ -1839,6 +1839,7 @@ under the tax law
 - Section 3(1) **response period** paragraph (e): inserted, on 19 December 2007, by [section 188(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 3(1) **response period** paragraph (e)(i): amended (with effect from 19 December 2007), on 15 December 2008, by [section 24(a)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764961) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 3(1) **response period** paragraph (e)(i): amended, on 19 December 2007, by [section 188(5)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 3(1) **response period** paragraph (e)(ii): amended (with effect from 19 December 2007), on 30 March 2009, by [section 32](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826038) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section 3(1) **response period** paragraph (e)(ii): amended, on 19 December 2007, by [section 188(5)(b)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Response period: this definition was inserted by section [3(52)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Response period: paragraph (ba) of this definition was inserted, by section [189(6)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
@@ -21937,13 +21938,15 @@ This Act comes into force on 1 April 2008.
 
 ### 1 General
 
-This is an eprint of the Tax Administration Act 1994. It incorporates all the amendments to the Act as at 15 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Tax Administration Act 1994. It incorporates all the amendments to the Act as at 30 March 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Business Tax Measures) Act 2009 (2009 No 5): [section 32](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826038)
 
 Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [sections 24](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764961), [27](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764965) and [40](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764988)
 
