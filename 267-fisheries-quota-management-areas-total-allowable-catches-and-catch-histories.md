@@ -10,9 +10,9 @@ gazetted: "1986-09-19"
 
 # Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/267/en/2008-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/267/en/2009-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2008
+**Version as at:** 31 March 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -295,7 +295,7 @@ Cl [3](#DLM116145), [4](#DLM116148)
 |  | F. | Kermadec | 10 | 10 |
 | Southern blue whiting *(Micromesistius australis)* | A | Auckland (East), Auckland (West), Central (East), Central (Egmont), Challenger/Central (Plateau), South-East (Coast), South-East (Chatham Rise), Southland and Kermadec combined | SBW1 | 8 |
 |  | B | Auckland Island | SBW6A | 1 640 |
-|  | C | Bounty Platform | SBW6B | 9 800 |
+|  | C | Bounty Platform | SBW6B |  |
 |  | D | Campbell Rise | SBW6I | 20 000 |
 |  | E | Pukaki Rise | SBW6R | 5 500 |
 | Stargazer (*Kathetostoma spp*) | A. | Auckland (East) and Auckland (West) combined | 1 & 9 | 21 |
@@ -458,6 +458,7 @@ Cl [3](#DLM116145), [4](#DLM116148)
 - Item D of the item relating to “Snapper” was substituted, as from 30 September 2002, by clause 11 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2002 (No F229) Gazette 2002, p 3768.
 - Item B of the item relating to “Snapper” was substituted, as from 1 October 2005, by clause [3(2)](../2005/278-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM353944) Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2005 (SR 2005/278).
 - The item relating to “Southern Blue Whiting” was inserted, as from 1 April 2000, by clause [3](../2000/49-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM3484) Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2000 (SR 2000/49).
+- Schedule 1 Southern blue whiting: amended, on 31 March 2009, by [clause 5](../2009/56-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM1915908) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2009 (SR 2009/56).
 - Schedule 1 Southern blue whiting item C: amended, on 31 March 2008, by [clause 5](../2008/86-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM1221408) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2008 (SR 2008/86).
 - Item C of the item relating to “Southern blue whiting” was substituted, as from 1 April 2003, by clause 4 Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2003 (No F245) Gazette 2003, p 842.
 - Item D of the item relating to “Southern Blue Whiting” was substituted, as from 1 April 2001, by clause [3](../2001/50-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM23188) Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2001 (SR 2001/50).
@@ -620,17 +621,49 @@ Jim Anderton,<br>Minister of Fisheries.
 
 Date of notification in *Gazette*: 30 September 2008.
 
+**Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2009**
+
+Pursuant to [section 20](../../../act/public/1996/88-fisheries-act-1996.md#DLM395549) of the Fisheries Act 1996, the Minister of Fisheries, after having regard to the matters specified in [section 21](../../../act/public/1996/88-fisheries-act-1996.md#DLM395551) of that Act, gives the following notice.
+
+**Notice**
+
+<a id="DLM1935204"></a>
+
+#### 1 Title
+
+This notice is the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2009.
+
+<a id="DLM1935205"></a>
+
+#### 2 Commencement
+
+This notice comes into force on 31 March 2009.
+
+<a id="DLM1935206"></a>
+
+#### 3 Application
+
+This notice applies on and from the fishing year commencing on 1 April 2009.
+
+Dated at Wellington this 23rd day of March 2009.
+
+Hon Phil Heatley,<br>Minister of Fisheries.
+
+Date of notification in *Gazette*: 26 March 2009.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986. It incorporates all the amendments to the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986 as at 30 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986. It incorporates all the amendments to the notice as at 31 March 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2009](../2009/56-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM1915900) (SR 2009/56)
 
 [Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 3) 2008](../2008/341-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM1641900) (SR 2008/341)
 
