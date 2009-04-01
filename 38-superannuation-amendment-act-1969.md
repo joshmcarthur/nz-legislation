@@ -9,9 +9,15 @@ assent: "1969-09-18"
 
 # Government Superannuation Fund Amendment Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/38-superannuation-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/38-superannuation-amendment-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/38-superannuation-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/38/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/38-superannuation-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/38-superannuation-amendment-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/38-superannuation-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/38/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2009
 
 **Assent:** 18 September 1969
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Treasury.
 
@@ -124,19 +130,38 @@ Provided that the adjustment in the year 1969 shall be made on and after the com
 
 #### 5 Percentage of annual adjustment
 
-(1) Except as otherwise provided in this section, the aggregate percentage of increase to be applied to a basic allowance in accordance with section [6](#DLM392093) of this Act for the purpose of determining the annual adjustment for any year shall be the percentage (if any) calculated to 2 decimal places, as certified by the Government Statistician and proportionately adjusted (where appropriate) in accordance with Schedule [2](#DLM392324) to this Act or subsection [(8)](#DLM392068) of section 2 of this Act (as inserted by section [11](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439012) of the [Government Superannuation Fund Amendment Act 1976](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM438794)), by which the all groups index number of the New Zealand Consumer Price Index for the December quarter of the calendar year immediately preceding that which includes the date for the annual adjustment exceeds the basic index number, being,—
+(1) Subsection (1A) (which provides for 100% CPI adjustment) applies to the following 2 classes of persons:
 
-- (a) In any case where the second proviso to subsection [(2)](#DLM392096) of section 7 of this Act applies, the said index number for the December quarter of the calendar year immediately preceding the calendar year in which the first day of the beneficiary's qualifying year determined as aforesaid falls:
-- (b) In any other case where the date of qualification determined under Schedule [3](#DLM392331) to this Act falls between the 1st day of October and the 31st day of March (both days inclusive), the said index number for the June quarter of the calendar year in which the first day of the beneficiary's qualifying year (as determined under subsection [(1)](#DLM392096) of section 7 of this Act) falls:
-- (c) In any case where neither paragraph [(a)](#DLM392085) nor paragraph [(b)](#DLM392085) of this subsection applies, the index number for the December quarter of the calendar year immediately preceding the calendar year in which the date of qualification (as determined under Schedule [3](#DLM392331) to this Act) falls:
+- (a) any person in respect of whom the initial adjustment under [section 7](#DLM392096) is required to be made on or after 1 April 2009:
+- (b) any person to whom [clause 3](#DLM392324) of Schedule 2 applies.
 
-  Provided that, in any case where the said date of qualification is the 31st day of March 1956, the basic index number shall be the annual all groups index number of the New Zealand Consumer Price Index for the calendar year 1955.
+(1A) If this subsection applies, the aggregate percentage of increase to be applied to a basic allowance in accordance with [section 6](#DLM392093) for the purpose of determining the annual adjustment for any year must be the percentage (if any) calculated to 2 decimal places, as certified by the Government Statistician, by which the all groups index number of the New Zealand Consumers Price Index for the December quarter of the calendar year immediately preceding that which includes the date for the annual adjustment exceeds the basic index number.
 
-(1A) *\[Repealed\]*
+(1B) Subsection (1C) applies to any person—
 
-(1B) *\[Repealed\]*
+- (a) in respect of whom the initial adjustment under [section 7](#DLM392096) is required to be made before 1 April 2009; and
+- (b) to whom [clause 1](#DLM392324) or 2 of Schedule 2 or [section 2(8)](#DLM392068) applies.
 
-(1C) *\[Repealed\]*
+(1C) If this subsection applies, the aggregate percentage of increase to be applied to a basic allowance in accordance with [section 6](#DLM392093) for the purpose of determining the annual adjustment each year must be calculated in accordance with the following formula:
+
+![Aggregate Percentage of Increase Formula](38-superannuation-amendment-act-1969/governments5%281c%29.jpg)
+
+where—
+
+*P1* is the percentage (if any) calculated to 2 decimal places, as certified by the Government Statistician and proportionately adjusted (where appropriate) in accordance with [clauses 1](#DLM392324) and 2 of Schedule 2 or [section 2(8)](#DLM392068) by which the all groups index number of the New Zealand Consumers Price Index for the December 2007 quarter exceeds the basic index number; and
+
+*P2* is the percentage (if any) calculated to 2 decimal places, as certified by the Government Statistician, by which the all groups index number of the New Zealand Consumers Price Index for the December quarter of the calendar year immediately preceding that which includes the date for the annual adjustment exceeds the all groups index number of the New Zealand Consumers Price Index for the December 2007 quarter.
+
+(1D) In this section, unless the context otherwise requires,—
+
+**basic index number** means,—
+
+- (a) in any case where the second proviso to [section 7(2)](#DLM392096) applies, the basic index number for the December quarter of the calendar year immediately preceding the calendar year in which the first day of the beneficiary's qualifying year (as determined under section 7(1)) falls:
+- (b) in any other case where the date of qualification determined under [Schedule 3](#DLM392331) falls between 1 October and 31 March (both days inclusive), the basic index number for the June quarter of the calendar year in which the first day of the beneficiary's qualifying year (as determined under [section 7(1)](#DLM392096)) falls:
+- (c) in any case where neither paragraph (a) nor (b) applies, the basic index number for the December quarter of the calendar year immediately preceding the calendar year in which the date of qualification (as determined under [Schedule 3](#DLM392331)) falls:
+- (d) in any case where the date of qualification is 31 March 1956, the annual all groups index number of the New Zealand Consumers Price Index for the calendar year 1955, despite anything to the contrary in paragraphs (a) to (c).
+
+(1E) Subsections (1) to (1D) are subject to subsections (2) to (5).
 
 (2) No adjustment shall be made for any year when the aggregate percentage of increase (if any) has not increased by at least half of one percent since the last adjustment.
 
@@ -144,15 +169,24 @@ Provided that the adjustment in the year 1969 shall be made on and after the com
 
 (4) No person is entitled, because of the amendments made to this Act by sections [3](../2005/105-government-superannuation-fund-amendment-act-no-3-2005.md#DLM361770) and [5](../2005/105-government-superannuation-fund-amendment-act-no-3-2005.md#DLM361773) of the [Government Superannuation Fund Amendment Act (No 3) 2005](../2005/105-government-superannuation-fund-amendment-act-no-3-2005.md#DLM361763), to any increased payment for any retiring allowance, annual allowance, or annuity that was paid or is payable for any period before 1 July 2006.
 
+(5) No person is entitled, because of the amendments made to this Act by [section 3](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407) of the Government Superannuation Fund Amendment Act 2009, to any increased payment for any retiring allowance, annual allowance, or annuity that was paid or is payable for any period before 1 April 2009.
+
 <details><summary>Amendment history</summary>
 
+- Section 5(1): substituted, on 1 April 2009, by [section 3(2)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
+- Subsection (1) was substituted, as from 15 April 1976, by section [12(1)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439013) Government Superannuation Fund Amendment Act 1976 (1976 No 30). *See* also section [12(4)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439013) of that Act.
+- Section 5(1A): substituted, on 1 April 2009, by [section 3(2)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
 - Subsection (1A) was inserted, as from 20 April 1972, by section [5](../1972/33-superannuation-amendment-act-1972.md#DLM406584) Government Superannuation Fund Amendment Act 1972 (1972 No 33), and repealed, as from 1 April 1988, by section [2(2)(a)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128787) Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- Section 5(1B): substituted, on 1 April 2009, by [section 3(2)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
 - Subsection (1B) was inserted, as from 20 April 1972, by section [5](../1972/33-superannuation-amendment-act-1972.md#DLM406584) Government Superannuation Fund Amendment Act 1972 (1972 No 33). This subsection was substituted, as from 25 December 1986, by section [33(3)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100535) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
 - Subsection (1B) was repealed, as from 1 April 1988, by section [2(2)(a)](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128787) Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- Section 5(1C): substituted, on 1 April 2009, by [section 3(2)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
 - Subsection (1C) was inserted, as from 20 April 1972, by section [5](../1972/33-superannuation-amendment-act-1972.md#DLM406584) Government Superannuation Fund Amendment Act 1972 (1972 No 33) and repealed, as from 25 December 1986, by section [33(3)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100535) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
-- Subsection (1) was substituted, as from 15 April 1976, by section [12(1)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439013) Government Superannuation Fund Amendment Act 1976 (1976 No 30). *See* also section [12(4)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439013) of that Act.
+- Section 5(1D): inserted, on 1 April 2009, by [section 3(2)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
+- Section 5(1E): inserted, on 1 April 2009, by [section 3(2)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
 - Subsection (3) was inserted, as from 15 April 1976, by section [12(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439013) Government Superannuation Fund Amendment Act 1976 (1976 No 30). *See* also section [12(4)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439013) of that Act as to the savings provisions. As to the date of qualification and qualifying year; see section [6(6)](../1972/33-superannuation-amendment-act-1972.md#DLM406586) [Government Superannuation Fund Amendment Act 1972](../1972/33-superannuation-amendment-act-1972.md#DLM406574).
 - Subsection (4) was inserted, as from 1 July 2006, by section [4](../2005/105-government-superannuation-fund-amendment-act-no-3-2005.md#DLM361772) Government Superannuation Fund Amendment Act (No 3) 2005 (2005 No 105).
+- Section 5(5): added, on 1 April 2009, by [section 3(3)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
 
 </details>
 
@@ -353,3 +387,17 @@ Section [7](#DLM392096)
 - Clause 2B was inserted, as from 8 May 1992, by section [11(3)](../1992/40-government-superannuation-fund-amendment-act-1992.md#DLM261624) Government Superannuation Fund Amendment Act 1992 (1992 No 40).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Government Superannuation Fund Amendment Act 1969. It incorporates all the amendments to the Act as at 1 April 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Government Superannuation Fund Amendment Act 2009 (2009 No 2): [section 3](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575407)
