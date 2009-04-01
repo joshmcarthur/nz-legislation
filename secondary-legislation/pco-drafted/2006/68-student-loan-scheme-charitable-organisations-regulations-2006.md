@@ -10,9 +10,9 @@ gazetted: "2006-03-30"
 
 # Student Loan Scheme (Charitable Organisations) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/68-student-loan-scheme-charitable-organisations-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/68-student-loan-scheme-charitable-organisations-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/68-student-loan-scheme-charitable-organisations-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/68/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/68-student-loan-scheme-charitable-organisations-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/68-student-loan-scheme-charitable-organisations-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/68-student-loan-scheme-charitable-organisations-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/68/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 April 2009
 
 Silvia Cartwright, Governor-General
 
@@ -65,8 +65,8 @@ These regulations come into force on 1 April 2006.
 | Amnesty International |
 | ANCOP Foundation International Inc |
 | Anglican Social Services (Hutt Valley) Trust Board |
+| Australian Volunteers International |
 | Bright Hope International Trust |
-| Campus Crusade for Christ, New Zealand |
 | Caritas Internationalis |
 | ChildFund International |
 | Christian Blind Mission International (CBMI) |
@@ -92,12 +92,16 @@ These regulations come into force on 1 April 2006.
 | OMF New Zealand |
 | Oxfam International |
 | Pax Christi International |
+| Pioneers (New Zealand) |
+| Presbyterian Church of Aotearoa New Zealand |
 | RedR International |
 | Richmond Fellowship International (RFI) |
 | Rotary International |
 | SIM New Zealand |
 | Soroptimist International |
+| Students Partnership Worldwide (Australia) |
 | SurfAid International |
+| Tandem Ministries |
 | Te Ora Hou Aotearoa Incorporated |
 | TEAR Fund |
 | The Cambodia Trust |
@@ -120,15 +124,20 @@ These regulations come into force on 1 April 2006.
 
 <details><summary>Amendment history</summary>
 
+- Schedule Australian Volunteers International: inserted, on 1 April 2009, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/29-student-loan-scheme-charitable-organisations-amendment-regulations-2009.md) of the Student Loan Scheme (Charitable Organisations) Amendment Regulations 2009 (SR 2009/29).
 - Schedule Bright Hope International Trust: inserted, on 1 April 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/46-student-loan-scheme-charitable-organisations-amendment-regulations-2007.md) of the Student Loan Scheme (Charitable Organisations) Amendment Regulations 2007 (SR 2007/46).
-- Schedule Campus Crusade for Christ, New Zealand: inserted, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/44-student-loan-scheme-charitable-organisations-amendment-regulations-2008.md) of the Student Loan Scheme (Charitable Organisations) Amendment Regulations 2008 (SR 2008/44).
+- Schedule Campus Crusade for Christ, New Zealand: revoked, on 1 April 2009, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/29-student-loan-scheme-charitable-organisations-amendment-regulations-2009.md) of the Student Loan Scheme (Charitable Organisations) Amendment Regulations 2009 (SR 2009/29).
 - Schedule Hare Krishna Food for Life Trust: inserted, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/44-student-loan-scheme-charitable-organisations-amendment-regulations-2008.md) of the Student Loan Scheme (Charitable Organisations) Amendment Regulations 2008 (SR 2008/44).
 - Schedule Interserve (NZ): inserted, on 1 April 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/46-student-loan-scheme-charitable-organisations-amendment-regulations-2007.md) of the Student Loan Scheme (Charitable Organisations) Amendment Regulations 2007 (SR 2007/46).
 - Schedule Mission Aviation Fellowship of New Zealand Incorporated: inserted, on 1 April 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/46-student-loan-scheme-charitable-organisations-amendment-regulations-2007.md) of the Student Loan Scheme (Charitable Organisations) Amendment Regulations 2007 (SR 2007/46).
 - Schedule National Spiritual Assembly of the Baha'is of New Zealand: inserted, on 1 April 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/46-student-loan-scheme-charitable-organisations-amendment-regulations-2007.md) of the Student Loan Scheme (Charitable Organisations) Amendment Regulations 2007 (SR 2007/46).
 - Schedule NET Ministries (National Evangelization Teams): inserted, on 1 April 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/46-student-loan-scheme-charitable-organisations-amendment-regulations-2007.md) of the Student Loan Scheme (Charitable Organisations) Amendment Regulations 2007 (SR 2007/46).
 - Schedule OMF New Zealand: inserted, on 1 April 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/46-student-loan-scheme-charitable-organisations-amendment-regulations-2007.md) of the Student Loan Scheme (Charitable Organisations) Amendment Regulations 2007 (SR 2007/46).
+- Schedule Pioneers (New Zealand): inserted, on 1 April 2009, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/29-student-loan-scheme-charitable-organisations-amendment-regulations-2009.md) of the Student Loan Scheme (Charitable Organisations) Amendment Regulations 2009 (SR 2009/29).
+- Schedule Presbyterian Church of Aotearoa New Zealand: inserted, on 1 April 2009, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/29-student-loan-scheme-charitable-organisations-amendment-regulations-2009.md) of the Student Loan Scheme (Charitable Organisations) Amendment Regulations 2009 (SR 2009/29).
 - Schedule SIM New Zealand: inserted, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/44-student-loan-scheme-charitable-organisations-amendment-regulations-2008.md) of the Student Loan Scheme (Charitable Organisations) Amendment Regulations 2008 (SR 2008/44).
+- Schedule Students Partnership Worldwide (Australia): inserted, on 1 April 2009, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/29-student-loan-scheme-charitable-organisations-amendment-regulations-2009.md) of the Student Loan Scheme (Charitable Organisations) Amendment Regulations 2009 (SR 2009/29).
+- Schedule Tandem Ministries: inserted, on 1 April 2009, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/29-student-loan-scheme-charitable-organisations-amendment-regulations-2009.md) of the Student Loan Scheme (Charitable Organisations) Amendment Regulations 2009 (SR 2009/29).
 - Schedule The Church of Jesus Christ of Latter-Day Saints Trust Board: inserted, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/44-student-loan-scheme-charitable-organisations-amendment-regulations-2008.md) of the Student Loan Scheme (Charitable Organisations) Amendment Regulations 2008 (SR 2008/44).
 
 </details>
@@ -143,7 +152,7 @@ Date of notification in *Gazette*: 30 March 2006.
 
 ### 1 General
 
-This is a reprint of the Student Loan Scheme (Charitable Organisations) Regulations 2006. The reprint incorporates all the amendments to the Student Loan Scheme (Charitable Organisations) Regulations 2006 as at 1 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Student Loan Scheme (Charitable Organisations) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 1 April 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -183,6 +192,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Student Loan Scheme (Charitable Organisations) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/29-student-loan-scheme-charitable-organisations-amendment-regulations-2009.md) (SR 2009/29)
 
 [Student Loan Scheme (Charitable Organisations) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/44-student-loan-scheme-charitable-organisations-amendment-regulations-2008.md) (SR 2008/44)
 
