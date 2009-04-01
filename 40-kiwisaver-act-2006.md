@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2008-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2008
+**Version as at:** 1 April 2009
 
 **Assent:** 6 September 2006
 
@@ -1549,14 +1549,25 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 
 (1) The **contribution rate**, in relation to an employee and to an employer and to each payment of salary or wages, is—
 
-- (a) 4% of the employee’s gross salary or wages; or
+- (a) 2% of the employee's gross salary or wages, if––
+  - (i) [section 60(1)(a)](#DLM379032), (b) or (c) first applied in respect of the employee on or after 1 April 2009 and the employee has not given his or her employer a notice under subsection (2); or
+  - (ii) [section 66A](#DLM1233453) applied in respect of the employee immediately before 1 April 2009; or
+- (ab) 4% of the employee's gross salary or wages, if [section 60(1)(a)](#DLM379032), (b) or (c) first applied in respect of the employee before 1 April 2009 and the employee has not given his or her employer a notice under paragraph (b); or
 - (b) 8% of the employee’s gross salary or wages if the employee gives his or her employer a notice requiring contributions to be deducted at that rate.
 
-(2) The employee may change his or her contribution rate from 4% to 8%, or from 8% to 4%, by giving notice to his or her employer of the new rate.
+(2) Despite subsection (1), the employee may change their contribution rate from their current contribution rate described in subsection (1) to another rate in that subsection (**new rate**) by giving notice to their employer of the new rate.
 
 (3) The new rate applies to the next payment of salary or wages that is calculated after the employer receives that notice.
 
 (4) An employee may not change his or her contribution rate in relation to an employer at intervals that are less than 3 months apart unless the employer agrees.
+
+<details><summary>Amendment history</summary>
+
+- Section 64(1)(a): substituted, on 1 April 2009, by [section 43(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764994) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 64(1)(ab): inserted, on 1 April 2009, by [section 43(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764994) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 64(2): substituted, on 1 April 2009, by [section 43(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764994) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
+</details>
 
 <a id="DLM379039"></a>
 
@@ -1564,7 +1575,7 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 
 (1) The Governor-General may, by Order in Council, do either or both of the following:
 
-- (a) alter either or both of the rates specified in [section 64](#DLM379037):
+- (a) alter a rate specified in [section 64](#DLM379037):
 - (b) provide for additional rates at which employees may contribute under this subpart, instead of at the rates under that section.
 
 (2) The Order in Council must state the date from which the rate or rates is to have effect (which must be the first day of a tax year (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007)).
@@ -1579,6 +1590,7 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 
 <details><summary>Amendment history</summary>
 
+- Section 65(1)(a): amended, on 1 April 2009, by [section 44](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764995) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 65(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -1587,11 +1599,12 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 
 #### 66 Obligation to make deductions: general rule
 
-The employer must make deductions of contributions from each payment of the employee’s gross salary or wages of an amount equal to the contribution rate, unless [section 66A](#DLM1233453) applies.
+The employer must make deductions of contributions from each payment of the employee’s gross salary or wages of an amount equal to the contribution rate.
 
 <details><summary>Amendment history</summary>
 
 - Section 66: substituted, on 1 April 2008, by [section 50](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107246) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 66: amended, on 1 April 2009, by [section 45](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764996) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
 
@@ -1599,19 +1612,13 @@ The employer must make deductions of contributions from each payment of the empl
 
 #### 66A Obligation to make deductions: transitional rule
 
-(1) This section applies to a payment of the employee’s gross salary or wages that is for a pay period in the period starting on 1 April 2008 and finishing on 31 March 2012 if—
-
-- (a) the employer and the employee agree that they will use the transitional rates in [Schedule 4](#DLM1236442); and
-- (b) the employer contribution for the payment of salary or wages is equal to or greater than the relevant transitional rate for the employer, given in [Schedule 4](#DLM1236442); and
-- (c) the employer contribution vests in the employee, as provided by the trust deed of the KiwiSaver scheme, immediately after it is made.
-
-(2) The employer must make deductions of contributions from the payment of gross salary or wages equal to the relevant transitional rate for the employee, given by [Schedule 4](#DLM1236442).
-
 <details><summary>Amendment history</summary>
 
-- Section 66A: inserted, on 1 April 2008, by [section 50](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107246) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 66A: repealed, on 1 April 2009, by [section 46](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764997) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM379041"></a>
 
@@ -1896,9 +1903,12 @@ The Commissioner must supply, to the provider of a KiwiSaver scheme to which the
 
 (2) [Sections 68(2)](../1989/44-public-finance-act-1989.md#DLM162984) and [69](../1989/44-public-finance-act-1989.md#DLM162985) of the Public Finance Act 1989 do not apply to the holding account.
 
+(3) Despite subsection (1), the Commissioner is not liable to pay interest on any amount described in that subsection, if the relevant person has notified the Commissioner in writing of their wish to not be paid interest.
+
 <details><summary>Amendment history</summary>
 
 - Section 84(2): amended, on 19 December 2007, by [section 56(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107254) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 84(3): added, on 1 April 2009, by [section 56(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107254) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -2231,12 +2241,12 @@ If an employee opts out after an employer contribution is paid to the Commission
 
 (3) A contractual term or condition has no effect to the extent to which it is contrary to the purpose of this section described in subsection (1).
 
-(4) However, on and after 13 December 2007, parties to an employment relationship are free to agree contractual terms and conditions that disregard the purpose of this section described in subsection (1), and, to the extent of such agreement, subsections (1) to (3) do not apply, unless, in respect of the employer and employee,––
+(4) However, on and after 13 December 2007, parties to an employment relationship are free to agree contractual terms and conditions that disregard the purpose of this section described in subsection (1), and, to the extent of such agreement, subsections (1) to (3) do not apply, unless, in respect of the employer and employee,—
 
 - (a) [section 60(1)(a), (b) or (c)](#DLM379032) first applies on or after the day of assent for the [Taxation (Urgent Measures and Annual Rates) Act 2008](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764900); and
 - (b) the contractual terms and conditions do not account for the amount of compulsory contributions the employer is required to pay.
 
-(4A) In the circumstances described in subsection (4)(a) and (b), despite subsection (4),––
+(4A) In the circumstances described in subsection (4)(a) and (b), despite subsection (4),—
 
 - (a) compulsory contributions must be paid in addition to an employee’s gross salary or wages described in [section 101D(3)](#DLM1233474), in accordance with the purpose of this section described in subsection (1); and
 - (b) subsections (2) and (3) apply.
@@ -2290,9 +2300,9 @@ For the purposes of [section 101A(1)](#DLM1233469), the requirements are that th
 (4) **CEC rate** is, for the payment of gross salary or wages,—
 
 - (a) 1%, if the payment of gross salary or wages is made for a pay period that is in the year starting on 1 April 2008:
-- (b) 2%, if the payment of gross salary or wages is made for a pay period that is in the year starting on 1 April 2009:
-- (c) 3%, if the payment of gross salary or wages is made for a pay period that is in the year starting on 1 April 2010:
-- (d) 4%, if the payment of gross salary or wages is made for a pay period that is in a year starting on or after 1 April 2011.
+- (b) 2%, if the payment of gross salary or wages is made for a pay period that is in a year starting on or after 1 April 2009.
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
 
 (5) **Other contributions** is the total of amounts that the employer pays or credits in relation to the employee for the period to which the payment of gross salary or wages relates, to the extent to which the amounts are—
 
@@ -2325,6 +2335,9 @@ member’s contribution × vesting percentage.
 <details><summary>Amendment history</summary>
 
 - Section 101D: inserted, on 1 April 2008, by [section 65](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107266) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 101D(4)(b): substituted, on 1 April 2009, by [section 48](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764999) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 101D(4)(c): repealed, on 1 April 2009, by [section 48](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764999) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 101D(4)(d): repealed, on 1 April 2009, by [section 48](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764999) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 101D(5)(c)(i): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -2408,6 +2421,74 @@ member’s contribution × vesting percentage.
 <details><summary>Amendment history</summary>
 
 - Section 101H: inserted, on 1 April 2008, by [section 65](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107266) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+</details>
+
+<a id="DLM1953601"></a>
+
+#### 101I Failure to pay: Government Actuary's duties
+
+(1) If the Government Actuary receives a notice under [section 101H(3)](#DLM1233491), the Government Actuary must decide the amount of compulsory employer contribution that an employer to which the notice relates has failed to pay for the relevant calendar months.
+
+(2) The Government Actuary may use any power (with necessary modifications for complying superannuation funds) that the Government Actuary has in respect of KiwiSaver schemes in the performance of the duty to decide imposed by subsection (1).
+
+(3) As soon as practicable, the Government Actuary must give a notice to the employer showing the information described in subsection (4).
+
+(4) A notice under subsection (3) must—
+
+- (a) require the payment of the amount (the liable amount) that the Government Actuary has decided, under subsection (1), that an employer has failed to pay to the provider; and
+- (b) specify the relevant calendar months and related amounts; and
+- (c) specify that the employer must pay the liable amount within 28 days after the notice is given; and
+- (d) specify the employer's name, address and tax file number (if known); and
+- (e) specify the relevant employees to whom the failure to pay relates, their tax file numbers, and addresses; and
+- (f) specify the pay periods and relevant amounts for the employees to whom the failure to pay relates; and
+- (g) inform the employer that failure to comply with the notice will result in the Commissioner receiving notice of the failure to comply; and
+- (h) show other information required by the Commissioner.
+
+(5) If the employer does not pay the liable amount in the period specified in subsection (4)(c) and the employer has not objected to the Government Actuary's decision under subsection (1) within the time allowed under [section 186](#DLM379422), the Government Actuary must immediately—
+
+- (a) give to the Commissioner a notice showing the information described in subsection (6); and
+- (b) send to the provider a copy of the notice.
+
+(6) A notice under subsection (5) must—
+
+- (a) state that the employer has failed to comply with notices under [section 101H(3)](#DLM1233491) and subsection (3); and
+- (b) show the information described in subsection (4); and
+- (c) specify the extent to which an amount of compulsory employer contributions remains unpaid for the liable amount; and
+- (d) specify the relevant employees to whom the unpaid amounts relate, their tax file numbers, and addresses; and
+- (e) specify the pay periods and relevant amounts for the employees to whom the unpaid amounts relate.
+
+(7) If the Government Actuary makes a decision, upon an employer's objection to the Government Actuary's decision under subsection (1), and the decision is that the employer to which the notice under [section 101H(3)](#DLM1233491) relates has failed to pay an amount of compulsory employer contribution for the relevant calendar months, the employer is treated as having not objected, and the Government Actuary must immediately give the Commissioner the notice described in subsection (5).
+
+<details><summary>Amendment history</summary>
+
+- Section 101I: inserted, on 1 April 2009, by [section 66](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107291) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+</details>
+
+<a id="DLM1953602"></a>
+
+#### 101J Failure to pay: Commissioner
+
+(1) If the Commissioner receives a notice under [section 101I(5)](#DLM1953601), the amount of compulsory employer contributions unpaid for the liable amount, specified in that notice, is treated as an amount due and payable by the employer to the Commissioner on the 20th working day after the Commissioner receives the notice under section 101I(5).
+
+(2) The Commissioner must send the employer a notice of the amount due and payable, and the due date, specified in subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 101J: inserted, on 1 April 2009, by [section 66](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107291) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+</details>
+
+<a id="DLM1953603"></a>
+
+#### 101K Recovered amounts
+
+An amount of compulsory employer contribution for an employee's complying superannuation fund that is received by the Government Actuary or the Commissioner by virtue of this subpart must be paid by them to the relevant provider. The relevant amount of compulsory employer contributions remaining unpaid for the relevant liable amount is consequentially reduced.
+
+<details><summary>Amendment history</summary>
+
+- Section 101K: inserted, on 1 April 2009, by [section 66](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107291) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
 
@@ -3900,7 +3981,7 @@ Nothing in [section 177](#DLM379408) or regulations made under [section 228(h)](
 
 (4) The Government Actuary must, within 28 days after receiving the objection or holding any hearing requested under subsection (3), give notice of his or her decision to the person who made the objection.
 
-(5) Any person whose objection is disallowed by the Government Actuary may appeal against that disallowance to the High Court, unless the objection related to a decision under section 101I.
+(5) Any person whose objection is disallowed by the Government Actuary may appeal against that disallowance to the High Court, unless the objection related to a decision under [section 101I](#DLM1953601).
 
 (6) Every appeal under subsection (5) must be made by notice of appeal, and must be lodged with the Registrar of the High Court in Wellington, together with a duplicate of that notice, within 28 days after the date on which the applicant was notified of the disallowance of the objection, or within any further time as the High Court may allow on application made either before or after the 28-day period has elapsed.
 
@@ -4391,15 +4472,20 @@ For the avoidance of doubt, the Crown or any other person does not give investme
 
 <a id="DLM379460"></a>
 
-#### 214 Application of sections 215 and 216
+#### 214 Application of section 215
 
-(1) [Sections 215](#DLM379461) and [216](#DLM379463) set out penalties that apply, in addition to the provisions of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), if there is a failure to provide information or withhold contributions under [Part 2](#DLM378826) or [3](#DLM379029).
+(1) [Section 215](#DLM379461) set out penalties that apply, in addition to the provisions of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), if there is a failure to provide information under [Part 2](#DLM378826) or [3](#DLM379029).
 
-(2) However, if [sections 215](#DLM379461) and [216](#DLM379463) apply, the following provisions of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) do not apply:
+(2) *\[Repealed\]*
 
-- (a) [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) (interest):
-- (b) [section 139B](../1994/166-tax-administration-act-1994.md#DLM356138) (late payment penalty):
-- (c) [sections 141 to 141L](../1994/166-tax-administration-act-1994.md#DLM356406) (tax shortfalls).
+<details><summary>Amendment history</summary>
+
+- Section 214 heading: amended, on 1 April 2009, by [section 91(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107327) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 214(1): amended, on 1 April 2009, by [section 91(2)(a)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107327) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 214(1): amended, on 1 April 2009, by [section 91(2)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107327) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 214(2): repealed, on 1 April 2009, by [section 91(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107327) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+</details>
 
 <a id="DLM379461"></a>
 
@@ -4418,7 +4504,7 @@ For the avoidance of doubt, the Crown or any other person does not give investme
 
 (3) However, an employer is not liable for more than 1 penalty per month.
 
-(4) In this section and [section 216](#DLM379463), a person is a **small employer**—
+(4) In this section, a person is a **small employer**—
 
 - (a) if the person was an employer in the preceding tax year in respect of whom gross tax deductions or withholdings payable and ESCT payable in that preceding tax year were, in total, less than $100,000; or
 - (b) if the person was not an employer in the preceding year, until the time when gross tax deductions payable and ESCT payable in the current tax year, in total, exceed $100,000.
@@ -4429,6 +4515,7 @@ For the avoidance of doubt, the Crown or any other person does not give investme
 
 - Section 215(2)(a): substituted (with effect from 1 July 2007), on 19 December 2007, by [section 92(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107328) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 215(3): amended, on 19 December 2007, by [section 92(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107328) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 215(4): amended, on 1 April 2009, by [section 92(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107328) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 215(4)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
 - Section 215(4)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819) of the Income Tax Act 2007 (2007 No 97).
 
@@ -4438,33 +4525,13 @@ For the avoidance of doubt, the Crown or any other person does not give investme
 
 #### 216 Penalty for employer to fail or incorrectly make deductions, or to short pay compulsory employer contributions
 
-(1) Every employer is liable for the penalty in subsection (2) who—
-
-- (a) fails to deduct a contribution from a payment of salary or wages as required by this Act; or
-- (b) deducts an amount of contribution from a payment of salary or wages that is not the correct amount required by this Act; or
-- (c) has an amount (a **short paid amount**) of short payment under [subpart 3](#DLM379084) of Part 3 that relates to a compulsory employer contribution.
-
-(2) The penalty is—
-
-- (a) nil if the Commissioner has not given notice to the employer, within the preceding 12 months, that a penalty may be imposed on the employer if the employer does not correctly make deductions in accordance with this Act or if they have short paid amounts; and
-- (b) in any other case,—
-  - (i) $50 if the employer is a small employer; and
-  - (ii) $250 if the employer is not a small employer.
-
-(3) However, an employer is not liable for more than 1 penalty per month.
-
-(4) The penalty is due and payable on the day on which the next tax deduction required to be made by the employer under the PAYE rules is due to be paid to the Commissioner after the end of the PAYE period in which the failure to deduct, incorrect deduction, or short paid amount occurred.
-
 <details><summary>Amendment history</summary>
 
-- Section 216 heading: amended, on 1 April 2008, by [section 93(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107329) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 216(1)(b): amended, on 1 April 2008, by [section 93(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107329) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 216(1)(c): added, on 1 April 2008, by [section 93(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107329) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 216(2)(a): amended, on 1 April 2008, by [section 93(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107329) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 216(3): amended, on 19 December 2007, by [section 93(4)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107329) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 216(4): amended, on 1 April 2008, by [section 93(5)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107329) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 216: repealed, on 1 April 2009, by [section 94](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107331) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
+
+*\[Repealed\]*
 
 ### Giving of notices
 
@@ -5284,22 +5351,15 @@ Despite [rules 4 to 14](#DLM379491), the amount of the Crown contribution arisin
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4: added, on 1 April 2008, by [section 103](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107342) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Schedule 4: repealed, on 1 April 2009, by [section 50](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765002) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
-
-|  |  |  |
-| --- | --- | --- |
-| **Years in which pay period for payment of the employee’s gross salary or wages falls** | **Rate for employer (%)** | **Rate for employee (%)** |
-| 2 years starting on 1 April 2008 | 2 | 2 |
-| 1 year starting on 1 April 2010 | 3 | 3 |
-| 1 year starting on 1 April 2011 | 4 | 4 |
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 16 December 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 1 April 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -5342,7 +5402,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 Employment Relations Amendment Act 2008 (2008 No 106): [section 10](../2008/106-employment-relations-amendment-act-2008.md#DLM1765625)
 
-Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [sections 47](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764998), [49](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765000)
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [sections 43–46, 48, 50](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764994)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349)
 
@@ -5350,7 +5410,7 @@ Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2
 
 Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): [section 58(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328113)
 
-Taxation (KiwiSaver) Act 2007 (2007 No 110): [sections 27–55](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191), [56(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107254), [57–62](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107255), [63(2), (3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107264), [64](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107265), [65](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107266), [67–90](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107295), [92(1), (2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107328), [93](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107329), [95–103](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107332)
+Taxation (KiwiSaver) Act 2007 (2007 No 110): [sections 27–62](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191), [63(2), (3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107264), [64–103](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107265)
 
 Income Tax Act 2007 (2007 No 97): [sections ZA 1(1)](../2007/97-income-tax-act-2007.md#DLM1523174), [ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819)
 
