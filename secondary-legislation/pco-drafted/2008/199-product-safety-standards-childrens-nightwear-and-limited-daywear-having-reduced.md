@@ -10,7 +10,9 @@ gazetted: "2008-07-03"
 
 # Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/199-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/199-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/199-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/199/en/2008-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/199-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/199-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/199-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/199/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2009
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 30th day of June 2008
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Consumer Affairs.
 
 Pursuant to [section 29](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96964) of the Fair Trading Act 1986, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Consumer Affairs, makes the following regulations.
 
@@ -108,11 +116,34 @@ Until the 2005 regulations are revoked,—
 - (a) a person must comply with either the 2005 regulations or these regulations; and
 - (b) compliance with either set of regulations is compliance with the other set of regulations.
 
+<a id="DLM1945579"></a>
+
+#### 8 Additional transitional variations to product safety standard
+
+(1) On and after 1 April 2009 until the close of 30 June 2009,—
+
+- (a) a person must comply with either [regulation 5](#DLM1384418) or this regulation; and
+- (b) compliance with either regulation is compliance with the other regulation.
+
+(2) AS/NZS 1249:2003 (with the variations set out in [Schedule 1](#DLM1384421) and the further variations set out in [Schedule 2](#DLM1945582)) is a product safety standard for the goods to which these regulations apply for the purposes of [section 29](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96964) of the Fair Trading Act 1986.
+
+(3) This regulation and [Schedule 2](#DLM1945582) expire on the close of 30 June 2009.
+
+2009-07-01
+
+[Regulation 8 and Schedule 2](#DLM1945579)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8: added, on 1 April 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/52-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) of the Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Amendment Regulations 2009 (SR 2009/52).
+
+</details>
+
 <a id="DLM1384421"></a>
 
-## Schedule Variations to AS/NZS 1249:2003
+## Schedule 1 Variations to AS/NZS 1249:2003
 
-r 5
+[r 5](#DLM1384418)
 
 <a id="DLM1384422"></a>
 
@@ -130,27 +161,75 @@ r 5
 | Clause 1.3 | Insert the following sentence after the first sentence: “The outer fabric of a composite or appliqued area must be considered the fabric face and must be tested so that the flame impinges on that surface.” |
 | Clause 5.6 | Omit. |
 
+<a id="DLM1945582"></a>
+
+## Schedule 2 Additional transitional variations to AS/NZS 1249:2003
+
+[r 8](#DLM1945579)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: added, on 1 April 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/52-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) of the Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Amendment Regulations 2009 (SR 2009/52).
+
+</details>
+
+| **Provision** | **Variations** |
+| --- | --- |
+| Clause 5.2 | Add “(except as set out in Clause 5.7)” after “the following information”. |
+| Clause 5.3 | Add “(except as set out in Clause 5.7)” after “shall apply”. |
+| Clause 5.4 | Add “(except as set out in Clause 5.7)” after “shall apply”. |
+| Clause 5.5(i) | Add “(except as set out in Clause 5.7)” after “as specified in NZS 7702”. |
+| New clause 5.7 | Add:<br>“**5.7 TRANSITIONAL FIRE HAZARD LABEL REQUIREMENTS FOR CATEGORY 2 AND 3 GARMENTS**<br>A Category 2 or 3 garment need not have a label complying with Clauses 5.2(c), 5.3(a), and 5.4, or in the light orange specified in NZS 7702 (see Clause 5.5(i)), but instead may have an adhesive label (to which the rest of this Section applies) if—<br>- (“(a) the fire hazard wording for the category, as shown in Table 5.1, is clearly marked on the adhesive label and that label is firmly adhered to the garment at all times when the garment is offered for retail sale; and<br>- (“(b) that adhesive label is located on the front and outside of the garment, as close as possible to the top and centre of the garment as its design allows; and<br>- (“(c) that adhesive label is a light orange colour; and<br>- (“(d) any other fire hazard information on any other label is permanently erased (or the label is permanently removed from the garment); and<br>- (“(e) there is a sign that is clearly and prominently placed close to the display of the garments for retail sale that—<br>- (“(i) explains that new fire hazard labels are required on and from 1 April 2009, but that until 1 July 2009 an adhesive label may be used for some garments (which should be removed before washing) instead of a sewn-in label; and<br>- (“(ii) gives brief advice on the effect of the new fire hazard label and on how to reduce fire hazard risks.” |
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
-
-<a id="DLM1384425"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 August 2008, replace the [Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/235-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) (the **2005 regulations**), which are consequently revoked (see below). With some variations, the 2005 regulations declare the Australian/New Zealand Standard entitled AS/NZS 1249:2003 Children's nightwear and limited daywear having reduced fire hazard to be a product safety standard. That standard has itself been amended to require more stringent labelling for the clothing to which the standard applies (the amendment is Amendment A: 2008 (New Zealand only)), and these regulations now declare the amended standard (with some variations) to be a safety product standard. For ease of reference, the wording on labels that the amended standard requires for different categories of clothing is set out below (the references to sections 1, 2, 3, or 4 are references to sections of the standard and note that the amendment to the standard makes other changes in addition to changes in the wording on labels):
-
-| **Category** | **Description** | **Fire hazard information label** | **Label details** |
-| --- | --- | --- | --- |
-| 1 | Garments made from fabric of the low fire hazard type and which comply with Section 1 | **LOW FIRE DANGER** | Black wording on a white label, commonly in bold typeface. |
-| 2 | Garments made from fabric which does not comply with Section 1 but which are designed to reduce fire hazard and which comply with Section 2 | **CAUTION**<br>NOT HEAT OR FLAME RESISTANT<br>WEAR SNUG-FITTING TO REDUCE RISK | Black wording on a label coloured ‘marigold' as specified AS 2700, or ‘light orange' as specified in NZS 7702. The word ‘caution' must be in bold typeface. |
-| 3 | All-in-one garments made predominantly from knitted fabrics, in Sizes 00 to 2, which comply with Section 3 |  |  |
-| 4 | Garments which do not comply with Section 1 to 3, but which comply with Section 4 | WARNING<br>HIGH FIRE DANGER<br>KEEP AWAY FROM FIRE<br>![Sign: Warning for High Fire Danger on the fire hazard information label](199-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced/fire2.jpg) Sign: Warning for High Fire Danger on the fire hazard information label | Black wording on a label coloured ‘R13 signal red' as specified in AS 2700, or ‘537 signal red' as specified in NZS 7702. The word ‘warning' must be in bold typeface. The triangle must not be less than 17 mm height and 33 mm length. |
-
-These regulations revoke the 2005 regulations on the close of 31 March 2009. During the overlapping period between 1 August 2008 (when these regulations come into force) and 31 March 2009 (when the 2005 regulations are revoked), a person may comply with either set of regulations.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 3 July 2008.
 
-These regulations are administered by the Ministry of Consumer Affairs.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 April 2009, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/52-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) (SR 2009/52)
