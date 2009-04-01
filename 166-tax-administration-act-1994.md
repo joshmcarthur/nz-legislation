@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2009-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2009
+**Version as at:** 1 April 2009
 
 **Assent:** 20 December 1994
 
@@ -267,18 +267,7 @@ as the context requires
 - (c) A shortfall penalty; or
 - (cb) a promoter penalty; or
 - (d) a non-electronic filing penalty; or
-- (e) a civil penalty under section [215](../2006/40-kiwisaver-act-2006.md#DLM379461) or [216](../2006/40-kiwisaver-act-2006.md#DLM379463) of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371):
-
-<details><summary>Amendment history</summary>
-
-- Civil penalty: this definition was inserted by section [3(6)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
-- Civil penalty: this definition was substituted by section [68(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412679) Taxation (Remedial Provisions) Act 1997 (1997 No 74). *See* section [66(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412675) of that Act as to the application of this amendment as from 1 April 1997.
-- Civil penalty: paragraph (c) of this definition was amended by section [3(1)(b)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) by substituting the words “penalty; or” for the word “penalty.”, and by inserting paragraph (d) with application as from the 1999-2000 income year.
-- Civil penalty: paragraph (cb) of this definition was inserted, as from 26 March 2003, by section [82(6)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Civil penalty: paragraph (d) of this definition was substituted, as from 1 December 2006, by section [231](../2006/40-kiwisaver-act-2006.md#DLM379482) KiwiSaver Act 2006 (2006 No 40). *See* section [232](../2006/40-kiwisaver-act-2006.md#DLM379483) of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418371) [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
-- Civil penalty: paragraph (e) of this definition was inserted, as from 1 December 2006, by section [231](../2006/40-kiwisaver-act-2006.md#DLM379482) KiwiSaver Act 2006 (2006 No 40). *See* section [232](../2006/40-kiwisaver-act-2006.md#DLM379483) of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418371) [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
-
-</details>
+- (e) a civil penalty under section [215](../2006/40-kiwisaver-act-2006.md#DLM379461) of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371):
 
 **Collective agreement** is defined in section [130(6)](#DLM355677) for the purposes of that section
 
@@ -1747,6 +1736,13 @@ under the tax law
 - Section 3(1) **business group amnesty**: inserted, on 19 December 2007, by [section 188(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 3(1) **certificate of exemption**: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Certificate of exemption: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Civil penalty: this definition was inserted by section [3(6)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Civil penalty: this definition was substituted by section [68(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412679) Taxation (Remedial Provisions) Act 1997 (1997 No 74). *See* section [66(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412675) of that Act as to the application of this amendment as from 1 April 1997.
+- Civil penalty: paragraph (c) of this definition was amended by section [3(1)(b)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) by substituting the words “penalty; or” for the word “penalty.”, and by inserting paragraph (d) with application as from the 1999-2000 income year.
+- Civil penalty: paragraph (cb) of this definition was inserted, as from 26 March 2003, by section [82(6)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Civil penalty: paragraph (d) of this definition was substituted, as from 1 December 2006, by section [231](../2006/40-kiwisaver-act-2006.md#DLM379482) KiwiSaver Act 2006 (2006 No 40). *See* section [232](../2006/40-kiwisaver-act-2006.md#DLM379483) of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418371) [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
+- Civil penalty: paragraph (e) of this definition was inserted, as from 1 December 2006, by section [231](../2006/40-kiwisaver-act-2006.md#DLM379482) KiwiSaver Act 2006 (2006 No 40). *See* section [232](../2006/40-kiwisaver-act-2006.md#DLM379483) of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418371) [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
+- Section 3(1) **civil penalty** paragraph (e): amended, on 1 April 2009, by [section 15](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107178) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 3(1) **combined tax and earner premium deduction** or **combined tax and earner levy deduction**: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **combined tax and earner-related payment**: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **commercial production**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -2881,13 +2877,13 @@ A person who meets the requirements of [section 15T](#DLM1247665) may apply unde
 
 (4) A judicial officer who, on written application made on oath, is satisfied that the exercise by the Commissioner or an authorised officer of his or her functions under this section requires physical access to a private dwelling may issue to the Commissioner or an authorised officer a warrant to enter that private dwelling.
 
-(5) Every warrant issued under subsection [(4)](#DLM350182)—
+(5) Every warrant issued under subsection (4)—
 
-- (a) Shall be in a form prescribed by regulations made under this Act; and
-- (b) Shall be directed to a named officer of the Department; and
-- (ba) *\[Not-in-force\]*
-- (c) Shall be valid for a period of 1 month from the date of its issue or such lesser period as the judicial officer considers appropriate; and
-- (d) Shall state its period of validity, or the date on which it expires.
+- (a) shall be in a form prescribed by regulations made under this Act; and
+- (b) shall specify an authorised officer of the Department, whether by name or in general, who may act under the warrant; and
+- (ba) shall specify whether other persons may accompany the officer acting under the warrant; and
+- (c) shall be valid for a period of 1 month from the date of its issue or such lesser period as the judicial officer considers appropriate; and
+- (d) shall state its period of validity, or the date on which it expires.
 
 (6) Every person exercising the power of entry conferred by a warrant issued under subsection [(4)](#DLM350182) shall produce the warrant of authority and evidence of identity—
 
@@ -2915,6 +2911,8 @@ A person who meets the requirements of [section 15T](#DLM1247665) may apply unde
 - Subsection (2A) was inserted, as from 26 March 2003, by section [83(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186579) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Subsection (3) was amended, as from 26 March 2003, by section [83(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186594) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting the words “, an authorised officer, or a person accompanying the Commissioner or the authorised officer,” for the words “or an authorised officer”
 - Subsection (4) was amended, as from 26 March 2003, by section [83(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186594) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting the words “an authorised officer” for the words “authorised officer named in the application”
+- Section 16(5)(b): substituted, on 26 March 2003, by [section 83(5)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186594) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 16(5)(ba): inserted, on 26 March 2003, by [section 83(5)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186594) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 
 </details>
 
@@ -3760,10 +3758,11 @@ Provided that this subsection shall not require retention of any records, pay sh
 
 (3) An employee must notify their employer that their tax code is 1 of the following:
 
-- (a) ‘M’ for primary employment earnings when the employee is not entitled to a tax credit under section LC 4 of the Income Tax Act 2007:
+- (a) ‘M’ for primary employment earnings when the employee is not entitled to a tax credit under [section LC 4](../2007/97-income-tax-act-2007.md#DLM1517955) or [LC 13](../2007/97-income-tax-act-2007.md#DLM1949201) of the Income Tax Act 2007:
+- (ab) “ME” for primary employment earnings when the employee is entitled to a tax credit under [section LC 13](../2007/97-income-tax-act-2007.md#DLM1949201) of the Income Tax Act 2007:
 - (b) ‘ML’ for primary employment earnings when the employee is entitled to a tax credit under section LC 4 of the Income Tax Act 2007:
-- (c) “S” for secondary employment earnings for an employee whose annual income is not more than $40,000:
-- (d) “SH” for secondary employment earnings for an employee whose annual income is more than $40,000 but is not more than $70,000:
+- (c) “S” for secondary employment earnings for an employee whose annual income is not more than $48,000:
+- (d) “SH” for secondary employment earnings for an employee whose annual income is more than $48,000 but is not more than $70,000:
 - (e) “ST” for secondary employment earnings for an employee whose annual income is more than $70,000:
 - (f) ‘CAE’ for salary or wages for employment as a casual agricultural employee:
 - (g) ‘EDW’ for salary or wages for employment as an election day worker:
@@ -3776,7 +3775,11 @@ Provided that this subsection shall not require retention of any records, pay sh
 <details><summary>Amendment history</summary>
 
 - Section 24B: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 24B(3)(a): amended, on 1 April 2009, by [section 39(a)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764987) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 24B(3)(ab): inserted, on 1 April 2009, by [section 39(b)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764987) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 24B(3)(c): substituted, on 1 April 2009, by [section 16(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764944) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 24B(3)(c): substituted, on 1 October 2008, by [section 18(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328046) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 24B(3)(d): substituted, on 1 April 2009, by [section 16(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764944) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 24B(3)(d): substituted, on 1 October 2008, by [section 18(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328046) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 24B(3)(e): substituted, on 1 October 2008, by [section 18(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328046) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
@@ -5083,22 +5086,22 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
   - (ii) income that is subject to the PAYE rules and to a student loan repayment deduction under sections [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) and [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), in relation to which the person's obligations under those rules are not met; and
   - (iii) Income from employment from which the earner premium or earner levy is not withheld or deducted correctly; and
   - (iv) interest or a dividend that is resident passive income to which section RE 3(1)(c) of the Income Tax Act 2007 applies (other than interest for which an RWT withholding certificate did not have to be prepared under [section 25(7)](#DLM350728)), from which RWT has been withheld at a rate other than that specified in—
-    - (AA) schedule 1, part D, table 2, row 1, 2 or 3 of the Income Tax Act 2007 if that person's annual gross income is more than $38,000 but not more than $40,000; or
-    - (A) schedule 1, part D, table 2, row 3 of the Income Tax Act 2007 if that person’s annual gross income is more than $40,000 but not more than $60,000; or
-    - (BA) schedule 1, part D, table 2, row 3, 4, or 5 of the Income Tax Act 2007 if that person's annual gross income is more than $60,000 but not more than $70,000; or
+    - (AA) *\[Repealed\]*
+    - (A) schedule 1, part D, table 2, row 3 of the Income Tax Act 2007 if that person’s annual gross income is more than $48,000 but not more than $70,000; or
+    - (BA) *\[Repealed\]*
     - (B) schedule 1, part D, table 2, row 4 or 5 of the Income Tax Act 2007 if that person’s annual gross income is more than $70,000; and
   - (v) Income from employment being extra emoluments from which tax has been withheld at a rate other than that specified in—
-    - (AA) schedule 2, part B, table 1, row 1 or 2 of the Income Tax Act 2007 if that person's annual gross income is more than $38,000 but not more than $40,000; or
-    - (A) schedule 2, part B, table 1, row 2 of the Income Tax Act 2007 if that person's annual gross income is more than $40,000 but not more than $60,000; or
-    - (BA) schedule 2, part B, table 1, row 2 or 3 of the Income Tax Act 2007 if that person's annual gross income is more than $60,000 but not more than $70,000; or
+    - (AA) *\[Repealed\]*
+    - (A) schedule 2, part B, table 1, row 2 of the Income Tax Act 2007 if that person's annual gross income is more than $48,000 but not more than $70,000; or
+    - (BA) *\[Repealed\]*
     - (B) schedule 2, part B, table 1, row 3 of the Income Tax Act 2007 if that person's annual gross income is more than $70,000; and
   - (vi) Income from employment being secondary employment earnings from which tax has been withheld at a rate other than that specified in—
-    - (AA) schedule 2, part A, clause 4 or 5 of the Income Tax Act 2007 if that person's annual gross income is more than $38,000 but not more than $40,000; or
-    - (A) schedule 2, part A, clause 5 of the Income Tax Act 2007 if that person's annual gross income is more than $40,000 but not more than $60,000; or
-    - (BA) schedule 2, part A, clause 5 or 6 of the Income Tax Act 2007 if that person's annual gross income is more than $60,000 but not more than $70,000; or
+    - (AA) *\[Repealed\]*
+    - (A) schedule 2, part A, clause 5 of the Income Tax Act 2007 if that person's annual gross income is more than $48,000 but not more than $70,000; or
+    - (BA) *\[Repealed\]*
     - (B) schedule 2, part A, clause 6 of the Income Tax Act 2007 if that person's annual gross income is more than $70,000; and
   - (via) Dividends if that person's annual gross income is more than $70,000; and
-  - (vib) taxable Maori authority distributions if the person's annual gross income is more than $40,000; and
+  - (vib) taxable Maori authority distributions if the person's annual gross income is more than $48,000; and
   - (vii) interest, dividends, or taxable Maori authority distributions, if the person is required to pay financial support in the tax year under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); and
   - (viii) interest, dividends, or taxable Maori authority distributions, if the person has an IRD loan balance (as defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)), other than a balance of nil on the last day of the tax year, and income that is more than the student loan repayment threshold (as defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)) for that tax year; and
   - (ix) Salary or wages from employment as an election day worker, if the worker has used the “EDW” tax code; and
@@ -5182,28 +5185,37 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - Section 33A(1)(b)(iv): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsections (1)(b)(iv) was substituted by section [16(1)](../1999/143-taxation-tax-rate-increase-act-1999.md#DLM52552) Taxation (Tax Rate Increase) Act 1999 (1999 No 143) with application as from the 2000-2001 income year.
 - Subsection (1)(b)(iv) was amended by section [126(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356046) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting “Interest or a dividend that is resident withholding income under section NF 2(1A)(b) of the Income Tax Act 2004” for “Interest”.
+- Section 33A(1)(b)(iv)(AA): repealed, on 1 April 2009, by [section 17(1)(a)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(iv)(AA): inserted (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(iv)(A): amended, on 1 April 2009, by [section 17(1)(b)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(iv)(A): amended (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(iv)(A): amended (with effect from 1 April 2008), on 29 May 2008, by [section 56(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328109) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Subsection (1)(b)(iv)(A) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “schedule 14, clause 1(b) of the Income Tax Act 2004” for “Schedule 14, clause 1(b)”.
+- Section 33A(1)(b)(iv)(BA): repealed, on 1 April 2009, by [section 17(1)(c)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(iv)(BA): inserted (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(c)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(iv)(B): amended (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(d)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(iv)(B): amended (with effect from 1 April 2008), on 29 May 2008, by [section 56(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328109) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Subsection (1)(b)(iv)(B) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “schedule 14, clause 1(a) or (e) of the Income Tax Act 2004” for “Schedule 14, clause 1(a) or clause 1(e)”.
 - Subsection (1)(b)(v) was substituted by section [16(1)](../1999/143-taxation-tax-rate-increase-act-1999.md#DLM52552) Taxation (Tax Rate Increase) Act 1999 (1999 No 143) with application as from the 2000-2001 income year.
+- Section 33A(1)(b)(v)(AA): repealed, on 1 April 2009, by [section 17(1)(d)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(v)(AA): inserted (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(e)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(v)(A): amended, on 1 April 2009, by [section 17(1)(e)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(v)(A): amended (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(f)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(v)(A): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(b)(v)(A) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “schedule 19, clause 8(b) of the Income Tax Act 2004” for “Schedule 19, clause 8(b)”.
+- Section 33A(1)(b)(v)(BA): repealed, on 1 April 2009, by [section 17(1)(f)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(v)(BA): inserted (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(g)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(v)(B): amended (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(h)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(v)(B): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(b)(v)(B) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “schedule 19, clause 8(c) of the Income Tax Act 2004” for “Schedule 19, clause 8(c)”.
 - Subsection (1)(b)(vi) was substituted by section [16(1)](../1999/143-taxation-tax-rate-increase-act-1999.md#DLM52552) Taxation (Tax Rate Increase) Act 1999 (1999 No 143) with application as from the 2000-2001 income year.
+- Section 33A(1)(b)(vi)(AA): repealed, on 1 April 2009, by [section 17(1)(g)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(vi)(AA): inserted (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(i)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(vi)(A): amended, on 1 April 2009, by [section 17(1)(h)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(vi)(A): amended (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(j)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(vi)(A): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(b)(vi)(A) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “schedule 19, clause 5A of the Income Tax Act 2004” for “Schedule 19, clause 5A”.
+- Section 33A(1)(b)(vi)(BA): repealed, on 1 April 2009, by [section 17(1)(i)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(vi)(BA): inserted (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(k)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(vi)(B): amended (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(l)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(vi)(B): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -5211,6 +5223,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - Subsection (1)(b)(via) was inserted by section [16(1)](../1999/143-taxation-tax-rate-increase-act-1999.md#DLM52552) Taxation (Tax Rate Increase) Act 1999 (1999 No 143) with application as from the 2000-2001 income year.
 - Section 33A(1)(b)(via): amended (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(m)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Subsection (1)(b)(vib) was inserted by section [90(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186703) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2004–05 income year.
+- Section 33A(1)(b)(vib): amended, on 1 April 2009, by [section 17(1)(j)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(vib): amended (with effect from 1 April 2008), on 29 May 2008, by [section 10(1)(n)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Subsection (1)(b)(vii) and (1)(b)(viii) were amended by section [90(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186703) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting “interest, dividends, or taxable Maori authority distributions” for “interest or dividends” with application as from the 2004–05 income year.
 - Subsection (1)(b)(vii) and (1)(b)(viii) were amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting “tax year” for “income year” wherever they appear.
@@ -5309,13 +5322,14 @@ A natural person who derives income in an income year for providing personal ser
 
 - (a) a personal service rehabilitation payment is made for the claimant and for the personal services; and
 - (b) the taxable income of the person does not exceed $14,000 for the tax year; and
-- (c) tax is withheld at the rate of 15% or 12.5% from the personal service rehabilitation payment; and
+- (c) tax is withheld at the rate of 12.5% from the personal service rehabilitation payment; and
 - (d) the person is not required to furnish a return of income under [section 33A(1)](#DLM351039) for the tax year, ignoring for the purposes of that section income from providing personal services for which personal service rehabilitation payments are made.
 
 <details><summary>Amendment history</summary>
 
 - Section 33C: inserted, on 1 July 2008, by [section 198](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172157) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 33C(b): amended, on 1 July 2008, by [section 11(1)(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328033) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33C(c): amended, on 1 April 2009, by [section 11(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328033) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33C(c): amended, on 1 July 2008, by [section 11(1)(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328033) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 </details>
@@ -6055,7 +6069,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 - (d) Has not been a party to or perpetuated or continued with any transactions which, during the tax year,—
   - (i) Give rise to income in any person's hands; or
   - (ii) Give rise to fringe benefits to any employee or to any former employee; or
-  - (iib) give rise to an amount of tax credit under section LH 2 of the Income Tax Act 2007; or
+  - (iib) *\[Repealed\]*
   - (iii) Give rise to a debit in the company's imputation credit account or FDP account.
 
 (3) In determining whether a company complies with the requirements of subsection [(2)](#DLM351342), no account shall be taken of any—
@@ -6091,6 +6105,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 - Subsection (2)(b) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by omitting the word “gross” wherever it appears.
 - Subsection (2)(c) was substituted, and subsection (2)(d) was inserted by section 441(1) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
 - Subsection (2)(d)(i) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by omitting the word “gross”.
+- Section 43A(2)(d)(iib): repealed, on 1 April 2009, by [section 26(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764964) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 43A(2)(d)(iib): inserted, on 1 April 2008, by [section 204(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172168) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 43A(2)(d)(iii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3)(b) and (c) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “tax year” for the words “income year”.
@@ -14383,7 +14398,7 @@ Amendment required to s 120KC(1)(b) by 2007 No 97 couldn't be made because the p
 (1) A provisional taxpayer's residual income tax for a tax year is due and payable in 1 instalment on their terminal tax date if—
 
 - (a) they are a natural person, other than in their capacity as trustee; and
-- (b) their residual income tax is less than $35,000 for the tax year; and
+- (b) their residual income tax is less than $50,000 for the tax year; and
 - (c) they have not estimated their residual income tax under section RC 7 of the Income Tax Act 2007 for the tax year; and
 - (d) they have not used a GST ratio under section RC 8 of that Act in the tax year to determine the amount of provisional tax payable for the tax year; and
 - (e) they have not at any time in the tax year held an RWT exemption certificate under [section 32I](#DLM1261607).
@@ -14422,6 +14437,7 @@ Amendment required to s 120KC(1)(b) by 2007 No 97 couldn't be made because the p
 <details><summary>Amendment history</summary>
 
 - Section 120KE: inserted, on 1 October 2007, by [section 243(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370418) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 120KE(1)(b): amended, on 1 April 2009, by [section 23(1)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825920) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section 120KE(1)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KE(1)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KE(1)(e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -15660,13 +15676,14 @@ The determination of a challenge by a hearing authority under this Part—
 - (a) A civil penalty imposed for—
   - (i) The late provision of a tax return; or
   - (ii) The late payment of tax; or
-- (ab) a civil penalty imposed under section [215](../2006/40-kiwisaver-act-2006.md#DLM379461) or [216](../2006/40-kiwisaver-act-2006.md#DLM379463) of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371); or
+- (ab) a civil penalty imposed under section [215](../2006/40-kiwisaver-act-2006.md#DLM379461) of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371); or
 - (b) The percentage applicable to the civil penalty:
 
 <details><summary>Amendment history</summary>
 
 - Part 8A (comprising sections 138A to 138S) was inserted, as from 1 October 1996, by section [42](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392995) Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section [2(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392954) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Subsection (2)(ab) was inserted, as from 1 December 2006, by section [231](../2006/40-kiwisaver-act-2006.md#DLM379482) KiwiSaver Act 2006 (2006 No 40). *See* section [232](../2006/40-kiwisaver-act-2006.md#DLM379483) of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418371) [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
+- Section 138L(2)(ab): amended, on 1 April 2009, by [section 20](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107183) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Subsection (2)(b) was substituted by section [88](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412920) Taxation (Remedial Provisions) Act 1997 (1997 No 74). *See* section [66(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412675) of that Act as to the application of this amendment as from 1 April 1997.
 
 </details>
@@ -17474,6 +17491,9 @@ Deferrable tax is due and payable on the day which is the 30th day after the las
 - (e) *\[Repealed\]*
 - (f) *\[Repealed\]*
 - (g) an amount of RSCT withheld.
+- (h) amounts of compulsory employer contributions that must be paid under Part 3, [subpart 3A](../2006/40-kiwisaver-act-2006.md#DLM1233468) of the KiwiSaver Act 2006 to the Commissioner, including an amount of compulsory employer contributions unpaid, specified in a notice under [section 101I(5)](../2006/40-kiwisaver-act-2006.md#DLM1953601) of that Act.
+
+  Paragraph (g) does not contain the words specified in the amendment (section 21 of 2007 No 110), so that change has not been made. However, paragraph (h) has still been added. \[CW\]
 
 (6) No company is to be treated as having committed an offence under subsection [(1)(e)](#DLM356691) for knowingly not withholding FDP for a foreign dividend derived, if—
 
@@ -17517,6 +17537,7 @@ is liable on each occasion the person is convicted of that type of offence to—
 - Subsection (5)(f) was inserted, as from 1 December 2006, by section [231](../2006/40-kiwisaver-act-2006.md#DLM379482) KiwiSaver Act 2006 (2006 No 40). *See* section [232](../2006/40-kiwisaver-act-2006.md#DLM379483) of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418371) [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
 - Section 143A(5)(g): substituted, on 1 April 2008, by [section 262(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172254) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 143A(5)(g): added (with effect from 1 April 2007), on 19 December 2007, by [section 262(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172254) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 143A(5)(h): added, on 1 April 2009, by [section 21](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107184) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 143A(6): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(6)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(6)(b)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -19881,7 +19902,7 @@ except when and to the extent to which a payment in money or money's worth is ma
 - (e) FDP penalty tax imposed by section [140C](#DLM356188):
 - (f) Maori authority distribution penalty tax imposed by section [140CB](#DLM356191):
 - (g) a shortfall penalty imposed by section [141AA](#DLM356425).
-- (h) a civil penalty imposed under section [215](../2006/40-kiwisaver-act-2006.md#DLM379461) or [216](../2006/40-kiwisaver-act-2006.md#DLM379463) of the KiwiSaver Act 2006:
+- (h) a civil penalty imposed under section [215](../2006/40-kiwisaver-act-2006.md#DLM379461) of the KiwiSaver Act 2006:
 - (i) a penalty for not paying employer monthly schedule amount imposed by [section 141ED](#DLM1191236).
 
 (1A) The Commissioner may remit the penalty if the Commissioner is satisfied that—
@@ -19911,6 +19932,7 @@ except when and to the extent to which a payment in money or money's worth is ma
 - Subsection (1) was substituted, as from 1 April 2005, by section [138](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326433) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 183A(1)(e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(h) was inserted, as from 1 December 2006, by section [231](../2006/40-kiwisaver-act-2006.md#DLM379482) KiwiSaver Act 2006 (2006 No 40). *See* section [232](../2006/40-kiwisaver-act-2006.md#DLM379483) of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418371) [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
+- Section 183A(1)(h): amended, on 1 April 2009, by [section 23](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107186) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 183A(1)(h): amended, on 1 April 2008, by [section 264](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172256) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 183A(1)(i): inserted, on 1 April 2008, by [section 264](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172256) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1A) was inserted by section [39(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431992) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to penalties that arise as from 1 April 1999.
@@ -19930,7 +19952,7 @@ except when and to the extent to which a payment in money or money's worth is ma
 - (a) the effect on the taxpayer of the occurrence of the qualifying event makes it equitable that the interest be remitted; and
 - (b) the taxpayer applied for the remission as soon as practicable.
 
-(3A) If this section applies and a civil penalty has been imposed under section [215](../2006/40-kiwisaver-act-2006.md#DLM379461) or [216](../2006/40-kiwisaver-act-2006.md#DLM379463) of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371), the affected person may request the Commissioner to remit the penalty imposed.
+(3A) If this section applies and a civil penalty has been imposed under section [215](../2006/40-kiwisaver-act-2006.md#DLM379461) of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371), the affected person may request the Commissioner to remit the penalty imposed.
 
 (3B) The Commissioner may remit the penalty referred to in subsection [(3A)](#DLM358737) if the Commissioner is satisfied that—
 
@@ -19950,6 +19972,7 @@ except when and to the extent to which a payment in money or money's worth is ma
 - Subsection (3) (before paragraph (a)) was amended, as from 3 April 2006, by section [261(2)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370452) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by omitting the words “penalty and” with application as from the income year corresponding to the 2005-06 tax year.
 - Subsection (3)(a) was amended, as from 3 April 2006, by section [261(2)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370452) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by omitting the words “penalty or” with application as from the income year corresponding to the 2005-06 tax year.
 - Subsections (3A) and (3B) were inserted, as from 1 December 2006, by section [231](../2006/40-kiwisaver-act-2006.md#DLM379482) KiwiSaver Act 2006 (2006 No 40). *See* section [232](../2006/40-kiwisaver-act-2006.md#DLM379483) of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418371) [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
+- Section 183ABA(3A): amended, on 1 April 2009, by [section 24](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107187) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Subsection (4) was amended, as from 1 April 2005, by section [153(2)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356088) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994” with application as from the 2005–06 income year.
 - Subsection (4) was amended, as from 3 April 2006, by section [261(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370452) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by omitting the words “and section MB 3B of the Income Tax Act 2004” with application as from the income year corresponding to the 2005-06 tax year.
 
@@ -20067,7 +20090,7 @@ the Commissioner shall cancel the taxpayer's liability to pay interest under Par
 - (aa) A non-electronic filing penalty; and
 - (b) A late payment penalty; and
 - (bb) a shortfall penalty imposed by section [141AA](#DLM356425); and
-- (bc) a civil penalty imposed under section [215](../2006/40-kiwisaver-act-2006.md#DLM379461) or [216](../2006/40-kiwisaver-act-2006.md#DLM379463) of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371); and
+- (bc) a civil penalty imposed under section [215](../2006/40-kiwisaver-act-2006.md#DLM379461) of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371); and
 - (bd) a penalty for not paying employer monthly schedule amount imposed by [section 141ED](#DLM1191236); and
 - (c) Interest under Part [7](#DLM354985)—
 
@@ -20084,6 +20107,7 @@ payable by a taxpayer if the Commissioner is satisfied that the remission is con
 - Subsection (1)(aa) was inserted by section [40(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431993) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to penalties that arise as from 1 April 1999.
 - Subsection (1)(bb) was inserted, as from 1 April 2005, by section [139](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326434) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Subsection (1)(bc) was inserted, as from 1 December 2006, by section [231](../2006/40-kiwisaver-act-2006.md#DLM379482) KiwiSaver Act 2006 (2006 No 40). *See* section [232](../2006/40-kiwisaver-act-2006.md#DLM379483) of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418371) [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
+- Section 183D(1)(bc): amended, on 1 April 2009, by [section 25](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107188) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 183D(1)(bd): inserted, on 1 April 2008, by [section 265](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172257) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2) was substituted, as from 1 December 2006, by section [231](../2006/40-kiwisaver-act-2006.md#DLM379482) KiwiSaver Act 2006 (2006 No 40). *See* section [232](../2006/40-kiwisaver-act-2006.md#DLM379483) of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause [2(2)](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418371) [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
 
@@ -21934,11 +21958,102 @@ This Act comes into force on 1 April 2008.
 
 (2) For a person who is not a limited partner of a limited partnership registered under the [Limited Partnerships Act 2008](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185002), subsection (1) applies for income years starting on and after 1 April 2008.
 
+**Taxation (Urgent Measures and Annual Rates) Act 2008**
+
+15 December 2008
+
+see section 2
+
+<a id="DLM1952320"></a>
+
+#### 1 Title
+
+This Act is the Taxation (Urgent Measures and Annual Rates) Act 2008.
+
+<a id="DLM1952321"></a>
+
+#### 2 Commencement
+
+(1) This Act comes into force on the date on which it receives the Royal assent, except as provided in this section.
+
+(2) In [Part 1](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764919), other than [sections 3](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764920), [4](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764922), and [15](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764943),—
+
+- (a) the subsections (1) of the sections come into force on 1 April 2009:
+- (b) the subsections (2) of the sections come into force on 1 April 2010:
+- (c) the subsections (3) of the sections come into force on 1 April 2011.
+
+(3) In [Part 2](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764946),––
+
+- (a) [sections 24](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764961), [27](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764965), and [28](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764967) are treated as coming into force on 19 December 2007:
+- (b) [section 19(1)(a)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764949) and (b) is treated as coming into force on 1 April 2008:
+- (c) [sections 19(1)(c)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764949), [21](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764957), [25](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764963), and [26](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764964) come into force on 1 April 2009:
+- (d) [sections 19(1)(d)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764949), [20(2) to (7)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950), and [22](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764958) come into force on 1 October 2009.
+
+(4) In [Part 3](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764968),––
+
+- (a) [sections 33(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764979) and [40](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764988) are treated as coming into force on 1 April 2008:
+- (b) [section 41](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) is treated as coming into force on 29 May 2008:
+- (c) [sections 34](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764980) and [35](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764981) are treated as coming into force on 1 October 2008:
+- (d) [sections 29](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764970), [31](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764973), [33(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764979), [36(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764982), [37](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764984), and [39](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764987) come into force on 1 April 2009:
+- (e) [section 32](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764978) comes into force on 1 April 2010.
+
+(5) In [Part 4](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764991), [sections 43](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764994), [44](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764995), [45](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764996), [46](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764997), [48](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764999), [50](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765002), [52](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765005), [53](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765006), [54](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765007), [55](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765008), [56(2) and (3)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765011), [57](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765014), and [58](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765016) come into force on 1 April 2009.
+
+## Part 2 Research and development tax credits repeal
+
+### Amendments to Tax Administration Act 1994
+
+<a id="DLM1952366"></a>
+
+#### 26 Non-active companies may be excused from filing returns
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1) applies for the 2009–10 income year and later income years.
+
+**Taxation (Business Tax Measures) Act 2009**
+
+30 March 2009
+
+see section 2
+
+<a id="DLM1952370"></a>
+
+#### 1 Title
+
+This Act is the Taxation (Business Tax Measures) Act 2009.
+
+<a id="DLM1952371"></a>
+
+#### 2 Commencement
+
+(1) This Act comes into force on the date on which it receives the Royal assent, except as provided in this section.
+
+(2) In [Part 1](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826007), the sections, other than [sections 3](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826009) and [24](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826029), come into force on 1 April 2009.
+
+(3) In [Part 2](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826031),––
+
+- (a) [section 32](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826038) is treated as coming into force on 19 December 2007:
+- (b) [sections 29(1)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826034), [30(1)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826035), and [31(1)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826036) come into force on 1 April 2009:
+- (c) sections 29(2), 30(2), and 31(2) come into force on 1 April 2010.
+
+## Part 1 Business tax measures
+
+### Amendment to Tax Administration Act 1994
+
+<a id="DLM1952386"></a>
+
+#### 23 Provisional tax and rules on use of money interest
+
+(1) *Amendment(s) incorporated in the Act(s).*
+
+(2) Subsection (1) applies for the 2009–10 income year and later income years.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Tax Administration Act 1994. It incorporates all the amendments to the Act as at 30 March 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Tax Administration Act 1994. It incorporates all the amendments to the Act as at 1 April 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -21946,13 +22061,13 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
-Taxation (Business Tax Measures) Act 2009 (2009 No 5): [section 32](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826038)
+Taxation (Business Tax Measures) Act 2009 (2009 No 5): [sections 23](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825920) and [32](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826038)
 
-Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [sections 24](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764961), [27](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764965) and [40](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764988)
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [sections 16(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764944), [17(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945), [24](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764961), [26](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764964), [27](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764965), [39](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764987) and [40](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764988)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
-Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): [sections 10(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032), [11(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328033), [18(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328046), [54](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328107), [55](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328108), [56](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328109)
+Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): [sections 10](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032), [11](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328033), [18(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328046), [54](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328107), [55](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328108), [56](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328109)
 
 Taxation (Limited Partnerships) Act 2008 (2008 No 2): [sections 28](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185183) and [29](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185184)
 
