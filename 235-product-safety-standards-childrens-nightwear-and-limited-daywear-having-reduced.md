@@ -10,9 +10,9 @@ gazetted: "2005-08-11"
 
 # Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/235-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/235-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/235-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/235/en/2005-08-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/235-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/235-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/235-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/235/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 August 2005
+**Version as at:** 1 April 2009
 
 Silvia Cartwright, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Consumer Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 2005: revoked, on 1 April 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/199-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) of the Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 2008 (SR 2008/199).
+
+</details>
 
 Pursuant to [section 29](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96964) of the Fair Trading Act 1986, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Consumer Affairs, makes the following regulations.
 
@@ -129,25 +135,6 @@ Until the Product Safety Standards (Children’s Nightwear and Limited Daywear H
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM344152"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on the 28th day after the date of their notification in the *Gazette*, prescribe product safety standards for children’s nightwear and limited daywear having reduced fire hazard.
-
-The regulations declare Australian/New Zealand Standard AS/NZS 1249:2003 Children’s nightwear and limited daywear having reduced fire hazard (with the variations set out in *Part 1 of the Schedule*) to be a product safety standard under [section 29](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96964) of the Fair Trading Act 1986.
-
-For the purposes of these regulations, and subject to the variations in *Part 2 of the Schedule*, references to ISO 6941 in AS/NZS 1249:2003 must be treated as references to ISO 6941:1984 (as amended by Amendment 1:1992(E)).
-
-These regulations apply to nightwear of specified sizes and include pyjamas, pyjama-style overgarments, nightdresses, nightshirts, dressing gowns, bathrobes, and infant-sleepbags; and garments such as all-in-ones and boxer shorts that may be suitable for daywear or nightwear. They do not include T-shirts or any articles of headwear, leggings (either with or without a foot), footwear, or handwear.
-
-These regulations also—
-
-- provide for a transitional period of 1 year during which people can comply either with these regulations or the Product Safety Standards (Children’s Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 1999:
-- revoke the Product Safety Standards (Children’s Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 1999.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 11 August 2005.
@@ -156,7 +143,7 @@ Date of notification in *Gazette*: 11 August 2005.
 
 ### 1 General
 
-This is a reprint of the Product Safety Standards (Children’s Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 12 August 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Product Safety Standards (Children’s Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 April 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -196,3 +183,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 2008 (SR 2008/199): [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/199-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md)
