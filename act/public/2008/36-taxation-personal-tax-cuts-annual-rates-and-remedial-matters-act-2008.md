@@ -9,9 +9,9 @@ assent: "2008-05-29"
 
 # Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/36/en/2008-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/36/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2008
+**Version as at:** 1 April 2009
 
 **Assent:** 29 May 2008
 
@@ -44,7 +44,7 @@ This Act is the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters)
 - (c) the subsections (3) of the sections come into force on 1 April 2010:
 - (d) the subsections (4) of the sections come into force on 1 April 2011.
 
-(3) In [Part 1](#DLM1328015), [11](#DLM1328033),—
+(3) In [Part 1](#DLM1328015), [section 11](#DLM1328033),—
 
 - (a) subsection (1) comes into force on 1 July 2008:
 - (b) subsection (2) comes into force on 1 April 2009:
@@ -97,10 +97,6 @@ In this Part, other than [sections 4](#DLM1328017) and [9](#DLM1328031),—
 [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
 
 2010-04-01
-
-[Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
-
-2011-04-01
 
 [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
 
@@ -222,10 +218,6 @@ In this Part, other than [sections 4](#DLM1328017) and [9](#DLM1328031),—
 
 [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
-2011-04-01
-
-[Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
-
 <a id="DLM1328032"></a>
 
 #### 10 Annual returns of income not required
@@ -233,7 +225,7 @@ In this Part, other than [sections 4](#DLM1328017) and [9](#DLM1328031),—
 (1) In [section 33A(1)(b)](../1994/166-tax-administration-act-1994.md#DLM351039),––
 
 - (a) before subparagraph (iv)(A), the following is inserted:
-  > - (AA) schedule 1, part D, table 2, row 1, 2 or 3 of the Income Tax Act 2007 if that person's annual gross income is more than $38,000 but not more than $40,000; or
+  > - (AA) schedule 1, part D, table 2, row 1, 2, or 3 of the Income Tax Act 2007 if that person's annual gross income is more than $38,000 but not more than $40,000; or
 
   :
 
@@ -324,10 +316,6 @@ In this Part, other than [sections 4](#DLM1328017) and [9](#DLM1328031),—
 [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
 
 2010-04-01
-
-[Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
-
-2011-04-01
 
 [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
 
@@ -429,10 +417,6 @@ In this Part, other than [sections 4](#DLM1328017) and [9](#DLM1328031),—
 [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
 2010-04-01
-
-[Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
-
-2011-04-01
 
 [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
@@ -1186,23 +1170,33 @@ In [section 33A(1)(b)](../1994/166-tax-administration-act-1994.md#DLM351039),—
 
 ### Annual rates of income tax for 2008–09 tax year
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2009, pursuant to [section 29(2)](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764970) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
+</details>
+
 <a id="DLM1328119"></a>
 
 #### 61 Rates of income tax for 2008–09 tax year
-
-(1) Income tax imposed by [section BB 1](../2007/97-income-tax-act-2007.md#DLM1512320) of the Income Tax Act 2007 must, for the 2008–09 tax year, be paid at the basic rates specified in [schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192) of that Act.
-
-(2) The [Taxation (Annual Rates of Income Tax 2007–08) Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/108-taxation-annual-rates-of-income-tax-200708-act-2007.md) is repealed.
 
 2008-05-29
 
 [Taxation (Annual Rates of Income Tax 2007–08) Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/108-taxation-annual-rates-of-income-tax-200708-act-2007.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 61: repealed, on 1 April 2009, by [section 29(2)](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764970) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
+</details>
+
+*\[Repealed\]*
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008. The reprint incorporates all the amendments to the Act as at 15 December 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008. The reprint incorporates all the amendments to the Act as at 1 April 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1243,4 +1237,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [section 41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990)
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [sections 29(2)](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764970), [41](105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990)
