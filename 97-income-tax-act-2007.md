@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2008-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2008
+**Version as at:** 1 April 2009
 
 **Assent:** 1 November 2007
 
@@ -12574,6 +12574,42 @@ amount, post-1989 forest land, pre-1990 forest land unit, surrender
 
 </details>
 
+### Legal expenses
+
+<details><summary>Amendment history</summary>
+
+- Heading: added, on 1 April 2009, by section 4 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+
+</details>
+
+<a id="DLM1952984"></a>
+
+#### DB 62 Deduction for legal expenses
+
+**When this section applies**
+
+(1) This section applies to a person when their total legal expenses for an income year is equal to or less than $10,000.
+
+**Deduction**
+
+(2) The person is allowed a deduction for the legal expenses.
+
+**Definition**
+
+(3) For the purposes of this section, **legal expenses** means fees for **legal services** (as defined in the Lawyers and Conveyancers Act 2006) provided by a person who holds a practising certificate issued by the New Zealand Law Society or an Australian equivalent.
+
+**Link with subpart DA**
+
+(4) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
+
+amount, capital limitation, deduction, general limitation, general permission, income year, legal expenses
+
+<details><summary>Amendment history</summary>
+
+- Section DB 62: added, on 1 April 2009, by section 4 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+
+</details>
+
 <a id="DLM1513757"></a>
 
 ### Subpart DC Employee or contractor expenditure
@@ -12791,9 +12827,7 @@ amount , capital limitation , deduction , employee , employer , general limitati
 
 **Exclusion**
 
-(1B) The employer is denied a deduction for a contribution, to the extent of the amount of a tax credit under section MK 9 (Eligibility requirements) for the payment period to which the contribution relates.
-
-Dear Qa-ing person. Please link MK 9 for me (it should be available when you get to this bit). CB
+(1B) *\[Repealed\]*
 
 **Timing of deduction**
 
@@ -12813,8 +12847,8 @@ capital limitation , deduction , employee , employer , general limitation , gene
 
 <details><summary>Amendment history</summary>
 
-- Section DC 7(1B) heading: inserted, on 1 April 2008, by section 124(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section DC 7(1B): inserted, on 1 April 2008, by section 124(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section DC 7(1B) heading: repealed, on 1 April 2009, pursuant to section 52 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section DC 7(1B): repealed, on 1 April 2009, by section 52 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section DC 7 list of defined terms **tax credit**: inserted, on 1 April 2008, by section 124(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -18388,14 +18422,14 @@ closing stock , cost , generally accepted accounting practice , income tax liabi
 
 <a id="DLM1514335"></a>
 
-#### EB 23 Valuing closing stock under $5,000
+#### EB 23 Valuing closing stock under $10,000
 
 **When this section applies**
 
 (1) This section applies when a person, including a low-turnover trader,—
 
 - (a) has a turnover of $1,300,000 or less in an income year; and
-- (b) reasonably estimates that the value of their closing stock for the income year is less than $5,000.
+- (b) reasonably estimates that the value of their closing stock for the income year is less than $10,000.
 
 **Closing value**
 
@@ -18404,6 +18438,13 @@ closing stock , cost , generally accepted accounting practice , income tax liabi
 closing stock , income year , low-turnover trader , trading stock , turnover
 
 2004 No 35 s EB 23
+
+<details><summary>Amendment history</summary>
+
+- Section EB 23 heading: amended, on 1 April 2009, by section 5(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EB 23(1)(b): amended, on 1 April 2009, by section 5(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+
+</details>
 
 ### Disposal of business assets
 
@@ -26237,10 +26278,9 @@ amount , financial arrangement , income , income year , spreading method
 
 **Trustee of personal injury compensation trust**
 
-(2) A trustee who holds a financial arrangement in trust to manage compensation paid for personal injury under the Injury Prevention, Rehabilitation, and Compensation Act 2001, the Accident Insurance Act 1998, any of the former Acts, as defined in section 13 of the Accident Insurance Act 1998, the Workers Compensation Act 1956, or a court order does not use any of the spreading methods for the financial arrangement if—
+(2) A trustee who holds a financial arrangement in trust to manage compensation paid for personal injury under the Injury Prevention, Rehabilitation, and Compensation Act 2001, the Accident Insurance Act 1988, any of the former Acts as defined in section 13 of the Accident Insurance Act 1998, the Workers' Compensation Act 1956, or a court order does not use any of the spreading methods for the financial arrangement if the trustee is a cash basis person.
 
-- (a) the trustee is a cash basis person; or
-- (b) the trustee would be a cash basis person if the trustee were a natural person.
+The typo in the first reference to the Accident Insurance Act (should be 1998 not 1988) is included in queries database. (CB)
 
 **Cash basis person**
 
@@ -26249,6 +26289,12 @@ amount , financial arrangement , income , income year , spreading method
 cash basis person , financial arrangement , income year , pay , spreading method , trustee
 
 2004 No 35 s EW 13
+
+<details><summary>Amendment history</summary>
+
+- Section EW 13(2): substituted, on 1 April 2009, by section 6(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+
+</details>
 
 <a id="DLM1515263"></a>
 
@@ -26633,7 +26679,7 @@ amount , financial arrangement , IFRS , income year
 
 (1) A person who is a party to a financial arrangement may use the straight-line method if—
 
-- (a) the total value of all the financial arrangements to which the person is a party in an income year has been $1,500,000 or less on every day in the income year; and
+- (a) the total value of all the financial arrangements to which the person is a party in an income year has been $1,850,000 or less on every day in the income year; and
 - (b) the person complies with [section EW 25(1)](#DLM1515286); and
 - (c) the person is not required to use a method under [section EW 15B](#DLM1629848).
 
@@ -26657,6 +26703,7 @@ amount , financial arrangement , financial arrangements rules , fixed principal 
 
 <details><summary>Amendment history</summary>
 
+- Section EW 17(1)(a): amended, on 1 April 2009, by section 7(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section EW 17(1)(b): amended, on 1 April 2008, by section 368(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 17(1)(c): added, on 1 April 2008, by section 368(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 17 list of defined terms **IFRS**: inserted, on 1 April 2008, by section 368(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -26882,9 +26929,9 @@ financial arrangement , IFRS , income year , spreading method
 
 (2) A person who starts to use the straight-line method for a financial arrangement must use it over the arrangement’s remaining term until [section EW 29](#DLM1515300) requires them to calculate a base price adjustment for the arrangement, unless [section EW 26(1)](#DLM1515288) applies.
 
-**Total value may be over $1,500,000**
+**Total value may be over $1,850,000**
 
-(3) Subsection (2) applies even if the total value of all the financial arrangements to which the person is a party is over $1,500,000 at any time in the arrangement’s remaining term.
+(3) Subsection (2) applies even if the total value of all the financial arrangements to which the person is a party is over $1,850,000 at any time in the arrangement’s remaining term.
 
 **Market valuation method**
 
@@ -26897,6 +26944,13 @@ financial arrangement , IFRS , income year , spreading method
 financial arrangement , income year
 
 2004 No 35 s EW 25
+
+<details><summary>Amendment history</summary>
+
+- Section EW 25(3) heading: amended, on 1 April 2009, by section 8(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 25(3): amended, on 1 April 2009, by section 8(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+
+</details>
 
 <a id="DLM1633119"></a>
 
@@ -27957,18 +28011,24 @@ amount , associated person , Commissioner , consideration , financial arrangemen
 
 **Who is cash basis person**
 
-(1) A **cash basis person** is—
+(1) A person is a **cash basis person** for an income year if—
 
-- (a) a natural person who meets the criteria in [section EW 56](#DLM1515378):
-- (b) a trustee of a deceased’s estate, whether or not a natural person, in the circumstances described in [section EW 60](#DLM1515391).
+- (a) 1 of the following applies in the person's case for the income year:
+  - (i) [section EW 57(1)](#DLM1515380); or
+  - (ii) [section EW 57(2)](#DLM1515380); and
+- (b) [section EW 57(3)](#DLM1515380) applies in the person's case for the income year.
 
-**Natural persons excluded by Commissioner**
+**Persons excluded by Commissioner**
 
-(2) A natural person may be excluded under [section EW 59](#DLM1515389) from being a cash basis person for a class of financial arrangements.
+(2) A person may be excluded under [section EW 59](#DLM1515389) from being a cash basis person for a class of financial arrangements.
 
-cash basis person , Commissioner , financial arrangement , trustee
+cash basis person, financial arrangement, income year
 
-2004 No 35 s EW 54
+<details><summary>Amendment history</summary>
+
+- Section EW 54: substituted, on 1 April 2009, by section 9(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+
+</details>
 
 <a id="DLM1515376"></a>
 
@@ -27990,27 +28050,13 @@ cash basis person , financial arrangement , spreading method
 
 #### EW 56 Natural person
 
-**Criteria for natural person as cash basis person**
+<details><summary>Amendment history</summary>
 
-(1) A natural person is a cash basis person for an income year if—
+- Section EW 56: repealed, on 1 April 2009, by section 10(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 
-- (a) 1 of the following applies in the person’s case for the income year:
-  - (i) [section EW 57(1)](#DLM1515380); or
-  - (ii) [section EW 57(2)](#DLM1515380); and
-- (b) [section EW 57(3)](#DLM1515380) applies in the person’s case for the income year; and
-- (c) the person is not a trustee.
+</details>
 
-**Financial arrangements, income, and expenditure relevant to application of criteria**
-
-(2) The calculations required by [section EW 57(1) to (3)](#DLM1515380) are done for the financial arrangements, or the income and expenditure, described in [section EW 58](#DLM1515387).
-
-**Increase in specified sums**
-
-(3) The Governor-General may make an Order in Council increasing a sum specified in any of [section EW 57(1) to (3)](#DLM1515380).
-
-cash basis person , financial arrangement , income , income year , trustee
-
-2004 No 35 s EW 56
+*\[Repealed\]*
 
 <a id="DLM1515380"></a>
 
@@ -28018,11 +28064,11 @@ cash basis person , financial arrangement , income , income year , trustee
 
 **Income and expenditure threshold**
 
-(1) For the purposes of [section EW 56(1)(a)(i)](#DLM1515378), this subsection applies if the absolute value of the person’s income and expenditure in the income year under all financial arrangements to which the person is a party is $100,000 or less.
+(1) For the purposes of [section EW 54(1)(a)(i)](#DLM1515373), this subsection applies if the absolute value of the person’s income and expenditure in the income year under all financial arrangements to which the person is a party is $100,000 or less.
 
 **Absolute value threshold**
 
-(2) For the purposes of [section EW 56(1)(a)(ii)](#DLM1515378), this subsection applies if, on every day in the income year, the absolute value of all financial arrangements to which the person is a party added together is $1,000,000 or less. The value of each arrangement is,—
+(2) For the purposes of [section EW 54(1)(a)(ii)](#DLM1515373), this subsection applies if, on every day in the income year, the absolute value of all financial arrangements to which the person is a party added together is $1,000,000 or less. The value of each arrangement is,—
 
 - (a) for a fixed principal financial arrangement, its face value:
 - (b) for a variable principal debt instrument, the amount owing by or to the person under the financial arrangement:
@@ -28030,7 +28076,7 @@ cash basis person , financial arrangement , income , income year , trustee
 
 **Deferral threshold**
 
-(3) For the purposes of [section EW 56(1)(b)](#DLM1515378), this subsection applies if the result of applying the formula in subsection (4) to each financial arrangement to which the person is a party at the end of the income year and adding the outcomes together is $40,000 or less.
+(3) For the purposes of [section EW 54(1)(b)](#DLM1515373), this subsection applies if the result of applying the formula in subsection (4) to each financial arrangement to which the person is a party at the end of the income year and adding the outcomes together is $40,000 or less.
 
 **Formula**
 
@@ -28066,9 +28112,23 @@ cash basis person , financial arrangement , income , income year , trustee
 - (b) the straight-line method, whether or not the person may use it, or has chosen to use it, for their financial arrangement; or
 - (c) an alternative method approved by the Commissioner.
 
+**Increase in specified sums**
+
+(10) The Governor-General may make an Order in Council increasing a sum specified in any of subsections (1) to (3).
+
 absolute value , amount , cash basis person , Commissioner , financial arrangement , fixed principal financial arrangement , income , income year , old financial arrangements rules , spreading method , variable principal debt instrument
 
 2004 No 35 s EW 57
+
+<details><summary>Amendment history</summary>
+
+- Section EW 57(1): amended, on 1 April 2009, by section 11(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 57(2): amended, on 1 April 2009, by section 11(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 57(3): amended, on 1 April 2009, by section 11(3) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 57(10) heading: added, on 1 April 2009, by section 11(4) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 57(10): added, on 1 April 2009, by section 11(4) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+
+</details>
 
 <a id="DLM1515387"></a>
 
@@ -28076,7 +28136,7 @@ absolute value , amount , cash basis person , Commissioner , financial arrangeme
 
 **Inclusions in and exclusions from thresholds**
 
-(1) The calculations required by [section EW 57(1) to (3)](#DLM1515380) are done for every financial arrangement to which the natural person is a party or, as the relevant subsection requires, to income and expenditure under such an arrangement, whether the financial arrangements rules or the old financial arrangements rules apply to the arrangement. Two qualifications are—
+(1) The calculations required by [section EW 57(1) to (3)](#DLM1515380) are done for every financial arrangement to which the person is a party or, as the relevant subsection requires, to income and expenditure under such an arrangement, whether the financial arrangements rules or the old financial arrangements rules apply to the arrangement. Two qualifications are—
 
 - (a) the calculations include an arrangement, or income and expenditure, to which subsection (2) or (3) applies only to the extent of the person’s interest in it, as described in each subsection; and
 - (b) the calculations exclude the value of an arrangement, and income and expenditure, in which the person has the interest described in subsection (4) or (5).
@@ -28085,23 +28145,23 @@ absolute value , amount , cash basis person , Commissioner , financial arrangeme
 
 (2) *\[Repealed\]*
 
-**Natural person who is beneficiary of bare trust**
+**Beneficiary of bare trust**
 
-(3) This subsection applies when the trustee of a bare trust is a party to a financial arrangement. A natural person who is a beneficiary of the bare trust—
+(3) This subsection applies when the trustee of a bare trust is a party to a financial arrangement. A person who is a beneficiary of the bare trust—
 
 - (a) is treated as a party to the arrangement to the extent of the beneficiary’s share of the beneficial interest in the arrangement; and
 - (b) is treated as deriving income or incurring expenditure under the arrangement to the extent of the beneficiary’s share of the beneficial interest in the arrangement.
 
-**Natural person who is beneficiary of trust other than bare trust**
+**Beneficiary of trust other than bare trust**
 
-(4) This subsection applies when a natural person is a beneficiary of a trust, other than a bare trust, whose trustee is a party to a financial arrangement. The following are excluded from the calculations required by [section EW 57(1) to (3)](#DLM1515380):
+(4) This subsection applies when a person is a beneficiary of a trust, other than a bare trust, whose trustee is a party to a financial arrangement. The following are excluded from the calculations required by [section EW 57(1) to (3)](#DLM1515380):
 
 - (a) the value of the arrangement, if it produces trustee income or beneficiary income under the trust rules; and
 - (b) income under the arrangement that is trustee income or beneficiary income under the trust rules.
 
-**Natural person who is trustee**
+**Trustee**
 
-(5) This subsection applies when a natural person is a party to a financial arrangement as a trustee. The following are excluded from the calculations required by [section EW 57(1) to (3)](#DLM1515380):
+(5) This subsection applies when a person is a party to a financial arrangement as a trustee. The following are excluded from the calculations required by [section EW 57(1) to (3)](#DLM1515380):
 
 - (a) the value of the arrangement, if it produces trustee income or beneficiary income under the trust rules; and
 - (b) income under the arrangement that is trustee income or beneficiary income under the trust rules; and
@@ -28114,8 +28174,15 @@ beneficiary income , financial arrangement , financial arrangements rules , inco
 
 <details><summary>Amendment history</summary>
 
+- Section EW 58(1): amended, on 1 April 2009, by section 12(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section EW 58(2) heading: repealed, on 1 April 2008, by section 13(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section EW 58(2): repealed, on 1 April 2008, by section 13(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section EW 58(3) heading: substituted, on 1 April 2009, by section 12(2)(a) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 58(3): amended, on 1 April 2009, by section 12(2)(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 58(4) heading: substituted, on 1 April 2009, by section 12(3)(a) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 58(4): amended, on 1 April 2009, by section 12(3)(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 58(5) heading: substituted, on 1 April 2009, by section 12(4)(a) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 58(5): amended, on 1 April 2009, by section 12(4)(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 
 </details>
 
@@ -28123,11 +28190,18 @@ beneficiary income , financial arrangement , financial arrangements rules , inco
 
 #### EW 59 Exclusion by Commissioner
 
-The Commissioner may treat a natural person who would otherwise be a cash basis person for a class of financial arrangements as not being a cash basis person for the class if that or any other person has structured and promoted the class to defer an income tax liability.
+The Commissioner may treat a person who would otherwise be a cash basis person for a class of financial arrangements as not being a cash basis person for the class if—
 
-cash basis person , Commissioner , financial arrangement , income tax liability
+- (a) the person, or any other person, has structured and promoted the class to defer an income tax liability:
+- (b) the parties to a financial arrangement are associated, and the person's calculation of income and expenditure under the financial arrangement differs from that used by the associated person.
 
-2004 No 35 s EW 59
+associated person, cash basis person, Commissioner, financial arrangement, income, income tax liability
+
+<details><summary>Amendment history</summary>
+
+- Section EW 59: substituted, on 1 April 2009, by section 13(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+
+</details>
 
 <a id="DLM1515391"></a>
 
@@ -28142,19 +28216,27 @@ cash basis person , Commissioner , financial arrangement , income tax liability
 (2) The circumstances are that, at the time of the deceased’s death,—
 
 - (a) the deceased is a cash basis person; and
-- (b) the financial arrangements in the deceased’s estate meet the requirements of [section EW 56(1)(a) and (b)](#DLM1515378).
+- (b) the financial arrangements in the deceased’s estate meet the requirements of [section EW 54(1)(a) and (b)](#DLM1515373).
 
 **Period**
 
-(3) The period is the income year in which the deceased dies and in each of the 4 following income years. However, if at any time in those 5 income years the financial arrangements in the deceased’s estate cease to meet the requirements of [section EW 56(1)(a) and (b)](#DLM1515378), the trustee ceases to be a cash basis person for financial arrangements in the estate and cannot again be a cash basis person for them.
+(3) The period is the income year in which the deceased dies and in each of the 4 following income years. However, if at any time in those 5 income years the financial arrangements in the deceased’s estate cease to meet the requirements of [section EW 54(1)(a) and (b)](#DLM1515373), the trustee ceases to be a cash basis person for financial arrangements in the estate and cannot again be a cash basis person for them.
 
 **Modifications to be read in**
 
-(4) For the purposes of this section, sections [EW 54](#DLM1515373) to EW 56 are read with the modifications necessary to make them refer to the case of a deceased estate.
+(4) For the purposes of this section, sections [EW 54](#DLM1515373) and [EW 55](#DLM1515376) are read with the modifications necessary to make them refer to the case of a deceased estate.
 
 cash basis person , financial arrangement , income year , trustee
 
 2004 No 35 s EW 60
+
+<details><summary>Amendment history</summary>
+
+- Section EW 60(2)(b): amended, on 1 April 2009, by section 14(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 60(3): amended, on 1 April 2009, by section 14(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 60(4): amended, on 1 April 2009, by section 14(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+
+</details>
 
 <a id="DLM1515393"></a>
 
@@ -50426,7 +50508,7 @@ amount, amount of tax, income year, pay, personal service rehabilitation payment
 
 (3) The person has a tax credit equal to an amount that is the lesser of—
 
-- (a) $321.75; and
+- (a) $292.50; and
 - (b) an amount calculated using the formula in subsection (4).
 
 **Formula**
@@ -50435,7 +50517,7 @@ amount, amount of tax, income year, pay, personal service rehabilitation payment
 
 |  |  |
 | --- | --- |
-| (net income resident passive − income) × | 13.75 |
+| (net income resident passive − income) × | 12.5 |
 | 100. |  |
 
 **Definition of items in formula**
@@ -50451,7 +50533,9 @@ amount , income , net income , resident passive income , tax credit , tax year
 
 <details><summary>Amendment history</summary>
 
+- Section LC 3(3)(a): amended, on 1 April 2009, by section 26(2)(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section LC 3(3)(a): amended (with effect from 1 April 2008), on 29 May 2008, by section 26(1)(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section LC 3(4) formula: amended, on 1 April 2009, by section 26(2)(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section LC 3(4) formula: amended (with effect from 1 April 2008), on 29 May 2008, by section 26(1)(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 </details>
@@ -50798,6 +50882,67 @@ amount , assessable income , assessment , Commissioner , derived from New Zealan
 
 - Section LC 12(1)(a): amended (with effect from 1 April 2008), on 29 May 2008, by section 30(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section LC 12(3)(c): amended (with effect from 1 April 2008), on 29 May 2008, by section 30(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+</details>
+
+### Tax credits for independent earners
+
+<details><summary>Amendment history</summary>
+
+- Heading: added, on 1 April 2009, by section 31 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
+</details>
+
+<a id="DLM1949201"></a>
+
+#### LC 13 Tax credits for independent earners
+
+**When this section applies**
+
+(1) This section applies for a natural person, for a period (the **credit period**) in a tax year when the person––
+
+- (a) is not receiving an income-tested benefit; and
+- (b) is not receiving a veteran's pension; and
+- (c) is not receiving New Zealand superannuation; and
+- (d) is not entitled to a WFF tax credit; and
+- (e) is not the spouse, civil union partner, or de facto partner of a person who is entitled to a WFF tax credit; and
+- (f) is not receiving an amount that is—
+  - (i) granted outside New Zealand; and
+  - (ii) in the nature of, and paid for similar purposes as, a benefit, pension, superannuation payment, or tax credit described in paragraphs (a) to (d); and
+- (g) is not the spouse, civil union partner, or de facto partner of a person who receives an amount that is—
+  - (i) granted outside New Zealand; and
+  - (ii) in the nature of, and paid for similar purposes as, a tax credit described in paragraph (d); and
+- (h) is resident in New Zealand.
+
+**Amount of credit**
+
+(2) For the credit period, the person has a tax credit equal to the positive amount calculated using the formula––
+
+|  |
+| --- |
+| (person's credit − full year abatement) × credit period months / 12. |
+
+**Definition of items in formula**
+
+(3) The items in the formula are defined in subsections (4) to (6).
+
+**Person's credit**
+
+(4) **Person's credit** is, if the person's net income for the tax year is equal to or more than $24,000, $520. Otherwise it is zero.
+
+**Full year abatement**
+
+(5) **Full year abatement** is, if the person's net income is greater than $44,000 for the tax year, 13 cents for each complete dollar of the excess.
+
+**Credit period months**
+
+(6) **Credit period months** is the number of whole months in the credit period.
+
+amount, civil union partner, de facto partner, income-tested benefit, net income, New Zealand superannuation, resident in New Zealand, tax credit, tax year, veteran's pension, WFF tax credit
+
+<details><summary>Amendment history</summary>
+
+- Section LC 13: added, on 1 April 2009, by section 31 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
 
@@ -51485,260 +51630,73 @@ tax credit
 
 #### LH 1 Who this subpart applies to
 
-**Persons included**
-
-(1) This subpart provides for a tax credit for eligible expenditure on research and development activities incurred by a person who—
-
-- (a) carries on a business in New Zealand as a resident or through a fixed establishment in New Zealand:
-- (b) is an industry research co-operative.
-
-**Persons excluded**
-
-(2) Subsection (1) does not apply to—
-
-- (a) a person who is a Crown Research Institute, a tertiary institution, or a district health board:
-- (b) a person associated with an entity referred to in paragraph (a):
-- (c) a person controlled by 1 or more of the entities referred to in paragraph (a) or (b).
-
-associated person , business , control , Crown Research Institute , district health board , fixed establishment , industry research co-operative , New Zealand , research and development activities resident tax credit , tertiary institution
-
-2004 No 35 s LH 2(1)
-
 <details><summary>Amendment history</summary>
 
-- Section LH 1: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LH 1: repealed, on 1 April 2009, by section 19(1)(c) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1172669"></a>
 
 #### LH 2 Tax credits relating to expenditure on research and development
 
-**When this section applies**
-
-(1) This section applies when—
-
-- (a) a person to whom [section LH 1(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172667) applies meets the requirements of [section LH 3](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172673) for an income year or for a period in an income year; and
-- (b) the income year is the 2008–09 income year; and
-- (c) the person incurs in the income year or period an amount of expenditure or depreciation loss on research and development activities that—
-  - (i) meets the requirements of subsection (3); and
-  - (ii) is an amount related to research and development activities performed on their own behalf and not on behalf of another person; and
-- (d) the person meets the requirements of section 68D or 68E of the Tax Administration Act 1994.
-
-**Tax credit**
-
-(2) The person has a tax credit for the tax year corresponding to the income year calculated under [section LH 4](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172675).
-
-**Minimum requirements for expenditure**
-
-(3) For the purposes of this subpart, the eligible expenditure referred to in [section LH 4](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172675) incurred by the person in the income year must be an amount—
-
-- (a) of $20,000 or more, or the part-year equivalent amount calculated under subsection (4):
-- (b) paid under an agreement between the person (**person A**) and another person who, at the time of making the agreement, is a listed research provider who is not associated with person A.
-
-**Part-year calculations**
-
-(4) For the purposes of subsection (3)(a), if the person meets the requirements of [section LH 1](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172667) for only part of an income year, the minimum amount is calculated using the formula—
-
-|  |  |
-| --- | --- |
-| $20,000 × | days in part-year |
-| 365. |  |
-
-**When expenditure treated as incurred in income year**
-
-(5) In subsections (1)(c) and (3) and [sections LH 3(1)(e)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172673) and [LH 5(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172679), for the purposes of a tax credit under this subpart, the following amounts are treated as expenditure incurred in the income year:
-
-- (a) the opening value of trading stock in the income year under [section DB 49](#DLM1513726) (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements):
-- (b) an unexpired amount of expenditure in the income year under [section DB 50](#DLM1513728) (Adjustment for prepayments):
-- (c) *\[Repealed\]*
-- (d) *\[Repealed\]*
-
-**Dealing with remaining tax credits: relationship with sections LA 5 and LA 6**
-
-(6) If the person has a tax credit under this section remaining for the tax year under [section LA 5(5)](#DLM1517901) (Treatment of remaining credits), [section LA 6(2)](#DLM1517903) (Remaining refundable credits: PAYE, RWT, and certain other items) applies to the use of that credit, but is modified by treating the following paragraph as inserted after subsection (2)(c):
-
-- (cb) pay an amount that is payable by the person under an Inland Revenue Act.
-
-amount , associated person , depreciation loss , employment income , income year , Inland Revenue Acts , listed research provider , overseas eligible expenditure , pay , research and development activities , tax credit , tax year , trading stock
-
-2004 No 35 ss LH 1(1), (5), (7)(d), LH 3(4)
-
 <details><summary>Amendment history</summary>
 
-- Section LH 2: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LH 2(1)(b): amended (with effect from 1 April 2008), on 15 December 2008, by section 19(1)(a)(i) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section LH 2(5)(c): repealed (with effect from 1 April 2008), on 15 December 2008, by section 19(1)(a)(ii) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section LH 2(5)(d): repealed (with effect from 1 April 2008), on 15 December 2008, by section 19(1)(a)(ii) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section LH 2: repealed, on 1 April 2009, by section 19(1)(c) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1172673"></a>
 
 #### LH 3 Requirements
 
-**What is required of person?**
-
-(1) For the purposes of [section LH 2](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172669), the person must, for the income year or period in the income year,—
-
-- (a) perform on their own behalf, or have another person perform, research and development activities related to—
-  - (i) the business referred to in [section LH 1(1)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172667), or an intended business of the person:
-  - (ii) for an industry research co-operative, the business of a person who is an industry member under [section LH 16](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172722); and
-- (b) control the research and development activities; and
-- (c) bear the financial risk of the research and development activities; and
-- (d) effectively own the results of the research and development activities, if any; and
-- (e) have—
-  - (i) incurred expenditure described in schedule 21, part A (Expenditure and activities related to research and development) and not excluded under schedule 21, part B, for which they are allowed a deduction in the income year, or would be allowed a deduction if they derived income other than exempt income:
-  - (ii) an amount of depreciation loss described in schedule 21, part A and not excluded under schedule 21, part B, for depreciable property used in the research and development activities, for which they are allowed a deduction in the income year, or would be allowed a deduction if they derived income other than exempt income.
-
-**What is excluded**
-
-(2) For the purposes of [section LH 2](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172669), the person must not, for the income year, perform or have another person perform the research and development activities as a person in partnership with an entity referred to in [section LH 1(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172667).
-
-**Partners in partnerships**
-
-(3) If 2 or more persons perform research and development activities as partners in a partnership, a partner is treated as—
-
-- (a) meeting the business requirements of subsection (1)(a)(i) and [section LH 1(1)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172667) and the threshold set out in [section LH 2(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172669) if the partnership, treated as an entity performing the research and development activities, would meet those requirements:
-- (b) meeting the control and ownership requirements of subsection (1)(b) to (d) and section LH 6(4)(a) and (d) if—
-  - (i) the partnership, treated as an entity performing the research and development activities, would meet those requirements; and
-  - (ii) each partner meets the requirements of [section LH 1](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172667).
-
-**Joint ventures**
-
-(4) If 2 or more persons perform research and development activities as partners in a joint venture, a partner is treated as meeting the control and ownership requirements of subsection (1)(b) to (d) and [section LH 6(4)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172681) and (d) if the joint venture, treated as an entity performing the research and development activities, would meet those requirements.
-
-**Activities performed on person's behalf**
-
-(5) In subsections (3) and (4), the performance of research and development activities by a person includes the circumstances where the activities are performed on behalf of the person.
-
-amount , business , capital limitation , corresponding income year , deduction , depreciable property , depreciation loss , exempt income , income year , industry research co-operative , research and development activities , tax year
-
-2004 No 35 s LH 2(2)–(4)
-
 <details><summary>Amendment history</summary>
 
-- Section LH 3: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LH 3: repealed, on 1 April 2009, by section 19(1)(c) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1172675"></a>
 
 #### LH 4 Calculation of amount of credit
 
-**Formula**
-
-(1) The amount of a tax credit under [section LH 2(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172669) is calculated using the formula—
-
-0.15 × eligible expenditure.
-
-**Definition of item in formula**
-
-(2) **Eligible expenditure** is the amount of expenditure or depreciation loss that meets the requirements of [section LH 3(1)(e)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172673) in an income year, adjusted as required under [sections LH 5](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172679) and [LH 6](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172681).
-
-amount , depreciation loss , income year , tax credit
-
-2004 No 35 s LH 4
-
 <details><summary>Amendment history</summary>
 
-- Section LH 4: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LH 4: repealed, on 1 April 2009, by section 19(1)(c) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1172679"></a>
 
 #### LH 5 Adjustments to eligible expenditure
 
-**Cases when adjustment may apply**
-
-(1) An amount of eligible expenditure under [section LH 4](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172675) is adjusted in the cases set out in subsections (2), (4), (5), and (6).
-
-**Treatment of prepayments and other timed amounts**
-
-(2) If an amount of expenditure or depreciation loss is incurred in an income year and [subpart CH](#DLM1512844) (Adjustments) applies, or would apply, to the expenditure or depreciation loss, the amount of eligible expenditure is adjusted in the same way.
-
-**Trading stock and livestock**
-
-(3) Despite subsection (2), no adjustment under [section CH 1](#DLM1512846) (Adjustment for closing values of trading stock, livestock, and excepted financial arrangements) applies if—
-
-- (a) the expenditure or amount of depreciation loss is incurred in acquiring or producing an item that has a market value and that has been subjected to a process or transformation as part of the research and development activities; and
-- (b) schedule 21, part A, clause 8 (Expenditure and activities related to research and development) applies to the expenditure or amount of depreciation loss.
-
-**Capital expenditure**
-
-(4) The requirements of [section LH 3(1)(e)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172673) do not apply to an amount of expenditure described in schedule 21, part A and not excluded under schedule 21, part B incurred by a person in an income year if—
-
-- (a) the capital limitation applies to the amount; and
-- (b) the amount is not a deduction under [section DB 34](#DLM1513660) (Research and development), or would not be a deduction under the section if the person derived income other than exempt income; and
-- (c) the expenditure is incurred by the person in the intended development of depreciable property that is—
-  - (i) intangible property:
-  - (ii) tangible property not intended for use other than in the research and development activities.
-
-**Deferred expenditure**
-
-(5) If a deduction for an amount of expenditure or depreciation loss incurred in an income year is allocated under [section EJ 23](#DLM1515155) (Allocation of deductions for research, development, and resulting market development), the amount is treated as if it were a deduction allowed in the income year in which it is incurred, and not allowed in the income year to which it is allocated.
-
-**Internal software development**
-
-(6) If the expenditure or amount of depreciation loss relates to internal software development, the amount of eligible expenditure is adjusted under [sections LH 9 to LH 13](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172694).
-
-amount , capital limitation , deduction , depreciable property , depreciation loss , exempt income , income , income year , internal software development , New Zealand , research and development activities , trading stock
-
-2004 No 35 s LH 3
-
 <details><summary>Amendment history</summary>
 
-- Section LH 5: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LH 5: repealed, on 1 April 2009, by section 19(1)(c) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1172681"></a>
 
 #### LH 6 Research and development activities outside New Zealand
 
-**Expenditure not part of research and development project**
-
-(1) If a person incurs expenditure or an amount of depreciation loss in research and development activities performed outside New Zealand other than as part of a research and development project, the expenditure or amount is excluded from the calculation of eligible expenditure under [section LH 4](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172675).
-
-**Overseas expenditure on research and development project**
-
-(2) If a person incurs expenditure or an amount of depreciation loss in research and development activities performed outside New Zealand as part of a research and development project, the expenditure or amount is excluded from the calculation of eligible expenditure under [section LH 4](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172675) unless it is overseas eligible expenditure.
-
-**Activities performed on person's behalf**
-
-(3) In subsections (1) and (2), the performance of research and development activities by a person includes the circumstances where the activities are performed on behalf of the person.
-
-**Meaning of research and development project**
-
-(4) A **research and development project**, for a person, means a process—
-
-- (a) consisting of co-ordinated research and development activities controlled by the person; and
-- (b) having start and finish dates; and
-- (c) undertaken collectively to achieve a specified objective within constraints of time, cost, and other resources; and
-- (d) for which the person bears the financial risk and effectively owns the results, if any; and
-- (e) for which the person incurs on research and development activities performed in New Zealand more than half of the total amount of expenditure and depreciation loss that would be eligible expenditure under [section LH 4](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172675) in the absence of subsection (2).
-
-**Meaning of overseas eligible expenditure**
-
-(5) **Overseas eligible expenditure**, for a person and an income year, means expenditure or an amount of depreciation loss that—
-
-- (a) would, in the absence of this subsection, be eligible expenditure under [section LH 4](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172675); and
-- (b) is incurred by the person in research and development activities performed outside New Zealand in the 2008–09 income year as part of a research and development project; and
-- (c) is limited to a maximum amount of 10% of the total eligible expenditure under [section LH 4](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172675) incurred in the income year on research and development activities performed in New Zealand in the 2008–09 income year as part of the research and development project.
-
-amount , depreciation loss , income year , New Zealand , overseas eligible expenditure , research and development activities , research and development project , tax credit , tax year
-
-2004 No 35 s LH 7(2)(j), (k), (4)
-
 <details><summary>Amendment history</summary>
 
-- Section LH 6: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LH 6(5)(b): amended (with effect from 1 April 2008), on 15 December 2008, by section 19(1)(b)(i) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section LH 6(5)(c): amended (with effect from 1 April 2008), on 15 December 2008, by section 19(1)(b)(ii)(A) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section LH 6(5)(c): amended (with effect from 1 April 2008), on 15 December 2008, by section 19(1)(b)(ii)(B) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section LH 6: repealed, on 1 April 2009, by section 19(1)(c) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1172685"></a>
 
@@ -51786,246 +51744,85 @@ novelty , research and development activities , scientific or technological unce
 
 #### LH 8 Orders in Council
 
-The Governor-General may make an Order in Council—
-
-- (a) providing that a kind of expenditure included in the kinds of expenditure referred to in schedule 21, part A, clauses 5 and 6 (Expenditure and activities related to research and development) does not give rise to a tax credit under this subpart:
-- (b) setting the date from which the exclusion applies.
-
-tax credit
-
-2004 No 35 s LH 7(5)
-
 <details><summary>Amendment history</summary>
 
-- Section LH 8: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LH 8: repealed, on 1 April 2009, by section 19(1)(c) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1172694"></a>
 
 #### LH 9 Internal software development: general
 
-**When sections LH 10 to LH 13 apply**
-
-(1) [Sections LH 10 to LH 13](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172696) apply for a person and an income year if, in the absence of those sections, the person would have eligible expenditure relating to internal software development.
-
-**Eligible expenditure**
-
-(2) The amount of eligible expenditure is adjusted to the following:
-
-- (a) the amount determined under [section LH 10](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172696) for the income year if the person has no associated internal software developer in the income year; or
-- (b) the amount determined under [section LH 11](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172702) for the income year if the person has throughout the income year an associated internal software developer with the same income year as the person, and no associated internal software developer with an income year that is different; or
-- (c) the amount determined under [section LH 12](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172712) for the income year if the person has throughout the income year an associated internal software developer with an income year that is different from the person's income year; or
-- (d) the total of amounts determined under [sections LH 10 to LH 12](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172696) for each of the periods making up the income year, if paragraphs (a) to (c) do not apply.
-
-amount , associated internal software developer , income year , internal software development
-
-2004 No 35 s LH 10(1), (2)
-
 <details><summary>Amendment history</summary>
 
-- Section LH 9: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LH 9: repealed, on 1 April 2009, by section 19(1)(c) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1172696"></a>
 
 #### LH 10 Internal software development: no associated internal software developer
 
-**Eligible expenditure**
-
-(1) If the person referred to in [section LH 9(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172694) has no associated internal software developer in a period that is all or part of their income year, the person has eligible expenditure related to internal software development under [section LH 4](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172675) for the period equal to the smaller of—
-
-- (a) the eligible expenditure related to internal software development that the person would have for the period in the absence of this section:
-- (b) the amount for the period calculated using the formula—
-
-  |  |  |
-  | --- | --- |
-  | limit × | days |
-  | 365. |  |
-
-**Definition of items in formula**
-
-(2) In the formula,—
-
-- (a) **limit** is the amount set out in [section LH 13](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172714):
-- (b) **days** is the number of days in the period.
-
-amount , associated internal software developer , income year
-
-2004 No 35 s LH 10(3), (4)
-
 <details><summary>Amendment history</summary>
 
-- Section LH 10: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LH 10: repealed, on 1 April 2009, by section 19(1)(c) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1172702"></a>
 
 #### LH 11 Internal software development: associated internal software developer with same income year
 
-**Who this section applies to**
-
-(1) This section applies to a person referred to in [section LH 9(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172694) if, throughout a period that is part or all of their income year, they have an associated internal software developer with the same income year as the person and have no associated internal software developer with a different income year.
-
-**Eligible expenditure**
-
-(2) The person has eligible expenditure related to internal software development under [section LH 4](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172675) for the period equal to the smallest of—
-
-- (a) the eligible expenditure related to internal software development that the person would have for the period in the absence of this section:
-- (b) the amount calculated under subsection (3) for the person for the period:
-- (c) the part, allocated by the internal software development group to the person, of the amount determined under subsection (5) as available for allocation by the internal software development group for the tax year.
-
-**Maximum amount for period**
-
-(3) The amount referred to in subsection (2)(b) is calculated using the formula—
-
-|  |  |
-| --- | --- |
-| limit × | days |
-| 365. |  |
-
-**Definition of items in formula**
-
-(4) In the formula in subsection (3),—
-
-- (a) **limit** is the amount set out in [section LH 13](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172714):
-- (b) **days** is the number of days in the period.
-
-**Amount available for allocation**
-
-(5) The amount referred to in subsection (2)(c) that may be allocated by the internal software development group to members of the group for the tax year corresponding to the person's income year is the lesser of—
-
-- (a) the total eligible expenditure related to internal software development that the members of the group would have in the absence of this section for income years corresponding to the tax year:
-- (b) the amount for the tax year calculated using the formula—
-
-  |  |  |
-  | --- | --- |
-  | group limit × | days |
-  | 365. |  |
-
-**Definition of items in formula**
-
-(6) In the formula in subsection (5)(b),—
-
-- (a) **group limit** is the amount set out in [section LH 13](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172714):
-- (b) **days** is the number of days in the person's income year for which there are 2 or more members of the internal software development group.
-
-amount , associated internal software developer , income year , internal software development group , tax year
-
-2004 No 35 s LH 10(5)–(10)
-
 <details><summary>Amendment history</summary>
 
-- Section LH 11: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LH 11: repealed, on 1 April 2009, by section 19(1)(c) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1172712"></a>
 
 #### LH 12 Internal software development: associated internal software developer with different income year
 
-**When this section applies**
-
-(1) This section applies to a person referred to in [section LH 9(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172694) if, throughout a period that is all or part of their income year, the person has an associated internal software developer with a different income year from the person.
-
-**Eligible expenditure for period less than year**
-
-(2) If the period is less than the person's income year, the person has no eligible expenditure related to internal software development under [section LH 4](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172675) for the period.
-
-**Eligible expenditure for income year**
-
-(3) If the period is the person's income year, the person has eligible expenditure related to internal software development under [section LH 4](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172675) for the period equal to the lesser of—
-
-- (a) the eligible expenditure related to internal software development that the person would have for the period in the absence of this section:
-- (b) the part, allocated by the internal software development group to the person, of the amount determined under subsection (4) as available for allocation by the internal software development group for the tax year.
-
-**Amount available for allocation**
-
-(4) The amount referred to in subsection (3)(b) that may be allocated by the internal software development group to members of the group for the tax year corresponding to the person's income year is the lesser of—
-
-- (a) the total eligible expenditure related to internal software development that the members of the group would have in the absence of this section for income years corresponding to the tax year:
-- (b) an amount equal to the limit set out in [section LH 13](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172714).
-
-amount , associated internal software developer , income year , internal software development group , tax year
-
-2004 No 35 s LH 10(11)-(14)
-
 <details><summary>Amendment history</summary>
 
-- Section LH 12: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LH 12: repealed, on 1 April 2009, by section 19(1)(c) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1172714"></a>
 
 #### LH 13 Internal software development: limit
 
-**Amount**
-
-(1) The item **limit** referred to in [sections LH 10(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172696), [LH 11(4)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172702), and [LH 12(4)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172712) and the item **group limit** in [section LH 11(6)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172702) is the amount of $3,000,000 unless subsection (2) applies to increase the amount.
-
-**Determination of amount by Minister**
-
-(2) The Minister may, by notice published in the *Gazette*, determine an amount of more than $3,000,000 to be appropriate for the purposes of subsection (1) for a person or internal software development group who need not be named in the notice and an income year or period, if the Minister is satisfied that—
-
-- (a) the internal software development will be exploited mainly for the benefit of the New Zealand economy; and
-- (b) New Zealand will derive a substantial net benefit from the intended completion of the internal software development; and
-- (c) the person or the internal software development controller of the group has a commitment to retain the value of their business in New Zealand.
-
-**Requirements in determination**
-
-(3) A determination under subsection (2)—
-
-- (a) may include requirements that the Minister thinks are appropriate for the application of the determination; and
-- (b) does not apply to a person who does not meet a requirement of the determination.
-
-amount , business , income year , internal software development , internal software development controller , internal software development group , New Zealand , notice
-
-2004 No 35 s LH 10(15), (16)
-
 <details><summary>Amendment history</summary>
 
-- Section LH 13: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LH 13: repealed, on 1 April 2009, by section 19(1)(c) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1172718"></a>
 
 #### LH 14 Treatment of depreciation loss for certain depreciable property
 
-**What this section applies to**
-
-(1) This section applies to a person who owns an item of depreciable property for which no deduction has been allowed for an amount of depreciation loss because the person derives exempt income. This section applies only for the purposes of calculating eligible expenditure under this subpart.
-
-**Depreciation loss for tax credit**
-
-(2) For the purposes of calculating the amount of depreciation loss the person has for the item under [section EE 1(2)](#DLM1514491) (What this subpart does), the person is treated as—
-
-- (a) acquiring the item on the later of the 2 following days:
-  - (i) the first day of the 2008–09 income year:
-  - (ii) the day on which they acquire the item; and
-- (b) allowed a deduction for depreciation loss for the item for the income years ending after the day on which the person is treated as acquiring it under this section.
-
-**Marketvalue and 20% loading**
-
-(3) An item treated as acquired by a person under subsection (2)(a)(i) is treated as—
-
-- (a) acquired for its market value; and
-- (b) meeting the requirements of [section EE 31(2)(b)(i)](#DLM1514607) to (iv) (Annual rate for item acquired in person's 1995–96 or later income year) for using the 1.2 factor, unless the item—
-  - (i) did not meet those requirements when, but for subsection (2)(a)(i), the person acquired the item; or
-  - (ii) was acquired by the person, but for subsection (2)(a)(i), before the first day of the 1995–96 income year.
-
-acquire , amount , deduction , depreciable property , depreciation loss , exempt income , income year , own
-
-2004 No 35 s LH 11
-
 <details><summary>Amendment history</summary>
 
-- Section LH 14: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LH 14: repealed, on 1 April 2009, by section 19(1)(c) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1172720"></a>
 
@@ -52108,26 +51905,13 @@ amount , associated person , Commissioner , listed research provider , New Zeala
 
 #### LH 16 Industry research co-operatives
 
-An **industry research co-operative** is a person who performs or commissions research and development activities mainly on behalf of other persons (the **industry members**), each of whom—
-
-- (a) carries on a business activity in New Zealand as a resident or through a fixed establishment in New Zealand; and
-- (b) would meet the requirements of [section LH 2](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172669) if—
-  - (i) the person performed the research and development activities, or had the research and development activities performed on the person's behalf; and
-  - (ii) [section LH 2(3)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172669) did not apply; and
-- (c) contributes to the financing of the research and development activities by payments made—
-  - (i) to the industry research co-operative:
-  - (ii) as a levy imposed under section 4 of the Commodity Levies Act 1990:
-  - (iii) as a levy imposed under section 5 of the Building Research Levy Act 1969.
-
-business , Commissioner , fixed establishment , industry research co-operative , New Zealand , research and development activities resident
-
-2004 No 35 s LH 9
-
 <details><summary>Amendment history</summary>
 
-- Section LH 16: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LH 16: repealed, on 1 April 2009, by section 19(1)(c) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1172726"></a>
 
@@ -54900,13 +54684,13 @@ amount , child tax credit , Commissioner , family credit abatement , family tax 
 (4) **Prescribed amount** is the sum of the following amounts:
 
 - (a) for the eldest dependent child for whom the person is a principal caregiver during the entitlement period, 1 of the following, as applicable:
-  - (i) $4,376, if the child is younger than 16:
-  - (ii) $5,069, if the child is 16 or older:
+  - (i) $4,487, if the child is younger than 16:
+  - (ii) $5,198, if the child is 16 or older:
   - (iii) a weighted average of the amounts in subparagraphs (i) and (ii) that reflects the proportion of the period for which those subparagraphs apply to the child, if the child turns 16 during the entitlement period; and
 - (b) for each dependent child for whom the person is a principal caregiver during the entitlement period, other than the eldest dependent child, 1 of the following, as applicable:
-  - (i) $3,042, if the child is younger than 13:
-  - (ii) $3,469, if the child is 13, 14, or 15:
-  - (iii) $4,536, if the child is 16 or older:
+  - (i) $3,119, if the child is younger than 13:
+  - (ii) $3,557, if the child is 13, 14, or 15:
+  - (iii) $4,651, if the child is 16 or older:
   - (iv) a weighted average of the amounts in subparagraphs (i) and (ii) that reflects the proportion of the period for which those subparagraphs apply to the child, if the child turns 13 during the entitlement period:
   - (v) a weighted average of the amounts in subparagraphs (ii) and (iii) that reflects the proportion of the entitlement period for which those subparagraphs apply to the child, if the child turns 16 during the entitlement period.
 
@@ -54930,10 +54714,15 @@ amount , child , dependent child , entitlement period , family tax credit , prin
 
 - Section MD 3 heading: amended, on 1 April 2008, by section 468(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 3(1): amended, on 1 April 2008, by section 468(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 3(4)(a)(i): amended, on 1 April 2009, by section 5(2)(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 3(4)(a)(i): amended (with effect from 1 April 2008), on 29 May 2008, by section 5(1)(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section MD 3(4)(a)(ii): amended, on 1 April 2009, by section 5(2)(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 3(4)(a)(ii): amended (with effect from 1 April 2008), on 29 May 2008, by section 5(1)(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section MD 3(4)(b)(i): amended, on 1 April 2009, by section 5(2)(c) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 3(4)(b)(i): amended (with effect from 1 April 2008), on 29 May 2008, by section 5(1)(c) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section MD 3(4)(b)(ii): amended, on 1 April 2009, by section 5(2)(d) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 3(4)(b)(ii): amended (with effect from 1 April 2008), on 29 May 2008, by section 5(1)(d) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section MD 3(4)(b)(iii): amended, on 1 April 2009, by section 5(2)(e) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 3(4)(b)(iii): amended (with effect from 1 April 2008), on 29 May 2008, by section 5(1)(e) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 3(7): amended, on 1 April 2008, by section 468(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 3 list of defined terms **family support**: repealed, on 1 April 2008, by section 468(5)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -55274,8 +55063,8 @@ amount , civil union partner , de facto partner , dependent child , income-teste
 (3) In the formula,—
 
 - (a) **full-year abatement** is,—
-  - (i) if the person has no spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income for the relationship period containing the entitlement period is more than $35,914, 20 cents for each complete dollar of the excess; or
-  - (ii) if the person has a spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for the relationship period containing the entitlement period is more than $35,914, 20 cents for each complete dollar of the excess:
+  - (i) if the person has no spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income for the relationship period containing the entitlement period is more than $36,827, 20 cents for each complete dollar of the excess; or
+  - (ii) if the person has a spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for the relationship period containing the entitlement period is more than $36,827, 20 cents for each complete dollar of the excess:
 - (b) **days** is the number of days in the entitlement period excluding the days of any calendar months in which the person receives protected family tax credit as described in [section MD 14](#DLM1518559).
 
 **When 56-day period includes 31 March**
@@ -55295,7 +55084,9 @@ amount , civil union partner , de facto partner , entitlement period , family cr
 
 <details><summary>Amendment history</summary>
 
+- Section MD 13(3)(a)(i): amended, on 1 April 2009, by section 6(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 13(3)(a)(i): amended (with effect from 1 April 2008), on 29 May 2008, by section 6(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section MD 13(3)(a)(ii): amended, on 1 April 2009, by section 6(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 13(3)(a)(ii): amended (with effect from 1 April 2008), on 29 May 2008, by section 6(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 13(3)(b): amended, on 1 April 2008, by section 476(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 13 list of defined terms **protected family support**: repealed, on 1 April 2008, by section 476(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -55413,7 +55204,7 @@ s KD 2B does not exist in ITA 04 (SH)
 
 (3) In the formula,—
 
-- (a) **prescribed amount** is $18,044:
+- (a) **prescribed amount** is $20,540:
 - (b) **net family scheme income** is the net family scheme income, calculated using the formula in [section ME 3](#DLM1686886), for a relationship period containing the entitlement period, of—
   - (i) the person; or
   - (ii) their spouse, civil union partner, or de facto partner; or
@@ -55436,6 +55227,7 @@ amount , civil union partner , de facto partner , entitlement period , full-time
 
 - Section ME 1 heading: substituted, on 1 April 2008, by section 480(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(1): amended, on 1 April 2008, by section 480(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section ME 1(3)(a): amended, on 1 April 2009, by clause 3(1) of the Income Tax (Minimum Family Tax Credit) Order 2008 (SR 2008/384).
 - Section ME 1(3)(b): amended, on 1 April 2008, by section 480(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **family tax credit**: repealed, on 1 April 2008, by section 480(4)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **minimum family tax credit**: inserted, on 1 April 2008, by section 480(4)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -55969,7 +55761,7 @@ amount , family tax credit , in-work tax credit , minimum family tax credit , pa
 
 **Tax credits for employers**
 
-(2) An employer who makes an employer contribution on behalf of an employee to a KiwiSaver scheme or a complying superannuation fund for a payment period has a tax credit for the period equal to an amount calculated under [section MK 10](#DLM1689615) for the amount of their contribution. The employer must meet the requirements of [section MK 9](#DLM1689613).
+(2) *\[Repealed\]*
 
 **Calculations: fund providers**
 
@@ -55977,7 +55769,7 @@ amount , family tax credit , in-work tax credit , minimum family tax credit , pa
 
 **Calculations: employers**
 
-(4) A tax credit referred to in subsection (2) is calculated for a payment period.
+(4) *\[Repealed\]*
 
 amount , complying superannuation fund , employee , employer , employer contribution , fund provider , KiwiSaver scheme , member credit contribution , pay , tax credit , tax year
 
@@ -55986,6 +55778,10 @@ amount , complying superannuation fund , employee , employer , employer contribu
 <details><summary>Amendment history</summary>
 
 - Section MK 1: substituted, on 1 April 2008, by section 125 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 1(2) heading: repealed, on 1 April 2009, pursuant to section 53 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section MK 1(2): repealed, on 1 April 2009, by section 53 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section MK 1(4) heading: repealed, on 1 April 2009, pursuant to section 53 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section MK 1(4): repealed, on 1 April 2009, by section 53 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
 
@@ -56192,7 +55988,7 @@ amount , Commissioner , complying superannuation fund , employee’s superannuat
 
 <details><summary>Amendment history</summary>
 
-- Heading: added, on 1 April 2008, by section 132 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Heading: repealed, on 1 April 2009, by section 54 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
 
@@ -56200,173 +55996,73 @@ amount , Commissioner , complying superannuation fund , employee’s superannuat
 
 #### MK 9 Eligibility requirements
 
-**What is required**
-
-(1) For the purposes of [section MK 1(2)](#DLM1518600), an employer must—
-
-- (a) pay an amount of employer contribution in relation to an employee who—
-  - (i) is aged 18 or over; and
-  - (ii) is not entitled to withdraw an amount from a fund or scheme under schedule 1, clause 4(3) of the KiwiSaver scheme rules in the KiwiSaver Act 2006 or a rule that is the same as that clause; and
-- (b) provide details of the amount of the tax credit relating to the employee in an employer monthly schedule or PAYE payment form; and
-- (c) meet 1 of the requirements of section 6(2) of the KiwiSaver Act 2006.
-
-**When details not required**
-
-(2) Subsection (1)(b) does not apply if the employer has—
-
-- (a) an unpaid amount of compulsory employer contribution referred to in a notice under section 101I(5) of the KiwiSaver Act 2006; or
-
-  Inserted 1 April 2009, dur. (SH)
-
-- (b) an amount of short payment under Part 3, subpart 3 of that Act.
-
-amount , compulsory employer contribution , employee , employer , employer contribution , employer monthly schedule PAYE payment form tax credit
-
-2004 No 35 s KJ 7
-
 <details><summary>Amendment history</summary>
 
-- Section MK 9: added, on 1 April 2008, by section 132 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 9: repealed, on 1 April 2009, by section 54 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1689615"></a>
 
 #### MK 10 Amount of credit
 
-**Amount of contributions or calculation**
-
-(1) For a payment period, the amount of a tax credit under [section MK 1(2)](#DLM1518600) is equal to the lesser of—
-
-- (a) the amount of the employer contributions for the employee for the period; and
-- (b) the amount calculated using the formula—
-
-  $20 × weeks in payment period.
-
-**Definition of item in formula**
-
-(2) In the formula, **weeks in payment period** is the number of weeks in the payment period for the payment of the employee's salary or wages, in which the employee meets the requirements of [section MK 9(1)(a)](#DLM1689613), including weeks in the payment period in which the employer does not pay an amount of employer contribution. Parts of a week are expressed as a decimal.
-
-**Meaning of payment period**
-
-(3) In this section and in [sections MK 11 to MK 13](#DLM1689620), **payment period** means a first payment period, a second payment period, or a month, as applicable, in which PAYE is withheld in relation to the employee.
-
-amount , employee , employer contribution , first payment period , salary or wages , second payment period
-
-2004 No 35 s KJ 8
-
 <details><summary>Amendment history</summary>
 
-- Section MK 10: added, on 1 April 2008, by section 132 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 10: repealed, on 1 April 2009, by section 54 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1689620"></a>
 
 #### MK 11 When tax credits arise
 
-A tax credit referred to in [section MK 10](#DLM1689615) arises—
-
-- (a) for an employer who provides details of the amount of the credit under [section MK 9(1)(b)](#DLM1689613),—
-  - (i) on the end date for the payment period under [section RA 15(3)(a)](#DLM1519761) (Payment dates for interim and other tax payments) if the employer is not a private domestic worker:
-  - (ii) on the date referred to in [section RA 10(3)](#DLM1519745) (When obligations not met) if the employer is a private domestic worker:
-- (b) for an employer to whom [section MK 9(2)](#DLM1689613) applies, on the day the Commissioner—
-  - (i) receives the notice referred to in section 101I(5) of the KiwiSaver Act 2006; or
-  - (ii) determines that the employer has an amount of short payment under Part 3, subpart 3 of that Act.
-
-amount , Commissioner , employer, notice, private domestic worker , tax credit
-
-2004 No 35 s KJ 9(1)
-
 <details><summary>Amendment history</summary>
 
-- Section MK 11: added, on 1 April 2008, by section 132 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 11: repealed, on 1 April 2009, by section 54 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1689621"></a>
 
 #### MK 12 Using tax credits
 
-**Commissioner's use of credits**
-
-(1) The Commissioner must use a tax credit referred to in [section MK 10](#DLM1689615)—
-
-- (a) first, to pay—
-  - (i) an amount of short payment under Part 3, subpart 3 of the KiwiSaver Act 2006 relating to a compulsory employer contribution for a payment period; or
-  - (ii) to the fund provider of the complying superannuation fund, an amount equal to an unpaid amount of a compulsory employer contribution referred to in a notice under section 101I(5) of that Act:
-- (b) second, to pay an employer contribution:
-- (c) third, to pay an amount payable for the payment period by the employer to the Commissioner under an Inland Revenue Act:
-- (d) fourth, to pay an amount that is payable by the employer to the Commissioner under an Inland Revenue Act:
-- (e) fifth, to treat a tax credit as overpaid tax refundable under [section RM 2](#DLM1520416) (Refunds for overpaid tax).
-
-**Treatment of tax credit used**
-
-(2) An amount of tax credit used or paid under subsection (1)(a) is treated as an amount of compulsory employer contribution—
-
-- (a) received by the Commissioner for a payment period, for the purposes of calculating an amount of short payment under Part 3, subpart 3 of the KiwiSaver Act 2006:
-- (b) consequentially reducing a relevant amount of a compulsory employer contribution remaining unpaid, for the purposes of section 101K of that Act:
-- (c) received by the Commissioner for the purposes of section 74 of that Act.
-
-amount , Commissioner , complying superannuation fund , compulsory employer contribution , employer , fund provider , Inland Revenue Acts , tax , tax credit
-
-2004 No 35 s KJ 9(2), (3)
-
 <details><summary>Amendment history</summary>
 
-- Section MK 12: added, on 1 April 2008, by section 132 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 12: repealed, on 1 April 2009, by section 54 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1689623"></a>
 
 #### MK 13 When short payment and unpaid compulsory employer contributions found after tax credit used
 
-**When this section applies**
-
-(1) This section applies when—
-
-- (a) the Commissioner uses an amount of a tax credit under either or both [section MK 12(1)(b)](#DLM1689621) and (c); and
-- (b) following that use, for the payment period to which the amount of tax credit relates, there arises—
-  - (i) an amount of short payment under Part 3, subpart 3 of the KiwiSaver Act 2006:
-  - (ii) an unpaid amount of compulsory employer contribution referred to in a notice under section 101I(5) of that Act.
-
-**Employer's liability**
-
-(2) The employer is liable to pay an amount equal to the lesser of—
-
-- (a) the amount of the tax credit used:
-- (b) the amount described in subsection (1)(b).
-
-**Treatment as amount of tax**
-
-(3) The amount is treated as an amount of tax for the payment period in which notification of the amount described in subsection (1)(b) is given to the employer, and an equal amount is treated as a tax credit for use under [section MK 12(1)(a)](#DLM1689621).
-
-amount , Commissioner , compulsory employer contribution , employer , notify , tax credit
-
-2004 No 35 s KJ 10
-
 <details><summary>Amendment history</summary>
 
-- Section MK 13: added, on 1 April 2008, by section 132 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 13: repealed, on 1 April 2009, by section 54 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1689625"></a>
 
 #### MK 14 Employees opting out
 
-When an employee opts out under the KiwiSaver Act 2006, the amount of a tax credit for an employer contribution for the employee's salary or wages is treated as an amount of a tax credit paid in excess of that properly payable under this subpart.
-
-employee , employer contribution , salary or wages
-
-2004 No 35 s KJ 11
-
 <details><summary>Amendment history</summary>
 
-- Section MK 14: added, on 1 April 2008, by section 132 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 14: repealed, on 1 April 2009, by section 54 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1689627"></a>
 
@@ -70425,9 +70121,9 @@ amount of tax , business , employer , employment , PAYE income payment , private
 
 (1) This section applies when a person pays an amount of extra pay to an employee who also receives a PAYE income payment from the person. The amount of tax for the extra pay is based on the sum of the extra pay and the annualised value of all PAYE income payments made to the employee in the period that starts 4 weeks before the date of the payment of the extra pay and ends on the date of that payment.
 
-**Between $40,000 and $70,000**
+**Between $48,000 and $70,000**
 
-(2) If the sum of the amounts referred to in subsection (1) is more than $40,000 but no more than $70,000, the amount of tax for the extra pay that must be withheld is the amount determined using the basic amounts of tax for PAYE income payments set out in [schedule 2](#DLM1523232), part B, table 1, row 2 (Basic tax rates for PAYE income payments).
+(2) If the sum of the amounts referred to in subsection (1) is more than $48,000 but no more than $70,000, the amount of tax for the extra pay that must be withheld is the amount determined using the basic amounts of tax for PAYE income payments set out in [schedule 2](#DLM1523232), part B, table 1, row 2 (Basic tax rates for PAYE income payments).
 
 **Over $70,000**
 
@@ -70439,7 +70135,9 @@ amount , amount of tax , employee , extra pay , pay , PAYE income payment
 
 <details><summary>Amendment history</summary>
 
+- Section RD 17(2) heading: substituted, on 1 April 2009, by section 5(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section RD 17(2) heading: substituted, on 1 October 2008, by section 15(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RD 17(2): substituted, on 1 April 2009, by section 5(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section RD 17(2): substituted, on 1 October 2008, by section 15(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RD 17(3) heading: substituted, on 1 October 2008, by section 15(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RD 17(3): substituted, on 1 October 2008, by section 15(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
@@ -70549,13 +70247,13 @@ amount , amount of tax , Commissioner , employee , employer , employer monthly s
 - (a) the 20th day of the month in which they withhold an amount of tax for a PAYE income payment in a first payment period described in [section RA 15(3)](#DLM1519761) (Payment dates for interim and other tax payments):
 - (b) the 5th day of the month following that in which they withhold an amount of tax for a PAYE income payment in a second payment period described in [section RA 15(3)](#DLM1519761), or if the month is December, by the 15th day of January.
 
-**When gross amounts of tax less than $100,000**
+**When gross amounts of tax less than $500,000**
 
-(3) Despite subsection (2), an employer who is not a new employer whose gross amounts of tax for PAYE income payments and employer’s superannuation contributions payable for the preceding tax year are less than $100,000, must provide the PAYE income payment form by the 20th day of the month following that in which an amount of tax is withheld.
+(3) Despite subsection (2), an employer who is not a new employer whose gross amounts of tax for PAYE income payments and employer’s superannuation contributions payable for the preceding tax year are less than $500,000, must provide the PAYE income payment form by the 20th day of the month following that in which an amount of tax is withheld.
 
 **New employers**
 
-(4) Despite subsection (2), an employer who is a new employer, must provide the PAYE income payment form by the 20th day of the month following that in which an amount of tax is withheld until their gross amounts of tax for PAYE income payments and employer’s superannuation contributions payable for the tax year are more than $100,000.
+(4) Despite subsection (2), an employer who is a new employer, must provide the PAYE income payment form by the 20th day of the month following that in which an amount of tax is withheld until their gross amounts of tax for PAYE income payments and employer’s superannuation contributions payable for the tax year are more than $500,000.
 
 **Thresholds**
 
@@ -70581,6 +70279,14 @@ amount , amount of tax , Commissioner , employee , employer , employer monthly s
 amount of tax , business , Commissioner , company , employer , employer’s superannuation contribution , first payment period , gross , group of companies , liquidation , notify , pay , PAYE income payment , PAYE income payment form , PAYE intermediary , second payment period , tax withheld , tax year
 
 2004 No 35 s [NC 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (5), (6)
+
+<details><summary>Amendment history</summary>
+
+- Section RD 22(3) heading: amended, on 1 April 2009, by section 15(a) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 22(3): amended, on 1 April 2009, by section 15(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 22(4): amended, on 1 April 2009, by section 15(c) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+
+</details>
 
 <a id="DLM1519990"></a>
 
@@ -71241,22 +70947,22 @@ company , employee , employer , group of companies
 
 (2) When FBT is paid quarterly, an employer is liable for FBT on an unclassified benefit provided to an employee in a quarter only if—
 
-- (a) the total taxable value of all unclassified benefits provided in the quarter by the employer to the employee is more than $200; or
-- (b) the total taxable value of all unclassified benefits provided in the last 4 quarters including the current quarter by the employer to all employees of the employer, whether accounted for on a quarterly or an income year basis, is more than $15,000.
+- (a) the total taxable value of all unclassified benefits provided in the quarter by the employer to the employee is more than $300; or
+- (b) the total taxable value of all unclassified benefits provided in the last 4 quarters including the current quarter by the employer to all employees of the employer, whether accounted for on a quarterly or an income year basis, is more than $22,500.
 
 **Yearly payment**
 
 (3) When FBT is paid on either an annual basis or an income year basis, except when subsection (4) applies, an employer is liable for FBT on unclassified benefits provided to an employee in the tax year or income year only if—
 
-- (a) the total taxable value of all unclassified benefits provided in the tax year or income year by the employer to the employee is more than $800; or
-- (b) the total taxable value of all unclassified benefits provided in the tax year or income year by the employer to all employees of the employer is more than $15,000.
+- (a) the total taxable value of all unclassified benefits provided in the tax year or income year by the employer to the employee is more than $1,200; or
+- (b) the total taxable value of all unclassified benefits provided in the tax year or income year by the employer to all employees of the employer is more than $22,500.
 
 **Period longer or shorter than income year**
 
 (4) When an employer accounts for FBT on an income year basis, and the period for which they have accounted under [section RD 60](#DLM1520129) differs from an income year for the reasons described in subsection (5), an employer is liable for FBT on unclassified benefits provided in the period only if—
 
-- (a) the total taxable value of all unclassified benefits provided in the period by the employer to an employee is more than the figure that is the same fraction or multiple of $800 as the number of days in the period is a fraction or multiple of 365; or
-- (b) the total taxable value of all unclassified benefits provided in the period by the employer to all employees of the employer is more than the figure that is the same fraction or multiple of $15,000 as the number of days in the period is a fraction or multiple of 365.
+- (a) the total taxable value of all unclassified benefits provided in the period by the employer to an employee is more than the figure that is the same fraction or multiple of $1,200 as the number of days in the period is a fraction or multiple of 365; or
+- (b) the total taxable value of all unclassified benefits provided in the period by the employer to all employees of the employer is more than the figure that is the same fraction or multiple of $22,500 as the number of days in the period is a fraction or multiple of 365.
 
 **Reasons for difference**
 
@@ -71273,6 +70979,17 @@ associated person , balance date , business , Commissioner , employee , employer
 
 2004 No 35 s [ND 1Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Section RD 45(2)(a): amended, on 1 April 2009, by section 16(a) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 45(2)(b): amended, on 1 April 2009, by section 16(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 45(3)(a): amended, on 1 April 2009, by section 16(c) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 45(3)(b): amended, on 1 April 2009, by section 16(d) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 45(4)(a): amended, on 1 April 2009, by section 16(e) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 45(4)(b): amended, on 1 April 2009, by section 16(f) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+
+</details>
+
 <a id="DLM1520069"></a>
 
 #### RD 46 Adjustments for unclassified benefits on amalgamation
@@ -71283,31 +71000,59 @@ associated person , balance date , business , Commissioner , employee , employer
 
 **Quarterly payment**
 
-(2) If the amalgamating company pays FBT quarterly, an adjustment must be made in the quarter in which the amalgamation occurs reducing the figure of $15,000 referred to in [section RD 45(2)(b)](#DLM1520066) by an amount calculated using the formula—
+(2) If the amalgamating company pays FBT quarterly, an adjustment must be made in the quarter in which the amalgamation occurs reducing the figure of $22,500 referred to in [section RD 45(2)(b)](#DLM1520066) by an amount calculated using the formula—
 
-![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.r_spt.rd_sg.425_sg.434_s.rd_46_ssg.538_ss.2_eqn.539_gph.540_v1.jpg)
+|  |
+| --- |
+| $22,500 |
+| × number of days in the quarter after amalgamation |
+| days in the quarter. |
 
 **Adjustment in quarter of amalgamation**
 
-(3) If the amalgamated company pays FBT quarterly, and the amalgamated company is a new company established on amalgamation, an adjustment must be made in the quarter in which the amalgamation occurs reducing the figure of $15,000 referred to in [section RD 45(2)(b)](#DLM1520066) by an amount calculated using the formula—
+(3) If the amalgamated company pays FBT quarterly, and the amalgamated company is a new company established on amalgamation, an adjustment must be made in the quarter in which the amalgamation occurs reducing the figure of $22,500 referred to in [section RD 45(2)(b)](#DLM1520066) by an amount calculated using the formula—
 
-![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.r_spt.rd_sg.425_sg.434_s.rd_46_ssg.541_ss.3_eqn.542_gph.543_v1.jpg)
+|  |
+| --- |
+| $22,500 |
+| × number of days in the quarter before amalgamation |
+| days in the quarter. |
 
 **Annual payment**
 
-(4) If the amalgamating company pays FBT annually, an adjustment must be made for the year in which the amalgamation occurs reducing the figure of $15,000 referred to in [section RD 45(2)(b)](#DLM1520066) by an amount calculated using the formula—
+(4) If the amalgamating company pays FBT annually, an adjustment must be made for the year in which the amalgamation occurs reducing the figure of $22,500 referred to in [section RD 45(2)(b)](#DLM1520066) by an amount calculated using the formula—
 
-![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.r_spt.rd_sg.425_sg.434_s.rd_46_ssg.544_ss.4_eqn.545_gph.546_v1.jpg)
+|  |
+| --- |
+| $22,500 × number of days in the year after amalgamation |
+| 365. |
 
 **Adjustment in year of amalgamation**
 
-(5) If the amalgamated company pays FBT annually, and the amalgamated company is a new company established on amalgamation, an adjustment must be made for the year in which the amalgamation occurs reducing the figure of $15,000 referred to in [section RD 45(2)(b)](#DLM1520066) by an amount calculated using the formula—
+(5) If the amalgamated company pays FBT annually, and the amalgamated company is a new company established on amalgamation, an adjustment must be made for the year in which the amalgamation occurs reducing the figure of $22,500 referred to in [section RD 45(2)(b)](#DLM1520066) by an amount calculated using the formula—
 
-![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.r_spt.rd_sg.425_sg.434_s.rd_46_ssg.547_ss.5_eqn.548_gph.549_v1.jpg)
+|  |
+| --- |
+| $22,500 |
+| × number of days in the year before amalgamation |
+| 365. |
 
 amount , amalgamated company , amalgamating company , amalgamation , company , employer , FBT , pay , quarter , unclassified benefit , year
 
 2004 No 35 s [ND 1R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RD 46(2): amended, on 1 April 2009, by section 17(a) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 46(2) formula: amended, on 1 April 2009, by section 17(a) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 46(3): amended, on 1 April 2009, by section 17(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 46(3) formula: amended, on 1 April 2009, by section 17(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 46(4): amended, on 1 April 2009, by section 17(c) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 46(4) formula: amended, on 1 April 2009, by section 17(c) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 46(5): amended, on 1 April 2009, by section 17(d) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 46(5) formula: amended, on 1 April 2009, by section 17(d) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+
+</details>
 
 ### Attributing fringe benefits to employees
 
@@ -71401,7 +71146,7 @@ tax on all-inclusive pay – tax on cash pay.
 
 **Further option**
 
-(5) Instead of calculating FBT under subsections (2) and (4), an employer may choose to pay FBT at the rate of 63.93% on the taxable value of the attributed fringe benefits.
+(5) Instead of calculating FBT under subsections (2) and (4), an employer may choose to pay FBT at the rate of 61.29% on the taxable value of the attributed fringe benefits.
 
 amount , employee , employer , FBT , fringe benefit , pay , tax year
 
@@ -71410,6 +71155,7 @@ amount , employee , employer , FBT , fringe benefit , pay , tax year
 <details><summary>Amendment history</summary>
 
 - Section RD 50(3)(a): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RD 50(5): amended, on 1 April 2009, by section 29(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 
 </details>
 
@@ -71501,11 +71247,17 @@ amount , associated person , dividend , employee , employer , extra pay , FBT , 
 (3) The employer must either—
 
 - (a) pay FBT at the rate of 49% of the taxable value of the fringe benefits attributed for the tax year, and apply sections [RD 50](#DLM1520086) and RD 51 to the benefits in the next tax year; or
-- (b) pay FBT at the rate of 63.93% of the taxable value of the fringe benefits attributed for the tax year.
+- (b) pay FBT at the rate of 61.29% of the taxable value of the fringe benefits attributed for the tax year.
 
 company , employee , employer , FBT , fringe benefit , income , income year , pay , salary or wages , shareholder-employee , tax year
 
 2004 No 35 s [ND 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RD 52(3)(b): amended, on 1 April 2009, by section 30(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+
+</details>
 
 <a id="DLM1520107"></a>
 
@@ -71536,12 +71288,18 @@ company , employee , employer , FBT , fringe benefit , income , income year , pa
 
 (4) The employer must calculate FBT for the final quarter of the tax year on the annual taxable value of the pooled fringe benefits—
 
-- (a) at the rate of 64% for the first pool; and
+- (a) at the rate of 61% for the first pool; and
 - (b) at the rate of 49% for the second pool.
 
 associated person , employee , employer , employment-related loan , FBT , fringe benefit , group of persons , life insurer , major shareholder , quarter , subsidised transport , tax year
 
 2004 No 35 s [ND 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RD 53(4)(a): amended, on 1 April 2009, by section 31(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+
+</details>
 
 ### Taxable value of fringe benefits
 
@@ -71673,7 +71431,7 @@ amount , associated person , employee , employer , FBT , fringe benefit , GST , 
 
 **Rate for all quarters**
 
-(1) An employer who chooses to pay their FBT liability under the single rate option must pay FBT at the rate of 64% of the taxable value of a fringe benefit for each of the 4 quarters of a tax year.
+(1) An employer who chooses to pay their FBT liability under the single rate option must pay FBT at the rate of 61% of the taxable value of a fringe benefit for each of the 4 quarters of a tax year.
 
 **Replacing final quarter calculation**
 
@@ -71682,6 +71440,12 @@ amount , associated person , employee , employer , FBT , fringe benefit , GST , 
 amount , Commissioner , employer , FBT , fringe benefit , pay , quarter , tax year
 
 2004 No 35 ss [ND 1(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (4), ND 2(2)
+
+<details><summary>Amendment history</summary>
+
+- Section RD 58(1): amended, on 1 April 2009, by section 6(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
+</details>
 
 <a id="DLM1520127"></a>
 
@@ -71697,7 +71461,7 @@ amount , Commissioner , employer , FBT , fringe benefit , pay , quarter , tax ye
 
 **Alternate rate**
 
-(3) The employer must pay FBT at the rate of 64% of the taxable value of a fringe benefit for any of the first 3 quarters of a tax year for which they do not pay at the rate of 49% under subsection (2).
+(3) The employer must pay FBT at the rate of 61% of the taxable value of a fringe benefit for any of the first 3 quarters of a tax year for which they do not pay at the rate of 49% under subsection (2).
 
 **Final quarter**
 
@@ -71711,6 +71475,12 @@ amount , employee , employer , FBT , fringe benefit , pay , quarter , tax year
 
 2004 No 35 ss ND 1(2)(a), ND 2(1)–(4), ND 10(1)
 
+<details><summary>Amendment history</summary>
+
+- Section RD 59(3): amended, on 1 April 2009, by section 7(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
+</details>
+
 <a id="DLM1520129"></a>
 
 #### RD 60 Close company option
@@ -71719,21 +71489,24 @@ amount , employee , employer , FBT , fringe benefit , pay , quarter , tax year
 
 (1) This section applies in an income year when an employer that is a close company provides a fringe benefit to a shareholder-employee if, in the preceding income year,—
 
-- (a) the gross amounts of tax for both PAYE income payments and employer’s superannuation contributions for the tax year were no more than $100,000; or
-- (b) the employer did not employ any employees.
+- (a) the gross amounts of tax for both PAYE income payments and employer's superannuation contributions for the corresponding tax year were no more than $500,000; or
+- (b) the only benefit provided by the employer was a fringe benefit—
+  - (i) arising under [section CX 6(1)](#DLM1513342) (Private use of motor vehicle); and
+  - (ii) limited to making available to shareholder-employees 1 vehicle or 2 vehicles for their private use; or
+- (c) the employer did not employ any employees.
 
 **Income year basis**
 
 (2) The employer may choose to pay their FBT liability on an income year basis, informing the Commissioner of their decision in writing or by telephone no later than—
 
 - (a) the last day of the first quarter of the relevant income year; or
-- (b) the last day of the quarter in which the employer first starts employing employees, if subsection (1)(b) applies.
+- (b) the last day of the quarter in which the employer first starts employing employees, if subsection (1)(c) applies.
 
 **Rate or calculation**
 
 (3) The employer must pay FBT on the taxable value of fringe benefits in the income year in which they make their election and in later income years either—
 
-- (a) at the rate of 64% of the taxable value of a fringe benefit; or
+- (a) at the rate of 61% of the taxable value of a fringe benefit; or
 - (b) by calculating for the relevant income year the total pay of each employee under sections [RD 50](#DLM1520086) and RD 53.
 
 **Replacing rate with calculated liability**
@@ -71752,6 +71525,14 @@ amount of tax , business , close company , Commissioner , employee , employer , 
 
 2004 No 35 ss [ND 1(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (5), ND 14, ND 15(7), (8)
 
+<details><summary>Amendment history</summary>
+
+- Section RD 60(1): substituted, on 1 April 2009, by section 18(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 60(2)(b): amended, on 1 April 2009, by section 18(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 60(3)(a): amended, on 1 April 2009, by section 8(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
+</details>
+
 <a id="DLM1520131"></a>
 
 #### RD 61 Small business option
@@ -71760,7 +71541,7 @@ amount of tax , business , close company , Commissioner , employee , employer , 
 
 (1) This section applies when an employer provides a fringe benefit to an employee who is not a shareholder-employee in a tax year if, for the preceding tax year,—
 
-- (a) the gross amounts of tax for both PAYE income payments and employer’s superannuation contributions for the tax year were no more than $100,000; or
+- (a) the gross amounts of tax for both PAYE income payments and employer’s superannuation contributions for the tax year were no more than $500,000; or
 - (b) the employer did not employ any employees.
 
 **Annual basis**
@@ -71774,7 +71555,7 @@ amount of tax , business , close company , Commissioner , employee , employer , 
 
 (3) The employer must pay FBT on the taxable value of fringe benefits in the tax year in which they make their election and in later tax years either—
 
-- (a) at the rate of 64% of the taxable value of a fringe benefit; or
+- (a) at the rate of 61% of the taxable value of a fringe benefit; or
 - (b) by calculating for the relevant tax year the total pay of each employee under sections [RD 50](#DLM1520086) and RD 53.
 
 **Replacing rate with calculated amount**
@@ -71792,6 +71573,13 @@ amount of tax , business , close company , Commissioner , employee , employer , 
 amount of tax , business , Commissioner , employee , employer , employer’s superannuation contribution , FBT , fringe benefit , gross , pay , PAYE income payment , quarter , shareholder-employee , tax year
 
 2004 No 35 ss [ND 1(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), (4), (5), ND 13
+
+<details><summary>Amendment history</summary>
+
+- Section RD 61(1)(a): amended, on 1 April 2009, by section 19 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 61(3)(a): amended, on 1 April 2009, by section 9(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
+</details>
 
 <a id="DLM1520133"></a>
 
@@ -71902,70 +71690,36 @@ employer , employer’s superannuation contribution , ESCT rules
 
 (4) Subsection (3) and, as applicable, sections [RD 67](#DLM1520168) to RD 69, do not apply to an employer’s superannuation contribution (the **current contribution**) to the extent to which it is—
 
-- (a) for the employee’s KiwiSaver scheme; and
-- (b) no more than the lesser of—
-  - (i) an amount calculated under subsection (5):
-  - (ii) an amount calculated under subsection (6).
+- (a) for the employee's KiwiSaver scheme, or for their complying superannuation scheme and subject to the complying fund rules; and
+- (b) no more than the amount of compulsory employer contributions that would be required, for the payment of salary or wages to which the current contribution relates, by subpart 3A of the KiwiSaver Act 2006 in the absence of section 101D(5)(a) of that Act.
 
 **Formula: subsection (4)(b)(i)**
 
-(5) The amount referred to in subsection (4)(b)(i) is calculated using the formula—
-
-0.04 × total salary or wages – previous exempt contributions.
+(5) *\[Repealed\]*
 
 **Formula: subsection (4)(b)(ii)**
 
-(6) The amount referred to in subsection (4)(b)(ii) is calculated using the formula—
-
-total KiwiSaver contributions – previous exempt KiwiSaver contributions.
+(6) *\[Repealed\]*
 
 **Definition of items in formulas**
 
-(7) In the formulas in subsections (5) and (6),—
-
-- (a) **total salary or wages** is the total amount of salary or wages paid to the employee in the KiwiSaver calculation period, excluding salary or wages for which there are no KiwiSaver contributions:
-- (b) **previous exempt contributions** is the total amount of employer’s superannuation contributions for the employee to the extent to which the contributions, excluding the current contribution,—
-  - (i) are made in the KiwiSaver calculation period; and
-  - (ii) are contributions to which subsection (4) applies:
-- (c) **total KiwiSaver contributions** is the total amount of KiwiSaver contributions withheld from the salary or wages paid to the employee in the KiwiSaver calculation period:
-- (d) **previous exempt KiwiSaver contributions** is the total amount of employer’s superannuation contributions for the employee’s KiwiSaver scheme to the extent to which the contributions, excluding the current contribution,—
-  - (i) are made in the KiwiSaver calculation period; and
-  - (ii) are contributions to which subsection (4) applies.
+(7) *\[Repealed\]*
 
 **Contributions to complying superannuation funds**
 
-(8) Subsection (3) and, as applicable, sections [RD 67](#DLM1520168) to RD 69, do not apply to a current contribution to the extent to which it is—
-
-- (a) for the employee’s complying superannuation fund; and
-- (b) is subject to the complying fund rules; and
-- (c) no more than the lesser of—
-  - (i) an amount calculated under subsection (9):
-  - (ii) an amount calculated under subsection (10).
+(8) *\[Repealed\]*
 
 **Formula: subsection (8)(c)(i)**
 
-(9) The amount referred to in subsection (8)(c)(i) is calculated using the formula—
-
-0.04 × total salary or wages – previous exempt contributions.
+(9) *\[Repealed\]*
 
 **Formula: subsection (8)(c)(ii)**
 
-(10) The amount referred to in subsection (8)(c)(ii) is calculated using the formula—
-
-total complying fund contributions – previous exempt complying fund contributions.
+(10) *\[Repealed\]*
 
 **Definition of items in formulas**
 
-(11) In the formulas in subsections (9) and (10),—
-
-- (a) **total salary or wages** is the total amount of salary or wages paid to the employee in the complying fund calculation period, excluding salary or wages for which there are no superannuation contributions for the employee’s complying superannuation fund to which the complying fund rules apply:
-- (b) **previous exempt contributions** is the total amount of employer’s superannuation contributions for the employee to the extent to which the contributions, excluding the current contribution,—
-  - (i) are made in the complying fund calculation period; and
-  - (ii) are contributions to which subsection (4) or (8) applies:
-- (c) **total complying fund contributions** is the total amount of superannuation contributions withheld from the salary or wages paid to the employee in the complying fund calculation period to which the complying fund rules apply:
-- (d) **previous exempt complying fund contributions** is the total amount of employer’s superannuation contributions for the employee’s complying superannuation fund to the extent to which the contributions, excluding the current contribution,—
-  - (i) are made in the complying fund calculation period; and
-  - (ii) are contributions to which subsection (8) applies.
+(11) *\[Repealed\]*
 
 **When contribution paid**
 
@@ -71975,25 +71729,35 @@ total complying fund contributions – previous exempt complying fund contributi
 
 (13) In this section,—
 
-**complying fund calculation period**, for a current contribution, means a period—
-
-- (a) beginning with the later of—
-  - (i) 1 year before the date on which the employer makes the current contribution:
-  - (ii) the date on which the employer is first required to withhold a superannuation contribution to which the complying fund rules apply from the employee’s salary or wages; and
-- (b) ending with the date on which the employer makes the current contribution
-
-**KiwiSaver calculation period**, for a current contribution, means a period—
-
-- (a) beginning with the later of—
-  - (i) 1 year before the date on which the employer makes the current contribution:
-  - (ii) the date on which the employer is first required to withhold a KiwiSaver contribution from the employee’s salary or wages; and
-- (b) ending with the date on which the employer makes the current contribution
-
 **salary or wages** has the meaning given in section 4 of the KiwiSaver Act 2006.
 
-amount , amount of tax , Commissioner , complying fund calculation period , complying fund rules , complying superannuation fund , employee , employer , employer’s superannuation contribution , ESCT , KiwiSaver calculation period , KiwiSaver contribution , KiwiSaver scheme , pay , salary or wages , superannuation fund
+amount , amount of tax , Commissioner , complying fund calculation period , complying fund rules , complying superannuation fund , compulsory employer contribution , employee , employer , employer’s superannuation contribution , ESCT , KiwiSaver calculation period , KiwiSaver contribution , KiwiSaver scheme , pay , salary or wages , superannuation fund
 
 2004 No 35 ss NE 2(2), NE 3, NE 3B, NE 6, OB 1 **employer’s superannuation contribution**, **specified superannuation contribution**
+
+<details><summary>Amendment history</summary>
+
+- Section RD 65(4)(a): substituted, on 1 April 2009, by section 55(a) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(4)(b): substituted, on 1 April 2009, by section 55(a) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(5) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(5): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(6) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(6): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(7) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(7): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(8) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(8): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(9) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(9): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(10) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(10): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(11) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(11): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(13) **complying fund calculation period**: repealed, on 1 April 2009, by section 55(c) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(13) **KiwiSaver calculation period**: repealed, on 1 April 2009, by section 55(c) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65 list of defined terms **compulsory employer contribution**: inserted, on 1 April 2009, by section 55(d) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
+</details>
 
 <a id="DLM1520164"></a>
 
@@ -72538,6 +72302,13 @@ company , Maori authority , notify , pay , replacement payment , resident passiv
 - (b) **interest paid** is the interest paid before the amount of tax is determined:
 - (c) **foreign withholding tax** is the amount of foreign withholding tax paid or payable on the interest paid.
 
+**Modification for 2009–10**
+
+(4) Despite subsection (3)(a), the amount of tax that the person must withhold and pay may, if the person chooses, be calculated, under subsection (3), using a **tax rate** of 0.38 if—
+
+- (a) the payment of resident passive income is made in the 2009–10 tax year; and
+- (b) the tax rate under subsection (3)(a) would be 0.39 in the absence of this subsection.
+
 amount of tax , Commissioner , foreign withholding tax , interest , pay , resident passive income
 
 2004 No 35 s [NF 2(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
@@ -72546,6 +72317,7 @@ amount of tax , Commissioner , foreign withholding tax , interest , pay , reside
 
 - Section RE 12(3)(a) **tax rate**: amended (with effect from 1 April 2008), on 15 December 2008, by section 33(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section RE 12(3)(a) **tax rate**: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 12(4): added, on 1 April 2009, by section 33(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
 
@@ -75229,25 +75001,29 @@ amount , New Zealand superannuitant , residual income tax , tax year
 
 **When this section applies**
 
-(1) This section applies to the calculation of a persons provisional tax liability for the 2008–09 and 2009–10 income years when—
-
-- (a) the person is a new tax rate person; and
-- (b) [section RC 5](#DLM1519810) (Methods for calculating provisional tax liability) applies.
+(1) This section applies to the calculation of a person's provisional tax liability for any instalments payable on or after 1 April 2009 for the 2008–09 income year, and for all instalments for the 2009–10 income year, when [section RC 5](#DLM1519810) (Methods for calculating provisional tax liability) applies.
 
 **Standard method modified: for 5% uplift**
 
-(2) In the application of the standard method under [section RC 5(2)](#DLM1519810), the amount of provisional tax payable for the 2008–09 income year is equal to 95% of the residual income tax for the preceding tax year.
+(2) The standard method under [section RC 5(2)](#DLM1519810) is modified so that,––
+
+- (a) for the 2008–09 income year, instead of using 105%, the amount of provisional tax payable is calculated using––
+  - (i) 100%, if the person is not a new tax rate person; or
+  - (ii) 90%, if the person is a new tax rate person:
+- (b) for the 2009–10 income year, instead of using 105%, the amount of provisional tax payable is calculated using 100%.
 
 **Standard method modified: for 10% uplift**
 
-(3) In the application of the standard method under [section RC 5(3)](#DLM1519810), the amount of provisional tax payable for the 2008–09 income year and the 2009–10 income year is equal to 100% of the residual income tax for the preceding tax year.
+(3) The standard method under [section RC 5(3)](#DLM1519810) is modified so that, for the 2008–09 income year and the 2009–10 income year, instead of using 110%, the amount of provisional tax payable is calculated using––
 
-amount , basic tax rate , income year , new tax rate person , pay , portfolio tax rate entity , provisional tax , residual income tax
+- (a) 105%, if the person is not a new tax rate person; or
+- (b) 95%, if the person is a new tax rate person.
 
-2004 No 35 s MZ 10
+amount, income year, new tax rate person, pay, provisional tax, residual income tax
 
 <details><summary>Amendment history</summary>
 
+- Section RZ 3: substituted, on 1 April 2009, by section 20 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section RZ 3(1): amended, on 1 April 2008, by section 547(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RZ 3(1)(a): amended, on 1 April 2008, by section 547(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RZ 3 list of defined terms **new tax rate person**: inserted, on 1 April 2008, by section 547(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -75290,28 +75066,33 @@ amount , assessment , basic tax rate , GST ratio , income tax , income year , ne
 
 **When this section applies**
 
-(1) This section applies to the calculation of a persons provisional tax liability for the 2008–09 and 2009–10 income years when—
-
-- (a) the person is a new tax rate person; and
-- (b) [section RC 10](#DLM1519824) (Calculating amount of instalment under standard and estimation methods) applies.
+(1) This section applies to the calculation of a person's provisional tax liability for any instalments payable on or after 1 April 2009 for the 2008–09 income year, and for all instalments for the 2009–10 income year, when [section RC 10](#DLM1519824) (Calculating amount of instalment under standard and estimation methods) applies.
 
 **Calculation modified: 2008–09 income year**
 
-(2) In the calculation of the amount of an instalment under [section RC 10(2)](#DLM1519824) for the 2008–09 income year, the item **residual income tax** in the formula is—
+(2) In the calculation of the amount of an instalment for the 2008–09 income year, in [section RC 10(3)(a)](#DLM1519824),––
 
-- (a) for the preceding tax year, the amount of residual income tax reduced by 5%; or
-- (b) for the tax year before the preceding tax year, the amount of residual income tax without any uplift.
+- (a) subparagraph (i) is modified so that instead of a 5% uplift,––
+  - (i) no uplift is applied, if the person is not a new tax rate person; or
+  - (ii) a 10% reduction is applied, if the person is a new tax rate person:
+- (b) subparagraph (ii) is modified so that instead of a 10% uplift,––
+  - (i) a 5% uplift is applied, if the person is not a new tax rate person; or
+  - (ii) a 5% reduction is applied, if the person is a new tax rate person.
 
 **Calculation modified: 2009–10 income year**
 
-(3) In the calculation of the amount of an instalment under [section RC 10(2)](#DLM1519824) for the 2009–10 income year, the item **residual income tax** in the formula is the amount of residual income tax for the tax year before the preceding tax year without any uplift.
+(3) In the calculation of the amount of an instalment for the 2009–10 income year, in [section RC 10(3)(a)](#DLM1519824),––
 
-amount , basic tax rate , income year , new tax rate person , portfolio tax rate entity , provisional tax , residual income tax , tax year
+- (a) subparagraph (i) is modified so that instead of a 5% uplift, no uplift is applied:
+- (b) subparagraph (ii) is modified so that instead of a 10% uplift,––
+  - (i) a 5% uplift is applied, if the person is not a new tax rate person; or
+  - (ii) a 5% reduction is applied, if the person is a new tax rate person.
 
-2004 No 35 s MZ 12
+amount, income year, new tax rate person, pay, provisional tax, residual income tax
 
 <details><summary>Amendment history</summary>
 
+- Section RZ 5: substituted, on 1 April 2009, by section 21 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section RZ 5(1): amended, on 1 April 2008, by section 549(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RZ 5(1)(a): amended, on 1 April 2008, by section 549(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RZ 5 list of defined terms **new tax rate person**: inserted, on 1 April 2008, by section 549(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -76006,7 +75787,7 @@ In this Act, unless the context requires otherwise,—
 
 **child tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
-**civil union partner**, in subparts MA to MF and MZ (which relate to tax credits for families) and [section LC 4](#DLM1517955) (Tax credits for transitional circumstances) and in the definitions of **entitlement period**, **full-time earner**, and **separated person**, does not include a separated person
+**civil union partner**, in subparts MA to MF and MZ (which relate to tax credits for families) and in [sections LC 4](#DLM1517955) and [LC 13](#DLM1949201) (which relate to tax credits for natural persons) and in the definitions of **entitlement period**, **full-time earner**, and **separated person**, does not include a separated person
 
 **claim**, in the life insurance rules, is defined in [section EY 7](#DLM1515780) (Meaning of claim)
 
@@ -76132,8 +75913,6 @@ In this Act, unless the context requires otherwise,—
 
 - (a) the stage of production at which the film has been completely edited, shot by shot, to its final length; or
 - (b) a production stage equivalent to that described in paragraph (a)
-
-**complying fund calculation period** is defined in [section RD 65(13)](#DLM1520142) (Employer’s superannuation contributions) for the purposes of that section
 
 **complying fund rules** is defined in [section RD 66](#DLM1520164) (Complying fund rules)
 
@@ -77401,7 +77180,7 @@ In this Act, unless the context requires otherwise,—
 - (a) for a person who is not a natural person, or a person who is a natural person and a trustee of a trust, a provisional tax liability for a tax year in which the person starts to derive income from a taxable activity, when they did not derive income from a taxable activity in any of the 4 previous tax years; and
 - (b) for a person who is a natural person and not a trustee of a trust, a provisional tax liability for a tax year when—
   - (i) they did not have residual income tax of more than $2,500 in any of the 4 previous tax years; and
-  - (ii) they have residual income tax of $35,000 or more in the tax year; and
+  - (ii) they have residual income tax of $50,000 or more in the tax year; and
   - (iii) in the tax year, they stopped deriving income from employment and then started to derive income from a taxable activity
 
 **initial treatment** is defined in [section CU 29](#DLM1513056) (Other definitions)
@@ -77524,8 +77303,6 @@ In this Act, unless the context requires otherwise,—
 - (a) means an agreement made between an airport authority and the Crown acting by and through the Minister of Transport under section 94 of the Civil Aviation Act 1990; and
 - (b) includes any other agreement of a similar nature made between the Crown and an airport authority, whether or not the airport authority was, at the time the agreement was made, an airport authority, and whether or not the agreement was made before the commencement of the Civil Aviation Act 1990
 
-**KiwiSaver calculation period** is defined in [section RD 65(13)](#DLM1520142) (Employer’s superannuation contributions) for the purposes of that section
-
 **KiwiSaver contributions** means a contribution required to be deducted under Part 3, subpart 1 of the KiwiSaver Act 2006
 
 **KiwiSaver scheme** means a KiwiSaver scheme, as defined in section 4 of the KiwiSaver Act 2006
@@ -77584,6 +77361,8 @@ In this Act, unless the context requires otherwise,—
 - (a) acknowledged formally by the creditor; or
 - (b) acknowledged formally by a duly appointed trustee or agent of the creditor; or
 - (c) established by legal judgment
+
+**legal expenses** is defined in [section DB 62](#DLM1952984) (Deduction for legal expenses) for the purposes of that section
 
 **legal life** is defined in [section EE 67](#DLM1514741) (Other definitions)
 
@@ -79915,9 +79694,11 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **capital contribution**: inserted, on 1 April 2008, by section 23(2) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **charitable organisation** paragraph (a): amended, on 1 April 2008, by section 550(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **child** paragraph (c): amended, on 1 April 2008, by section 550(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **civil union partner**: amended, on 1 April 2009, by section 36(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **company** paragraph (ab): inserted, on 1 April 2008, by section 23(3) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **company** paragraph (ac): inserted, on 1 April 2008, by section 23(3) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **company** paragraph (ad): inserted, on 1 April 2008, by section 23(3) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 **complying fund calculation period**: repealed, on 1 April 2009, by section 56(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **compulsory employer contribution**: inserted, on 1 April 2008, by section 135(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 **convert**: inserted, on 26 September 2008, by section 76(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section YA 1 **creditable membership**: inserted, on 1 April 2008, by section 135(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -79948,6 +79729,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **IFRS**: inserted, on 1 April 2008, by section 550(23) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **impaired credit adjustment**: inserted, on 1 April 2008, by section 550(23) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **industry research co-operative**: inserted, on 1 April 2008, by section 550(24) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **initial provisional tax liability** paragraph (b)(ii): amended, on 1 April 2009, by section 22(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section YA 1 **internal software development**: inserted, on 1 April 2008, by section 550(25) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **internal software development controller**: inserted, on 1 April 2008, by section 550(25) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **internal software development group**: inserted, on 1 April 2008, by section 550(25) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -79955,7 +79737,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **investor** paragraph (c): repealed, on 1 April 2008, by section 550(26) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **in-work payment**: repealed, on 1 April 2008, by section 550(27) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **in-work tax credit**: inserted, on 1 April 2008, by section 550(27) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **KiwiSaver calculation period**: repealed, on 1 April 2009, by section 56(3) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **Kyoto unit**: inserted, on 26 September 2008, by section 76(5) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section YA 1 **legal expenses**: inserted, on 1 April 2009, by section 22(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section YA 1 **limited partner**: inserted, on 1 April 2008, by section 23(8) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **limited partnership**: inserted, on 1 April 2008, by section 23(8) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **limited partnership net deduction**: inserted, on 1 April 2008, by section 23(8) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -80798,7 +80582,7 @@ associated person, limited partner, limited partnership, partner, partnership, p
 - (m) [section HC 15](#DLM1517290) (Taxable distributions from non-complying and foreign trusts):
 - (n) [section HD 15](#DLM1517413) (Asset stripping of companies):
 - (o) sections HL 6 (Investor membership requirement) and HL 9 (Investor interest size requirement):
-- (ob) [subpart LH](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172666) (Tax credits for expenditure on research and development):
+- (ob) *\[Repealed\]*
 - (p) sections [LJ 1](#DLM1518100) to LJ 3, LJ 6, and LJ 7 (which relate to tax credits for tax paid outside New Zealand):
 - (q) subpart [LL](#DLM1518189) (Underlying foreign tax credits (UFTC)):
 - (r) [section LP 2](#DLM1518282) (Tax credits for supplementary dividends):
@@ -80821,7 +80605,7 @@ associated person, limited partner, limited partnership, partner, partnership, p
 
 <details><summary>Amendment history</summary>
 
-- Section YB 20(2)(ob): inserted, on 1 April 2008, by section 553(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YB 20(2)(ob): repealed, on 1 April 2009, by section 21(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YB 20(2)(sb): inserted, on 1 April 2008, by section 553(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -82345,17 +82129,15 @@ To the extent to which a person does not have a basic rate under clauses 2 to 8,
 
 | Row | Range of dollar in taxable income | Tax rate |
 | --- | --- | --- |
-| 1 | $0 – $9,500 | 0.1375 |
-| 2 | $9,501 – $14,000 | 0.1675 |
-| 3 | $14,001 – $38,000 | 0.2100 |
-| 4 | $38,001 – $40,000 | 0.2700 |
-| 5 | $40,001 – $60,000 | 0.3300 |
-| 6 | $60,001 – $70,000 | 0.3600 |
-| 7 | $70,001 upwards | 0.3900 |
+| 1 | $0 – $14,000 | 0.125 |
+| 2 | $14,001 – $48,000 | 0.210 |
+| 3 | $48,001 – $70,000 | 0.330 |
+| 4 | $70,001 upwards | 0.380 |
 | How to use this table:Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part A table 1: substituted, on 1 April 2009, by section 10(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Schedule 1 Part A table 1: substituted (with effect from 1 April 2008), on 29 May 2008, by section 7(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 </details>
@@ -82430,17 +82212,15 @@ The basic rate of income tax for a person on each dollar of the person’s sched
 
 | Row | Range of dollar in all-inclusive pay | Tax rate |
 | --- | --- | --- |
-| 1 | $0 – $8,194 | 0.1594 |
-| 2 | $8,195 – $11,940 | 0.2012 |
-| 3 | $11,941 – $30,900 | 0.2658 |
-| 4 | $30,901 – $32,360 | 0.3699 |
-| 5 | $32,361 – $45,760 | 0.4925 |
-| 6 | $45,761 – $52,160 | 0.5625 |
-| 7 | $52,161 upwards | 0.6393 |
+| 1 | $0 – $12,250 | 0.1429 |
+| 2 | $12,251 – $39,110 | 0.2658 |
+| 3 | $39,111 – $53,850 | 0.4925 |
+| 4 | $53,851 upwards | 0.6129 |
 | How to use this table:Find the range in the second column for each dollar in the person's all-inclusive pay under section RD 51, and apply the relevant rate for the dollar in the third column. |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part C table 1: substituted, on 1 April 2009, by section 11(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Schedule 1 Part C table 1: substituted (with effect from 1 April 2008), on 29 May 2008, by section 8(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 </details>
@@ -82464,12 +82244,13 @@ If [section RD 67(a)](#DLM1520168) applies, the amount of tax is determined by a
 | Row | ESCT rate threshold amount | Tax rate |
 | --- | --- | --- |
 | 1 | $0 – $16,800 | 0.125 |
-| 2 | $16,801 – $48,000 | 0.210 |
-| 3 | $48,001 upwards | 0.330 |
-| How to use this table:Find the range in the second column for the last dollar of the amount of salary or wages under [section RD 69(1)](#DLM1520172), and apply the relevant rate in the third column. |  |  |
+| 2 | $16,801 – $57,600 | 0.210 |
+| 3 | $57,601 upwards | 0.330 |
+| How to use this table:Find the range in the second column for the last dollar of the amount of salary or wages under section RD 69(1), and apply the relevant rate in the third column. |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part D table 1: substituted, on 1 April 2009, by section 12(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Schedule 1 Part D table 1: substituted, on 1 October 2008, by section 16(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Schedule 1 Part D table 1: amended (with effect from 1 April 2008), on 29 May 2008, by section 50(2)(c) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Schedule 1 Part D table 1 row 2: amended (with effect from 1 April 2008), on 29 May 2008, by section 50(2)(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
@@ -82639,24 +82420,38 @@ ss RD 9–RD 11, RD 13, RD 14, RD 17, YA 1
 
 <a id="DLM1523234"></a>
 
-#### 1 “M” and “ML” tax codes: payments for weekly pay periods
+#### 1 **“M”, “ME”, and “ML”** tax codes: payments for weekly pay periods
 
 The basic tax rate amount for a payment of salary or wages is set by applying the Commissioner’s weekly PAYE table to the amount, using the employee’s tax code, if—
 
 - (a) the payment is for a weekly pay period (including the case of [section RD 3](#DLM1519941) applying); and
-- (b) the employee has notified their employer that the employee’s tax code is “M” or “ML” under section 24B(3) of the Tax Administration Act 1994.
+- (b) the employee has notified their employer that the employee’s tax code is “M”, “ME”, or “ML” under section 24B(3) of the Tax Administration Act 1994.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part A clause 1 heading: amended, on 1 April 2009, by section 37(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Schedule 2 Part A clause 1(b): amended, on 1 April 2009, by section 37(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
+</details>
 
 <a id="DLM1523235"></a>
 
-#### 2 “M” and “ML” tax codes: payments for pay periods longer than a week
+#### 2 **“M”, “ME”, and “ML”** tax codes: payments for pay periods longer than a week
 
-If an employee has notified their employer that the employee’s tax code is “M” or “ML” under section 24B(3) of the Tax Administration Act 1994, and the payment of salary or wages is for a pay period longer than a week, then the basic tax rate amount for the payment is calculated using the formula—
+If an employee has notified their employer that the employee’s tax code is “M”, “ME”, or “ML” under section 24B(3) of the Tax Administration Act 1994, and the payment of salary or wages is for a pay period longer than a week, then the basic tax rate amount for the payment is calculated using the formula—
 
 ![Image](97-income-tax-act-2007/act_nzl_pub.2007_097_end_sch.2_pt.a_cl.2_eqn.12_gph.13_v1.jpg)
 
 - (a) **total payment** means the payment of salary or wages to which this clause applies:
 - (b) **weekly portion of the payment** means the portion of the payment that is attributable to the part of the pay period that is for a week if it is assumed that the payment accrued at a uniform daily rate throughout the pay period:
 - (c) **weekly PAYE table amount** means the amount that results from applying the Commissioner’s weekly PAYE table to the weekly portion of the payment (described in paragraph (b)) using the employee’s tax code, as if the weekly portion is a payment for a weekly pay period.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part A clause 2 heading: amended, on 1 April 2009, by section 37(3) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Schedule 2 Part A clause 2: amended, on 1 April 2009, by section 37(4) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
+</details>
 
 <a id="DLM1523241"></a>
 
@@ -82680,7 +82475,13 @@ If an employee has notified their employer that the employee’s tax code is “
 
 #### 6 “ST” tax code
 
-If an employee has notified their employer that the employee’s tax code is “ST” under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.39 for each dollar of the payment.
+If an employee has notified their employer that the employee’s tax code is “ST” under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.38 for each dollar of the payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part A clause 6: amended, on 1 April 2009, by section 13(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
+</details>
 
 <a id="DLM1523245"></a>
 
@@ -82692,13 +82493,13 @@ If an employee has notified their employer that the employee’s tax code is “
 
 ### Part B Extra pays
 
-**1**
+**Table 1**
 
 | **Row** | **Condition** | **Payment rate** |
 | --- | --- | --- |
 | 1 | Rows 2 and 3 do not apply | 0.21 |
 | 2 | Section RD 10(2)(a) or RD 17(2) applies | 0.33 |
-| 3 | Section [RD 10(2)(b)](#DLM1519961) or [RD 17(3)](#DLM1519976) applies | 0.39 |
+| 3 | Section [RD 10(2)(b)](#DLM1519961) or [RD 17(3)](#DLM1519976) applies | 0.38 |
 
 |  |
 | --- |
@@ -82707,6 +82508,7 @@ If an employee has notified their employer that the employee’s tax code is “
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part B table 1 row 3: amended, on 1 April 2009, by section 14(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Schedule 2 Part B table 1 row 3: amended, on 1 April 2008, by section 555 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -84021,7 +83823,7 @@ ss LJ 1, LK 2, RG 4
 
 **Minimum contributions**
 
-- (7) The sixth requirement is that the rules require, as a minimum, the same contribution to be made for an employee as that provided by section 66 or 66A of the KiwiSaver Act 2006, ignoring the 8% contribution rate.
+- (7) The sixth requirement is that the rules require, as a minimum, the same contribution to be made for an employee as that provided by section 66, ignoring the 8% and 4% contribution rates.
 
 **Funding benefits**
 
@@ -84030,6 +83832,12 @@ ss LJ 1, LK 2, RG 4
 **Continuation as member**
 
 - (9) The eighth requirement is that the rules commit an employee to continue to be a member unless otherwise provided by clauses 1 to 8.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 28 item 7: amended, on 1 April 2009, by section 57 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
+</details>
 
 <a id="DLM1523391"></a>
 
@@ -96269,10 +96077,7 @@ In this Part, other than sections 4 and 9,—
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) In [section LC 3](#DLM1517948),—
-
-- (a) in subsection (3)(a), “\$321.75” is replaced by “\$292.50”:
-- (b) in subsection (4), in the formula, “13.75” is replaced by “12.5”.
+(2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for the 2008–09 income year and later income years.
 
@@ -96414,6 +96219,44 @@ In this Part, other than sections 4 and 9,—
 
 (2) Subsection (1) applies for the 2008–09 income year and later income years.
 
+**Income Tax (Minimum Family Tax Credit) Order 2008**
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 6th day of October 2008
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [section MF 7(1)(d)](#DLM1518597) of the Income Tax Act 2007, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+
+**Order**
+
+<a id="DLM1952802"></a>
+
+#### 1 Title
+
+This order is the Income Tax (Minimum Family Tax Credit) Order 2008.
+
+<a id="DLM1952803"></a>
+
+#### 2 Commencement
+
+This order comes into force on 1 April 2009.
+
+<a id="DLM1952804"></a>
+
+#### 3 Increase of prescribed amount in formula for minimum family tax credit
+
+(1) *Amendment incorporated in the principal Act.*
+
+(2) Subclause (1) applies in respect of the 2009–10 tax year and later tax years.
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 9 October 2008.
+
 **Taxation (Urgent Measures and Annual Rates) Act 2008**
 
 2008-12-15
@@ -96467,18 +96310,214 @@ This Act is the Taxation (Urgent Measures and Annual Rates) Act 2008.
 
 - (a) *Amendments incorporated in the principal Act.*
 - (b) *Amendments incorporated in the principal Act.*
-- (c) [sections LH 1 to LH 6](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172667), [LH 8 to LH 14](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172692), and [LH 16](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172722) are repealed:
+- (c) *Amendments incorporated in the principal Act.*
 - (d) [section LH 15](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172720) is repealed.
 
 (2) Subsection (1)(a) and (b) applies for the 2008–09 income year and later income years.
 
 (3) Subsection (1)(c) applies for the 2009–10 income year and later income years.
 
+<a id="DLM1947307"></a>
+
+#### 21 Some definitions
+
+(1) *Amendment incorporated in the principal Act.*
+
+(2) Subsection (1) applies for the 2009–10 income year and later income years.
+
+## Part 3 Annual rates, independent earner tax credit, and consequential personal tax cuts amendments
+
+### Annual rates of income tax for 2009–10 tax year
+
+<a id="DLM1947310"></a>
+
+#### 29 Rates of income tax for 2009–10 tax year
+
+(1) Income tax imposed by [section BB 1](#DLM1512320) of the Income Tax Act 2007 must, for the 2009–10 tax year, be paid at the basic rates specified in [schedule 1](#DLM1523192) of that Act.
+
+(2) Section 61 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 is repealed.
+
+**Taxation (Business Tax Measures) Act 2009**
+
+2009-03-30
+
+see section 2
+
+<a id="DLM1952900"></a>
+
+#### 1 Title
+
+This Act is the Taxation (Business Tax Measures) Act 2009.
+
+<a id="DLM1952901"></a>
+
+#### 2 Commencement
+
+(1) This Act comes into force on the date on which it receives the Royal assent, except as provided in this section.
+
+(2) In Part 1, the sections, other than sections 3 and 24, come into force on 1 April 2009.
+
+(3) In Part 2,––
+
+- (a) section 32 is treated as coming into force on 19 December 2007:
+- (b) sections 29(1), 30(1), and 31(1) come into force on 1 April 2009:
+- (c) sections 29(2), 30(2), and 31(2) come into force on 1 April 2010.
+
+## Part 1 Business tax measures
+
+### Amendments to Income Tax Act 2007
+
+<a id="DLM1952928"></a>
+
+#### 4 New heading and new section DB 62
+
+(1) *Amendment incorporated in the principal Act.*
+
+(2) Subsection (1) applies for the 2009–10 income year and later income years.
+
+<a id="DLM1952934"></a>
+
+#### 5 Valuing closing stock under $5,000
+
+(1) *Amendment incorporated in the principal Act.*
+
+(2) *Amendment incorporated in the principal Act.*
+
+(3) Subsections (1) and (2) apply for the 2009–10 income year and later income years.
+
+<a id="DLM1952937"></a>
+
+#### 6 When use of spreading method not required
+
+(1) *Amendment incorporated in the principal Act.*
+
+(2) Subsection (1) applies for the 2009–10 income year and later income years.
+
+<a id="DLM1952939"></a>
+
+#### 7 Straight-line method
+
+(1) *Amendment incorporated in the principal Act.*
+
+(2) Subsection (1) applies for the 2009–10 income year and later income years.
+
+<a id="DLM1952941"></a>
+
+#### 8 Consistency of use of straight-line method and market valuation method
+
+(1) *Amendment incorporated in the principal Act.*
+
+(2) *Amendment incorporated in the principal Act.*
+
+(3) Subsections (1) and (2) apply for the 2009–10 income year and later income years.
+
+<a id="DLM1952944"></a>
+
+#### 9 Section EW 54 replaced
+
+(1) *Amendment incorporated in the principal Act.*
+
+(2) Subsection (1) applies for the 2009–10 income year and later income years.
+
+<a id="DLM1952949"></a>
+
+#### 10 Section EW 56 repealed
+
+(1) *Amendment incorporated in the principal Act.*
+
+(2) Subsection (1) applies for the 2009–10 income year and later income years.
+
+<a id="DLM1952951"></a>
+
+#### 11 Thresholds
+
+(1) *Amendment incorporated in the principal Act.*
+
+(2) *Amendment incorporated in the principal Act.*
+
+(3) *Amendment incorporated in the principal Act.*
+
+(4) *Amendment incorporated in the principal Act.*
+
+(5) Subsections (1) to (3) apply for the 2009–10 income year and later income years.
+
+<a id="DLM1952956"></a>
+
+#### 12 Financial arrangements, income, and expenditure relevant to criteria
+
+(1) *Amendment incorporated in the principal Act.*
+
+(2) *Amendments incorporated in the principal Act.*
+
+(3) *Amendments incorporated in the principal Act.*
+
+(4) *Amendments incorporated in the principal Act.*
+
+(5) Subsections (1) to (4) apply for the 2009–10 income year and later income years.
+
+<a id="DLM1952961"></a>
+
+#### 13 Section EW 59 replaced
+
+(1) *Amendment incorporated in the principal Act.*
+
+(2) Subsection (1) applies for the 2009–10 income year and later income years.
+
+<a id="DLM1952965"></a>
+
+#### 14 Trustee of deceased's estate
+
+(1) *Amendment incorporated in the principal Act.*
+
+(2) *Amendment incorporated in the principal Act.*
+
+(3) Subsections (1) and (2) apply for the 2009–10 income year and later income years.
+
+## Part 2 Minor remedial matters
+
+### Amendments to Income Tax Act 2007
+
+<a id="DLM1952971"></a>
+
+#### 29 Employer's liability for attributed benefits
+
+(1) *Amendment incorporated in the principal Act.*
+
+(2) In [section RD 50(5)](#DLM1520086), “61.29%” is replaced by “58.73%”.
+
+(3) Subsection (1) applies for the 2009–10 income year and later income years.
+
+(4) Subsection (2) applies for the 2010–11 income year and later income years.
+
+<a id="DLM1952975"></a>
+
+#### 30 Calculation for certain employees when information lacking
+
+(1) *Amendment incorporated in the principal Act.*
+
+(2) In [section RD 52(3)(b)](#DLM1520105), “61.29%” is replaced by “58.73%”.
+
+(3) Subsection (1) applies for the 2009–10 income year and later income years.
+
+(4) Subsection (2) applies for the 2010–11 income year and later income years.
+
+<a id="DLM1952979"></a>
+
+#### 31 Pooling non-attributed benefits
+
+(1) *Amendment incorporated in the principal Act.*
+
+(2) In [section RD 53(4)(a)](#DLM1520107), “61%” is replaced by “59%”.
+
+(3) Subsection (1) applies for the 2009–10 income year and later income years.
+
+(4) Subsection (2) applies for the 2010–11 income year and later income years.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2007. It incorporates all the amendments to the Act as at 15 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Income Tax Act 2007. It incorporates all the amendments to the Act as at 1 April 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -96486,7 +96525,11 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
-Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 19(1)(a), (b), 33(1), 34, 35
+Taxation (Business Tax Measures) Act 2009 (2009 No 5): sections 4–22, 29– 31
+
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 5–14, 19 21, 29(1), 31 33, 34, 35, 36, 37, 52–57
+
+Income Tax (Minimum Family Tax Credit) Order 2008 (SR 2008/384): clause 3
 
 Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): sections 68–76
 
