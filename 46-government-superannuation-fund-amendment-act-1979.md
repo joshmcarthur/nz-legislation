@@ -9,9 +9,15 @@ assent: "1979-11-20"
 
 # Government Superannuation Fund Amendment Act 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/46-government-superannuation-fund-amendment-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/46-government-superannuation-fund-amendment-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/46-government-superannuation-fund-amendment-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/46/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/46-government-superannuation-fund-amendment-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/46-government-superannuation-fund-amendment-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/46-government-superannuation-fund-amendment-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/46/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2009
 
 **Assent:** 20 November 1979
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This act is administered in the Treasury.
 
@@ -91,10 +97,20 @@ Subject to section [6](#DLM34614) of this Act, every retiring allowance payable 
 
 #### 7 Percentage of annual adjustment
 
-The aggregate percentage of increase to be applied to a basic allowance in accordance with section [5](#DLM34613) of this Act for the purpose of determining the annual adjustment for any year shall be the percentage (if any) calculated to 2 decimal places, as certified by the Government Statistician and proportionately adjusted (where appropriate) in accordance with either Schedule [2](../1969/38-superannuation-amendment-act-1969.md#DLM392324) to the [Government Superannuation Fund Amendment Act 1969](../1969/38-superannuation-amendment-act-1969.md#DLM392060) or section [2(8)](../1969/38-superannuation-amendment-act-1969.md#DLM392068) of that Act, as the case may be, by which the all groups index number of the New Zealand Consumer Price Index for the December quarter of the calendar year immediately preceding that which includes the date for the annual adjustment exceeds the basic index number, being—
+(1) The aggregate percentage of increase to be applied to a basic allowance in accordance with [section 5](#DLM34613) for the purpose of determining the annual adjustment for any year must be the percentage that is calculated under [section 5(1A)](../1969/38-superannuation-amendment-act-1969.md#DLM392085) or (1C) of the Government Superannuation Fund Amendment Act 1969, as the case may be, calculated as if—
 
-- (a) In any case where the date of qualification falls between the 1st day of October and the 31st day of March (both days inclusive), the basic index number for the preceding June quarter:
-- (b) In any case where the date of qualification falls between the 1st day of April and the 30th day of September (both days inclusive), the basic index number for the preceding December quarter.
+- (a) **basic index number** were,—
+  - (i) in any case where the date of qualification falls between 1 October and 31 March (both days inclusive), the basic index number for the preceding June quarter; and
+  - (ii) in any case where the date of qualification falls between 1 April and 30 September (both days inclusive), the basic index number for the preceding December quarter; and
+- (b) **initial adjustment under section 7** were an initial adjustment under [section 6](#DLM34614) of this Act.
+
+(2) No person is entitled, because of the amendments made to this Act by [section 4](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575419) of the Government Superannuation Fund Amendment Act 2009, to any increased payment for any retiring allowance, annual allowance, or annuity that was paid or is payable for any period before 1 April 2009.
+
+<details><summary>Amendment history</summary>
+
+- Section 7: substituted, on 1 April 2009, by [section 4(2)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575419) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
+
+</details>
 
 <a id="DLM34616"></a>
 
@@ -246,3 +262,17 @@ the annuity of any surviving spouse or partner shall not include any amount by w
 - Subsection (2) was repealed, as from 29 March 1985, by section [22(3)](../1985/62-government-superannuation-fund-amendment-act-1985.md#DLM75902) of the Government Superannuation Fund Amendment Act 1985 (1985 No 63).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Government Superannuation Fund Amendment Act 1979. It incorporates all the amendments to the Act as at 1 April 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Government Superannuation Fund Amendment Act 2009 (2009 No 2): [section 4(2)](../2009/2-government-superannuation-fund-amendment-act-2009.md#DLM1575419)
