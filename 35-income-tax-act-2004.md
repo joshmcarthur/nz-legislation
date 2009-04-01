@@ -9,9 +9,9 @@ assent: "2004-05-07"
 
 # Income Tax Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2008-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2008
+**Version as at:** 1 April 2009
 
 **Assent:** 7 May 2004
 
@@ -79142,7 +79142,13 @@ This order comes into force on 1 April 2008.
 
 (1) *Amendment incorporated in the principal Act*
 
-(2) Subclause (1) applies in respect of the 2008-09 and later tax years.
+(2) Subclause (1) applies in respect of the 2008-09 tax year.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3(2): amended, on 1 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/384-income-tax-minimum-family-tax-credit-order-2008.md) of the Income Tax (Minimum Family Tax Credit) Order 2008 (SR 2008/384).
+
+</details>
 
 Diane Morcom,
 
@@ -80018,7 +80024,7 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 2004. It incorporates all the amendments to the Act as at 26 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Income Tax Act 2004. It incorporates all the amendments to the Act as at 1 April 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
