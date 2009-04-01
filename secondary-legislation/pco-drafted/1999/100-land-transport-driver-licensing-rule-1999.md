@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2009-01-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 January 2009
+**Version as at:** 1 April 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -3733,6 +3733,8 @@ Ireland
 
 Italy
 
+Japan
+
 Luxembourg
 
 Norway
@@ -3752,6 +3754,12 @@ The Netherlands
 United Kingdom
 
 United States of America
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7A Japan: inserted, on 1 April 2009, by [clause 7](../2009/1-land-transport-driver-licensing-amendment-rule-no-2-2008.md#DLM1783613) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2008 (SR 2009/1).
+
+</details>
 
 <a id="DLM282614"></a>
 
@@ -3777,6 +3785,7 @@ United States of America
 - • Greece
 - • Ireland
 - • Italy
+- • Japan
 - • Luxembourg
 - • Norway
 - • Portugal
@@ -3787,6 +3796,12 @@ United States of America
 - • The Netherlands
 - • United Kingdom
 - • United States of America
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Japan: inserted, on 1 April 2009, by [clause 8](../2009/1-land-transport-driver-licensing-amendment-rule-no-2-2008.md#DLM1783614) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2008 (SR 2009/1).
+
+</details>
 
 Dated at Wellington this 31st day of March 1999.
 
@@ -3846,7 +3861,7 @@ Date of notification in *Gazette*: 1 April 1999.
 
 ### 1 General
 
-This is an eprint of the Land Transport (Driver Licensing) Rule 1999. It incorporates all the amendments to the rule as at 15 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Transport (Driver Licensing) Rule 1999. It incorporates all the amendments to the rule as at 1 April 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
