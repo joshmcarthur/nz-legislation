@@ -10,9 +10,9 @@ gazetted: "2004-09-02"
 
 # Social Security (Childcare Assistance) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/268/en/2008-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/268/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2008
+**Version as at:** 1 April 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -20,7 +20,9 @@ A general outline of these changes is set out in the notes at the end of this ep
 
 These regulations are administered in the Ministry of Social Development.
 
-Pursuant to section [132AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 132AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
 
 <a id="DLM281687"></a>
 
@@ -44,16 +46,16 @@ These regulations come into force on 4 October 2004.
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**applicant** means a person who has applied for childcare assistance under regulation [11](#DLM282543), and includes a person to whom childcare assistance has been granted
+**applicant** means a person who has applied for childcare assistance under [regulation 11](#DLM282543), and includes a person to whom childcare assistance has been granted
 
 **approved activity** —
 
-- (a) in Part [2](#DLM282544), means an activity listed in regulation [15](#DLM282548); and
-- (b) in Part [3](#DLM282553), means an activity listed in regulation [21](#DLM282559)
+- (a) in [Part 2](#DLM282544), means an activity listed in [regulation 15](#DLM282548); and
+- (b) in [Part 3](#DLM282553), means an activity listed in [regulation 21](#DLM282559)
 
 **approved early-childhood care arranger** means a service—
 
-- (a) that is a chartered care arranger or a licensed home-based education and care service within the meaning of Part [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); and
+- (a) that is a chartered care arranger or a licensed home-based education and care service within the meaning of [Part 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
 - (b) that charges a uniform monetary fee for the participation of children in the schemes of home-based care it arranges
 
 **approved early-childhood education service** means a service—
@@ -70,7 +72,7 @@ These regulations come into force on 4 October 2004.
 
 <details><summary>Amendment history</summary>
 
-- approved early-childhood programme: paragraph (b) of this definition was amended, as from 1 August 2005, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/179-social-security-childcare-assistance-amendment-regulations-no-2-2005.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2005 (SR 2005/179) by omitting the words “(not being care provided in the home of the child concerned)”.
+- approved early-childhood programme: paragraph (b) of this definition was amended, as from 1 August 2005, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/179-social-security-childcare-assistance-amendment-regulations-no-2-2005.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2005 (SR 2005/179) by omitting the words “(not being care provided in the home of the child concerned)”.
 
 </details>
 
@@ -80,22 +82,22 @@ These regulations come into force on 4 October 2004.
 
 **eligible child** —
 
-- (a) in Part [2](#DLM282544) means a child for whom a childcare subsidy may be paid by virtue of regulation [12](#DLM282545); and
-- (b) in Part [3](#DLM282553) means a child for whom an OSCAR subsidy may be paid by virtue of regulation [20](#DLM282555)
+- (a) in [Part 2](#DLM282544) means a child for whom a childcare subsidy may be paid by virtue of [regulation 12](#DLM282545); and
+- (b) in [Part 3](#DLM282553) means a child for whom an OSCAR subsidy may be paid by virtue of [regulation 20](#DLM282555)
 
 **household income**, in relation to a child or the child's principal caregiver, means the sum of—
 
 - (a) the total income of the child's principal caregiver; and
 - (b) whether or not he or she is also the child's other caregiver, the total income of the spouse (if any) of the child's principal caregiver
 
-**job seeker agreement** means an agreement of the kind described in section [105A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act
+**job seeker agreement** means an agreement of the kind described in [section 105A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act
 
 **OSCAR programme**,—
 
-- (a) means a programme for children's out-of-school care and recreation approved under regulation [25](#DLM282571); and
-- (b) subject to regulation [30](#DLM282579), includes a programme for children's out-of-school care and recreation approved by the chief executive of the Department of Child, Youth, and Family Services before the commencement of these regulations for the purpose of the granting of the special assistance that before that commencement was known as the OSCAR subsidy
+- (a) means a programme for children's out-of-school care and recreation approved under [regulation 25](#DLM282571); and
+- (b) subject to [regulation 30](#DLM282579), includes a programme for children's out-of-school care and recreation approved by the chief executive of the Department of Child, Youth, and Family Services before the commencement of these regulations for the purpose of the granting of the special assistance that before that commencement was known as the OSCAR subsidy
 
-**OSCAR subsidy** (except in the definition in this subclause of **OSCAR programme**) means the out-of-school care and recreation subsidy provided for in Part [3](#DLM282553)
+**OSCAR subsidy** (except in the definition in this subclause of **OSCAR programme**) means the out-of-school care and recreation subsidy provided for in [Part 3](#DLM282553)
 
 **other caregiver**, in relation to a child, means a person who—
 
@@ -111,7 +113,7 @@ These regulations come into force on 4 October 2004.
   - (ii) is likely to continue for more than 6 months; but
 - (b) in relation to deciding whether childcare assistance granted to a person because he or she, or some other person has a serious disability or illness should continue to be paid, means a physical, medical, psychological, or psychiatric condition that reduces (as the case may be) his or her or the other person's independent function
 
-**tertiary educational institution** means an institution within the meaning of section [159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+**tertiary educational institution** means an institution within the meaning of [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
 **total income**, in relation to a child's caregiver, means the sum of—
 
@@ -121,9 +123,9 @@ These regulations come into force on 4 October 2004.
 
 **week** means a period of 7 days commencing at midnight on a Sunday.
 
-(2) For the purposes of the definitions of **approved early-childhood care arranger** and **approved early-childhood education service** in subclause [(1)](#DLM281690), an arranger or service charges a uniform monetary fee for the participation of children even if, in the case of families with 2 or more children participating, it charges for a second or further child a uniform fee less than the uniform fee charged for a first or only child.
+(2) For the purposes of the definitions of **approved early-childhood care arranger** and **approved early-childhood education service** in subclause (1), an arranger or service charges a uniform monetary fee for the participation of children even if, in the case of families with 2 or more children participating, it charges for a second or further child a uniform fee less than the uniform fee charged for a first or only child.
 
-(3) In these regulations, terms defined in section [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act have the meanings so defined.
+(3) In these regulations, terms defined in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act have the meanings so defined.
 
 <details><summary>Amendment history</summary>
 
@@ -151,11 +153,11 @@ The hours an eligible child participates in an approved early-childhood programm
 Childcare assistance is not payable in respect of any hour of a child's participation in an approved early-childhood programme or OSCAR programme if, for that hour, payment other than childcare assistance is made towards the costs of the child's participation in the programme through a funding programme—
 
 - (a) that is provided by the Government in order to purchase hours of childcare; and
-- (b) under which the amount provided per hour for childcare exceeds the hourly rate of childcare assistance as calculated under regulation [6](#DLM282533).
+- (b) under which the amount provided per hour for childcare exceeds the hourly rate of childcare assistance as calculated under [regulation 6](#DLM282533).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5A was inserted, as from 1 August 2005, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/179-social-security-childcare-assistance-amendment-regulations-no-2-2005.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2005 (SR 2005/179).
+- Regulation 5A was inserted, as from 1 August 2005, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/179-social-security-childcare-assistance-amendment-regulations-no-2-2005.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2005 (SR 2005/179).
 
 </details>
 
@@ -165,24 +167,24 @@ Childcare assistance is not payable in respect of any hour of a child's particip
 
 (1) The hourly rate of childcare assistance paid in respect of a child's participation in an approved early-childhood programme or OSCAR programme must be—
 
-- (a) no more than the actual hourly fee payable (or, if subclause [(2)](#DLM282533) applies, the averaged hourly fee payable) for that participation; or
-- (b) where regulation [10](#DLM282541) applies, the higher of the fee charged for keeping open the child's place in the programme and the hourly fee calculated under paragraph [(a)](#DLM282533).
+- (a) no more than the actual hourly fee payable (or, if subclause (2) applies, the averaged hourly fee payable) for that participation; or
+- (b) where [regulation 10](#DLM282541) applies, the higher of the fee charged for keeping open the child's place in the programme and the hourly fee calculated under paragraph (a).
 
-(1A) For the purposes of subclause [(1)](#DLM282533), the actual hourly fee payable for a child's participation in a programme does not include any payment made by a person other than the applicant towards the fee payable in respect of that child's participation in the programme.
+(1A) For the purposes of subclause (1), the actual hourly fee payable for a child's participation in a programme does not include any payment made by a person other than the applicant towards the fee payable in respect of that child's participation in the programme.
 
-(2) If a periodic flat fee is payable for a child's participation in a programme, or for keeping open a child's place in a programme, the averaged hourly fee payable for the purposes of subclause [(1)](#DLM282533) is the amount obtained by—
+(2) If a periodic flat fee is payable for a child's participation in a programme, or for keeping open a child's place in a programme, the averaged hourly fee payable for the purposes of subclause (1) is the amount obtained by—
 
 - (a) subtracting from that flat fee any payment made by a person other than the applicant towards the flat fee; and
-- (b) dividing the amount calculated under paragraph [(a)](#DLM282533) by the number of hours during the period concerned for which the child is enrolled to participate in the programme.
+- (b) dividing the amount calculated under paragraph (a) by the number of hours during the period concerned for which the child is enrolled to participate in the programme.
 
-(3) This regulation is subject to regulation [5A](#DLM282531).
+(3) This regulation is subject to [regulation 5A](#DLM282531).
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1) was substituted, as from 1 April 2006, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/45-social-security-childcare-assistance-amendment-regulations-2006.md) Social Security (Childcare Assistance) Amendment Regulations 2006 (SR 2006/45).
-- Subclause (1A) was inserted, as from 3 October 2005, by regulation [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/179-social-security-childcare-assistance-amendment-regulations-no-2-2005.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2005 (SR 2005/179).
-- Subclause (2) was substituted, as from 3 October 2005, by regulation [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/179-social-security-childcare-assistance-amendment-regulations-no-2-2005.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2005 (SR 2005/179).
-- Subclause (3) was inserted, as from 3 October 2005, by regulation [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/179-social-security-childcare-assistance-amendment-regulations-no-2-2005.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2005 (SR 2005/179).
+- Subclause (1) was substituted, as from 1 April 2006, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/45-social-security-childcare-assistance-amendment-regulations-2006.md) Social Security (Childcare Assistance) Amendment Regulations 2006 (SR 2006/45).
+- Subclause (1A) was inserted, as from 3 October 2005, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/179-social-security-childcare-assistance-amendment-regulations-no-2-2005.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2005 (SR 2005/179).
+- Subclause (2) was substituted, as from 3 October 2005, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/179-social-security-childcare-assistance-amendment-regulations-no-2-2005.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2005 (SR 2005/179).
+- Subclause (3) was inserted, as from 3 October 2005, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/179-social-security-childcare-assistance-amendment-regulations-no-2-2005.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2005 (SR 2005/179).
 
 </details>
 
@@ -214,7 +216,7 @@ Within a reasonable time after a child for whom childcare assistance is payable 
 
 #### 10 Payment of assistance during child's absence
 
-(1) Childcare assistance may continue to be paid for the period set out in subclauses [(2)](#DLM282541) and [(3)](#DLM282541) during a child's absence from an early-childhood programme or OSCAR programme if the programme charges a fee for holding open the places of children who are absent.
+(1) Childcare assistance may continue to be paid for the period set out in subclauses (2) and (3) during a child's absence from an early-childhood programme or OSCAR programme if the programme charges a fee for holding open the places of children who are absent.
 
 (2) The period is calculated as—
 
@@ -228,7 +230,7 @@ Within a reasonable time after a child for whom childcare assistance is payable 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 10 was substituted, as from 1 April 2006, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/45-social-security-childcare-assistance-amendment-regulations-2006.md) Social Security (Childcare Assistance) Amendment Regulations 2006 (SR 2006/45).
+- Regulation 10 was substituted, as from 1 April 2006, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/45-social-security-childcare-assistance-amendment-regulations-2006.md) Social Security (Childcare Assistance) Amendment Regulations 2006 (SR 2006/45).
 
 </details>
 
@@ -257,9 +259,9 @@ A childcare subsidy may be paid for a child only if he or she is a dependent chi
 
 <a id="DLM282546"></a>
 
-#### 13 Childcare subsidy available only if payable under regulation [14](#DLM282547), [16](#DLM282549), or [17](#DLM282550)
+#### 13 Childcare subsidy available only if payable under regulation 14, 16, or 17
 
-A childcare subsidy for an eligible child's participation in approved early-childhood programmes is payable only if regulation [14](#DLM282547) or regulation [16](#DLM282549) or regulation [17](#DLM282550) provides that it is payable.
+A childcare subsidy for an eligible child's participation in approved early-childhood programmes is payable only if [regulation 14](#DLM282547) or [regulation 16](#DLM282549) or [regulation 17](#DLM282550) provides that it is payable.
 
 <a id="DLM282547"></a>
 
@@ -267,7 +269,7 @@ A childcare subsidy for an eligible child's participation in approved early-chil
 
 (1) A childcare subsidy for an eligible child's participation in approved early-childhood programmes is payable for periods of a total of up to 50 hours a week if the child is participating in (or will participate in) one or more approved early-childhood programmes for a total of 3 or more hours a week, and
 
-- (a) subclause [(2)](#DLM282547) applies to the child, and either subclause [(3)](#DLM282547) or subclause [(4)](#DLM282547) applies to each of those periods; or
+- (a) subclause (2) applies to the child, and either subclause (3) or subclause (4) applies to each of those periods; or
 - (b) a child disability allowance is payable for the child; or
 - (c) the child's principal caregiver is also the principal caregiver of some other child, who is either in hospital or is a child for whom a child disability allowance is payable.
 
@@ -291,16 +293,16 @@ A childcare subsidy for an eligible child's participation in approved early-chil
 
 <a id="DLM282548"></a>
 
-#### 15 Activities in respect of which childcare subsidy available under regulation [14](#DLM282547)
+#### 15 Activities in respect of which childcare subsidy available under regulation 14
 
-A childcare subsidy for a child is available under regulation [14](#DLM282547) only to enable the child's principal caregiver or other caregiver to undertake one of the following:
+A childcare subsidy for a child is available under [regulation 14](#DLM282547) only to enable the child's principal caregiver or other caregiver to undertake one of the following:
 
 - (a) employment (whether full-time or part-time, and whether permanent, temporary, or casual):
 - (b) a rehabilitation programme approved by the chief executive:
-- (c) a job seeker development activity under a job seeker agreement or section [123B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act:
+- (c) a job seeker development activity under a job seeker agreement or [section 123B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act:
 - (d) an employment-related training course offered by a course-provider accredited by the New Zealand Qualifications Authority:
 - (e) any other employment-related training course approved by the chief executive:
-- (f) a course of study at a secondary school (within the meaning of section [145(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)) or a tertiary educational institution.
+- (f) a course of study at a secondary school (within the meaning of [section 145(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) or a tertiary educational institution.
 
 <a id="DLM282549"></a>
 
@@ -326,7 +328,7 @@ A childcare subsidy for an eligible child's participation in approved early-chil
 
 - (a) the child is participating in (or will participate in) one or more approved early-childhood programmes for a total of 3 or more hours a week; and
 - (b) the child's principal caregiver is not engaged in an approved activity; and
-- (c) regulation [16](#DLM282549) does not apply.
+- (c) [regulation 16](#DLM282549) does not apply.
 
 <a id="DLM282551"></a>
 
@@ -334,7 +336,7 @@ A childcare subsidy for an eligible child's participation in approved early-chil
 
 (1) A childcare subsidy is payable at the appropriate rate stated in the Schedule.
 
-(2) Subclause [(1)](#DLM282551) is subject to regulation [6](#DLM282533) (which provides that the hourly rate of childcare assistance paid in respect of a child's participation in an approved early-childhood programme must be no more than the actual hourly fee payable).
+(2) Subclause (1) is subject to [regulation 6](#DLM282533) (which provides that the hourly rate of childcare assistance paid in respect of a child's participation in an approved early-childhood programme must be no more than the actual hourly fee payable).
 
 <a id="DLM282552"></a>
 
@@ -345,7 +347,7 @@ A childcare subsidy for an eligible child's participation in approved early-chil
 - (a) the service providing the programme in respect of which it is payable; or
 - (b) the service that arranged the scheme under which the programme in respect of which it is payable is provided.
 
-(2) Subclause [(1)](#DLM282552) does not prevent the chief executive from paying a lump sum of childcare subsidy directly to a child's principal caregiver if—
+(2) Subclause (1) does not prevent the chief executive from paying a lump sum of childcare subsidy directly to a child's principal caregiver if—
 
 - (a) the sum represents an underpayment of the amounts—
   - (i) that should have been paid to an approved early-childhood service in respect of the child's participation in a programme it provides; or
@@ -372,37 +374,37 @@ An OSCAR subsidy may be paid for a child only if he or she—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 20 was substituted, as from 1 April 2006, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/70-social-security-childcare-assistance-amendment-regulations-no-2-2006.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2006 (SR 2006/70).
+- Regulation 20 was substituted, as from 1 April 2006, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/70-social-security-childcare-assistance-amendment-regulations-no-2-2006.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2006 (SR 2006/70).
 
 </details>
 
 <a id="DLM282557"></a>
 
-#### 20A OSCAR subsidy available only if payable under regulation [22](#DLM282562) or regulation [22A](#DLM282566)
+#### 20A OSCAR subsidy available only if payable under regulation 22 or regulation 22A
 
-An OSCAR subsidy for an eligible child's participation in an OSCAR programme is payable only if regulation [22](#DLM282562) or regulation [22A](#DLM282566) provides that it is payable.
+An OSCAR subsidy for an eligible child's participation in an OSCAR programme is payable only if [regulation 22](#DLM282562) or [regulation 22A](#DLM282566) provides that it is payable.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 20A was inserted, as from 1 April 2006, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/70-social-security-childcare-assistance-amendment-regulations-no-2-2006.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2006 (SR 2006/70).
+- Regulation 20A was inserted, as from 1 April 2006, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/70-social-security-childcare-assistance-amendment-regulations-no-2-2006.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2006 (SR 2006/70).
 
 </details>
 
 <a id="DLM282559"></a>
 
-#### 21 Activities in respect of which OSCAR subsidy available under regulation [22](#DLM282562)
+#### 21 Activities in respect of which OSCAR subsidy available under regulation 22
 
-An OSCAR subsidy for a child is available under regulation [22](#DLM282562) only to enable the child's principal caregiver to undertake one of the following:
+An OSCAR subsidy for a child is available under [regulation 22](#DLM282562) only to enable the child's principal caregiver to undertake one of the following:
 
 - (a) employment (whether full-time or part-time, and whether permanent, temporary, or casual):
-- (b) a job seeker development activity under a job seeker agreement or section [123B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act:
+- (b) a job seeker development activity under a job seeker agreement or [section 123B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act:
 - (c) an employment-related training course offered by a course-provider accredited by the New Zealand Qualifications Authority:
-- (d) a course of study at a secondary school (within the meaning of section [145(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)) or a tertiary educational institution.
+- (d) a course of study at a secondary school (within the meaning of [section 145(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) or a tertiary educational institution.
 
 <details><summary>Amendment history</summary>
 
-- The heading to regulation 20 was amended, as from 1 April 2006, by regulation [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/70-social-security-childcare-assistance-amendment-regulations-no-2-2006.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2006 (SR 2006/70) by adding the words “under regulation 22”.
-- Regulation 21 was amended, as from 1 April 2006, by regulation [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/70-social-security-childcare-assistance-amendment-regulations-no-2-2006.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2006 (SR 2006/70) by inserting the words “under regulation 22” after the words “is available”.
+- The heading to regulation 20 was amended, as from 1 April 2006, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/70-social-security-childcare-assistance-amendment-regulations-no-2-2006.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2006 (SR 2006/70) by adding the words “under regulation 22”.
+- Regulation 21 was amended, as from 1 April 2006, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/70-social-security-childcare-assistance-amendment-regulations-no-2-2006.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2006 (SR 2006/70) by inserting the words “under regulation 22” after the words “is available”.
 
 </details>
 
@@ -412,7 +414,7 @@ An OSCAR subsidy for a child is available under regulation [22](#DLM282562) only
 
 (1) An OSCAR subsidy for an eligible child's participation in OSCAR programmes is payable for periods of a total of up to 20 hours a week during the school term, or up to 50 hours a week during the school holidays, if, and only if,—
 
-- (a) subclause [(2)](#DLM282562) applies to the child, and either subclause [(3)](#DLM282562) or subclause [(4)](#DLM282562) applies to each of those periods; or
+- (a) subclause (2) applies to the child, and either subclause (3) or subclause (4) applies to each of those periods; or
 - (b) a child disability allowance is payable for the child; or
 - (c) the child's principal caregiver is also the principal caregiver of some other child who is either in hospital or is a child for whom a child disability allowance is payable.
 
@@ -436,9 +438,9 @@ An OSCAR subsidy for a child is available under regulation [22](#DLM282562) only
 
 <details><summary>Amendment history</summary>
 
-- The heading to regulation 22 was substituted, as from 1 April 2006, by regulation [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/70-social-security-childcare-assistance-amendment-regulations-no-2-2006.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2006 (SR 2006/70).
-- Subclause (1)(a) and (b) was substituted, as from 1 April 2006, by regulation [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/70-social-security-childcare-assistance-amendment-regulations-no-2-2006.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2006 (SR 2006/70).
-- Subclause (1)(c) was inserted, as from 1 April 2006, by regulation [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/70-social-security-childcare-assistance-amendment-regulations-no-2-2006.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2006 (SR 2006/70).
+- The heading to regulation 22 was substituted, as from 1 April 2006, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/70-social-security-childcare-assistance-amendment-regulations-no-2-2006.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2006 (SR 2006/70).
+- Subclause (1)(a) and (b) was substituted, as from 1 April 2006, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/70-social-security-childcare-assistance-amendment-regulations-no-2-2006.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2006 (SR 2006/70).
+- Subclause (1)(c) was inserted, as from 1 April 2006, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/70-social-security-childcare-assistance-amendment-regulations-no-2-2006.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2006 (SR 2006/70).
 
 </details>
 
@@ -460,7 +462,7 @@ An OSCAR subsidy for a child's participation in an OSCAR programme is payable fo
 
 <details><summary>Amendment history</summary>
 
-- Regulation 22A was inserted, as from 1 April 2006, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/70-social-security-childcare-assistance-amendment-regulations-no-2-2006.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2006 (SR 2006/70).
+- Regulation 22A was inserted, as from 1 April 2006, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/70-social-security-childcare-assistance-amendment-regulations-no-2-2006.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2006 (SR 2006/70).
 
 </details>
 
@@ -493,10 +495,10 @@ An OSCAR subsidy is payable at the appropriate rate stated in the Schedule.
 
 #### 26 Suspension and revocation of approvals
 
-The chief executive of the Department of Child, Youth, and Family Services may, by written notice to its provider, suspend or revoke the approval of a programme under regulation [25](#DLM282571),—
+The chief executive of the Department of Child, Youth, and Family Services may, by written notice to its provider, suspend or revoke the approval of a programme under [regulation 25](#DLM282571),—
 
-- (a) if he or she is satisfied, in the light of the matters stated in regulation [27](#DLM282573), that it is not properly run; or
-- (b) if, after making reasonable efforts to do so, he or she has been unable to obtain enough information to be satisfied, in the light of the matters stated in regulation [27](#DLM282573), that it is properly run; or
+- (a) if he or she is satisfied, in the light of the matters stated in [regulation 27](#DLM282573), that it is not properly run; or
+- (b) if, after making reasonable efforts to do so, he or she has been unable to obtain enough information to be satisfied, in the light of the matters stated in [regulation 27](#DLM282573), that it is properly run; or
 - (c) if he or she is satisfied that there has been a breach of a condition subject to which the approval was given.
 
 <a id="DLM282573"></a>
@@ -526,7 +528,7 @@ The following matters must be considered in deciding whether an out-of-school pr
 
 #### 28 Recovery of overpayments
 
-(1) The chief executive may, in accordance with sections [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [86A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act, recover from an applicant any payment of childcare assistance that is a debt due to the Crown by virtue of section [85A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act.
+(1) The chief executive may, in accordance with [sections 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [86A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act, recover from an applicant any payment of childcare assistance that is a debt due to the Crown by virtue of [section 85A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act.
 
 (2) If, because a child has ceased to be enrolled or has been absent from an approved early-childhood programme or an OSCAR programme, childcare assistance has been paid to a service in excess of the amount that the service was entitled to be paid, the chief executive may recover the amount of the excess by making one or more deductions from any other amount or amounts payable to the service under these regulations.
 
@@ -536,7 +538,7 @@ The following matters must be considered in deciding whether an out-of-school pr
 
 #### 29 Subsidies granted before commencement of regulations
 
-(1) This regulation applies to a person who, immediately before the commencement of these regulations, was in receipt of a childcare subsidy or an OSCAR subsidy in respect of a dependent child under the welfare programme for childcare assistance approved under section [124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act.
+(1) This regulation applies to a person who, immediately before the commencement of these regulations, was in receipt of a childcare subsidy or an OSCAR subsidy in respect of a dependent child under the welfare programme for childcare assistance approved under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act.
 
 (2) A person to whom this regulation applies is entitled to receive childcare assistance under these regulations without application if the chief executive is satisfied that the person's circumstances have not altered so as to affect the entitlement to, or the rate of, the assistance.
 
@@ -545,70 +547,80 @@ The following matters must be considered in deciding whether an out-of-school pr
 - (a) the person would not be entitled to childcare assistance; or
 - (b) the amount of a person's childcare assistance would be reduced.
 
-(4) When calculating for the purposes of these regulations the household income of a person to whom subclause [(3)](#DLM282578) applies, the chief executive must disregard so much of the increase as would produce the result referred to in subclause [(3)](#DLM282578) until,—
+(4) When calculating for the purposes of these regulations the household income of a person to whom subclause (3) applies, the chief executive must disregard so much of the increase as would produce the result referred to in subclause (3) until,—
 
 - (a) the person's household income otherwise increases by any amount; or
 - (b) the person receives childcare assistance in respect of an additional dependant; or
 - (c) the total amount of childcare assistance the person is entitled to receive decreases because the person is no longer entitled to receive childcare assistance in respect of one or more dependent children; or
 - (d) the person has a decrease in household income that entitles the person to receive a higher rate of childcare assistance.
 
-(5) Subclauses [(3)](#DLM282578) and [(4)](#DLM282578) override subclause [(2)](#DLM282578).
+(5) Subclauses (3) and (4) override subclause (2).
 
-(6) Nothing in this regulation limits the application of section [81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act to these regulations.
+(6) Nothing in this regulation limits the application of [section 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the principal Act to these regulations.
 
 <a id="DLM282579"></a>
 
 #### 30 Approvals given before commencement of regulations
 
-The approval of an out-of-school programme or proposed out of school programme by the chief executive of the Department of Child, Youth, and Family Services given before the commencement of these regulations may be suspended or revoked under regulation [26](#DLM282572) as if it had been given under regulation [25](#DLM282571).
+The approval of an out-of-school programme or proposed out of school programme by the chief executive of the Department of Child, Youth, and Family Services given before the commencement of these regulations may be suspended or revoked under [regulation 26](#DLM282572) as if it had been given under [regulation 25](#DLM282571).
 
 <a id="DLM282580"></a>
 
 ## Schedule Rates of childcare and OSCAR subsidies
 
-rr 18, 24
+[rr 18](#DLM282551), [24](#DLM282569)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
 | 1 | For a principal caregiver with one dependent child where household income before the deduction of income tax is: |  |  |
-|  | (a) | less than $1,200 a week | $3.51 per hour |
-|  | (b) | $1,200 or more but less than $1,300 a week | $2.44 per hour |
-|  | (c) | $1,300 or more but less than $1,400 a week | $1.35 per hour |
-|  | (d) | $1,400 or more a week | Nil |
+|  | (a) | less than $1,257 a week | $3.51 per hour |
+|  | (b) | $1,257 or more but less than $1,363 a week | $2.44 per hour |
+|  | (c) | $1,363 or more but less than $1,469 a week | $1.35 per hour |
+|  | (d) | $1,469 or more a week | Nil |
 | 2 | For a principal caregiver with 2 dependent children where household income before the deduction of income tax is: |  |  |
-|  | (a) | less than $1,380 a week | $3.51 per hour |
-|  | (b) | $1,380 or more but less than $1,490 a week | $2.44 per hour |
-|  | (c) | $1,490 or more but less than $1,600 a week | $1.35 per hour |
-|  | (d) | $1,600 or more a week | Nil |
+|  | (a) | less than $1,449 a week | $3.51 per hour |
+|  | (b) | $1,449 or more but less than $1,565 a week | $2.44 per hour |
+|  | (c) | $1,565 or more but less than $1,682 a week | $1.35 per hour |
+|  | (d) | $1,682 or more a week | Nil |
 | 3 | For a principal caregiver with 3 or more dependent children where household income before the deduction of income tax is: |  |  |
-|  | (a) | less than $1,540 a week | $3.51 per hour |
-|  | (b) | $1,540 or more but less than $1,670 a week | $2.44 per hour |
-|  | (c) | $1,670 or more but less than $1,800 a week | $1.35 per hour |
-|  | (d) | $1,800 or more a week | Nil |
+|  | (a) | less than $1,619 a week | $3.51 per hour |
+|  | (b) | $1,619 or more but less than $1,757 a week | $2.44 per hour |
+|  | (c) | $1,757 or more but less than $1,895 a week | $1.35 per hour |
+|  | (d) | $1,895 or more a week | Nil |
 
 <details><summary>Amendment history</summary>
 
+- Schedule clause 1(a): amended, on 1 April 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/26-social-security-childcare-assistance-amendment-regulations-2009.md) of the Social Security (Childcare Assistance) Amendment Regulations 2009 (SR 2009/26).
 - Schedule clause 1(a): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/50-social-security-childcare-assistance-amendment-regulations-2008.md) of the Social Security (Childcare Assistance) Amendment Regulations 2008 (SR 2008/50).
+- Schedule clause 1(b): amended, on 1 April 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/26-social-security-childcare-assistance-amendment-regulations-2009.md) of the Social Security (Childcare Assistance) Amendment Regulations 2009 (SR 2009/26).
 - Schedule clause 1(b): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/50-social-security-childcare-assistance-amendment-regulations-2008.md) of the Social Security (Childcare Assistance) Amendment Regulations 2008 (SR 2008/50).
+- Schedule clause 1(c): amended, on 1 April 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/26-social-security-childcare-assistance-amendment-regulations-2009.md) of the Social Security (Childcare Assistance) Amendment Regulations 2009 (SR 2009/26).
 - Schedule clause 1(c): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/50-social-security-childcare-assistance-amendment-regulations-2008.md) of the Social Security (Childcare Assistance) Amendment Regulations 2008 (SR 2008/50).
+- Schedule clause 1(d): amended, on 1 April 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/26-social-security-childcare-assistance-amendment-regulations-2009.md) of the Social Security (Childcare Assistance) Amendment Regulations 2009 (SR 2009/26).
+- Schedule clause 2(a): amended, on 1 April 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/26-social-security-childcare-assistance-amendment-regulations-2009.md) of the Social Security (Childcare Assistance) Amendment Regulations 2009 (SR 2009/26).
 - Schedule clause 2(a): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/50-social-security-childcare-assistance-amendment-regulations-2008.md) of the Social Security (Childcare Assistance) Amendment Regulations 2008 (SR 2008/50).
+- Schedule clause 2(b): amended, on 1 April 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/26-social-security-childcare-assistance-amendment-regulations-2009.md) of the Social Security (Childcare Assistance) Amendment Regulations 2009 (SR 2009/26).
 - Schedule clause 2(b): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/50-social-security-childcare-assistance-amendment-regulations-2008.md) of the Social Security (Childcare Assistance) Amendment Regulations 2008 (SR 2008/50).
+- Schedule clause 2(c): amended, on 1 April 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/26-social-security-childcare-assistance-amendment-regulations-2009.md) of the Social Security (Childcare Assistance) Amendment Regulations 2009 (SR 2009/26).
 - Schedule clause 2(c): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/50-social-security-childcare-assistance-amendment-regulations-2008.md) of the Social Security (Childcare Assistance) Amendment Regulations 2008 (SR 2008/50).
+- Schedule clause 2(d): amended, on 1 April 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/26-social-security-childcare-assistance-amendment-regulations-2009.md) of the Social Security (Childcare Assistance) Amendment Regulations 2009 (SR 2009/26).
+- Schedule clause 3(a): amended, on 1 April 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/26-social-security-childcare-assistance-amendment-regulations-2009.md) of the Social Security (Childcare Assistance) Amendment Regulations 2009 (SR 2009/26).
 - Schedule clause 3(a): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/50-social-security-childcare-assistance-amendment-regulations-2008.md) of the Social Security (Childcare Assistance) Amendment Regulations 2008 (SR 2008/50).
+- Schedule clause 3(b): amended, on 1 April 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/26-social-security-childcare-assistance-amendment-regulations-2009.md) of the Social Security (Childcare Assistance) Amendment Regulations 2009 (SR 2009/26).
 - Schedule clause 3(b): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/50-social-security-childcare-assistance-amendment-regulations-2008.md) of the Social Security (Childcare Assistance) Amendment Regulations 2008 (SR 2008/50).
+- Schedule clause 3(c): amended, on 1 April 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/26-social-security-childcare-assistance-amendment-regulations-2009.md) of the Social Security (Childcare Assistance) Amendment Regulations 2009 (SR 2009/26).
 - Schedule clause 3(c): amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/50-social-security-childcare-assistance-amendment-regulations-2008.md) of the Social Security (Childcare Assistance) Amendment Regulations 2008 (SR 2008/50).
+- Schedule clause 3(d): amended, on 1 April 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/26-social-security-childcare-assistance-amendment-regulations-2009.md) of the Social Security (Childcare Assistance) Amendment Regulations 2009 (SR 2009/26).
 - This Schedule was amended, as from 1 April 2005, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/43-social-security-childcare-assistance-amendment-regulations-2005.md) Social Security (Childcare Assistance) Amendment Regulations 2005 (SR 2005/43).
-- This Schedule was amended, as from 3 October 2005, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/179-social-security-childcare-assistance-amendment-regulations-no-2-2005.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2005 (SR 2005/179).
-- This Schedule was amended, as from 1 April 2006, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/45-social-security-childcare-assistance-amendment-regulations-2006.md) Social Security (Childcare Assistance) Amendment Regulations 2006 (SR 2006/45).
-- This Schedule was amended, as from 2 October 2006, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/269-social-security-childcare-assistance-amendment-regulations-no-3-2006.md) Social Security (Childcare Assistance) Amendment Regulations (No 3) 2006 (SR 2006/269).
-- This Schedule was amended, as from 1 April 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/61-social-security-childcare-assistance-amendment-regulations-2007.md) Social Security (Childcare Assistance) Amendment Regulations 2007 (SR 2007/61).
-- This Schedule was amended, as from 1 April 2007, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/61-social-security-childcare-assistance-amendment-regulations-2007.md) Social Security (Childcare Assistance) Amendment Regulations 2007 (SR 2007/61).
+- This Schedule was amended, as from 3 October 2005, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/179-social-security-childcare-assistance-amendment-regulations-no-2-2005.md) Social Security (Childcare Assistance) Amendment Regulations (No 2) 2005 (SR 2005/179).
+- This Schedule was amended, as from 1 April 2006, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/45-social-security-childcare-assistance-amendment-regulations-2006.md) Social Security (Childcare Assistance) Amendment Regulations 2006 (SR 2006/45).
+- This Schedule was amended, as from 2 October 2006, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/269-social-security-childcare-assistance-amendment-regulations-no-3-2006.md) Social Security (Childcare Assistance) Amendment Regulations (No 3) 2006 (SR 2006/269).
+- This Schedule was amended, as from 1 April 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/61-social-security-childcare-assistance-amendment-regulations-2007.md) Social Security (Childcare Assistance) Amendment Regulations 2007 (SR 2007/61).
+- This Schedule was amended, as from 1 April 2007, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/61-social-security-childcare-assistance-amendment-regulations-2007.md) Social Security (Childcare Assistance) Amendment Regulations 2007 (SR 2007/61).
 
 </details>
 
-Diane Morcom,
-
-Clerk of the Executive Council.
+Diane Morcom,<br>Clerk of the Executive Council.
 
 <a id="DLM282589"></a>
 
@@ -626,13 +638,15 @@ Date of notification in *Gazette*: 2 September 2004.
 
 ### 1 General
 
-This is an eprint of the Social Security (Childcare Assistance) Regulations 2004. It incorporates all the amendments to the regulations as at 1 December 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Social Security (Childcare Assistance) Regulations 2004. It incorporates all the amendments to the regulations as at 1 April 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Social Security (Childcare Assistance) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/26-social-security-childcare-assistance-amendment-regulations-2009.md) (SR 2009/26)
 
 [Social Security (Childcare Assistance) Amendment Regulations (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/206-social-security-childcare-assistance-amendment-regulations-no-2-2008.md) (SR 2008/206)
 
