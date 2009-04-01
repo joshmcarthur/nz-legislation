@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2009-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2009
+**Version as at:** 1 April 2009
 
 **Assent:** 3 December 1985
 
@@ -2188,7 +2188,7 @@ by reference to the value of the goods as determined under subsection [(2)](#DLM
 
 (2) A person's taxable period may be a 6-month period if
 
-- (a) the person's taxable supplies in a 12-month period are no more, and are not likely to be more, than $250,000; and
+- (a) the person's taxable supplies in a 12-month period are no more, and are not likely to be more, than $500,000; and
 - (b) the person applies to the Commissioner to pay on this basis.
 
 (3) A person's taxable period may be a 1-month period if the person applies to the Commissioner to pay on that basis.
@@ -2207,6 +2207,7 @@ by reference to the value of the goods as determined under subsection [(2)](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 15: substituted, on 1 October 2007, by [section 291(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370731) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 15(2)(a): amended, on 1 April 2009, by [section 25](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825921) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 
 </details>
 
@@ -2483,7 +2484,7 @@ In addition to the returns specified in sections [16](#DLM83422), [17](#DLM83435
   - (ii) a local authority specified in an Order in Council made under section [19AB](#DLM83456); or
   - (iii) A non-profit body; or
 - (b) In respect of the registered person—
-  - (i) At the end of any month, the total value of the person's taxable supplies in the period of 12 months then ending has not exceeded $1,300,000 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare); or
+  - (i) At the end of any month, the total value of the person's taxable supplies in the period of 12 months then ending has not exceeded $2,000,000 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare); or
   - (ii) In the period of 12 months beginning on the first day of any month, the total value of the person's taxable supplies is not likely to exceed the amount specified in or under subparagraph [(i)](#DLM83449) of this paragraph; or
 - (c) The Commissioner is satisfied that, due to the nature, volume, and value of taxable supplies made by the registered person and the nature of the accounting system employed by the person, it would be appropriate for the person to furnish returns under this Act on a payments basis.
 
@@ -2502,6 +2503,7 @@ In addition to the returns specified in sections [16](#DLM83422), [17](#DLM83435
 - Sections 19A, 19B, and 19C were inserted, as from 31 March 1991, by section 3(1) Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Subsection (1)(a)(i) was repealed, as from 10 April 1995, by section 7 Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Subsection (1)(a)(ii) was substituted by section [96(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71214) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 1 July 2001.
+- Section 19A(1)(b)(i): amended, on 1 April 2009, by [section 26](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826030) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Subsection (1)(b)(i) was amended by section [96(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71214) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression “$1,300,000” for the expression “$1,000,000”, with application as from 1 October 2000.
 - Subsection (2) was amended, as from 23 September 1997, by section [111](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412956) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by substituting the portion before para (a).
 - Subsection (3)(a) was amended by section [96(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71214) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words “any ending of, including a premature ending of” for the words “Any cessation of”, with application as from 10 October 2000.
@@ -4353,7 +4355,7 @@ the Commissioner may, having regard to the matters referred to in section CX 48(
 
 (1) Subject to this Act, every person who, on or after the 1st day of October 1986, carries on any taxable activity and is not registered, becomes liable to be registered—
 
-- (a) At the end of any month where the total value of supplies made in New Zealand in that month and the 11 months immediately preceding that month in the course of carrying on all taxable activities has exceeded $40,000 (or such larger amount as the Governor-General may, from time to time, by Order in Council declare):
+- (a) At the end of any month where the total value of supplies made in New Zealand in that month and the 11 months immediately preceding that month in the course of carrying on all taxable activities has exceeded $60,000 (or such larger amount as the Governor-General may, from time to time, by Order in Council declare):
 
   Provided that a person does not become liable to be registered by virtue of this paragraph where the Commissioner is satisfied that the value of those supplies in the period of 12 months beginning on the day after the last day of the period referred to in the said paragraph will not exceed that amount:
 
@@ -4389,6 +4391,7 @@ may apply to the Commissioner in the prescribed form for registration under this
 
 <details><summary>Amendment history</summary>
 
+- Section 51(1)(a): amended, on 1 April 2009, by [section 27](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825922) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Subsection (1)(a) and (b) were amended, as from 3 December 1985, by section 26(a) and (b) Goods and Services Tax Amendment Act 1986 (1986 No 43) by inserting the words “in New Zealand”.
 - Subsection (1)(a) was amended, as from 8 August 1990, by section 9(1) Goods and Services Tax Amendment Act (No 2) 1990 (1990 No 93) by substituting the expression “$30,000” for the expression “$24,000”.
 - Subsection (1)(a) was amended by section 109(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression “$40,000” for the expression “$30,000”, with application as from 1 October 2000.
@@ -6010,13 +6013,15 @@ This Act is the Climate Change Response (Emissions Trading) Amendment Act 2008.
 
 ### 1 General
 
-This is an eprint of the Goods and Service Tax Act 1985. It incorporates all the amendments to the Act as at 1 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Goods and Services Tax Act 1985. It incorporates all the amendments to the Act as at 1 April 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Taxation (Business Tax Measures) Act 2009 (2009 No 5): [sections 25–27](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825921)
 
 Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): [sections 78–80](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585524)
 
