@@ -10,9 +10,9 @@ gazetted: "2006-11-30"
 
 # KiwiSaver Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2008-10-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 October 2008
+**Version as at:** 1 April 2009
 
 Anand Satyanand, Governor-General
 
@@ -267,27 +267,30 @@ Each scheme provider agreement must cover the following matters (without limitin
 
 #### 20 Fee subsidy
 
-(1) The chief executive of the Department must pay a fee subsidy of $40 per annum in respect of each member of a KiwiSaver scheme.
+(1) This regulation applies for a person if––
 
-(2) The fee subsidy must be paid in instalments as follows:
+- (a) the person is an employee who is a member of a KiwiSaver scheme, and is subject to the automatic enrolment rules before 1 April 2009:
+- (b) the person is an employee who is a member of a KiwiSaver scheme, and opts in under [section 34(1)(b)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378873) of the Act before 1 April 2009:
+- (c) a KiwiSaver scheme provider receives a valid application for membership for the person before 1 April 2009.
 
-- (a) one-half of the annual fee subsidy is payable on the date on which the Crown contribution made under [section 226](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379476) of the Act is payable in respect of the member; and
-- (b) one-half of the annual fee subsidy is payable on each 6-month anniversary of that date, provided that—
-  - (i) the person is still a member of a KiwiSaver scheme on each later instalment date; and
-  - (ii) the KiwiSaver end payment date referred to in [clause 4](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379491) of the KiwiSaver scheme rules (which relates to lock-in of funds) has not been reached in relation to the person.
+(2) The chief executive of the Department must pay a fee subsidy of $20 for the person on each of the dates for the person provided in subclause (3).
 
-(3) Each instalment of the fee subsidy must be paid to the person who is the provider of the member’s KiwiSaver scheme on each instalment date.
+(3) For the person,––
 
-(4) The provider must use the contribution allocation for the member to credit each instalment of the fee subsidy across the investment products of the KiwiSaver scheme to which the member has subscribed or been allocated.
+- (a) if 1 or 3 fee subsidy instalments have been paid before 1 April 2009, the date for the purpose of subclause (2) is 6 months after the last fee subsidy instalment:
+- (b) if no fee subsidy instalment has been paid before 1 April 2009, the dates for the purpose of subclause (2) are––
+  - (i) the date on which the Crown contribution made under [section 226](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379476) of the Act is payable in respect of the person; and
+  - (ii) 6 months after the date described in subparagraph (i).
 
-(5) However, if the member has subscribed or been allocated to more than 1 investment product of a KiwiSaver scheme and 1 or more of those investment products contain unvested employer contributions or any other contributions that are not fully vested in the member, the provider of the KiwiSaver scheme must, to the extent practicable, credit the fee subsidy on a pro rata basis across only the investment products that do not contain those sorts of contributions.
+(4) Each payment of the fee subsidy must be paid to the provider of the person's KiwiSaver scheme.
 
-2006 No 40 [s 226(2)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379476)
+(5) The provider must use the contribution allocation for the person to credit each payment of the fee subsidy across the investment products of the KiwiSaver scheme to which the member has subscribed or been allocated.
+
+(6) However, if the person has subscribed or been allocated to more than 1 investment product of a KiwiSaver scheme and 1 or more of those investment products contain unvested employer contributions or any other contributions that are not fully vested in the member, the provider must, to the extent practicable, credit the fee subsidy on a pro rata basis across only the investment products that do not contain those sorts of contributions.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 20: added, on 1 July 2007, by [regulation 4](../2007/152-kiwisaver-amendment-regulations-2007.md#DLM439239) of the KiwiSaver Amendment Regulations 2007 (SR 2007/152).
-- Regulation 20(4): amended, on 19 December 2007, by [section 115](../../../act/public/2007/110-taxation-kiwisaver-act-2007.md#DLM1107375) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Regulation 20: substituted, on 1 April 2009, by [section 58](../../../act/public/2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765016) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 </details>
 
@@ -929,7 +932,7 @@ Date of notification in *Gazette*: 30 November 2006.
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Regulations 2006. The reprint incorporates all the amendments to the regulations as at 16 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the KiwiSaver Regulations 2006. The reprint incorporates all the amendments to the regulations as at 1 April 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -969,6 +972,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [section 58](../../../act/public/2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765016)
 
 KiwiSaver Amendment Regulations (No 2) 2008  (SR 2008/307)
 
