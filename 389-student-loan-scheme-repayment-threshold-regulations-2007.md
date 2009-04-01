@@ -10,9 +10,9 @@ gazetted: "2007-12-13"
 
 # Student Loan Scheme (Repayment Threshold) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/389-student-loan-scheme-repayment-threshold-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/389-student-loan-scheme-repayment-threshold-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/389-student-loan-scheme-repayment-threshold-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/389/en/2008-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/389-student-loan-scheme-repayment-threshold-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/389-student-loan-scheme-repayment-threshold-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/389-student-loan-scheme-repayment-threshold-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/389/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2008
+**Version as at:** 1 April 2009
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Student Loan Scheme (Repayment Threshold) Regulations 2007 are administered by the Inland Revenue Department.
+These regulations are administered by the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Student Loan Scheme (Repayment Threshold) Regulations 2007: revoked, on 1 April 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/450-student-loan-scheme-repayment-threshold-regulations-2008.md) of the Student Loan Scheme (Repayment Threshold) Regulations 2008 (SR 2008/450).
+
+</details>
 
 Pursuant to [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -62,14 +68,6 @@ The [Student Loan Scheme (Repayment Threshold) Regulations 2006](https://github.
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-<a id="DLM1297999"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 April 2008, prescribe the repayment threshold that is to apply for the tax year commencing on 1 April 2008 and each subsequent tax year.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 13 December 2007.
@@ -78,7 +76,7 @@ Date of notification in *Gazette*: 13 December 2007.
 
 ### 1 General
 
-This is a reprint of the Student Loan Scheme (Repayment Threshold) Regulations 2007. The reprint incorporates all the amendments to the Student Loan Scheme (Repayment Threshold) Regulations 2007 as at 7 May 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Student Loan Scheme (Repayment Threshold) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 April 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -118,3 +116,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Student Loan Scheme (Repayment Threshold) Regulations 2008 (SR 2008/450): [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/450-student-loan-scheme-repayment-threshold-regulations-2008.md)
