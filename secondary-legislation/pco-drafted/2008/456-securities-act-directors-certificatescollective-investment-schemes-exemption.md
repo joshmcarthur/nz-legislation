@@ -10,9 +10,17 @@ gazetted: "2008-12-19"
 
 # Securities Act (Directors' Certificates—Collective Investment Schemes) Exemption Notice 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/456-securities-act-directors-certificatescollective-investment-schemes-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/456-securities-act-directors-certificatescollective-investment-schemes-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/456-securities-act-directors-certificatescollective-investment-schemes-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/456/en/2008-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/456-securities-act-directors-certificatescollective-investment-schemes-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/456-securities-act-directors-certificatescollective-investment-schemes-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/456-securities-act-directors-certificatescollective-investment-schemes-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/456/en/2009-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to the Securities Act 1978, the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
+**Version as at:** 2 April 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This notice is administered by the Securities Commission.
+
+Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
 **Notice**
 
@@ -105,59 +113,35 @@ clauses [6](#DLM1778422) and [7](#DLM1778423)
 
 ### Exemption where interim financial statements are not filed
 
+<details><summary>Amendment history</summary>
+
+- Heading: expired, on 2 April 2009, pursuant to [clause 3(1)](#DLM1778406).
+
+</details>
+
 <a id="DLM1778422"></a>
 
 #### 6 Exemption from section 37A(1A)(c)(i) of Act
 
-(1) Every issuer of specified securities, and every person acting on its behalf, is exempted, in respect of specified securities, from [section 37A(1A)(c)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act.
+<details><summary>Amendment history</summary>
 
-(2) However, subclause (1) does not apply if the specified scheme involves the issue of participatory securities.
+- Clause 6: expired, on 2 April 2009, by [clause 3(1)](#DLM1778406).
+
+</details>
+
+*\[Expired\]*
 
 <a id="DLM1778423"></a>
 
 #### 7 Conditions of exemption in clause 6
 
-(1) The exemption in [clause 6](#DLM1778422) is subject to the conditions that,—
+<details><summary>Amendment history</summary>
 
-- (a) in the case of an issuer that relies on the exemption in December 2008, the issuer, before 31 December 2008,—
-  - (i) delivers to the Registrar for registration a certificate that complies with [section 37A(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act (apart from paragraph (c)(i) of that subsection) and subclause (3); and
-  - (ii) delivers a copy of the certificate to the Commission; and
-- (b) on a monthly basis, before the start of each month in respect of which the issuer relies on the exemption (except for December 2008 and, if the issuer registers a certificate under paragraph (a), January 2009), the issuer—
-  - (i) delivers to the Registrar for registration a certificate that complies with subclause (3); and
-  - (ii) delivers a copy of the certificate to the Commission; and
-- (c) during the period in which the issuer relies on the exemption, the issuer makes the information and statements contained in the certificate or certificates available on the issuer's Internet site at all reasonable times (including on any website page on that site on which the current subscription price for the specified securities is displayed); and
-- (d) the subscription price for the specified securities is calculated by reference to the value of the assets of the specified scheme and is set on at least a weekly basis; and
-- (e) any investment statement for the specified securities that is distributed by the issuer after the issuer delivers the certificate for registration under paragraph (a) or (b) contains, or is accompanied by, the statements specified in subclause (3)(i) to (k).
+- Clause 7: expired, on 2 April 2009, by [clause 3(1)](#DLM1778406).
 
-(2) Subclause (1) ceases to apply after the issuer ceases to rely on the exemption in [clause 6](#DLM1778422).
+</details>
 
-(3) The certificate must be signed on behalf of all the directors by at least 2 directors of the issuer (or, where the issuer has only 1 director, by that director) and contain the following information and statements in respect of the specified scheme:
-
-- (a) a description of all material and adverse changes to the financial position that have occurred between 31 March 2008 and the last working day of the preceding month (including a summary of the main reasons for those changes):
-- (b) a description of the financial performance between 31 March 2008 and the last working day of the preceding month:
-- (c) a statement as to the subscription price for the specified securities as at the close of the last working day of each complete month since 31 March 2008:
-- (d) a statement as to the net assets as at the close of the last working day of each complete month since 31 March 2008:
-- (e) a statement as to the number of specified securities on issue as at the close of the last working day of each complete month since 31 March 2008:
-- (f) a description as to how the matters in paragraphs (b) to (d) have been calculated or assessed:
-- (g) a statement that, in the opinion of all directors of the issuer after due enquiry by them, the basis of calculation of the matters in paragraph (c)—
-  - (i) has not been altered as between each of the months referred to in that paragraph (other than as described in the certificate); and
-  - (ii) has been consistently applied as between each of those months (other than as described in the certificate); and
-  - (iii) is in accordance with the trust deed of the scheme; and
-  - (iv) has been determined, directly or indirectly, by reference to values that do not exceed listed or independently determined market prices of the assets of the scheme:
-- (h) a statement that, in the opinion of all directors of the issuer after due enquiry by them, the liabilities (including contingent liabilities other than liabilities relating to investor redemptions) have not materially and adversely changed during the period between 31 March 2008 and the last working day of the preceding month:
-- (i) a statement to the effect that the value of the net assets of the scheme has reduced from that shown in the statement of financial position contained or referred to in the prospectus and that the reduction is mainly due to (as is applicable)—
-  - (i) a decline in market prices of those assets; or
-  - (ii) a significant amount of investor redemptions; or
-  - (iii) both a decline in market prices of those assets and a significant amount of investor redemptions:
-- (j) a statement that, in the opinion of all directors of the issuer after due enquiry by them, the prospectus is not, at the date of the certificate, false or misleading in a material particular by reason of failing to refer, or give proper emphasis, to adverse circumstances:
-- (k) statements to the effect that—
-  - (i) interim financial statements that are prepared in accordance with NZ IAS 34 or the Regulations have not yet been prepared in respect of a period since the date of the statement of financial position contained or referred to in the prospectus; and
-  - (ii) as a result of those financial statements not having been prepared, the financial information available to the issuer and to investors—
-    - (A) has not been subject to the due diligence and discipline that the compilation of formal financial statements brings to the assessment of the financial information being relied on; and
-    - (B) may not be as reliable as the information provided by those financial statements; and
-  - (iii) interim financial statements will be registered on or before 31 March 2009; and
-  - (iv) until such interim financial statements are registered, alternative financial information that is updated on a monthly basis will be registered and made available on the issuer's Internet site; and
-  - (v) investors should read the alternative updated financial information to gain an understanding of an updated financial position of the scheme.
+*\[Expired\]*
 
 ### Exemption where interim financial statements are filed
 
@@ -221,8 +205,53 @@ The Securities Commission considers that it is appropriate to grant the exemptio
 - the Commission considers that it is appropriate to provide temporary relief to enable these schemes to remain open if adequate alternative financial information is provided to investors to assist them to make an informed investment decision. The conditions of exemption require issuers to warn investors about adverse market and fund performance. This exemption will only be available for 3 months, in order to give schemes time to complete and register interim financial statements. The conditions of exemption require the certificate and alternative financial information to be updated monthly:
 - the second exemption allows these schemes to continue to rely on the existing prospectus once interim financial statements are available and filed. Once financial statements that comply with the Securities Regulations 1983 or NZ IAS 34 are available, the prospectus will be accompanied by the financial information required for investors, and a requirement at that point to immediately register a new prospectus would impose costs that would not be justified by the benefits of a new prospectus. This second exemption can be relied upon until 30 September 2009.
 
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 19 December 2008.
 
-This notice is administered by the Securities Commission.
+**Notes**
+
+### 1 General
+
+This is a reprint of the Securities Act (Directors' Certificates—Collective Investment Schemes) Exemption Notice 2008. The reprint incorporates all the amendments to the notice as at 2 April 2009, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Act (Directors' Certificates—Collective Investment Schemes) Exemption Notice 2008 (SR 2008/456): [clause 3(1)](#DLM1778406)
