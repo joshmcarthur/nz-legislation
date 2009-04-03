@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2009-04-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 3 April 2009
 
 **Assent:** 5 May 2002
 
@@ -683,12 +683,15 @@ For the purposes of section [15](#DLM138471), a **programme** means any of the f
 
 (2) An offender who is detained in a prison on his or her statutory release date must be released from detention on that date.
 
+(3) Subsection (2) is subject to [section 179A](../2004/50-corrections-act-2004.md#DLM1955922) of the Corrections Act 2004.
+
 [1985 No 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) s [90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 17(2): amended, on 1 October 2007, by [section 13](../2007/28-parole-amendment-act-2007.md#DLM411065) of the Parole Amendment Act 2007 (2007 No 28).
 - Subsection (2) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting “prison” for the words “penal institution”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+- Section 17(3): added, on 3 April 2009, by [section 36(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098399) of the Corrections Amendment Act 2009 (2009 No 3).
 
 </details>
 
@@ -709,12 +712,18 @@ For the purposes of section [15](#DLM138471), a **programme** means any of the f
 
 (3) If an offender who is subject to a long-term sentence is, while not on parole or compassionate release, sentenced within the year preceding his or her statutory release date to a short-term sentence whose release date is after that statutory release date, then, if the offender is released at the release date of the short-term sentence, that release date must be treated as if it were the release date of a long-term sentence.
 
+(4) A prisoner to whom [section 179A](../2004/50-corrections-act-2004.md#DLM1955922) of the Corrections Act 2004 applies—
+
+- (a) is not, during the period between the statutory release date and the date of actual release, subject to any release conditions that will apply on or after his or her statutory release date; but
+- (b) from the statutory release date the time begins to run on the prisoner’s release conditions.
+
 [1985 No 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) s [99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 18(2AA): inserted, on 1 October 2007, by [section 14](../2007/28-parole-amendment-act-2007.md#DLM411066) of the Parole Amendment Act 2007 (2007 No 28).
 - Subsection (2A) was inserted, as from 8 July 2004, by section [7](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304074) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 18(4): added, on 3 April 2009, by [section 37](../2009/3-corrections-amendment-act-2009.md#DLM1098400) of the Corrections Amendment Act 2009 (2009 No 3).
 
 </details>
 
@@ -4186,13 +4195,15 @@ This Act comes into force on a day to be appointed by the Governor-General by Or
 
 ### 1 General
 
-This is an eprint of the Parole Act 2002. It incorporates all the amendments to the Parole Act 2002 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Parole Act 2002. It incorporates all the amendments to the Act as at 3 April 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Corrections Amendment Act 2009 (2009 No 3): [sections 36–37](../2009/3-corrections-amendment-act-2009.md#DLM1098399)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
