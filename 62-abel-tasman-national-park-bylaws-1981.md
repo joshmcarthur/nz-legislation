@@ -2,6 +2,7 @@
 title: "Abel Tasman National Park Bylaws 1981"
 work: "secondary-legislation/pco-drafted/1981/62"
 number: "SR 1981/62"
+made: "1981-03-19"
 gazetted: "1981-03-20"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "1981-03-20"
 
 # Abel Tasman National Park Bylaws 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1981/62-abel-tasman-national-park-bylaws-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1981/62-abel-tasman-national-park-bylaws-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1981/62-abel-tasman-national-park-bylaws-1981.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1981/62/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1981/62-abel-tasman-national-park-bylaws-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1981/62-abel-tasman-national-park-bylaws-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1981/62-abel-tasman-national-park-bylaws-1981.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1981/62/en/2009-04-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 April 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These bylaws are administered in the Department of Conservation.
+
+<details><summary>Amendment history</summary>
+
+- Abel Tasman National Park Bylaws 1981: revoked, on 16 April 2009, by [bylaw 25](../2009/46-abel-tasman-national-park-bylaws-2009.md#DLM1890675) of the Abel Tasman National Park Bylaws 2009 (SR 2009/46).
+
+</details>
 
 PURSUANT to section [56](../../../act/public/1980/66-national-parks-act-1980.md#DLM38246) of the [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md#DLM36962), the Minister of Lands hereby makes the following bylaws.
 
@@ -300,3 +313,17 @@ Bylaw [6](#DLM73065)
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 20 March 1981.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Abel Tasman National Park Bylaws 1981. It incorporates all the amendments to the bylaws as at 16 April 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Abel Tasman National Park Bylaws 2009 (SR 2009/46): [bylaw 25](../2009/46-abel-tasman-national-park-bylaws-2009.md#DLM1890675)
