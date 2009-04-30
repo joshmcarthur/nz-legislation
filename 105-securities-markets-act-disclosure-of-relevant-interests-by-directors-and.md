@@ -10,9 +10,9 @@ gazetted: "2004-04-30"
 
 # Securities Markets Act (Disclosure of Relevant Interests by Directors and Officers) Exemption Notice 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/105-securities-markets-act-disclosure-of-relevant-interests-by-directors-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/105-securities-markets-act-disclosure-of-relevant-interests-by-directors-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/105-securities-markets-act-disclosure-of-relevant-interests-by-directors-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/105/en/2004-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/105-securities-markets-act-disclosure-of-relevant-interests-by-directors-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/105-securities-markets-act-disclosure-of-relevant-interests-by-directors-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/105-securities-markets-act-disclosure-of-relevant-interests-by-directors-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/105/en/2009-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2004
+**Version as at:** 30 April 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -40,11 +40,17 @@ This notice comes into force on 3 May 2004.
 
 #### 3 Expiry
 
-This notice expires on the close of 30 April 2009.
+This notice expires on the close of 30 April 2014.
 
-2009-05-01
+2014-05-01
 
 [Securities Markets Act (Disclosure of Relevant Interests by Directors and Officers) Exemption Notice 2004](#DLM254885)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 30 April 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/112-securities-markets-act-disclosure-of-relevant-interests-by-directors-and.md) of the Securities Markets Act (Disclosure of Relevant Interests by Directors and Officers) Exemption Amendment Notice 2009 (SR 2009/112).
+
+</details>
 
 <a id="DLM254892"></a>
 
@@ -132,11 +138,15 @@ Every director and officer of a public issuer is exempted from [section 19T](htt
 
 <a id="DLM255721"></a>
 
-#### 9 Exemption from section 19T of Act for directors and officers who have already disclosed
+#### 9 Exemption from section 19T of Act for directors and officers if disclosure made in Australia or United Kingdom
 
-(1) Every director and officer of a public issuer is exempted from [section 19T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act in respect of any relevant interest that director or officer has, or acquires or disposes of, in a security of that public issuer if that director or officer has made a valid disclosure in relation to that relevant interest under Rule 10.9.3 or 10.9.4 of the NZX Listing Rules.
+Every director and officer of a public issuer is exempted from [section 19T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act in respect of any relevant interest in a security of the public issuer or a related body corporate that that director or officer has, or acquires or disposes of, if that director or officer has made a valid disclosure in relation to that relevant interest under the listing rules of a stock exchange in Australia or the United Kingdom on which securities of the public issuer are listed and that disclosure has been disclosed to NZX for the purpose of making the information to which that disclosure relates available to participants in the securities market operated by NZX on which securities of the public issuer are listed.
 
-(2) Every director and officer of a public issuer is exempted from [section 19T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act in respect of any relevant interest that director or officer has, or acquires or disposes of, in a security of that public issuer or a related body corporate if that director or officer has made a valid disclosure in relation to that relevant interest under the listing rules of a stock exchange in Australia or the United Kingdom and that disclosure has been validly disclosed under Rule 5.1.6(c) of the NZX Listing Rules.
+<details><summary>Amendment history</summary>
+
+- Clause 9: substituted, on 30 April 2009, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/112-securities-markets-act-disclosure-of-relevant-interests-by-directors-and.md) of the Securities Markets Act (Disclosure of Relevant Interests by Directors and Officers) Exemption Amendment Notice 2009 (SR 2009/112).
+
+</details>
 
 <a id="DLM255722"></a>
 
@@ -189,12 +199,18 @@ Every director and officer of a public issuer is exempted from [section 19T(2)](
 - (c) in a form approved by New Zealand Exchange Limited that—
   - (i) contains all of the information required by [regulations 7 to 11](#DLM255719) of the regulations; and
   - (ii) may contain the relevant information required for the disclosure of relevant interests by more than 1 director or officer in the one form; and
-  - (iii) may aggregate multiple acquisitions or multiple disposals in the manner permitted by [regulation 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/382-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) of the regulations, but as if regulation 12(1)(c) read “took place within the 30 day disclosure period in [clause 14(1)(b)](#DLM255726) of the Securities Markets Act (Disclosure of Relevant Interests by Directors and Officers) Exemption Notice 2004”; and
+  - (iii) may aggregate multiple acquisitions and multiple disposals in the manner permitted by [regulation 12](#DLM255724) of the regulations, but as if the reference in subclause (1) of that regulation to the 5 trading day period referred to in [section 19T(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Act were a reference to the 30-day disclosure period referred to in paragraph (b) of this subclause; and
   - (iv) is delivered or given in accordance with [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/382-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) of the regulations.
 
 (2) A person is treated as a director or officer for the purposes of [clause 13](#DLM255725) and subclause (1) for 6 months after that person ceases to be a director or officer.
 
 (3) The conditions in subclause (1) may be satisfied on behalf of a director or officer by the relevant public issuer or by any other person and the exemption in [clause 13](#DLM255725) applies to the relevant director or officer accordingly as if those conditions were satisfied by that director or officer.
+
+<details><summary>Amendment history</summary>
+
+- Clause 14(1)(c)(iii): substituted, on 30 April 2009, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/112-securities-markets-act-disclosure-of-relevant-interests-by-directors-and.md) of the Securities Markets Act (Disclosure of Relevant Interests by Directors and Officers) Exemption Amendment Notice 2009 (SR 2009/112).
+
+</details>
 
 Dated at Wellington this 29th day of April 2004.
 
@@ -256,7 +272,7 @@ Date of notification in *Gazette*: 30 April 2004.
 
 ### 1 General
 
-This is a reprint of the Securities Markets Act (Disclosure of Relevant Interests by Directors and Officers) Exemption Notice 2004. The reprint incorporates all the amendments to the notice as at 1 May 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Markets Act (Disclosure of Relevant Interests by Directors and Officers) Exemption Notice 2004. The reprint incorporates all the amendments to the notice as at 30 April 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -296,3 +312,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Securities Markets Act (Disclosure of Relevant Interests by Directors and Officers) Exemption Amendment Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/112-securities-markets-act-disclosure-of-relevant-interests-by-directors-and.md) (SR 2009/112)
