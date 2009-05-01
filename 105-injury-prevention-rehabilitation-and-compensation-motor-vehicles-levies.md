@@ -10,9 +10,9 @@ gazetted: "2008-04-17"
 
 # Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/105-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/105-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/105-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/105/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/105-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/105-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/105-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/105/en/2009-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 May 2009
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Department of Labour.
+
+<details><summary>Amendment history</summary>
+
+- Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2008: revoked, on 1 May 2009, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/60-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) of the Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2009 (SR 2009/60).
+
+</details>
 
 Pursuant to [sections 329](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497) and [333](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104112) of the Injury Prevention, Rehabilitation, and Compensation Act 2001, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -75,7 +81,7 @@ In these regulations,—
 - (a) has the same meaning as in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998; and
 - (b) includes the vehicles classified in the [Schedule](#DLM1255056) of these regulations
 
-**motor vehicle levy** means a levy payable under [section 213(2)(a)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102817) or (b) of the Act
+**motor vehicle levy** means a levy payable under [section 213(2)(a) or (b)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102817) of the Act
 
 **motorcar** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
 
@@ -191,11 +197,49 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 17 April 2008.
 
+**Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2009**
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 30th day of March 2009
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [sections 329](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497) and [333](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104112) of the Injury Prevention, Rehabilitation, and Compensation Act 2001, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM2012654"></a>
+
+#### 1 Title
+
+These regulations are the Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2009.
+
+<a id="DLM2012655"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 1 May 2009.
+
+<a id="DLM2012656"></a>
+
+#### 8 Revocation and saving
+
+(1) *Amendment(s) incorporated in the principal regulations.*
+
+(2) Despite subclause (1), the Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2008 continue to apply to the period starting on 1 July 2008 and ending on 30 June 2009 as if they had not been revoked.
+
+Michael Webster,<br>for Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 2 April 2009.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 May 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -235,5 +279,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2009 (SR 2009/60): [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/60-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md)
 
 [Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/338-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) (SR 2008/338)
