@@ -2,6 +2,7 @@
 title: "Supreme Court Rules 2004"
 work: "secondary-legislation/pco-drafted/2004/199"
 number: "SR 2004/199"
+made: "2004-06-28"
 gazetted: "2004-06-30"
 ---
 
@@ -9,11 +10,27 @@ gazetted: "2004-06-30"
 
 # Supreme Court Rules 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/199/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/199/en/2009-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These rules are administered in the Ministry of Justice.
+**Version as at:** 1 May 2009
 
-Pursuant to section [51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
+Dame Sian Elias, Administrator of the Government
+
+**Order in Council**
+
+At Wellington this 28th day of June 2004
+
+Present:<br>Her Excellency the Administrator of the Government in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These rules are administered by the Ministry of Justice.
+
+Pursuant to [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
+
+**Rules**
 
 <a id="DLM270808"></a>
 
@@ -61,7 +78,7 @@ In these rules, unless the context otherwise requires,—
 
 **working day** means a day that is not—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's Birthday, or Waitangi Day; or
+- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, or Waitangi Day; or
 - (b) the day observed as anniversary day in Wellington; or
 - (c) a day in the period commencing on 25 December in one year and ending with 15 January in the next year.
 
@@ -77,11 +94,19 @@ Unless these rules provide otherwise, these rules apply to every application or 
 
 (1) The Court may, in relation to any matter that arises in a case, give any directions that seem necessary for the just and expeditious resolution of the matter.
 
+(1A) The Court or a Judge may extend or shorten the time appointed by these rules, or fixed by any order, for doing any act or taking any proceeding or any step in a proceeding on any terms that the Court or the Judge thinks just.
+
 (2) If any case arises for which no form of procedure is prescribed by these rules, the Court must dispose of the case as nearly as practicable in accordance with provisions of these rules affecting any similar case, or, if there are no such rules, in the manner that the Court thinks best calculated to promote the ends of justice.
 
 (3) The Court may give directions to determine the form of documents to be filed in proceedings.
 
-SR 1997/180 r 25; [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) r [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+1908 No 89 Schedule 2 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 1997/180 r 25
+
+<details><summary>Amendment history</summary>
+
+- Rule 5(1A): inserted, on 1 May 2009, by [rule 4](../2009/63-supreme-court-amendment-rules-2009.md#DLM1922307) of the Supreme Court Amendment Rules 2009 (SR 2009/63).
+
+</details>
 
 <a id="DLM270839"></a>
 
@@ -96,9 +121,9 @@ SR 1997/180 r 25; [High Court Rules](https://github.com/joshmcarthur/nz-legislat
 
 (3) A document that does not comply with these rules may be received for filing only by leave of a Judge or the Registrar.
 
-(4) Subclause [(1)](#DLM270839) is subject to subclause [(3)](#DLM270839).
+(4) Subclause (1) is subject to subclause (3).
 
-[High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) r [23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 1997/180 r 27; [2001/371](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM95708) r [44(2)](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96253)
+1908 No 89 Schedule 2 [r 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 1997/180 r 27; SR 2001/371 [r 44(2)](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96253)
 
 <a id="DLM270840"></a>
 
@@ -123,7 +148,7 @@ A power conferred on the Court by these rules to give directions or to decide a 
 - (a) at least one quarter of the width of the paper; and
 - (b) on the left-hand side of the page unless the page is on the reverse side of the paper, in which case the margin must be on the right-hand side of the page.
 
-SR 1997/180 r 15; [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) r [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+1908 No 89 Schedule 2 [r 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 1997/180 r 15
 
 <a id="DLM270842"></a>
 
@@ -136,7 +161,7 @@ SR 1997/180 r 15; [High Court Rules](https://github.com/joshmcarthur/nz-legislat
 
 (2) The index must be open for public inspection during the Court's ordinary office hours.
 
-[SR 2001/371](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM95708) r [40](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96249)
+SR 2001/371 [r 40](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96249)
 
 <a id="DLM270843"></a>
 
@@ -167,9 +192,9 @@ SR 1997/180 r 15; [High Court Rules](https://github.com/joshmcarthur/nz-legislat
 
 (5) However, if the document is received by the relevant fax or email system on a day that is not a working day or at a time that is not between 9 am and 5 pm, the document is filed or served at 9 am on the first working day after that receipt.
 
-(6) Despite subclause [(1)](#DLM270843), an application for leave to appeal must be filed in accordance with rule [13(1)(a)](#DLM270847) or rule [14(1)](#DLM270848).
+(6) Despite subclause (1), an application for leave to appeal must be filed in accordance with [rule 13(1)(a)](#DLM270847) or [rule 14(1)](#DLM270848).
 
-[SR 2001/371](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM95708) rr [41](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96250), [42](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96251)
+SR 2001/371 [rr 41](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96250), [42](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96251)
 
 <a id="DLM270844"></a>
 
@@ -181,14 +206,14 @@ SR 1997/180 r 15; [High Court Rules](https://github.com/joshmcarthur/nz-legislat
 
 (1) An appellant must apply for leave to appeal within 20 working days after the date of the decision against which the appellant wishes to appeal.
 
-(2) For the purposes of subclause [(1)](#DLM270845), the date of the decision is the date on which the decision is given,—
+(2) For the purposes of subclause (1), the date of the decision is the date on which the decision is given,—
 
 - (a) whether reasons for the decision are then given or are given later; or
 - (b) whether or not formal steps, such as entering or sealing the decision, are necessary or are taken after the decision is given.
 
 (3) A respondent who wishes to appeal must apply for leave to appeal within 15 working days after the date on which a copy of the appellant's application for leave is served on the respondent.
 
-(4) The Court may, on application, extend the period prescribed by subclause [(1)](#DLM270845) or subclause [(3)](#DLM270845).
+(4) The Court may, on application, extend the period prescribed by subclause (1) or subclause (3).
 
 (5) A party may apply for an extension before or after the period expires.
 
@@ -196,7 +221,7 @@ SR 1997/180 r 15; [High Court Rules](https://github.com/joshmcarthur/nz-legislat
 
 #### 12 Forms for applications for leave
 
-An application for leave to appeal must be in form [1](#DLM270890) or form [2](#DLM270893) of the Schedule (whichever is applicable) or in a form to the same effect.
+An application for leave to appeal must be in [form 1](#DLM270890) or [form 2](#DLM270893) of the Schedule (whichever is applicable) or in a form to the same effect.
 
 <a id="DLM270847"></a>
 
@@ -239,7 +264,7 @@ An application for leave to appeal must be in form [1](#DLM270890) or form [2](#
 (1) Every application for leave to appeal must state,—
 
 - (a) the specific grounds of the appeal; and
-- (b) by reference to the criteria for leave set out in section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the [Supreme Court Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md), why the Court should give leave; and
+- (b) by reference to the criteria for leave set out in [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003, why the Court should give leave; and
 - (c) the judgment that the applicant seeks for the appeal.
 
 (2) If the appeal relates only to a part of the decision concerned, that part must be identified in the application.
@@ -253,36 +278,36 @@ An application for leave to appeal must be in form [1](#DLM270890) or form [2](#
 - (a) 3 copies of the decision to which the appeal relates; and
 - (b) 3 copies of any separate reasons for the decision (if available); and
 - (c) if that decision was given on appeal, 3 copies of every decision previously given in the proceeding on matters of relevance to the appeal; and
-- (d) 3 copies of any separate reasons for every decision referred to in paragraph [(c)](#DLM270850).
+- (d) 3 copies of any separate reasons for every decision referred to in paragraph (c).
 
-(2) The documents referred to in subclause [(1)](#DLM270850) need not be served.
+(2) The documents referred to in subclause (1) need not be served.
 
 <a id="DLM270851"></a>
 
-#### 17 Documents to be supplied where leave sought for appeal under section [383A(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM331965) of [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381)
+#### 17 Documents to be supplied where leave sought for appeal under section 383A(1) of Crimes Act 1961
 
-Promptly after receiving a copy of an application for leave to appeal under section [383A(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM331965) of the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381), the Registrar of the Court of Appeal must supply the Supreme Court with—
+Promptly after receiving a copy of an application for leave to appeal under [section 383A(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM331965) of the Crimes Act 1961, the Registrar of the Court of Appeal must supply the Supreme Court with—
 
-- (a) 3 copies of the final case on appeal prepared under rule [13](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM95794) of the [Court of Appeal (Criminal) Rules 2001](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM95708); and
+- (a) 3 copies of the final case on appeal prepared under [rule 13](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM95794) of the Court of Appeal (Criminal) Rules 2001; and
 - (b) 3 copies of the decision to which the appeal relates; and
 - (c) 3 copies of any separate reasons for the decision.
 
 <a id="DLM270852"></a>
 
-#### 18 Documents to be supplied where leave sought under section [383(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM331956) of [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381) (direct appeal)
+#### 18 Documents to be supplied where leave sought under section 383(1) of Crimes Act 1961 (direct appeal)
 
-Promptly after receiving a copy of an application for leave to appeal under section [383(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM331956) of the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381), the Registrar of the court appealed from must supply the Supreme Court with 3 copies of the documents required by section [392(1A)](../../../act/public/1961/43-crimes-act-1961.md#DLM332104) of that Act (which include the trial transcript, the trial Judge's summing up to the jury (if that Registrar considers it relevant to the grounds of the appeal), and the other documents, exhibits, and things connected with the proceeding that are, by that Registrar, considered to be relevant to the grounds of the appeal).
+Promptly after receiving a copy of an application for leave to appeal under [section 383(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM331956) of the Crimes Act 1961, the Registrar of the court appealed from must supply the Supreme Court with 3 copies of the documents required by [section 392(1A)](../../../act/public/1961/43-crimes-act-1961.md#DLM332104) of that Act (which include the trial transcript, the trial Judge's summing up to the jury (if that Registrar considers it relevant to the grounds of the appeal), and the other documents, exhibits, and things connected with the proceeding that are, by that Registrar, considered to be relevant to the grounds of the appeal).
 
 <a id="DLM270853"></a>
 
 #### 19 Documents to be supplied in case of other application for leave for criminal appeal
 
-Promptly after receiving a copy of an application for leave to bring a criminal appeal, under an enactment other than section [383(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM331956) or section [383A(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM331965) of the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381), the Registrar of the court appealed from must supply the Supreme Court with the material that is relevant to the decision to which the appeal relates, including—
+Promptly after receiving a copy of an application for leave to bring a criminal appeal, under an enactment other than [section 383(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM331956) or [section 383A(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM331965) of the Crimes Act 1961, the Registrar of the court appealed from must supply the Supreme Court with the material that is relevant to the decision to which the appeal relates, including—
 
 - (a) 3 copies of the decision; and
 - (b) 3 copies of any separate reasons for the decision; and
 - (c) if that decision was given on appeal, 3 copies of every decision previously given in the proceeding on matters of relevance to the appeal; and
-- (d) 3 copies of any separate reasons for every decision referred to in paragraph [(c)](#DLM270853).
+- (d) 3 copies of any separate reasons for every decision referred to in paragraph (c).
 
 <a id="DLM270854"></a>
 
@@ -293,22 +318,40 @@ Promptly after receiving a copy of an application for leave to bring a criminal 
 - (a) be filed in the Registry within 20 working days after filing that application; and
 - (b) be promptly served on the other party.
 
-(2) A party's written submission under subclause [(1)](#DLM270854) must set out clearly and succinctly—
+(2) A party's written submission under subclause (1) must set out clearly and succinctly—
 
 - (a) a narrative of the facts of the case relevant to the appeal:
 - (b) the points of law involved:
 - (c) the decision to be appealed against:
-- (d) the reason why, in terms of the criteria set out in section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the [Supreme Court Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md), leave to appeal should be given.
+- (d) the reason why, in terms of the criteria set out in [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003, leave to appeal should be given.
 
-(3) Any written submissions by a party in response to the other party's written submissions under subclause [(1)](#DLM270854) may not exceed 10 pages, and must—
+(3) Any written submissions by a party in response to the other party's written submissions under subclause (1) may not exceed 10 pages, and must—
 
 - (a) set out clearly and succinctly the reasons that support the arguments advanced in response; and
-- (b) be filed in the Registry within 15 working days after the date of service under subclause [(1)(b)](#DLM270854); and
+- (b) be filed in the Registry within 15 working days after the date of service under subclause (1)(b); and
 - (c) be promptly served on the other party.
 
-(4) If a respondent does not wish the judgment appealed from to be varied but intends to support it on another ground (being a ground that the court appealed from did not decide or decided erroneously), the respondent must give notice of that intention in the respondent's written submissions.
+(4) The written submissions of each party represented by counsel must provide an indication of counsel's preferred dates for the hearing of the appeal, in the event that leave is given.
 
 (5) This rule is subject to any contrary direction given by the Court in a particular case.
+
+<details><summary>Amendment history</summary>
+
+- Rule 20(4): substituted, on 1 May 2009, by [rule 5](../2009/63-supreme-court-amendment-rules-2009.md#DLM1922308) of the Supreme Court Amendment Rules 2009 (SR 2009/63).
+
+</details>
+
+<a id="DLM2012622"></a>
+
+#### 20A Notice in respondent's submission that judgment will be supported on other grounds
+
+If a respondent does not wish the judgment appealed from to be varied but intends to support it on another ground (being a ground that the court appealed from did not decide or decided erroneously), the respondent must give notice of that intention in the respondent’s written submissions.
+
+<details><summary>Amendment history</summary>
+
+- Rule 20A: inserted, on 1 May 2009, by [rule 6](../2009/63-supreme-court-amendment-rules-2009.md#DLM1922309) of the Supreme Court Amendment Rules 2009 (SR 2009/63).
+
+</details>
 
 <a id="DLM270855"></a>
 
@@ -316,7 +359,7 @@ Promptly after receiving a copy of an application for leave to bring a criminal 
 
 (1) At any time before giving leave to appeal, the Court may grant a party leave to amend the application for leave.
 
-(2) In seeking leave under subclause [(1)](#DLM270855), a party must, unless the Court otherwise directs, submit a draft of the application that sets out all the proposed grounds and incorporates the amendments sought.
+(2) In seeking leave under subclause (1), a party must, unless the Court otherwise directs, submit a draft of the application that sets out all the proposed grounds and incorporates the amendments sought.
 
 <a id="DLM270856"></a>
 
@@ -331,9 +374,9 @@ If the Court directs that an application for leave to appeal is to be heard oral
 
 #### 23 Filing of bundle of authorities
 
-(1) If a hearing date is allocated under rule [22](#DLM270856), the applicant must, not later than 5 working days before that date, file in the Registry 3 copies of a bundle of authorities that consists only of the authorities that the applicant considers essential to the applicant's argument in support of the application for leave.
+(1) If a hearing date is allocated under [rule 22](#DLM270856), the applicant must, not later than 5 working days before that date, file in the Registry 3 copies of a bundle of authorities that consists only of the authorities that the applicant considers essential to the applicant's argument in support of the application for leave.
 
-(2) If any authorities that the respondent considers essential to the respondent's argument in relation to any application for leave are not included in the bundle filed under subclause [(1)](#DLM270857), the respondent must, not later than 3 working days before the date fixed for the hearing of the application, file in the Registry 3 copies of a bundle of those authorities.
+(2) If any authorities that the respondent considers essential to the respondent's argument in relation to any application for leave are not included in the bundle filed under subclause (1), the respondent must, not later than 3 working days before the date fixed for the hearing of the application, file in the Registry 3 copies of a bundle of those authorities.
 
 (3) If an official report (for example, NZLR, CLR, AC, SCR) of a case is available, that report is to be used for the bundle of authorities.
 
@@ -370,7 +413,7 @@ The Court may refuse to give the appellant leave to appeal but may give the resp
 (1) A judgment on an application for leave to appeal must be delivered by the Judges who heard the application—
 
 - (a) through the Registrar of the Court; or
-- (b) in open Court.
+- (b) in open court.
 
 (2) Before a judgment is delivered, the Registrar must attempt to notify the parties of the time of its delivery.
 
@@ -388,7 +431,7 @@ The Court may refuse to give the appellant leave to appeal but may give the resp
 
 (2) The Registrar must promptly advise the parties and the Registrar of the court appealed from whether or not leave has been given.
 
-[SR 2001/371](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM95708) r [9](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM95781)
+SR 2001/371 [r 9](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM95781)
 
 <a id="DLM270865"></a>
 
@@ -396,7 +439,7 @@ The Court may refuse to give the appellant leave to appeal but may give the resp
 
 (1) The grounds that may be argued in support of an appeal are confined to the grounds approved in the order by which leave is given.
 
-(2) Despite subclause [(1)](#DLM270865), the Court may at any time allow the grounds for an appeal to be amended.
+(2) Despite subclause (1), the Court may at any time allow the grounds for an appeal to be amended.
 
 ### Proceedings not stayed by appeal
 
@@ -411,14 +454,14 @@ The Court may refuse to give the appellant leave to appeal but may give the resp
 - (a) order a stay of the proceeding in which the decision was given or a stay of the execution of the decision; or
 - (b) grant any interim relief.
 
-(3) A determination under subclause [(2)](#DLM270867) may—
+(3) A determination under subclause (2) may—
 
 - (a) relate to execution of the whole or part of the decision or to a particular form of execution:
 - (b) be subject to any conditions for the giving of security the court appealed from or the Supreme Court thinks fit.
 
-(4) If the court appealed from refuses to make an order under subclause [(2)](#DLM270867), the Supreme Court may, on application, make an order under that subclause.
+(4) If the court appealed from refuses to make an order under subclause (2), the Supreme Court may, on application, make an order under that subclause.
 
-(5) If the court appealed from makes an order under subclause [(2)](#DLM270867), the Supreme Court may, on application, vary or rescind the order.
+(5) If the court appealed from makes an order under subclause (2), the Supreme Court may, on application, vary or rescind the order.
 
 (6) The Supreme Court may at any time vary or rescind an order made by it under this rule.
 
@@ -432,7 +475,7 @@ SR 1997/180 r 9
 
 (1) This rule applies to every civil appeal other than an appeal in which the Court directs that no security for costs is required to be paid.
 
-(2) If in an appeal the Court does not deal with security for costs by imposing a condition under rule [26(2)](#DLM270860) or by giving another direction, the Registrar must, within 15 working days after the date on which leave for the appeal is given, fix the security that the appellant must give for the costs of the respondent in the Court.
+(2) If in an appeal the Court does not deal with security for costs by imposing a condition under [rule 26(2)](#DLM270860) or by giving another direction, the Registrar must, within 15 working days after the date on which leave for the appeal is given, fix the security that the appellant must give for the costs of the respondent in the Court.
 
 (3) The appellant must pay any security fixed to the Registrar, or secure it to the satisfaction of the Registrar, not later than 10 working days after the date on which it is fixed.
 
@@ -442,16 +485,18 @@ SR 1997/180 r 9
 
 #### 32 Allocation of hearing date
 
-(1) The Registrar must,—
+(1) Within 10 working days after the date on which the Court gives leave to appeal, any party may make submissions to the Registrar on the appropriate hearing date for the appeal.
 
-- (a) after consultation with the parties, allocate a hearing date; and
+(2) After the expiry of the period allowed for submissions under subclause (1), the Registrar must promptly—
+
+- (a) allocate a hearing date; and
 - (b) give the parties written notification of that hearing date.
 
-(2) Any party to an appeal may at any time apply to the Registrar for the allocation of a hearing date for the appeal.
+<details><summary>Amendment history</summary>
 
-(3) This rule is subject to rule [38](#DLM270877).
+- Rule 32: substituted, on 1 May 2009, by [rule 7](../2009/63-supreme-court-amendment-rules-2009.md#DLM1922311) of the Supreme Court Amendment Rules 2009 (SR 2009/63).
 
-SR 1997/180 r 12
+</details>
 
 <a id="DLM270871"></a>
 
@@ -471,18 +516,24 @@ The Court may, on an application or on its own initiative, fix a timetable for a
 
 (4) If the parties do not agree whether a document should be excluded, the document must be included but the fact of the objection must be noted and may be taken into account for the purpose of fixing costs.
 
-(5) The draft of the case on appeal must be submitted to the Registrar for approval within 25 working days after the allocation of a hearing date under rule [32](#DLM270870) or within any other period directed by the Court.
+(5) Within 20 working days after the date on which the Court gives leave to appeal, the appellant must submit the draft of the case on appeal to the Registrar for approval.
 
 (6) The Registrar must promptly consider the draft and then advise the parties in writing—
 
 - (a) that the draft is approved; or
 - (b) that specified changes are required to be made to the draft.
 
+<details><summary>Amendment history</summary>
+
+- Rule 34(5): substituted, on 1 May 2009, by [rule 8](../2009/63-supreme-court-amendment-rules-2009.md#DLM1922313) of the Supreme Court Amendment Rules 2009 (SR 2009/63).
+
+</details>
+
 <a id="DLM270873"></a>
 
 #### 35 Filing and form of case on appeal
 
-(1) The appellant must, within 10 working days after receipt of the Registrar's advice under rule [34(6)](#DLM270872), file in the Registry 6 copies of the case on appeal, which must—
+(1) The appellant must, within 10 working days after receipt of the Registrar's advice under [rule 34(6)](#DLM270872), file in the Registry 6 copies of the case on appeal, which must—
 
 - (a) include any changes required by the Registrar; and
 - (b) be in the form prescribed by this rule.
@@ -503,7 +554,7 @@ The Court may, on an application or on its own initiative, fix a timetable for a
 - (a) copies of affidavits and other documents; and
 - (b) if oral evidence is involved, a copy of the notes of evidence or, if those are not available, any other material as the court or tribunal of first instance or the court appealed from or the Supreme Court directs.
 
-(5) The list of documents described in subclause [(3)(d)](#DLM270873) must include references to each page—
+(5) The list of documents described in subclause (3)(d) must include references to each page—
 
 - (a) at which the evidence in chief, cross-examination, and re-examination of a witness commences; and
 - (b) at which any exhibit appears.
@@ -515,10 +566,10 @@ The Court may, on an application or on its own initiative, fix a timetable for a
 - (c) the order or orders of the Court giving leave:
 - (d) the pleadings:
 - (e) all relevant decisions that have been made in the proceeding:
-- (f) any separate reasons for the decisions described in paragraph [(e)](#DLM270873):
+- (f) any separate reasons for the decisions described in paragraph (e):
 - (g) all relevant orders made in the proceeding.
 
-(7) So far as possible and subject to subclause [(6)](#DLM270873), all documents must be arranged in chronological order.
+(7) So far as possible and subject to subclause (6), all documents must be arranged in chronological order.
 
 <a id="DLM270874"></a>
 
@@ -533,26 +584,36 @@ The Court may, on an application or on its own initiative, fix a timetable for a
 
 (2) The appellant's written submissions must, whenever appropriate, be accompanied by a chronology; if counsel are unable to agree on the chronology, the respondent must include, with the respondent's written submissions, a memorandum detailing areas of disagreement.
 
-(3) The appellant's written submissions must be filed not later than 20 working days before the date fixed for the hearing of the appeal.
+(3) The appellant's written submissions must be filed and served on the other party not later than 30 working days after the date on which the Court gives leave to appeal.
 
-(4) The respondent's written submissions must be filed not later than 10 working days before the date fixed for the hearing of the appeal.
+(4) The respondent's written submissions must be filed and served on the other party not later than 15 working days after the date on which the appellant's written submissions are filed.
 
 (5) In any case where a respondent has been given leave to appeal—
 
-- (a) the respondent is to be treated as the appellant for the purposes of subclause [(3)](#DLM270874); and
-- (b) the appellant is to be treated as the respondent for the purposes of subclause [(4)](#DLM270874).
+- (a) the respondent is to be treated as the appellant for the purposes of subclause (3); and
+- (b) the appellant is to be treated as the respondent for the purposes of subclause (4).
+
+(5A) No further written submission may be filed by the parties without the leave of the Court given on written application.
 
 (6) This rule is subject to any contrary direction given by the Court in a particular case.
 
-[SR 2001/371](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM95708) r [27](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96214)
+SR 2001/371 [r 27](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96214)
+
+<details><summary>Amendment history</summary>
+
+- Rule 36(3): substituted, on 1 May 2009, by [rule 9(1)](../2009/63-supreme-court-amendment-rules-2009.md#DLM1922314) of the Supreme Court Amendment Rules 2009 (SR 2009/63).
+- Rule 36(4): substituted, on 1 May 2009, by [rule 9(1)](../2009/63-supreme-court-amendment-rules-2009.md#DLM1922314) of the Supreme Court Amendment Rules 2009 (SR 2009/63).
+- Rule 36(5A): inserted, on 1 May 2009, by [rule 9(2)](../2009/63-supreme-court-amendment-rules-2009.md#DLM1922314) of the Supreme Court Amendment Rules 2009 (SR 2009/63).
+
+</details>
 
 <a id="DLM270875"></a>
 
 #### 37 Filing of bundle of authorities
 
-(1) The appellant must, at the time of filing the appellant's submissions under rule [36(1)](#DLM270874), file in the Registry 6 copies of a bundle of authorities that consists only of the authorities that the appellant considers essential to the appellant's case.
+(1) The appellant must, at the time of filing the appellant's submissions under [rule 36(1)](#DLM270874), file in the Registry 6 copies of a bundle of authorities that consists only of the authorities that the appellant considers essential to the appellant's case.
 
-(2) If any authorities that the respondent considers essential to the respondent's case are not included in the bundle filed under subclause [(1)](#DLM270875), the respondent must, at the time of filing the respondent's submissions under rule [36(1)](#DLM270874), file in the Registry 6 copies of a bundle of those authorities.
+(2) If any authorities that the respondent considers essential to the respondent's case are not included in the bundle filed under subclause (1), the respondent must, at the time of filing the respondent's submissions under [rule 36(1)](#DLM270874), file in the Registry 6 copies of a bundle of those authorities.
 
 (3) If an official report (for example, NZLR, CLR, AC, SCR) of a case is available, that report is to be used for the bundle of authorities.
 
@@ -564,19 +625,19 @@ The Court may, on an application or on its own initiative, fix a timetable for a
 
 (1) A civil appeal is to be treated as having been abandoned if the appellant does not—
 
-- (a) submit the draft case on appeal for approval within the period required by rule [34(5)](#DLM270872); or
-- (b) file the case on appeal within the period required by rule [35(1)](#DLM270873).
+- (a) submit the draft case on appeal for approval within the period required by [rule 34(5)](#DLM270872); or
+- (b) file the case on appeal within the period required by [rule 35(1)](#DLM270873).
 
 (2) The Court—
 
-- (a) may, by leave, grant an extension of any period referred to in subclause [(1)](#DLM270877); and
+- (a) may, by leave, grant an extension of any period referred to in subclause (1); and
 - (b) may then, by leave, grant 1 or more further extensions of any extended period.
 
 (3) An application for the grant of an extension may be made before the expiry of the period to which the application relates or within 3 months after that expiry; but no extension may be granted on an application that is made later than 3 months after that expiry.
 
-(4) If the appellant in a criminal appeal fails to comply with a timetable that the Court has, under rule [33](#DLM270871), fixed for the appeal, the Court may treat the appeal as having been abandoned.
+(4) If the appellant in a criminal appeal fails to comply with a timetable that the Court has, under [rule 33](#DLM270871), fixed for the appeal, the Court may treat the appeal as having been abandoned.
 
-(5) This rule overrides rule [6](#DLM270839).
+(5) This rule overrides [rule 6](#DLM270839).
 
 SR 1997/180 r 10
 
@@ -596,11 +657,11 @@ SR 1997/180 r 10
 
 (3) If, in a criminal appeal, the notice is signed by the appellant personally, the appellant's signature must be witnessed and the witness must add the witness's address and description after the witness's signature.
 
-(4) A notice of abandonment for a criminal appeal may be in form [3](#DLM270896) of the Schedule.
+(4) A notice of abandonment for a criminal appeal may be in [form 3](#DLM270896) of the Schedule.
 
 (5) The abandonment of a civil appeal does not affect the power of the Court to make any order as to costs in respect of the appeal.
 
-SR [2001/371](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM95708) r [35](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96241)
+SR 2001/371 [r 35](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96241)
 
 ### Matters of evidence and information
 
@@ -612,7 +673,7 @@ SR [2001/371](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM95708) r [35
 
 - (a) oral examination in Court; or
 - (b) affidavit; or
-- (c) depositions taken before an examiner or examiners in accordance with rules [369 to 376](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
+- (c) depositions taken before an examiner or examiners in accordance with [rules 369 to 376](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
 
 (2) The parties and their counsel are entitled to be present at, and take part in, the examination of any witness.
 
@@ -633,7 +694,7 @@ SR 1997/180 r 24
 
 (4) To enable the Judge or presiding officer to prepare the report, the Registrar must provide the Judge or presiding officer with any document concerning the proceeding and in the Registrar's possession if the Judge or presiding officer requests the document or the Court directs the Registrar to provide the document.
 
-[SR 2001/371](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM95708) r [17](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96201)
+SR 2001/371 [r 17](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96201)
 
 <a id="DLM270882"></a>
 
@@ -675,7 +736,7 @@ SR 1997/180 r 21
 
 #### 45 Repayment of judgment sum and interest
 
-(1) If an appellant has, in accordance with a judgment of a court appealed from, paid a judgment debt and any interest payable on that debt, and the appellant successfully appeals from that judgment, the Court may make the orders described in subclause [(2)](#DLM270887).
+(1) If an appellant has, in accordance with a judgment of a court appealed from, paid a judgment debt and any interest payable on that debt, and the appellant successfully appeals from that judgment, the Court may make the orders described in subclause (2).
 
 (2) The Court may, in its discretion, make any orders that seem just concerning—
 
@@ -690,79 +751,215 @@ SR 1997/180 r 22
 
 An appellant who has paid a fine or other monetary amount in accordance with a sentence and is successful on appeal is entitled, subject to the order of the Court, to the return of the amount paid or part of the amount paid, as the case may be.
 
-[SR 2001/371](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM95708) r [38](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96247)
+SR 2001/371 [r 38](../2001/371-court-of-appeal-criminal-rules-2001.md#DLM96247)
 
 <a id="DLM270889"></a>
 
 ## Schedule Forms
 
-r [12](#DLM270846)
+[r 12](#DLM270846)
 
-<a id="DLM270890"></a>
+<a id="DLM1843700"></a>
 
 ### 1 Notice of application for leave to bring civil appeal
 
-r 12
+[r 12](#DLM270846)
 
-![Image](199-supreme-court-rules-2004/reg_nzl_pub.2004_199_end_sch_frm.1_gph.18_v1.jpg)
+###### *In the Supreme Court of New Zealand*
 
-![Image](199-supreme-court-rules-2004/reg_nzl_pub.2004_199_end_sch_frm.1_gph.19_v1.jpg)
+###### \[*Identify proceeding to which application relates*\]
 
-<a id="DLM270893"></a>
+###### To the Registrar of the Supreme Court
+
+I, \[*full name*\], the \[*state your role in the proceeding, eg, appellant*\] in the proceeding identified above, give you notice that I apply for the leave of the Supreme Court to appeal to the Court against \[*state particulars of the decision against which you wish to appeal, including the date on which, and the court where, it was given; if that decision was given on appeal, also state particulars of every decision previously given in the proceeding on matters relevant to that appeal, and the date on which, and the court where, the decision (or each decision) was given*\].
+
+- 1 What are the specific grounds of your proposed appeal?
+- 2 Why should the Supreme Court give leave to hear your proposed appeal? In giving your reasons, refer to the criteria set out in [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003.\*
+- 3 What judgment do you seek from the Supreme Court?
+- 4 If the decision you wish to appeal against was not made by the Court of Appeal, what exceptional circumstances justify taking the proposed appeal directly to the Supreme Court?
+- 5 You have 20 working days from the date of the decision against which you wish to appeal in which to file your application. (If you are the respondent, the time for filing your application is 15 working days after the appellant's application is served on you.) The Court may extend this time. If your application is out of time, what are your reasons for saying that the Court should nevertheless extend the time and consider your application?
+
+\[*Your attention is drawn to [rule 16](#DLM270850) of the Supreme Court Rules 2004, which requires you to provide 3 copies of every decision given in the proceeding.*\]
+
+Dated this \[*date*\] day of \[*month*\] \[*year*\].
+
+\_\_\_\_ <br>Signature of applicant
+
+The address for service is \[*insert address*\]:
+
+###### \*[Section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 provides as follows:
+
+|  |  |
+| --- | --- |
+| **13** | **Criteria for leave to appeal** |
+| (1) | The Supreme Court must not give leave to appeal to it unless it is satisfied that it is necessary in the interests of justice for the Court to hear and determine the proposed appeal. |
+| (2) | It is necessary in the interests of justice for the Supreme Court to hear and determine a proposed appeal if—<br>- (a) the appeal involves a matter of general or public importance; or<br>- (b) a substantial miscarriage of justice may have occurred, or may occur unless the appeal is heard; or<br>- (c) the appeal involves a matter of general commercial significance. |
+| (3) | For the purposes of subsection (2), a significant issue relating to the Treaty of Waitangi is a matter of general or public importance. |
+| (4) | The Supreme Court must not give leave to appeal to it against an order made by the Court of Appeal on an interlocutory application unless satisfied that it is necessary in the interests of justice for the Supreme Court to hear and determine the proposed appeal before the proceeding concerned is concluded. |
+| (5) | Subsection (2) does not limit the generality of subsection (1); and subsection (3) does not limit the generality of subsection (2)(a). |
+
+<a id="DLM1843701"></a>
 
 ### 2 Notice of application for leave to bring criminal appeal
 
-r 12
+[r 12](#DLM270846)
 
-![Image](199-supreme-court-rules-2004/reg_nzl_pub.2004_199_end_sch_frm.2_gph.20_v1.jpg)
+###### *In the Supreme Court of New Zealand*
 
-![Image](199-supreme-court-rules-2004/reg_nzl_pub.2004_199_end_sch_frm.2_gph.21_v1.jpg)
+###### \[*Identify proceeding to which application relates*\]
 
-<a id="DLM270896"></a>
+###### To the Registrar of the Supreme Court
+
+I, \[*full name*\], the \[*state your role in the proceeding, eg, defendant, prosecutor*\] in the proceeding identified above, give you notice that I apply for the leave of the Supreme Court to appeal to the Court against \[*state particulars of the decision against which you wish to appeal, including the date on which, and the court where, it was given; if that decision was given on appeal, also state particulars of every decision (eg, conviction or sentence) previously given in the proceeding on matters relevant to that appeal, and the date on which, and the court where, the decision (or each decision) was given*\].
+
+- 1 What are the specific grounds of your proposed appeal?
+- 2 Why should the Supreme Court give leave to hear your proposed appeal? In giving your reasons, refer to the criteria set out in [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003.\*
+- 3 What judgment do you seek from the Supreme Court?
+- 4 If the decision you wish to appeal against was not made by the Court of Appeal, what exceptional circumstances justify taking the proposed appeal directly to the Supreme Court?
+- 5 You have 20 working days from the date of the decision against which you wish to appeal in which to file your application. (If you are the respondent, the time for filing your application is 15 working days after the appellant's application is served on you.) The Court may extend this time. If your application is out of time, what are your reasons for saying that the Court should nevertheless extend the time and consider your application?
+
+\[*Answer questions 6 to 8 if you are the defendant or person convicted*\]
+
+|  |  |  |
+| --- | --- | --- |
+| 6 | (a) | Is any lawyer now acting for you? |
+|  | (b) | If so, give his or her name and address and fax number: |
+|  | (c) | Have you applied, or do you intend to apply, to the Legal Services Agency for a grant of legal aid? |
+
+- 7 If you are currently in a penal institution, which one?
+- 8 If you do not currently have a lawyer, what is your current postal address and fax number (if any)?
+
+Dated this \[*date*\] day of \[*month*\] \[*year*\].
+
+\_\_\_\_ <br>Signature of applicant
+
+\[*If applicable, insert address for service*\]:
+
+###### \*[Section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 provides as follows:
+
+|  |  |
+| --- | --- |
+| **13** | **Criteria for leave to appeal** |
+| (1) | The Supreme Court must not give leave to appeal to it unless it is satisfied that it is necessary in the interests of justice for the Court to hear and determine the proposed appeal. |
+| (2) | It is necessary in the interests of justice for the Supreme Court to hear and determine a proposed appeal if—<br>- (a) the appeal involves a matter of general or public importance; or<br>- (b) a substantial miscarriage of justice may have occurred, or may occur unless the appeal is heard; or<br>- (c) the appeal involves a matter of general commercial significance. |
+| (3) | For the purposes of subsection (2), a significant issue relating to the Treaty of Waitangi is a matter of general or public importance. |
+| (4) | The Supreme Court must not give leave to appeal to it against an order made by the Court of Appeal on an interlocutory application unless satisfied that it is necessary in the interests of justice for the Supreme Court to hear and determine the proposed appeal before the proceeding concerned is concluded. |
+| (5) | Subsection (2) does not limit the generality of subsection (1); and subsection (3) does not limit the generality of subsection (2)(a). |
+
+<a id="DLM1843702"></a>
 
 ### 3 Notice of abandonment of appeal
 
-r 39
+[r 39](#DLM270878)
 
-![Image](199-supreme-court-rules-2004/reg_nzl_pub.2004_199_end_sch_frm.3_gph.22_v1.jpg)
+###### *In the Supreme Court of New Zealand*
 
-Diane Morcom,
+###### *R v ....*
 
-Clerk of the Executive Council.
+###### To the Registrar of the Supreme Court
 
-<a id="DLM270899"></a>
+I, \[*full name*\], having sent to the Supreme Court an application for leave to appeal against \[*set out the decision against which you are appealing*\], now give you notice that—
 
-## Explanatory note
+- 1 I do not intend further to prosecute my appeal or application; and
+- 2 as from the date of this notice, I abandon all further proceedings concerning that appeal or application.
 
-*This note is not part of the rules, but is intended to indicate their general effect.*
+Dated this \[*date*\] day of \[*month*\] \[*year*\].
 
-These rules, which come into force on 1 July 2004, govern the procedure by which applications for leave and appeals are dealt with in the Supreme Court.
+\_\_\_\_ <br>Signature
 
-The rules govern both civil and criminal proceedings.
+\*Witness to signature of \[*full name*\]—<br>Signature of witness:<br>Address:<br>Description:
 
-Rule [5](#DLM270838) provides that the Supreme Court may, in relation to any matter that arises in a case, give any directions that seem necessary for the just and expeditious resolution of the matter. Cases not covered by these rules are to be disposed of as closely as practicable in accordance with provisions of the rules covering similar cases or, in the absence of such rules, in the manner that the Court thinks best able to promote the ends of justice.
+|  |
+| --- |
+| \*Signature of the appellant or applicant must be witnessed only if the appellant or applicant signs the notice in person. |
 
-Some of the provisions in the rules are subject to any contrary direction given by the Supreme Court in a particular case.
-
-The rules include provisions to the following effect:
-
-- • a party who wishes to appeal to the Supreme Court against a decision (the **appellant**) must apply for the Supreme Court's leave for the proposed appeal within 20 working days after the decision is given:
-- • if the respondent to a proposed appeal wishes to cross-appeal, the respondent must apply for the leave of the Supreme Court for that appeal within 15 working days after service of the appellant's application for leave:
-- • the Supreme Court may allow applications to be brought out of time:
-- • every application for leave to appeal must state the specific grounds for appeal, and why, in terms of the criteria set out in section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the [Supreme Court Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md), leave should be given, and the judgment that the applicant seeks:
-- • an application for leave may be filed by delivering it to the Registry of the Supreme Court or by posting it to an address published by the Registrar. Documents other than applications for leave may be filed by faxing them to a fax number published by the Registrar or by sending them to an email address published by the Registrar:
-- • documents may be served on a party personally or at the address for service notified in the proceeding in the court appealed from or for the purposes of the appeal or, if the party has provided the appropriate information for that purpose, by post, fax, or email:
-- • any written submissions by an applicant for leave to appeal may not exceed 10 pages and must be filed within 20 working days after filing the application for leave. The submissions must set out clearly and succinctly a narrative of the facts of the case relevant to the appeal, the points of law involved, the decision to be appealed against, and the reasons why, in terms of the criteria set out in section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the [Supreme Court Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md), leave to appeal should be given:
-- • any written submissions in response, not exceeding 10 pages, must be filed by a party within 15 working days after service of the applicant's submissions on the party:
-- • if a hearing date is allocated for the application for leave, the applicant must, not later than 5 working days before that date, file 3 copies of a bundle of authorities that the applicant considers essential. If that bundle omits any authorities that the respondent considers essential, the respondent must, not later than 3 working days before that date, file 3 copies of those authorities :
-- • a notice of appeal is not required if the Court gives leave to appeal:
-- • within 15 working days after leave is given for a civil appeal, the Registrar must fix the security for costs to be paid by the appellant. This is subject to a contrary direction by the Court. The appellant must pay any security fixed not later than 10 working days after it is fixed. In the event of non-compliance, the respondent may apply for an order that the appeal be treated as abandoned:
-- • a draft of the case on appeal must be prepared by the appellant in consultation with the respondent and submitted to the Registrar for approval within 25 working days after the allocation of a hearing date or other period directed by the Court. The Registrar must advise the parties that the draft is approved or of any required changes. Within 10 working days of receipt of that advice, the appellant must file 6 copies of the case on appeal, which must be consistent with that advice and in the prescribed form:
-- • an appeal is treated as abandoned if the appellant does not, within the stipulated periods, submit the draft case on appeal for approval or file the case on appeal. The Court may, on application, extend a stipulated period or any previously extended period. However, no extension may be granted on an application that is made later than 3 months after the expiry of the relevant period:
-- • before the appeal is heard, each party must file written submissions not exceeding 30 pages. For an appellant (including a cross-appellant), the deadline for the filing of submissions is 20 working days before the hearing, and for a respondent (including an appellant responding to a cross-appeal), the deadline is 10 working days before the hearing:
-- • the appellant must, when filing the appellant's written submissions, also file 6 copies of a bundle of the authorities that the appellant considers essential. If that bundle omits any authorities that the respondent considers essential, the respondent must, when filing the respondent's written submissions, also file 6 copies of a bundle of those authorities:
-- • the judgment on an appeal must be delivered in open court by not fewer than 2 permanent Judges of the Supreme Court.
+Diane Morcom,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 30 June 2004.
+
+**Supreme Court Amendment Rules 2009**
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 30th day of March 2009
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
+
+**Rules**
+
+<a id="DLM2016201"></a>
+
+#### 1 Title
+
+These rules are the [Supreme Court Amendment Rules 2009](../2009/63-supreme-court-amendment-rules-2009.md#DLM1922300).
+
+<a id="DLM2016202"></a>
+
+#### 2 Commencement
+
+These rules come into force on 1 May 2009.
+
+<a id="DLM2016203"></a>
+
+#### 10 Transitional provision
+
+The principal rules as in force immediately before the commencement of these rules continue to apply to any appeal for which leave has been given before that commencement as if these rules (other than this rule) had not been made.
+
+Michael Webster,<br>for Clerk of the Executive Council.
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+Date of notification in *Gazette*: 2 April 2009.
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Supreme Court Rules 2004. The reprint incorporates all the amendments to the rules as at 1 May 2009, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Supreme Court Amendment Rules 2009](../2009/63-supreme-court-amendment-rules-2009.md#DLM1922300) (SR 2009/63)
