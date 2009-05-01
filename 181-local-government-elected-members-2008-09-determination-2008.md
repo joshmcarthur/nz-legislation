@@ -10,9 +10,9 @@ gazetted: "2008-07-03"
 
 # Local Government Elected Members (2008/09) Determination 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/181/en/2008-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/181/en/2009-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2008
+**Version as at:** 1 May 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -238,7 +238,7 @@ A local authority may pay allowances in accordance with rules approved by the Re
 |  |  |
 | --- | --- |
 | **Office** | **Annual salary**<br>**($)** |
-| Chair | 119,859 |
+| Chair | 119,366 |
 | Deputy Chair | 50,500 |
 | Committee Chair (6) | 50,500 |
 | Councillor | 45,500 |
@@ -284,7 +284,8 @@ A local authority may pay allowances in accordance with rules approved by the Re
 | **Office** | **Annual salary**<br>**($)** |
 | Chair | 102,426 |
 | Deputy Chair | 47,080 |
-| Committee Chair (3) | 47,080 |
+| Committee Chair (2) | 47,080 |
+| Chair, Hawke's Bay Incorporated Advisory Board | 47,080 |
 | Councillor | 42,580 |
 
 |  |  |
@@ -301,7 +302,7 @@ A local authority may pay allowances in accordance with rules approved by the Re
 
 |  |  |
 | --- | --- |
-| **Office** | **Annual salary**<br> **($)** |
+| **Office** | **Annual salary**<br>**($)** |
 | Chair | 108,653 |
 | Chair, Environment Committee | 48,471 |
 | Chair, Catchment Operations Committee/Deputy Chair, Audit, Risk and Investment Committee | 48,471 |
@@ -311,13 +312,14 @@ A local authority may pay allowances in accordance with rules approved by the Re
 | Deputy Chair, Environment and Catchment Operations Committees (2) | 31,271 |
 | Councillor | 31,271 |
 
-|  |  |
-| --- | --- |
-| **Meeting fees** | **Description** |
-| $150 | For each meeting, in accordance with Council policy as approved by the Remuneration Authority |
-| The maximum amount of meeting fees payable in accordance with this schedule to all elected councillors in respect of the period 1 July 2008 to 30 June 2009 must not exceed $16,200. |  |
-| **Chair car** |  |
-| Full private use |  |
+| **Meeting fees** |  | **Description** |
+| --- | --- | --- |
+| (a) | $150 | For each meeting, in accordance with Council policy as approved by the Remuneration Authority |
+| The maximum amount of meeting fees payable in accordance with paragraph (a) to all elected councillors in respect of the period 1 July 2008 to 30 June 2009 must not exceed $16,200. |  |  |
+| (b) | $150 | Per day, to elected councillors sitting in hearings or in deliberations for the Council's One Plan process |
+| The maximum amount of fees payable in accordance with paragraph (b) to all elected councillors in respect of the period 1 July 2008 to 30 June 2009 must not exceed $30,000. |  |  |
+| **Chair car** |  |  |
+| Full private use |  |  |
 
 |  |
 | --- |
@@ -421,9 +423,10 @@ A local authority may pay allowances in accordance with rules approved by the Re
 | --- | --- |
 | **Office** | **Annual salary**<br>**($)** |
 | Chair | 135,865 |
-| Deputy Chair with Committee Chair | 72,510 |
-| Committee Chair (5) | 69,552 |
-| Councillor | 48,438 |
+| Deputy Chair with Committee Chair | 74,001 |
+| Committee Chair (3) | 69,553 |
+| Chair, Finance, Audit, and Risk Committee | 65,001 |
+| Councillor | 51,891 |
 
 |  |
 | --- |
@@ -449,6 +452,16 @@ A local authority may pay allowances in accordance with rules approved by the Re
 | N/A |
 | **Chair car** |
 | N/A |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 **Bay of Plenty Regional Council**: amended (with effect from 27 January 2009), on 1 May 2009, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/110-local-government-elected-members-2008-09-amendment-determination-2009.md) of the Local Government Elected Members (2008/09) Amendment Determination 2009 (SR 2009/110).
+- Schedule 1 **Hawke's Bay Regional Council**: amended (with effect from 25 March 2009), on 1 May 2009, by [clause 4(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/110-local-government-elected-members-2008-09-amendment-determination-2009.md) of the Local Government Elected Members (2008/09) Amendment Determination 2009 (SR 2009/110).
+- Schedule 1 **Hawke's Bay Regional Council**: amended (with effect from 25 March 2009), on 1 May 2009, by [clause 4(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/110-local-government-elected-members-2008-09-amendment-determination-2009.md) of the Local Government Elected Members (2008/09) Amendment Determination 2009 (SR 2009/110).
+- Schedule 1 **Manawatu–Wanganui Regional Council**: amended (with effect from 1 July 2008), on 1 May 2009, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/110-local-government-elected-members-2008-09-amendment-determination-2009.md) of the Local Government Elected Members (2008/09) Amendment Determination 2009 (SR 2009/110).
+- Schedule 1 **Wellington Regional Council**: substituted (with effect from 1 March 2009), on 1 May 2009, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/110-local-government-elected-members-2008-09-amendment-determination-2009.md) of the Local Government Elected Members (2008/09) Amendment Determination 2009 (SR 2009/110).
+
+</details>
 
 <a id="DLM1402681"></a>
 
@@ -1028,39 +1041,23 @@ The Council salary and any meeting fees allocated to councillors who have been a
 | --- | --- |
 | **Office** | **Annual salary**<br>**($)** |
 | Mayor | 100,599 |
-| Deputy Mayor | 54,208 |
-| Committee Chair (5) | 47,703 |
-| Councillor | 41,481 |
-
-|  |
-| --- |
-| **Meeting fees** |
-| N/A |
-| **Mayoral car** |
-| Full private use |
-
-|  |
-| --- |
-| *Eastbourne Community Board*<br>*Petone Community Board* |
+| Deputy Mayor | 54,110 |
+| Committee Chair (5) | 47,616 |
+| Councillor | 41,406 |
+| **Meeting fees** |  |
+| N/A |  |
+| **Mayoral car** |  |
+| Full private use |  |
 
 |  |  |
 | --- | --- |
+| *Eastbourne Community Board* |  |
+| *Petone Community Board* |  |
+| *Wainuiomata Community Board* |  |
 | **Office** | **Annual salary**<br>**($)** |
-| Chair | 11,313 |
-| Deputy Chair | 8,484 |
-| Member | 6,033 |
-
-|  |
-| --- |
-| *Wainuiomata Community Board* |
-
-|  |  |
-| --- | --- |
-| **Office** | **Annual salary**<br>**($)** |
-| Chair | Nil\* |
-| Deputy Chair | 8,484 |
-| Member | 6,033 |
-| \*Position filled by councillor, no additional remuneration is payable. |  |
+| Chair | 11,292 |
+| Deputy Chair | 8,470 |
+| Member | 6,023 |
 
 |  |
 | --- |
@@ -1706,7 +1703,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 |  |  |
 | --- | --- |
 | **Meeting fees** | **Description** |
-| $134 | Per day, in accordance with Council policy as approved by the Remuneration Authority |
+| $166 | Per day, in accordance with Council policy as approved by the Remuneration Authority |
 | The maximum amount of meeting fees payable in accordance with this schedule to all elected councillors in respect of the period 1 July 2008 to 30 June 2009 must not exceed $99,926. |  |
 | **Mayoral car** |  |
 | N/A |  |
@@ -2636,6 +2633,8 @@ The Council salary and any meeting fees allocated to councillors who have been a
 - Schedule 2 **Gisborne District Council**: amended (with effect from 22 September 2008), on 5 December 2008, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/443-local-government-elected-members-2008-09-determination-2008-amendment.md) of the Local Government Elected Members (2008/09) Determination 2008 Amendment Determination (No 2) 2008 (SR 2008/443).
 - Schedule 2 **Gore District Council**: amended (with effect from 1 July 2008), on 3 October 2008, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/361-local-government-elected-members-2008-09-determination-2008-amendment.md) of the Local Government Elected Members (2008/09) Determination 2008 Amendment Determination 2008 (SR 2008/361).
 - Schedule 2 **Gore District Council**: amended (with effect from 1 July 2008), on 3 October 2008, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/361-local-government-elected-members-2008-09-determination-2008-amendment.md) of the Local Government Elected Members (2008/09) Determination 2008 Amendment Determination 2008 (SR 2008/361).
+- Schedule 2 **Hutt City Council**: substituted (with effect from 5 March 2009), on 1 May 2009, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/110-local-government-elected-members-2008-09-amendment-determination-2009.md) of the Local Government Elected Members (2008/09) Amendment Determination 2009 (SR 2009/110).
+- Schedule 2 **Ruapehu District Council**: amended (with effect from 1 July 2008), on 1 May 2009, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/110-local-government-elected-members-2008-09-amendment-determination-2009.md) of the Local Government Elected Members (2008/09) Amendment Determination 2009 (SR 2009/110).
 - Schedule 2 **Tauranga City Council**: amended (with effect from 1 July 2008), on 3 October 2008, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/361-local-government-elected-members-2008-09-determination-2008-amendment.md) of the Local Government Elected Members (2008/09) Determination 2008 Amendment Determination 2008 (SR 2008/361).
 - Schedule 2 **Waitakere City Council**: amended (with effect from 9 July 2008), on 3 October 2008, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/361-local-government-elected-members-2008-09-determination-2008-amendment.md) of the Local Government Elected Members (2008/09) Determination 2008 Amendment Determination 2008 (SR 2008/361).
 - Schedule 2 **Whangarei District Council**: substituted (with effect from 27 August 2008), on 3 October 2008, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/361-local-government-elected-members-2008-09-determination-2008-amendment.md) of the Local Government Elected Members (2008/09) Determination 2008 Amendment Determination 2008 (SR 2008/361).
@@ -2692,11 +2691,49 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 3 July 2008.
 
+**Local Government Elected Members (2008/09) Amendment Determination 2009**
+
+Pursuant to [clause 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) of Schedule 7 of the Local Government Act 2002 and to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
+
+**Determination**
+
+<a id="DLM2012695"></a>
+
+#### 1 Title
+
+This determination is the Local Government Elected Members (2008/09) Amendment Determination 2009.
+
+<a id="DLM2012696"></a>
+
+#### 2 Commencement
+
+This determination comes into force on the day after the date of its notification in the *Gazette*.
+
+<a id="DLM2012697"></a>
+
+#### 5 Schedule 2 amended
+
+(1) *Amendment(s) incorporated in the principal determination(s).*
+
+(2) *Amendment(s) incorporated in the principal determination(s).*
+
+(3) The item relating to Western Bay of Plenty District Council in [Schedule 2](#DLM1402681) has effect from 16 November 2008 to the close of 9 March 2009 as if the reference to $34,103 were a reference to $77,414.
+
+Dated at Wellington this 28th day of April 2009.
+
+<br>David Oughton,<br>Chairman.
+
+<br>A Foulkes,<br>Member.
+
+<br>M Wintringham,<br>Member.
+
+Date of notification in *Gazette*: 30 April 2009.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Local Government Elected Members (2008/09) Determination 2008. The reprint incorporates all the amendments to the determination as at 5 December 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Elected Members (2008/09) Determination 2008. The reprint incorporates all the amendments to the determination as at 1 May 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2736,6 +2773,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Government Elected Members (2008/09) Amendment Determination 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/110-local-government-elected-members-2008-09-amendment-determination-2009.md) (SR 2009/110)
 
 [Local Government Elected Members (2008/09) Determination 2008 Amendment Determination (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/443-local-government-elected-members-2008-09-determination-2008-amendment.md) (SR 2008/443)
 
