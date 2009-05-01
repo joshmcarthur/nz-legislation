@@ -9,9 +9,9 @@ assent: "1997-08-20"
 
 # Trans-Tasman Mutual Recognition Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2009-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2009-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2009
+**Version as at:** 1 May 2009
 
 **Assent:** 20 August 1997
 
@@ -1635,7 +1635,10 @@ Section [79](#DLM411370)
 - [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md), to the extent that it deals with any requirement described in section [10(2)](#DLM411288) applicable to the sale of any radioactive material (within the meaning of the [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md))
 - Animal Remedies Act 1967, to the extent that it deals with any requirement described in section [10(2)](#DLM411288) applicable to the sale of any animal remedy (within the meaning of the Animal Remedies Act 1967)
 - [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115), to the extent that it deals with any requirement described in section [10(2)](#DLM411288) applicable to the sale of any protected New Zealand object (within the meaning of the [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115))
-- [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), to the extent that it deals with any requirement described in section [10(2)](#DLM411288) applicable to the sale of any item for which a dealer's licence, firearms licence, or permit is required under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md)
+- [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), to the extent that it deals with any requirement described in [section 10(2)](#DLM411288) applicable to the sale of any item for which a dealer's licence, firearms licence, or permit is required under the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md)
+- [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411), to the extent that it deals with any requirement described in [section 10(2)](#DLM411288) applicable to the sale of—
+  - (a) any portable, unflued cabinet heater that is designed for indoor use and operates on liquefied petroleum gas (**LPG**) using an LPG gas cylinder that is self-contained within the heater:
+  - (b) any other gas appliance that operates on LPG unless the appliance has been tested and certified for safe use on universal LPG
 - [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894)
 - [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496), to the extent that it deals with any requirement described in section [10(2)](../2003/51-gambling-act-2003.md#DLM208234) applicable to the sale of a gaming machine within the meaning of that Act
 - Any law relating to quarantine, to the extent that it deals with any requirement described in section [10(2)](#DLM411288) relating to the sale of goods and does not amount to an arbitrary or unjustifiable discrimination or a disguised restriction on trade between Australia and New Zealand
@@ -1649,6 +1652,7 @@ Section [79](#DLM411370)
 
 - An item relating to the Gaming and Lotteries Act 1977 was repealed, as from 1 July 2004, by section [374](../2003/51-gambling-act-2003.md#DLM210735) Gambling Act 2003 (2003 No 51). *See* sections [376](../2003/51-gambling-act-2003.md#DLM210737) and [377](../2003/51-gambling-act-2003.md#DLM210738) of that Act for the savings and transitional provisions. See clause [2(3)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) [Gambling Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235757) (SR 2003/384).
 - The item relating to the Gambling Act 2003 was inserted, as from 1 July 2004, by section [374](../2003/51-gambling-act-2003.md#DLM210735) Gambling Act 2003 (2003 No 51). *See* sections [376](../2003/51-gambling-act-2003.md#DLM210737) and [377](../2003/51-gambling-act-2003.md#DLM210738) of that Act for the savings and transitional provisions. See clause [2(3)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) [Gambling Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235757) (SR 2003/384).
+- Schedule 2 Gas Act 1992: inserted, on 1 May 2009, by [regulation 3(2)](../../../secondary-legislation/pco-drafted/2009/71-trans-tasman-mutual-recognition-changes-to-permanent-and-special-exemptions-and.md#DLM1933806) of the Trans-Tasman Mutual Recognition (Changes to Permanent and Special Exemptions and Special Exemptions Extension) Regulations 2009 (SR 2009/71).
 - The item relating to the Antiquities Act 1975 was repealed, as from 1 November 2006, by section [35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) Protected Objects Amendment Act 2006 (2006 No 37).
 - The item relating to the Protected Objects Act 1975 was inserted, as from 1 November 2006, by section [35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) Protected Objects Amendment Act 2006 (2006 No 37).
 
@@ -1664,6 +1668,7 @@ Section [81](#DLM411372)
 
 - Schedule 3: amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Schedule 3 was amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by substituting the words “Land Transport Act 1998” for the words “Land Transport Act 1993”.
+- Schedule 2 Gas Act 1992: amended, on 1 May 2009, by [regulation 3(3)](../../../secondary-legislation/pco-drafted/2009/71-trans-tasman-mutual-recognition-changes-to-permanent-and-special-exemptions-and.md#DLM1933806) of the Trans-Tasman Mutual Recognition (Changes to Permanent and Special Exemptions and Special Exemptions Extension) Regulations 2009 (SR 2009/71).
 
 </details>
 
@@ -1685,7 +1690,7 @@ Radiocommunications (Radio) Regulations 1993, Part 5
 
 ###### Laws relating to gas appliance standards
 
-[Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411)
+[Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411), other than to the extent described in [Schedule 2](#DLM411389)
 
 <a id="DLM411399"></a>
 
@@ -1726,13 +1731,15 @@ Section [84](#DLM411375)
 
 ### 1 General
 
-This is an eprint of the Trans-Tasman Mutual Recognition Act 1997. It incorporates all the amendments to the Act as at 1 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Trans-Tasman Mutual Recognition Act 1997. It incorporates all the amendments to the Act as at 1 May 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Trans-Tasman Mutual Recognition (Changes to Permanent and Special Exemptions and Special Exemptions Extension) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/71-trans-tasman-mutual-recognition-changes-to-permanent-and-special-exemptions-and.md#DLM1933800) (SR 2009/71)
 
 Public Transport Management Act 2008 (2008 No 87): [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md)
 
