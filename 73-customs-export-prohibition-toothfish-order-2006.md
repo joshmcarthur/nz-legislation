@@ -10,9 +10,9 @@ gazetted: "2006-03-30"
 
 # Customs Export Prohibition (Toothfish) Order 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/73-customs-export-prohibition-toothfish-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/73-customs-export-prohibition-toothfish-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/73-customs-export-prohibition-toothfish-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/73/en/2008-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/73-customs-export-prohibition-toothfish-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/73-customs-export-prohibition-toothfish-order-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/73-customs-export-prohibition-toothfish-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/73/en/2009-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 July 2008
+**Version as at:** 11 May 2009
 
 Silvia Cartwright, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 The Customs Export Prohibition (Toothfish) Order 2006 is administered by the New Zealand Customs Service.
+
+<details><summary>Amendment history</summary>
+
+- Customs Export Prohibition (Toothfish) Order 2006: revoked, on 11 May 2009, by [clause 6(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/65-customs-import-prohibition-toothfish-order-2009.md) of the Customs Export Prohibition (Toothfish) Order 2009 (SR 2009/64).
+
+</details>
 
 Pursuant to [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and being of the opinion that the prohibition effected by this order is necessary in the public interest, makes the following order.
 
@@ -93,7 +99,7 @@ Date of notification in *Gazette*: 30 March 2006.
 
 ### 1 General
 
-This is a reprint of the Customs Export Prohibition (Toothfish) Order 2006. The reprint incorporates all the amendments to the Customs Export Prohibition (Toothfish) Order 2006 as at 29 July 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Customs Export Prohibition (Toothfish) Order 2006. The reprint incorporates all the amendments to the order as at 11 May 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -133,3 +139,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Customs Export Prohibition (Toothfish) Order 2009 (SR 2009/64): [clause 6(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/64-customs-export-prohibition-toothfish-order-2009.md)
