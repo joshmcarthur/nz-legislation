@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2009-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2009-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2009
+**Version as at:** 15 May 2009
 
 **Assent:** 4 August 1908
 
@@ -6685,7 +6685,7 @@ If no statement of defence has been filed in the District Court, a statement of 
 - (a) personal service:
 - (b) service at an address for service given in accordance with these rules:
 - (c) service at an address directed by the court as the address for service for the party or person:
-- (d) if the solicitor for the party or person has, under [rule 5.16](#DLM1818721), specified a post office box address, document exchange box number, fax number, or email address,—
+- (d) if the solicitor for the party or person has, under [rule 5.44(1)(e)](#DLM1818754), specified a post office box address, document exchange box number, fax number, or email address,—
   - (i) by posting the document to that post office box address; or
   - (ii) by leaving the document at a document exchange for direction to that document exchange box number; or
   - (iii) by transmitting the document electronically to that fax number or email address.
@@ -6695,6 +6695,12 @@ If no statement of defence has been filed in the District Court, a statement of 
 (3) This rule does not apply if an Act or a rule requires a special and exclusive method of service.
 
 1908 No 89 Schedule 2 r 192
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 6.1(1)(d): amended, on 15 May 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/75-high-court-amendment-rules-2009.md#DLM1933007) of the High Court Amendment Rules 2009 (SR 2009/75).
+
+</details>
 
 <a id="DLM1818815"></a>
 
@@ -11028,11 +11034,17 @@ The defendant is entitled to judgment for the excess if a counterclaim is proved
 
 #### 12.2 Judgment when there is no defence or when no cause of action can succeed
 
-(1) The court may give judgment against a defendant if the plaintiff satisfies the court that the defendant has no defence to any cause of action in the statement of claim or to a particular cause of action.
+(1) The court may give judgment against a defendant if the plaintiff satisfies the court that the defendant has no defence to a cause of action in the statement of claim or to a particular part of any such cause of action.
 
 (2) The court may give judgment against a plaintiff if the defendant satisfies the court that none of the causes of action in the plaintiff’s statement of claim can succeed.
 
 1908 No 89 Schedule 2 r 136
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 12.2(1): amended, on 15 May 2009, by [rule 5](../../../secondary-legislation/pco-drafted/2009/75-high-court-amendment-rules-2009.md#DLM1933008) of the High Court Amendment Rules 2009 (SR 2009/75).
+
+</details>
 
 <a id="DLM1819198"></a>
 
@@ -14835,26 +14847,33 @@ Despite [rule 20.6(1)(c)](#DLM1819525), the court may dispense with service on a
 
 #### 20.8 Filing notice of appeal
 
-(1) A notice of appeal must be filed in—
+(1) Subject to any contrary enactment, a notice of appeal must be filed in—
 
-- (a) the registry of the court nearest to the place where the decision appealed against was given; or
-- (b) any other registry of the court in which the parties agree that the notice of appeal may be filed.
+- (a) the registry of the court nearest to the place where the hearing took place of the matter under appeal; or
+- (b) if no hearing took place, in the registry of the court nearest to the place where the decision appealed against was given; or
+- (c) any other registry of the court in which the parties agree that the notice of appeal may be filed.
 
-(2) If subclause (1)(b) applies, the parties must endorse on, or file with, the notice of appeal a memorandum recording their agreement to the filing of the notice of appeal in the registry of the court in which it is filed.
+(2) If subclause (1)(c) applies, the parties must endorse on, or file with, the notice of appeal a memorandum recording their agreement to the filing of the notice of appeal in the registry of the court in which it is filed.
 
-(3) The court may direct as follows, in the circumstances set out in subclause (4):
+(3) The court may on application or on its own initiative in the circumstances set out in subclause (4) direct as follows:
 
 - (a) the notice of appeal must be filed in another registry of the court; or
 - (b) the documents relating to the appeal must be transferred to another registry of the court.
 
-(4) The circumstances are that, on application,—
+(4) The circumstances are that it appears to the court that—
 
-- (a) it appears to the court that a notice of appeal has been filed in the wrong registry of the court; or
-- (b) another registry of the court would be more convenient to the parties.
+- (a) a notice of appeal has been filed in the wrong registry of the court; or
+- (b) another registry of the court would be more appropriate.
 
 (5) Filing a notice of appeal in the wrong registry of the court does not invalidate an appeal.
 
 1908 No 89 Schedule 2 r 708
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 20.8: substituted, on 15 May 2009, by [rule 6](../../../secondary-legislation/pco-drafted/2009/75-high-court-amendment-rules-2009.md#DLM1933009) of the High Court Amendment Rules 2009 (SR 2009/75).
+
+</details>
 
 <a id="DLM1819528"></a>
 
@@ -22682,27 +22701,28 @@ Sealed: \[*date*\]
   - (c) there is sufficient evidence in relation to you that—
     - (i) you possess important evidentiary material; and
     - (ii) there is a real possibility that you might destroy that material, or cause it to be unavailable for use in evidence in a proceeding or anticipated proceeding before the court.
-- (2) The applicant’s undertaking as to damages is attached.
+- (2) You are required to permit the persons named or described above paragraph 4 to enter the premises described in paragraph 5 for the purpose of securing or preserving the evidentiary material listed or described in paragraph 6.
+- (3) The applicant’s undertaking as to damages is attached.
 
-###### To the following persons \[*names or description of persons directed to enter and search*\].
+###### To the following persons \[*names or description of persons authorised to enter and search*\]
 
-- (3) This order directs you to enter the premises specified in paragraph 4, and to take other steps including searching for, inspecting, or removing the things listed or described in paragraph 5, and any further steps set out in paragraph 6\*.
+- (4) This order authorises you to search for, inspect, and remove the things listed or described in paragraph 6 and to take any further steps set out in paragraph 7\*.
 
   |  |
   | --- |
   | \*Omit reference to further steps if none is authorised. |
 
-- (4) The specified premises are: \[*full address of premises*\].
-- (5) The things that may be searched for and inspected or removed are: \[*set out comprehensive list or description of these things*\].
-- (6) *Omit this paragraph if the search order does not authorise further steps*
-- The persons referred to in paragraph 3 may take the following further steps: \[*list steps*\].
-- (7) The following independent solicitors are appointed to supervise the carrying out of this order and to report to the court: \[*full names and addresses of independent solicitors*\].
-- (8) *Omit this paragraph if the court has not included this additional power.*
+- (5) The specified premises are: \[*full address of premises*\].
+- (6) The things that may be searched for and inspected or removed are: \[*set out comprehensive list or description of these things*\].
+- (7) *Omit this paragraph if the search order does not authorise further steps*
+- The persons named or described above paragraph 4 may take the following further steps: \[*list steps*\].
+- (8) The following independent solicitors are appointed to supervise the carrying out of this order and to report to the court: \[*full names and addresses of independent solicitors*\].
+- (9) *Omit this paragraph if the court has not included this additional power.*
 - The independent solicitors are also authorised to do the following things: \[*specify things*\].
 
-###### To the Respondent and the persons listed in paragraph 3:
+###### To the Respondent and the persons named or described above paragraph 4
 
-- (9) On \[*date fixed under [rule 33.6(3)](#DLM1820092)*\] the court will consider a report on the search from the independent solicitors. The applicant and the respondent and the independent solicitors are entitled to be heard on that date. The court will also consider the following:
+- (10) On \[*date fixed under [rule 33.6(3)](#DLM1820092)*\] the court will consider a report on the search from the independent solicitors. The applicant and the respondent and the independent solicitors are entitled to be heard on that date. The court will also consider the following:
   - (a) what is to happen to any goods removed from the premises or to any copies that have been made:
   - (b) how the confidentiality to which the respondent is entitled is to be maintained:
   - (c) any privilege claim:
@@ -22720,6 +22740,12 @@ Signature:
 | \*Select one. |
 
 Sealed: \[*date*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 schedule 1 form G 39: substituted, on 15 May 2009, by [rule 7](../../../secondary-legislation/pco-drafted/2009/75-high-court-amendment-rules-2009.md#DLM1933011) of the High Court Amendment Rules 2009 (SR 2009/75).
+
+</details>
 
 <a id="DLM1817650"></a>
 
@@ -27332,6 +27358,7 @@ Rule [814(2)](#DLM158334)
 - (1) The appeal will be heard (at \[*time*\] on \[*date*\]) \[**or**\] (at a time and date to be allocated by the Registrar).
 - (2) The time for the hearing is estimated to be \[*half days or days*\].
 - (3) The appeal is categorised as a category \[*type*\] proceeding for the purposes of [rule 14.3](#DLM1819228).
+- (3A) The registry in which the appeal is to proceed as determined by [rule 20.8(1)](#DLM1819527) or by any direction given under rule 20.8(3).
 - (4) The appellant must pay security in the sum of $\[*amount*\] not later than 10 working days after the conference.
 - (5) Unless detailed and specific points on appeal have been included in the notice of appeal, the appellant must file and serve, not later than 10 working days after the conference, points on appeal that clearly state the issues on appeal.
 - (6) If the appeal involves a significant issue under the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), or an issue affecting New Zealand’s international obligations or the Crown’s obligations under the Treaty of Waitangi, or an issue arising in the appeal is otherwise of significant public interest, the Judge may direct that the Solicitor-General be served with the notice of appeal, and with documents subsequently filed in the appeal.
@@ -27355,6 +27382,12 @@ Rule [814(2)](#DLM158334)
 - (12) The appellant must prepare a bundle of any authorities referred to in the submissions provided in accordance with clauses 9 and 11 that the appellant or the respondent considers ought to be produced to the court. The bundle may be produced at the hearing of the appeal or filed before the appeal is heard.
 - (13) If the appeal is to be heard by a single Judge, 1 copy of each document must be filed.
 - (14) If the appeal is to be heard by a full court, 2 copies of each document must be filed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 schedule 6 clause 3A: inserted, on 15 May 2009, by [rule 8](../../../secondary-legislation/pco-drafted/2009/75-high-court-amendment-rules-2009.md#DLM1933012) of the High Court Amendment Rules 2009 (SR 2009/75).
+
+</details>
 
 <a id="DLM1817951"></a>
 
@@ -27564,13 +27597,15 @@ then the period required or permitted for that step is the longer period.
 
 ### 1 General
 
-This is an eprint of the Judicature Act 1908. It incorporates all the amendments to the Act as at 1 February 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Judicature Act 1908. It incorporates all the amendments to the Act as at 15 May 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[High Court Amendment Rules 2009](../../../secondary-legislation/pco-drafted/2009/75-high-court-amendment-rules-2009.md#DLM1933000) (SR 2009/75)
 
 [Judicature (High Court Rules) Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) (2008 No 90)
 
