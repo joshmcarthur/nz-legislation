@@ -9,9 +9,15 @@ assent: "1992-06-15"
 
 # Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2009-05-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 May 2009
 
 **Assent:** 15 June 1992
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Health.
 
@@ -971,22 +977,16 @@ In any proceedings on an application for a compulsory treatment order, whether b
 
 <a id="DLM263045"></a>
 
-#### 25 Restriction of publication of reports of proceedings
+#### 25 Publication of reports of proceedings
 
-(1) No person shall publish any report of proceedings under this Part of this Act except with the leave of the Court that heard the proceedings.
+[Sections 11B to 11D](../1980/161-family-courts-act-1980.md#DLM2061203) of the Family Courts Act 1980 apply to the publication of a report of any proceedings under this Act—
 
-(2) A person who contravenes subsection [(1)](#DLM263045) commits an offence against this Act and is liable to a fine not exceeding $10,000.
-
-(3) Nothing in this section shall limit—
-
-- (a) The provisions of any other enactment relating to the prohibition or regulation of the publication of reports or particulars relating to judicial proceedings; or
-- (b) The power of any court to punish any contempt of court.
-
-(4) Nothing in this section shall apply to the publication of any report in any publication that is of a bona fide and relevant professional or technical nature.
+- (a) in a Family Court:
+- (b) in any other court, in which case references in those sections to the Family Court or Court must be read as references to that other court.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was substituted, as from 1 April 2000, by section [20](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM49320) Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Section 25: substituted, on 18 May 2009, by [section 4](../2008/82-mental-health-compulsory-assessment-and-treatment-amendment-act-2008.md#DLM1303707) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2008 (2008 No 82).
 
 </details>
 
@@ -3863,11 +3863,11 @@ Section [137(2)](#DLM264250)
 | 1975, No 122-The [Disabled Persons Community Welfare Act 1975](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM436789) (RS Vol 26, p 143) | By repealing section [32](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM437156). |
 | 1983, No 134-The Area Health Boards Act 1983 | By adding to section 39(2) the following paragraph:<br>- (d) A Director of Area Mental Health Services under and in accordance with the Mental Health accordance with the Mental Health (Compulsory Assessment and Treatment Act 1992.<br>By repealing so much of the Schedule as relates to the Mental Health Act 1969. |
 | 1987, No 10-The [Health Amendment Act 1987](../1987/10-health-amendment-act-1987.md#DLM101365) (RS Vol 19, p 618) | By repealing so much of Schedule [1](../1987/10-health-amendment-act-1987.md#DLM101395) as relates to the Mental Health Act 1969. |
-| 1988, No 111-The [Coroners Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md) |  |
+| 1988, No 111-The [Coroners Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md) | ***\[Repealed\]*** |
 
 <details><summary>Amendment history</summary>
 
-- The item relating to the Coroners Act 1988 was repealed, as from 1 July 2007, by section [146](../2006/38-coroners-act-2006.md#DLM378303) Coroners Act 2006 (2006 No 38).
+- Schedule 3 **Coroners Act 1988**: repealed, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 
 </details>
 
@@ -3899,3 +3899,17 @@ Section [140(2)](#DLM264254)
 | Section [193](../1971/53-armed-forces-discipline-act-1971.md#DLM404053) (as substituted by section 38 of the Armed Forces Discipline Amendment Act 1985) | By omitting from subsection [(1)(a)](../1971/53-armed-forces-discipline-act-1971.md#DLM404053) the word “committed”.<br>By repealing subsection [(2)](../1971/53-armed-forces-discipline-act-1971.md#DLM404053), and substituting the following subsection:<br>(2) If at any time while the order continues in force a certificate of clinical review is given by the responsible clinician under section 77 of the Mental Health (Compulsory Assessment and Treatment) Act 1992), or a certificate of Tribunal review is given under section 80 of that Act, that the person's mental condition no longer requires, either in the person's own interest or for the safety of the public, that he or she should not be subject to the order, the Minister of Health may direct that the person shall thereafter be held as a patient, or that the person be discharged.<br>(3) A direction that the person shall be deemed for the purposes of the Mental Health (Compulsory Assessment and Treatment) Act 1992 to be a compulsory treatment order, and the provisions of that Act shall apply accordingly<br>. |
 | Section [194](../1971/53-armed-forces-discipline-act-1971.md#DLM404059) (as substituted by section 38 of the Armed Forces Discipline Amendment Act 1985) | By omitting from subsection [(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404059) the words “psychiatric hospital as a committed”, and substituting the words “hospital as a”.<br>By inserting, after subsection [(2)](../1971/53-armed-forces-discipline-act-1971.md#DLM404059), the following subsection:<br>(2A) An order made under this section shall be deemed for the purposes of the Mental Health (Compulsory Assessment and Treatment) Act 1992 to be a compulsory treatment order, and the provisions of that Act shall apply accordingly.<br>By omitting from subsection [(3)](../1971/53-armed-forces-discipline-act-1971.md#DLM404059) the word “psychiatric”. |
 | Section [196](../1971/53-armed-forces-discipline-act-1971.md#DLM404071) | By repealing subsection [(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404071), and substituting the following subsection:<br>(1) Notwithstanding anything to the contrary in the Mental Health (Compulsory Assessment and Treatment) Act 1992, every service penal establishment in New Zealand shall be deemed to be a penal institution for the purposes of section 45 of that Act.<br>By omitting from subsection [(2)](../1971/53-armed-forces-discipline-act-1971.md#DLM404071) the word “psychiatric”.<br>By omitting from subsection [(2)](../1971/53-armed-forces-discipline-act-1971.md#DLM404071) the words “Mental Health Act 1969 as if it were a reception order made pursuant to an application under section 42 of that Act”, and substituting the words “Mental Health (Compulsory Assessment and Treatment) Act 1992 as if it were a compulsory treatment order under that Act”. |
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Mental Health (Compulsory Assessment and Treatment) Act 1992. It incorporates all the amendments to the Act as at 18 May 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Mental Health (Compulsory Assessment and Treatment) Amendment Act 2008](../2008/82-mental-health-compulsory-assessment-and-treatment-amendment-act-2008.md#DLM1303702) (2008 No 82)
