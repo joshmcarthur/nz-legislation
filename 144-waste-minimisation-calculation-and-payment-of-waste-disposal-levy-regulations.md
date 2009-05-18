@@ -1,0 +1,858 @@
+---
+title: "Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Regulations 2009"
+work: "secondary-legislation/pco-drafted/2009/144"
+number: "SR 2009/144"
+made: "2009-05-18"
+gazetted: "2009-05-21"
+---
+
+<a id="DLM2055711"></a>
+
+# Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Regulations 2009
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/144/en/2009-05-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 18th day of May 2009
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [sections 41](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154618) and [86](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154679) of the Waste Minimisation Act 2008, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister for the Environment given in accordance with those sections, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM2055715"></a>
+
+#### 1 Title
+
+These regulations are the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Regulations 2009.
+
+<a id="DLM2055716"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 1 July 2009.
+
+<a id="DLM2055717"></a>
+
+#### 3 Interpretation
+
+(1) In these regulations, unless the context requires another meaning,—
+
+**Act** means the [Waste Minimisation Act 2008](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM999800)
+
+**approved facility**, in respect of a financial year, means a disposal facility that has approval under [regulation 9](#DLM2055629) to provide an annual return for that financial year
+
+**compliant**, in relation to a weighing or measuring instrument, means the instrument complies with the requirements of the [Weights and Measures Act 1987](../../../act/public/1987/15-weights-and-measures-act-1987.md#DLM102241)
+
+**disposal** means—
+
+- (a) any deposit of waste into or onto land set apart for that purpose unless, not later than 6 months after its deposit (or any later time that the Secretary has agreed to in writing), the waste is—
+  - (i) reused or recycled; or
+  - (ii) recovered or treated on the land and removed from the land for deposit elsewhere; or
+  - (iii) removed from the land for any other reason; and
+- (b) the deliberate burning of waste to destroy it, but not to recover energy from it
+
+**disposal facility** means—
+
+- (a) a facility, including a landfill,—
+  - (i) at which waste is disposed of; and
+  - (ii) at which the waste disposed of includes household waste (meaning waste from a household that is not entirely from construction, renovation, or demolition of the house); and
+  - (iii) that operates, at least in part, as a business to dispose of waste; and
+- (b) any other facility or class of facility at which waste is disposed of that is prescribed as a disposal facility
+
+**diverted material** means any thing that is no longer required for its original purpose and, but for commercial or other waste minimisation activities, would be disposed of or discarded
+
+**diverted tonnage**, in relation to a disposal facility, has the meaning given by [regulation 11](#DLM2055631)
+
+**financial year** means a period starting on 1 July and ending on 30 June of the following year
+
+**gross tonnage**, in relation to a disposal facility, has the meaning given by [regulation 11](#DLM2055631)
+
+**levy collector**, in relation to a disposal facility, means—
+
+- (a) a person appointed in accordance with [section 40(1)(a)](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154616) of the Act to collect the levy from the operator of the facility; or
+- (b) the Secretary, if no such person has been appointed
+
+**net tonnage**, in relation to a disposal facility, means the amount calculated under [regulation 16](#DLM2055634)
+
+**operator** means the person in control of a disposal facility
+
+**waste**—
+
+- (a) means any thing disposed of or discarded; and
+- (b) includes a type of waste that is defined by its composition or source (for example, organic waste, electronic waste, or construction and demolition waste); and
+- (c) to avoid doubt, includes any component or element of diverted material, if the component or element is disposed of or discarded.
+
+(2) Unless the context requires another meaning, a term or expression that is defined in the Act and used, but not defined, in these regulations has the meaning given by the Act.
+
+### Operator of disposal facility pays levy
+
+<a id="DLM2055745"></a>
+
+#### 4 Operator of disposal facility must pay levy on waste disposed of at facility
+
+(1) Under [section 26](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154593) of the Act, a levy is imposed on waste disposed of at a disposal facility.
+
+(2) Under [section 28](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154595) of the Act,—
+
+- (a) the operator of a disposal facility must pay the levy on waste disposed of at the facility; and
+- (b) the levy must be paid to the levy collector in the manner and at the times specified in these regulations; and
+- (c) the amount of levy payable must be calculated in accordance with these regulations.
+
+<a id="DLM2055664"></a>
+
+#### 5 Rate of levy
+
+Under [section 27](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154594) of the Act, the levy is payable on the amount of waste disposed of at a disposal facility at the rate (exclusive of goods and services tax) of—
+
+- (a) $10 per tonne; or
+- (b) $10 per unit of volume that, in accordance with these regulations, is considered equivalent to a tonne.
+
+### Operator provides returns
+
+<a id="DLM2055650"></a>
+
+#### 6 Operator of disposal facility (other than approved facility) must provide monthly returns
+
+(1) This regulation applies to a disposal facility in respect of each financial year, unless the facility has approval under [regulation 9](#DLM2055629) to provide an annual return for the financial year.
+
+(2) The operator of the disposal facility must provide to the levy collector a monthly return for each month of the financial year.
+
+(3) The operator must provide the monthly return on or before the 20th day of the month after the month to which the return relates.
+
+(4) The monthly return must specify the following information for the month to which it relates:
+
+- (a) the name and site number (if applicable) of the disposal facility; and
+- (b) the full name, contact details, and client number (if applicable) of the operator; and
+- (c) the full name and contact details of the person who prepared the return (unless it was the operator); and
+- (d) the month and the year for which information is being provided; and
+- (e) the gross tonnage for the month (measured under [regulations 11](#DLM2055631) and [12](#DLM2055638)); and
+- (f) the diverted tonnage for the month (measured under [regulations 11](#DLM2055631) and [13](#DLM2055641)); and
+- (g) the net tonnage for the month (calculated under [regulation 16](#DLM2055634)).
+
+**Example**
+
+**Example**
+
+The monthly return for July is due on or before 20 August.
+
+<a id="DLM2055747"></a>
+
+#### 7 Operator of approved facility must provide annual return
+
+(1) This regulation applies to an approved facility in respect of a financial year for which the facility has approval under [regulation 9](#DLM2055629) to provide an annual return.
+
+(2) The operator of the approved facility must provide the annual return to the levy collector on or before 20 July after the end of the financial year to which the return relates.
+
+(3) The annual return must specify the following information for the financial year to which it relates:
+
+- (a) the name and site number (if applicable) of the approved facility; and
+- (b) the full name, contact details, and client number (if applicable) of the operator; and
+- (c) the full name and contact details of the person who prepared the return (unless it was the operator); and
+- (d) the dates on which the financial year started and ended; and
+- (e) the gross tonnage for the financial year (measured under [regulations 11](#DLM2055631) and [12](#DLM2055638)); and
+- (f) the diverted tonnage for the financial year (measured under [regulations 11](#DLM2055631) and [13](#DLM2055641)); and
+- (g) the net tonnage for the financial year (calculated under [regulation 16](#DLM2055634)).
+
+**Example**
+
+**Example**
+
+The annual return for the first financial year (starting on 1 July 2009 and ending on 30 June 2010) is due on or before 20 July 2010.
+
+<a id="DLM2055748"></a>
+
+#### 8 Return must include declaration
+
+(1) A return required by these regulations must include a declaration that the operator, or the authorised representative of the operator, believes that the information in the return is correct.
+
+(2) A return must be provided—
+
+- (a) electronically; or
+- (b) in writing, in which case the person giving the declaration must sign and date the declaration.
+
+<a id="DLM2055629"></a>
+
+#### 9 Request for approval to provide annual return
+
+(1) The operator of a disposal facility may, if the expected net tonnage of the facility for a financial year is 1 000 tonnes or less, make a written request to the levy collector for approval to provide an annual return for the financial year.
+
+(2) The operator must make the request on or before 20 July of the financial year for which approval is requested.
+
+(3) The request must include—
+
+- (a) the expected net tonnage of the facility for the financial year; and
+- (b) evidence of how the operator has determined the expected net tonnage.
+
+(4) The levy collector must consider the request on receiving it.
+
+(5) The levy collector may, if satisfied that the expected net tonnage of the facility for the financial year is 1 000 tonnes or less,—
+
+- (a) approve the request for the disposal facility to provide an annual return; and
+- (b) if approval is given, make its own determination of the expected net tonnage of the facility for the financial year.
+
+(6) The levy collector must, on or before 1 August of the financial year,—
+
+- (a) provide written notice of its decision to the operator; and
+- (b) if approval is given, specify the expected net tonnage of the facility as determined by the levy collector.
+
+**Example**
+
+**Example**
+
+If the operator of a disposal facility wants to provide an annual return for the first financial year (starting on 1 July 2009), it must request approval on or before 20 July 2009.
+
+The levy collector must provide written notice of its decision on or before 1 August 2009.
+
+<a id="DLM2055749"></a>
+
+#### 10 Request for extension of time to provide monthly return
+
+(1) If the operator of a disposal facility considers that it will be unable to provide a monthly return on or before the due day for the return specified in [regulation 6(3)](#DLM2055650), the operator may, in writing, request the levy collector to allow more time to provide the return.
+
+(2) The operator must make the request on or before the day that is 15 days before the due day for the return.
+
+(3) The request must state why the operator is unable to provide the return in time.
+
+(4) The levy collector must consider the request on receiving it.
+
+(5) The levy collector may, at its discretion,—
+
+- (a) allow the operator an extension of no more than 1 month; and
+- (b) if an extension is allowed, impose any conditions in relation to the return.
+
+(6) The levy collector must, on or before the day that is 5 days before the due day for the return,—
+
+- (a) provide written notice of its decision to the operator; and
+- (b) if an extension is allowed, specify the new due day for the return and any conditions imposed in relation to the return.
+
+(7) If the levy collector's written notice allows an extension,—
+
+- (a) the due day for the return becomes the new due day specified in the notice; and
+- (b) the requirement to provide the return is subject to any conditions specified in the notice.
+
+(8) To avoid doubt,—
+
+- (a) in any other case the due day for the return does not change; and
+- (b) the operator may seek only 1 extension to the due day for a specific return.
+
+**Example**
+
+**Example**
+
+The monthly return for July is due on or before 20 August.
+
+If the operator wants the due day extended, it must request an extension on or before 5 August.
+
+The levy collector must provide written notice of its decision on or before 15 August.
+
+### Operator measures gross tonnage and diverted tonnage
+
+<a id="DLM2055631"></a>
+
+#### 11 Gross tonnage and diverted tonnage must be measured
+
+(1) The operator of a disposal facility must measure, in accordance with [regulation 12](#DLM2055638) or [13](#DLM2055641),—
+
+- (a) the tonnage of waste or diverted material that enters the disposal facility (**gross tonnage**); and
+- (b) the tonnage of waste or diverted material that is reused or recycled at the disposal facility, or is removed from the facility, not later than 6 months after entering the facility (or any later time that the Secretary has agreed to in writing) (**diverted tonnage**).
+
+(2) However, subclause (1) is modified by subclauses (3) and (4).
+
+(3) The measurement of gross tonnage may exclude waste or diverted material that, immediately after entering the facility, is separated out for reuse or recycling, or for removal from the facility, as long as it would otherwise have been measured as diverted tonnage later.
+
+(4) The measurement of diverted tonnage must—
+
+- (a) include only waste or diverted material that was previously measured as gross tonnage, and not include anything else (such as anything that is not waste or diverted material or any waste or diverted material that entered the disposal facility before the commencement of these regulations); and
+- (b) include waste or diverted material that is deliberately burnt at the facility to recover energy from it (subject to paragraph (a)); but
+- (c) not include waste that is deliberately burnt at the facility to destroy it, but not to recover energy from it.
+
+<a id="DLM2055638"></a>
+
+#### 12 Gross tonnage measured by weight, volume conversion, or average tonnage
+
+(1) If there is a compliant and functioning weighbridge at a disposal facility, the gross tonnage must be measured by using the weighbridge to weigh the waste or diverted material that enters the facility.
+
+(2) In any other case, the gross tonnage must be measured by either—
+
+- (a) using any other compliant weighbridge to weigh the waste or diverted material that enters the facility; or
+- (b) using a conversion factor to convert the volume of that waste or diverted material into weight in accordance with [regulation 14](#DLM2055654).
+
+(3) Despite subclauses (1) and (2), if the operator of a disposal facility has approval for an average tonnage system under [regulation 15](#DLM2055656), the gross tonnage of waste or diverted material that enters the facility in a type of motor vehicle to which the system applies may be ascribed under that system.
+
+<a id="DLM2055641"></a>
+
+#### 13 Diverted tonnage measured by weight or volume conversion
+
+The diverted tonnage must be measured by either—
+
+- (a) using any compliant weighbridge to weigh the relevant waste or diverted material; or
+- (b) using a conversion factor to convert the volume of the relevant waste or diverted material into weight in accordance with [regulation 14](#DLM2055654).
+
+<a id="DLM2055654"></a>
+
+#### 14 Conversion of volume to weight
+
+(1) This regulation applies if the operator of a disposal facility uses a conversion factor to convert the volume of waste or diverted material into weight.
+
+(2) The tonnage of the waste or diverted material is calculated in accordance with the following formula:
+
+tonnage = assessed volume × conversion factor
+
+|  |  |
+| --- | --- |
+| where— |  |
+| assessed volume | is the volume assessed under subclause (3) |
+| conversion factor | is the conversion factor applied under subclause (4). |
+
+(3) The operator must assess the volume of the waste or diverted material by either—
+
+- (a) measuring the volume using a compliant measuring instrument; or
+- (b) estimating the volume as accurately as possible.
+
+(4) The operator must apply the conversion factor specified in the [Schedule](#DLM2055659) that the operator considers best applies to the waste or diverted material.
+
+<a id="DLM2055656"></a>
+
+#### 15 Request for approval of average tonnage system
+
+(1) The operator of a disposal facility may, in writing and at any time, request the Secretary to approve the use of an average tonnage system that ascribes a weight to waste or diverted material that enters the facility based on the type of motor vehicle it is carried in.
+
+(2) An average tonnage system may apply only to 1 or more of the following:
+
+- (a) light motor vehicles, meaning motor vehicles that have a gross vehicle mass of 3 500 kg or less:
+- (b) motor vehicles of classes MA (passenger cars), MB (forward control passenger vehicles), MC (off-road passenger vehicles), MD1 and MD2 (certain light buses), and NA (light goods vehicles) (as those classes are defined in table A of Part 2 of Land Transport Rule 33020: Fuel Consumption Information 2008):
+- (c) trailers towed by vehicles referred to in paragraph (a) or (b).
+
+(3) The operator's request must include the following:
+
+- (a) a description of each type of motor vehicle to which the average tonnage system will apply; and
+- (b) the average tonnage of waste or diverted material that has been calculated as being carried in each type of vehicle (which will be ascribed to waste or diverted material that enters the facility in that type of vehicle); and
+- (c) the extent to which the average tonnage for each type of vehicle was calculated based on measurements using a compliant weighbridge or a conversion factor; and
+- (d) evidence that the calculation of the average tonnage for each type of vehicle is based on a reasonably representative sample of the vehicles (including evidence of the number of vehicles in the sample and the period during which the sample was taken).
+
+(4) The Secretary must consider the request on receiving it.
+
+(5) The Secretary may, if satisfied that the calculation of the average tonnage for each type of vehicle is based on a reasonably representative sample of the vehicles,—
+
+- (a) approve the average tonnage system; and
+- (b) if approval is given, determine the period during which the approval applies, which must be a period of 3 years or less.
+
+(6) The Secretary must, as soon as practicable after making his or her decision,—
+
+- (a) provide written notice of the decision to the operator; and
+- (b) if approval is given, specify the period during which the approval applies.
+
+(7) The Secretary may, at any time, revoke the approval of an average tonnage system by giving written notice to the operator.
+
+(8) To avoid doubt, the description of a type of motor vehicle included in an operator's request under subclause (3)(a) need not coincide with a class of motor vehicle referred to in subclause (2).
+
+### Calculation of net tonnage
+
+<a id="DLM2055634"></a>
+
+#### 16 Calculation of net tonnage
+
+Net tonnage is calculated in accordance with the following formula:
+
+net tonnage = gross tonnage – diverted tonnage
+
+|  |  |
+| --- | --- |
+| where— |  |
+| gross tonnage | is the gross tonnage specified in an operator's monthly or annual return |
+| diverted tonnage | is the diverted tonnage specified in an operator's monthly or annual return. |
+
+### Levy payable for disposal facilities (other than approved facilities)
+
+<a id="DLM2055757"></a>
+
+#### 17 Provisions that apply to disposal facilities (other than approved facilities)
+
+[Regulations 18](#DLM2055661) to 21 apply to a disposal facility in respect of each financial year, unless the facility has approval under [regulation 9](#DLM2055629) to provide an annual return for the financial year.
+
+<a id="DLM2055661"></a>
+
+#### 18 Calculation of levy payable each month
+
+(1) The levy collector must calculate the amount of levy payable by the operator of a disposal facility for each month of the financial year.
+
+(2) The amount of levy payable for a month is calculated in accordance with the following formula:
+
+levy payable = rate of levy × net tonnage
+
+|  |  |
+| --- | --- |
+| where— |  |
+| rate of levy | is the rate of levy specified in [regulation 5](#DLM2055664) |
+| net tonnage | is the amount calculated by the levy collector under [regulation 16](#DLM2055634) from the operator's monthly return. |
+
+(3) This regulation is subject to [regulations 19](#DLM2055667) and [20](#DLM2055669).
+
+<a id="DLM2055667"></a>
+
+#### 19 Levy collector must determine if levy to be estimated
+
+(1) The levy collector must determine, for the purposes of [regulation 20](#DLM2055669), if [section 34](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154606) of the Act applies in respect of the levy payable for a month by the operator of a disposal facility.
+
+(2) The levy collector must make its determination—
+
+- (a) upon receiving the operator's monthly return for the month; or
+- (b) after the due day for the return, if the levy collector does not receive the return on or before that day.
+
+(3) [Section 34](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154606) of the Act states that it applies if the levy collector considers that an amount of levy payable by an operator under [section 28](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154595) of the Act cannot be accurately calculated because the operator—
+
+- (a) did not provide records or information in accordance with any prescribed requirement; or
+- (b) provided records or information that the levy collector considers, on reasonable grounds, to be incomplete or incorrect.
+
+<a id="DLM2055669"></a>
+
+#### 20 Estimation of amount of levy payable
+
+(1) If the levy collector determines, under [regulation 19](#DLM2055667), that [section 34](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154606) of the Act applies in respect of any levy payable by an operator for a month, the levy collector may estimate the amount of levy payable in accordance with this regulation.
+
+(2) The levy collector must provide the operator with an initial estimate of the levy payable for the month on or before the fifth day after the due day for the month's return.
+
+(3) The levy collector must make the final estimate of the levy payable for the month in time for it to be specified in the invoice required by [regulation 21](#DLM2055673) (which must be provided to the operator on or before the 15th day after the due day for the month's return).
+
+(4) In making the final estimate, the levy collector must consider any relevant information provided by the operator in response to the initial estimate.
+
+(5) In making the initial estimate or the final estimate, the levy collector must—
+
+- (a) use the methodology that the levy collector considers to be best; and
+- (b) consider the best information available to the levy collector.
+
+(6) The information available to the levy collector may include, for example,—
+
+- (a) the operator's return for the previous month; or
+- (b) the operator's return for the same month of a previous financial year; or
+- (c) the average amount of levy payable by the operator for each month in a previous financial year; or
+- (d) any information held by the Secretary on waste disposal in New Zealand.
+
+<a id="DLM2055673"></a>
+
+#### 21 Levy collector must provide invoice to operator
+
+(1) The levy collector must provide an invoice to the operator of a disposal facility for the levy payable for each month.
+
+(2) The levy collector must provide the invoice on or before the 15th day after the due day for the month's return.
+
+(3) If the levy collector has not estimated the amount of levy payable for the month in accordance with [regulation 20](#DLM2055669), the invoice must specify the amount calculated under [regulation 18](#DLM2055661) as the amount payable.
+
+(4) If the levy collector has estimated the amount of levy payable for the month in accordance with [regulation 20](#DLM2055669), the invoice must specify the amount of the final estimate under regulation 20 as the amount payable and include a written demand for that amount.
+
+**Example**
+
+**Example**
+
+The operator of a disposal facility must pay the levy for July.
+
+If the operator provides a monthly return, on or before 20 August, that allows the amount of levy payable for July to be accurately calculated, the levy collector must provide an invoice for that amount to the operator on or before 4 September.
+
+If the operator does not provide such a return on or before 20 August, the levy collector must, on or before 25 August, provide the operator with an initial estimate of the amount of levy payable for July. The levy collector must then make a final estimate of the amount, and provide an invoice for that amount to the operator, on or before 4 September.
+
+### Levy payable for approved facilities
+
+<a id="DLM2055760"></a>
+
+#### 22 Provisions that apply to approved facilities
+
+[Regulations 23](#DLM2055678) to 27 apply only to an approved facility in respect of a financial year for which the facility has approval under [regulation 9](#DLM2055629) to provide an annual return.
+
+<a id="DLM2055678"></a>
+
+#### 23 Calculation of levy payable each month
+
+(1) The levy collector must calculate the amount of levy payable by the operator of an approved facility for each month of the financial year.
+
+(2) The amount of levy payable for a month is calculated in accordance with the following formula:
+
+|  |  |
+| --- | --- |
+| levy payable = rate of levy × | expected net tonnage |
+| 12 |  |
+
+|  |  |
+| --- | --- |
+| where— |  |
+| rate of levy | is the rate of levy specified in [regulation 5](#DLM2055664) |
+| expected net tonnage | is the expected net tonnage of the facility for the financial year as specified by the levy collector under [regulation 9(6)](#DLM2055629). |
+
+<a id="DLM2055694"></a>
+
+#### 24 Levy collector must provide invoice to operator
+
+(1) The levy collector must provide an invoice to the operator of an approved facility for the levy payable for each month.
+
+(2) The levy collector must provide the invoice on or before the fifth day of the second month after the month for which the levy is payable.
+
+(3) The invoice must specify the amount calculated under [regulation 23](#DLM2055678) as the amount of levy payable for the month.
+
+**Example**
+
+**Example**
+
+The operator of an approved facility must pay the levy for July.
+
+The levy collector must provide an invoice for the levy on or before 5 September.
+
+<a id="DLM2055686"></a>
+
+#### 25 Levy collector must determine if levy to be estimated
+
+(1) The levy collector must determine, for the purposes of [regulation 26](#DLM2055684), if [section 34](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154606) of the Act applies in respect of the levy payable for a financial year by the operator of an approved facility.
+
+(2) The levy collector must make its determination—
+
+- (a) upon receiving the operator's annual return for the financial year; or
+- (b) after the due day for the return (which is 20 July after the end of the financial year), if the levy collector does not receive the return on or before that day.
+
+(3) [Section 34](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154606) of the Act states that it applies if the levy collector considers that an amount of levy payable by an operator under [section 28](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154595) of the Act cannot be accurately calculated because the operator—
+
+- (a) did not provide records or information in accordance with any prescribed requirement; or
+- (b) provided records or information that the levy collector considers, on reasonable grounds, to be incomplete or incorrect.
+
+<a id="DLM2055684"></a>
+
+#### 26 Estimation of amount of levy payable
+
+(1) If the levy collector determines, under [regulation 25](#DLM2055686), that [section 34](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154606) of the Act applies in respect of any levy payable by an operator for a financial year, the levy collector may estimate the amount of levy payable in accordance with this regulation.
+
+(2) The levy collector must provide the operator with an initial estimate of the levy payable for the financial year on or before 25 July after the financial year.
+
+(3) The levy collector must provide the operator with a final estimate of the levy payable for the financial year on or before 5 August after the financial year.
+
+(4) In making the final estimate, the levy collector must consider any relevant information provided by the operator in response to the initial estimate.
+
+(5) In making the initial estimate or the final estimate, the levy collector must—
+
+- (a) use the methodology that the levy collector considers to be best; and
+- (b) consider the best information available to the levy collector.
+
+(6) The information available to the levy collector may include, for example,—
+
+- (a) the operator's annual returns for previous financial years; or
+- (b) the operator's monthly returns for previous financial years; or
+- (c) any information held by the Secretary on waste disposal in New Zealand.
+
+<a id="DLM2055696"></a>
+
+#### 27 Levy collector must reconcile levy payable
+
+(1) The levy collector must ensure that the operator of an approved facility is ultimately invoiced for the correct amount of levy for the financial year.
+
+(2) If the levy collector has not estimated the amount of levy payable for the financial year in accordance with [regulation 26](#DLM2055684), the correct amount of levy for the financial year is calculated in accordance with the following formula:
+
+levy payable = rate of levy × net tonnage
+
+|  |  |
+| --- | --- |
+| where— |  |
+| rate of levy | is the rate of levy specified in [regulation 5](#DLM2055664) |
+| net tonnage | is the amount calculated by the levy collector under [regulation 16](#DLM2055634) from the operator's annual return. |
+
+(3) If the levy collector has estimated the amount of levy payable for the financial year in accordance with [regulation 26](#DLM2055684), the correct amount of levy for the financial year is the amount of the final estimate under regulation 26.
+
+(4) The levy collector may issue any invoices or credit notes, or increase or reduce the amount of levy payable under any other invoice, to ensure that the correct amount of levy is paid.
+
+(5) An invoice may specify a due day for payment that is no earlier than 1 month after the day on which the invoice is issued.
+
+(6) An invoice or credit note that includes the amount of the final estimate under [regulation 26](#DLM2055684) must include a written demand for that amount.
+
+(7) If, on issuing a credit note to the operator, the levy collector will owe money to the operator, the levy collector must reimburse that money when issuing the credit note.
+
+**Example**
+
+**Example**
+
+The operator of an approved facility must pay the levy for the first financial year (starting on 1 July 2009 and ending on 30 June 2010).
+
+The operator pays monthly invoices based on the expected net tonnage for the financial year.
+
+But the levy collector must ensure that the operator is ultimately invoiced for the correct amount of levy for the financial year.
+
+If the operator provides an annual return, on or before 20 July 2010, that allows the amount of levy payable for the financial year to be accurately calculated, the levy collector then determines if that amount is more or less than the total of the operator's monthly payments for the financial year.
+
+If the operator does not provide such a return on or before 20 July 2010, the levy collector must, on or before 25 July 2010, provide the operator with an initial estimate of the amount of levy payable for the financial year. The levy collector must then provide a final estimate of the amount on or before 5 August 2010. The levy collector then determines if that amount is more or less than the total of the operator's monthly payments for the financial year.
+
+### Payment of levy by all disposal facilities
+
+<a id="DLM2055764"></a>
+
+#### 28 Payment of invoices for levy
+
+(1) The operator of a disposal facility must pay the amount of levy specified as payable in an invoice provided by the levy collector.
+
+(2) The amount of levy specified in an invoice provided under [regulation 21](#DLM2055673) or [24](#DLM2055694) must be paid on or before the 20th day of the third month after the month for which the levy is payable.
+
+(3) The amount of levy specified in an invoice provided under [regulation 27](#DLM2055696) or [29](#DLM2055698) must be paid on or before the due day specified in the invoice.
+
+**Example**
+
+**Example**
+
+The operator of a disposal facility must pay the levy for July on or before 20 October.
+
+<a id="DLM2055698"></a>
+
+#### 29 Correction of levy payable
+
+(1) This regulation applies if the levy collector determines that the operator of a disposal facility has, at any time, been issued an invoice or credit note under [regulation 21](#DLM2055673), [27](#DLM2055696), or [31](#DLM2055702), or under this regulation, for an incorrect amount (because, for example, the information in the operator's return was incorrect or the levy collector miscalculated the levy payable).
+
+(2) However, this regulation does not apply in relation to an invoice provided under [regulation 21](#DLM2055673) or [27](#DLM2055696) for an amount of levy that was estimated in accordance with [regulation 20](#DLM2055669) or [26](#DLM2055684).
+
+(3) The levy collector must ensure that the operator is ultimately invoiced for the correct amount of levy.
+
+(4) The levy collector may issue any invoices or credit notes, or increase or reduce the amount of levy payable under any other invoice, to ensure that the correct amount of levy is paid.
+
+(5) An invoice may specify a due day for payment that is no earlier than 1 month after the day on which the invoice is issued.
+
+(6) If, on issuing a credit note to the operator, the levy collector will owe money to the operator, the levy collector must reimburse that money when issuing the credit note.
+
+<a id="DLM2055765"></a>
+
+#### 30 Request for extension of time to pay levy
+
+(1) If the operator of a disposal facility considers that it will be unable to pay the levy on or before the due day for payment specified in regulation 28, the operator may, in writing, request the levy collector to allow more time to pay the levy.
+
+(2) The operator must make the request on or before the day that is 15 days before the due day for payment.
+
+(3) The request must state why the operator is unable to pay the levy in time.
+
+(4) The levy collector must consider the request on receiving it.
+
+(5) The levy collector may, at its discretion,—
+
+- (a) allow the operator an extension of no more than 1 month; and
+- (b) if an extension is allowed, impose any conditions in relation to the payment.
+
+(6) The levy collector must, on or before the day that is 5 days before the due day for payment,—
+
+- (a) provide written notice of its decision to the operator; and
+- (b) if an extension is allowed, specify the new due day for payment and any conditions imposed in relation to the payment.
+
+(7) If the levy collector's written notice allows an extension,—
+
+- (a) the due day for payment becomes the new due day specified in the notice; and
+- (b) the requirement to make the payment is subject to any conditions specified in the notice.
+
+(8) To avoid doubt,—
+
+- (a) in any other case the due day for payment does not change; and
+- (b) the operator may seek only 1 extension to the due day for a specific payment.
+
+**Example**
+
+**Example**
+
+The levy for July is due on or before 20 October.
+
+If the operator wants the due day extended, it must request an extension on or before 5 October.
+
+The levy collector must provide written notice of its decision on or before 15 October.
+
+<a id="DLM2055702"></a>
+
+#### 31 Interest on unpaid levy
+
+(1) The levy collector must provide an invoice or invoices to the operator of a disposal facility for interest that, in accordance with [section 35](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154607) of the Act, becomes payable on any levy that is not paid on or before the due day for payment.
+
+(2) The operator must immediately pay the interest specified in an invoice provided under subclause (1).
+
+<a id="DLM2055766"></a>
+
+#### 32 Method of paying levy
+
+The operator of a disposal facility must pay the levy to the levy collector by—
+
+- (a) cheque; or
+- (b) electronic funds transfer; or
+- (c) another method agreed with the levy collector.
+
+<a id="DLM2055767"></a>
+
+#### 33 Request for refund of levy money
+
+(1) The operator of a disposal facility may make a written request to the levy collector for a refund of levy money it has paid if, when the levy money was paid, the Secretary had waived, under [section 29](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154596) of the Act, the requirement to pay that levy money.
+
+(2) The request must include evidence that subclause (1) applies to the levy money.
+
+(3) The levy collector must, if satisfied that subclause (1) applies to the levy money, arrange for the Secretary to refund the levy money to the operator.
+
+(4) To avoid doubt, this regulation does not affect any right of an operator to be reimbursed money that it paid to the levy collector, but that was never due as a levy (and so was not actually paid as levy money).
+
+### Records and information for all disposal facilities
+
+<a id="DLM2055769"></a>
+
+#### 34 Operator must keep records
+
+(1) The operator of a disposal facility must keep the original records of the following matters for each individual measurement of the tonnage of waste or diverted material that makes up gross tonnage or diverted tonnage for the facility:
+
+- (a) the tonnage of the waste or diverted material as measured; and
+- (b) whether the tonnage was measured by—
+  - (i) weighing it using a weighbridge at the facility; or
+  - (ii) weighing it using a weighbridge not at the facility; or
+  - (iii) using a conversion factor to convert volume into weight; or
+  - (iv) ascribing an average tonnage under an average tonnage system; and
+- (c) the date the waste or diverted material entered the facility or, in the case of an approved facility, the date or the period during which the waste or diverted material entered the facility; and
+- (d) the date and time the tonnage of the waste or diverted material was measured; and
+- (e) if the tonnage of the waste or diverted material was weighed using a weighbridge not at the facility, the weighbridge ticket issued for that weighbridge and the registration plate details of the motor vehicle that carried the waste or diverted material to the facility; and
+- (f) if the tonnage of the waste or diverted material was measured using a conversion factor to convert volume into weight,—
+  - (i) the volume of the waste or diverted material as assessed; and
+  - (ii) whether the volume was assessed by measuring it (using a compliant measuring instrument) or by estimating it; and
+  - (iii) the conversion factor applied to the waste or diverted material; and
+- (g) if the tonnage of the waste or diverted material was ascribed under an average tonnage system, the type of motor vehicle in which the waste or diverted material was carried.
+
+(2) The operator of a disposal facility must keep records of the following matters for each month:
+
+- (a) the amount of levy the operator paid to the levy collector for the month; and
+- (b) any monthly return provided for the month.
+
+(3) The operator of a disposal facility must keep records of the following matters for each financial year:
+
+- (a) the details of any average tonnage system that had approval under [regulation 15](#DLM2055656) during any part of the financial year; and
+- (b) any annual return provided for the financial year; and
+- (c) any request made under [regulation 9](#DLM2055629) for approval to provide an annual return for the financial year (including the facility's expected net tonnage for the financial year and evidence of how the operator determined that tonnage).
+
+<a id="DLM2055770"></a>
+
+#### 35 Operator must provide records and information
+
+(1) The levy collector or the Secretary may, in writing, request from the operator of a disposal facility—
+
+- (a) any records these regulations require the operator to keep; or
+- (b) any other records or information to enable the amount of levy payable by the operator to be accurately calculated.
+
+(2) The operator must provide the records and information to the levy collector or the Secretary (as the case may be) as soon as is reasonably practicable after receiving the request.
+
+(3) The records and information must be provided in writing.
+
+<a id="DLM2055771"></a>
+
+#### 36 Notice of date on which to cease being operator
+
+(1) The operator of a disposal facility must give written notice to the levy collector of the date on which it is to cease being the operator of the facility.
+
+(2) The notice must be given on or before the day that is 10 days before that date.
+
+<a id="DLM2055772"></a>
+
+#### 37 Records must be retained for 7 years
+
+Records required by these regulations must be retained for at least 7 years after payment of the levy to which the records relate.
+
+### Secretary pays levy money to territorial authorities
+
+<a id="DLM2055774"></a>
+
+#### 38 Secretary must pay share of levy money to territorial authorities each quarter
+
+(1) Under [section 31](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154599) of the Act,—
+
+- (a) the Secretary must pay each territorial authority a share of the total levy money collected in respect of a financial year; and
+- (b) the territorial authority's share of the total levy money for that financial year is calculated under [section 31(2)](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154599) of the Act.
+
+(2) The Secretary must pay a territorial authority its share of levy money for a financial year by quarterly payments on 20 January, 20 April, 20 July, and 20 October.
+
+(3) The quarterly share to be paid to a territorial authority on each date is calculated using the following formula:
+
+|  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| quarterly share | = | (levy collected − levy refunded) |  | <br>× | district’s population |
+|  | 2 |  | total population |  |  |
+
+|  |  |
+| --- | --- |
+| where— |  |
+| levy collected | is the levy money collected in respect of that financial year during the 3-month period ending on the day that is 1 month before the day on which the payment is to be made |
+| levy refunded | is the levy money refunded in respect of that financial year during the 3-month period ending on the day that is 1 month before the day on which the payment is to be made |
+| district’s population | has the same meaning as in [section 31(2)](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154599) of the Act |
+| total population | has the same meaning as in [section 31(2)](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154599) of the Act. |
+
+(4) However,—
+
+- (a) the Secretary may reduce payments by retaining levy money in accordance with [section 33](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154604) of the Act; and
+- (b) the Secretary may increase or reduce payments so that a territorial authority ultimately receives the share calculated under [section 31(2)](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154599) of the Act (less any amounts retained under [section 33](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM1154604) of the Act) if levy money is received or refunded in respect of any financial year other than the year for which shares are being paid; and
+- (c) in subclause (3), the levy collected for the first quarterly payment on 20 January 2010, in respect of the first financial year (starting on 1 July 2009), includes any levy money collected before the first 3-month collection period (starting on 21 September 2009 and ending on 20 December 2009).
+
+(5) The Secretary must pay the territorial authority by—
+
+- (a) cheque; or
+- (b) electronic funds transfer; or
+- (c) another method agreed with the territorial authority.
+
+**Example**
+
+**Example**
+
+The district of a particular territorial authority has 1/10th of the total population.
+
+$200,000 of levy money is collected, in respect of the financial year starting on 1 July 2009, during the period from 21 September to 20 December 2009 (and no levy money is refunded).
+
+On 20 January 2010, the Secretary must pay the territorial authority $10,000 ($200,000/2 × 1/10).
+
+### General provisions
+
+<a id="DLM2055776"></a>
+
+#### 39 Due day on non-working day
+
+If these regulations provide that a thing must or may be done on a particular day or within a limited period of time, and that day or the last day of that period is not a working day (as defined by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999), the thing may be done on the next working day.
+
+<a id="DLM2055777"></a>
+
+#### 40 Requirement for writing may be met electronically
+
+If these regulations provide that something must or may be done in writing, it may be done electronically in accordance with the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md).
+
+<a id="DLM2055659"></a>
+
+## Schedule Conversion factors for volume-to-weight calculations
+
+[r 14](#DLM2055654)(4)
+
+| **Type of waste or diverted material** | **Description of waste or diverted material** | **Conversion factor** |
+| --- | --- | --- |
+| Waste or material in rubbish bags or carried in cars | Small loads (0.5 cubic metres or less) of uncompacted general waste or material, including bags of domestic and commercial refuse<br>*or*<br>Waste, or material, for diversion that is similar in density to loose and uncompacted recyclable containers, such as cans and plastic bottles | 0.130 tonnes (130 kg)/cubic metre |
+| Uncompacted general waste or material | Larger loads (more than 0.5 cubic metres) of uncompacted waste or material from residential, commercial, industrial, construction and demolition (excluding cleanfill), and landscaping activities<br>*or*<br>Waste, or material, for diversion that is similar in density to timber or uncompacted cardboard and paper | 0.200 tonnes (200 kg)/cubic metre |
+| Compacted waste or material | Waste or material carried in a compacted state (including in kerbside collection compactors, stationary compactors, and front-end loaders) and compacted bulk waste or material from transfer stations<br>*or*<br>Waste, or material, for diversion that is similar in density to whole glass bottles and loose light-gauge scrap metal | 0.320 tonnes (320 kg)/cubic metre |
+| High-density waste or material | Waste or material composed of materials with a specific gravity greater than 1.0 (for example, concrete and masonry rubble, clay, soil, slags, sludges (including biosolids), ash, foundry sand, pomace (fruit pulp), and abattoir waste)<br>*or*<br>Waste, or material, for diversion that is similar in density to crushed glass | 1.500 tonnes (1 500 kg)/cubic metre |
+
+<br>Michael Webster,<br>for Clerk of the Executive Council.
+
+<a id="DLM2055780"></a>
+
+## Explanatory note
+
+*This note is not part of the regulations, but is intended to indicate their general effect.*
+
+These regulations are made under the [Waste Minimisation Act 2008](../../../act/public/2008/89-waste-minimisation-act-2008.md#DLM999800), which imposes a levy on waste disposed of at a disposal facility. The operator of the disposal facility must pay the levy.
+
+The regulations say how the levy must be calculated and paid. Operators are required to keep records and provide records and information so that amounts of levy can be calculated. The regulations also say how the Secretary for the Environment must pay territorial authorities their share of the levy money received.
+
+The operator of a disposal facility must provide the levy collector with monthly returns, unless the levy collector has approved the facility to provide an annual return. The returns contain information about the waste disposed of at the facility, including—
+
+- the gross tonnage, meaning the tonnage of waste or diverted material that enters the disposal facility; and
+- the diverted tonnage, meaning the tonnage of waste or diverted material that is reused or recycled at the disposal facility, or is removed from the facility, not later than 6 months after entering the facility (or any later time that the Secretary has agreed to in writing); and
+- the net tonnage, meaning the gross tonnage minus the diverted tonnage.
+
+The regulations say how operators must measure the gross tonnage and diverted tonnage.
+
+The levy is payable monthly. The amount of levy payable is ultimately based on a disposal facility's net tonnage. In certain situations where an operator does not provide an accurate return, the amount of levy payable is determined by the levy collector's estimate.
+
+An operator may seek an extension of time to pay an amount of levy.
+
+Levy money will be refunded to an operator only if, when the levy money was paid, the Secretary had already waived the requirement to pay it.
+
+These regulations come into force on 1 July 2009.
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+Date of notification in *Gazette*: 21 May 2009.
+
+These regulations are administered by the Ministry for the Environment.
