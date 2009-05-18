@@ -9,9 +9,9 @@ assent: "1988-03-12"
 
 # Protection of Personal and Property Rights Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2008-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2009-05-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 September 2008
+**Version as at:** 18 May 2009
 
 **Assent:** 12 March 1988
 
@@ -1265,9 +1265,9 @@ shall be a charge upon the property, but so that no right of sale during the lif
 
 <a id="DLM127087"></a>
 
-#### 65 Appointment of barrister or solicitor by Court
+#### 65 Appointment of barrister or solicitor by Court or Registrar
 
-(1) On an application for the exercise of the Court's jurisdiction under this Act, a Court shall appoint a barrister or solicitor to represent the person in respect of whom the application is made, unless the Court is satisfied that the person has retained or will retain a barrister or solicitor.
+(1) On an application for the exercise of the Court's jurisdiction under this Act, a Court or the Registrar of a Court must appoint a barrister or solicitor to represent the person in respect of whom the application is made, unless the Court or the Registrar is satisfied that the person has retained or will retain a barrister or solicitor.
 
 (2) So far as may be practicable, it shall be the duty of the barrister or solicitor appointed under subsection [(1)](#DLM127087) of this section to—
 
@@ -1276,7 +1276,7 @@ shall be a charge upon the property, but so that no right of sale during the lif
   - (i) Makes the least restrictive intervention possible in the life of the person in respect of whom the application is made, having regard to the degree of incapacity or incompetence of that person; and
   - (ii) Enables or encourages the person in respect of whom the application is made to develop and exercise such capacity or competence that the person may have to the greatest extent possible.
 
-(3) Without limiting anything in the preceding provisions of this section, in respect of any application for the exercise of the Court's jurisdiction under this Act, a Court may appoint a barrister or solicitor to assist the Court.
+(3) Without limiting anything in the preceding provisions of this section, in respect of any application for the exercise of the Court's jurisdiction under this Act, a Court may appoint , or direct the Registrar of the Court to appoint, a barrister or solicitor to assist the Court.
 
 (4) A barrister or solicitor appointed under this section may call any person as a witness in the proceedings, and may cross-examine witnesses called by any party to the proceedings or by the person in respect of whom the application is made or by the Court.
 
@@ -1293,6 +1293,10 @@ shall be a charge upon the property, but so that no right of sale during the lif
 
 <details><summary>Amendment history</summary>
 
+- Section 65 heading: amended, on 18 May 2009, by [section 4(1)](../2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md#DLM1304107) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
+- Section 65(1): amended, on 18 May 2009, by [section 4(2)(a)](../2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md#DLM1304107) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
+- Section 65(1): amended, on 18 May 2009, by [section 4(2)(b)](../2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md#DLM1304107) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
+- Section 65(3): amended, on 18 May 2009, by [section 4(3)](../2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md#DLM1304107) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
 - The original subsection (5) was amended, as from 1 July 1989, by section [86(1)](../1989/44-public-finance-act-1989.md#DLM163175) Public Finance Act 1989 (1989 No 44) by substituting the word “public” for the words “the Consolidated Account from”.
 - Subsection (5) was substituted, as from 1 July 1994, by section 7 Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 - The previous subsection (5)(b) was amended, as from 1 July 1995, by section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Bank Account operated by the Department for Courts” for the words “Bank Account”.
@@ -1427,9 +1431,12 @@ The Family Court Judge who presides over a pre-hearing conference shall be entit
 
 #### 76 Court may call for report on person
 
-(1) On an application for the exercise of the Court's jurisdiction under this Act, a Court may, if it is satisfied that it is necessary for the proper disposition of the application, request any person whom it considers qualified to do so to prepare a medical, psychiatric, psychological, or other report on the person in respect of whom the application is made.
+(1) On an application for the exercise of the Court’s jurisdiction under this Act, a Court may, if it is satisfied that it is necessary for the proper disposition of the application,—
 
-(2) In deciding whether or not to request a report under subsection [(1)](#DLM127504) of this section, a Court may ascertain and have regard to the wishes of the parties and of the person in respect of whom the application is made.
+- (a) request any person whom it considers qualified to do so to prepare a medical, psychiatric, psychological, or other report on the person in respect of whom the application is made; or
+- (b) direct the Registrar of the Court to request any person whom the Registrar considers qualified to do so to prepare a medical, psychiatric, psychological, or other report on the person in respect of whom the application is made.
+
+(2) In deciding whether or not to request a report or make a direction under subsection [(1)](#DLM127504) of this section, a Court may ascertain and have regard to the wishes of the parties and of the person in respect of whom the application is made.
 
 (3) A copy of any report obtained under this section shall be given by the Registrar of the Court to—
 
@@ -1451,6 +1458,8 @@ The Family Court Judge who presides over a pre-hearing conference shall be entit
 
 <details><summary>Amendment history</summary>
 
+- Section 76(1): substituted, on 18 May 2009, by [section 5(1)](../2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md#DLM1304108) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
+- Section 76(2): amended, on 18 May 2009, by [section 5(2)](../2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md#DLM1304108) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
 - Subsection (5) was substituted, and subsection (5A) was inserted, as from 1 July 1994, by section 8 Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 - The previous subsection (5)(b) was amended, as from 1 July 1995, by section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words “Bank Account operated by the Department for Courts” for the words “Bank Account”.
 - Subsection (5)(b) was substituted, as from 3 June 1998, by section [3](../1998/58-protection-of-personal-and-property-rights-amendment-act-1998.md#DLM426830) Protection of Personal and Property Rights Amendment Act 1998 (1998 No 58). *See* section [5](../1998/58-protection-of-personal-and-property-rights-amendment-act-1998.md#DLM426832) of that Act as to the transitional provision relating to appeals from the Family Court to the High Court.
@@ -1485,43 +1494,57 @@ In any proceedings under this Act, whether by way of hearing in the first instan
 
 <a id="DLM127511"></a>
 
-#### 79 Proceedings not open to public
+#### 79 Attendance at hearings
 
-(1) No person shall be present during the hearing of any proceedings under this Act except the following:
+(1) The following persons may attend a hearing of an application under this Act:
 
-- (a) Officers of the Court:
-- (b) Parties to the proceedings and their barristers and solicitors:
-- (c) The person in respect of whom the application is made and the barrister or solicitor representing that person:
-- (d) Any barrister or solicitor appointed pursuant to section [65(3)](#DLM127087) of this Act to assist the Court:
-- (e) Witnesses:
-- (f) Any other person whom the Judge permits to be present.
+- (a) officers of the Court:
+- (b) parties to the proceedings:
+- (c) lawyers representing parties to the proceedings:
+- (d) the person in respect of whom the application is made:
+- (e) the lawyer representing the person in respect of whom the application is made:
+- (f) a barrister or solicitor appointed under [section 65(3)](#DLM127087) to assist the Court:
+- (g) witnesses:
+- (h) accredited news media reporters:
+- (i) persons whom the Judge permits to be present as support persons for any person described in paragraphs (b) and (d):
+- (j) any other person whom the Judge permits to be present.
 
-(2) Any witness shall leave the courtroom if asked to do so by the Judge.
+(2) The Family Court Judge must agree to a request under subsection (1)(i) unless the Judge considers there is a good reason why the named support persons should not be permitted to be present.
 
-(3) Nothing in this section shall limit any other power of the Court to hear proceedings in private or to exclude any person from the Court.
+(3) No support persons may help a party conduct his or her case.
+
+(4) If, during a hearing, the Family Court Judge requests a person of any of the following kinds to leave the courtroom, the person must do so:
+
+- (a) a witness:
+- (b) an accredited news media reporter:
+- (c) a support person whom the Judge permitted to be present under subsection (1)(i).
+
+(5) Nothing in this section limits any other power of the Court—
+
+- (a) to hear proceedings in private; or
+- (b) to permit a McKenzie friend to be present; or
+- (c) to exclude any person from the Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 79: substituted, on 18 May 2009, by [section 6](../2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md#DLM1304109) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
+
+</details>
 
 <a id="DLM127512"></a>
 
-#### 80 Restriction of publication of reports of proceedings
+#### 80 Publication of reports of proceedings
 
-(1) No person shall publish any report of proceedings under this Act except with the leave of the Court that heard the proceedings.
+[Sections 11B to 11D](../1980/161-family-courts-act-1980.md#DLM2061203) of the Family Courts Act 1980 apply to the publication of a report of any proceedings under this Act—
 
-(2) Every person who contravenes subsection [(1)](#DLM127512) of this section commits an offence against this Act and is liable on summary conviction,—
+- (a) in a Family Court:
+- (b) in any other court, in which case references in those sections to the Family Court or Court must be read as references to that other court.
 
-- (a) In the case of an individual, to imprisonment for a term not exceeding 3 months, or to a fine not exceeding $500:
-- (b) In the case of a body corporate, to a fine not exceeding $2,500.
+<details><summary>Amendment history</summary>
 
-(3) Nothing in this section shall limit—
+- Section 80: substituted, on 18 May 2009, by [section 7](../2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md#DLM1304111) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
 
-- (a) The provisions of any other enactment relating to the prohibition or regulation of the publication of reports or particulars relating to judicial proceedings; or
-- (b) The power of any court to punish any contempt of court.
-
-(4) Nothing in this section shall apply to the publication of any report in any publication that—
-
-- (a) Is of a bona fide professional or technical nature; and
-- (b) Is intended for circulation among—
-  - (i) Members of the legal or medical professions, officers of the Public Service, psychologists, or social welfare workers; or
-  - (ii) Members of any group that is engaged, otherwise than for commercial gain, in the provision of services and facilities for the welfare of persons in relation to whom the Court has jurisdiction in accordance with section [6](#DLM126577) or section [25](#DLM127004) of this Act.
+</details>
 
 <a id="DLM127513"></a>
 
@@ -3021,13 +3044,15 @@ Section [116](#DLM128107)
 
 ### 1 General
 
-This is an eprint of the Protection of Personal and Property Rights Act 1988. It incorporates all the amendments to the Protection of Personal and Property Rights Act 1988 as at 25 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Protection of Personal and Property Rights Act 1988. It incorporates all the amendments to the Act as at 18 May 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Protection of Personal and Property Rights Amendment Act 2008](../2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md#DLM1304102) (2008 No 84)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
