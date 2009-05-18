@@ -9,9 +9,9 @@ assent: "1981-01-21"
 
 # Family Courts Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2009-05-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2009
+**Version as at:** 18 May 2009
 
 **Assent:** 21 January 1981
 
@@ -161,7 +161,16 @@ Every District Court shall have a division, to be known as the Family Court.
 
 (1) Family Court proceedings shall be conducted in such a way as to avoid unnecessary formality.
 
-(2) Neither Judges sitting in Family Courts, nor counsel appearing in such Courts, shall wear wigs or gowns.
+(2) A Judge sitting in a Family Court may wear a gown, but must not wear a wig.
+
+(3) A lawyer appearing in a Family Court must not wear a gown or a wig.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(2): substituted, on 18 May 2009, by [section 6](../2008/78-family-courts-amendment-act-2008.md#DLM1302211) of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 10(3): added, on 18 May 2009, by [section 6](../2008/78-family-courts-amendment-act-2008.md#DLM1302211) of the Family Courts Amendment Act 2008 (2008 No 78).
+
+</details>
 
 <a id="DLM42279"></a>
 
@@ -200,6 +209,131 @@ Every District Court shall have a division, to be known as the Family Court.
 - Second section 11(1)(gd): inserted, on 20 September 2007, by [section 4](../2007/56-family-courts-amendment-act-2007.md#DLM968268) of the Family Courts Amendment Act 2007 (2007 No 56).
 - Subsection (1A) was inserted, as from 1 July 1992, by 2(2) Family Courts Amendment Act 1991 (1991 No 66).
 - Subsection (1A) was repealed, as from 1 February 2002, by section [64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) Property (Relationships) Amendment Act 2001 (2001 No 5).
+
+</details>
+
+<a id="DLM2061202"></a>
+
+#### 11A Attendance at hearings
+
+(1) Unless the Act under which proceedings are brought provides otherwise, the only persons who may attend a hearing of proceedings in a Family Court are as follows:
+
+- (a) officers of the Court:
+- (b) parties to the proceedings:
+- (c) lawyers representing parties to the proceedings:
+- (d) witnesses:
+- (e) accredited news media reporters:
+- (f) persons whom the Family Court Judge permits to be present as support persons for a party on a request by that party:
+- (g) any other persons whom the Family Court Judge permits to be present.
+
+(2) The Family Court Judge must agree to a request under subsection (1)(f) unless the Judge considers there is a good reason why the named support persons should not be permitted to be present.
+
+(3) No support persons may help a party conduct his or her case.
+
+(4) If, during a hearing, the Family Court Judge requests a person of any of the following kinds to leave the courtroom, the person must do so:
+
+- (a) a witness:
+- (b) an accredited news media reporter:
+- (c) a support person whom the Judge permitted to be present under subsection (1)(f).
+
+(5) Nothing in this section limits any other power of the Court—
+
+- (a) to hear proceedings in private; or
+- (b) to permit a McKenzie friend to be present; or
+- (c) to exclude any person from the Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 11A: inserted, on 18 May 2009, by [section 7](../2008/78-family-courts-amendment-act-2008.md#DLM1302212) of the Family Courts Amendment Act 2008 (2008 No 78).
+
+</details>
+
+<a id="DLM2061203"></a>
+
+#### 11B Publication of reports of proceedings
+
+(1) Any person may publish a report of proceedings in a Family Court.
+
+(2) Subsection (1) is subject to subsection (3).
+
+(3) A person may not, without the leave of the Court, publish a report of proceedings in a Family Court that includes identifying information where—
+
+- (a) a person under the age of 18 years—
+  - (i) is the subject of the proceedings; or
+  - (ii) is a party to the proceedings; or
+  - (iii) is an applicant in the proceedings; or
+  - (iv) is referred to in the proceedings; or
+- (b) a vulnerable person—
+  - (i) is the subject of the proceedings; or
+  - (ii) is a party to the proceedings; or
+  - (iii) is an applicant in the proceedings.
+
+(4) However, subsection (3) does not apply to—
+
+- (a) a report of proceedings in a publication that—
+  - (i) is genuinely of a professional or technical nature (including a publication that is intended for circulation among members of the legal or medical professions, officers of the Public Service, psychologists, counsellors, mediators, or social workers); and
+  - (ii) does not include the name of—
+    - (A) any person under the age of 18 years who is the subject of the proceedings, or who is referred to in the proceedings:
+    - (B) any vulnerable person who is the subject of the proceedings:
+    - (C) any parties or applicants in the proceedings where subsubparagraph (A) or (B) applies:
+    - (D) any school that a person who is the subject of proceedings under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) is or was attending, or any other particulars likely to lead to the identification of that school:
+- (b) a publication of statistical information relating to the proceedings.
+
+(5) The Court may grant leave under subsection (3) with or without conditions.
+
+(6) Every person who contravenes this section commits an offence against this Act and is liable on summary conviction,—
+
+- (a) in the case of an individual, either to imprisonment for a term not exceeding 3 months, or to a fine not exceeding $2,000:
+- (b) in the case of a body corporate, to a fine not exceeding $10,000.
+
+(7) Subsection (6) does not limit the power of a court to punish any contempt of Court.
+
+(8) This section is subject to any other enactment relating to the publication or regulation of the publication of reports or particulars of a Family Court proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Section 11B: inserted, on 18 May 2009, by [section 7](../2008/78-family-courts-amendment-act-2008.md#DLM1302212) of the Family Courts Amendment Act 2008 (2008 No 78).
+
+</details>
+
+<a id="DLM2061204"></a>
+
+#### 11C Meaning of identifying information
+
+(1) For the purposes of [section 11B](#DLM2061203), **identifying information** means information relating to proceedings that includes any name or particulars likely to lead to the identification of any of the following persons:
+
+- (a) a party to the proceedings:
+- (b) an applicant in the proceedings:
+- (c) a person who is the subject of the proceedings:
+- (d) a person who is related to, or associated with, a person referred to in paragraphs (a) to (c) or who is, or may be, in any other way concerned in the matter to which the proceedings relate (for example, a support person for a party).
+
+(2) For the purposes of [section 11B](#DLM2061203) in relation to proceedings under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), **identifying information** also includes the name or particulars likely to lead to the identification of any school that a person the subject of the proceedings is or was attending.
+
+<details><summary>Amendment history</summary>
+
+- Section 11C: inserted, on 18 May 2009, by [section 7](../2008/78-family-courts-amendment-act-2008.md#DLM1302212) of the Family Courts Amendment Act 2008 (2008 No 78).
+
+</details>
+
+<a id="DLM2061207"></a>
+
+#### 11D Meaning of vulnerable person
+
+For the purposes of [section 11B](#DLM2061203), **vulnerable person** means—
+
+- (a) a person in respect of whom a Family Court has jurisdiction under [Part 1](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126575) or [3](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127002) of the Protection of Personal and Property Rights Act 1988:
+- (b) a person in respect of whom a personal order has been made under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
+- (c) a person subject to a property order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
+- (d) a donor of an enduring power of attorney who is involved in proceedings under [Part 9](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Protection of Personal and Property Rights Act 1988:
+- (e) a person who is a proposed patient, patient, or restricted patient within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175):
+- (f) a person who has applied to a Family Court for the issue of a declaration under section 28 of the Births, Deaths, and Marriages Registration Act 1995:
+- (g) a person who is a proposed care recipient or care recipient within the meaning of the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577):
+- (h) a person who has applied for a protection order under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), or in respect of whom a protection order has been made under that Act:
+- (i) a person whom the Court considers likely for any other reason to be particularly susceptible to any adverse consequences associated with the publication of a report of the proceedings that contains identifying information.
+
+<details><summary>Amendment history</summary>
+
+- Section 11D: inserted, on 18 May 2009, by [section 7](../2008/78-family-courts-amendment-act-2008.md#DLM1302212) of the Family Courts Amendment Act 2008 (2008 No 78).
 
 </details>
 
@@ -268,7 +402,7 @@ Notwithstanding anything in section [11](#DLM42279) of this Act, a District Cour
 (2) Rules made under subsection [(1)](#DLM42296) may—
 
 - (a) apply (with or without modification) specified District Courts rules to proceedings in a Family Court, or proceedings of a particular kind or description in a Family Court:
-- (b) prescribe the amount of any fees payable by or to any person in respect of proceedings in a Family Court:
+- (b) *\[Repealed\]*
 - (c) prescribe the form and contents of documents:
 - (d) prescribe any forms that are necessary for the purposes of this Act or any specified Act, or authorise any specified person or persons to prescribe or approve forms, and require the use of such forms:
 - (e) prescribe 1 or more methods for serving documents:
@@ -299,10 +433,69 @@ Notwithstanding anything in section [11](#DLM42279) of this Act, a District Cour
 <details><summary>Amendment history</summary>
 
 - Section 16A was inserted, as from 13 September 2002, by section [5](../2000/65-family-courts-amendment-act-2000.md#DLM76829) Family Courts Amendment Act 2000 (2000 No 65). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/254-family-courts-amendment-act-commencement-order-2002.md#DLM142935) [Family Courts Amendment Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/254-family-courts-amendment-act-commencement-order-2002.md#DLM142930) (SR 2002/254).
+- Section 16A(2)(b): repealed, on 18 May 2009, by [section 8](../2008/78-family-courts-amendment-act-2008.md#DLM1302220) of the Family Courts Amendment Act 2008 (2008 No 78).
 - Section 16A(4)(b): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Subsection (4)(da) was inserted, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102).
 - Subsection (4)(i) was amended, as from 1 July 2005, by section [151](../2004/90-care-of-children-act-2004.md#DLM317988) Care of Children Act 2004 (2004 No 90) by substituting the expression “Care of Children Act 2004” for the expression “Guardianship Act 1968”.
 - Subsection (4)(l) was amended, as from 13 September 2002, by section [64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) Property (Relationships) Amendment Act 2001 (2001 No 5) by substituting the expression “Property (Relationships) Act 1976” for the expression “Matrimonial Property Act 1976”. *See* section [64(7)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of that Act as to this amendment coming into force on the date that the [Family Courts Amendment Act 2000](../2000/65-family-courts-amendment-act-2000.md#DLM76812) (2000 No 65) comes into force.
+
+</details>
+
+<a id="DLM2061227"></a>
+
+#### 16B Regulations
+
+(1) The Governor-General may, from time to time, by Order in Council, make regulations for all or any of the following purposes:
+
+- (a) prescribing fees payable in respect of proceedings, or intended proceedings, in a Family Court:
+- (b) in order to promote access to justice, empowering Registrars or Deputy Registrars of Family Courts to waive, reduce, or postpone the payment of a fee required in connection with a proceeding or an intended proceeding, or to refund, in whole or in part, such a fee that has already been paid, if satisfied on the basis of criteria specified under paragraph (c) that—
+  - (i) the person otherwise responsible for payment of the fee is unable to pay or absorb the fee in whole or in part; or
+  - (ii) unless one or more of those powers are exercised in respect of a proceeding that concerns a matter of genuine public interest, the proceeding is unlikely to be commenced or continued:
+- (c) prescribing, for the purposes of the exercise of a power under paragraph (b), the criteria—
+  - (i) for assessing a person’s ability to pay a fee; and
+  - (ii) for identifying proceedings that concern matters of genuine public interest:
+- (d) empowering Registrars or Deputy Registrars of Family Courts to postpone the payment of a fee pending the determination of—
+  - (i) an application for the exercise of a power specified in paragraph (b); or
+  - (ii) an application for review under [section 16C](#DLM2061228):
+- (e) providing for the postponement of the payment of a fee, including (without limitation) providing—
+  - (i) for the recovery of the fee after the expiry of the period of postponement; and
+  - (ii) for restrictions to apply (after the expiry of the period of postponement and so long as the fee remains unpaid) on the steps that may be taken in the proceedings in respect of which the fee is payable:
+- (f) providing for the manner in which an application for the exercise of a power specified in paragraph (b) or (d) is to be made, including, without limitation, requiring such an application to be in a form approved for the purpose by the chief executive of the Ministry of Justice:
+- (g) prescribing the qualifications required to be held by persons appointed as Senior Family Court Registrars.
+
+(2) No fee is payable for an application for the exercise of a power specified in subsection (1)(b) or (d).
+
+<details><summary>Amendment history</summary>
+
+- Section 16B: inserted, on 18 May 2009, by [section 9](../2008/78-family-courts-amendment-act-2008.md#DLM1302221) of the Family Courts Amendment Act 2008 (2008 No 78).
+
+</details>
+
+<a id="DLM2061228"></a>
+
+#### 16C Reviews of decisions of Registrars concerning fees
+
+(1) Any person who is aggrieved by a decision of a Registrar or Deputy Registrar under regulations made under [section 16B(1)(b)](#DLM2061227) may apply to a Family Court Judge for a review of that decision.
+
+(2) An application under subsection (1) may be made within—
+
+- (a) 20 working days after the date on which the applicant is notified of the decision of the Registrar or Deputy Registrar; or
+- (b) any further time that the Judge allows on application made for that purpose either before or after the expiration of that period.
+
+(3) The application may be made informally.
+
+(4) The review—
+
+- (a) must be conducted by rehearing; and
+- (b) may be dealt with on the papers, unless the Judge decides otherwise.
+
+(5) The Judge may confirm, modify, or reverse the decision.
+
+(6) No fee is payable for an application under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 16C: inserted, on 18 May 2009, by [section 9](../2008/78-family-courts-amendment-act-2008.md#DLM1302221) of the Family Courts Amendment Act 2008 (2008 No 78).
 
 </details>
 
@@ -350,13 +543,15 @@ Section [17](#DLM43501)
 
 ### 1 General
 
-This is an eprint of the Family Courts Act 1980. It incorporates all the amendments to the Act as at 24 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Family Courts Act 1980. It incorporates all the amendments to the Act as at 18 May 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Family Courts Amendment Act 2008](../2008/78-family-courts-amendment-act-2008.md#DLM1302200) (2008 No 78)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
