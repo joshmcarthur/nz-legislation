@@ -9,9 +9,9 @@ assent: "1955-10-27"
 
 # Adoption Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2009-05-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2009
+**Version as at:** 18 May 2009
 
 **Assent:** 27 October 1955
 
@@ -732,9 +732,55 @@ An adoption order may be made under this Act on the application of any person, w
 
 <a id="DLM293314"></a>
 
-#### 22 Applications not to be heard in open Court
+#### 22 Attendance at hearings
 
-No application under this Act shall be heard or determined in open Court, and no report of proceedings under this Act shall be published except by leave of the Court which heard the proceedings.
+(1) The following persons may attend a hearing of an application under this Act:
+
+- (a) officers of the Court:
+- (b) parties to the proceedings:
+- (c) lawyers representing parties to the proceedings:
+- (d) a social worker who furnished a report under [section 10](#DLM293162):
+- (e) accredited news media reporters:
+- (f) persons whom the Judge permits to be present as support persons for a party on the request of that party:
+- (g) any other persons whom the Judge permits to be present.
+
+(2) No other person may attend a hearing of an application under this Act.
+
+(3) The Judge must agree to a request under subsection (1)(f) unless the Judge considers there is a good reason why the named support persons should not be permitted to be present.
+
+(4) No support persons may help an applicant conduct his or her case.
+
+(5) If, during a hearing, the Judge requests a person of any of the following kinds to leave the courtroom, the person must do so:
+
+- (a) an accredited news media reporter:
+- (b) a support person whom the Judge permitted to be present under subsection (1)(f).
+
+(6) Nothing in this section limits any other power of the Court—
+
+- (a) to hear proceedings in private; or
+- (b) to permit a McKenzie friend to be present; or
+- (c) to exclude any person from the Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 22: substituted, on 18 May 2009, by [section 4](../2008/73-adoption-amendment-act-2008.md#DLM1230109) of the Adoption Amendment Act 2008 (2008 No 73).
+
+</details>
+
+<a id="DLM2059000"></a>
+
+#### 22A Publication of reports of proceedings
+
+[Sections 11B to 11D](../1980/161-family-courts-act-1980.md#DLM2061203) of the Family Courts Act 1980 apply to the publication of a report of any proceedings under this Act—
+
+- (a) in a Family Court:
+- (b) in any other court, in which case references in those sections to the Family Court or Court must be read as references to that other court.
+
+<details><summary>Amendment history</summary>
+
+- Section 22A: inserted, on 18 May 2009, by [section 4](../2008/73-adoption-amendment-act-2008.md#DLM1230109) of the Adoption Amendment Act 2008 (2008 No 73).
+
+</details>
 
 <a id="DLM293315"></a>
 
@@ -963,12 +1009,14 @@ Section [30](#DLM293343)
 
 ### 1 General
 
-This is an eprint of the Adoption Act 1955. It incorporates all the amendments to the Act as at 24 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Adoption Act 1955. It incorporates all the amendments to the Act as at 18 May 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Adoption Amendment Act 2008](../2008/73-adoption-amendment-act-2008.md#DLM1230100) (2008 No 73)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
