@@ -10,17 +10,23 @@ gazetted: "2003-05-22"
 
 # Commodity Levies (Non-Proprietary and Uncertified Herbage Seeds) Order 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/105-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/105-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/105-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/105/en/2003-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/105-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/105-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/105-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/105/en/2009-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 May 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This order is administered in the Ministry of Agriculture and Forestry.
 
-<a id="DLM190326"></a>
+<details><summary>Amendment history</summary>
 
-## Preamble
+- Commodity Levies (Non-Proprietary and Uncertified Herbage Seeds) Order 2003: revoked, on 19 May 2009, by [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Commodity Levies Act 1990 (1990 No 127).
 
-At Wellington this 19th day of May 2003
+</details>
 
-Pursuant to section [4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the [Commodity Levies Act 1990](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM226673), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the Commodity Levies Act 1990, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
 <a id="DLM190329"></a>
 
@@ -73,7 +79,7 @@ In this order, unless the context otherwise requires,—
   - (ii) red clovers:
   - (iii) white clovers
 
-**levy** means the levy imposed by clause [4](#DLM190355)
+**levy** means the levy imposed by [clause 4](#DLM190355)
 
 **levy money** means money paid or payable under this order as levy
 
@@ -82,7 +88,7 @@ In this order, unless the context otherwise requires,—
 - (a) means a period of 12 months beginning on 1 January and ending on 31 December; and
 - (b) includes the period beginning on 9 June 2003 and ending on 31 December 2003
 
-**mediator** means a person appointed under clause [21](#DLM190373); and, in relation to a dispute, means a mediator appointed to resolve that dispute
+**mediator** means a person appointed under [clause 21](#DLM190373); and, in relation to a dispute, means a mediator appointed to resolve that dispute
 
 **uncertified seed** means seed that, on being tested by a collection agent, is categorised by that agent as uncertified seed; but excludes seed described on testing as a variety or cultivar protected by a grant of plant variety rights under the [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md).
 
@@ -144,16 +150,16 @@ The maximum rate of levy for each line of leviable seed is 5% of the farm sale v
 - (a) the Herbage Seed Subsection's newsletter; or
 - (b) 1 or more newspapers circulating in the main growing areas.
 
-(3) Despite subclause [(1)](#DLM190361), the rates of levy for the levy year beginning on 9 June 2003 and ending on 31 December 2003 are—
+(3) Despite subclause (1), the rates of levy for the levy year beginning on 9 June 2003 and ending on 31 December 2003 are—
 
 - (a) the rates fixed before the commencement of this order by the executive of the Herbage Seed Subsection for, that period of time; or
-- (b) if no rates are fixed under paragraph [(a)](#DLM190361), the rates that applied immediately before the commencement of this order.
+- (b) if no rates are fixed under paragraph (a), the rates that applied immediately before the commencement of this order.
 
 <a id="DLM190362"></a>
 
 #### 11 Rate if no rate fixed before beginning of levy year
 
-If Federated Farmers does not fix the actual rate of levy for any line of leviable seed before the beginning of a levy year, the levy for that year for that line must be paid at the rate last fixed under clause [10](#DLM190361).
+If Federated Farmers does not fix the actual rate of levy for any line of leviable seed before the beginning of a levy year, the levy for that year for that line must be paid at the rate last fixed under [clause 10](#DLM190361).
 
 <a id="DLM190363"></a>
 
@@ -193,9 +199,9 @@ As soon as is practicable after fixing the rates of levy for a levy year, Federa
 - (a) the quantities of each line of seed tested by the collection agent in that month; and
 - (b) the name and contact details of the collection agent.
 
-(2) The records required by subclause [(1)](#DLM190366) must be retained for at least 2 years after the end of the levy year to which they relate.
+(2) The records required by subclause (1) must be retained for at least 2 years after the end of the levy year to which they relate.
 
-(3) Subclause [(1)](#DLM190366) does not require a grower to make or retain a nil record for any month.
+(3) Subclause (1) does not require a grower to make or retain a nil record for any month.
 
 <a id="DLM190367"></a>
 
@@ -207,7 +213,7 @@ As soon as is practicable after fixing the rates of levy for a levy year, Federa
 - (b) the rate at which the levy was calculated for each line of seed; and the amount of levy money paid by the collection agent to Federated Farmers for each line of seed; and
 - (d) the collection fee deducted by the collection agent from each payment of levy money to Federated Farmers.
 
-(2) The records required by subclause [(1)](#DLM190367) must be retained for at least 2 years after the end of the levy year to which they relate.
+(2) The records required by subclause (1) must be retained for at least 2 years after the end of the levy year to which they relate.
 
 <a id="DLM190368"></a>
 
@@ -222,7 +228,7 @@ As soon as is practicable after fixing the rates of levy for a levy year, Federa
   - (ii) the person who paid it; and
 - (d) how levy money paid to Federated Farmers was spent.
 
-(2) The records required by subclause [(1)](#DLM190368) must be retained for at least 2 years after the end of the levy year to which they relate.
+(2) The records required by subclause (1) must be retained for at least 2 years after the end of the levy year to which they relate.
 
 <a id="DLM190369"></a>
 
@@ -233,15 +239,15 @@ As soon as is practicable after fixing the rates of levy for a levy year, Federa
 - (a) under, or because of, this order; or
 - (b) under the [Commodity Levies Act 1990](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM226673) in relation to this order.
 
-(2) Subclause [(1)](#DLM190369) does not affect or prevent—
+(2) Subclause(1) does not affect or prevent—
 
-- (a) the production of records or accounts under section [17(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227345) of the [Commodity Levies Act 1990](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM226673); or
-- (b) the production of any statement under section [25](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227355) of the [Commodity Levies Act 1990](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM226673); or
+- (a) the production of records or accounts under [section 17(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227345) of the Commodity Levies Act 1990; or
+- (b) the production of any statement under [section 25](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227355) of the Commodity Levies Act 1990; or
 - (c) the giving of evidence in any legal proceedings taken—
   - (i) under, or in relation to, this order; or
   - (ii) in relation to this order, under, or in relation to, the [Commodity Levies Act 1990](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM226673).
 
-(3) Subclause [(1)](#DLM190369) does not prevent Federated Farmers from—
+(3) Subclause (1) does not prevent Federated Farmers from—
 
 - (a) disclosing or using any information (not being information relating to an identifiable person) for statistical or research purposes; or
 - (b) disclosing or using any information with the consent of every identifiable person to whom it relates.
@@ -258,7 +264,7 @@ As soon as is practicable after fixing the rates of levy for a levy year, Federa
 
 #### 20 Remuneration of persons conducting compliance audits
 
-A person appointed as an auditor under section [15](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227341) of the [Commodity Levies Act 1990](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM226673) must be remunerated by Federated Farmers at a rate determined by the Minister of Agriculture after consultation with Federated Farmers.
+A person appointed as an auditor under [section 15](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227341) of the Commodity Levies Act 1990 must be remunerated by Federated Farmers at a rate determined by the Minister of Agriculture after consultation with Federated Farmers.
 
 <a id="DLM190372"></a>
 
@@ -278,7 +284,7 @@ A person appointed as an auditor under section [15](../../../act/public/1990/127
 (3) The mediator's appointment ends if—
 
 - (a) the parties to the dispute resolve it by agreement; or
-- (b) the mediator resolves the dispute under clause [28](#DLM190380).
+- (b) the mediator resolves the dispute under [clause 28](#DLM190380).
 
 <a id="DLM190374"></a>
 
@@ -336,7 +342,7 @@ Every party to the dispute, and every representative of a party allowed by the m
 - (a) the mediator has organised and presided at a conference of the parties, but the dispute has not been resolved; or
 - (b) the mediator believes that the parties are unlikely to resolve the dispute, whether or not they confer directly.
 
-(2) If subclause [(1)](#DLM190380) applies, the mediator must give each of the parties written notice of the mediator's decision and the reasons for the decision.
+(2) If subclause (1) applies, the mediator must give each of the parties written notice of the mediator's decision and the reasons for the decision.
 
 (3) The parties must comply with the decision of the mediator.
 
@@ -344,7 +350,7 @@ Every party to the dispute, and every representative of a party allowed by the m
 
 #### 29 Appeal to District Court
 
-(1) A party to the dispute who is dissatisfied with the decision made by a mediator under clause [28](#DLM190380) may appeal to a District Court against the decision.
+(1) A party to the dispute who is dissatisfied with the decision made by a mediator under [clause 28](#DLM190380) may appeal to a District Court against the decision.
 
 (2) The appeal must be brought by the filing of a notice of appeal within 28 days after the making of the decision concerned, or within any longer time a District Court Judge allows.
 
@@ -365,11 +371,9 @@ Every party to the dispute, and every representative of a party allowed by the m
 
 (1) The Commodity Levies (Non-Proprietary and Uncertified Herbage Seeds) Order 1997 (SR 1997/108) is revoked.
 
-(2) Despite subclause [(1)](#DLM190382), amounts of levy that became payable to Federated Farmers under the Commodity Levies (Non-Proprietary and Uncertified Herbage Seeds) Order 1997 before the commencement of this order continue to be due and payable as if that order had not been revoked.
+(2) Despite subclause (1), amounts of levy that became payable to Federated Farmers under the Commodity Levies (Non-Proprietary and Uncertified Herbage Seeds) Order 1997 before the commencement of this order continue to be due and payable as if that order had not been revoked.
 
-Marie Shroff,
-
-Clerk of the Executive Council.
+Marie Shroff,<br>Clerk of the Executive Council.
 
 <a id="DLM190384"></a>
 
@@ -383,8 +387,22 @@ The levy is payable to Federated Farmers of New Zealand Incorporated (**Federate
 
 The order revokes and replaces the Commodity Levies (Non-Proprietary and Uncertified Herbage Seeds) Order 1997.
 
-Section [13](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the [Commodity Levies Act 1990](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM226673) provides that a commodity levy order, unless earlier revoked, expires 6 years after it is made.
+[Section 13](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Commodity Levies Act 1990 provides that a commodity levy order, unless earlier revoked, expires 6 years after it is made.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 22 May 2003.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Commodity Levies (Non-Proprietary and Uncertified Herbage Seeds) Order 2003. It incorporates all the amendments to the order as at 19 May 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Commodity Levies Act 1990 (1990 No 127): [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338)
