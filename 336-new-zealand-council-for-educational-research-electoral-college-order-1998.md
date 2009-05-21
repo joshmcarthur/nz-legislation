@@ -2,6 +2,7 @@
 title: "New Zealand Council for Educational Research (Electoral College) Order 1998"
 work: "secondary-legislation/pco-drafted/1998/336"
 number: "SR 1998/336"
+made: "1998-11-02"
 gazetted: "1998-11-05"
 ---
 
@@ -9,11 +10,23 @@ gazetted: "1998-11-05"
 
 # New Zealand Council for Educational Research (Electoral College) Order 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/336-new-zealand-council-for-educational-research-electoral-college-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/336-new-zealand-council-for-educational-research-electoral-college-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/336-new-zealand-council-for-educational-research-electoral-college-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/336/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/336-new-zealand-council-for-educational-research-electoral-college-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/336-new-zealand-council-for-educational-research-electoral-college-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/336-new-zealand-council-for-educational-research-electoral-college-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/336/en/2009-05-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 May 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This order is administered in the Ministry of Education.
 
-PURSUANT to section [21(2)](../../../act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md#DLM407060) of the [New Zealand Council for Educational Research Act 1972](../../../act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md#DLM407019), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council and on the recommendation of the Minister of Education, makes the following order.
+<details><summary>Amendment history</summary>
+
+- New Zealand Council for Educational Research (Electoral College) Order 1998: revoked, on 21 May 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/92-new-zealand-council-for-educational-research-electoral-college-order-2009.md) of the New Zealand Council for Educational Research (Electoral College) Order 2009 (SR 2009/92).
+
+</details>
+
+PURSUANT to [section 21(2)](../../../act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md#DLM407060) of the [New Zealand Council for Educational Research Act 1972](../../../act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md#DLM407019), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council and on the recommendation of the Minister of Education, makes the following order.
 
 <a id="DLM263756"></a>
 
@@ -47,7 +60,7 @@ The following people, holders of particular offices, and people nominated by spe
 - (15) One person nominated by the Association of University Staff of New Zealand Inc:
 - (16) One person nominated by the Association of Staff in Tertiary Education:
 - (17) One person nominated by Te Matawhanui (the Maori University Kaimahi Association):
-- (18) One person nominated by each Institute of Educational Research established pursuant to section [33(1)(f)](../../../act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md#DLM407084) of the [New Zealand Council for Educational Research Act 1972](../../../act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md#DLM407019):
+- (18) One person nominated by each Institute of Educational Research established pursuant to [section 33(1)(f)](../../../act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md#DLM407084) of the New Zealand Council for Educational Research Act 1972:
 - (19) One person nominated by the Independent Schools Council:
 - (20) One person nominated by Community Learning Aotearoa/New Zealand:
 - (21) One person nominated by the New Zealand Maori Council:
@@ -81,7 +94,7 @@ The following people, holders of particular offices, and people nominated by spe
 
 #### 3 Changes of name
 
-Every reference in clause [2](#DLM263757) to a body that changed its name after the commencement of the Educational Research (Electoral College) Order 1994 (footnote: SR 1994/284) or that changes its name after the commencement of this order is to be read as a reference to that body under its name for the time being.
+Every reference in [clause 2](#DLM263757) to a body that changed its name after the commencement of the Educational Research (Electoral College) Order 1994 (footnote: SR 1994/284) or that changes its name after the commencement of this order is to be read as a reference to that body under its name for the time being.
 
 <a id="DLM263766"></a>
 
@@ -104,3 +117,17 @@ This order, which comes into force on 8 December 1998, prescribes the membership
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 5 November 1998.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the New Zealand Council for Educational Research (Electoral College) Order 1998. It incorporates all the amendments to the order as at 21 May 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+New Zealand Council for Educational Research (Electoral College) Order 2009 (SR 2009/92): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/92-new-zealand-council-for-educational-research-electoral-college-order-2009.md)
