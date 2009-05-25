@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2008-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2009-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2008
+**Version as at:** 25 May 2009
 
 **Assent:** 26 July 1989
 
@@ -5009,28 +5009,69 @@ Section [86](#DLM163175)
 
 ## Schedule 2 Enactments repealed
 
-Section [87](#DLM163176)
+[Section 87](#DLM163176)
 
-- 1940, No 30—The Finance Act (No 4) 1940. (RS Vol 2, p 488.)
-- 1956, No 63—The Local Authorities Loans Act 1956: Sections 66 and 109(2A). (Reprinted 1974, Vol 3, p 2301.)
-- 1964, No 134—The Reserve Bank of New Zealand Act 1964: Part 6A. (RS Vol 16, p 455.)
-- 1977, No 65—The Public Finance Act 1977: Part 1, section 33(1)(a), (2) and (3)(a), and Parts 3 to 7 (excluding sections 109, 110, 111, and 113(2)) and Schedules 1, 2, 3, 4, and 5.
-- 1977, No 68—The Reserve Bank of New Zealand Amendment Act 1977: Section 4 and so much of Schedule 3 as relates to section 109(2A) of the Local Authorities Loans Act 1956.(RS Vol 16, p 514.)
-- 1980, No 7—The Public Finance Amendment Act 1980.
-- 1983, No 134—The Area Health Boards Act 1983: So much of the Schedule as relates to the Public Finance Act 1977.
-- 1986, No 67—The Public Finance Amendment Act 1986.
-- 1986, No 114—The [Constitution Act 1986](../1986/114-constitution-act-1986.md#DLM94203): So much of Schedule [1](../1986/114-constitution-act-1986.md#DLM94264) as relates to the Public Finance Act 1977.
-- 1986, No 124—The [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376): So much of Schedule [3](../1986/124-state-owned-enterprises-act-1986.md#DLM98662) as relates to the Public Finance Act 1977.
-- 1987, No 49—The Public Finance Amendment Act 1987.
-- 1987, No 67—The Public Works Amendment Act (No 2) 1987: Section 15.
-- 1987, No 200—The [Finance Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md): Section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md).
-- 1988, No 20—The [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md): So much of Schedule [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as relates to the Public Finance Act 1977.
+<a id="DLM2020400"></a>
+
+#### Area Health Boards Act 1983(1983 No 134): So much of the Schedule as relates to the Public Finance Act 1977.
+
+<a id="DLM2020401"></a>
+
+#### [Constitution Act 1986](../1986/114-constitution-act-1986.md#DLM94203)(1986 No 114): So much of [Schedule 1](../1986/114-constitution-act-1986.md#DLM94264) as relates to the Public Finance Act 1977.
+
+<a id="DLM2020402"></a>
+
+#### Finance Act (No 4) 1940 (1940 No 30) (RS Vol 2, p 488.)
+
+<a id="DLM2020403"></a>
+
+#### [Finance Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md)(1987 No 200): [Section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md).
+
+<a id="DLM2020404"></a>
+
+#### Local Authorities Loans Act 1956 (1956 No 63): Sections 66 and 109(2A). (Reprinted 1974, Vol 3, p 2301.)
+
+<a id="DLM2020405"></a>
+
+#### Public Finance Act 1977 (1977 No 65): Part 1, section 33(1)(a), (2) and (3)(a), and Parts 3 to 7 (excluding sections 109, 110, 111, and 113(2)) and Schedules 1, 2, 3, 4, and 5
+
+<a id="DLM2020406"></a>
+
+#### Public Finance Amendment Act 1980 (1980 No 7)
+
+<a id="DLM2020407"></a>
+
+#### Public Finance Amendment Act 1986 (1986 No 67)
+
+<a id="DLM2020408"></a>
+
+#### Public Finance Amendment Act 1987 (1987 No 49)
+
+<a id="DLM2020409"></a>
+
+#### Public Works Amendment Act (No 2) 1987 (1987 No 67): Section 15.
+
+<a id="DLM2020410"></a>
+
+#### Reserve Bank of New Zealand Act 1964 (1964 No 134): Part 6A. (RS Vol 16, p 455.)
+
+<a id="DLM2020411"></a>
+
+#### Reserve Bank of New Zealand Amendment Act 1977 (1977 No 68): Section 4 and so much of Schedule 3 as relates to section 109(2A) of the Local Authorities Loans Act 1956. (RS Vol 16, p 514.)
+
+<a id="DLM2020412"></a>
+
+#### [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376)(1986 No 124): So much of [Schedule 3](../1986/124-state-owned-enterprises-act-1986.md#DLM98662) as relates to the Public Finance Act 1977.
+
+<a id="DLM2020413"></a>
+
+#### [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)(1988 No 20): So much of [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as relates to the Public Finance Act 1977.
 
 <a id="DLM163541"></a>
 
 ## Schedule 3 Liabilities, and categories of liabilities, not included in definition of contingent liability
 
-Section [2(1)](#DLM160819)
+[Section 2(1)](#DLM160819)
 
 <details><summary>Amendment history</summary>
 
@@ -5043,7 +5084,7 @@ Section [2(1)](#DLM160819)
 
 ## Schedule 4 Organisations for the purposes of subpart 2 of Part 5
 
-ss [3A](#DLM161247), [45M](#DLM162721), [45N](#DLM162723)
+[ss 3A](#DLM161247), [45M](#DLM162721), [45N](#DLM162723)
 
 <details><summary>Amendment history</summary>
 
@@ -5057,6 +5098,7 @@ NOTE: A tick alongside the name of an organisation means that the section of the
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Agricultural and Marketing Research and Development Trust |  |  |  |  |  |  |  |  |
 | Asia New Zealand Foundation |  |  | ![Tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
+| Auckland Transition Agency |  |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | Leadership Development Centre Trust |  |  | ![Tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
 | National Pacific Radio Trust | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | New Zealand Fast Forward Limited |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
@@ -5084,6 +5126,7 @@ NOTE: A tick alongside the name of an organisation means that the section of the
 - Arts Council of New Zealand Toi Aotearoa: inserted, as from 1 July 1994, by section [34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
 - Asia 2000 Foundation of New Zealand: inserted, as from 24 November 1994, by clause [2](../../../secondary-legislation/pco-drafted/1994/235-public-finance-crown-entities-order-1994.md#DLM196828) Public Finance (Crown Entities) Order 1994 (SR 1994/235).
 - Auckland International Airport Limited: omitted, as from 14 August 1998, by clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/226-public-finance-removal-of-crown-entity-status-auckland-international-airport.md) Public Finance (Removal of Crown Entity Status - Auckland International Airport Limited) Order 1998 (SR 1998/226).
+- Schedule 4 Auckland Transition Agency: inserted, on 25 May 2009, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Local Government (Tamaki Makaurau Reorganisation) Act 2009 (2009 No 13).
 - The blood transfusion trust established under section 92J of the Health Act 1956: inserted, as from 1 July 1993, by section [27(3)](../1993/24-health-amendment-act-1993.md#DLM296625) Health Amendment Act 1993 (1993 No 24).
 - The blood transfusion trust established under section 92J of the Health Act 1956: omitted, as from 4 July 1998, by section [11](../1998/86-health-amendment-act-1998.md#DLM428200) Health Amendment Act 1998 (1998 No 86).
 - Business Development Boards: this item was omitted, as from 22 October 2003, by section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/64-business-development-boards-act-repeal-act-2003.md) Business Development Boards Act Repeal Act 2003 (2003 No 64).
@@ -5432,13 +5475,15 @@ Section [16](#DLM161621)
 
 ### 1 General
 
-This is an eprint of the Public Finance Act 1989. It incorporates all the amendments to the Public Finance Act 1989 as at 1 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Public Finance Act 1989. It incorporates all the amendments to the Act as at 25 May 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Local Government (Tamaki Makaurau Reorganisation) Act 2009 (2009 No 13): [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md)
 
 [Public Finance (New Zealand Fast Forward Limited) Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/265-public-finance-new-zealand-fast-forward-limited-order-2008.md) (SR 2008/265)
 
