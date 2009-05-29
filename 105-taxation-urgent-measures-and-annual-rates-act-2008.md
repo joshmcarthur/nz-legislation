@@ -9,13 +9,19 @@ assent: "2008-12-15"
 
 # Taxation (Urgent Measures and Annual Rates) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/105/en/2008-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/105/en/2009-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 May 2009
 
 **Assent:** 15 December 2008
 
 **Commencement:** see section 2
 
-The Parliament of New Zealand enacts as follows:
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Inland Revenue Department.
 
 <a id="DLM1764917"></a>
 
@@ -78,14 +84,6 @@ In this Part, in [sections 6](#DLM1764924), [7](#DLM1764925), [8](#DLM1764926), 
 
 [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
 
-2010-04-01
-
-[Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
-
-2011-04-01
-
-[Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
-
 <a id="DLM1764923"></a>
 
 #### 5 Payment of extra pay with other PAYE income payments
@@ -96,11 +94,13 @@ In this Part, in [sections 6](#DLM1764924), [7](#DLM1764925), [8](#DLM1764926), 
 >
 > (2) If the sum of the amounts referred to in subsection (1) is more than $48,000 but no more than $70,000, the amount of tax for the extra pay that must be withheld is the amount determined using the basic amounts of tax for PAYE income payments set out in schedule 2, part B, table 1, row 2 (Basic tax rates for PAYE income payments).
 
-(2) [Section RD 17(2)](../2007/97-income-tax-act-2007.md#DLM1519976) is replaced by the following:
+(2) *\[Repealed\]*
 
-> **Between $50,000 and $70,000**
->
-> (2) If the sum of the amounts referred to in subsection (1) is more than $50,000 but no more than $70,000, the amount of tax for the extra pay that must be withheld is the amount determined using the basic amounts of tax for PAYE income payments set out in schedule 2, part B, table 1, row 2 (Basic tax rates for PAYE income payments).
+<details><summary>Amendment history</summary>
+
+- Section 5(2): repealed, on 29 May 2009, by [section 3](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095411) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+
+</details>
 
 <a id="DLM1764924"></a>
 
@@ -108,7 +108,13 @@ In this Part, in [sections 6](#DLM1764924), [7](#DLM1764925), [8](#DLM1764926), 
 
 (1) In [section RD 58(1)](../2007/97-income-tax-act-2007.md#DLM1520125), “64%” is replaced by “61%”.
 
-(2) In [section RD 58(1)](../2007/97-income-tax-act-2007.md#DLM1520125), “61%” is replaced by “59%”.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 6(2): repealed, on 29 May 2009, by [section 3](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095411) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+
+</details>
 
 <a id="DLM1764925"></a>
 
@@ -116,7 +122,13 @@ In this Part, in [sections 6](#DLM1764924), [7](#DLM1764925), [8](#DLM1764926), 
 
 (1) In [section RD 59(3)](../2007/97-income-tax-act-2007.md#DLM1520127), “64%” is replaced by “61%”.
 
-(2) In [section RD 59(3)](../2007/97-income-tax-act-2007.md#DLM1520127), “61%” is replaced by “59%”.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 7(2): repealed, on 29 May 2009, by [section 3](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095411) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+
+</details>
 
 <a id="DLM1764926"></a>
 
@@ -124,7 +136,13 @@ In this Part, in [sections 6](#DLM1764924), [7](#DLM1764925), [8](#DLM1764926), 
 
 (1) In [section RD 60(3)(a)](../2007/97-income-tax-act-2007.md#DLM1520129), “64%” is replaced by “61%”.
 
-(2) In [section RD 60(3)(a)](../2007/97-income-tax-act-2007.md#DLM1520129), “61%” is replaced by “59%”.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 8(2): repealed, on 29 May 2009, by [section 3](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095411) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+
+</details>
 
 <a id="DLM1764927"></a>
 
@@ -132,7 +150,13 @@ In this Part, in [sections 6](#DLM1764924), [7](#DLM1764925), [8](#DLM1764926), 
 
 (1) In [section RD 61(3)(a)](../2007/97-income-tax-act-2007.md#DLM1520131), “64%” is replaced by “61%”.
 
-(2) In [section RD 61(3)(a)](../2007/97-income-tax-act-2007.md#DLM1520131), “61%” is replaced by “59%”.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 9(2): repealed, on 29 May 2009, by [section 3](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095411) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+
+</details>
 
 <a id="DLM1764928"></a>
 
@@ -150,29 +174,16 @@ In this Part, in [sections 6](#DLM1764924), [7](#DLM1764925), [8](#DLM1764926), 
 > | 4 | $70,001 upwards | 0.380 |
 > | How to use this table:Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |  |  |
 
-(2) [Schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), part A, table 1 is replaced by the following:
+(2) *\[Repealed\]*
 
-> **Table 1**
->
-> | Row | Range of dollar in taxable income | Tax rate |
-> | --- | --- | --- |
-> | 1 | $0 – $14,000 | 0.125 |
-> | 2 | $14,001 – $50,000 | 0.210 |
-> | 3 | $50,001 – $70,000 | 0.330 |
-> | 4 | $70,001 upwards | 0.370 |
-> | How to use this table:Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |  |  |
+(3) *\[Repealed\]*
 
-(3) [Schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), part A, table 1 is replaced by the following:
+<details><summary>Amendment history</summary>
 
-> **Table 1**
->
-> | Row | Range of dollar in taxable income | Tax rate |
-> | --- | --- | --- |
-> | 1 | $0 – $14,000 | 0.125 |
-> | 2 | $14,001 – $50,000 | 0.200 |
-> | 3 | $50,001 – $70,000 | 0.330 |
-> | 4 | $70,001 upwards | 0.370 |
-> | How to use this table:Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |  |  |
+- Section 10(2): repealed, on 29 May 2009, by [section 3](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095411) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+- Section 10(3): repealed, on 29 May 2009, by [section 3](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095411) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+
+</details>
 
 <a id="DLM1764932"></a>
 
@@ -190,29 +201,16 @@ In this Part, in [sections 6](#DLM1764924), [7](#DLM1764925), [8](#DLM1764926), 
 > | 4 | $53,851 upwards | 0.6129 |
 > | How to use this table:Find the range in the second column for each dollar in the person's all-inclusive pay under section RD 51, and apply the relevant rate for the dollar in the third column. |  |  |
 
-(2) [Schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), part C, table 1 is replaced by the following:
+(2) *\[Repealed\]*
 
-> **Table 1**
->
-> | Row | Range of dollar in all-inclusive pay | Tax rate |
-> | --- | --- | --- |
-> | 1 | $0 – $12,250 | 0.1429 |
-> | 2 | $12,251 – $40,690 | 0.2658 |
-> | 3 | $40,691 – $54,090 | 0.4925 |
-> | 4 | $54,091 upwards | 0.5873 |
-> | How to use this table:Find the range in the second column for each dollar in the person's all-inclusive pay under section RD 51, and apply the relevant rate for the dollar in the third column. |  |  |
+(3) *\[Repealed\]*
 
-(3) [Schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), part C, table 1 is replaced by the following:
+<details><summary>Amendment history</summary>
 
-> **Table 1**
->
-> | Row | Range of dollar in all-inclusive pay | Tax rate |
-> | --- | --- | --- |
-> | 1 | $0 – $12,250 | 0.1429 |
-> | 2 | $12,251 – $41,050 | 0.2500 |
-> | 3 | $41,051 – $54,450 | 0.4925 |
-> | 4 | $54,451 upwards | 0.5873 |
-> | How to use this table:Find the range in the second column for each dollar in the person's all-inclusive pay under section RD 51, and apply the relevant rate for the dollar in the third column. |  |  |
+- Section 11(2): repealed, on 29 May 2009, by [section 3](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095411) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+- Section 12(3): repealed, on 29 May 2009, by [section 3](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095411) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+
+</details>
 
 <a id="DLM1764936"></a>
 
@@ -229,27 +227,16 @@ In this Part, in [sections 6](#DLM1764924), [7](#DLM1764925), [8](#DLM1764926), 
 > | 3 | $57,601 upwards | 0.330 |
 > | How to use this table:Find the range in the second column for the last dollar of the amount of salary or wages under section RD 69(1), and apply the relevant rate in the third column. |  |  |
 
-(2) [Schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), part D, table 1 is replaced by the following:
+(2) *\[Repealed\]*
 
-> **Table 1**
->
-> | Row | ESCT rate threshold amount | Tax rate |
-> | --- | --- | --- |
-> | 1 | $0 – $16,800 | 0.125 |
-> | 2 | $16,801 – $60,000 | 0.210 |
-> | 3 | $60,001 upwards | 0.330 |
-> | How to use this table:Find the range in the second column for the last dollar of the amount of salary or wages under section RD 69(1), and apply the relevant rate in the third column. |  |  |
+(3) *\[Repealed\]*
 
-(3) [Schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), part D, table 1 is replaced by the following:
+<details><summary>Amendment history</summary>
 
-> **Table 1**
->
-> | Row | ESCT rate threshold amount | Tax rate |
-> | --- | --- | --- |
-> | 1 | $0 – $16,800 | 0.125 |
-> | 2 | $16,801 – $60,000 | 0.200 |
-> | 3 | $60,001 upwards | 0.330 |
-> | How to use this table:Find the range in the second column for the last dollar of the amount of salary or wages under section RD 69(1), and apply the relevant rate in the third column. |  |  |
+- Section 12(2): repealed, on 29 May 2009, by [section 3](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095411) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+- Section 13(3): repealed, on 29 May 2009, by [section 3](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095411) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+
+</details>
 
 <a id="DLM1764940"></a>
 
@@ -257,12 +244,16 @@ In this Part, in [sections 6](#DLM1764924), [7](#DLM1764925), [8](#DLM1764926), 
 
 (1) In [schedule 2](../2007/97-income-tax-act-2007.md#DLM1523232), part A, clause 6, “0.39” is replaced by “0.38”.
 
-(2) In [schedule 2](../2007/97-income-tax-act-2007.md#DLM1523232), part A, clause 6, “0.38” is replaced by “0.37”.
+(2) *\[Repealed\]*
 
-(3) In [schedule 2](../2007/97-income-tax-act-2007.md#DLM1523232), part A,––
+(3) *\[Repealed\]*
 
-- (a) in clause 4, “0.21” is replaced by “0.20”:
-- (b) in clause 7, “0.21” is replaced by “0.20”.
+<details><summary>Amendment history</summary>
+
+- Section 13(2): repealed, on 29 May 2009, by [section 3](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095411) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+- Section 13(3): repealed, on 29 May 2009, by [section 3](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095411) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+
+</details>
 
 <a id="DLM1764941"></a>
 
@@ -270,9 +261,16 @@ In this Part, in [sections 6](#DLM1764924), [7](#DLM1764925), [8](#DLM1764926), 
 
 (1) In [schedule 2](../2007/97-income-tax-act-2007.md#DLM1523232), part B, table 1, row 3, “0.39” is replaced by “0.38”.
 
-(2) In [schedule 2](../2007/97-income-tax-act-2007.md#DLM1523232), part B, table 1, row 3, “0.38” is replaced by “0.37”.
+(2) *\[Repealed\]*
 
-(3) In [schedule 2](../2007/97-income-tax-act-2007.md#DLM1523232), part B, table 1, row 1, “0.21” is replaced by “0.20”.
+(3) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 14(2): repealed, on 29 May 2009, by [section 3](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095411) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+- Section 14(3): repealed, on 29 May 2009, by [section 3](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095411) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+
+</details>
 
 ### Amendments to Tax Administration Act 1994
 
@@ -283,10 +281,6 @@ In this Part, in [sections 6](#DLM1764924), [7](#DLM1764925), [8](#DLM1764926), 
 [Sections 16](#DLM1764944) and [17](#DLM1764945) amend the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
 
 2009-04-01
-
-[Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
-
-2010-04-01
 
 [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
 
@@ -301,12 +295,13 @@ In this Part, in [sections 6](#DLM1764924), [7](#DLM1764925), [8](#DLM1764926), 
 
 .
 
-(2) [Section 24B(3)(c)](../1994/166-tax-administration-act-1994.md#DLM1252632) and (d) is replaced by the following:
+(2) *\[Repealed\]*
 
-> - (c) “S” for secondary employment earnings for an employee whose annual income is not more than $50,000:
-> - (d) “SH” for secondary employment earnings for an employee whose annual income is more than $50,000 but is not more than $70,000:
+<details><summary>Amendment history</summary>
 
-.
+- Section 16(2): repealed, on 29 May 2009, by [section 3](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095411) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+
+</details>
 
 <a id="DLM1764945"></a>
 
@@ -325,12 +320,13 @@ In this Part, in [sections 6](#DLM1764924), [7](#DLM1764925), [8](#DLM1764926), 
 - (i) subparagraph (vi)(BA) is repealed:
 - (j) in subparagraph (vib), “more than $40,000” is replaced by “more than $48,000”.
 
-(2) In [section 33A(1)(b)](../1994/166-tax-administration-act-1994.md#DLM351039),––
+(2) *\[Repealed\]*
 
-- (a) in subparagraph (iv)(A), “more than $48,000 but not more than $70,000” is replaced by “more than $50,000 but not more than $70,000”:
-- (b) in subparagraph (v)(A), “more than $48,000 but not more than $70,000” is replaced by “more than $50,000 but not more than $70,000”:
-- (c) in subparagraph (vi)(A), “more than $48,000 but not more than $70,000” is replaced by “more than $50,000 but not more than $70,000”:
-- (d) in subparagraph (vib), “more than $48,000” is replaced by “more than $50,000”.
+<details><summary>Amendment history</summary>
+
+- Section 17(2): repealed, on 29 May 2009, by [section 3](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095411) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+
+</details>
 
 <a id="DLM1764946"></a>
 
@@ -506,10 +502,6 @@ In [section 108(1B)(b)](../1994/166-tax-administration-act-1994.md#DLM354691), �
 
 [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
 
-2010-04-01
-
-[Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
-
 <a id="DLM1764973"></a>
 
 #### 31 New heading and section LC 13
@@ -569,7 +561,13 @@ After [section LC 12](../2007/97-income-tax-act-2007.md#DLM1518013), the followi
 
 #### 32 Tax credits for independent earners
 
-In section LC 13(4), “\$520” is replaced by “\$780”.
+<details><summary>Amendment history</summary>
+
+- Section 32: repealed, on 29 May 2009, by [section 3](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095411) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1764979"></a>
 
@@ -882,18 +880,49 @@ Regulation 20 of the KiwiSaver Regulations 2006 is replaced by the following:
 
 [KiwiSaver Regulations 2006](../../../secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md#DLM418374)
 
-**Legislative history**
+**Notes**
 
-2008-12-09 Introduction (Bill 6–1)
+### 1 General
 
-2008-12-09 First reading
+This is a reprint of the Taxation (Urgent Measures and Annual Rates) Act 2008. The reprint incorporates all the amendments to the Act as at 29 May 2009, as specified in the list of amendments at the end of these notes.
 
-2008-12-09 Second reading
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-2008-12-09 Reported from committee of the whole House
+### 2 Status of reprints
 
-2008-12-09 Third reading
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-2008-12-15 Royal assent
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-This Act is administered by the Inland Revenue Department.
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (Budget Tax Measures) Act 2009 (2009 No 14): [section 3](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095411)
