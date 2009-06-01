@@ -10,17 +10,27 @@ gazetted: "2001-07-26"
 
 # Fisheries (Reporting) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/188/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/188/en/2009-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 June 2009
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Silvia Cartwright, Governor-General
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this eprint.
+**Order in Council**
+
+At Wellington this 23rd day of July 2001
+
+Present:<br>The Right Hon Helen Clark presiding in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 These regulations are administered by the Ministry of Fisheries.
 
 Pursuant to [section 297(1)(h)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) of the Fisheries Act 1996, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
 
 <a id="DLM60581"></a>
 
@@ -79,11 +89,11 @@ These regulations come into force on 1 October 2001.
 
 **fisher identification number** means the client number allocated to a person
 
-**fishing gear** has the meaning set out in the Fisheries (Commercial Fishing) Regulations 1986
+**fishing gear** has the meaning set out in the Fisheries (Commercial Fishing) Regulations 2001
 
-**fishing method** has the meaning set out in the Fisheries (Commercial Fishing) Regulations 1986
+**fishing method** has the meaning set out in the Fisheries (Commercial Fishing) Regulations 2001
 
-**fishing trip or trip** means any period in which fish are taken from, or transferred aboard, a vessel, being a period that—
+**fishing trip** or **trip** means any period in which fish are taken from, or transferred aboard, a vessel, being a period that—
 
 - (a) commences when the vessel—
   - (i) leaves any place at which the vessel is moored or berthed or launched; or
@@ -97,7 +107,7 @@ These regulations come into force on 1 October 2001.
 
 **foreign fishing vessel** means a foreign fishing vessel licensed under [section 83](../../../act/public/1996/88-fisheries-act-1996.md#DLM396597) of the Act
 
-**green-lipped mussel spat** means a shellfish of the species *Perna canaliculus* that is less than 10 mm in length.
+**green-lipped mussel spat** means a shellfish of the species *Perna canaliculus* that is less than 10 mm in length
 
 **gut by-product** means an additional landed state in which the internal organs have been removed from the body cavity
 
@@ -114,30 +124,30 @@ These regulations come into force on 1 October 2001.
   - (i) a freezer or chiller on land:
   - (ii) a live fish holding tank on land:
   - (iii) a holding pot at sea:
-  - (iv) a sack, net, or trap used to store live freshwater eels.
+  - (iv) a sack, net, or trap used to store live freshwater eels
 
 **key internal controls** means the specific controls or procedures that are fundamental to the prevention or detection of errors that may undermine the adequacy or reliability of the audit trail in relation to systems or subsystems of a licensed fish receiver
 
 **landed state** means the state of fish or fish product when it is landed, having regard to the degree or amount of processing that has occurred to the fish since it was taken
 
-**landing**,—
+**landing**—
 
-- (a) means in relation to fish taken from a vessel, except in the fresh waters within New Zealand,—
+- (a) means, in relation to fish taken from a vessel, except in the fresh waters within New Zealand,—
   - (i) the removal of a vessel containing fish from New Zealand fisheries waters for the purpose of moving the vessel to any place in New Zealand; or
   - (ii) the removal or discharge of fish from a vessel; or
-  - (iii) the removal of a vessel containing fish from New Zealand fisheries waters under an approval granted under section [110](../../../act/public/1996/88-fisheries-act-1996.md#DLM396997) of the Act; or
+  - (iii) the removal of a vessel containing fish from New Zealand fisheries waters under an approval granted under [section 110](../../../act/public/1996/88-fisheries-act-1996.md#DLM396997) of the Act; or
   - (iv) the disposal, or loss from the permit holder's possession, of fish that had been placed in a holding receptacle; and
-- (b) means in relation to fish taken other than from a vessel, or taken from a vessel in the fresh waters within New Zealand,—
+- (b) means, in relation to fish taken other than from a vessel, or taken from a vessel in the fresh waters within New Zealand,—
   - (i) the disposal or loss of fish from the permit holder's possession; or
   - (ii) the removal of fish from the immediate vicinity of the body of water from where the fish were taken; or
-  - (iii) the placement of fish in a holding receptacle.
+  - (iii) the placement of fish in a holding receptacle; and
 - (c) occurs from a vessel—
   - (i) when the vessel ceases to be registered or is re-registered under the Act, for whatever reason and by whatever mechanism; or
   - (ii) when fish are held on board the vessel at the close of a fishing year if the vessel is operated by, or on behalf of, a person who, during the fishing year ending on that day, has held 100 000 kilograms or more of annual catch entitlement under the Act
 
 **landing date** means the date on which fish are landed or the date on which a landing commences
 
-**length or overall length**, in relation to a vessel, means the overall length of the vessel entered in the Fishing Vessel Register
+**length** or **overall length**, in relation to a vessel, means the overall length of the vessel entered in the Fishing Vessel Register
 
 **licensed fish receiver client number** or **LFR client number**, in relation to a licensed fish receiver, means the client number allocated to that person
 
@@ -165,8 +175,8 @@ These regulations come into force on 1 October 2001.
   - (i) a place where fish are transferred from a vessel to another vessel that is a New Zealand fishing vessel, a vessel registered under [section 105](../../../act/public/1996/88-fisheries-act-1996.md#DLM396982) of the Act, or a foreign fishing vessel:
   - (ii) a place where a vessel leaves the exclusive economic zone of New Zealand by passing through the seaward boundary of that zone:
   - (iii) the place at which a vessel that has fish on board is situated at the close of the fishing year if the vessel is being operated by, or on behalf of, a permit holder who, during the fishing year ending on that day, has held 100 000 kilograms or more of annual catch entitlement under the Act:
-  - (iv) the situation where the registration of a vessel is cancelled or a vessel is re-registered
-  - (v) a place where fish or fish product is retained overnight in a holding receptacle.
+  - (iv) the situation where the registration of a vessel is cancelled or a vessel is re-registered:
+  - (v) a place where fish or fish product is retained overnight in a holding receptacle
 
 **principal landed state**, in the case of fish landed in 2 or more states, means the landed state that has the greatest actual weight
 
@@ -193,8 +203,6 @@ These regulations come into force on 1 October 2001.
 **southern blue whiting mince by-product, skin-off fillets** means the additional landed state in which offcuts and offal from southern blue whiting mince, skin-off fillets have been rendered by a machine into a minced form
 
 **species** means the species set out in [Parts 2](#DLM62960), [2A](#DLM1650368), [2B](#DLM1650370), or [2C](#DLM1650372) of Schedule 3
-
-**species** means the species set out in [Part 2](#DLM63866) of Schedule 3
 
 **state** means a state set out in [Part 3](#DLM64807) or [Part 4](#DLM64812) of Schedule 3
 
@@ -229,7 +237,7 @@ These regulations come into force on 1 October 2001.
 - (c) be referred to and entered on a return as “end of year” if paragraph (b)(iii) of the definition of the term applies:
 - (d) be referred to and entered on a return as, respectively, “registration cancelled” or “vessel re-registered” if paragraph (b)(iv) of the definition of the term applies.
 
-(3) In these regulations, unless the context otherwise requires, terms used to describe any fishing gear or fishing method have the same meaning as in the Fisheries (Commercial Fishing) Regulations 1986.
+(3) In these regulations, unless the context otherwise requires, terms used to describe any fishing gear or fishing method have the same meaning as in the Fisheries (Commercial Fishing) Regulations 2001.
 
 (4) A landed state that is specified in the first column of [Part 3](#DLM64807) of Schedule 3 has the same meaning as in a notice given by the chief executive under [section 188(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398372) of the Act, if the landed state—
 
@@ -238,23 +246,27 @@ These regulations come into force on 1 October 2001.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3(1) **dried fins**: inserted, on 1 October 2004, on [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
+- Regulation 3(1) **dried fins**: inserted, on 1 October 2004, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
 - Regulation 3(1) **dried shark fins by-product**: inserted, on 1 October 2004, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
+- Regulation 3(1) **fishing gear**: amended, on 1 October 2001, pursuant to [regulation 86](253-fisheries-commercial-fishing-regulations-2001.md#DLM78079) of the Fisheries (Commercial Fishing) Regulations 2001 (SR 2001/253).
+- Regulation 3(1) **fishing method**: amended, on 1 October 2001, pursuant to [regulation 86](253-fisheries-commercial-fishing-regulations-2001.md#DLM78079) of the Fisheries (Commercial Fishing) Regulations 2001 (SR 2001/253).
 - Regulation 3(1) **green-lipped mussel spat**: inserted, on 1 October 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
 - Regulation 3(1) **holding receptacle**: inserted, on 1 October 2001, by [regulation 3(1)](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79634) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
 - Regulation 3(1) **landing**: substituted, on 1 October 2001, by [regulation 3(2)](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79634) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
 - Regulation 3(1) **landing**: amended, on 13 December 2001, by [regulation 3(1)](344-fisheries-reporting-offences-and-other-matters-amendment-regulations-no-2-2001.md#DLM92658) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations (No 2) 2001 (SR 2001/344).
 - Regulation 3(1) **landing** paragraph (a): amended, on 13 December 2001, by [regulation 3(2)](344-fisheries-reporting-offences-and-other-matters-amendment-regulations-no-2-2001.md#DLM92658) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations (No 2) 2001 (SR 2001/344).
 - Regulation 3(1) **landing** paragraph (b): amended, on 13 December 2001, by [regulation 3(3)](344-fisheries-reporting-offences-and-other-matters-amendment-regulations-no-2-2001.md#DLM92658) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations (No 2) 2001 (SR 2001/344).
-- Regulation 3(1) **landing** paragraph (c): inserted, on 13 December 2001, by [regulation 3(4)](344-fisheries-reporting-offences-and-other-matters-amendment-regulations-no-2-2001.md#DLM92658) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations (No 2) 2001 (SR 2001/344).
+- Regulation 3(1) **landing** paragraph (b)(iii): amended, on 1 June 2009, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Regulation 3(1) **landing** paragraph (c): added, on 13 December 2001, by [regulation 3(4)](344-fisheries-reporting-offences-and-other-matters-amendment-regulations-no-2-2001.md#DLM92658) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations (No 2) 2001 (SR 2001/344).
 - Regulation 3(1) **non-fish species**: inserted, on 1 October 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
 - Regulation 3(1) **point of landing** paragraph (b)(v): added, on 1 October 2001, by [regulation 3(3)](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79634) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
 - Regulation 3(1) **protected fish species**: inserted, on 1 October 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
-- Regulation 3(1) **shark fins** paragraph (d) amended, on 1 April 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/50-fisheries-reporting-amendment-regulations-no-2-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2007 (SR 2007/50).
-- Regulation 3(1) **species** first definition: inserted, on 1 October 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
+- Regulation 3(1) **shark fins** paragraph (d): amended, on 1 April 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/50-fisheries-reporting-amendment-regulations-no-2-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2007 (SR 2007/50).
+- Regulation 3(1) **species**: amended, on 1 October 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
 - Regulation 3(1) **wet fins**: inserted, on 1 October 2004, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
 - Regulation 3(1) **wet shark fins by-product**: inserted, on 1 October 2004, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
-- Regulation 3(4) added, on 1 October 2006, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
+- Regulation 3(3): amended, on 1 June 2009, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Regulation 3(4): added, on 1 October 2006, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
 
 </details>
 
@@ -329,12 +341,12 @@ The kinds of returns required by these regulations are as follows:
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5(1): amended, on 1 October 2007, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2007 (SR 2007/247).
 - Regulation 5(1): substituted, on 14 January 2005, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
+- Regulation 5(1): amended, on 1 October 2007, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2007 (SR 2007/247).
 - Regulation 5(1): amended, on 1 October 2006, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
 - Regulation 5(2): revoked, on 14 January 2005, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
-- Subclauses Regulation 5(4A): inserted, on 1 October 2001, by [regulation 4](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79639) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
-- Subclauses Regulation 5(4B): inserted, on 1 October 2001, by [regulation 4](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79639) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Regulation 5(4A): inserted, on 1 October 2001, by [regulation 4](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79639) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Regulation 5(4B): inserted, on 1 October 2001, by [regulation 4](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79639) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
 
 </details>
 
@@ -394,7 +406,7 @@ The kinds of returns required by these regulations are as follows:
 - (a) is a permit holder; or
 - (b) has been granted an approval under [section 110](../../../act/public/1996/88-fisheries-act-1996.md#DLM396997) of the Act that contains a condition requiring the person to provide monthly harvest returns; or
 - (c) has been issued with a special permit under [section 97](../../../act/public/1996/88-fisheries-act-1996.md#DLM396952) of the Act that contains a condition requiring the person to provide monthly returns; or
-- (d) is advised by the chief executive in writing that the person must provide monthly harvest returns; or.
+- (d) is advised by the chief executive in writing that the person must provide monthly harvest returns; or
 - (e) is an operator who, being a New Zealand national using a New Zealand ship, takes any highly migratory species that is—
   - (i) subject to the quota management system outside New Zealand fisheries waters; and
   - (ii) taken outside New Zealand fisheries waters; and
@@ -410,7 +422,7 @@ The kinds of returns required by these regulations are as follows:
 
 - (a) complete a return for each calendar month for all fish taken during that month, except—
   - (i) in relation to any fish recorded in any kind of return under these regulations if the appropriate destination type code for those fish is F, R, P, Q, D, T, or X; or
-  - (ii) in relation to any fish on board a vessel if the vessel's fishing trip spans a calendar month;; or
+  - (ii) in relation to any fish on board a vessel if the vessel's fishing trip spans a calendar month; or
   - (iii) in relation to any fish that are—
     - (A) taken outside New Zealand fisheries waters; and
     - (B) not subject to the quota management system outside New Zealand fisheries waters; and
@@ -436,7 +448,7 @@ The kinds of returns required by these regulations are as follows:
   - (iii) is clearly marked as a nil return; and
   - (iv) is signed and dated by, or on behalf of, the person.
 
-(5) If a person considers that his or her monthly harvest return contains an error, the person may amend the form, using the monthly harvest return amendment set out in form 4 of [Schedule 2](#DLM62924), only after his or her monthly harvest return has been received and accepted by the chief executive.
+(5) If a person considers that his or her monthly harvest return contains an error, the person may amend the form, using the monthly harvest return amendment set out in [form 4](#DLM62934) of Schedule 2, only after his or her monthly harvest return has been received and accepted by the chief executive.
 
 (6) *\[Revoked\]*
 
@@ -445,19 +457,19 @@ The kinds of returns required by these regulations are as follows:
 <details><summary>Amendment history</summary>
 
 - Regulation 7(1)(d): amended, on 1 October 2004, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
-- Regulation 7(1)(e): inserted, on 1 October 2004, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Regulation 7(1)(e): added, on 1 October 2004, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
 - Regulation 7(1A): inserted, on 1 October 2004, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
 - Regulation 7(2)(a)(i): amended, on 1 October 2006, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
 - Regulation 7(2)(a)(i): amended, on 2 October 2003, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221).
 - Regulation 7(2)(a)(i): amended, on 11 July 2002, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
 - Regulation 7(2)(a)(ii): amended, on 1 October 2004, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
-- Regulation 7(2)(a)(iii): inserted, on 1 October 2004, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Regulation 7(2)(a)(iii): added, on 1 October 2004, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
 - Regulation 7(2A): inserted, on 1 October 2001, by [regulation 5](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79640) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
 - Regulation 7(2B): inserted, on 1 October 2001, by [regulation 5](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79640) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
 - Regulation 7(3): substituted, on 11 July 2002, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
 - Regulation 7(3A): inserted, on 11 July 2002, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
 - Regulation 7(6): revoked, on 1 October 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/274-fisheries-reporting-amendment-regulations-no-2-2008.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2008 (SR 2008/274).
-- Regulation 7(7): inserted, on 11 July 2002, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Regulation 7(7): added, on 11 July 2002, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
 
 </details>
 
@@ -467,7 +479,7 @@ The kinds of returns required by these regulations are as follows:
 
 (1) A permit holder who targets freshwater eels, or on whose behalf freshwater eels are targeted, by any method must complete and provide to the chief executive freshwater eel catch effort returns.
 
-(2) A person who is required to provide freshwater eel catch effort returns must complete, before the end of the day in which fishing gear was lifted or retrieved, as many lines of information in section [3](../../../act/public/1996/88-fisheries-act-1996.md#DLM395366) of the return as are necessary to record that day's fishing activity.
+(2) A person who is required to provide freshwater eel catch effort returns must complete, before the end of the day in which fishing gear was lifted or retrieved, as many lines of information in [section 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM395366) of the return as are necessary to record that day's fishing activity.
 
 (3) Subject to a direction of the chief executive under [regulation 40](#DLM62904), freshwater eel catch effort returns for a calendar month must be provided to the chief executive not later than 15 days after the last day of that calendar month.
 
@@ -583,7 +595,7 @@ The kinds of returns required by these regulations are as follows:
 
 (1) A permit holder who takes fish, or on whose behalf fish are taken, by the methods of bottom longlining, surface longlining (targeting species other than tuna or swordfish), and trot lining from a vessel must complete and provide to the chief executive lining catch effort returns if the vessel—
 
-- (a) is more than 28 m in overall length; or
+- (a) is more than 28 metres in overall length; or
 - (b) is a vessel for which the chief executive has advised the permit holder in writing that lining catch effort returns must be provided.
 
 (2) A person required to provide lining catch effort returns for a vessel must—
@@ -636,7 +648,7 @@ The kinds of returns required by these regulations are as follows:
 
 (6) If no fishing trip is made in a calendar month, the permit holder must—
 
-- (a) state that month and the year in the space next to 'landing date' in section 3 of a return; and
+- (a) state that month and the year in the space next to “landing date” in section 3 of a return; and
 - (b) clearly mark the return as a nil return; and
 - (c) complete section 5 (relating to permit holder and vessel details), sign the declaration, and date the return; and
 - (d) provide the return to the chief executive no later than 15 days after the last day of that month.
@@ -653,7 +665,7 @@ The kinds of returns required by these regulations are as follows:
 
 (1) A permit holder who takes fish, or on whose behalf fish are taken, by the methods of bottom longlining, surface longlining (targeting species other than tuna or swordfish), or trot lining from a vessel must complete and provide to the chief executive a lining trip catch effort return if the vessel—
 
-- (a) is 6 m or more but not more than 28 m in overall length; or
+- (a) is 6 metres or more but not more than 28 metres in overall length; or
 - (b) is a vessel for which the chief executive has advised the permit holder in writing that a lining trip catch effort return must be provided.
 
 (2) A person required to provide a lining trip catch effort return must—
@@ -690,7 +702,7 @@ The kinds of returns required by these regulations are as follows:
 
 (1) A permit holder who takes fish, or on whose behalf fish are taken, by the methods of bottom trawl, bottom pair trawl, mid-water trawl, or mid-water pair trawl from a vessel must complete and provide to the chief executive a trawl catch effort return if the vessel—
 
-- (a) is 6 m or more but not more than 28 m in overall length; or
+- (a) is 6 metres or more but not more than 28 metres in overall length; or
 - (b) is a vessel for which the chief executive has advised the permit holder in writing that a trawl catch effort return must be provided.
 
 (2) A person required to provide a trawl catch effort return must—
@@ -842,8 +854,8 @@ The kinds of returns required by these regulations are as follows:
 
 <details><summary>Amendment history</summary>
 
-- Clause 16(2A): inserted, on 1 October 2001, by [regulation 9](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79644) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
-- Clause 16(2B): inserted, on 1 October 2001, by [regulation 9](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79644) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Regulation 16(2A): inserted, on 1 October 2001, by [regulation 9](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79644) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Regulation 16(2B): inserted, on 1 October 2001, by [regulation 9](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79644) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
 - Regulation 16(5): revoked, on 1 October 2008, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/274-fisheries-reporting-amendment-regulations-no-2-2008.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2008 (SR 2008/274).
 
 </details>
@@ -925,7 +937,7 @@ The kinds of returns required by these regulations are as follows:
 
 (1A) A person contravenes this subclause if the person provides or fails to provide an annual audit report within 2 calendar months after the date it was due.
 
-(1B) A person contravenes this subclause if the person provides or fails to provides an annual audit report more than 2 calendar months after the date it was due.
+(1B) A person contravenes this subclause if the person provides or fails to provide an annual audit report more than 2 calendar months after the date it was due.
 
 (2) There must be a minimum period of 6 months between audits for different fishing years.
 
@@ -937,10 +949,11 @@ The kinds of returns required by these regulations are as follows:
 
 <details><summary>Amendment history</summary>
 
-- Clause 20(1A): inserted, on 1 October 2001, by [regulation 10](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79645) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
-- Clause 20(1B): inserted, on 1 October 2001, by [regulation 10](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79645) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
-- Clause 20(4): added, on 11 July 2002, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
-- Clause 20(5): added, on 11 July 2002, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Regulation 20(1A): inserted, on 1 October 2001, by [regulation 10](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79645) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Regulation 20(1B): inserted, on 1 October 2001, by [regulation 10](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79645) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+- Regulation 20(1B): amended, on 1 June 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Regulation 20(4): added, on 11 July 2002, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Regulation 20(5): added, on 11 July 2002, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
 
 </details>
 
@@ -959,7 +972,7 @@ The kinds of returns required by these regulations are as follows:
 
 - (a) has a close relationship to the licensed fish receiver; or
 - (b) is an officer, employee, or shareholder of the licensed fish receiver; or
-- (c) is a person associated (in terms of paragraphs (a) or (b) with a related party.
+- (c) is a person associated (in terms of paragraphs (a) or (b)) with a related party.
 
 <a id="DLM61872"></a>
 
@@ -1079,11 +1092,10 @@ A person who is required to provide returns under these regulations must provide
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28 was substituted, as from 14 January 2005, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
+- Regulation 28: substituted, on 14 January 2005, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
 - Regulation 28: amended, on 1 October 2008, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
 - Regulation 28: amended, on 1 October 2007, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2007 (SR 2007/247).
 - Regulation 28: amended, on 1 October 2006, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
-- Regulation 28: amended, on 15 January 2004, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/380-fisheries-reporting-amendment-regulations-no-3-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2003 (SR 2003/380).
 
 </details>
 
@@ -1108,7 +1120,7 @@ A person who is required to provide returns under these regulations must provide
 - (g) in the case of freshwater eel catch effort returns, returns in [form 8](#DLM62950) of Schedule 2:
 - (h) in the case of freshwater eel catch landing returns, returns in [form 9](#DLM62952) of Schedule 2:
 - (i) in the case of paua catch effort landing returns, returns in [form 10](#DLM62954) of Schedule 2:
-- (j) in the case of licensed fish receiver returns, returns in form [12](#DLM62958) of Schedule 2.
+- (j) in the case of licensed fish receiver returns, returns in [form 12](#DLM62958) of Schedule 2:
 - (k) in the case of return books for non-fish and protected species catch returns, returns in [form 13](#DLM1650383) of Schedule 2.
 
 (3) The chief executive may, if the chief executive thinks fit,—
@@ -1225,7 +1237,7 @@ A person who is required by these regulations to provide a return or who has cus
 - (g) all matters for which a code is required by [regulation 37](#DLM61897) to be entered must be entered using the most appropriate code:
 - (h) a reference in a return to a landing of containers must,—
   - (i) if the landing occurs on the removal or discharge of fish from the vessel concerned, be read as a reference to the containers of fish removed or discharged:
-  - (ii) if the landing occurs on the removal of the vessel concerned from New Zealand fisheries waters, be read as a reference to the containers of fish on the vessel.
+  - (ii) if the landing occurs on the removal of the vessel concerned from New Zealand fisheries waters, be read as a reference to the containers of fish on the vessel:
 - (i) container information need not be completed in respect of any returns to the sea properly made in accordance with [Schedule 6](../../../act/public/1996/88-fisheries-act-1996.md#DLM401761) of the Fisheries Act 1996.
 
 (2) If fish is landed in 2 or more states,—
@@ -1239,7 +1251,7 @@ A person who is required by these regulations to provide a return or who has cus
 
 - (a) all weights of fish, aquatic life, or seaweed (except scallops and Foveaux Strait dredge oysters) must be recorded in greenweight kilograms using, if appropriate to the landed state of the fish, aquatic life, or seaweed,—
   - (i) the conversion factors stated in a notice or certificate given by the chief executive under [section 188(1) or (2)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398372) of the Act; or
-  - (ii) any spat ratio set by a notice made under [section 188A](../../../act/public/1996/88-fisheries-act-1996.md#DLM398375) of the Act
+  - (ii) any spat ratio set by a notice made under [section 188A](../../../act/public/1996/88-fisheries-act-1996.md#DLM398375) of the Act:
 - (b) all scallop weights must be recorded in meatweight, being the weight of scallops remaining when the shell, skirt, and gut has been removed and discarded:
 - (c) all Foveaux Strait dredge oysters must be recorded in oyster numbers, and those numbers must, if appropriate, be recorded in any part of a return that refers to weight as if 1 oyster weighed 1 kilogram.
 
@@ -1265,7 +1277,7 @@ Unless the chief executive otherwise notifies the person who is required to comp
 - (c) any statistical area in which any fishing method or fishing gear is or was being used to take any species of fish, the person completing the return must enter—
   - (i) the appropriate statistical area code determined in accordance with, and by reference to, the maps referred to in [regulation 38](#DLM62902); or
   - (ii) the latitude and longitude of each place where the fish were taken or where fishing commenced; or
-  - (iii) if the permit holder required to provide the return has been advised in writing by the chief executive to provide this information in a specific manner, the information in accordance with the advice of the chief executive
+  - (iii) if the permit holder required to provide the return has been advised in writing by the chief executive to provide this information in a specific manner, the information in accordance with the advice of the chief executive:
 - (d) the landed state of fish to which the return relates, the person completing the return must enter,—
   - (i) in the case of fish landed whole or in only 1 state or as a principal landed state, the landed state code in [Part 3](#DLM64807) of Schedule 3 that best represents that state:
   - (ii) in the case of fish landed as an additional landed state, the landed state code in [Part 4](#DLM64812) of Schedule 3 that best represents that state:
@@ -1277,8 +1289,8 @@ Unless the chief executive otherwise notifies the person who is required to comp
 
 <details><summary>Amendment history</summary>
 
-- Regulation 37(a): amended, on 1 October 2004, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
 - Regulation 37(a): amended, on 1 April 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) of the Fisheries (Reporting) Amendment Regulations 2007 (SR 2007/34).
+- Regulation 37(a): amended, on 1 October 2004, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
 - Regulation 37(b): substituted, on 1 October 2008, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
 - Regulation 37(c): substituted, on 1 October 2005, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
 
@@ -1371,7 +1383,7 @@ Every person commits an offence who—
 <details><summary>Amendment history</summary>
 
 - Regulation 42: substituted, on 1 October 2001, by [regulation 11](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79646) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
-- Regulation 42(b): was substituted, as from 11 July 2002, by regulation [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Regulation 42(b): substituted, on 11 July 2002, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
 - Regulation 42(b): amended, on 1 October 2008, by [regulation 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
 - Regulation 42(b): amended, on 1 October 2007, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2007 (SR 2007/247).
 - Regulation 42(b): amended, on 1 October 2006, by [regulation 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
@@ -1379,7 +1391,7 @@ Every person commits an offence who—
 - Regulation 42(c): substituted, on 11 July 2002, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
 - Regulation 42(c): amended, on 1 October 2008, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
 - Regulation 42(c): amended, on 1 October 2007, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2007 (SR 2007/247).
-- Regulation 42(c): was amended, on 1 October 2006, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
+- Regulation 42(c): amended, on 1 October 2006, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
 - Regulation 42(c): amended, on 15 January 2004, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/380-fisheries-reporting-amendment-regulations-no-3-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2003 (SR 2003/380).
 
 </details>
@@ -1392,7 +1404,7 @@ Every person who commits an offence—
 
 - (a) against [regulation 42(a)](#DLM62907) is liable on summary conviction to a fine not exceeding $10,000:
 - (b) against [regulation 42(b)](#DLM62907) is liable on summary conviction to a fine not exceeding $20,000:
-- (c) against [regulation 42(c), (d), or (e)](#DLM62907), is liable on summary conviction to a fine not exceeding $100,000.
+- (c) against [regulation 42(c), (d), or (e)](#DLM62907) is liable on summary conviction to a fine not exceeding $100,000.
 
 <details><summary>Amendment history</summary>
 
@@ -1428,7 +1440,7 @@ A narrative description of any of the identified systems or subsystems may be pr
 - (b) content:
 - (c) retention.
 
-  Report exceptions in a manner that provides maximum assistance to the licensed fish receiver to enable subsequent compliance.
+Report exceptions in a manner that provides maximum assistance to the licensed fish receiver to enable subsequent compliance.
 
 (4) Append to the audit report a photocopy of a completed example of each source document that, in the opinion of the auditor, constitutes a prescribed source document within the meaning of [regulation 11](../1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140079) of the Fisheries (Recordkeeping) Regulations 1990.
 
@@ -1468,7 +1480,13 @@ A narrative description of any of the identified systems or subsystems may be pr
 
 ### 1 Catch, effort and landing return
 
-![Form 1 Catch, effort and landing return](188-fisheries-reporting-regulations-2001/fisheriessch2form1.jpg)
+![Image](188-fisheries-reporting-regulations-2001/fisheriessch2form1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 1: substituted, on 1 October 2008, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
+
+</details>
 
 ###### Notes to form 1
 
@@ -1476,75 +1494,47 @@ A narrative description of any of the identified systems or subsystems may be pr
 
 Any columns not specified should be left blank.
 
-**B Catch data**: The information to be entered under the heading “For each change of day, method, or stat area, enter estimated greenweight catch by species in order of quantity” will vary according to the fishing method involved. For “Lining methods: bottom and surface longlining, drop or dahn lining, and trot lining” ([note 5](#DLM62925)) and “Other lining methods: handlining, trolling, and pole and lining” ([note 6](#DLM62925)), these columns should be completed in the manner indicated in [notes 5(c)](#DLM62925) and [6(d)](#DLM62925) below. For all other methods, catch data should be recorded as greenweight kilograms for all species excluding scallops (to be recorded in meatweight) and Foveaux Strait dredge oysters (to be recorded as the number of individual oysters taken).
+**B Catch data:** The information to be entered under the heading “For each change of day, method, or stat area, enter estimated greenweight catch by species in order of quantity” will vary according to the fishing method involved. For “Lining methods: bottom and surface longlining, drop or dahn lining, and trot lining” ([note 5](#DLM62925)) and “Other lining methods: handlining, trolling, and pole and lining” ([note 6](#DLM62925)), these columns should be completed in the manner indicated in [notes 5(c)](#DLM62925) and [6(d)](#DLM62925) below. For all other methods, catch data should be recorded as greenweight kilograms for all species excluding scallops (to be recorded in meatweight) and Foveaux Strait dredge oysters (to be recorded as the number of individual oysters taken).
 
-**Trawling**
-
-- (1)
+- 1 **Trawling**
   - (a) Time columns: enter the total shot or tow time for which the fishing gear being used is at target depth on the relevant day. Include time before midnight for tows completed after midnight.
   - (b) Column A: enter the number of shots or tows completed in the day (or “one”, where latitudes and longitudes are required for each shot or tow).
   - (c) Column B: enter the design wing spread of the trawl net in metres.
   - (d) Column C: enter the design or average headline height in metres of the trawl net.
-
-**Dredging**
-
-- (2)
+- 2 **Dredging**
   - (a) Time columns: enter the total time from the start of the first tow in the day to the finish of the last tow in the day.
   - (b) Column A: enter the number of tows completed in the day (or “one”, where latitudes and longitudes are required for each tow).
   - (c) Column B: enter the dredge width in metres.
-
-**Seining**
-
-- (3)
+- 3 **Seining**
   - (a) Column A: enter the total number of sets or shots in the day (or “one” where latitudes and longitudes are required for each set or shot).
   - (b) Column B: for seining methods other than Danish seining, enter the total length of net and all warps (if any) in metres used in a set or shot.
-
-    For Danish seining enter the length of the groundrope in metres.
-
+  - For Danish seining enter the length of the groundrope in metres.
   - (c) Column C: for purse seining only, enter the call sign of the spotter plane (if any) used for searching for fish, or “N” if no spotter plane was used.
   - (d) Column D: for purse seining only, enter the sea surface temperature in degrees and tenths of a degree Celsius.
-
-**Set netting and inshore driftnetting**
-
-- (4)
+- 4 **Set netting and inshore driftnetting**
   - (a) Time columns: enter the total time from the start of setting the first net hauled in the day to the end of hauling the last net in that day (which may be a period exceeding 24 hours if the first net hauled that day was set on a previous day).
-
-    Nets hauled more than once should be counted as separate nets each time they are hauled.
-
   - (b) Column A: enter the total length of nets hauled in the day (or in the set, where latitudes and longitudes are required for each set).
+  - Nets hauled more than once should be counted as separate nets each time they are hauled.
   - (c) Column C: enter the mesh size of the nets used (in millimetres).
-
-**Lining methods: bottom and surface longlining, drop or dahn lining, and trot lining**
-
-- (5)
+- 5 **Lining methods: bottom and surface longlining, drop or dahn lining, and trot lining**
   - (a) Column A: enter the total number of hooks hauled in the day. Hooks hauled more than once should be counted as a separate hook each time they are hauled.
   - (b) Column B: enter the number of sets (being the number of individual lines) hauled in the day (or enter “one”, where latitudes and longitudes are required for each set).
   - (c) Catch/effort data, species code/weight column—recording catch: for albacore tuna, bigeye tuna, butterfly tuna, northern bluefin tuna, Pacific bluefin tuna, southern bluefin tuna, swordfish, and yellowfin tuna, enter the number of fish caught in the box immediately under the box with the species code entered by the person completing the return. When calculating the total catch, add the numbers of these fish to the weights (kg) of other species.
-
-**Other lining methods: handlining, trolling, and pole and lining**
-
-- (6)
+- 6 **Other lining methods: handlining, trolling, and pole and lining**
   - (a) Time columns: enter the total time spent using these lining methods during the day.
   - (b) Column A: enter the maximum number of lines used at any one time during the day.
   - (c) Column B: enter the maximum number of hooks and lures on lines being used at any one time during the day.
   - (d) Catch/effort data, species code/weight column—recording catch: for albacore tuna, bigeye tuna, butterfly tuna, northern bluefin tuna, Pacific bluefin tuna, southern bluefin tuna, swordfish, and yellowfin tuna, enter the number of fish caught in the box immediately under the box with the species code entered by the person completing the return. When calculating the total catch, add the numbers of these fish to the weights (kg) of other species.
-
-**Potting, trapping, and fyke netting**
-
-- (7)
+- 7 **Potting, trapping, and fyke netting**
   - (a) Column A: enter the total number of pot or trap lifts in the day. Pots or traps lifted more than once should be counted as separate pots or traps each time they are lifted.
   - (b) Column B: enter the total number of pots or traps in the water at midnight at the start of the day.
-
-**Handgathering and diving**
-
-- (8)
+- 8 **Handgathering and diving**
   - (a) Time columns: enter the total gathering or diving time, being the sum of time spent by the permit holder and any person employed by the permit holder during the day.
   - (b) Column A: enter the total number of persons (including the permit holder if appropriate) gathering or diving on behalf of the permit holder during the day.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 1: substituted, on 1 October 2008, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
-- Schedule 2 form 1 note 1: amended, on 14 January 2005, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
+- Schedule 2 form 1 notes  **B Catch data**: inserted, on 14 January 2005, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
 - Schedule 2 form 1 note 5(c): added, on 14 January 2005, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
 - Schedule 2 form 1 note 6(d): added, on 14 January 2005, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
 
@@ -1552,27 +1542,27 @@ Any columns not specified should be left blank.
 
 <a id="DLM62930"></a>
 
-### 2
+### 2 Catch landing return
 
-![Image](188-fisheries-reporting-regulations-2001/reg_nzl_pub.2001_188_end_sch.2_frm.2_gph.70_v1.jpg)
+![Image](188-fisheries-reporting-regulations-2001/fisheriessch2form2.jpg)
 
 <a id="DLM62932"></a>
 
 ### 3 Monthly harvest return
 
-![Image](188-fisheries-reporting-regulations-2001/reg_nzl_pub.2001_188_end_sch.2_frm.3_gph.71_v1.jpg)
+![Image](188-fisheries-reporting-regulations-2001/fisheriessch2form3.jpg)
 
 <a id="DLM62934"></a>
 
 ### 4 Monthly harvest return amendment
 
-![Image](188-fisheries-reporting-regulations-2001/reg_nzl_pub.2001_188_end_sch.2_frm.4_gph.72_v1.jpg)
+![Image](188-fisheries-reporting-regulations-2001/fisheriessch2form4.jpg)
 
 <a id="DLM62936"></a>
 
-### 5 Trawl, Catch, Effort and Processing Return
+### 5 Trawl, catch, effort and processing return
 
-![Form 5 Trawl, Catch, Effort and Processing Return](188-fisheries-reporting-regulations-2001/fisheriessch2form5.jpg)
+![Image](188-fisheries-reporting-regulations-2001/fisheriessch2form5.jpg)
 
 <details><summary>Amendment history</summary>
 
@@ -1584,7 +1574,7 @@ Any columns not specified should be left blank.
 
 ### 5A Lining catch, effort return
 
-![Form 5A Lining catch, effort return](188-fisheries-reporting-regulations-2001/fisheriessch2form5a.jpg)
+![Image](188-fisheries-reporting-regulations-2001/fisheriessch2form5a.jpg)
 
 <details><summary>Amendment history</summary>
 
@@ -1594,11 +1584,11 @@ Any columns not specified should be left blank.
 
 <a id="DLM62941"></a>
 
-### 5B Netting Catch Effort Landing Return Form
+### 5B Netting catch effort landing return
 
-![Image](188-fisheries-reporting-regulations-2001/reg_nzl_pub.2006_240_end_sch.1_gph.5_v4.jpg)
+![Image](188-fisheries-reporting-regulations-2001/fisheriessch2form5bg1.jpg)
 
-![Image](188-fisheries-reporting-regulations-2001/reg_nzl_pub.2006_240_end_sch.1_gph.6_v6.jpg)
+![Image](188-fisheries-reporting-regulations-2001/fisheriessch2form5bg2.jpg)
 
 <details><summary>Amendment history</summary>
 
@@ -1610,7 +1600,7 @@ Any columns not specified should be left blank.
 
 ### 5C Lining trip catch effort return
 
-![Form 5C Lining trip catch effort return](188-fisheries-reporting-regulations-2001/fisheriessch2form5c.jpg)
+![Image](188-fisheries-reporting-regulations-2001/fisheriessch2form5c.jpg)
 
 <details><summary>Amendment history</summary>
 
@@ -1622,7 +1612,7 @@ Any columns not specified should be left blank.
 
 ### 5D Trawl catch effort return
 
-![Form 5D Trawl catch effort return](188-fisheries-reporting-regulations-2001/fisheriessch2form5d.jpg)
+![Image](188-fisheries-reporting-regulations-2001/fisheriessch2form5d.jpg)
 
 <details><summary>Amendment history</summary>
 
@@ -1634,7 +1624,7 @@ Any columns not specified should be left blank.
 
 ### 6 Squid jigging catch effort return
 
-![Form 6 Squid jigging catch effort return](188-fisheries-reporting-regulations-2001/fisheriessch2form6.jpg)
+![Image](188-fisheries-reporting-regulations-2001/fisheriessch2form6.jpg)
 
 <details><summary>Amendment history</summary>
 
@@ -1646,7 +1636,7 @@ Any columns not specified should be left blank.
 
 ### 7 Tuna longlining catch effort return
 
-![Form 7 Tuna longlining catch effort return](188-fisheries-reporting-regulations-2001/fisheriessch2form7.jpg)
+![Image](188-fisheries-reporting-regulations-2001/fisheriessch2form7.jpg)
 
 <details><summary>Amendment history</summary>
 
@@ -1656,39 +1646,39 @@ Any columns not specified should be left blank.
 
 <a id="DLM62950"></a>
 
-### 8
+### 8 Freshwater eel catch effort return
 
-![Image](188-fisheries-reporting-regulations-2001/reg_nzl_pub.2001_188_end_sch.2_frm.8_gph.76_v1.jpg)
+![Image](188-fisheries-reporting-regulations-2001/fisheriessch2form8.jpg)
 
 <a id="DLM62952"></a>
 
-### 9
+### 9 Freshwater eel catch landing return
 
-![Image](188-fisheries-reporting-regulations-2001/reg_nzl_pub.2001_188_end_sch.2_frm.9_gph.77_v2.jpg)
+![Image](188-fisheries-reporting-regulations-2001/fisheriessch2form9.jpg)
 
 <a id="DLM62954"></a>
 
-### 10
+### 10 Paua catch effort landing return
 
-![Image](188-fisheries-reporting-regulations-2001/reg_nzl_pub.2001_188_end_sch.2_frm.10_gph.78_v3.jpg)
+![Image](188-fisheries-reporting-regulations-2001/fisheriessch2form10.jpg)
 
 <a id="DLM62956"></a>
 
 ### 11 Licensed fish receiver return amendment
 
-![Image](188-fisheries-reporting-regulations-2001/reg_nzl_pub.2001_188_end_sch.2_frm.11_gph.79_v1.jpg)
+![Image](188-fisheries-reporting-regulations-2001/fisheriessch2form11.jpg)
 
 <a id="DLM62958"></a>
 
 ### 12 Licensed fish receiver return
 
-![Image](188-fisheries-reporting-regulations-2001/reg_nzl_pub.2001_188_end_sch.2_frm.12_gph.80_v1.jpg)
+![Image](188-fisheries-reporting-regulations-2001/fisheriessch2form12.jpg)
 
 <a id="DLM1650383"></a>
 
-### 13 Non-fish/Protected Species Catch Return
+### 13 Non-fish/protected species catch return
 
-![Form 13 Non-fish/Protected Species Catch Return](188-fisheries-reporting-regulations-2001/fisheriessch2form13.jpg)
+![Image](188-fisheries-reporting-regulations-2001/fisheriessch2form13.jpg)
 
 <details><summary>Amendment history</summary>
 
@@ -1700,605 +1690,631 @@ Any columns not specified should be left blank.
 
 ## Schedule 3 Codes used in completing returns
 
-r [37](#DLM61897)
+[r 37](#DLM61897)
 
 <a id="DLM62961"></a>
 
 ### Part 1 Fishstock codes
 
-In this Part of this schedule,—
+In this Part,—
 
 - (a) the reference numbers in the second column of table 1 are the area reference numbers set out in the last column of table 2:
 - (b) the reference numbers in the third column of table 1 are the area reference numbers set out in the last column of whichever of the other tables applies to the relevant species or class of fish.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 1 paragraph (b): amended, on 1 October 2002, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272).
 - Schedule 3 Part 1 paragraph (b): amended, on 1 October 2006, by [regulation 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
 
 </details>
 
-**1 Fishstock codes used in completing returns**
+<a id="DLM1908006"></a>
 
-| **Species or class of fish** | **Quota management area reference number set out in table 2 of this Part** | **Other area reference number set out in** **any other table** | **Fishstock code to be used (species/area)** |
-| --- | --- | --- | --- |
-| Albacore | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  | ALB 1 |
-| Alfonsino | 1, 9 |  | BYX 1 |
-|  | 2 |  | BYX 2 |
-|  | 3, 4, 5, 6 |  | BYX 3 |
-|  | 7 |  | BYX 7 |
-|  | 8 |  | BYX 8 |
-|  | 10 |  | BYX 10 |
-| Anchovy | 1 |  | ANC1 |
-|  | 2 |  | ANC2 |
-|  | 3, 5, 6 |  | ANC3 |
-|  | 4 |  | ANC4 |
-|  | 7 |  | ANC7 |
-|  | 8, 9 |  | ANC8 |
-|  | 10 |  | ANC10 |
-| Barracouta | 1, 2, 3 |  | BAR 1 |
-|  | 4 |  | BAR 4 |
-|  | 5, 6 |  | BAR 5 |
-|  | 7, 8, 9 |  | BAR 7 |
-|  | 10 |  | BAR 10 |
-| Bigeye tuna | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  | BIG 1 |
-| Blue cod | 1, 9 |  | BCO 1 |
-|  | 2 |  | BCO 2 |
-|  | 3 |  | BCO 3 |
-|  | 4 |  | BCO 4 |
-|  | 5, 6 |  | BCO 5 |
-|  | 7 |  | BCO 7 |
-|  | 8 |  | BCO 8 |
-|  | 10 |  | BCO 10 |
-| Blue (English) mackerel | 1 |  | EMA1 |
-|  | 2 |  | EMA2 |
-|  | 3, 4, 5, 6 |  | EMA3 |
-|  | 7, 8, 9 |  | EMA7 |
-|  | 10 |  | EMA10 |
-| Blue moki | 1, 2, 7, 8, 9 |  | MOK 1 |
-|  | 3 |  | MOK 3 |
-|  | 4 |  | MOK 4 |
-|  | 5, 6 |  | MOK 5 |
-|  | 10 |  | MOK 10 |
-| Bluenose | 1, 9 |  | BNS 1 |
-|  | 2 |  | BNS 2 |
-|  | 3, 4, 5, 6 |  | BNS 3 |
-|  | 7 |  | BNS 7 |
-|  | 8 |  | BNS 8 |
-|  | 10 |  | BNS 10 |
-| Blue shark | 1, 2, 3, 4, 5, 6, 7, 8, |  |  |
-|  | 9, 10 |  | BWS1 |
-| Blue warehou | 1, 9 |  | WAR 1 |
-|  | 2 |  | WAR 2 |
-|  | 3, 4, 5, 6 |  | WAR 3 |
-|  | 7 |  | WAR 7 |
-|  | 8 |  | WAR 8 |
-|  | 10 |  | WAR 10 |
-| Butterfish, greenbone | 1, 8, 9 |  | BUT1 |
-|  | 2 |  | BUT2 |
-|  | 3 |  | BUT3 |
-|  | 4 |  | BUT4 |
-|  | 5 |  | BUT5 |
-|  | 6 |  | BUT6 |
-|  | 7 |  | BUT7 |
-|  | 10 |  | BUT10 |
-| Cockle |  | 1A | COC1A |
-|  |  | 1B | COC1B |
-|  |  | 1C | COC1C |
-|  | 2 |  | COC2 |
-|  |  | 3 | COC3 |
-|  |  | 3B | COC3B |
-|  | 4 |  | COC4 |
-|  | 5, 6 |  | COC5 |
-|  |  | 7A | COC7A |
-|  |  | 7B | COC7B |
-|  |  | 7C | COC7C |
-|  | 8 |  | COC8 |
-|  | 9 |  | COC9 |
-| Deepwater clam | 1 |  | PZL1 |
-|  | 2 |  | PZL2 |
-|  | 3 |  | PZL3 |
-|  | 4 |  | PZL4 |
-|  | 5, 6 |  | PZL5 |
-|  | 7 |  | PZL7 |
-|  | 8 |  | PZL8 |
-|  | 9 |  | PZL9 |
-| Dredge oysters:—except Foveaux Strait dredge oysters | 1 |  | OYS 1 |
-|  |  | 2A | OYS 2A |
-|  | 3 |  | OYS 3 |
-|  | 4 |  | OYS 4 |
-|  |  | 5A | OYS 5A |
-|  |  | 7 | OYS 7 |
-|  |  | 7A | OYS 7A |
-|  |  | 7B | OYS 7B |
-|  |  | 7C | OYS 7C |
-|  |  | 8A | OYS 8A |
-|  | 9 |  | OYS 9 |
-| —Foveaux Strait dredge oysters |  | 5 | OYU 5 |
-| Elephant fish | 1, 9 |  | ELE 1 |
-|  | 2, 8 |  | ELE 2 |
-|  | 3, 4 |  | ELE 3 |
-|  | 5, 6 |  | ELE 5 |
-|  | 7 |  | ELE 7 |
-|  | 10 |  | ELE 10 |
-| Flatfish (includes black flounder, brill, greenback flounder, lemon sole, NZ sole, sand flounder, turbot, and yellowbelly flounder) | 1, 9 |  | FLA 1 |
-|  | 2, 8 |  | FLA 2 |
-|  | 3, 4, 5, 6 |  | FLA 3 |
-|  | 7 |  | FLA 7 |
-|  | 10 |  | FLA 10 |
-| Garfish | 1 |  | GAR1 |
-|  | 2 |  | GAR2 |
-|  | 3, 5, 6 |  | GAR3 |
-|  | 4 |  | GAR4 |
-|  | 7 |  | GAR7 |
-|  | 8, 9 |  | GAR8 |
-|  | 10 |  | GAR10 |
-| Gemfish | 1, 9 |  | SKI 1 |
-|  | 2 |  | SKI 2 |
-|  | 3, 4, 5, 6 |  | SKI 3 |
-|  | 7, 8 |  | SKI 7 |
-|  | 10 |  | SKI 10 |
-| Ghost shark, pale | 1, 2, 3, 4, 10 |  | GSP 1 |
-|  | 5, 6 |  | GSP 5 |
-|  | 7, 8, 9 |  | GSP 7 |
-| Giant spider crab | 1, 2, 7, 8, 9 |  | GSC1 |
-|  | 3, 4 |  | GSC3 |
-|  | 5 |  | GSC5 |
-|  |  | 6A | GSC6A |
-|  |  | 6B | GSC6B |
-|  | 10 |  | GSC10 |
-| Grey mullet | 1, 9 |  | GMU 1 |
-|  | 2, 8 |  | GMU 2 |
-|  | 3, 4, 5, 6 |  | GMU 3 |
-|  | 7 |  | GMU 7 |
-|  | 10 |  | GMU 10 |
-| Red gurnard | 1, 9 |  | GUR 1 |
-|  | 2 |  | GUR 2 |
-|  | 3, 4, 5, 6 |  | GUR 3 |
-|  | 7 |  | GUR 7 |
-|  | 8 |  | GUR 8 |
-|  | 10 |  | GUR 10 |
-| Hake | 1, 2, 3, 5, 6, 8, 9 |  | HAK 1 |
-|  | 4 |  | HAK 4 |
-|  | 7 |  | HAK 7 |
-|  | 10 |  | HAK 10 |
-| Hapuku and bass | 1, 9 |  | HPB 1 |
-|  | 2 |  | HPB 2 |
-|  | 3 |  | HPB 3 |
-|  | 4 |  | HPB 4 |
-|  | 5, 6 |  | HPB 5 |
-|  | 7 |  | HPB 7 |
-|  | 8 |  | HPB 8 |
-|  | 10 |  | HPB 10 |
-| Hoki | 1, 2, 3, 4, 5, 6, 7, 8, 9 |  | HOK 1 |
-|  | 10 |  | HOK 10 |
-| Horse mussel | 1 |  | HOR1 |
-|  | 2 |  | HOR2 |
-|  | 3 |  | HOR3 |
-|  | 4 |  | HOR4 |
-|  | 5 |  | HOR5 |
-|  | 6 |  | HOR6 |
-|  | 7 |  | HOR7 |
-|  | 8 |  | HOR8 |
-|  | 9 |  | HOR9 |
-|  | 10 |  | HOR10 |
-| Jack mackerel (footnote: See table 3 for area references.) |  | 1 | JMA 1 |
-|  |  | 3 | JMA 3 |
-|  |  | 7 | JMA 7 |
-|  |  | 10 | JMA 10 |
-| John dory | 1, 9 |  | JDO 1 |
-|  | 2, 8 |  | JDO 2 |
-|  | 3, 4, 5, 6 |  | JDO 3 |
-|  | 7 |  | JDO 7 |
-|  | 10 |  | JDO 10 |
-| Kahawai | 1 |  | KAH1 |
-|  | 2 |  | KAH2 |
-|  | 3, 5, 6, 7 |  | KAH3 |
-|  | 4 |  | KAH4 |
-|  | 8, 9 |  | KAH8 |
-|  | 10 |  | KAHI0 |
-| King crab | 1 |  | KIC1 |
-|  | 2 |  | KIC2 |
-|  | 3 |  | KIC3 |
-|  | 4 |  | KIC4 |
-|  | 5 |  | KIC5 |
-|  | 6 |  | KIC6 |
-|  | 7 |  | KIC7 |
-|  | 8 |  | KIC8 |
-|  | 9 |  | KIC9 |
-|  | 10 |  | KIC10 |
-| Kingfish | 1 |  | KIN1 |
-|  | 2 |  | KIN2 |
-|  | 3, 5, 6 |  | KIN3 |
-|  | 4 |  | KIN4 |
-|  | 7 |  | KIN7 |
-|  | 8, 9 |  | KIN8 |
-|  | 10 |  | KIN10 |
-| Knobbed whelk | 1 |  | KWH1 |
-|  | 2 |  | KWH2 |
-|  | 3 |  | KWH3 |
-|  | 4 |  | KWH4 |
-|  | 5 |  | KWH5 |
-|  | 6 |  | KWH6 |
-|  |  | 7A | KWH7A |
-|  |  | 7B | KWH7B |
-|  | 8 |  | KWH8 |
-|  | 9 |  | KWH9 |
-| Leatherjacket | 1, 9 |  | LEA1 |
-|  | 2, 7, 8 |  | LEA2 |
-|  | 3, 5, 6 |  | LEA3 |
-|  | 4 |  | LEA4 |
-|  | 10 |  | LEA10 |
-| Ling | 1, 9 |  | LIN 1 |
-|  | 2 |  | LIN 2 |
-|  | 3 |  | LIN 3 |
-|  | 4 |  | LIN 4 |
-|  | 5 |  | LIN 5 |
-|  | 6 |  | LIN 6 |
-|  | 7, 8 |  | LIN 7 |
-|  | 10 |  | LIN 10 |
-| Lookdown dory | 1, 2, 7, 8, 9 |  | LDO1 |
-|  | 3, 4, 5, 6 |  | LDO3 |
-|  | 10 |  | LDO10 |
-| Mako shark | 1, 2, 3, 4, 5, 6, 7, 8, |  |  |
-|  | 9, 10 |  | MAK1 |
-| Moonfish | 1, 2, 3, 4, 5, 6, 7, 8, |  |  |
-|  | 9,10 |  | MOO1 |
-| Orange roughy | 1, 8, 9 |  | ORH 1 |
-|  | 2A |  | ORH 2A |
-|  | 2B |  | ORH 2B |
-|  | 3A |  | ORH 3A |
-|  | 3B, 4, 5A, 6 |  | ORH 3B |
-|  | 7A |  | ORH 7A |
-|  | 7B |  | ORH 7B |
-|  | 10 |  | ORH 10 |
-|  |  |  |  |
-| Pacific bluefin tuna | 1, 2, 3, 4, 5, 6, 7, 8, |  |  |
-|  | 9, 10 |  | TOR1 |
-| Paddle crab | 1 |  | PAD1 |
-|  | 2 |  | PAD2 |
-|  | 3 |  | PAD3 |
-|  | 4 |  | PAD4 |
-|  | 5 |  | PAD5 |
-|  | 6 |  | PAD6 |
-|  | 7 |  | PAD7 |
-|  | 8 |  | PAD8 |
-|  | 9 |  | PAD9 |
-|  | 10 |  | PAD10 |
-| Parore | 1 |  | PAR1 |
-|  | 2, 3, 4, 5, 6, 7, 8 |  | PAR2 |
-|  | 9 |  | PAR9 |
-|  | 10 |  | PAR1O |
-| Paua (footnote: See table 5 for area references.) |  | 1 | PAU 1 |
-|  |  | 2 | PAU 2 |
-|  |  | 3 | PAU 3 |
-|  |  | 4 | PAU 4 |
-|  |  | 5A | PAU 5A |
-|  |  | 5B | PAU 5B |
-|  |  | 5D | PAU 5D |
-|  |  | 6 | PAU 6 |
-|  |  | 6A | PAU 6A |
-|  |  | 7 | PAU 7 |
-|  |  | 10 | PAU 10 |
-| Pilchard | 1 |  | PIL1 |
-|  | 2 |  | PIL2 |
-|  | 3, 5, 6 |  | PIL3 |
-|  | 4 |  | PIL4 |
-|  | 7 |  | PIL7 |
-|  | 8, 9 |  | PIL8 |
-|  | 10 |  | PIL10 |
-| Pipi |  | 1A | PPI 1A |
-|  |  | 1B | PPI 1B |
-|  |  | 1B | PPI 1C |
-|  | 2 |  | PPI 2 |
-|  | 3 |  | PPI 3 |
-|  | 4 |  | PPI 4 |
-|  | 5, 6 |  | PPI 5 |
-|  | 7 |  | PPI 7 |
-|  | 8 |  | PPI 8 |
-|  | 9 |  | PPI 9 |
-| Porae | 1 |  | POR1 |
-|  | 2, 8, 9 |  | POR2 |
-|  | 3, 4, 5, 6, 7 |  | POR3 |
-|  | 10 |  | POR10 |
-| Porbeagle shark | 1, 2, 3, 4, 5, 6, 7, 8 |  |  |
-|  | 9, 10 |  | POS1 |
-| Prawn killer | 1 |  | PRK1 |
-|  | 2 |  | PRK2 |
-|  |  | 3 | PRK3 |
-|  |  | 4A | PRK4A |
-|  | 5 |  | PRK5 |
-|  |  | 6A | PRK6A |
-|  |  | 6B | PRK6B |
-|  | 7 |  | PRK7 |
-|  | 8 |  | PRK8 |
-|  | 9 |  | PRK9 |
-|  | 10 |  | PRK10 |
-| Queen scallop | 3, 5 |  | QSC3 |
-| Ray's bream | 1, 2, 3, 4, 5, 6, 7, 8, |  |  |
-|  | 9, 10 |  | RBM1 |
-| Red cod | 1, 9 |  | RCO 1 |
-|  | 2, 8 |  | RCO 2 |
-|  | 3, 4, 5, 6 |  | RCO 3 |
-|  | 7 |  | RCO 7 |
-|  | 10 |  | RCO 10 |
-| Red crab | 1 |  | CHC1 |
-|  | 2 |  | CHC2 |
-|  | 3 |  | CHC3 |
-|  | 4 |  | CHC4 |
-|  | 5 |  | CHC5 |
-|  | 6 |  | CHC6 |
-|  | 7 |  | CHC7 |
-|  | 8 |  | CHC8 |
-|  | 9 |  | CHC9 |
-|  | 10 |  | CHC10 |
-| Red snapper | 1 |  | RSN1 |
-|  | 2, 3, 4, 5, 6, 7, 8, 9 |  | RSN2 |
-|  | 10 |  | RSN10 |
-| Rig | 1, 9 |  | SPO 1 |
-|  | 2 |  | SPO 2 |
-|  | 3, 4, 5, 6 |  | SPO 3 |
-|  | 7 |  | SPO 7 |
-|  | 8 |  | SPO 8 |
-|  | 10 |  | SPO 10 |
-| Rock lobster: |  |  |  |
-| —Spiny (red) (footnote: See table 6 for area references.) |  | 1 | CRA 1 |
-|  |  | 2 | CRA 2 |
-|  |  | 3 | CRA 3 |
-|  |  | 4 | CRA 4 |
-|  |  | 5 | CRA 5 |
-|  |  | 6 | CRA 6 |
-|  |  | 7 | CRA 7 |
-|  |  | 8 | CRA 8 |
-|  |  | 9 | CRA 9 |
-|  | 10 |  | CRA 10 |
-| —Packhorse | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  | PHC 1 |
-| Rough skate | 1, 2 |  | RSK1 |
-|  | 3, 4, 5, 6 |  | RSK3 |
-|  | 7 |  | RSK7 |
-|  | 8, 9 |  | RSK8 |
-|  | 10 |  | RSK10 |
-| Scallop |  | 1 | SCA 1 |
-|  |  | CS | SCA CS |
-|  |  | 1A | SCA 1A |
-|  |  | 2A | SCA 2A |
-|  |  | 3 | SCA 3 |
-|  |  | 4 | SCA 4 |
-|  | 5, 6 |  | SCA 5 |
-|  |  | 7 | SCA 7 |
-|  |  | 7A | SCA 7A |
-|  |  | 7B | SCA 7B |
-|  |  | 7C | SCA 7C |
-|  |  | 8A | SCA 8A |
-|  |  | 9A | SCA 9A |
-| Scampi | 1 |  | SCI 1 |
-|  | 2 |  | SCI 2 |
-|  |  | 3 | SCI 3 |
-|  |  | 4A | SCI 4A |
-|  | 5 |  | SCI 5 |
-|  |  | 6A | SCI 6A |
-|  |  | 6B | SCI 6B |
-|  | 7 |  | SCI 7 |
-|  | 8 |  | SCI 8 |
-|  | 9 |  | SCI 9 |
-|  | 10 |  | SCI 10 |
-| School shark | 1, 9 |  | SCH 1 |
-|  | 2 |  | SCH 2 |
-|  | 3 |  | SCH 3 |
-|  | 4 |  | SCH 4 |
-|  | 5, 6 |  | SCH 5 |
-|  | 7 |  | SCH 7 |
-|  | 8 |  | SCH 8 |
-|  | 10 |  | SCH 10 |
-| Sea cucumber |  | 1A | SCC1A |
-|  |  | 1B | SCC1B |
-|  |  | 2A | SCC2A |
-|  |  | 2B | SCC2B |
-|  | 3 |  | SCC3 |
-|  | 4 |  | SCC4 |
-|  |  | 5A | SCC5A |
-|  |  | 5B | SCC5B |
-|  | 6 |  | SCC6 |
-|  |  | 7A | SCC7A |
-|  |  | 7B | SCC7B |
-|  |  | 7D | SCC7D |
-|  | 8 |  | SCC8 |
-|  | 9 |  | SCC9 |
-|  | 10 |  | SCC10 |
-| Sea urchin, kina, sea egg |  | 1A | SUR1A |
-|  |  | 1B | SUR1B |
-|  |  | 2A | SUR2A |
-|  |  | 2B | SUR2B |
-|  | 3 |  | SUR3 |
-|  | 4 |  | SUR4 |
-|  | 5 |  | SUR5 |
-|  |  | 7A | SUR7A |
-|  |  | 7B | SUR7B |
-|  | 8 |  | SUR8 |
-|  | 9 |  | SUR9 |
-|  | 10 |  | SUR10 |
-| Silver warehou | 1, 2, 7, 8, 9 |  | SWA 1 |
-|  | 3 |  | SWA 3 |
-|  | 4, 5, 6 |  | SWA 4 |
-|  | 10 |  | SWA 10 |
-| Skipjack | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  | SKJ 1 |
-| Slender tuna | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  | STU 1 |
-| Smooth skate | 1, 2 |  | SSK1 |
-|  | 3, 4, 5, 6 |  | SSK3 |
-|  | 7 |  | SSK7 |
-|  | 8, 9 |  | SSK8 |
-|  | 10 |  | SSK10 |
-| Snapper | 1 |  | SNA 1 |
-|  | 2 |  | SNA 2 |
-|  | 3, 4, 5, 6, |  | SNA 3 |
-|  | 7 |  | SNA 7 |
-|  | 8, 9 |  | SNA 8 |
-|  | 10 |  | SNA 10 |
-| Southern bluefin tuna | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, the high seas, and any other waters outside New Zealand fisheries waters |  | STN1 |
-| Southern blue whiting |  | 1 | SBW 1 |
-|  |  | 6A | SBW 6A |
-|  |  | 6B | SBW 6B |
-|  |  | 6I | SBW 6I |
-|  |  | 6R | SBW 6R |
-| Spiny dogfish | 1, 2 |  | SPD1 |
-|  | 3 |  | SPD3 |
-|  | 4 |  | SPD4 |
-|  | 5, 6 |  | SPD5 |
-|  | 7 |  | SPD7 |
-|  | 8, 9 |  | SPD8 |
-|  | 10 |  | SPD10 |
-| Sprat | 1, 2, 8, 9 |  | SPR1 |
-|  | 3, 5, 6 |  | SPR3 |
-|  | 4 |  | SPR4 |
-|  | 7 |  | SPR7 |
-|  | 10 |  | SPR10 |
-| Squid (footnote: See table 7 for area and method references.) |  | 1J | SQU 1J |
-|  |  | 1T | SQU 1T |
-|  |  | 6T | SQU 6T |
-|  |  | 10T | SQU 10T |
-| Stargazer | 1, 9 |  | STA 1 |
-|  | 2 |  | STA 2 |
-|  | 3 |  | STA 3 |
-|  | 4 |  | STA 4 |
-|  | 5, 6 |  | STA 5 |
-|  | 7 |  | STA 7 |
-|  | 8 |  | STA 8 |
-|  | 10 |  | STA 10 |
-| Surf clam—deepwater tuatua | 1 |  | PDO1 |
-|  | 2 |  | PDO2 |
-|  | 3 |  | PDO3 |
-|  | 4 |  | PDO4 |
-|  | 5 |  | PDO5 |
-|  | 6 |  | PDO6 |
-|  | 7 |  | PDO7 |
-|  | 8 |  | PDO8 |
-|  | 9 |  | PDO9 |
-| Surf clam—frilled venus shell | 1 |  | BYA1 |
-|  | 2 |  | BYA2 |
-|  | 3 |  | BYA3 |
-|  | 4 |  | BYA4 |
-|  | 5 |  | BYA5 |
-|  | 6 |  | BYA6 |
-|  | 7 |  | BYA7 |
-|  | 8 |  | BYA8 |
-|  | 9 |  | BYA9 |
-| Surf clam—large trough shell | 1 |  | MMI1 |
-|  | 2 |  | MMI2 |
-|  | 3 |  | MMI3 |
-|  | 4 |  | MMI4 |
-|  | 5 |  | MMI5 |
-|  | 6 |  | MMI6 |
-|  | 7 |  | MMI7 |
-|  | 8 |  | MMI8 |
-|  | 9 |  | MMI9 |
-| Surf clam—ringed dosinia | 1 |  | DAN1 |
-|  | 2 |  | DAN2 |
-|  | 3 |  | DAN3 |
-|  | 4 |  | DAN4 |
-|  | 5 |  | DAN5 |
-|  | 6 |  | DAN6 |
-|  | 7 |  | DAN7 |
-|  | 8 |  | DAN8 |
-|  | 9 |  | DAN9 |
-| Surf clam—silky dosinia | 1 |  | DSU1 |
-|  | 2 |  | DSU2 |
-|  | 3 |  | DSU3 |
-|  | 4 |  | DSU4 |
-|  | 5 |  | DSU5 |
-|  | 6 |  | DSU6 |
-|  | 7 |  | DSU7 |
-|  | 8 |  | DSU8 |
-|  | 9 |  | DSU9 |
-| Surf clam—triangle shell | 1 |  | SAE1 |
-|  | 2 |  | SAE2 |
-|  | 3 |  | SAE3 |
-|  | 4 |  | SAE4 |
-|  | 5 |  | SAE5 |
-|  | 6 |  | SAE6 |
-|  | 7 |  | SAE7 |
-|  | 8 |  | SAE8 |
-|  | 9 |  | SAE9 |
-| Surf clam—trough shell | 1 |  | MDI1 |
-|  | 2 |  | MDI2 |
-|  | 3 |  | MDI3 |
-|  | 4 |  | MDI4 |
-|  | 5 |  | MDI5 |
-|  | 6 |  | MDI6 |
-|  | 7 |  | MDI7 |
-|  | 8 |  | MDI8 |
-|  | 9 |  | MDI9 |
-| Swordfish | 1, 2, 3, 4, 5, 6, 7, 8, |  |  |
-|  | 9, 10 |  | SWO1 |
-| Tarakahi | 1, 9 |  | TAR 1 |
-|  | 2 |  | TAR 2 |
-|  | 3 |  | TAR 3 |
-|  | 4 |  | TAR 4 |
-|  | 5, 6 |  | TAR 5 |
-|  | 7 |  | TAR 7 |
-|  | 8 |  | TAR 8 |
-|  | 10 |  | TAR 10 |
-| Trevally | 1 |  | TRE 1 |
-|  | 2 |  | TRE 2 |
-|  | 3, 4, 5, 6 |  | TRE 3 |
-|  | 7, 8, 9 |  | TRE 7 |
-|  | 10 |  | TRE 10 |
-| Tuatua | 1A |  | TUA1A |
-|  | 1B |  | TUA1B |
-|  | 2 |  | TUA2 |
-|  | 3 |  | TUA3 |
-|  | 3 |  | TUA4 |
-|  | 5, 6 |  | TUA5 |
-|  | 7 |  | TUA7 |
-|  | 8 |  | TUA8 |
-|  | 9 |  | TUA9 |
-| White warehou | 1 |  | WWA1 |
-|  | 2 |  | WWA2 |
-|  | 3 |  | WWA3 |
-|  | 4 |  | WWA4 |
-|  |  | 5B | WWA5B |
-|  | 7 |  | WWA7 |
-|  | 8 |  | WWA8 |
-|  | 9 |  | WWA9 |
-|  | 10 |  | WWA10 |
-| Yellowfin tuna | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  | YFN 1 |
-| All other species or classes of fish not already specified in this table | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  | Code formed by combining the species or class code set out in Part 2 of this schedule with the relevant quota management area reference number set out in the second column of this item. |
+##### Table 1
+
+<a id="DLM1908007"></a>
+
+##### Fishstock codes used in completing returns
+
+| **Species or class of fish** |  | **Quota management area reference number set out in table 2** | **Other area reference number set out in** **any other table** |  | **Fishstock code to be used (species/area)** |
+| --- | --- | --- | --- | --- | --- |
+| Albacore |  | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  |  | ALB 1 |
+| Alfonsino |  | 1, 9 |  |  | BYX 1 |
+|  |  | 2 |  |  | BYX 2 |
+|  |  | 3, 4, 5, 6 |  |  | BYX 3 |
+|  |  | 7 |  |  | BYX 7 |
+|  |  | 8 |  |  | BYX 8 |
+|  |  | 10 |  |  | BYX 10 |
+| Anchovy |  | 1 |  |  | ANC 1 |
+|  |  | 2 |  |  | ANC 2 |
+|  |  | 3, 5, 6 |  |  | ANC 3 |
+|  |  | 4 |  |  | ANC 4 |
+|  |  | 7 |  |  | ANC 7 |
+|  |  | 8, 9 |  |  | ANC 8 |
+|  |  | 10 |  |  | ANC 10 |
+| Barracouta |  | 1, 2, 3 |  |  | BAR 1 |
+|  |  | 4 |  |  | BAR 4 |
+|  |  | 5, 6 |  |  | BAR 5 |
+|  |  | 7, 8, 9 |  |  | BAR 7 |
+|  |  | 10 |  |  | BAR 10 |
+| Bigeye tuna |  | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  |  | BIG 1 |
+| Blue cod |  | 1, 9 |  |  | BCO 1 |
+|  |  | 2 |  |  | BCO 2 |
+|  |  | 3 |  |  | BCO 3 |
+|  |  | 4 |  |  | BCO 4 |
+|  |  | 5, 6 |  |  | BCO 5 |
+|  |  | 7 |  |  | BCO 7 |
+|  |  | 8 |  |  | BCO 8 |
+|  |  | 10 |  |  | BCO 10 |
+| Blue (English) mackerel |  | 1 |  |  | EMA 1 |
+|  |  | 2 |  |  | EMA 2 |
+|  |  | 3, 4, 5, 6 |  |  | EMA 3 |
+|  |  | 7, 8, 9 |  |  | EMA 7 |
+|  |  | 10 |  |  | EMA 10 |
+| Blue moki |  | 1, 2, 7, 8, 9 |  |  | MOK 1 |
+|  |  | 3 |  |  | MOK 3 |
+|  |  | 4 |  |  | MOK 4 |
+|  |  | 5, 6 |  |  | MOK 5 |
+|  |  | 10 |  |  | MOK 10 |
+| Bluenose |  | 1, 9 |  |  | BNS 1 |
+|  |  | 2 |  |  | BNS 2 |
+|  |  | 3, 4, 5, 6 |  |  | BNS 3 |
+|  |  | 7 |  |  | BNS 7 |
+|  |  | 8 |  |  | BNS 8 |
+|  |  | 10 |  |  | BNS 10 |
+| Blue shark |  | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  |  | BWS 1 |
+| Blue warehou |  | 1, 9 |  |  | WAR 1 |
+|  |  | 2 |  |  | WAR 2 |
+|  |  | 3, 4, 5, 6 |  |  | WAR 3 |
+|  |  | 7 |  |  | WAR 7 |
+|  |  | 8 |  |  | WAR 8 |
+|  |  | 10 |  |  | WAR 10 |
+| Butterfish, greenbone |  | 1, 8, 9 |  |  | BUT 1 |
+|  |  | 2 |  |  | BUT 2 |
+|  |  | 3 |  |  | BUT 3 |
+|  |  | 4 |  |  | BUT 4 |
+|  |  | 5 |  |  | BUT 5 |
+|  |  | 6 |  |  | BUT 6 |
+|  |  | 7 |  |  | BUT 7 |
+|  |  | 10 |  |  | BUT 10 |
+| Cockle |  |  | 1A |  | COC 1A |
+|  |  |  | 1B |  | COC 1B |
+|  |  |  | 1C |  | COC 1C |
+|  |  | 2 |  |  | COC 2 |
+|  |  |  | 3 |  | COC 3 |
+|  |  |  | 3B |  | COC 3B |
+|  |  | 4 |  |  | COC 4 |
+|  |  | 5, 6 |  |  | COC 5 |
+|  |  |  | 7A |  | COC 7A |
+|  |  |  | 7B |  | COC 7B |
+|  |  |  | 7C |  | COC 7C |
+|  |  | 8 |  |  | COC 8 |
+|  |  | 9 |  |  | COC 9 |
+| Deepwater clam |  | 1 |  |  | PZL 1 |
+|  |  | 2 |  |  | PZL 2 |
+|  |  | 3 |  |  | PZL 3 |
+|  |  | 4 |  |  | PZL 4 |
+|  |  | 5, 6 |  |  | PZL 5 |
+|  |  | 7 |  |  | PZL 7 |
+|  |  | 8 |  |  | PZL 8 |
+|  |  | 9 |  |  | PZL 9 |
+| Dredge oysters:<br>—except Foveaux Strait dredge oysters |  | 1 |  |  | OYS 1 |
+|  |  |  | 2A |  | OYS 2A |
+|  |  | 3 |  |  | OYS 3 |
+|  |  | 4 |  |  | OYS 4 |
+|  |  |  | 5A |  | OYS 5A |
+|  |  |  | 7 |  | OYS 7 |
+|  |  |  | 7A |  | OYS 7A |
+|  |  |  | 7B |  | OYS 7B |
+|  |  |  | 7C |  | OYS 7C |
+|  |  |  | 8A |  | OYS 8A |
+|  |  | 9 |  |  | OYS 9 |
+| —Foveaux Strait dredge oysters |  |  | 5 |  | OYU 5 |
+| Elephant fish |  | 1, 9 |  |  | ELE 1 |
+|  |  | 2, 8 |  |  | ELE 2 |
+|  |  | 3, 4 |  |  | ELE 3 |
+|  |  | 5, 6 |  |  | ELE 5 |
+|  |  | 7 |  |  | ELE 7 |
+|  |  | 10 |  |  | ELE 10 |
+| Flatfish (includes black flounder, brill, greenback flounder, lemon sole, NZ sole, sand flounder, turbot, and yellowbelly flounder) |  | 1, 9 |  |  | FLA 1 |
+|  | 2, 8 |  |  | FLA 2 |  |
+|  | 3, 4, 5, 6 |  |  | FLA 3 |  |
+|  |  | 7 |  |  | FLA 7 |
+|  |  | 10 |  |  | FLA 10 |
+| Garfish |  | 1 |  |  | GAR 1 |
+|  |  | 2 |  |  | GAR 2 |
+|  |  | 3, 5, 6 |  |  | GAR 3 |
+|  |  | 4 |  |  | GAR 4 |
+|  |  | 7 |  |  | GAR 7 |
+|  |  | 8, 9 |  |  | GAR 8 |
+|  |  | 10 |  |  | GAR 10 |
+| Gemfish |  | 1, 9 |  |  | SKI 1 |
+|  |  | 2 |  |  | SKI 2 |
+|  |  | 3, 4, 5, 6 |  |  | SKI 3 |
+|  |  | 7, 8 |  |  | SKI 7 |
+|  |  | 10 |  |  | SKI 10 |
+| Ghost shark, pale |  | 1, 2, 3, 4, 10 |  |  | GSP 1 |
+|  |  | 5, 6 |  |  | GSP 5 |
+|  |  | 7, 8, 9 |  |  | GSP 7 |
+| Giant spider crab |  | 1, 2, 7, 8, 9 |  |  | GSC 1 |
+|  |  | 3, 4 |  |  | GSC 3 |
+|  |  | 5 |  |  | GSC 5 |
+|  |  |  | 6A |  | GSC 6A |
+|  |  |  | 6B |  | GSC 6B |
+|  |  | 10 |  |  | GSC 10 |
+| Grey mullet |  | 1, 9 |  |  | GMU 1 |
+|  |  | 2, 8 |  |  | GMU 2 |
+|  |  | 3, 4, 5, 6 |  |  | GMU 3 |
+|  |  | 7 |  |  | GMU 7 |
+|  |  | 10 |  |  | GMU 10 |
+| Red gurnard |  | 1, 9 |  |  | GUR 1 |
+|  |  | 2 |  |  | GUR 2 |
+|  |  | 3, 4, 5, 6 |  |  | GUR 3 |
+|  |  | 7 |  |  | GUR 7 |
+|  |  | 8 |  |  | GUR 8 |
+|  |  | 10 |  |  | GUR 10 |
+| Hake |  | 1, 2, 3, 5, 6, 8, 9 |  |  | HAK 1 |
+|  |  | 4 |  |  | HAK 4 |
+|  |  | 7 |  |  | HAK 7 |
+|  |  | 10 |  |  | HAK 10 |
+| Hapuku and bass |  | 1, 9 |  |  | HPB 1 |
+|  |  | 2 |  |  | HPB 2 |
+|  |  | 3 |  |  | HPB 3 |
+|  |  | 4 |  |  | HPB 4 |
+|  |  | 5, 6 |  |  | HPB 5 |
+|  |  | 7 |  |  | HPB 7 |
+|  |  | 8 |  |  | HPB 8 |
+|  |  | 10 |  |  | HPB 10 |
+| Hoki |  | 1, 2, 3, 4, 5, 6, 7, 8, 9 |  |  | HOK 1 |
+|  |  | 10 |  |  | HOK 10 |
+| Horse mussel |  | 1 |  |  | HOR 1 |
+|  |  | 2 |  |  | HOR 2 |
+|  |  | 3 |  |  | HOR 3 |
+|  |  | 4 |  |  | HOR 4 |
+|  |  | 5 |  |  | HOR 5 |
+|  |  | 6 |  |  | HOR 6 |
+|  |  | 7 |  |  | HOR 7 |
+|  |  | 8 |  |  | HOR 8 |
+|  |  | 9 |  |  | HOR 9 |
+|  |  | 10 |  |  | HOR 10 |
+| Jack mackerel (footnote: See table 3 for area references.) |  |  | 1 |  | JMA 1 |
+|  |  |  | 3 |  | JMA 3 |
+|  |  |  | 7 |  | JMA 7 |
+|  |  |  | 10 |  | JMA 10 |
+| John dory |  | 1, 9 |  |  | JDO 1 |
+|  |  | 2, 8 |  |  | JDO 2 |
+|  |  | 3, 4, 5, 6 |  |  | JDO 3 |
+|  |  | 7 |  |  | JDO 7 |
+|  |  | 10 |  |  | JDO 10 |
+| Kahawai |  | 1 |  |  | KAH 1 |
+|  |  | 2 |  |  | KAH 2 |
+|  |  | 3, 5, 6, 7 |  |  | KAH 3 |
+|  |  | 4 |  |  | KAH 4 |
+|  |  | 8, 9 |  |  | KAH 8 |
+|  |  | 10 |  |  | KAH I0 |
+| King crab |  | 1 |  |  | KIC 1 |
+|  |  | 2 |  |  | KIC 2 |
+|  |  | 3 |  |  | KIC 3 |
+|  |  | 4 |  |  | KIC 4 |
+|  |  | 5 |  |  | KIC 5 |
+|  |  | 6 |  |  | KIC 6 |
+|  |  | 7 |  |  | KIC 7 |
+|  |  | 8 |  |  | KIC 8 |
+|  |  | 9 |  |  | KIC 9 |
+|  |  | 10 |  |  | KIC 10 |
+| Kingfish |  | 1 |  |  | KIN 1 |
+|  |  | 2 |  |  | KIN 2 |
+|  |  | 3, 5, 6 |  |  | KIN 3 |
+|  |  | 4 |  |  | KIN 4 |
+|  |  | 7 |  |  | KIN 7 |
+|  |  | 8, 9 |  |  | KIN 8 |
+|  |  | 10 |  |  | KIN 10 |
+| Knobbed whelk |  | 1 |  |  | KWH 1 |
+|  |  | 2 |  |  | KWH 2 |
+|  |  | 3 |  |  | KWH 3 |
+|  |  | 4 |  |  | KWH 4 |
+|  |  | 5 |  |  | KWH 5 |
+|  |  | 6 |  |  | KWH 6 |
+|  |  |  | 7A |  | KWH 7A |
+|  |  |  | 7B |  | KWH 7B |
+|  |  | 8 |  |  | KWH 8 |
+|  |  | 9 |  |  | KWH 9 |
+| Leatherjacket |  | 1, 9 |  |  | LEA 1 |
+|  |  | 2, 7, 8 |  |  | LEA 2 |
+|  |  | 3, 5, 6 |  |  | LEA 3 |
+|  |  | 4 |  |  | LEA 4 |
+|  |  | 10 |  |  | LEA 10 |
+| Ling |  | 1, 9 |  |  | LIN 1 |
+|  |  | 2 |  |  | LIN 2 |
+|  |  | 3 |  |  | LIN 3 |
+|  |  | 4 |  |  | LIN 4 |
+|  |  | 5 |  |  | LIN 5 |
+|  |  | 6 |  |  | LIN 6 |
+|  |  | 7, 8 |  |  | LIN 7 |
+|  |  | 10 |  |  | LIN 10 |
+| Lookdown dory |  | 1, 2, 7, 8, 9 |  |  | LDO 1 |
+|  |  | 3, 4, 5, 6 |  |  | LDO 3 |
+|  |  | 10 |  |  | LDO 10 |
+| Mako shark |  | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  |  | MAK 1 |
+| Moonfish |  | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  |  | MOO 1 |
+| Orange roughy |  | 1, 8, 9 |  |  | ORH 1 |
+|  |  | 2A |  |  | ORH 2A |
+|  |  | 2B |  |  | ORH 2B |
+|  |  | 3A |  |  | ORH 3A |
+|  |  | 3B, 4, 5A, 6 |  |  | ORH 3B |
+|  |  | 7A |  |  | ORH 7A |
+|  |  | 7B |  |  | ORH 7B |
+|  |  | 10 |  |  | ORH 10 |
+| Pacific bluefin tuna |  | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  |  | TOR 1 |
+| Paddle crab |  | 1 |  |  | PAD 1 |
+|  |  | 2 |  |  | PAD 2 |
+|  |  | 3 |  |  | PAD 3 |
+|  |  | 4 |  |  | PAD 4 |
+|  |  | 5 |  |  | PAD 5 |
+|  |  | 6 |  |  | PAD 6 |
+|  |  | 7 |  |  | PAD 7 |
+|  |  | 8 |  |  | PAD 8 |
+|  |  | 9 |  |  | PAD 9 |
+|  |  | 10 |  |  | PAD 10 |
+| Parore |  | 1 |  |  | PAR 1 |
+|  |  | 2, 3, 4, 5, 6, 7, 8 |  |  | PAR 2 |
+|  |  | 9 |  |  | PAR 9 |
+|  |  | 10 |  |  | PAR 10 |
+| Paua (footnote: See table 5 for area references.) |  |  | 1 |  | PAU 1 |
+|  |  |  | 2 |  | PAU 2 |
+|  |  |  | 3 |  | PAU 3 |
+|  |  |  | 4 |  | PAU 4 |
+|  |  |  | 5A |  | PAU 5A |
+|  |  |  | 5B |  | PAU 5B |
+|  |  |  | 5D |  | PAU 5D |
+|  |  |  | 6 |  | PAU 6 |
+|  |  |  | 6A |  | PAU 6A |
+|  |  |  | 7 |  | PAU 7 |
+|  |  |  | 10 |  | PAU 10 |
+| Pilchard |  | 1 |  |  | PIL 1 |
+|  |  | 2 |  |  | PIL 2 |
+|  |  | 3, 5, 6 |  |  | PIL 3 |
+|  |  | 4 |  |  | PIL 4 |
+|  |  | 7 |  |  | PIL 7 |
+|  |  | 8, 9 |  |  | PIL 8 |
+|  |  | 10 |  |  | PIL 10 |
+| Pipi |  |  | 1A |  | PPI 1A |
+|  |  |  | 1B |  | PPI 1B |
+|  |  |  | 1B |  | PPI 1C |
+|  |  | 2 |  |  | PPI 2 |
+|  |  | 3 |  |  | PPI 3 |
+|  |  | 4 |  |  | PPI 4 |
+|  |  | 5, 6 |  |  | PPI 5 |
+|  |  | 7 |  |  | PPI 7 |
+|  |  | 8 |  |  | PPI 8 |
+|  |  | 9 |  |  | PPI 9 |
+| Porae |  | 1 |  |  | POR 1 |
+|  |  | 2, 8, 9 |  |  | POR 2 |
+|  |  | 3, 4, 5, 6, 7 |  |  | POR 3 |
+|  |  | 10 |  |  | POR 10 |
+| Porbeagle shark |  | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  |  | POS 1 |
+| Prawn killer |  | 1 |  |  | PRK 1 |
+|  |  | 2 |  |  | PRK 2 |
+|  |  |  | 3 |  | PRK 3 |
+|  |  |  | 4A |  | PRK 4A |
+|  |  | 5 |  |  | PRK 5 |
+|  |  |  | 6A |  | PRK 6A |
+|  |  |  | 6B |  | PRK 6B |
+|  |  | 7 |  |  | PRK 7 |
+|  |  | 8 |  |  | PRK 8 |
+|  |  | 9 |  |  | PRK 9 |
+|  |  | 10 |  |  | PRK 10 |
+| Queen scallop |  | 3, 5 |  |  | QSC 3 |
+| Ray's bream |  | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  |  | RBM 1 |
+| Red cod |  | 1, 9 |  |  | RCO 1 |
+|  |  | 2, 8 |  |  | RCO 2 |
+|  |  | 3, 4, 5, 6 |  |  | RCO 3 |
+|  |  | 7 |  |  | RCO 7 |
+|  |  | 10 |  |  | RCO 10 |
+| Red crab |  | 1 |  |  | CHC 1 |
+|  |  | 2 |  |  | CHC 2 |
+|  |  | 3 |  |  | CHC 3 |
+|  |  | 4 |  |  | CHC 4 |
+|  |  | 5 |  |  | CHC 5 |
+|  |  | 6 |  |  | CHC 6 |
+|  |  | 7 |  |  | CHC 7 |
+|  |  | 8 |  |  | CHC 8 |
+|  |  | 9 |  |  | CHC 9 |
+|  |  | 10 |  |  | CHC 10 |
+| Red snapper |  | 1 |  |  | RSN 1 |
+|  |  | 2, 3, 4, 5, 6, 7, 8, 9 |  |  | RSN 2 |
+|  |  | 10 |  |  | RSN 10 |
+| Rig |  | 1, 9 |  |  | SPO 1 |
+|  |  | 2 |  |  | SPO 2 |
+|  |  | 3, 4, 5, 6 |  |  | SPO 3 |
+|  |  | 7 |  |  | SPO 7 |
+|  |  | 8 |  |  | SPO 8 |
+|  |  | 10 |  |  | SPO 10 |
+| Rock lobster: |  |  |  |  |  |
+| —Spiny (red) (footnote: See table 6 for area references.) |  |  | 1 |  | CRA 1 |
+|  |  |  | 2 |  | CRA 2 |
+|  |  |  | 3 |  | CRA 3 |
+|  |  |  | 4 |  | CRA 4 |
+|  |  |  | 5 |  | CRA 5 |
+|  |  |  | 6 |  | CRA 6 |
+|  |  |  | 7 |  | CRA 7 |
+|  |  |  | 8 |  | CRA 8 |
+|  |  |  | 9 |  | CRA 9 |
+|  |  |  | 10 |  | CRA 10 |
+| —Packhorse |  | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  |  | PHC 1 |
+| Rough skate |  | 1, 2 |  |  | RSK 1 |
+|  |  | 3, 4, 5, 6 |  |  | RSK 3 |
+|  |  | 7 |  |  | RSK 7 |
+|  |  | 8, 9 |  |  | RSK 8 |
+|  |  | 10 |  |  | RSK 10 |
+| Scallop |  |  | 1 |  | SCA 1 |
+|  |  |  | CS |  | SCA CS |
+|  |  |  | 1A |  | SCA 1A |
+|  |  |  | 2A |  | SCA 2A |
+|  |  |  | 3 |  | SCA 3 |
+|  |  |  | 4 |  | SCA 4 |
+|  |  | 5, 6 |  |  | SCA 5 |
+|  |  |  | 7 |  | SCA 7 |
+|  |  |  | 7A |  | SCA 7A |
+|  |  |  | 7B |  | SCA 7B |
+|  |  |  | 7C |  | SCA 7C |
+|  |  |  | 8A |  | SCA 8A |
+|  |  |  | 9A |  | SCA 9A |
+| Scampi |  | 1 |  |  | SCI 1 |
+|  |  | 2 |  |  | SCI 2 |
+|  |  |  | 3 |  | SCI 3 |
+|  |  |  | 4A |  | SCI 4A |
+|  |  | 5 |  |  | SCI 5 |
+|  |  |  | 6A |  | SCI 6A |
+|  |  |  | 6B |  | SCI 6B |
+|  |  | 7 |  |  | SCI 7 |
+|  |  | 8 |  |  | SCI 8 |
+|  |  | 9 |  |  | SCI 9 |
+|  |  | 10 |  |  | SCI 10 |
+| School shark |  | 1, 9 |  |  | SCH 1 |
+|  |  | 2 |  |  | SCH 2 |
+|  |  | 3 |  |  | SCH 3 |
+|  |  | 4 |  |  | SCH 4 |
+|  |  | 5, 6 |  |  | SCH 5 |
+|  |  | 7 |  |  | SCH 7 |
+|  |  | 8 |  |  | SCH 8 |
+|  |  | 10 |  |  | SCH 10 |
+| Sea cucumber |  |  | 1A |  | SCC 1A |
+|  |  |  | 1B |  | SCC 1B |
+|  |  |  | 2A |  | SCC 2A |
+|  |  |  | 2B |  | SCC 2B |
+|  |  | 3 |  |  | SCC 3 |
+|  |  | 4 |  |  | SCC 4 |
+|  |  |  | 5A |  | SCC 5A |
+|  |  |  | 5B |  | SCC 5B |
+|  |  | 6 |  |  | SCC 6 |
+|  |  |  | 7A |  | SCC 7A |
+|  |  |  | 7B |  | SCC 7B |
+|  |  |  | 7D |  | SCC 7D |
+|  |  | 8 |  |  | SCC 8 |
+|  |  | 9 |  |  | SCC 9 |
+|  |  | 10 |  |  | SCC 10 |
+| Sea urchin, kina, sea egg |  |  | 1A |  | SUR 1A |
+|  |  |  | 1B |  | SUR 1B |
+|  |  |  | 2A |  | SUR 2A |
+|  |  |  | 2B |  | SUR 2B |
+|  |  | 3 |  |  | SUR 3 |
+|  |  | 4 |  |  | SUR 4 |
+|  |  | 5 |  |  | SUR 5 |
+|  |  |  | 7A |  | SUR 7A |
+|  |  |  | 7B |  | SUR 7B |
+|  |  | 8 |  |  | SUR 8 |
+|  |  | 9 |  |  | SUR 9 |
+|  |  | 10 |  |  | SUR 10 |
+| Silver warehou |  | 1, 2, 7, 8, 9 |  |  | SWA 1 |
+|  |  | 3 |  |  | SWA 3 |
+|  |  | 4, 5, 6 |  |  | SWA 4 |
+|  |  | 10 |  |  | SWA 10 |
+| Skipjack |  | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  |  | SKJ 1 |
+| Slender tuna |  | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  |  | STU 1 |
+| Smooth skate |  | 1, 2 |  |  | SSK 1 |
+|  |  | 3, 4, 5, 6 |  |  | SSK 3 |
+|  |  | 7 |  |  | SSK 7 |
+|  |  | 8, 9 |  |  | SSK 8 |
+|  |  | 10 |  |  | SSK 10 |
+| Snapper |  | 1 |  |  | SNA 1 |
+|  |  | 2 |  |  | SNA 2 |
+|  |  | 3, 4, 5, 6, |  |  | SNA 3 |
+|  |  | 7 |  |  | SNA 7 |
+|  |  | 8, 9 |  |  | SNA 8 |
+|  |  | 10 |  |  | SNA 10 |
+| Southern bluefin tuna |  | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, the high seas, and any other waters outside New Zealand fisheries waters |  |  | STN 1 |
+| Southern blue whiting |  |  | 1 |  | SBW 1 |
+|  |  |  | 6A |  | SBW 6A |
+|  |  |  | 6B |  | SBW 6B |
+|  |  |  | 6I |  | SBW 6I |
+|  |  |  | 6R |  | SBW 6R |
+| Spiny dogfish |  | 1, 2 |  |  | SPD 1 |
+|  |  | 3 |  |  | SPD 3 |
+|  |  | 4 |  |  | SPD 4 |
+|  |  | 5, 6 |  |  | SPD 5 |
+|  |  | 7 |  |  | SPD 7 |
+|  |  | 8, 9 |  |  | SPD 8 |
+|  |  | 10 |  |  | SPD 10 |
+| Sprat |  | 1, 2, 8, 9 |  |  | SPR 1 |
+|  |  | 3, 5, 6 |  |  | SPR 3 |
+|  |  | 4 |  |  | SPR 4 |
+|  |  | 7 |  |  | SPR 7 |
+|  |  | 10 |  |  | SPR 10 |
+| Squid (footnote: See table 7 for area and method references.) |  |  | 1J |  | SQU 1J |
+|  |  |  | 1T |  | SQU 1T |
+|  |  |  | 6T |  | SQU 6T |
+|  |  |  | 10T |  | SQU 10T |
+| Stargazer |  | 1, 9 |  |  | STA 1 |
+|  |  | 2 |  |  | STA 2 |
+|  |  | 3 |  |  | STA 3 |
+|  |  | 4 |  |  | STA 4 |
+|  |  | 5, 6 |  |  | STA 5 |
+|  |  | 7 |  |  | STA 7 |
+|  |  | 8 |  |  | STA 8 |
+|  |  | 10 |  |  | STA 10 |
+| Surf clam—deepwater tuatua |  | 1 |  |  | PDO 1 |
+|  |  | 2 |  |  | PDO 2 |
+|  |  | 3 |  |  | PDO 3 |
+|  |  | 4 |  |  | PDO 4 |
+|  |  | 5 |  |  | PDO 5 |
+|  |  | 7 |  |  | PDO 7 |
+|  |  | 8 |  |  | PDO 8 |
+|  |  | 9 |  |  | PDO 9 |
+| Surf clam—frilled venus shell |  | 1 |  |  | BYA 1 |
+|  |  | 2 |  |  | BYA 2 |
+|  |  | 3 |  |  | BYA 3 |
+|  |  | 4 |  |  | BYA 4 |
+|  |  | 5 |  |  | BYA 5 |
+|  |  | 7 |  |  | BYA 7 |
+|  |  | 8 |  |  | BYA 8 |
+|  |  | 9 |  |  | BYA 9 |
+| Surf clam—large trough shell |  | 1 |  |  | MMI 1 |
+|  |  | 2 |  |  | MMI 2 |
+|  |  | 3 |  |  | MMI 3 |
+|  |  | 4 |  |  | MMI 4 |
+|  |  | 5 |  |  | MMI 5 |
+|  |  | 7 |  |  | MMI 7 |
+|  |  | 8 |  |  | MMI 8 |
+|  |  | 9 |  |  | MMI 9 |
+| Surf clam—ringed dosinia |  | 1 |  |  | DAN 1 |
+|  |  | 2 |  |  | DAN 2 |
+|  |  | 3 |  |  | DAN 3 |
+|  |  | 4 |  |  | DAN 4 |
+|  |  | 5 |  |  | DAN 5 |
+|  |  | 7 |  |  | DAN 7 |
+|  |  | 8 |  |  | DAN 8 |
+|  |  | 9 |  |  | DAN 9 |
+| Surf clam—silky dosinia |  | 1 |  |  | DSU 1 |
+|  |  | 2 |  |  | DSU 2 |
+|  |  | 3 |  |  | DSU 3 |
+|  |  | 4 |  |  | DSU 4 |
+|  |  | 5 |  |  | DSU 5 |
+|  |  | 7 |  |  | DSU 7 |
+|  |  | 8 |  |  | DSU 8 |
+|  |  | 9 |  |  | DSU 9 |
+| Surf clam—triangle shell |  | 1 |  |  | SAE 1 |
+|  |  | 2 |  |  | SAE 2 |
+|  |  | 3 |  |  | SAE 3 |
+|  |  | 4 |  |  | SAE 4 |
+|  |  | 5 |  |  | SAE 5 |
+|  |  | 7 |  |  | SAE 7 |
+|  |  | 8 |  |  | SAE 8 |
+|  |  | 9 |  |  | SAE 9 |
+| Surf clam—trough shell |  | 1 |  |  | MDI 1 |
+|  |  | 2 |  |  | MDI 2 |
+|  |  | 3 |  |  | MDI 3 |
+|  |  | 4 |  |  | MDI 4 |
+|  |  | 5 |  |  | MDI 5 |
+|  |  | 7 |  |  | MDI 7 |
+|  |  | 8 |  |  | MDI 8 |
+|  |  | 9 |  |  | MDI 9 |
+| Swordfish |  | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  |  | SWO 1 |
+| Tarakahi |  | 1, 9 |  |  | TAR 1 |
+|  |  | 2 |  |  | TAR 2 |
+|  |  | 3 |  |  | TAR 3 |
+|  |  | 4 |  |  | TAR 4 |
+|  |  | 5, 6 |  |  | TAR 5 |
+|  |  | 7 |  |  | TAR 7 |
+|  |  | 8 |  |  | TAR 8 |
+|  |  | 10 |  |  | TAR 10 |
+| Trevally |  | 1 |  |  | TRE 1 |
+|  |  | 2 |  |  | TRE 2 |
+|  |  | 3, 4, 5, 6 |  |  | TRE 3 |
+|  |  | 7, 8, 9 |  |  | TRE 7 |
+|  |  | 10 |  |  | TRE 10 |
+| Tuatua |  |  | 1A |  | TUA 1A |
+|  |  |  | 1B |  | TUA 1B |
+|  |  | 2 |  |  | TUA 2 |
+|  |  | 3 |  |  | TUA 3 |
+|  |  | 4 |  |  | TUA 4 |
+|  |  | 5, 6 |  |  | TUA 5 |
+|  |  | 7 |  |  | TUA 7 |
+|  |  | 8 |  |  | TUA 8 |
+|  |  | 9 |  |  | TUA 9 |
+| White warehou |  | 1 |  |  | WWA 1 |
+|  |  | 2 |  |  | WWA 2 |
+|  |  | 3 |  |  | WWA 3 |
+|  |  | 4 |  |  | WWA 4 |
+|  |  |  | 5B |  | WWA 5B |
+|  |  | 7 |  |  | WWA 7 |
+|  |  | 8 |  |  | WWA 8 |
+|  |  | 9 |  |  | WWA 9 |
+|  |  | 10 |  |  | WWA 10 |
+| Yellowfin tuna |  | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  |  | YFN 1 |
+| All other species or classes of fish not already specified in this table |  | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  |  | Code formed by combining the species or class code set out in [Part 2](#DLM63866) with the relevant quota management area reference number set out in the second column of this item. |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 Part 1 table 1 column 3 heading: amended, on 1 October 2006, by [regulation 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
-- Schedule 3 Part 1 table 1 column 3 heading: amended, on 1 October 2005, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
-- Schedule 3 Part 1 table 1 column 3 heading: amended, on 1 October 2004, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277)
-- Schedule 3 Part 1 table 1 column 3 heading: amended, on 1 April 2004, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) of the Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
-- Schedule 3 Part 1 table 1 column 3 heading: amended, on 1 October 2002, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272).
-- Table 1 was amended, as from 1 October 2002, by regulation [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272) by inserting the items “Anchovy”, “Blue (English) mackerel”, “Butterfish, greenbone”, “Cockle”, “Garfish”, “Paddle crab”, “Pilchard”, “Queen scallop”, “Sea urchin, kina, sea egg” and “Sprat”.
-- Table 1 was amended, as from 2 October 2003, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221) by inserting the items “Kingfish”, “Leatherjacket”, “Rough skate”, “Smooth skate” and further items relating to “Sea urchin, kina, sea egg”.
-- Table 1 was amended, as from 1 April 2004, by regulation [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71) by inserting the items “Giant spider crab”, “Horse mussel”, “King crab”, “Red crab”, “Sea cucumber”, “Surf clam—deepwater tuatua”, “Surf clam—frilled venus shell”, “Surf clam—large trough shell”, “Surf clam—ringed dosinia”, “Surf clam—silky dosinia”, “Surf clam—triangle shell”, and “Surf clam—trough shell”.
-- Table 1 was amended, as from 1 October 2004, by regulation [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277) by substituting the items relating to “kahawai” and “southern bluefin tuna”..
-- Table 1 was amended, as from 1 October 2004, by regulation [6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277) by inserting the items relating to “Blue shark”, “Lookdown dory”, “Mako shark”, “Moonfish”, “Pacific bluefin tuna”, “Parore”, “Pipi”, “Porae”, “Porbeagle shark”, “Ray's bream”, “Red snapper”, “Scampi”, “Spiny dogfish” and “Swordfish”..
-- Table 1 was amended, as from 14 January 2005, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438) by substituting the item relating to “Scampi”.
-- Table 1 was amended, as from 1 October 2005, by regulation [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting the item relating to “cockle”.
-- Table 1 was amended, as from 1 October 2005, by regulation [6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting the item relating to “dredge oysters:-except Foveaux Strait dredge oysters”.
-- Table 1 was amended, as from 1 October 2005, by regulation [6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting the item relating to “oreo dories”.
-- Table 1 was amended, as from 1 October 2005, by regulation [6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting the item relating to “pipi”.
-- Table 1 was amended, as from 1 October 2005, by regulation [6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting the item relating to “scallop”.
-- Table 1 was amended, as from 1 October 2005, by regulation [6(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by inserting the item relating to “tuatua” after the item relating to “trevally”.
-- Table 1 was amended, as from 1 October 2006, by regulation [14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240) by inserting the items relating to “Deepwater clam” and “Knobbled whelk”.
-- Table 1 was amended, as from 1 April 2007, by regulation [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) Fisheries (Reporting) Amendment Regulations 2007 (SR 2007/34) by omitting the items relating to “oreo”.
+- Schedule 3 Part 1 table 1 Anchovy: inserted, on 1 October 2002, by [regulation 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272).
+- Schedule 3 Part 1 table 1 Blue (English) mackerel: inserted, on 1 October 2002, by [regulation 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272).
+- Schedule 3 Part 1 table 1 Blue shark: inserted, on 1 October 2004, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 1 table 1 Butterfish, greenbone: inserted, on 1 October 2002, by [regulation 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272).
+- Schedule 3 Part 1 table 1 Cockle: substituted, on 1 October 2005, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 1 table 1 Deepwater clam: inserted, on 1 October 2006, by [regulation 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
+- Schedule 3 Part 1 table 1 Dredge oysters:—except Foveaux Strait dredge oysters: substituted, on 1 October 2005, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 1 table 1 Garfish: inserted, on 1 October 2002, by [regulation 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272).
+- Schedule 3 Part 1 table 1 Giant spider crab: inserted, on 1 April 2004, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) of the Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
+- Schedule 3 Part 1 table 1 Horse mussel: inserted, on 1 April 2004, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) of the Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
+- Schedule 3 Part 1 table 1 Kahawai: substituted, on 1 October 2004, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 1 table 1 King crab: inserted, on 1 April 2004, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) of the Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
+- Schedule 3 Part 1 table 1 Kingfish: inserted, on 2 October 2003, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221).
+- Schedule 3 Part 1 table 1 Knobbed whelk: inserted, on 1 October 2006, by [regulation 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
+- Schedule 3 Part 1 table 1 Leatherjacket: inserted, on 2 October 2003, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221).
+- Schedule 3 Part 1 table 1 Lookdown dory: inserted, on 1 October 2004, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 1 table 1 Mako shark: inserted, on 1 October 2004, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 1 table 1 Moonfish: inserted, on 1 October 2004, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 1 table 1 Oreo dories: revoked, on 1 October 2005, by [regulation 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 1 table 1 Oreo (includes black, smooth, spiky, and warty oreos): revoked, on 1 April 2007, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) of the Fisheries (Reporting) Amendment Regulations 2007 (SR 2007/34).
+- Schedule 3 Part 1 table 1 Pacific bluefin tuna: inserted, on 1 October 2004, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 1 table 1 Paddle crab: inserted, on 1 October 2002, by [regulation 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272).
+- Schedule 3 Part 1 table 1 Parore: inserted, on 1 October 2004, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 1 table 1 Pilchard: inserted, on 1 October 2002, by [regulation 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272).
+- Schedule 3 Part 1 table 1 Pipi: substituted, on 1 October 2005, by [regulation 6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 1 table 1 Porae: inserted, on 1 October 2004, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 1 table 1 Porbeagle shark: inserted, on 1 October 2004, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
 - Schedule 3 Part 1 table 1 Prawn killer: inserted, on 1 October 2007, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2007 (SR 2007/247).
+- Schedule 3 Part 1 table 1 Queen scallop: inserted, on 1 October 2002, by [regulation 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272).
+- Schedule 3 Part 1 table 1 Ray's bream: inserted, on 1 October 2004, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 1 table 1 Red crab: inserted, on 1 April 2004, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) of the Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
+- Schedule 3 Part 1 table 1 Red snapper: inserted, on 1 October 2004, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 1 table 1 Rough skate: inserted, on 2 October 2003, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221).
+- Schedule 3 Part 1 table 1 Scallop: substituted, on 1 October 2005, by [regulation 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 1 table 1 Scampi: substituted, on 14 January 2005, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
+- Schedule 3 Part 1 table 1 Sea cucumber: inserted, on 1 April 2004, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) of the Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
+- Schedule 3 Part 1 table 1 Sea urchin, kina, sea egg: inserted, on 1 October 2002, by [regulation 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272).
+- Schedule 3 Part 1 table 1 Sea urchin, kina, sea egg: amended, on 2 October 2003, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221).
+- Schedule 3 Part 1 table 1 Smooth skate: inserted, on 2 October 2003, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221).
+- Schedule 3 Part 1 table 1 Southern bluefin tuna: substituted, on 1 October 2004, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 1 table 1 Spiny dogfish: inserted, on 1 October 2004, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 1 table 1 Sprat: inserted, on 1 October 2002, by [regulation 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272).
+- Schedule 3 Part 1 table 1 Surf clam—deepwater tuatua: inserted, on 1 April 2004, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) of the Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
+- Schedule 3 Part 1 table 1 Surf clam—frilled venus shell: inserted, on 1 April 2004, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) of the Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
+- Schedule 3 Part 1 table 1 Surf clam—large trough shell: inserted, on 1 April 2004, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) of the Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
+- Schedule 3 Part 1 table 1 Surf clam—ringed dosinia: inserted, on 1 April 2004, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) of the Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
+- Schedule 3 Part 1 table 1 Surf clam—silky dosinia: inserted, on 1 April 2004, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) of the Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
+- Schedule 3 Part 1 table 1 Surf clam—triangle shell: inserted, on 1 April 2004, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) of the Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
+- Schedule 3 Part 1 table 1 Surf clam—trough shell: inserted, on 1 April 2004, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) of the Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
+- Schedule 3 Part 1 table 1 Swordfish: inserted, on 1 October 2004, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 1 table 1 Tuatua : inserted, on 1 October 2005, by [regulation 6(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
 - Schedule 3 Part 1 table 1 White warehou: inserted, on 1 October 2007, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/176-fisheries-reporting-amendment-regulations-no-3-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2007 (SR 2007/176).
 
 </details>
 
-**2 Quota management area reference numbers for purposes of table 1**
+<a id="DLM1908009"></a>
 
-|  |  |
-| --- | --- |
-| **Notes:** |  |
-| 1 | Except as provided in note 2 of this table, the quota management areas referred to are the quota management areas described in Schedule [1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401190) of the Act. |
-| 2 | In this table,— |
-|  | **Auckland Islands** |
-|  | **Part-Southland** |
-|  | **Part Sub-Antarctic** |
+##### Table 2
+
+<a id="DLM1908010"></a>
+
+##### Quota management area reference numbers for purposes of table 1
+
+<a id="DLM2005101"></a>
+
+###### Notes:
+
+- 1 The quota management areas referred to are the quota management areas described in [Schedule 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401190) of the Act.
+- 2 \[*Revoked*\]
 
 | **Quota management area name** | **Area reference number used in fishstock code** |
 | --- | --- |
@@ -2312,10 +2328,7 @@ In this Part of this schedule,—
 | South-East (Chatham Rise) | 4 |
 | Southland | 5 |
 | South-East (Otago/Southland) | 5A |
-|  |  |
 | Sub-Antarctic | 6 |
-|  |  |
-|  |  |
 | Challenger/Central (Plateau) | 7 |
 | Challenger (North) | 7A |
 | Challenger (South) | 7B |
@@ -2325,21 +2338,27 @@ In this Part of this schedule,—
 
 <details><summary>Amendment history</summary>
 
-- Table 2 of Part 1 of Schedule 3 was amended, as from 1 October 2004, by regulation [6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277) by revoking the definition of and the item relating to “Auckland Islands”.
-- Table 2 of Part 1 of Schedule 3 was amended, as from 1 October 2004, by regulation [6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277) by revoking the definition of and the item relating to “Part Sub-Antarctic”.
-- Note 1 of Table 2 of Part 1 of Schedule 3 was amended, as from 1 October 2005, by regulation [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting the words “in Schedule 1 of the Act” for the words “in Schedule 2 of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986”.
-- Table 2 of Part 1 of Schedule 3 was amended, as from 1 October 2005, by regulation [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by revoking the definition of the item “Part-Southland”.
-- Table 2 of Part 1 of Schedule 3 was amended, as from 1 October 2005, by regulation [7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by revoking the item relating to “Part-Southland”.
+- Schedule 3 Part 1 table 2 note 1: amended, on 1 October 2005, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 1 table 2 note 1: amended, on 1 October 2005, pursuant to [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 1 table 2 note 2: revoked, on 1 October 2005, pursuant to [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 1 table 2 Auckland Islands: revoked, on 1 October 2004, by [regulation 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 1 table 2 Part-Southland: revoked, on 1 October 2005, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 1 table 2 Part Sub-Antarctic: revoked, on 1 October 2004, by [regulation 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
 
 </details>
 
-**3 Jack mackerel area reference numbers for purposes of table 1**
+<a id="DLM1908011"></a>
 
-|  |  |
-| --- | --- |
-| The quota management areas referred to by name in this table are the quota management areas defined in— |  |
-| (a) | clause [3](../1987/304-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md#DLM122020) of the [Fisheries (Jack Mackerel Quota Management Area, Total Allowable Catches, and Catch Histories) Notice 1987](../1987/304-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md#DLM122005); and |
-| (b) | clause [2](../1987/327-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md#DLM122066) of the [Fisheries (Jack Mackerel Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice (No 2) 1987](../1987/327-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md#DLM122061). |
+##### Table 3
+
+<a id="DLM1908012"></a>
+
+##### Jack mackerel area reference numbers for purposes of table 1
+
+The quota management areas referred to by name in this table are the quota management areas defined in—
+
+- (a) [clause 3](../1987/304-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md#DLM122020) of the Fisheries (Jack Mackerel Quota Management Area, Total Allowable Catches, and Catch Histories) Notice 1987; and
+- (b) [clause 2](../1987/327-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md#DLM122066) of the Fisheries (Jack Mackerel Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice (No 2) 1987.
 
 | **Quota management area name** | **Area reference number used in fishstock code** |
 | --- | --- |
@@ -2348,19 +2367,31 @@ In this Part of this schedule,—
 | Challenger, Central (Egmont), Auckland (West) Area | 7 |
 | Kermadec | 10 |
 
-**4 Kahawai area reference numbers for purposes of table 1**
+<a id="DLM1908013"></a>
+
+##### Table 4
+
+<a id="DLM1908014"></a>
+
+##### Kahawai area reference numbers for purposes of table 1
+
+*\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Table 4 was revoked, as from 1 October 2004, by regulation [6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 1 table 4: revoked, on 1 October 2004, by [regulation 6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
 
 </details>
 
-**5 Paua area reference numbers for purposes of table 1**
+<a id="DLM1908015"></a>
 
-|  |
-| --- |
-| The quota management areas referred to by name and reference number in this table are the quota management areas described in Schedule [2](../1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM117058) of the [Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986](../1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM116139). |
+##### Table 5
+
+<a id="DLM1908016"></a>
+
+##### Paua area reference numbers for purposes of table 1
+
+The quota management areas referred to by name and reference number in this table are the quota management areas described in [Schedule 2](../1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM117058) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986.
 
 | **Quota management area name** | **Reference number** | **Area reference number used in fishstock code** |
 | --- | --- | --- |
@@ -2376,11 +2407,15 @@ In this Part of this schedule,—
 | Challenger (Nelson/Marlborough) | PAU 7 | 7 |
 | Kermadec | PAU 10 | 10 |
 
-**6 Spiny (red) rock lobster area reference numbers for purposes of table 1**
+<a id="DLM1908017"></a>
 
-|  |
-| --- |
-| The quota management areas referred to by name and reference number in this table are the quota management areas described in Part [3](../../../act/public/1996/88-fisheries-act-1996.md#DLM401418) of Schedule 1 of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) for spiny rock lobsters. |
+##### Table 6
+
+<a id="DLM1908018"></a>
+
+##### Spiny (red) rock lobster area reference numbers for purposes of table 1
+
+The quota management areas referred to by name and reference number in this table are the quota management areas described in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM401418) of Schedule 1 of the Fisheries Act 1996 for spiny rock lobsters.
 
 | **Quota management area name** | **Reference number** | **Area reference number used in fishstock code** |
 | --- | --- | --- |
@@ -2395,11 +2430,15 @@ In this Part of this schedule,—
 | Westland/Taranaki | 9 | 9 |
 | Kermadec | 10 | 10 |
 
-**7 Squid area reference numbers for purposes of table 1**
+<a id="DLM1908019"></a>
 
-|  |
-| --- |
-| The quota management areas and methods of taking squid referred to in this table are the quota management areas and methods specified in the [Fisheries (Squid Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1987](../1987/305-fisheries-squid-quota-management-areas-total-allowable-catches-and-catch.md#DLM122028). |
+##### Table 7
+
+<a id="DLM1908020"></a>
+
+##### Squid area reference numbers for purposes of table 1
+
+The quota management areas and methods of taking squid referred to in this table are the quota management areas and methods specified in the [Fisheries (Squid Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1987](../1987/305-fisheries-squid-quota-management-areas-total-allowable-catches-and-catch.md#DLM122028).
 
 | **Quota management area name** | **Method of fishing** | **Area reference number used in fishstock code** |
 | --- | --- | --- |
@@ -2408,15 +2447,20 @@ In this Part of this schedule,—
 | Southern Islands | All methods | 6T |
 | Kermadec | All methods | 10T |
 
-**8 Scallop reference numbers for purposes of table 1**
+<a id="DLM1908021"></a>
 
-|  |  |
-| --- | --- |
-| The areas referred to by name in this table are the quota management areas or fisheries defined,— |  |
-| (a) | in the case of the Coromandel scallop fishery, in regulation [2](../1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md#DLM105102) of the [Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986](../1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md#DLM104497): |
-| (b) | in the case of the Northland scallop fishery and the Southern scallop fishery, in Part [3](../../../act/public/1996/88-fisheries-act-1996.md#DLM401418) of Schedule 1 of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) for scallops: |
-| (c) | in the case of the Chatham Island scallop fishery, in Schedule [3](318-fisheries-declaration-of-new-stock-subject-to-quota-management-system-notice.md#DLM89591) of the [Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2001](318-fisheries-declaration-of-new-stock-subject-to-quota-management-system-notice.md#DLM89577): |
-| (d) | in all other cases Schedule [5](../2005/15-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM312119) of the [Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2005](../2005/15-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM311589). |
+##### Table 8
+
+<a id="DLM1908022"></a>
+
+##### Scallop reference numbers for purposes of table 1
+
+The areas referred to by name in this table are the quota management areas or fisheries defined,—
+
+- (a) in the case of the Coromandel scallop fishery, in [regulation 2](../1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md#DLM105102) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986:
+- (b) in the case of the Northland scallop fishery and the Southern scallop fishery, in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM401418) of Schedule 1 of the Fisheries Act 1996 for scallops:
+- (c) in the case of the Chatham Island scallop fishery, in [Schedule 3](318-fisheries-declaration-of-new-stock-subject-to-quota-management-system-notice.md#DLM89591) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2001:
+- (d) in all other cases [Schedule 5](../2005/15-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM312119) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2005.
 
 |  |  |
 | --- | --- |
@@ -2436,22 +2480,26 @@ In this Part of this schedule,—
 
 <details><summary>Amendment history</summary>
 
-- Table 8 was substituted, as from 1 October 2005, by regulation [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 1 table 8: substituted, on 1 October 2005, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
 
 </details>
 
-**9 Oyster reference numbers for purposes of table 1**
+<a id="DLM1908023"></a>
 
-|  |  |
-| --- | --- |
-| The areas referred to by name in this table are the quota management areas or fisheries defined,— |  |
-| (a) | in the case of the Foveaux Strait dredge oyster fishery, in regulation [2](../1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md#DLM111068) of the [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986](../1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md#DLM111063): |
-| (b) | in the case of the Nelson/Marlborough dredge oyster fishery, in Part [3](../../../act/public/1996/88-fisheries-act-1996.md#DLM401418) of Schedule 1 of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) for dredge oysters: |
-| (c) | in all other cases, in Schedule [3](../2005/15-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM312107) of the [Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2005](../2005/15-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM311589). |
+##### Table 9
 
-|  |  |
-| --- | --- |
+<a id="DLM1908024"></a>
+
+##### Oyster reference numbers for purposes of table 1
+
+The areas referred to by name in this table are the quota management areas or fisheries defined,—
+
+- (a) in the case of the Foveaux Strait dredge oyster fishery, in [regulation 2](../1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md#DLM111068) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986:
+- (b) in the case of the Nelson/Marlborough dredge oyster fishery, in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM401418) of Schedule 1 of the Fisheries Act 1996 for dredge oysters:
+- (c) in all other cases, in [Schedule 3](../2005/15-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM312107) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2005.
+
 | **Area name** | **Area reference number used in fishstock code** |
+| --- | --- |
 | Part Central (East) | 2A |
 | Foveaux Strait dredge oyster fishery | 5 |
 | Non-Foveaux Strait Southland | 5A |
@@ -2463,15 +2511,19 @@ In this Part of this schedule,—
 
 <details><summary>Amendment history</summary>
 
-- Table 9 was substituted, as from 1 October 2005, by regulation [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 1 table 9: substituted, on 1 October 2005, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
 
 </details>
 
-**10 Southern blue whiting reference numbers for purposes of table 1**
+<a id="DLM1908025"></a>
 
-|  |
-| --- |
-| The quota management areas referred to by name and reference number in this table are the quota management areas described in Part [3](../../../act/public/1996/88-fisheries-act-1996.md#DLM401418) of Schedule 1 of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191). |
+##### Table 10
+
+<a id="DLM1908026"></a>
+
+##### Southern blue whiting reference numbers for purposes of table 1
+
+The quota management areas referred to by name and reference number in this table are the quota management areas described in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM401418) of Schedule 1 of the Fisheries Act 1996.
 
 | **Quota management area name** | **Reference number** | **Area reference number used in fishstock code** |
 | --- | --- | --- |
@@ -2481,26 +2533,38 @@ In this Part of this schedule,—
 | Campbell Island Rise | SBW6I | 6I |
 | Pukaki Rise | SBW6R | 6R |
 
-**11 Fishstock codes for freshwater eels**
+<a id="DLM1908027"></a>
 
-|  |  |  |
-| --- | --- | --- |
-| **Notes:** |  |  |
-| 1 | Different codes must be used on different reporting forms. |  |
-| 2 | In this table,— |  |
-|  | **CELR** means the catch, effort, and landing returns required to be in form [1](#DLM62925) of Schedule 2 |  |
-|  | **CLR** means the catch landing returns required to be in form [2](#DLM62930) of Schedule 2: |  |
-|  | **ECLR** means the freshwater eel catch landing returns required to be in form [9](#DLM62952) of Schedule 2: |  |
-|  | **MHR** means the monthly harvest returns required to be in form [3](#DLM62932) of Schedule 2. |  |
-| 3 | In this table, the quota management areas are those defined in— |  |
-|  | (a) | Part [3](../../../act/public/1996/88-fisheries-act-1996.md#DLM401418) of Schedule 1 of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191): |
-|  | (b) | Schedule [1](../2002/349-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM166063) of the [Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2002](../2002/349-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM166053): |
-|  | (c) | Schedule [2](../2003/277-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM216831) of the [Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2003](../2003/277-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM216814). |
+##### Table 11
+
+<a id="DLM1908028"></a>
+
+##### Fishstock codes for freshwater eels
+
+<a id="DLM2005102"></a>
+
+###### Notes:
+
+- 1 Different codes must be used on different reporting forms.
+- 2 In this table,—
+
+  **CELR** means the catch, effort, and landing returns required to be in [form 1](#DLM62925) of Schedule 2:
+
+  **CLR** means the catch landing returns required to be in [form 2](#DLM62930) of Schedule 2
+
+  **ECLR** means the freshwater eel catch landing returns required to be in [form 9](#DLM62952) of Schedule 2
+
+  **MHR** means the monthly harvest returns required to be in [form 3](#DLM62932) of Schedule 2.
+
+- 3 In this table, the quota management areas are those defined in—
+  - (a) [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM401418) of Schedule 1 of the Fisheries Act 1996:
+  - (b) [Schedule 1](../2002/349-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM166063) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2002:
+  - (c) [Schedule 2](../2003/277-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM216831) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2003.
 
 | **Species of eel** | **Quota management area name** | **Quota management area** | **Fishstock code for use in CELR, CLR, and ECLR** | **Fishstock code for use in MHR** |
 | --- | --- | --- | --- | --- |
-| Long-finned fresh- water eel | Nelson/Marlborough | ANG11 | LFEI1 | ANG11 |
-|  | North Canterbury | ANG12 | LFE12 | ANG12 |
+| Long-finned freshwater eel | Nelson/Marlborough | ANG11 | LFEI1 | ANG11 |
+| North Canterbury | ANG12 | LFE12 | ANG12 |  |
 |  | Lake Ellesmere | ANG13 | LFE13 | ANG13 |
 |  | South Canterbury/Waitaki | ANG14 | LFE14 | ANG14 |
 |  | Otago/Southland | ANG15 | LFE15 | ANG15 |
@@ -2510,10 +2574,10 @@ In this Part of this schedule,—
 |  | Waikato/Poverty Bay | LFE21 | LFE21 | LFE21 |
 |  | Hawke Bay/Wellington | LFE22 | LFE22 | LFE22 |
 |  | Taranaki/Rangitikei | LFE23 | LFE23 | LFE23 |
-| Short-finned fresh-water eel | Nelson/Marlborough | ANG11 | SFE11 | ANG11 |
-|  | North Canterbury | ANG12 | SFE12 | ANG12 |
+| Short-finned freshwater eel | Nelson/Marlborough | ANG11 | SFE11 | ANG11 |
+| North Canterbury | ANG12 | SFE12 | ANG12 |  |
 |  | Lake Ellesmere | ANG13 | SFE13 | ANG13 |
-|  | South Canter bury/Waitaki | ANG14 | SFE14 | ANG14 |
+|  | South Canterbury/Waitaki | ANG14 | SFE14 | ANG14 |
 |  | Otago/Southland | ANG15 | SFE15 | ANG15 |
 |  | West Coast | ANG16 | SFE16 | ANG16 |
 |  | South-East (Chatham Rise) | SFE17 | SFE17 | SFE17 |
@@ -2524,27 +2588,27 @@ In this Part of this schedule,—
 
 <details><summary>Amendment history</summary>
 
-- Table 11 was amended, as from 2 October 2003, by regulation [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221) by inserting Note 3.
-- Table 11 was amended, as from 2 October 2003, by regulation [4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221) by omitting from the heading of the fourth column the words “as defined in Part 3 of Schedule 1 of Fisheries Act 1996”.
-- Table 11 was amended, as from 2 October 2003, by regulation [4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221) by substituting the item relating to long-finned fresh water eel for the South East (Chatham Rise).
-- Table 11 was amended, as from 2 October 2003, by regulation [4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221) by substituting the item relating to short-finned freshwater eel for the South East (Chatham Rise).
-- Table 11 was substituted, as from 1 October 2004, by regulation [6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 1 table 11: substituted, on 1 October 2004, by [regulation 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
 
 </details>
 
-**12 Cockle reference numbers for purposes of table 1**
+<a id="DLM1908029"></a>
 
-|  |  |
-| --- | --- |
-| The areas referred to by name in this table are the quota management areas or fisheries defined,— |  |
-| (a) | in the case of the Whangarei Harbour cockle fishery, in Schedule [2](318-fisheries-declaration-of-new-stock-subject-to-quota-management-system-notice.md#DLM89589) of the [Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2001](318-fisheries-declaration-of-new-stock-subject-to-quota-management-system-notice.md#DLM89577): |
-| (b) | in the case of the Nelson Bays cockle fishery and the Marlborough cockle fishery, in Schedule [3](../2002/100-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM123221) of the [Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2002](../2002/100-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM123208): |
-| (c) | in the case of the Otago cockle fishery, in Schedule [2](../2002/100-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM123220) of the [Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2002](../2002/100-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM123208): |
-| (d) | in all other cases, in Schedule [2](../2005/15-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM312102) of the [Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2005](../2005/15-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM311589). |
+##### Table 12
 
-|  |  |
-| --- | --- |
+<a id="DLM1908030"></a>
+
+##### Cockle reference numbers for purposes of table 1
+
+The areas referred to by name in this table are the quota management areas or fisheries defined,—
+
+- (a) in the case of the Whangarei Harbour cockle fishery, in [Schedule 2](318-fisheries-declaration-of-new-stock-subject-to-quota-management-system-notice.md#DLM89589) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2001:
+- (b) in the case of the Nelson Bays cockle fishery and the Marlborough cockle fishery, in [Schedule 3](../2002/100-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM123221) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2002:
+- (c) in the case of the Otago cockle fishery, in [Schedule 2](../2002/100-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM123220) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2002:
+- (d) in all other cases, in [Schedule 2](../2005/15-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM312102) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2005.
+
 | **Area name** | **Area reference number used in fishstock code** |
+| --- | --- |
 | Whangarei Harbour cockle fishery | 1A |
 | East Northland | 1B |
 | Hauraki Gulf and Bay of Plenty | 1C |
@@ -2556,18 +2620,22 @@ In this Part of this schedule,—
 
 <details><summary>Amendment history</summary>
 
-- Table 12 was inserted, as from 1 October 2002, by regulation [3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272).
-- Table 12 was substituted, as from 1 October 2005, by regulation [8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 1 table 12: substituted, on 1 October 2005, by [regulation 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
 
 </details>
 
-**13 Sea urchin, kina, and sea egg reference numbers for purposes of table 1**
+<a id="DLM1908031"></a>
 
-|  |  |
-| --- | --- |
-| The areas referred to by name in this table are the quota management areas or fisheries defined,— |  |
-| (a) | in the case of the Challenger (Westland) fishery and the Challenger (Nelson/Marlborough) fishery, in Schedule [5](318-fisheries-declaration-of-new-stock-subject-to-quota-management-system-notice.md#DLM89595) of the [Fisheries (Declaration of New Stock Subject to Quota Management System) Notice 2001](318-fisheries-declaration-of-new-stock-subject-to-quota-management-system-notice.md#DLM89577); and |
-| (b) | in the case of East Northland fishery, Hauraki and Bay of Plenty fishery, East Coast fishery, and the Wairarapa and Wellington fishery, in Schedule [2](../2002/349-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM166069) of the [Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2002](../2002/349-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM166053). |
+##### Table 13
+
+<a id="DLM1908032"></a>
+
+##### Sea urchin, kina, and sea egg reference numbers for purposes of table 1
+
+The areas referred to by name in this table are the quota management areas or fisheries defined,—
+
+- (a) in the case of the Challenger (Westland) fishery and the Challenger (Nelson/Marlborough) fishery, in [Schedule 5](318-fisheries-declaration-of-new-stock-subject-to-quota-management-system-notice.md#DLM89595) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2001; and
+- (b) in the case of East Northland fishery, Hauraki and Bay of Plenty fishery, East Coast fishery, and the Wairarapa and Wellington fishery, in [Schedule 2](../2002/349-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM166069) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2002.
 
 | **Area name** | **Area reference number used in fishstock code** |
 | --- | --- |
@@ -2580,16 +2648,19 @@ In this Part of this schedule,—
 
 <details><summary>Amendment history</summary>
 
-- Table 13 was inserted, as from 1 October 2002, by regulation [3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272).
-- Table 13 was substituted, as from 2 October 2003, by regulation [4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221).
+- Schedule 3 Part 1 table 13: substituted, on 2 October 2003, by [regulation 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221).
 
 </details>
 
-**14 Giant spider crab reference numbers for purposes of table 1**
+<a id="DLM1908033"></a>
 
-|  |
-| --- |
-| The areas referred to by name in this table are the quota management areas described in Schedule [2](../2003/41-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM185391) of the [Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2003](../2003/41-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM185379). |
+##### Table 14
+
+<a id="DLM1908034"></a>
+
+##### Giant spider crab reference numbers for purposes of table 1
+
+The areas referred to by name in this table are the quota management areas described in [Schedule 2](../2003/41-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM185391) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2003.
 
 | **Area name** | **Area reference number used in fishstock code** |
 | --- | --- |
@@ -2598,15 +2669,19 @@ In this Part of this schedule,—
 
 <details><summary>Amendment history</summary>
 
-- Tables 14 and 15 were inserted, as from 1 April 2004, by regulation [4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
+- Schedule 3 Part 1 table 14: added, on 1 April 2004, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) of the Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
 
 </details>
 
-**15 Sea cucumber reference numbers for purposes of table 1**
+<a id="DLM1908035"></a>
 
-|  |
-| --- |
-| The areas referred to by name in this table are the quota management areas described in Schedule [3](../2003/41-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM185394) of the [Fisheries (Declaration of New Stocks Subject to the Quota Management System) Notice 2003](../2003/41-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM185379). |
+##### Table 15
+
+<a id="DLM1908036"></a>
+
+##### Sea cucumber reference numbers for purposes of table 1
+
+The areas referred to by name in this table are the quota management areas described in [Schedule 3](../2003/41-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM185394) of the Fisheries (Declaration of New Stocks Subject to the Quota Management System) Notice 2003.
 
 | **Area name** | **Area reference number used in fishstock code** |
 | --- | --- |
@@ -2622,15 +2697,19 @@ In this Part of this schedule,—
 
 <details><summary>Amendment history</summary>
 
-- Tables 14 and 15 were inserted, as from 1 April 2004, by regulation [4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
+- Schedule 3 Part 1 table 15: added, on 1 April 2004, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) of the Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
 
 </details>
 
-**16 Scampi reference numbers for the purposes of table 1**
+<a id="DLM1908037"></a>
 
-|  |
-| --- |
-| The areas referred to by name in this table are the quota management areas described in Schedule [13](../../../act/public/1996/88-fisheries-act-1996.md#DLM402882) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191). |
+##### Table 16
+
+<a id="DLM1908038"></a>
+
+##### Scampi reference numbers for the purposes of table 1
+
+The areas referred to by name in this table are the quota management areas described in [Schedule 13](../../../act/public/1996/88-fisheries-act-1996.md#DLM402882) of the Fisheries Act 1996.
 
 | **Area name** | **Area reference number used in fishstock code** |
 | --- | --- |
@@ -2641,58 +2720,74 @@ In this Part of this schedule,—
 
 <details><summary>Amendment history</summary>
 
-- Table 16 was inserted, as from 1 October 2004, by regulation [6(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 1 table 16: added, on 1 October 2004, by [regulation 6(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
 
 </details>
 
-**17 Fishstock codes for green-lipped mussel and green-lipped mussel spat**
+<a id="DLM1908039"></a>
 
-|  |  |  |
-| --- | --- | --- |
-| **Notes:** |  |  |
-| 1 | Different codes must be used on different reporting forms. |  |
-| 2 | In this table,— |  |
-|  | **CELR** means the catch, effort, and landing returns required to be in form [1](#DLM62925) of Schedule 2: |  |
-|  | **CLR** means the catch landing returns required to be in form [2](#DLM62930) of Schedule 2: |  |
-|  | **MHR** means the monthly harvest returns required to be in form [3](#DLM62932) of Schedule 2. |  |
-| 3 | In this table, the quota management areas are those defined in— |  |
-|  | (a) | Part [1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401197) of Schedule 1 of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191): |
-|  | (b) | Schedule [3](../2003/277-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM216836) of the [Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2003](../2003/277-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM216814) |
-| 4 | The fishstock code MSP is to be used only for those green-lipped mussel stocks for which a ratio has been set under section [188A](../../../act/public/1996/88-fisheries-act-1996.md#DLM398375) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191). |  |
+##### Table 17
 
-| **Species** | **Quota management area name** | **Quota management area** | **Fishstock code for use in CELR and CLR** | **Fishstock code for use in MHR** |
-| --- | --- | --- | --- | --- |
-| Green-lipped mussel | Auckland (East) | GLM1 | MSG1 | GLM1 |
-|  | Central (East) | GLM2 | MSG2 | GLM2 |
-|  | South-East (Coast), South-East (Chatham Rise), Southland, Sub-Antarctic | GLM3 | MSG3 | GLM3 |
-|  | Nelson/ Marlborough | GLM7A | MSG7A | GLM7A |
-|  | West Coast | GLM7B | MSG7B | GLM7B |
-|  | Central (Egmont) | GLM8 | MSG8 | GLM8 |
-|  | Auckland (West) | GLM9 | MSG9 | GLM9 |
-|  | Kermadec | GLM10 | MSG10 | GLM10 |
-| Green-lipped mussel (spat) | Auckland (East) | GLM1 | MSP1 | GLM1 |
-|  | Central (East) | GLM2 | MSP2 | GLM2 |
-|  | South-East (Coast), South-East (Chatham Rise), Southland. Sub-Antarctic | GLM3 | MSP3 | GLM3 |
-|  | Nelson/ Marlborough | GLM7A | MSP7A | GLM7A |
-|  | West Coast | GLM7B | MSP7B | GLM7B |
-|  | Central (Egmont) | GLM8 | MSP8 | GLM8 |
-|  | Auckland (West) | GLM9 | MSP9 | GLM9 |
-|  | Kermadec | GLMIO | MSP10 | GLM10 |
+<a id="DLM1908040"></a>
+
+##### Fishstock codes for green-lipped mussel and green-lipped mussel spat
+
+<a id="DLM2005107"></a>
+
+###### Notes:
+
+- 1 Different codes must be used on different reporting forms.
+- 2 In this table,—
+
+  **CELR** means the catch, effort, and landing returns required to be in [form 1](#DLM62925) of Schedule 2:
+
+  **CLR** means the catch landing returns required to be in [form 2](#DLM62930) of Schedule 2:
+
+  **MHR** means the monthly harvest returns required to be in [form 3](#DLM62932) of Schedule 2.
+
+- 3 In this table, the quota management areas are those defined in—
+  - (a) [Part 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401197) of Schedule 1 of the Fisheries Act 1996:
+  - (b) [Schedule 3](../2003/277-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM216836) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2003.
+- 4 The fishstock code MSP is to be used only for those green-lipped mussel stocks for which a ratio has been set under [section 188A](../../../act/public/1996/88-fisheries-act-1996.md#DLM398375) of the Fisheries Act 1996.
+
+| **Species** |  | **Quota management area name** |  | **Quota management area** |  | **Fishstock code for use in CELR and CLR** |  | **Fishstock code for use in MHR** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Green-lipped mussel |  | Auckland (East) |  | GLM1 |  | MSG1 |  | GLM1 |
+|  | Central (East) |  | GLM2 |  | MSG2 |  | GLM2 |  |
+|  | South-East (Coast), South-East (Chatham Rise), Southland, Sub-Antarctic |  | GLM3 |  | MSG3 |  | GLM3 |  |
+|  |  | Nelson/ Marlborough |  | GLM7A |  | MSG7A |  | GLM7A |
+|  |  | West Coast |  | GLM7B |  | MSG7B |  | GLM7B |
+|  |  | Central (Egmont) |  | GLM8 |  | MSG8 |  | GLM8 |
+|  |  | Auckland (West) |  | GLM9 |  | MSG9 |  | GLM9 |
+|  |  | Kermadec |  | GLM10 |  | MSG10 |  | GLM10 |
+| Green-lipped mussel (spat) |  | Auckland (East) |  | GLM1 |  | MSP1 |  | GLM1 |
+|  |  | Central (East) |  | GLM2 |  | MSP2 |  | GLM2 |
+|  |  | South-East (Coast), South-East (Chatham Rise), Southland, Sub-Antarctic |  | GLM3 |  | MSP3 |  | GLM3 |
+|  |  | Nelson/ Marlborough |  | GLM7A |  | MSP7A |  | GLM7A |
+|  |  | West Coast |  | GLM7B |  | MSP7B |  | GLM7B |
+|  |  | Central (Egmont) |  | GLM8 |  | MSP8 |  | GLM8 |
+|  |  | Auckland (West) |  | GLM9 |  | MSP9 |  | GLM9 |
+|  |  | Kermadec |  | GLM10 |  | MSP10 |  | GLM10 |
 
 <details><summary>Amendment history</summary>
 
-- Table 17 was inserted, as from 1 October 2004, by regulation [6(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
-- Note 4 of Table 17 was inserted, as from 1 October 2004, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
+- Schedule 3 Part 1 table 17: added, on 1 October 2004, by [regulation 6(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 1 table 17 note 4: added, on 1 October 2004, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
 
 </details>
 
-**18 Pipi reference numbers for the purposes of table 1**
+<a id="DLM1908041"></a>
 
-|  |  |
-| --- | --- |
-| The areas referred to by name in this table are the quota management areas defined,— |  |
-| (a) | in the case of the Whangarei Harbour pipi fishery, in Schedule [4](../2003/277-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM216839) of the [Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2003](../2003/277-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM216814): |
-| (b) | in all other cases, in Schedule [4](../2005/15-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM312116) of the [Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2005](../2005/15-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM311589). |
+##### Table 18
+
+<a id="DLM1908042"></a>
+
+##### Pipi reference numbers for the purposes of table 1
+
+The areas referred to by name in this table are the quota management areas defined,—
+
+- (a) in the case of the Whangarei Harbour pipi fishery, in [Schedule 4](../2003/277-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM216839) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2003:
+- (b) in all other cases, in [Schedule 4](../2005/15-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM312116) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2005.
 
 |  |  |
 | --- | --- |
@@ -2703,16 +2798,19 @@ In this Part of this schedule,—
 
 <details><summary>Amendment history</summary>
 
-- Table 18 was inserted, as from 1 October 2004, by regulation [6(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
-- Table 18 was substituted, as from 1 October 2005, by regulation [8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 1 table 18: substituted, on 1 October 2005, by [regulation 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
 
 </details>
 
-**19 Tuatua reference numbers for the purposes of table 1**
+<a id="DLM1908043"></a>
 
-|  |
-| --- |
-| The areas referred to by name in this table are the quota management areas described in Schedule [6](../2005/15-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM312130) of the [Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2005](../2005/15-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM311589). |
+##### Table 19
+
+<a id="DLM1908044"></a>
+
+##### Tuatua reference numbers for the purposes of table 1
+
+The areas referred to by name in this table are the quota management areas described in [Schedule 6](../2005/15-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM312130) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2005.
 
 |  |  |
 | --- | --- |
@@ -2722,15 +2820,19 @@ In this Part of this schedule,—
 
 <details><summary>Amendment history</summary>
 
-- Table 19 was inserted, as from 1 October 2005, by regulation [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 1 table 19: added, on 1 October 2005, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
 
 </details>
 
-**20 Knobbed whelk reference numbers for purposes of table 1**
+<a id="DLM1908045"></a>
 
-|  |
-| --- |
-| The areas referred to by name in this table are the quota management areas described in Schedule [2](../2005/347-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM365611) of the [Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2005](../2005/347-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM364598). |
+##### Table 20
+
+<a id="DLM1908046"></a>
+
+##### Knobbed whelk reference numbers for purposes of table 1
+
+The areas referred to by name in this table are the quota management areas described in [Schedule 2](../2005/347-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM365611) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2005.
 
 |  |  |
 | --- | --- |
@@ -2740,18 +2842,25 @@ In this Part of this schedule,—
 
 <details><summary>Amendment history</summary>
 
-- Table 20 was inserted, as from 1 October 2006, by regulation [14(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
+- Schedule 3 Part 1 table 20: added, on 1 October 2006, by [regulation 14(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
 
 </details>
 
-**21 Fishstock codes for oreos (including black, smooth, spiky, and warty oreos)**
+<a id="DLM1908047"></a>
 
-|  |  |
-| --- | --- |
-| **Notes:** |  |
-| 1 | Different codes must be used on different returns. |
-| 2 | In this table, **MHR** means the monthly harvest returns required to be in form [3](#DLM62932) of Schedule 2. |
-| 3 | In this table, the quota management areas are the areas defined in Schedule [1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401190) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191). |
+##### Table 21
+
+<a id="DLM1908048"></a>
+
+##### Fishstock codes for oreos (including black, smooth, spiky, and warty oreos)
+
+<a id="DLM2005111"></a>
+
+###### Notes:
+
+- 1 Different codes must be used on different returns.
+- 2 In this table, **MHR** means the monthly harvest returns required to be in [form 3](#DLM62932) of Schedule 2.
+- 3 In this table, the quota management areas are the areas defined in [Schedule 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401190) of the Fisheries Act 1996.
 
 | **Species** | **Quota management area name** | **Quota management area** | **Fishstock code for use in returns other than MHR** | **Fishstock code for use in MHR** |
 | --- | --- | --- | --- | --- |
@@ -2778,15 +2887,22 @@ In this Part of this schedule,—
 
 <details><summary>Amendment history</summary>
 
-- Table 21 was inserted, as from 1 April 2007, by regulation [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) Fisheries (Reporting) Amendment Regulations 2007 (SR 2007/34).
+- Schedule 3 Part 1 table 21: added, on 1 April 2007, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) of the Fisheries (Reporting) Amendment Regulations 2007 (SR 2007/34).
 
 </details>
 
-**22 White warehou reference number for purposes of table 1**
+<a id="DLM1908049"></a>
+
+##### Table 22
+
+<a id="DLM1908050"></a>
+
+##### White warehou reference number for purposes of table 1
+
+The area referred to by name in this table is the quota management area defined in Part 3 of [Schedule 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401190) of the Fisheries Act 1996 for white warehou.
 
 |  |  |
 | --- | --- |
-| The area referred to by name in this table is the quota management area defined in Part 3 of [Schedule 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401190) of the Fisheries Act 1996 for white warehou. |  |
 | **Area name** | **Area reference number used in fishstock code** |
 | Southland/Sub-Antarctic | 5B |
 
@@ -2796,11 +2912,18 @@ In this Part of this schedule,—
 
 </details>
 
-**23 Prawn killer reference numbers for the purposes of table 1**
+<a id="DLM1908051"></a>
+
+##### Table 23
+
+<a id="DLM1908052"></a>
+
+##### Prawn killer reference numbers for the purposes of table 1
+
+The areas referred to by name in this table are the quota management areas described in [Schedule 2](../2006/363-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM420015) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2006.
 
 |  |  |
 | --- | --- |
-| The areas referred to by name in this table are the quota management areas described in [Schedule 2](../2006/363-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM420015) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2006. |  |
 | **Area name** | **Area reference number used in fishstock code** |
 | South East Coast and Western Chatham Islands combined | 3 |
 | Chatham Islands East | 4A |
@@ -2817,14 +2940,23 @@ In this Part of this schedule,—
 
 ### Part 2 Species codes
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 2: substituted, on 2 October 2003, by [regulation 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221).
+
+</details>
+
 | **Common name** |  | **Species code** | **Scientific name** |
 | --- | --- | --- | --- |
 | Agar weed |  | PTE | *Pterocladia lucida*, *P. capillacea* |
 | Albacore tuna |  | ALB | *Thunnus alalunga* |
 | Alfonsino |  | BYX | *Beryx splendens*, *B. decadactylus* |
+| Alpine galaxias |  | ALG | *Galaxias paucispondylus* |
 | Anchovy |  | ANC | *Engraulis australis* |
 | Arrow squid |  | SQU | *Nototodarus gouldi*, *N. sloanii* |
+| Atlantic salmon |  | ATS | *Salmo salar* |
 | Banded bellowsfish |  | BBE | *Centriscops humerosus* |
+| Banded kokopu |  | BKO | *Galaxias fasciatus* |
 | Banded wrasse |  | BPF | *Notolabrus fucicola* |
 | Barracouta |  | BAR | *Thyrsites atun* |
 | Barracudina |  | BCA | *Magnisudis prionosa* |
@@ -2835,6 +2967,7 @@ In this Part of this schedule,—
 | Big-scale pomfret |  | BSP | *Taractichthys longipinnis* |
 | Black cod |  | BCD | *Paranotothenia magellanica* |
 | Black marlin |  | BKM | *Makaira indica* |
+| Black mudfish |  | BCM | *Neochanna diversus* |
 | Bladder kelp |  | KBB | *Macrocystis pyrifera* |
 | Blue cod |  | BCO | *Parapercis colias* |
 | Blue (English) mackerel |  | EMA | *Scomber australasicus* |
@@ -2842,38 +2975,52 @@ In this Part of this schedule,—
 | Blue marlin |  | BEM | *Makaira mazara* |
 | Blue moki |  | MOK | *Latridopsis ciliaris* |
 | Blue shark |  | BWS | *Prionace glauca* |
+| Bluegill bully |  | BGB | *Gobiomorphus hubbsi* |
 | Bluenose |  | BNS | *Hyperoglyphe antarctica* |
 | Broad squid |  | BSQ | *Sepioteuthis australis* |
 | Broadnose sevengill shark |  | SEV | *Notorynchus cepedianus* |
 | Bronze whaler shark |  | BWH | *Carcharhinus brachyurus* |
+| Brook char |  | BKC | *Salvelinus fontinalis* |
 | Brown bullhead catfish |  | CAT | *Ameiurus nebulosus* |
+| Brown mudfish |  | BNM | *Neochanna apoda* |
 | Brown stargazer |  | BRZ | *Xenocephalus armatus* |
+| Brown trout |  | BTR | *Salmo trutta* |
 | Bull kelp |  | KBL | *Durvillea* spp. |
+| Bully |  | BUL | *Eleotridae* (Family) |
+| Burgundy mudfish (Northland mudfish) |  | NLM | *Neochanna heleios* |
 | Butterfish, greenbone |  | BUT | *Odax pullus* |
 | Butterfly tuna |  | BTU | *Gasterochisma melampus* |
 | Cancer crab |  | CAC | *Cancer novaezelandiae* |
+| Canterbury galaxias |  | CNG | *Galaxias vulgaris* |
+| Canterbury mudfish |  | CBM | *Neochanna burrowsius* |
 | Cardinal fish |  | CDL | *Epigonus telescopus* |
 | Cardinal fish, white |  | EPD | *Epigonus denticulatus* |
 | Cardinal fish, bigeye |  | EPL | *Epigonus lenimen* |
 | Cardinal fish, robust |  | EPR | *Epigonus robustus* |
-| Carpet shark |  | CAR | *Cephaloscyllium isabellurn* |
-| Catfish (freshwater) |  |  |  |
+| Carpet shark |  | CAR | *Cephaloscyllium isabellum* |
 | Cockle |  | COC | *Austrovenus stutchburyi* |
 | Common (blue) warehou |  | WAR | *Seriolella brama* |
+| Common bully |  | GCO | *Gobiomorphus cotidianus* |
 | Common roughy |  | RHY | *Paratrachichthys trailli* |
+| Common smelt |  | SME | *Retropinna retropinna* |
 | Conger eel |  | CON | *Conger* spp. |
 | Cooks turban shell |  | CTU | *Cookia sulcata* |
 | Copper moki |  | CMO | *Latridopsis forsteri* |
+| Cran's bully |  | CBU | *Gobiomorphus basalis* |
 | Dealfish |  | DEA | *Trachipterus trachypterus* |
 | Deepsea flathead |  | FHD | *Hoplichthys haswelli* |
 | Deepwater clam |  | PZL | *Panopea zelandica* |
 | Dolphinfish |  | DOF | *Coryphaena hippurus* |
+| Dune lakes galaxias |  | DFI | *Galaxias gracilis* |
+| Dwarf galaxias |  | DFG | *Galaxias divergens* |
 | Eagle ray |  | EGR | *Myliobatis tenuicaudatus* |
 | Ecklonia |  | ECK | *Ecklonia* *radiata* |
 | Electric ray |  | ERA | *Torpedo fairchildi* |
 | Elephant fish |  | ELE | *Callorhinchus milii* |
 | Emperor |  | EMP | Lethrinidae (Family) |
 | Escolar |  | LEP | *Lepidocybium flavobrunneum* |
+| Estuarine triplefin (Cockabully) |  | GNI | *Grahamina nigripenne* |
+| Estuary stargazer |  | ESZ | *Leptoscopus macropygus* |
 | Flatfish: |  |  |  |
 |  | Black flounder\* | BFL | *Rhombosolea retiaria* |
 |  | Brill\* | BRI | *Colistium guntheri* |
@@ -2884,16 +3031,23 @@ In this Part of this schedule,—
 |  | Turbot\* | TUR | *Colistium nudipinnis* |
 |  | Yellowbelly flounder\* | YBF | *Rhombosolea leporina* |
 | Flying fish |  | FLY | Exocoetidae (Family) |
+| Freshwater mussel |  | CWE | *Cucumerunio websteri* |
+| Freshwater mussel |  | HME | *Hyridella menziesii* |
 | Frostfish |  | FRO | *Lepidopus caudatus* |
+| Galaxiid (adult) |  | GLX | *Family Galaxiidae* (adult) |
 | Garfish |  | GAR | *Hyporhamphus ihi* |
 | Gemfish, southern kingfish |  | SKI | *Rexea* spp. |
 | Ghost shark |  | GSH | *Hydrolagus novaezealandiae* |
 | Ghost shark, pale |  | GSP | *Hydrolagus bemisi* |
+| Giant bully |  | GGO | *Gobiomorphus gobioides* |
+| Giant kokopu |  | GKO | *Galaxias argenteus* |
 | Giant spider crab |  | GSC | *Jacquinotia edwardsii* |
 | Giant stargazer |  | STA | *Kathetostoma* spp. |
+| Goldfish |  | CAU | *Carassius auratus* |
 | Gracilaria weed |  | GRA | *Gracilaria* *chilensis* |
-| Green-lipped mussel |  | MSG | *Pema canaliculus* |
-| Green-lipped mussel (spat)\*\*\* |  | MSP | Perna canaliculus |
+| Grass carp |  | GRP | *Ctenopharyngodon idella* |
+| Green-lipped mussel |  | MSG | *Perna canaliculus* |
+| Green-lipped mussel (spat)\*\*\* |  | MSP | *Perna canaliculus* |
 | Grey mullet |  | GMU | *Mugil cephalus* |
 | Groper: |  |  |  |
 |  | Bass\* | BAS | *Polyprion americanus* |
@@ -2903,20 +3057,22 @@ In this Part of this schedule,—
 | Hammerhead shark |  | HHS | *Sphyrna zygaena* |
 | Hoki |  | HOK | *Macruronus novaezelandiae* |
 | Horse mussel |  | HOR | *Atrina zelandica* |
-| Jack mackerel |  | JMA | *Trachurus declivis*, |
-|  |  |  | *T. novaezelandiae*, |
-|  |  |  | *T. murphyi* |
+| Inanga |  | GMA | *Galaxias maculatus* |
+| Jack mackerel |  | JMA | *Trachurus declivis*,<br>*T. novaezelandiae*,<br>*T. murphyi* |
 | Japanese (spotted) gurnard |  | JGU | *Pterygotrigla picta* |
 | Javelinfish |  | JAV | *Lepidorhynchus denticulatus* |
 | John Dory |  | JDO | *Zeus faber* |
 | Kahawai |  | KAH | *Arripis trutta*, *A. xylabion* |
-|  |  |  |  |
 | Kelpfish |  | KEL | *Chironemus marmoratus* |
 | King crab |  | KIC | *Lithodes murrayi and Neolithodes brodiei* |
 | Kingfish (yellowtail) |  | KIN | *Seriola lalandi* |
 | Knobbed whelk |  | KWH | *Austrofusus glans* |
+| Koaro |  | KOA | *Galaxias brevipinnis* |
 | Koheru |  | KOH | *Decapterus koheru* |
 | Koi carp |  | KOI | *Cyprinus carpio* |
+| Koura, northern |  | KPP | *Paranephrops planifrons* |
+| Koura, southern |  | KPZ | *Paranephrops zealandicus* |
+| Lamprey |  | LAM | *Geotria australis* |
 | Leafscale gulper shark |  | CSQ | *Centrophorus squamosus* |
 | Leatherjacket |  | LEA | *Parika scaber* |
 | Lessonia |  | LES | *Lessonia* *variegata* |
@@ -2942,9 +3098,10 @@ In this Part of this schedule,—
 | Orange roughy |  | ORH | *Hoplostethus atlanticus* |
 | Oreo\*\*\*\* |  |  |  |
 |  | Black\* | BOE | *Allocyttus niger* |
-|  | Smooth\* | SSO | *Pseudocyttus maculates* |
+|  | Smooth\* | SSO | *Pseudocyttus maculatus* |
 |  | Spiky\* | SOR | *Neocyttus rhomboidalis* |
 |  | Warty\* | WOE | *Allocyttus verrucosus* |
+| Otago roundhead galaxias (Roundhead galaxias) |  | RHG | *Galaxias anomalus* |
 | Oysters, dredge (except Foveaux Strait) |  | OYS | *Ostrea chilensis* |
 | Oysters, dredge (Foveaux Strait) |  | OYU | *Ostrea chilensis* |
 | Oysters pacific |  | POY | *Crassostrea gigas* |
@@ -2953,6 +3110,7 @@ In this Part of this schedule,—
 | Parore |  | PAR | *Girella tricuspidata* |
 | Patagonian toothfish |  | PTO | *Dissostichus eleginoides* |
 | Paua |  | PAU | *Haliotis iris*, *H. australis* |
+| Perch |  | FLU | *Perca fluviatilis* |
 | Pigfish |  | PIG | *Congiopodus leucopaecilus* |
 | Pilchard |  | PIL | *Sardinops* *sagax* |
 | Pink maomao |  | PMA | *Caprodon longimanus* |
@@ -2963,49 +3121,54 @@ In this Part of this schedule,—
 | Porcupine fish |  | POP | *Tragulichthys jaculiferus* |
 | Prawn killer |  | PRK | *Ibacus alticrenatus* |
 | Prickly shark |  | ECO | *Echinorhinus cookei* |
-|  |  |  |  |
 | Queen scallop |  | QSC | *Zygochlamys delicatula* |
-| Quinnat salmon |  | SAM | *Oncorhynchus tshawytscha* |
+| Quinnat salmon (Chinook salmon) |  | SAM | *Oncorhynchus tshawytscha* |
+| Rainbow trout |  | RTR | *Oncorhynchus mykiss* |
 | Rattails |  | RAT | Macrouridae (Family) |
 | Ray's bream |  | RBM | *Brama brama* |
 | Red cod |  | RCO | *Pseudophycis bachus* |
 | Red crab |  | CHC | *Chaceon bicolor* |
 | Red (golden) snapper |  | RSN | *Centroberyx affinis* |
-| Red gumard |  | GUR | *Chelidonichthys kumu* |
+| Red gurnard |  | GUR | *Chelidonichthys kumu* |
 | Red moki |  | RMO | *Cheilodactylus spectabilis* |
 | Red scorpion fish |  | RRC | *Scorpaena cardinalis*, *S. papillosus* |
 | Redbait |  | RBT | *Emmelichthys nitidus* |
+| Redfin bully |  | RFB | *Gobiomorphus huttoni* |
 | Ribaldo |  | RIB | *Mora moro* |
 | Ribbonfish |  | AGR | *Agrostichthys parkeri* |
 | Rig, spotted dogfish |  | SPO | *Mustelus lenticulatus* |
 | Rock cod |  | ROC | *Lotella* *rhacina* |
-| Rock Lobster: |  |  |  |
+| Rock lobster: |  |  |  |
 |  | Spiny red | CRA | *Jasus edwardsii* |
 |  | Packhorse | PHC | *Jasus verreauxi* |
 | Rosy dory |  | RDO | *Cyttopsis rosea* |
 | Rough skate |  | RSK | *Dipturus nasutus* |
 | Rubyfish |  | RBY | *Plagiogeneion* *rubiginosum* |
+| Rudd |  | RDD | *Scardinius erythrophthalmus* |
 | Rudderfish |  | RUD | *Centrolophus niger* |
+| Sailfin molly |  | SFM | *Poecilia latipinna* |
 | Sailfish |  | SAI | *Istiophorus platypterus* |
-| Saury |  | SAU | *Scornberesox saurus* |
+| Saury |  | SAU | *Scomberesox saurus* |
 | Scallop |  | SCA | *Pecten novaezelandiae* |
-| Scaly gumard |  | SCG | *Lepidotrigla brachyoptera* |
+| Scaly gurnard |  | SCG | *Lepidotrigla brachyoptera* |
 | Scampi |  | SCI | *Metanephrops challengeri* |
 | Scarlet wrasse |  | SPF | *Pseudolabrus miles* |
 | School shark |  | SCH | *Galeorhinus galeus* |
 | Sea cucumber |  | SCC | *Stichopus mollis* |
-| Sea cucumber (other than Stichopus mollis) |  | HTH | *Holothuroidea* (Class) |
+| Sea cucumber (other than *Stichopus mollis*) |  | HTH | *Holothuroidea* (Class) |
 | Sea lettuce |  | ULV | *Ulva* spp. |
 | Sea perch, Jock Stewart |  | SPE | *Helicolenus* spp. |
 | Sea slug |  | SLG | *Scutus breviculus* |
 | Sea urchun, kina, sea egg |  | SUR | *Evechinus chloroticus* |
 | Seal Shark |  | BSH | *Dalatias licha* |
 | Seaweed |  | SEO |  |
-| Sharks and dogfish not otherwise specified |  | OSD | *Selachii* (Order) |
+| Sharks and dogfish not otherwise specified |  | OSD | Selachii (Order) |
 | Shortbill spearfish |  | SSF | *Tetrapturus angustirostris* |
 | Short-finned freshwater eel\*\* |  | SFE | *Anguilla australis*, *A. reinhardtii* |
+| Short-jawed kokopu |  | SKO | *Galaxias postvectis* |
 | Short-tailed black ray |  | BRA | *Dasyatis brevicaudata* |
 | Shovelnose dogfish |  | SND | *Deania calcea* |
+| Silver carp |  | SRP | *Hypophthalmichthys molitrix* |
 | Silver dory |  | SDO | *Cyttus novaezealandiae* |
 | Silver warehou |  | SWA | *Seriolella punctata* |
 | Silverside |  | SSI | *Argentina elongata* |
@@ -3016,6 +3179,7 @@ In this Part of this schedule,—
 | Smooth skate |  | SSK | *Dipturus innominatus* |
 | Snake mackerel |  | GSE | *Gempylus serpens* |
 | Snapper |  | SNA | *Pagrus auratus* |
+| Sockeye salmon |  | SOS | *Oncorhynchus nerka* |
 | Southern blue whiting |  | SBW | *Micromesistius australis* |
 | Southern bluefin tuna |  | STN | *Thunnus maccoyii* |
 | Southern boarfish |  | SBO | *Pseudopentaceros richardsoni* |
@@ -3029,6 +3193,7 @@ In this Part of this schedule,—
 | Spotted stargazer |  | SPZ | *Genyagnus monopterygius* |
 | Sprats |  | SPR | *Sprattus antipodum*, *S. muelleri* |
 | Starfish |  | SFI | Asteroidea and Ophiuroidea (Classes) |
+| Stokell's smelt |  | STK | *Stokellia anisodon* |
 | Striped marlin |  | STM | *Tetrapturus audax* |
 | Sunfish |  | SUN | *Mola mola* |
 | Surf clam: |  |  |  |
@@ -3041,67 +3206,124 @@ In this Part of this schedule,—
 |  | Triangle shell | SAE | *Spisula aequilatera* |
 | Swollenhead conger |  | SCO | *Bassanago bulbiceps* |
 | Swordfish |  | SWO | *Xiphias gladius* |
+| Taieri flathead galaxias (Flathead galaxias) |  | FHG | *Galaxias depressiceps* |
 | Tarakihi |  | TAR | *Nemadactylus macropterus*; *Nemadactylus* sp. commonly referred to as “King Tarakihi” |
+| Tench |  | TNC | *Tinca tinca* |
 | Thresher shark |  | THR | *Alopias vulpinus* |
 | Toadfish |  | TOA | *Neophrynichthys* spp. |
+| Torrentfish |  | CHF | *Cheimarrichthys fosteri* |
 | Trevally |  | TRE | *Pseudocaranx dentex* |
 | Trumpeter |  | TRU | *Latris lineata* |
 | Tuatua |  | TUA | *Paphies subtriangulata* |
+| Upland bully |  | ULB | *Gobiomorphus breviceps* |
+| Upland longjaw galaxias (Longjaw galaxias) |  | LJG | *Galaxias prognathus* |
 | Violet cod |  | VCO | *Antimora rostrata* |
 | Wahoo |  | WAH | *Acanthocybium* *solandri* |
 | Warty squid |  | WSQ | *Moroteuthis* spp. |
+| Watercress |  | WAT | *Nasturtium microphyllum & N.officinale* |
 | Whiptail ray |  | WRA | *Dasyatis thetidis* |
 | White warehou |  | WWA | *Seriolella caerulea* |
-| Witch |  | WIT | *Antoglossus scapha* |
+| Witch |  | WIT | *Arnoglossus scapha* |
 | Wrasses |  | WSE | Labridae (Family) |
 | Yellow-eyed mullet |  | YEM | *Aldrichetta forsteri* |
 | Yellowfin tuna |  | YFN | *Thunnus albacares* |
-| \*The species code letters for these fish differ from the letters of the fishstock codes set out in Part 1 of this schedule. |  |  |  |
+| \*The species code letters for these fish differ from the letters of the fishstock codes set out in [Part 1](#DLM62961). |  |  |  |
 | \*\*For South Island freshwater eels, the species code letters are the same as the letters of the fishstock codes that are recorded on freshwater eel catch landing returns. On monthly harvest returns, however, the code ANG must be used in conjunction with the appropriate quota management area. |  |  |  |
 | \*\*\*On monthly harvest returns, the code GLM must be used in conjunction with the appropriate quota management area. |  |  |  |
 | \*\*\*\*On monthly harvest returns, the code OEO must be used in conjunction with the appropriate quota management area. |  |  |  |
 
 <details><summary>Amendment history</summary>
 
-- Part 2 was substituted, as from 2 October 2003, by regulation [4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221).
-- Part 2 was amended, as from 1 April 2004, by regulation [4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71) by inserting the items “Giant spider crab”, “King crab”, “Red crab”, “Sea cucumber (other than Stichopus mollis)”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2004, by regulation [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277) by inserting the item “Green-lipped mussel (spat)\*\*\*”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2004, by regulation [7(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277) by inserting the footnote “\*\*\*”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting in the third column of the item relating to “blue maomao” the word “*violacea*” for the word “*violaceus*”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting in the third column of the item relating to “ecklonia” the word “*radiata*” for the expression “spp.”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting in the third column of the item relating to “gemfish, southern kingfish” the expression “spp.” for the word “*solandri*”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting in the third column of the item relating to “gracilaria weed” the word “*chilensis*” for the word “*secundata*”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by inserting in the third column of the item relating to “Kahawai” the words “, *A. xylabion*” after the word “*trutta*”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by revoking the item relating to “kelp, bull”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by inserting, in the appropriate alphabetical order, the item relating to “Bull kelp”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting in the third column of the item relating to “lessonia” the word “*variegata*” for the expression “spp.”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by revoking the item relating to “oreo dories”. *See* regulation [4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221) which substituted Part 2 of Schedule 3 and changed the item “oreo dories” to read “oreos”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by inserting the item relating to “oreo”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting in the third column of the item relating to “pilchard” the word “*sagax*” for the word “*neopilchardus*”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting in the third column of the item relating to “porae” the word “*douglasii*” for the word “*douglasi*”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by revoking the item relating to “pterocladia”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by inserting, in the appropriate alphabetical order, the item relating to “Agar weed”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting in the third column of the item relating to “rock cod” the word “*rhacina*” for the word “*rhacinus*”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting in the third column of the item relating to “rubyfish” the word “*rubiginosum*” for the word “*rubiginosus*”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting in the third column of the item relating to “sea cucumber (other than *Stichopus mollis*)” the words “*Holothuroidea* (Class)” for the word “*Holuthurian*”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by inserting in the third column of the item relating to “sharks and dogfish not otherwise specified” the word “(Order)” after the word “*Selachii*”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting in the third column of the item relating to “spinyfin” the word “*Diretmichthys*” for the word “*Diretmoides*”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(17)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by inserting in the third column of the item relating to “sponges” the word “(Phylum)” after the word “Porifera”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by inserting in the third column of the item relating to “starfish” the word “(Classes)” after the word “Ophiuroidea”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(19)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting in the third column of the item relating to “giant stargazer” the expression “spp.” for the word “*giganteum*”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(20)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting the item relating to “Tarakihi”.
-- Part 2 of Schedule 3 was amended, as from 1 October 2005, by regulation [10(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188) by substituting in the third column of the item relating to “wahoo” the word “*solandri*” for the word “*solanderi*”.
-- Part 2 was amended, as from 5 January 2006, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/316-fisheries-reporting-amendment-regulations-no-2-2005.md) Fisheries (Reporting) Amendment Regulations (No 2) 2005 (SR 2005/316) by substituting the item “Brown bullhead catfish” for the item “catfish (freshwater)”.
-- Part 2 was amended, as from 5 January 2006, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/316-fisheries-reporting-amendment-regulations-no-2-2005.md) Fisheries (Reporting) Amendment Regulations (No 2) 2005 (SR 2005/316) by substituting the item “cockle”.
-- Part 2 was amended, as from 5 January 2006, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/316-fisheries-reporting-amendment-regulations-no-2-2005.md) Fisheries (Reporting) Amendment Regulations (No 2) 2005 (SR 2005/316) by substituting the item “mirror dory”.
-- Part 2 was amended, as from 5 January 2006, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/316-fisheries-reporting-amendment-regulations-no-2-2005.md) Fisheries (Reporting) Amendment Regulations (No 2) 2005 (SR 2005/316) by substituting the item “oysters, dredge (except Foveaux Strait)”.
-- Part 2 was amended, as from 5 January 2006, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/316-fisheries-reporting-amendment-regulations-no-2-2005.md) Fisheries (Reporting) Amendment Regulations (No 2) 2005 (SR 2005/316) by substituting the item “oysters, dredge (Foveaux Strait)”.
-- Part 2 was amended, as from 5 January 2006, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/316-fisheries-reporting-amendment-regulations-no-2-2005.md) Fisheries (Reporting) Amendment Regulations (No 2) 2005 (SR 2005/316) by substituting the item “porcupine fish”.
-- Part 2 was amended, as from 5 January 2006, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/316-fisheries-reporting-amendment-regulations-no-2-2005.md) Fisheries (Reporting) Amendment Regulations (No 2) 2005 (SR 2005/316) by substituting the item “queen scallop”.
-- Part 2 was amended, as from 5 January 2006, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/316-fisheries-reporting-amendment-regulations-no-2-2005.md) Fisheries (Reporting) Amendment Regulations (No 2) 2005 (SR 2005/316) by substituting the item “triangle shell”.
-- Part 2 was amended, as from 1 October 2006, by regulation [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240) by inserting the items “Deepwater clam” and “Knobbed whelk”.
-- Part 2 was amended, as from 1 April 2007, by regulation [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) Fisheries (Reporting) Amendment Regulations 2007 (SR 2007/34) by inserting “\*\*\*\*” after “Oreo”.
-- Part 2 was amended, as from 1 April 2007, by regulation [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) Fisheries (Reporting) Amendment Regulations 2007 (SR 2007/34) by adding the footnote “\*\*\*\*”.
+- Schedule 3 Part 2 Agar weed: inserted, on 1 October 2005, by [regulation 10(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 2 Alpine galaxias: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Atlantic salmon: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Banded kokopu: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Black mudfish: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Blue maomao: amended, on 1 October 2005, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 2 Bluegill bully: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Brook char: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Brown bullhead catfish: inserted, on 5 January 2006, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/316-fisheries-reporting-amendment-regulations-no-2-2005.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2005 (SR 2005/316).
+- Schedule 3 Part 2 Brown mudfish: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Brown trout: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Bull kelp: inserted, on 1 October 2005, by [regulation 10(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 2 Bully: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Burgundy mudfish (Northland mudfish): inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Canterbury galaxias: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Canterbury mudfish: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Catfish (freshwater): revoked, on 5 January 2006, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/316-fisheries-reporting-amendment-regulations-no-2-2005.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2005 (SR 2005/316).
+- Schedule 3 Part 2 Cockle: substituted, on 5 January 2006, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/316-fisheries-reporting-amendment-regulations-no-2-2005.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2005 (SR 2005/316).
+- Schedule 3 Part 2 Common bully: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Common smelt: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Cran's bully: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Deepwater clam: inserted, on 1 October 2006, by [regulation 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
+- Schedule 3 Part 2 Dune lakes galaxias: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Dwarf galaxias: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Ecklonia: amended, on 1 October 2005, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 2 Estuarine triplefin (Cockabully): inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Estuary stargazer: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Freshwater mussel (CWE): inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Freshwater mussel (HME): inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Galaxiid (adult): inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Gemfish, southern kingfish: amended, on 1 October 2005, by [regulation 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 2 Giant bully: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Giant kokopu: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Giant spider crab: inserted, on 1 April 2004, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) of the Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
+- Schedule 3 Part 2 Giant stargazer: amended, on 1 October 2005, by [regulation 10(19)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 2 Goldfish: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Gracilaria weed: amended, on 1 October 2005, by [regulation 10(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 2 Grass carp: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Green-lipped mussel (spat)\*\*\*: inserted, on 1 October 2004, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 2 Inanga: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Kahawai: amended, on 1 October 2005, by [regulation 10(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 2 Kelp, bull: revoked, on 1 October 2005, by [regulation 10(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 2 King crab: inserted, on 1 April 2004, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) of the Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
+- Schedule 3 Part 2 Knobbed whelk: inserted, on 1 October 2006, by [regulation 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
+- Schedule 3 Part 2 Koaro: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Koura, northern: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Koura, southern: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Lamprey: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Lessonia: amended, on 1 October 2005, by [regulation 10(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 2 Mirror dory: substituted, on 5 January 2006, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/316-fisheries-reporting-amendment-regulations-no-2-2005.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2005 (SR 2005/316).
+- Schedule 3 Part 2 Oreo: substituted, on 1 October 2005, by [regulation 10(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 2 Oreo: amended, on 1 April 2007, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) of the Fisheries (Reporting) Amendment Regulations 2007 (SR 2007/34).
+- Schedule 3 Part 2 Otago roundhead galaxias (Roundhead galaxias): inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Oysters, dredge (except Foveaux Strait): substituted, on 5 January 2006, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/316-fisheries-reporting-amendment-regulations-no-2-2005.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2005 (SR 2005/316).
+- Schedule 3 Part 2 Oysters, dredge (Foveaux Strait): substituted, on 5 January 2006, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/316-fisheries-reporting-amendment-regulations-no-2-2005.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2005 (SR 2005/316).
+- Schedule 3 Part 2 Perch: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Pilchard: amended, on 1 October 2005, by [regulation 10(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 2 Porae: amended, on 1 October 2005, by [regulation 10(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 2 Porcupine fish: substituted, on 5 January 2006, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/316-fisheries-reporting-amendment-regulations-no-2-2005.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2005 (SR 2005/316).
+- Schedule 3 Part 2 Pterocladia: revoked, on 1 October 2005, by [regulation 10(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 2 Queen scallop: substituted, on 5 January 2006, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/316-fisheries-reporting-amendment-regulations-no-2-2005.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2005 (SR 2005/316).
+- Schedule 3 Part 2 Quinnat salmon: amended, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Rainbow trout: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Red crab: inserted, on 1 April 2004, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) of the Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
+- Schedule 3 Part 2 Redfin bully: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Rock cod: amended, on 1 October 2005, by [regulation 10(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 2 Rubyfish: amended, on 1 October 2005, by [regulation 10(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 2 Rudd: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Sailfin molly: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Sea cucumber (other than *Stichopus mollis*): inserted, on 1 April 2004, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) of the Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
+- Schedule 3 Part 2 Sea cucumber (other than *Stichopus mollis*): amended, on 1 October 2005, by [regulation 10(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 2 Sharks and dogfish not otherwise specified: amended, on 1 October 2005, by [regulation 10(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 2 Short-jawed kokopu: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Silver carp: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Sockeye salmon: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Spinyfin: amended, on 1 October 2005, by [regulation 10(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 2 Sponges: amended, on 1 October 2005, by [regulation 10(17)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 2 Starfish: amended, on 1 October 2005, by [regulation 10(18)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 2 Stokell's smelt: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Surf clam: Triangle shell: substituted, on 5 January 2006, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/316-fisheries-reporting-amendment-regulations-no-2-2005.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2005 (SR 2005/316).
+- Schedule 3 Part 2 Taieri flathead galaxias (Flathead galaxias): inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Tarakihi: substituted, on 1 October 2005, by [regulation 10(20)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 2 Tench: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Torrentfish: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Upland bully: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Upland longjaw galaxias (Longjaw galaxias): inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 Wahoo: amended, on 1 October 2005, by [regulation 10(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 2 Watercress: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Schedule 3 Part 2 footnote \*\*\*: added, on 1 October 2004, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 2 footnote\*\*\*\*: added, on 1 April 2007, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) of the Fisheries (Reporting) Amendment Regulations 2007 (SR 2007/34).
 
 </details>
 
@@ -3272,10 +3494,13 @@ In this Part of this schedule,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 Part 3 Gilled and gutted: revoked, on 2 October 2003, by [regulation 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221).
+- Schedule 3 Part 3 Gilled and gutted tail on: inserted, on 2 October 2003, by [regulation 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221).
+- Schedule 3 Part 3 Gilled and gutted tail off: inserted, on 2 October 2003, by [regulation 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221).
+- Schedule 3 Part 3 Dried fins: added, on 1 October 2004, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
+- Schedule 3 Part 3 Wet fins: added, on 1 October 2004, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
+- Schedule 3 Part 3 Wings (rays and skates): added, on 1 October 2006, by [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
 - Schedule 3 Part 3 Crab legs: added, on 1 April 2008, by [regulation 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
-- Part 3 was amended, as from 2 October 2003, by regulation [4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221) by substituting the item relating to gilled and gutted.
-- Part 3 was amended, as from 1 October 2004, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328) by adding the items relating to “dried fins” and “wet fins”.
-- Part 3 was amended, as from 1 October 2006, by regulation [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240) by inserting the item relating to “Wings (rays and skates)”.
 
 </details>
 
@@ -3308,7 +3533,8 @@ In this Part of this schedule,—
 
 <details><summary>Amendment history</summary>
 
-- Part 4 was amended, as from 1 October 2004, by regulation [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328) by adding the items relating to “wet shark fins by-product” and “dried shark fins by-product”.
+- Schedule 3 Part 4 Wet shark fins by-product: added, on 1 October 2004, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
+- Schedule 3 Part 4 Dried shark fins by-product: added, on 1 October 2004, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
 
 </details>
 
@@ -3328,13 +3554,13 @@ In this Part of this schedule,—
 | Carton | CAR |
 | Sack | SAC |
 | String | STR |
-| Individual fish landed under an approval under section [111](../../../act/public/1996/88-fisheries-act-1996.md#DLM395396) of The Act | FIS |
+| Individual fish landed under an approval under [section 111](../../../act/public/1996/88-fisheries-act-1996.md#DLM395396) of the Act | FIS |
 
 <details><summary>Amendment history</summary>
 
-- Part 5 of Schedule 3 was amended, as from 11 July 2002, by regulation [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152), by substituting the heading for the first column.
-- Part 5 of Schedule 3 was amended, as from 11 July 2002, by regulation [10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152), by substituting the heading for the second column.
-- Part 5 of Schedule 3 was amended, as from 11 July 2002, by regulation [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152), by inserting the item “Individual fish landed under an approval under section 111 of the Act”.
+- Schedule 3 Part 5 column 1 heading: substituted, on 11 July 2002, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Schedule 3 Part 5 column 2 heading: substituted, on 11 July 2002, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Schedule 3 Part 5 Individual fish landed under an approval under section 111 of the Act: added, on 11 July 2002, by [regulation 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
 
 </details>
 
@@ -3347,29 +3573,26 @@ In this Part of this schedule,—
 | Fish or fish product retained on board a vessel at the time of landing | R |
 | Fish or fish product conveyed or sold to a licensed fish receiver at the time of landing | L |
 | Fish or fish product transferred from a vessel to another vessel or foreign fishing vessel | T |
-| Fish or fish product conveyed or transported on a vessel leaving the exclusive economic zone by its seaward boundary having been granted permission to do so under section [110](../../../act/public/1996/88-fisheries-act-1996.md#DLM396997) of the Act | O |
-| Fish landed under an approval under section [111](../../../act/public/1996/88-fisheries-act-1996.md#DLM396999) of the Act | F |
+| Fish or fish product conveyed or transported on a vessel leaving the exclusive economic zone by its seaward boundary having been granted permission to do so under [section 110](../../../act/public/1996/88-fisheries-act-1996.md#DLM396997) of the Act | O |
+| Fish landed under an approval under [section 111](../../../act/public/1996/88-fisheries-act-1996.md#DLM396999) of the Act | F |
 | Fish or fish product used for human consumption on board a vessel | E |
-| Fish or fish product seized by a Fishery Officer under section [207](../../../act/public/1996/88-fisheries-act-1996.md#DLM398625) of the Act or taken by a scientific observer under Part [12](../../../act/public/1996/88-fisheries-act-1996.md#DLM398666) of the Act | S |
-| Fish or fish products sold under section [191(2)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398383) of the Act (commonly referred to as wharf sales) | W |
-| Fish or fish product of the species or classes of fish not subject to the quota management system established under Part [4](../../../act/public/1996/88-fisheries-act-1996.md#DLM395527) of the Act that are returned to the sea, abandoned in the sea, or accidently lost at sea | D |
-| Fish or fish product of the species or classes of fish subject to the quota management system established under Part [4](../../../act/public/1996/88-fisheries-act-1996.md#DLM395527) of the Act that are returned to, or abandoned in, or accidentally lost at, sea | A |
+| Fish or fish product seized by a Fishery Officer under [section 207](../../../act/public/1996/88-fisheries-act-1996.md#DLM398625) of the Act or taken by a scientific observer under [Part 12](../../../act/public/1996/88-fisheries-act-1996.md#DLM398666) of the Act | S |
+| Fish or fish products sold under [section 191(2)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398383) of the Act (commonly referred to as wharf sales) | W |
+| Fish or fish product of the species or classes of fish not subject to the quota management system established under [Part 4](../../../act/public/1996/88-fisheries-act-1996.md#DLM395527) of the Act that are returned to the sea, abandoned in the sea, or accidently lost at sea | D |
+| Fish or fish product of the species or classes of fish subject to the quota management system established under [Part 4](../../../act/public/1996/88-fisheries-act-1996.md#DLM395527) of the Act that are returned to, or abandoned in, or accidentally lost at, sea | A |
 | Loss of fish or fish product from a holding receptacle (eg, through theft, mortality, escape, or damage to fish product) | H |
 | Fish or fish product taken or used for bait during the period of a trip | U |
 | Fish or fish product taken and stored during the period of a trip for subsequent use as bait for personal use | B |
 | Fish or fish product placed in a holding receptacle in New Zealand fisheries waters | P |
 | Fish or fish product placed in a holding receptacle on land | Q |
-| Fish of the species or classes subject to the quota management system established under Part 4 of the Act that are listed in Part 6A of this Schedule and are returned to the water | M |
-| Fish of the species or classes subject to the quota management system established under Part [4](../../../act/public/1996/88-fisheries-act-1996.md#DLM395527) of the Act that are— | X |
-| (a) listed in Schedule [6](../../../act/public/1996/88-fisheries-act-1996.md#DLM401761) of the Act; and |  |
-| (b) not listed in Part [6A](#DLM64825) of this schedule; and |  |
-| (c) returned to the water in accordance with the requirements set out for the relevant species or class of fish in Schedule [6](../../../act/public/1996/88-fisheries-act-1996.md#DLM401761) of the Act |  |
+| Fish of the species or classes subject to the quota management system established under [Part 4](../../../act/public/1996/88-fisheries-act-1996.md#DLM395527) of the Act that are listed in [Part 6A](#DLM64825) of this schedule and are returned to the water | M |
+| Fish of the species or classes subject to the quota management system established under [Part 4](../../../act/public/1996/88-fisheries-act-1996.md#DLM395527) of the Act that are—<br>- (a) listed in [Schedule 6](../../../act/public/1996/88-fisheries-act-1996.md#DLM401761) of the Act; and<br>- (b) not listed in [Part 6A](#DLM64825) of this schedule; and<br>- (c) returned to the water in accordance with the requirements set out for the relevant species or class of fish in [Schedule 6](../../../act/public/1996/88-fisheries-act-1996.md#DLM401761) of the Act | X |
 
 <details><summary>Amendment history</summary>
 
-- Part 6 of Schedule 3 was amended, as from 11 July 2002, by regulation [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152) by inserting the item “Fish landed under an approval under section 111 of The Act” after the item relating to destination type code O.
-- Part 6 of Schedule 3 was amended, as from 1 October 2004, by regulation [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277) by adding the item “Fish of the species or classes subject to the quota management system established under Part 4 of the Act”.
-- Part 6 was amended, as from 1 October 2006, by regulation [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240) by inserting an item relating to “Fish of the species or classes subject to the quota management system established under Part 4 of the Act”.
+- Schedule 3 Part 6 Fish landed under an approval under section 111 of the Act: inserted, on 11 July 2002, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Schedule 3 Part 6 Fish of the species or classes subject to the quota management system established under Part 4 of the Act that are listed in Part 6A of this schedule and are returned to the water: added, on 1 October 2004, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 6 Fish of the species or classes subject to the quota management system established under Part 4 of the Act: added, on 1 October 2006, by [regulation 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
 
 </details>
 
@@ -3377,15 +3600,15 @@ In this Part of this schedule,—
 
 ### Part 6A Species or classes of fish returned to the sea for which destination type code M must be used
 
-| Common name | Scientific name |
-| --- | --- |
-| Spiny dogfish | Squalus acanthias |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 6A was inserted, as from 1 October 2004, by regulation [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 6A: inserted, on 1 October 2004, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
 
 </details>
+
+| **Common name** | **Scientific name** |
+| --- | --- |
+| Spiny dogfish | *Squalus acanthias* |
 
 <a id="DLM64828"></a>
 
@@ -3401,6 +3624,12 @@ In this Part of this schedule,—
 <a id="DLM64830"></a>
 
 ### Part 8 Method code
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 8: substituted, on 1 October 2001, by [regulation 13](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79650) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
+
+</details>
 
 | **Method** | **Method code** |
 | --- | --- |
@@ -3439,12 +3668,6 @@ In this Part of this schedule,—
 | Scoop nets | SCN |
 | Scampi pots | SCP |
 
-<details><summary>Amendment history</summary>
-
-- Part 8 of Schedule 3 was substituted, as from 1 October 2001, by regulation [13](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79650) Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
-
-</details>
-
 <a id="DLM64833"></a>
 
 ### Part 9 Cloud cover codes
@@ -3463,76 +3686,7 @@ In this Part of this schedule,—
 | Cumulus | Cu |
 | Cumulonimbus | Cb |
 
-Marie Shroff,
-
-Clerk of the Executive Council.
-
-<a id="DLM64836"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 October 2001 replace the Fisheries (Reporting) Regulations 1990. The regulations set out the returns that are required to be provided to the chief executive of the Ministry of Fisheries by commercial fishers and licensed fish receivers.
-
-*Part [1](#DLM61811)* of the regulations deals with the kinds of returns that must be provided. *Regulations [4 to 16](#DLM61812)* set out the different kinds of returns, the persons who are required to provide them, and the times or periods by or for which they must be completed and provided.
-
-*Part [2](#DLM61864)* of the regulations deals with the inventory and audit of licensed fish receivers.
-
-*Regulations [17](#DLM61865) and [18](#DLM61866)* require a licensed fish receiver to carry out an annual stocktake, at least once each fishing year, and provide an annual inventory return to the chief executive.
-
-*Regulation [19](#DLM61867)* requires a licensed fish receiver to provide a fresh return or undertake another stocktake if the chief executive considers on reasonable grounds that the annual inventory return provided under *regulation [18](#DLM61866)* fails to meet the requirements of the regulations.
-
-*Regulation [20](#DLM61868)* imposes a requirement on licensed fish receivers to be audited each year, and to provide audit reports to the Ministry.
-
-*Regulation [21](#DLM61871)* provides for the appointment by a licensed fish receiver of a “suitably qualified person” to act as auditor. *Subclauses [(2)](#DLM61871) and [(3)](#DLM61871)* set out the necessary requirements for auditors.
-
-*Regulation [22](#DLM61872)* and *Schedule [1](#DLM62920)* list the information and documentation required for an audit report.
-
-*Regulation [23](#DLM61873)* provides that separate audit reports or sections of an audit report may need to be completed if a licensed fish receiver operates from multiple premises.
-
-*Regulation [24](#DLM61874)* requires a licensed fish receiver to sign off an audit report, subject to noting any areas where the licensed fish receiver does not agree with the report.
-
-*Regulation [25](#DLM61875)* requires the licensed fish receiver to supply a rectification report outlining the steps to be taken to rectify any deficiency noted in the auditor's report.
-
-*Regulation [26](#DLM61876)* requires the audit report, and any other relevant material, to be provided to the chief executive within 21 days after the auditor gives the audit report to the licensed fish receiver.
-
-*Regulation [27](#DLM61877)* allows the chief executive to waive any inventory and audit requirements of the regulations, either individually or in any class of case.
-
-*Part [3](#DLM61878)* sets out provisions relating to returns generally.
-
-*Regulation [28](#DLM61879)* provides that a person must provide separate returns for each vessel or method of fishing.
-
-*Regulation [29](#DLM61883)* provides that the chief executive must ensure that return books for each kind of return are available.
-
-*Regulation [30](#DLM61886)* states the manner in which the information required to be entered in a return book must be entered.
-
-*Regulation [31](#DLM61887)* provides that a return book must be kept on board the vessel to which the book relates at any time the vessel is being used or operated.
-
-*Regulation [32](#DLM61888)* provides that the chief executive may authorise a person or class of persons to supply a return or class of returns by way of computer printout instead of a standard return.
-
-*Regulation [33](#DLM61889)* provides that the chief executive may authorise a person to send a return to a place other than the place notified by the chief executive under section [295](../../../act/public/1996/88-fisheries-act-1996.md#DLM399399) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191).
-
-*Regulation [34](#DLM61890)* provides that duplicate returns must be kept for at least 7 years.
-
-*Regulation [35](#DLM61891)* provides that returns must be produced for inspection on demand by the chief executive or a fishery officer.
-
-*Part [4](#DLM61892)* sets out detailed requirements in relation to the manner in which returns are to be completed.
-
-*Regulations [36 to 38](#DLM61893)* state the requirements for entering certain details on a return. The fishstock codes specified in Schedule 3 must be used for certain types of entry.
-
-*Regulations [39 to 41](#DLM62903)* allow the chief executive, in certain cases, to specify the manner in which returns must be completed, to specify different intervals, periods, or dates for the completion and provision of returns, to require the supply of additional information, and to waive the requirements of the regulations in particular cases or classes of case.
-
-*Part [5](#DLM62906)* deals with offences and penalties. *Regulation [42](#DLM62907)* sets out various offences against the regulations. These include:
-
-- • a failure to a provide a return, report, form, or certification required to be provided to the chief executive within the relevant time:
-- • a failure to comply with a request by an inspector to produce a return for inspection or to allow copies to be taken of the return:
-- • making a false or misleading statement on a return:
-- • a failure to comply with any other provision of the regulations (except regulations [15(2)](#DLM61861), [27(3)(a)](#DLM61877), [29](#DLM61883), [38](#DLM62902), and [41(2)(a)](#DLM62905)).
-
-*Regulation [43](#DLM62917)* provides a scale of penalties for those offences from fines not exceeding $20,000 to $100,000.
-
-*Regulation [44](#DLM62919)* revokes the Fisheries (Reporting) Regulations 1990.
+Marie Shroff,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -3542,13 +3696,48 @@ Date of notification in *Gazette*: 26 July 2001.
 
 ### 1 General
 
-This is an eprint of the Fisheries (Reporting) Regulations 2001. It incorporates all the amendments to the Fisheries (Reporting) Regulations 2001 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Fisheries (Reporting) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 June 2009, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (Reporting) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) (SR 2009/96)
 
 [Fisheries (Reporting) Amendment Regulations (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/274-fisheries-reporting-amendment-regulations-no-2-2008.md) (SR 2008/274)
 
@@ -3557,3 +3746,37 @@ This eprint has not been officialised. For more information about officialisatio
 [Fisheries (Reporting) Amendment Regulations (No 4) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) (SR 2007/247)
 
 [Fisheries (Reporting) Amendment Regulations (No 3) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/176-fisheries-reporting-amendment-regulations-no-3-2007.md) (SR 2007/176)
+
+[Fisheries (Reporting) Amendment Regulations (No 2) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/50-fisheries-reporting-amendment-regulations-no-2-2007.md) (SR 2007/50)
+
+[Fisheries (Reporting) Amendment Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) (SR 2007/34)
+
+[Fisheries (Reporting) Amendment Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) (SR 2006/240)
+
+[Fisheries (Reporting) Amendment Regulations (No 2) 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/316-fisheries-reporting-amendment-regulations-no-2-2005.md) (SR 2005/316)
+
+[Fisheries (Reporting) Amendment Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) (SR 2005/188)
+
+[Fisheries (Reporting) Amendment Regulations (No 4) 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) (SR 2004/438)
+
+[Fisheries (Reporting) Amendment Regulations (No 3) 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) (SR 2004/328)
+
+[Fisheries (Reporting) Amendment Regulations (No 2) 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) (SR 2004/277)
+
+[Fisheries (Reporting) Amendment Regulations 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) (SR 2004/71)
+
+[Fisheries (Reporting) Amendment Regulations (No 3) 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/380-fisheries-reporting-amendment-regulations-no-3-2003.md) (SR 2003/380)
+
+[Fisheries (Reporting) Amendment Regulations (No 2) 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) (SR 2003/221)
+
+[Fisheries (Reporting) Amendment Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) (SR 2003/25)
+
+[Fisheries (Reporting) Amendment Regulations (No 2) 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) (SR 2002/272)
+
+[Fisheries (Reporting) Amendment Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) (SR 2002/152)
+
+[Fisheries (Reporting Offences and Other Matters) Amendment Regulations (No 2) 2001](344-fisheries-reporting-offences-and-other-matters-amendment-regulations-no-2-2001.md#DLM92651) (SR 2001/344)
+
+[Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79627) (SR 2001/255)
+
+Fisheries (Commercial Fishing) Regulations 2001 (SR 2001/253): [regulation 86](253-fisheries-commercial-fishing-regulations-2001.md#DLM78079)
