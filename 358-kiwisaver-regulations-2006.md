@@ -10,9 +10,9 @@ gazetted: "2006-11-30"
 
 # KiwiSaver Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2009-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2009
+**Version as at:** 1 June 2009
 
 Anand Satyanand, Governor-General
 
@@ -306,13 +306,14 @@ Each scheme provider agreement must cover the following matters (without limitin
 
 #### 21 Mortgage diversion facility
 
-(1) The purpose of [regulations 22 to 29](#DLM418827) is to provide for a mortgage diversion facility that allows contributions to be withdrawn from KiwiSaver schemes and complying superannuation funds, and applied towards the payment of amounts that are secured by a mortgage over a member’s principal residence, if the provider and the mortgagee choose to participate in the mortgage diversion facility.
+(1) The purpose of [regulations 22 to 29](#DLM418827) is to provide for a mortgage diversion facility that allows contributions to be withdrawn from KiwiSaver schemes and complying superannuation funds, and applied towards the payment of amounts that are secured by a mortgage over a member’s principal residence, if the provider and the mortgagee choose to participate in the mortgage diversion facility and the member requests participation before it is closed to new participants.
 
 (2) For the purposes of [regulations 22 to 29](#DLM418827), a reference to a KiwiSaver scheme is treated as including a reference to a complying superannuation fund and a reference to KiwiSaver contributions is treated as including a reference to complying superannuation fund contributions.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 21: added, on 1 July 2007, by [regulation 4](../2007/152-kiwisaver-amendment-regulations-2007.md#DLM439239) of the KiwiSaver Amendment Regulations 2007 (SR 2007/152).
+- Regulation 21(1): amended, on 1 June 2009, by [section 7](../../../act/public/2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095420) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
 - Regulation 21(1): amended, on 19 December 2007, by [section 116(1)](../../../act/public/2007/110-taxation-kiwisaver-act-2007.md#DLM1107376) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Regulation 21(2): added, on 19 December 2007, by [section 116(2)](../../../act/public/2007/110-taxation-kiwisaver-act-2007.md#DLM1107376) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
@@ -376,13 +377,14 @@ Providers of KiwiSaver schemes and mortgagees may participate, in accordance wit
 
 A member of a KiwiSaver scheme who wishes to participate in the mortgage diversion facility in respect of a mortgage must—
 
-- (a) request his or her mortgagee to participate in the mortgage diversion facility in respect of the mortgage and to have KiwiSaver contributions diverted for that mortgage; and
+- (a) request, before 1 June 2009, his or her mortgagee to participate in the mortgage diversion facility in respect of the mortgage and to have KiwiSaver contributions diverted for that mortgage; and
 - (b) give to the mortgagee a statutory declaration that the property that is mortgaged is his or her principal residence; and
 - (c) give notice to the mortgagee of the name and address of the provider of the KiwiSaver scheme.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 24: added, on 1 July 2007, by [regulation 4](../2007/152-kiwisaver-amendment-regulations-2007.md#DLM439239) of the KiwiSaver Amendment Regulations 2007 (SR 2007/152).
+- Regulation 24(a): amended, on 1 June 2009, by [section 8](../../../act/public/2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095421) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
 
 </details>
 
@@ -932,7 +934,7 @@ Date of notification in *Gazette*: 30 November 2006.
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Regulations 2006. The reprint incorporates all the amendments to the regulations as at 1 April 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the KiwiSaver Regulations 2006. The reprint incorporates all the amendments to the regulations as at 1 June 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -972,6 +974,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (Budget Tax Measures) Act 2009 (2009 No 14): [sections 7](../../../act/public/2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095420), [8](../../../act/public/2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095421)
 
 Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [section 58](../../../act/public/2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765016)
 
