@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2009-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 June 2009
 
 Silvia Cartwright, Governor-General
 
@@ -900,7 +900,7 @@ SR 1986/215 r 27
 
 (2) In a dispute as to whether or not a spiny rock lobster is undersize, the matter must be determined by measuring the width of the tail—
 
-- (a) in acccordance with this regulation; and
+- (a) in accordance with this regulation; and
 - (b) using the tail-width measuring device described in subclause (3) and depicted in [Schedule 1](#DLM78080).
 
 (3) The tail-width measuring device must be a device—
@@ -923,6 +923,12 @@ SR 1986/215 r 27
 (6) The spiny rock lobster will be undersize if, when the tip of one spine is in contact with the inside face of the longer section of the measuring bar, the tip of the other spine fails to reach the measuring edge of the other relevant arm of the measuring device.
 
 SR 1986/215 r 28(1), (2)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38(2)(a): amended, on 1 June 2009, by [regulation 4](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943307) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
+
+</details>
 
 <a id="DLM77078"></a>
 
@@ -1137,11 +1143,17 @@ Injured or drowning marine turtles must be treated in accordance with standards 
 
 #### 52 Use of fyke nets to take eels in South Island fisheries waters
 
-(1) Despite [regulations 51](#DLM77096), [55](#DLM78008), and [75](#DLM78045), commercial fishers must not use fyke nets to take eels in South Island fisheries waters.
+(1) Despite regulations [55](#DLM78008) and [75](#DLM78045), commercial fishers must not use fyke nets to take eels in South Island fisheries waters.
 
 (2) Subclause (1) does not apply if 2 escapement tubes with an inside diameter of not less than 31 mm are incorporated behind the last trap or throat, and before the last part of the net capable of holding eels while in the water (except that the inside diameter of both ends of the tube must be at least 32 mm).
 
 SR 1986/215 r 31G
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52(1): amended, on 1 June 2009, by [regulation 5](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943308) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
+
+</details>
 
 ### Brown bullhead catfish
 
@@ -1236,13 +1248,17 @@ SR 1986/215 r 34
 
 <a id="DLM78009"></a>
 
-#### 56 Rock lobster pots
+#### 56 Pots
 
-(1) Commercial fishers must not use for fishing, or have on board a fishing vessel, rock lobster pots without their own surface buoys or floats.
+(1) Commercial fishers must not use for fishing, or have on board a fishing vessel, pots (including holding pots) without their own surface buoys or floats.
 
 (2) Each pot and surface buoy or float must be clearly, permanently, and legibly marked with the registration number of the vessel from which it is set or transported.
 
-SR 1986/215 r 35
+<details><summary>Amendment history</summary>
+
+- Regulation 56: substituted, on 1 June 2009, by [regulation 6](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943309) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
+
+</details>
 
 <a id="DLM78010"></a>
 
@@ -1555,7 +1571,7 @@ SR 1986/215 r 48
 
 #### 75 Tubes must be incorporated in fyke nets
 
-Without limiting [regulation 51](#DLM77096) or [regulation 52](#DLM77098), commercial fishers must not use fyke nets unless—
+Without limiting  [regulation 52](#DLM77098), commercial fishers must not use fyke nets unless—
 
 - (a) 2 escapement tubes are incorporated between the last trap or throat and the last part of each net that is capable of holding finfish while in the water; and
 - (b) the escapement tubes are—
@@ -1564,6 +1580,12 @@ Without limiting [regulation 51](#DLM77096) or [regulation 52](#DLM77098), comme
   - (iii) placed so as to project inside the net not more than 10 mm.
 
 SR 1986/215 r 49
+
+<details><summary>Amendment history</summary>
+
+- Regulation 75: amended, on 1 June 2009, by [regulation 7](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943311) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
+
+</details>
 
 ### Underwater breathing apparatus
 
@@ -1650,7 +1672,13 @@ SR 1986/215 r 53
 
 </details>
 
-### Rock lobster pots
+### Pots
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 1 June 2009, by [regulation 8](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943312) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
+
+</details>
 
 <a id="DLM78055"></a>
 
@@ -1683,11 +1711,28 @@ SR 1986/215 r 53
 
 (6) This regulation does not prohibit the use of rock lobster pots for holding rock lobsters if the pots are not capable of being used for taking rock lobsters.
 
+(7) To avoid doubt, this regulation does not prohibit the use or possession of pots without apertures for taking species other than rock lobster.
+
 SR 1986/215 r 54
 
 <details><summary>Amendment history</summary>
 
 - Regulation 79(5): substituted, on 2 October 2003, by [regulation 4](../2003/222-fisheries-commercial-fishing-amendment-regulations-no-2-2003.md#DLM208816) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2003 (SR 2003/222).
+- Regulation 79(7): added, on 1 June 2009, by [regulation 9](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943314) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
+
+</details>
+
+<a id="DLM2117328"></a>
+
+#### 79A Requirements for pots used for taking blue cod or octopus
+
+(1) Commercial fishers must not use or have on board a fishing vessel any pot used to take blue cod unless the pot is constructed entirely of square steel mesh with inside dimensions of no less than 48 mm in width.
+
+(2) Commercial fishers must not use or have on board a fishing vessel any pot used to take octopus unless the entrance to the pot is covered and secured by a latch or similar device so that an octopus must force its way into the pot.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 79A: inserted, on 1 June 2009, by [regulation 10](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943315) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
 
 </details>
 
@@ -1753,17 +1798,19 @@ SR 1986/215 r 56A
 
 (1) A person commits an offence who contravenes or fails to comply with [regulation 6](#DLM77026).
 
-(2) A person commits an offence who contravenes or fails to comply with [regulations 5](#DLM77025), [7](#DLM77027), [8(1)](#DLM77028), [16(1) to (6)](#DLM77037), [17(4) to (6)](#DLM77040), [18](#DLM77041), [19(3), (7), (8) or (10)](#DLM77042), [20(1), (3), (5) or (7)](#DLM77043), [21(1)](#DLM77044), [22](#DLM77045), [25](#DLM77049), [42(1) or (2)](#DLM77081), [43(1), (2) or (4)](#DLM77083), [49](#DLM77091), [52(1)](#DLM77098), [52A](#DLM78001), [53 to 57](#DLM78005), [58C(2) or (3)](#DLM78017), [62](#DLM78023), [76](#DLM78047), [77](#DLM78051), or [80](#DLM78058).
+(2) A person commits an offence who contravenes or fails to comply with [regulations 5](#DLM77025), [7](#DLM77027), [8(1)](#DLM77028), [16(1) to (6)](#DLM77037), [17(4) to (6)](#DLM77040), [18](#DLM77041), [19(3), (7), (8) or (10)](#DLM77042), [20(1), (3), (5) or (7)](#DLM77043), [21(1)](#DLM77044), [22](#DLM77045), [25](#DLM77049), [42(1) or (2)](#DLM77081), [43(1), (2) or (4)](#DLM77083),  [52(1)](#DLM77098), [52A](#DLM78001), [53 to 57](#DLM78005), [58C(2) or (3)](#DLM78017), [62](#DLM78023), [76](#DLM78047), [77](#DLM78051), or [80](#DLM78058).
 
-(3) A person commits an offence who contravenes or fails to comply with [regulations 9](#DLM77030), [10(2) or (3)](#DLM77031), [11 to 13](#DLM77032), [14](#DLM77035), [17(3) or (7) to (10)](#DLM77040), [19(2), (4) to (6) or (9)](#DLM77042), [23](#DLM77046), [24(2)](#DLM77048), [27 to 29](#DLM77053), [30(2) to (4)](#DLM77060), [31(1), (2), (5) or (6)](#DLM77062), [32(1) to (3)](#DLM77067), [33(1) or (2)](#DLM77069), [34](#DLM77070), [35](#DLM77071), [36(1) or (2)](#DLM77072), [37(1) or (2)](#DLM77074), [41(2) or (3)](#DLM77080), [44(1) or (2)](#DLM77085), [45(1)](#DLM77087), [46 to 48](#DLM77088), [50(1) or (2)](#DLM77093), [58](#DLM78012), [58C(1)](#DLM78017), [60](#DLM78021), [61](#DLM78022), [63](#DLM78024), [64](#DLM78026), [65(1), (3), (8) or (9)](#DLM78028), [66](#DLM78030), [67(1)](#DLM78032), [68](#DLM78033), [69(1)](#DLM78035), [70](#DLM78036), [71(1)](#DLM78038), [72](#DLM78040), [73](#DLM78041), [74](#DLM78043), [75](#DLM78045), [78](#DLM78053), or [79(1) to (4)](#DLM78055).
+(3) A person commits an offence who contravenes or fails to comply with [regulations 9](#DLM77030), [10(2) or (3)](#DLM77031), [11 to 13](#DLM77032), [14](#DLM77035), [17(3) or (7) to (10)](#DLM77040), [19(2), (4) to (6) or (9)](#DLM77042), [23](#DLM77046), [24(2)](#DLM77048), [27 to 29](#DLM77053), [30(2) to (4)](#DLM77060), [31(1), (2), (5) or (6)](#DLM77062), [32(1) to (3)](#DLM77067), [33(1) or (2)](#DLM77069), [34](#DLM77070), [35](#DLM77071), [36(1) or (2)](#DLM77072), [37(1) or (2)](#DLM77074), [41(2) or (3)](#DLM77080), [44(1) or (2)](#DLM77085), [45(1)](#DLM77087), [46 to 48](#DLM77088), [50(1) or (2)](#DLM77093), [58](#DLM78012), [58C(1)](#DLM78017), [60](#DLM78021), [61](#DLM78022), [63](#DLM78024), [64](#DLM78026), [65(1), (3), (8) or (9)](#DLM78028), [66](#DLM78030), [67(1)](#DLM78032), [68](#DLM78033), [69(1)](#DLM78035), [70](#DLM78036), [71(1)](#DLM78038), [72](#DLM78040), [73](#DLM78041), [74](#DLM78043), [75](#DLM78045), [78](#DLM78053), [79(1) to (4)](#DLM78055), or [79A](#DLM2117328).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 84(2): amended, on 1 June 2009, by [regulation 11(1)](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943317) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
 - Regulation 84(2): amended, on 1 October 2008, by [regulation 6(1)](../2008/272-fisheries-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563409) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/272).
 - Regulation 84(2): amended, on 1 April 2007, by [regulation 7](../2007/32-fisheries-commercial-fishing-amendment-regulations-2007.md#DLM427101) of the Fisheries (Commercial Fishing) Amendment Regulations 2007 (SR 2007/32).
 - Regulation 84(2): amended, on 30 March 2006, by [regulation 5(1)](../2006/27-fisheries-commercial-fishing-amendment-regulations-2006.md#DLM368723) of the Fisheries (Commercial Fishing) Amendment Regulations 2006 (SR 2006/27).
 - Regulation 84(2): amended, on 1 October 2004, by [regulation 7(a)](../2004/284-fisheries-commercial-fishing-amendment-regulations-no-2-2004.md#DLM284692) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/284).
 - Regulation 84(2): amended, on 1 October 2004, by [regulation 7(b)](../2004/284-fisheries-commercial-fishing-amendment-regulations-no-2-2004.md#DLM284692) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/284).
+- Regulation 84(3): amended, on 1 June 2009, by [regulation 11(2)](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943317) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
 - Regulation 84(3): amended, on 1 October 2008, by [regulation 6(2)](../2008/272-fisheries-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563409) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/272).
 - Regulation 84(3): amended, on 30 March 2006, by [regulation 5(2)](../2006/27-fisheries-commercial-fishing-amendment-regulations-2006.md#DLM368723) of the Fisheries (Commercial Fishing) Amendment Regulations 2006 (SR 2006/27).
 - Regulation 84(3): amended, on 14 January 2005, by [regulation 3](../2004/443-fisheries-commercial-fishing-amendment-regulations-no-5-2004.md#DLM305363) of the Fisheries (Commercial Fishing) Amendment Regulations (No 5) 2004 (SR 2004/443).
@@ -1985,36 +2032,36 @@ No further fee is payable for the cancellation of the original boat authority or
 
 <a id="DLM78615"></a>
 
-#### 13 Supervision of conversion factors
+#### 13 Supervision by observers
 
-|  |  | **$** |
-| --- | --- | --- |
-| (1) | The fee payable in respect of supervision by an observer that is required to be undertaken to provide the chief executive with information that will assist in making a decision under [section 188(2)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398372) of the Act is, for the first 24-hour period or part of a 24-hour period during which the observer is involved in an operation concerning the supervision,— |  |
-|  | - (a) if the chief executive provides accommodation for the observer | 1971.55 <br>(excluding GST) |
-|  | - (b) if the vessel owner provides accommodation for the observer | 1821.55 <br>(excluding GST) |
-| (2) | For the second and subsequent 24-hour period or part of a 24-hour period during which the observer is involved in an operation concerning the supervision, the fee payable is,— |  |
-|  | - (a) per 24-hour period or part of a 24-hour period, if the chief executive provides accommodation for the observer | 457.78 <br>(exluding GST) |
-|  | - (b) per 24-hour period or part of a 24-hour period if the vessel owner provides accommodation for the observer | 307.78 <br>(excluding GST) |
-| (3) | If more than 1 observer is involved in an operation concerning the supervision, fees are payable under this clause in respect of each observer |  |
-| (4) | A fee payable under this clause is payable by the owner of the vessel concerned |  |
+A fee of $571.65 (excluding GST) per observer, per day or part of a day, is payable by the vessel operator for the supervision by observers of the following:
+
+- (a) conversion factors
+- (b) transhipments. If more than 1 person is liable to pay a fee under this clause in respect of the period during which an observer is on board a vessel, the chief executive may divide the total fee payable between those persons on a proportionate basis, having regard to the percentage of total transhipment hours taken up by each relevant transhipment
+- (c) in port unloads
+- (d) high-risk and medium-risk foreign charter vessels
+- (e) vessels fishing under special permits issued under [section 97](../../../act/public/1996/88-fisheries-act-1996.md#DLM396952) of the Fisheries Act 1996
+- (f) vessels fishing under high seas fishing permits issued under [Part 6A](../../../act/public/1996/88-fisheries-act-1996.md#DLM397306) of the Fisheries Act 1996
+- (g) vessels in benthic protection areas as defined in the [Fisheries (Benthic Protection Areas) Regulations 2007](../2007/308-fisheries-benthic-protection-areas-regulations-2007.md#DLM973967)
+- (h) vessels where observer supervision has been requested by the owner or operator of a vessel
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 4 clause 13: substituted, on 1 June 2009, by [regulation 12(1)](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943318) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
+
+</details>
 
 <a id="DLM78617"></a>
 
 #### 14 Supervision of transhipments
 
-|  |  |  |
-| --- | --- | --- |
-|  |  | **$** |
-| (1) | The fee payable in respect of the provision of supervision by an observer of a transhipment of fish in circumstances referred to in [section 227(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398672) of the 1996 Act is, for the first 24-hour period or part of a 24-hour period during which the observer is involved in supervising the transhipment,— |  |
-|  | - (a) if the chief executive provides accommodation for the observer | 1971.55 <br>(excluding GST) |
-|  | - (b) if the vessel owner provides accommodation for the observer | 1821.55 <br>(excluding GST) |
-| (2) | For the second and subsequent 24-hour period or part of a 24-hour period during which the observer is involved in the supervision, the fee payable is,— |  |
-|  | - (a) per 24-hour period or part of a 24-hour period if the chief executive provides accommodation for the observer | 457.78 <br>(exluding GST) |
-|  | - (b) per 24-hour period or part of a 24-hour period if the vessel owner provides accommodation for the observer | 307.78<br>(excluding GST) |
-| (3) | If more than 1 observer is involved in supervising a transhipment, fees are payable under this clause in respect of each observer |  |
-| (4) | A fee payable under this clause is payable by the holder of the fishing permit under which the transhipped fish were taken, or, if the vessel from which fish are transhipped is not the catcher vessel, by the owner of the vessel |  |
-| (5) | If more than 1 person is liable to pay a fee under this clause in respect of the period during which an observer is on board a vessel, the chief executive may divide the total fee payable between those persons on a proportionate basis, having regard to the percentage of total transhipment hours taken up by each relevant transhipment |  |
-| (6) | For the purposes of this clause, a transhipment at sea or in port is deemed to occur from the commencement of the first sling from a catcher vessel to the completion of the last sling from the same catcher vessel |  |
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 4 clause 14: revoked, on 1 June 2009, by [regulation 12(1)](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943318) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM78619"></a>
 
@@ -2022,8 +2069,14 @@ No further fee is payable for the cancellation of the original boat authority or
 
 |  | **$** |
 | --- | --- |
-| - (1) For each occasion on which fish are returned to, or abandoned in, the sea, the fee payable for supervision by an observer, as authorised under [section 72(5)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396514) of the Act | 22.50 |
+| - (1) For each occasion on which fish are returned to, or abandoned in, the sea, the fee payable for supervision by an observer, as authorised under [section 72(5)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396514) of the Act | 28 |
 | - (2) A fee payable under this clause is payable by the holder of the fishing permit under which the fish were taken |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 4 clause 15(1): amended, on 1 June 2009, by [regulation 12(2)](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943318) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
+
+</details>
 
 <a id="DLM78621"></a>
 
@@ -2367,7 +2420,7 @@ Date of notification in *Gazette*: 20 September 2001.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Commercial Fishing) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Commercial Fishing) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 June 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2407,6 +2460,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (Commercial Fishing) Amendment Regulations 2009](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943300) (SR 2009/94)
 
 [Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2008](../2008/272-fisheries-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563400) (SR 2008/272)
 
