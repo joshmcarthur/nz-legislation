@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2009-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2009
+**Version as at:** 1 June 2009
 
 **Assent:** 6 September 2006
 
@@ -4795,6 +4795,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (c) how the regulations affect the trust deed (for example, whether all or any of the terms and conditions in the regulations are implied terms of the trust deed); and
 - (d) what happens if the scheme decides to terminate participation in the mortgage diversion facility; and
 - (e) whether payment via the mortgage diversion facility counts as payment by the mortgagor for the purpose of the terms of the mortgage; and
+- (eb) closing the mortgage diversion facility to new participants by specifying a date before which a member of a KiwiSaver scheme or complying superannuation fund must request his or her mortgagee to participate in the facility in respect of the member's mortgage; and
 - (f) any other matters.
 
 (4) If a provider chooses to participate in the mortgage diversion facility, any withdrawal made in accordance with those regulations must be treated as if it were a withdrawal that is permitted under the [KiwiSaver scheme rules](#DLM379487).
@@ -4806,6 +4807,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - Section 229(2)(b): amended, on 19 December 2007, by [section 99(3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107336) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 229(2)(c)(ii): substituted, on 19 December 2007, by [section 99(4)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107336) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 229(2)(e): amended, on 19 December 2007, by [section 99(5)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107336) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 229(3)(eb): inserted, on 1 June 2009, by [section 5](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095416) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
 - Section 229(2)(f): amended, on 19 December 2007, by [section 99(6)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107336) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 229(2)(i): substituted, on 19 December 2007, by [section 99(7)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107336) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
@@ -4912,6 +4914,21 @@ If, as a result of amendments provided by the Taxation (KiwiSaver) Act 2007, the
 <details><summary>Amendment history</summary>
 
 - Section 235: added, on 15 December 2008, by [section 49](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765000) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
+</details>
+
+<a id="DLM2125801"></a>
+
+#### 236 Protection from non-compliance: Taxation (Budget Tax Measures) Act 2009
+
+If, as a result of amendments in [Part 2](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095414) of the Taxation (Budget Tax Measures) Act 2009, there is non-compliance with an enactment related to securities, the non-compliance is ignored, if it starts before 31 July 2009 and does not continue on or after 31 July 2009, or if it relates to––
+
+- (a) a prospectus that is registered under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) before 1 June 2009:
+- (b) an investment statement under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) that is dated before 1 June 2009.
+
+<details><summary>Amendment history</summary>
+
+- Section 236: added, on 1 June 2009, by [section 6](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095417) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
 
 </details>
 
@@ -5359,7 +5376,7 @@ Despite [rules 4 to 14](#DLM379491), the amount of the Crown contribution arisin
 
 ### 1 General
 
-This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 1 April 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the KiwiSaver Act 2006. The reprint incorporates all the amendments to the Act as at 1 June 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -5399,6 +5416,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Taxation (Budget Tax Measures) Act 2009 (2009 No 14): [sections 5–6](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095416)
 
 Employment Relations Amendment Act 2008 (2008 No 106): [section 10](../2008/106-employment-relations-amendment-act-2008.md#DLM1765625)
 
