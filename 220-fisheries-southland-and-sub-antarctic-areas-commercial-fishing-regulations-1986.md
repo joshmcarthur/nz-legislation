@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2009-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 June 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -92,18 +92,6 @@ PURSUANT to section [89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 <details><summary>Amendment history</summary>
 
 - Blue cod: this definition was inserted by regulation 2 Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 12 (SR 1992/86).
-
-</details>
-
-**Blue cod pot**—
-
-- (a) Means any pot, whether baited or not, that is capable of catching or holding blue cod; and
-- (b) Includes any other device capable of catching, holding, or storing blue cod; but
-- (c) Does not include a rock lobster pot:
-
-<details><summary>Amendment history</summary>
-
-- Blue cod pot: this definition was inserted by regulation 2 Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 12 (SR 1992/86).
 
 </details>
 
@@ -282,8 +270,8 @@ and in relation to any permit holder during the period when the permit holder is
 
 **Foveaux Strait Dredge Oyster Fishery** means the oyster fishery in Foveaux Strait within New Zealand fisheries waters, bounded—
 
-- (a) To the west, by a straight line drawn from Oraka Point in Block 2, Longwood Survey District (at 46°23.6′S and 167°52.52′E) to the easternmost point of Centre Island (at 46°27.7′S and 167°51.3′E); then by mean high-water mark to Centre Island Lighthouse (at 46°27.8′S and 167°50.6′E); then by a straight line to the northernmost point of Codfish Island (at 46°45.2′S and 167°36.6′E); then by a straight line to North Red Head on the northwest coast of Stewart Island (at 46°44.8′S and 167°42.4′E); and
-- (b) To the east, by a straight line drawn from Slope Point in Block 9, Waikawa Survey District (at 46°40.5′S and 169°0′E) to the East Cape *of* Stewart Island (at 47°0.9′S and 168°13.8′E):
+- (a) To the west, by a straight line drawn from Oraka Point in Block 2, Longwood Survey District (at 46°23.49′S and 167°52.97′E) to the easternmost point of Centre Island (at 46°27.59′S and 167°51.25′E); then by mean high-water mark to Centre Island Lighthouse (at 46°27.60′S and 167°50.67′E); then by a straight line to the northernmost point of Codfish Island (at 46°45.2′S and 167°36.6′E); then by a straight line to North Red Head on the northwest coast of Stewart Island (at 46°44.74′S and 167°42.49′E); and
+- (b) To the east, by a straight line drawn from Slope Point in Block 9, Waikawa Survey District (at 46°40.5′S and 169°0′E) to the East Cape *of* Stewart Island (at 47°0.90′S and 168°13.70′E):
 
 **Frost fish**
 
@@ -696,17 +684,11 @@ and in relation to any permit holder during the period when the permit holder is
 
 </details>
 
-**Southland and Sub-Antarctic Fishery Management Areas** means the Southland Fishery Management Area and the Sub-Antarctic Fishery Management Area, as described in the Notice Declaring Fishery Management Areas (*Gazette*, 1986, at page 412); and includes any waters in either of those areas
-
-<details><summary>Amendment history</summary>
-
-- Southland and Sub-Antarctic Fishery Management Areas: this definition was inserted by regulation 2 Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 18 (SR 1994/29).
-
-</details>
+**Southland and Sub-Antarctic Fishery Management Areas** means the fishery management areas described as Fishery Management Area 5—Southland and Fishery Management Area 6—Sub-Antarctic in [Schedule 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401190) of the Fisheries Act 1996
 
 **Southland Concession Area** means the southern rock lobster fishery bounded—
 
-- (a) By the shoreline commencing in a generally southerly direction from Abut Head (at 43°05′S and 170°16.2′E) to Long Point (at 46°34.8′S and 169°35′E); and
+- (a) By the shoreline commencing in a generally southerly direction from Abut Head (at 43°06.52′S and 170°15.80′E) to Long Point (at 46°34.66′S and 169°35.10′E); and
 - (b) By a straight line from Long Point on a true compass bearing of 135°; and
 - (c) By a straight line from Abut Head on a true compass bearing of 315°; and
 - (d) By the outer limit of the Exclusive Economic Zone of New Zealand:
@@ -876,7 +858,16 @@ but does not include a Danish seine net
 <details><summary>Amendment history</summary>
 
 - Regulation 2 was substituted by regulation 2 Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 7 (SR 1989/323) and further substituted by regulation 2(1) Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 11 (SR 1991/164).
+- Regulation 2(1) **blue cod pot**: revoked, on 1 June 2009, by [regulation 4(1)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944807) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 2(1) **Foveaux Strait Dredge Oyster Fishery** paragraph (a): amended, on 1 June 2009, by [regulation 4(2)(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944807) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 2(1) **Foveaux Strait Dredge Oyster Fishery** paragraph (a): amended, on 1 June 2009, by [regulation 4(2)(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944807) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 2(1) **Foveaux Strait Dredge Oyster Fishery** paragraph (a): amended, on 1 June 2009, by [regulation 4(2)(c)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944807) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 2(1) **Foveaux Strait Dredge Oyster Fishery** paragraph (a): amended, on 1 June 2009, by [regulation 4(2)(d)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944807) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 2(1) **Foveaux Strait Dredge Oyster Fishery** paragraph (b): amended, on 1 June 2009, by [regulation 4(3)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944807) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Regulation 2(1) **low headline height trawl net**: inserted, on 1 October 2008, by [regulation 4](../2008/279-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1564116) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2008 (SR 2008/279).
+- Regulation 2(1) **Southland and Sub-Antarctic Fishery Management Areas**: substituted, on 1 June 2009, by [regulation 4(4)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944807) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 2(1) **Southland Concession Area** paragraph (a): amended, on 1 June 2009, by [regulation 4(5)(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944807) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 2(1) **Southland Concession Area** paragraph (a): amended, on 1 June 2009, by [regulation 4(5)(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944807) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Subclause (3) was inserted, as from 1 April 2004, by regulation [3(4)](../2004/70-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM250218) Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2004 (SR 2004/70).
 
 </details>
@@ -893,8 +884,8 @@ but does not include a Danish seine net
 
 (1) No commercial fisher shall take any fish from, or have in possession any fish taken from, the following waters:
 
-- (a) the waters of Milford Sound and all those waters in the vicinity of Milford Sound lying inside a straight line drawn from St Anne Point (at 44°34.30'S and 167°46.98'E) to Stripe Point (at 44°33.06'S and 167°49.32'E):
-- (b) Those waters of Paterson Inlet lying inside a straight line drawn from Ackers Point (at 46°53.85′S and 168°09.76′E) to Bullers Point on Stewart Island (at 46°55.26′S and 168°11.45′E).
+- (a) the waters of Milford Sound and all those waters in the vicinity of Milford Sound lying inside a straight line drawn from St Anne Point (at 44°34.38′S and 167°46.88′E) to Stripe Point (at 44°33.06'S and 167°49.32'E):
+- (b) Those waters of Paterson Inlet lying inside a straight line drawn from Ackers Point (at 46°53.80′S and 168°09.80′E) to Bullers Point on Stewart Island (at 46°55.23′S and 168°11.65′E).
 - (c) the internal waters of Fiordland.
 
 (2) Despite subclause [(1)(a)](#DLM112239) and [(c)](#DLM112239), a commercial fisher may, in the internal waters of Fiordland,—
@@ -921,6 +912,9 @@ but does not include a Danish seine net
 - Regulation 3 was amended by regulation 2 Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 3 (SR 1988/16) and substituted, as from 1 October 1994, by regulation 3 Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 19 (SR 1994/176).
 - Regulation 3 was amended, as from 1 October 2001, by regulation [4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) Fisheries (Southland And Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271) by substituting the words “commercial fisher” for the words “commercial fisherman”.
 - Subclause (1)(a) was substituted, as from 30 June 2005, by regulation [4(1)](../2005/140-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM331323) Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2005 (SR 2005/140).
+- Regulation 3(1)(a): amended, on 1 June 2009, by [regulation 5(1)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944815) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 3(1)(b): amended, on 1 June 2009, by [regulation 5(2)(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944815) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 3(1)(b): amended, on 1 June 2009, by [regulation 5(2)(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944815) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Subclause (1)(c) was inserted, as from 30 June 2005, by regulation [4(2)](../2005/140-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM331323) Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2005 (SR 2005/140).
 - Subclauses (2) to (5) were inserted, as from 30 June 2005, by regulation [4(3)](../2005/140-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM331323) Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2005 (SR 2005/140).
 
@@ -932,22 +926,22 @@ but does not include a Danish seine net
 
 #### 3A Certain fishing methods prohibited in defined areas
 
-(1) No commercial fisher shall use for taking fish a box or teichi net, purse seine net, Danish seine, trawl net, lampara net, or set nets of a total length exceeding 1000 m, within the following waters:
+(1) No commercial fisher shall use for taking fish a box or teichi net, purse seine net, Danish seine net, trawl net, lampara net, or set nets of a total length exceeding 1000 m, within the following waters:
 
-- (a) *Bluff Harbour:* All those waters of Bluff Harbour enclosed within an area from Tiwai Point commencing at a point (at 46°36.23′S and 168°22.26′E) and across to Stirling Point at a point (at 46°36.83′S and 168°21.62′E):
+- (a) *Bluff Harbour:* All those waters of Bluff Harbour enclosed within an area from Tiwai Point commencing at a point (at 46°36.13′S and 168°22.23′E) and across to Stirling Point at a point (at 46°36.73′S and 168°21.56′E):
 - (b) *the Fiords*:
   - (i) *Bligh Sound*: all those waters of Bligh Sound to the east of a line drawn from Tommy Point (at 44°45.21'S and 167°29.61'E) to Chasland Head (at 44°46.38'S and 167°28.27'E):
   - (ii) *George Sound*: all those waters of George Sound to the east of a line drawn from a point on the coast (at 44°49.42'S and 167°21.34'E) to a point on the southern entrance to the sound (at 44°50.62'S and 167°19.54'E):
   - (iii) *Caswell Sound*: all those waters of Caswell Sound to the east of a line drawn from a point on the coast (at 44°59.43'S and 167°08.15'E) to McKerr Point (at 45°00.33'S and 167°07.65'E):
-  - (iv) *Charles Sound*: all those waters of Charles Sound to the east of a line drawn from Islet Point (at 45°01.51'S and 167°05.53'E) to Hawes Head (at 45°03.21'S and 167°04.43'E):
+  - (iv) *Charles Sound*: all those waters of Charles Sound to the east of a line drawn from Islet Point (at 45°01.57′S and 167°05.55′E) to Hawes Head (at 45°03.10′S and 167°04.71′E):
   - (v) *Nancy Sound*: all those waters of Nancy Sound to the east of a line drawn from Burnett Point (at 45°06.16'S and 167°01.60'E) to Anxiety Point (at 45°06.37'S and 167°00.84'E):
   - (vi) *Thompson Sound*: all those waters of Thompson and Bradshaw Sounds to the east of a line drawn from Shanks Head (at 45°08.31'S and 166°58.45'E) to Colonial Head on Secretary Island (at 45°08.67'S and 166°57.65'E):
   - (vii) *Doubtful Sound*: all those waters of Doubtful Sound to the east of a line drawn from a point on the coast of Secretary Island (at 45°14.49'S and 166°52.08'E) to Febrero Point (at 45°16.59'S and 166°50.52'E):
   - (viii) *Dagg Sound*: all those waters of Dagg Sound to the east of a line drawn from Cast-Off Point (at 45°22.72'S and 166°46.32'E) to Towing Head (at 45°23.93'S and 166°45.41'E):
   - (ix) *Breaksea Sound*: all those waters of Breaksea Sound to the east of a line drawn from Oliver Point (at 45°34.49'S and 166°40.31'E) to a point on Resolution Island (at 45°36.17'S and 166°36.35'E):
-  - (x) *Dusky Sound*: all those waters of Dusky Sound to the east of a line drawn from Five Fingers Point on Resolution Island (at 45°44.67'S and 166°26.70'E) to South Point (at 45°48.79'S and 166°27.40'E):
-  - (xi) *Preservation and Chalky Inlets*: all those waters of Preservation and Chalky Inlets to the east of a line drawn from Cape Providence (at 46°00.78'S and 166°28.37'E) to Puysegur Point (46°9.45'S and 166°36.34'E):
-- (c) *Paterson Inlet, Stewart Island:* All those waters of Paterson Inlet lying generally south and east of a line from the end of Sawyers Beach commencing at a point (at 46°49.85′S and 168°05.24′E), then across to Fish Rock at a point (at 46°51.55′S and 168°10.22′E), then across to Passage Island (Whero Rock) at a point at 46°54.83′S and 168°12.40′E, finishing at the eastern most tip of The Neck at a point (at 46°55.73′S and 168°12.02′E).
+  - (x) *Dusky Sound*: all those waters of Dusky Sound to the east of a line drawn from Five Fingers Point on Resolution Island (at 45°44.30′S and 166°27.04′E) to South Point (at 45°48.79'S and 166°27.40'E):
+  - (xi) *Preservation and Chalky Inlets*: all those waters of Preservation and Chalky Inlets to the east of a line drawn from Cape Providence (at 46°00.45′S and 166°28.12′E) to Puysegur Point (46°09.38′S and 166°36.60′E):
+- (c) *Paterson Inlet, Stewart Island:* All those waters of Paterson Inlet lying generally south and east of a line from the end of Sawyers Beach commencing at a point (at 46°49.85′S and 168°05.24′E), then across to Fish Rock at a point (at 46°51.49′S and 168°10.27′E), then across to Passage Island (Whero Rock) at a point at 46°54.80′S and 168°12.36′E, finishing at the eastern most tip of The Neck at a point (at 46°55.66′S and 168°12.06′E).
 
 (2) No commercial fisher shall set any net within 60 metres of any other net in any of the waters defined in subclause [(1)](#DLM112246) of this regulation.
 
@@ -955,7 +949,18 @@ but does not include a Danish seine net
 
 - Regulations 3A, 3B and 3C and headings were inserted by regulation 3 Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 17 (SR 1993/283).
 - Regulation 3A was amended, as from 1 October 2001, by regulation [4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) Fisheries (Southland And Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271) by substituting the words “commercial fisher” for the words “commercial fisherman”.
+- Regulation 3A(1): amended, on 1 June 2009, by [regulation 6(1)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 3A(1)(a): amended, on 1 June 2009, by [regulation 6(2)(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 3A(1)(a): amended, on 1 June 2009, by [regulation 6(2)(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Subclause (1)(b) was substituted, as from 30 June 2005, by regulation [5](../2005/140-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM331324) Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2005 (SR 2005/140).
+- Regulation 3A(1)(b)(iv): amended, on 1 June 2009, by [regulation 6(3)(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 3A(1)(b)(iv): amended, on 1 June 2009, by [regulation 6(3)(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 3A(1)(b)(x): amended, on 1 June 2009, by [regulation 6(4)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 3A(1)(b)(xi): amended, on 1 June 2009, by [regulation 6(5)(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 3A(1)(b)(xi): amended, on 1 June 2009, by [regulation 6(5)(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 3A(1)(c): amended, on 1 June 2009, by [regulation 6(6)(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 3A(1)(c): amended, on 1 June 2009, by [regulation 6(6)(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 3A(1)(c): amended, on 1 June 2009, by [regulation 6(6)(c)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 
 </details>
 
@@ -1048,11 +1053,11 @@ No commercial fisher shall leave any set net within the Southland and Sub-Antarc
 
 #### 3D Restrictions on fishing in paua quota management areas
 
-(1) No commercial fisher shall take paua from more than one of the following quota management areas during the course of any fishing trip:
+(1) No commercial fisher may take paua from more than 1 of the following quota management areas described in [Schedule 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401190) of the Fisheries Act 1996 during the course of any fishing trip:
 
-- (a) *Quota management area PAU 5A—Fiordland*: All New Zealand fisheries waters within the Southland Fishery management Area enclosed by a line commencing at Awarua Point on the west coast of the South Island at 44°16′S and 168°03′E and proceeding due west to the outer boundary of the exclusive economic zone at a point at 44°16′S and 162°13′E; then proceeding in a generally southerly direction to a point at 49°00′S and 161°28′E; then proceeding due east to a point at 49°00′S and 166°05′E; then proceeding in a general north-easterly direction to the western bank of the Waiau River at 46°11.6′S and 167°36.85′E; then proceeding in a generally westerly and northerly direction along the mean high water mark to the point of commencement:
-- (b) *Quota management area PAU 5B—Stewart Island*: All New Zealand fisheries waters within the South-East and Southland Fishery Management Areas enclosed by a line commencing at a point in Foveaux Strait at 46°25.7′S and 167°29.0′E; then proceeding in a generally south-easterly direction to a point on the boundary of the South-East Fishery Management Area at 47°41.8′S and 172° 09.5′E and generally proceeding in a straight line to the point on the outer boundary of the Southland Fishery Management Area at 49°00′S and 169°00′E; then proceeding due west to a point at 49°00′S and 166°05′E; then proceeding in a generally north-easterly direction to the point of commencement:
-- (c) *Quota management area PAU 5D—Southland and Otago*: All New Zealand fisheries waters within the South-East and Southland Fishery Management Areas enclosed by a line commencing at the Waitaki River south head aero beacon at 44°56.3′S and 171°08′E and proceeding in a straight line to the South-East Fishery Management Area to a point at 46° 55.1′S and 173°57.00′E; then proceeding in a south-westerly direction to a point at 47°41.8′S and 172°09.5′E; then proceeding in a north-westerly direction to a point in Foveaux Straight at 46°25.7′S and 167°29.00′E; then proceeding in a straight line to the western bank of the Waiau River mouth at 46°11.6′S and 167°36.85′E; then proceeding in a generally easterly and northerly direction along the mean high water mark to the point of commencement.
+- (a) Quota management area PAU5A—Fiordland:
+- (b) Quota management area PAU5B—Stewart Island:
+- (c) Quota management area PAU5D—Southland and Otago.
 
 (2) No commercial fisher shall be in possession of paua taken in contravention of subclause [(1)](#DLM112262) of this regulation.
 
@@ -1060,6 +1065,7 @@ No commercial fisher shall leave any set net within the Southland and Sub-Antarc
 
 - Regulation 3D was inserted, as from 1 October 1995, by section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) Fisheries Amendment Act 1995 (1995 No 51).
 - Regulation 3D was amended, as from 1 October 2001, by regulation [4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) Fisheries (Southland And Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271) by substituting the words “commercial fisher” for the words “commercial fisherman”.
+- Regulation 3D(1): substituted, on 1 June 2009, by [regulation 7](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944817) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 
 </details>
 
@@ -1094,16 +1100,13 @@ are held in a container that complies with subclause [(2)](#DLM112265) of this r
 
 #### 3F Marking of blue cod pots and fish holding pots
 
-(1) No commercial fisher shall use for fishing or have on board any fishing vessel and fishing gear or any blue cod pot that does not have securely attached to it a surface float that is clearly, permanently, and legibly marked with the registered number of the vessel from which it is to be set or is being carried.
-
-(2) No commercial fisher shall use, or have on board any fishing vessel, any pot, bag, or container capable of being used to hold or store fish at sea unless the pot, bag, or container has its own surface buoy or float, and each surface buoy or float is clearly, permanently, and legibly marked with the registered number of the vessel from which it is to be set or is being carried.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 3F was inserted, as from 1 October 1995, by section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) Fisheries Amendment Act 1995 (1995, No 51).
-- Regulation 3F was amended, as from 1 October 2001, by regulation [4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) Fisheries (Southland And Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271) by substituting the words “commercial fisher” for the words “commercial fisherman”.
+- Regulation 3F: revoked, on 1 June 2009, by [regulation 8](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944818) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 
 </details>
+
+*\[Revoked\]*
 
 ### Trawling
 
@@ -1192,12 +1195,14 @@ in the waters enclosed by a line commencing at point 46°45.2′S and 167°3.3�
 
 #### 5 Tailing at sea permitted in specified area
 
-(1) Notwithstanding regulation [42](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77081) of the [Fisheries (Commercial Fishing) Regulations 2001](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM76406), it shall be lawful for the holder of a current southern rock lobster controlled fishery licence to tail at sea in the uncooked state any rock lobster taken from that part of the sea lying seaward of the mean high-water mark between a line following a true compass bearing of 135° from Long Point (at 46°34.1′S and 169°34.1′E) to the outer boundary of the exclusive economic zone; then along that boundary to meet a line following a true compass bearing of 315° from the south of Bruce Bay (Heretanewha Point) at 43°34.5′S and 169°34.7′E to the outer boundary of the exclusive economic zone.
+(1) Notwithstanding regulation [42](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM77081) of the [Fisheries (Commercial Fishing) Regulations 2001](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM76406), it shall be lawful for the holder of a current southern rock lobster controlled fishery licence to tail at sea in the uncooked state any rock lobster taken from that part of the sea lying seaward of the mean high-water mark between a line following a true compass bearing of 135° from Long Point (at 46°34.66′S and 169°35.10′E) to the outer boundary of the exclusive economic zone; then along that boundary to meet a line following a true compass bearing of 315° from the south of Bruce Bay (Heretanewha Point) at 43°35.36′S and 169°33.38′E to the outer boundary of the exclusive economic zone.
 
 (2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
+- Regulation 5(1): amended, on 1 June 2009, by [regulation 9(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944819) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 5(1): amended, on 1 June 2009, by [regulation 9(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944819) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Subclause (1) was amended, as from 1 October 2001, by regulation [15](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83299) Fisheries (Southland And Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271) by substituting the words “regulation 42 of the Fisheries (Commercial Fishing) Regulations 2001” for the words “regulation 30 of the Fisheries (Commercial Fishing) Regulations 1986”.
 - Subclause (2) was revoked by regulation 3 Fisheries (Southland and Sub-Antarctic areas Commercial Fishing) Regulations 1986, Amendment No 4 (SR 1988/103).
 
@@ -1332,15 +1337,21 @@ in the waters enclosed by a line commencing at point 46°45.2′S and 167°3.3�
 
 No commercial fisher shall take any oyster or have in his or her possession any oyster taken from the following waters:
 
-- (a) Those waters which lie inside straight lines drawn from North Head on Ruapuke Island (at 46°44.3′S and 168°31.9′E) to Seal Rock (at 46°45.1′S and 168°35.8′E); then to the westernmost point of Green Island (at 46°46.2′S and 168°34.0′E); then to Parangiaio Point on Ruapuke Island (at 46°46.4′S and 168°32.6′E); then along the mean high-water mark to the point of commencement:
-- (b) Those waters of Patersons Inlet lying inside a straight line drawn from Ackers Point (at 46°53.8′S and 168°09.8′E) to Sprat Point on Bench Island (at 47°54.2′S and 168°14.4′E); then along the mean high-water mark to the southwesternmost point on Bench Island (at 46°54.9′S and 168°13.6′E); then by straight line to East Cape on Stewart Island (at 47°00.9′S and 168°13.8′E); then along the mean high-water mark to the point of commencement:
-- (c) Those waters of Port William lying inside a straight line drawn from West Head (at 46°50.4′S and 168°05.6′E) to Bob's Point on Stewart Island (at 46°51.4′S and 168°07.7′E).
+- (a) Those waters which lie inside straight lines drawn from North Head on Ruapuke Island (at 46°44.3′S and 168°31.9′E) to Seal Rock (at 46°45.05′S and 168°35.80′E); then to the westernmost point of Green Island (at 46°46.2′S and 168°34.0′E); then to Parangiaio Point on Ruapuke Island (at 46°46.25′S and 168°32.60′E); then along the mean high-water mark to the point of commencement:
+- (b) Those waters of Patersons Inlet lying inside a straight line drawn from Ackers Point (at 46°53.8′S and 168°09.8′E) to Sprat Point on Bench Island (at 46°54.20′S and 168°14.40′E); then along the mean high-water mark to the southwesternmost point on Bench Island (at 46°54.78′S and 168°13.74′E); then by straight line to East Cape on Stewart Island (at 47°00.90′S and 168°13.70′E); then along the mean high-water mark to the point of commencement:
+- (c) Those waters of Port William lying inside a straight line drawn from West Head (at 46°50.26′S and 168°05.52′E) to Bob's Point on Stewart Island (at 46°51.4′S and 168°07.7′E).
 
 <details><summary>Amendment history</summary>
 
 - The original paragraph (d) was inserted by Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 2 (SR 1987/16) and revoked by regulation 3(1) Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 3 (SR 1988/16).
 - Regulation 6 was substituted by regulation 3 Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 11 (SR 1991/164).
 - Regulation 6 was amended, as from 1 October 2001, by regulation [4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) Fisheries (Southland And Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271) by substituting the words “commercial fisher” for the words “commercial fisherman”.
+- Regulation 6(a): amended, on 1 June 2009, by [regulation 10(1)(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944820) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 6(a): amended, on 1 June 2009, by [regulation 10(1)(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944820) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 6(b): amended, on 1 June 2009, by [regulation 10(2)(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944820) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 6(b): amended, on 1 June 2009, by [regulation 10(2)(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944820) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 6(b): amended, on 1 June 2009, by [regulation 10(2)(c)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944820) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 6(c): amended, on 1 June 2009, by [regulation 10(3)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944820) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 
 </details>
 
@@ -1472,7 +1483,7 @@ No commercial fisher shall take from, or have in possession, any shellfish (exce
   - (iii) proceeding generally in an east and south-east direction at a distance of 0.5 of a nautical mile from the mean high-water mark from all points of the south coast of the South Island to an offshore position south-east of Waipapa Point (at approximately 46° 40.1'S and 168° 51.2'E); then
   - (iv) returning due north to the shore for a distance of 0.5 of a nautical mile to a point (at approximately 46° 39.6'S and 168° 51.2'E), which is 0.3 of a nautical mile east of Waipapa Point Light; then
   - (v) returning in a generally west and north-west direction along the mean high-water mark of the south coast of the South Island to the point of commencement:
-- (b) *Stewart Island*—Those waters adjacent to Stewart Island lying inside a straight line from Mamaku Point (at 46°51.8′S and 168°08.7′E) to Bullers Point (The Neck) (at 46°55.3′S and 168°11.5′E):
+- (b) *Stewart Island*—Those waters adjacent to Stewart Island lying inside a straight line from Mamaku Point (at 46°51.70′S and 168°08.64′E) to Bullers Point (The Neck) (at 46°55.23′S and 168°11.65′E):
 - (c) *Ruapuke Island*—All those high waters lying within 1 nautical mile seaward of the mean high-water mark of the coasts of Ruapuke Island and of Green Island, which lies to the east of Ruapuke Island.
 
 <details><summary>Amendment history</summary>
@@ -1480,6 +1491,8 @@ No commercial fisher shall take from, or have in possession, any shellfish (exce
 - Regulation 14 was amended, as from 1 October 2001, by regulation [4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) Fisheries (Southland And Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271), by substituting the words “commercial fisher” for the words “commercial fisherman” wherever they occur.
 - Paragraph (a) was substituted, as from 26 July 2001, by regulation [4](../2001/150-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM58705) Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/150).
 - Paragraphs (b) and (c) were substituted, as from 5 March 1988, by regulation 5 Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 3 (SR 1988/16).
+- Regulation 14(b): amended, on 1 June 2009, by [regulation 11(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944821) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 14(b): amended, on 1 June 2009, by [regulation 11(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944821) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 
 </details>
 
@@ -1489,14 +1502,13 @@ No commercial fisher shall take from, or have in possession, any shellfish (exce
 
 #### 14A Blue cod pots to be covered in mesh
 
-No commercial fisher shall have on board any fishing vessel or use any blue cod pot unless the blue cod pot is constructed entirely of square steel mesh in which the spaces are not less than 48mm in width.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 14A was inserted, as from 1 October 1994, by regulation 5(1) Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 18 (SR 1994/29).
-- Regulation 14A was amended, as from 1 October 2001, by regulation [4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) Fisheries (Southland And Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271) by substituting the words “commercial fisher” for the words “commercial fisherman”.
+- Regulation 14A: revoked, on 1 June 2009, by [regulation 12](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944822) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM112461"></a>
 
@@ -1645,7 +1657,7 @@ No commercial fisher shall take any black coral or any red coral from the waters
 
 (1) *\[Revoked\]*
 
-(2) No commercial fisher shall take any kina or be in possession of any kina taken from those waters lying within half a nautical mile seaward of the mean high water mark of that part of the coast between Monkey Island (at 46°17.7'S and 167°43.5'E), and Old Man Rock (at 46°23.6'S and 167°47.0'E).
+(2) No commercial fisher shall take any kina or be in possession of any kina taken from those waters lying within half a nautical mile seaward of the mean high water mark of that part of the coast between Monkey Island (at 46°18.00′S and 167°43.51′E), and Old Man Rock (at 46°23.6'S and 167°47.0'E).
 
 (3) *\[Revoked\]*
 
@@ -1657,6 +1669,7 @@ No commercial fisher shall take any black coral or any red coral from the waters
 - Subclause (1) was further amended, as from 1 October 2001, by regulation [7](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83290) Fisheries (Southland And Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271) by substituting the words “chief executive” for the word “Director-General”.
 - Subclause (1) was amended, as from 1 October 2001, by regulation [13(1)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83296) Fisheries (Southland And Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271) by omitting the words “(other than the waters described in the Table set out in regulation 15CA(5) of these regulations)”.
 - Subclause (1) was revoked, as from 1 October 2002, by regulation [5](../2002/278-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM157507) Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/278).
+- Regulation 15F(2): amended, on 1 June 2009, by [regulation 13](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944823) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Subclause (3) was inserted, as from 1 October 2001, by regulation [13(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83296) Fisheries (Southland And Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Subclause (3) was revoked, as from 21 October 2004, by regulation [4](../2004/335-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM290873) Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/335).
 
@@ -1807,18 +1820,14 @@ No commercial fisher shall take any black coral or any red coral from the waters
 
 #### 16 Offences
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of regulations [3C](#DLM112259), [3F](#DLM112267), [5C](#DLM112400), [5E](#DLM112417), [10](#DLM112441), [15A(2)](#DLM112466), or [15I](#DLM112628).
+(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of regulations [3C](#DLM112259), [5C](#DLM112400), [5E](#DLM112417), [10](#DLM112441), [15A(2)](#DLM112466), or [15I](#DLM112628).
 
 (2) A person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of regulations [3](#DLM112239), [3A](#DLM112246), [3AB](#DLM1658803), [3B](#DLM112251), [3BA](#DLM112256), [3D](#DLM112262), [3E](#DLM112265), [4](#DLM1658805), [4A](#DLM112275), [4B](#DLM112279), [6](#DLM112424), [11](#DLM112444), [12](#DLM112446), [13A to 15](#DLM112449), [15C](#DLM112476), [15F(2)](#DLM112606), [15H](#DLM112620), or [15J to 15K](#DLM112635).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 16 was substituted by regulation 3 Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 9 (SR 1990/216).
-- Regulation 16 was amended by regulation 8(1) Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 11 (SR 1991/164) by substituting the expression “15C, 15CA(1), 15CB(1)” for the expression “15C(1), 15C(2), 15C(3), 15C(4)”.
-- Regulation 16 was amended by regulation 8(1) Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 11 (SR 1991/164) by inserting the expressions “15HA” and “15I(3)”.
-- Regulation 16 was amended, as from 1 October 1995, by section [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) Fisheries Amendment Act 1995 (1995, No 51) by inserting the expressions “3D, 3E, and 3F”.
-- Subclause (1) was amended, as from 10 May 2001, by regulation [4](../2001/68-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM24838) Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2001 (SR 2001/68) by inserting, after the expression “15J(3),” the expression “15JA,”.
 - Regulation 16 was substituted, as from 1 October 2001, by regulation [14](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83297) Fisheries (Southland And Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
+- Regulation 16(1): amended, on 1 June 2009, by [regulation 14](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944824) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Subclause (1) was amended, as from 11 July 2002, by regulation [4(a)](../2002/158-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM129997) Fisheries (Southland And Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2002 (SR 2002/158) by omitting the expression “5A, 5B,”.
 - Regulation 16(2): amended, on 1 October 2008, by [regulation 7](../2008/279-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1564123) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2008 (SR 2008/279).
 - Subclause (2) was amended, as from 11 July 2002, by regulation [4(b)](../2002/158-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM129997) Fisheries (Southland And Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2002 (SR 2002/158) by omitting the expression “6A,”.
@@ -1899,13 +1908,15 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is an eprint of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986. It incorporates all the amendments to the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986. It incorporates all the amendments to the regulations as at 1 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944800) (SR 2009/105)
 
 [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2008](../2008/279-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1564109) (SR 2008/279)
 
