@@ -10,9 +10,9 @@ gazetted: "1970-03-25"
 
 # Fisheries (Central Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/217/en/2008-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/217/en/2009-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 November 2008
+**Version as at:** 1 June 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -1523,15 +1523,14 @@ No commercial fisher shall take from the waters of quota management area 2 or qu
 
 (1) A person commits an offence and is liable on summary conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of regulations [7B](#DLM107723), [13](#DLM107750), [13A](#DLM107754), [14B(4)](#DLM107772) or [(5)](#DLM107772), [14D](#DLM107783), or [14E](#DLM107786).
 
-(2) A person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of regulations [3](#DLM107693), [3A](#DLM107696), [4 to 6](#DLM107701), [6A](#DLM107708), [6B](#DLM107713), [6C](#DLM1651303), [7](#DLM107716), [7A](#DLM107719), [7C](#DLM107727), [7D](#DLM107730), [8](#DLM107734), [9](#DLM107736), [9A](#DLM107741), [10 to 12](#DLM107744), [14](#DLM107757), [14G](#DLM107796), [14H](#DLM107799), [14I](#DLM107901), [14J](#DLM107905), [14M](#DLM107928), or [15](#DLM107932).
+(2) A person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of regulations [3](#DLM107693), [3A](#DLM107696), [4 to 6](#DLM107701), [6A](#DLM107708), [6B](#DLM107713), [6C](#DLM1651303), [7](#DLM107716), [7A](#DLM107719), [7C](#DLM107727), [7D](#DLM107730), [8](#DLM107734), [9](#DLM107736), [9A](#DLM107741), [10 to 12](#DLM107744), [14](#DLM107757), [14G](#DLM107796), [14H](#DLM107799), [14I](#DLM107901), [14J](#DLM107905), and [14M](#DLM107928).
 
 <details><summary>Amendment history</summary>
 
-- The original subclause (1) was substituted, as from 18 June 1993, by regulation 4(1) Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 5 (SR 1993/173).
-- Subclause (1) was amended, as from 10 May 2001, by regulation [4](../2001/66-fisheries-central-area-commercial-fishing-amendment-regulations-2001.md#DLM24813) Fisheries (Central Area Commercial Fishing) Amendment Regulations 2001 (SR 2001/66) by inserting, after the expression “6A,” the expression “6B,”.
 - Regulation 16 was substituted, as from 1 October 2001, by regulation [8](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82125) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Subclause (1) was amended, as from 2 October 2003, by regulation [5(1)](../2003/225-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2003.md#DLM208863) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2003 (SR 2003/225) by substituting the expression “14B(4) or (5)” for the expression “14B(3), (4), or (5)”.
 - Subclause (1) was amended, as from 1 April 2004, by regulation [4(1)](../2004/69-fisheries-central-area-commercial-fishing-amendment-regulations-2004.md#DLM250208) Fisheries (Central Area Commercial Fishing) Amendment Regulations 2004 (SR 2004/69) by omitting the expression “14C(1),”.
+- Regulation 16(2): amended, on 1 June 2009, by [regulation 4](../2009/101-fisheries-central-area-commercial-fishing-amendment-regulations-2009.md#DLM1934307) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/101).
 - Regulation 16(2): amended, on 1 October 2008, by [regulation 6](../2008/269-fisheries-central-area-commercial-fishing-amendment-regulations-2008.md#DLM1563211) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/269).
 - Subclause (2) was amended, as from 11 July 2002, by regulation 3 Fisheries (Central Area Commercial Fishing) Amendment Regulations 2002 (SR 2002/160) by inserting the expression “14B(1),” before the expression “14B(2),”.
 - Subclause (2) was amended, as from 1 October 2002, by regulation [5](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156354) Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/275), by omitting the expression “14F,”.
@@ -1702,13 +1701,15 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is an eprint of the Fisheries (Central Area Commercial Fishing) Regulations 1986. It incorporates all the amendments to the regulations as at 20 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries (Central Area Commercial Fishing) Regulations 1986. It incorporates all the amendments to the regulations as at 1 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Central Area Commercial Fishing) Amendment Regulations 2009](../2009/101-fisheries-central-area-commercial-fishing-amendment-regulations-2009.md#DLM1934300) (SR 2009/101)
 
 [Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2008](../2008/403-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1688273) (SR 2008/403)
 
