@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (South-East Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2008-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2009-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 November 2008
+**Version as at:** 1 June 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -915,7 +915,7 @@ Notwithstanding regulation [31(1)](../2001/253-fisheries-commercial-fishing-regu
 
 (4) This regulation applies only to the waters described in subclause (3) that are not contained within the area defined in [regulation 5AAC](#DLM1659917).
 
-(5) However, this regulation also applies to the waters contained within the area defined in [regulation 5AAC](#DLM1659917), but only—
+(5) However, this regulation also applies to the waters contained within the area defined in [regulation 5AAD](#DLM1659917), but only—
 
 - (a) during the period commencing on 1 April in each year and ending on 30 September in that year; and
 - (b) if a flatfish set net is used.
@@ -927,6 +927,7 @@ Notwithstanding regulation [31(1)](../2001/253-fisheries-commercial-fishing-regu
 - Subclauses (1) and (2) were amended, as from 1 October 2001, by regulation [4](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84032) Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273) by substituting the words “commercial fisher” for the words “commercial fisherman”.
 - Regulation 3E(4): added, on 1 October 2008, by [regulation 7(2)](../2008/277-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563914) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/277).
 - Regulation 3E(5): added, on 1 October 2008, by [regulation 7(2)](../2008/277-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563914) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/277).
+- Regulation 3E(5): amended, on 1 June 2009, by [regulation 4](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947207) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
 
 </details>
 
@@ -1100,6 +1101,8 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 - (5) then proceeds in a straight line to the south bank of the Hurunui River mouth (at 42°54.75′S and 173°16.82′E); and
 - (6) then follows a line in a generally southerly direction by the mean high-water mark to the north bank of the Waimakariri River mouth (at 43°23.29′S and 172°42.54′E); and
 - (7) then proceeds in a straight line to the south bank of the Waimakariri River mouth (at 43°23.50′S and 172°42.54′E); and
+- (7A) then follows a line in a generally southerly direction by the mean high-water mark to the northern side of the estuary of the Heathcote and Avon Rivers Ihutai (at 43°33.69′S and 172°44.97′E); and
+- (7B) then proceeds in a straight line to the southern side of the estuary of the Heathcote and Avon Rivers Ihutai (at 43°33.84′S and 172°44.97′E); and
 - (8) then follows a line in a generally southerly direction by the mean high-water mark to the north bank of the Waitaki River mouth (at 44°55.50′S and 171°09.00′E); and
 - (9) then proceeds in a straight line to the south bank of the Waitaki River mouth (at 44°57.60′S and 171°07.70′E); and
 - (10) then follows a line in a generally southerly direction by the mean high-water mark to the north bank of the Shag River north head (at 45°28.72′S and 170°49.01′E); and
@@ -1133,14 +1136,20 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 - (38) then proceeds in a generally northerly direction at a distance of 2 nautical miles from the mean high-water mark to a point on the South-East Fishery Management Area boundary, 2 nautical miles east of Clarence Point (at 42°10.00′S and 173°59.06′E; and
 - (39) then proceeds west to the point of commencement at Clarence Point (at 42°10.00′S and 173°56.00′E).
 
-(2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth, must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any harbours and rivers where specific co-ordinates are provided.
+(1A) A commercial fisher must not use a trawl net for fishing in the waters of the estuary of the Heathcote and Avon Rivers Ihutai, which are all the waters lying within an area extending landward of a straight line joining the northern side of the estuary of the Heathcote and Avon Rivers Ihutai (at 43°33.69′S and 172°44.97′E) and the southern side of the estuary of the Heathcote and Avon Rivers Ihutai (at 43°33.84′S and 172°44.97′E).
+
+(2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of the natural entrance points of a river mouth, must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any rivers where specific co-ordinates are provided.
 
 (3) This regulation is subject to [regulation 5AAB](#DLM1659916).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5AAA: substituted, on 20 November 2008, by [regulation 4](../2008/407-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2008.md#DLM1689207) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2008 (SR 2008/407).
-- Regulation 5AAA: inserted, on 1 October 2008, by [regulation 10](../2008/277-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563917) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/277).
+- Regulation 5AAA(1)(7A): inserted, on 1 June 2009, by [regulation 5(1)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947208) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
+- Regulation 5AAA(1)(7B): inserted, on 1 June 2009, by [regulation 5(1)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947208) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
+- Regulation 5AAA(1A): inserted, on 1 June 2009, by [regulation 5(2)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947208) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
+- Regulation 5AAA(2): amended, on 1 June 2009, by [regulation 5(3)(a)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947208) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
+- Regulation 5AAA(2): amended, on 1 June 2009, by [regulation 5(3)(b)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947208) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
 
 </details>
 
@@ -1171,6 +1180,8 @@ Despite [regulation 5AAA](#DLM1659915), a commercial fisher may use a low headli
 - (7) then proceeds in a straight line to the south bank of the Ashley River (at 43°16.65′S and 172°43.41′E); and
 - (8) then follows in a southerly direction by the mean high-water mark to the north bank of the Waimakariri River mouth (at 43°23.29′S and 172°42.54′E); and
 - (9) then proceeds in a straight line to the south bank of the Waimakariri River mouth (at 43°23.50′S and 172°42.54′E); and
+- (9A) then follows a line in a generally southerly direction by the mean high-water mark to the northern side of the estuary of the Heathcote and Avon Rivers Ihutai (at 43°33.69′S and 172°44.97′E); and
+- (9B) then proceeds in a straight line to the southern side of the estuary of the Heathcote and Avon Rivers Ihutai (at 43°33.84′S and 172°44.97′E); and
 - (10) then follows in a southerly direction by the mean high-water mark to the north bank of the Waitaki River mouth (at 44°55.50′S and 171°09.00′E); and
 - (11) then proceeds in a straight line to the south bank of the Waitaki River mouth (at 44°57.60′S and 171°07.70′E); and
 - (12) then proceeds in a southerly direction by the mean high-water mark to the north head of the Shag River (at 45°28.72′S and 170°49.01′E); and
@@ -1213,14 +1224,20 @@ Despite [regulation 5AAA](#DLM1659915), a commercial fisher may use a low headli
 - (49) then proceeds in a straight line to a point 4 nautical miles east of Clarence Point (at 42°10.00′S and 174°01.74′E); and
 - (50) then proceeds due west to the point of commencement at Clarence Point (at 42°10.00′S and 173°56.00′E).
 
-(2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any harbours and rivers where specific co-ordinates are provided.
+(1A) A commercial fisher must not use a set net for fishing in the waters of the estuary of the Heathcote and Avon Rivers Ihutai, which are all the waters lying within an area extending landward of a straight line joining the northern side of the estuary of the Heathcote and Avon Rivers Ihutai (at 43°33.69′S and 172°44.97′E) and the southern side of the estuary of the Heathcote and Avon Rivers Ihutai (at 43°33.84′S and 172°44.97′E).
+
+(2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any rivers where specific co-ordinates are provided.
 
 (3) This regulation is subject to [regulation 5AAD](#DLM1659918).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5AAC: substituted, on 20 November 2008, by [regulation 5](../2008/407-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2008.md#DLM1689209) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2008 (SR 2008/407).
-- Regulation 5AAC: inserted, on 1 October 2008, by [regulation 10](../2008/277-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563917) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/277).
+- Regulation 5AAC(1)(9A): inserted, on 1 June 2009, by [regulation 6(1)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947209) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
+- Regulation 5AAC(1)(9B): inserted, on 1 June 2009, by [regulation 6(1)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947209) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
+- Regulation 5AAC(1A): inserted, on 1 June 2009, by [regulation 6(2)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947209) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
+- Regulation 5AAC(2): amended, on 1 June 2009, by [regulation 6(3)(a)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947209) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
+- Regulation 5AAC(2): amended, on 1 June 2009, by [regulation 6(3)(b)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947209) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
 
 </details>
 
@@ -1249,11 +1266,12 @@ Despite [regulation 5AAA](#DLM1659915), a commercial fisher may use a low headli
 
 #### 5A Drag netting prohibited in Catlins River
 
-No commercial fisher shall use a dragnet in the waters described in regulation [5(4)(e)](#DLM110358) of these regulations.
+No commercial fisher shall use a drag net in the waters described in regulation [5(4)(e)](#DLM110358) of these regulations.
 
 <details><summary>Amendment history</summary>
 
 - Regulations 5A and 5B were inserted by regulation 8 Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/282).
+- Regulation 5A: amended, on 1 June 2009, by [regulation 7](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947210) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
 - Regulation 5A was amended, as from 1 October 2001, by regulation [4](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84032) Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273) by substituting the words “commercial fisher” for the words “commercial fisherman”.
 
 </details>
@@ -1577,16 +1595,13 @@ No commercial fisher shall take from, or have in possession, any shellfish (exce
 
 #### 10C Marking of blue cod pots and fish holding pots
 
-(1) No commercial fisher shall use for fishing or have on board any fishing vessel any fishing gear or any blue cod pot that does not have securely attached to it a surface float that is clearly, permanently and legibly marked with the registered number of the vessel from which it is to be set or is being carried.
-
-(2) No commercial fisher shall use, or have on board any fishing vessel, any pot, bag, or container capable of being used to hold or store fish at sea unless the pot, bag, or container has its own surface buoy or float, and each surface buoy or float is clearly, permanently, and legibly marked with the registered number of the vessel from which it is to be set or is being carried.
-
 <details><summary>Amendment history</summary>
 
-- Regulations 10A, 10B, and 10C were inserted, as from 1 October 1995, by regulation [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) Fisheries Amendment Act 1995 (1995, No 51).
-- Regulation 10C was amended, as from 1 October 2001, by regulation [4](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84032) Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273) by substituting the words “commercial fisher” for the words “commercial fisherman”.
+- Regulation 10C: revoked, on 1 June 2009, by [regulation 8](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947211) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM110725"></a>
 
@@ -2078,20 +2093,19 @@ No commercial fisher may—
 
 #### 12 Offences
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of the regulations [3(3)](#DLM110319), [3E](#DLM110338), [3F,](#DLM1092701) [4B(4)](#DLM110348), [7(e)](#DLM110384), [10AA](#DLM110714), [10C](#DLM110722), [11G](#DLM110775), [11K](#DLM111008), or [11P(1)](#DLM111040).
+(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of regulations [3(3)](#DLM110319), [3E](#DLM110338), [3F,](#DLM1092701) [4B(4)](#DLM110348), [7(e)](#DLM110384), [10AA](#DLM110714), [11G](#DLM110775), [11K](#DLM111008), or [11P(1)](#DLM111040).
 
-(2) A person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of regulations [2A](#DLM110305), [2B](#DLM110310), [2C](#DLM110316), [3(1)](#DLM110319), [(2)](#DLM110319), or [(4)](#DLM110319), [3A](#DLM110324), [3C](#DLM110332), [3D](#DLM110335), [4](#DLM110341), [4A](#DLM110344), [4B(1)](#DLM110348), [4C](#DLM110355), [5](#DLM110358), [5AAA](#DLM1659915), [5AAC](#DLM1659917), [5A](#DLM110365), [5B](#DLM110368), [6](#DLM110372), [6A](#DLM110380), [7(a) to (d)](#DLM110384), [7A](#DLM110391), [8](#DLM110394) to [8B](#DLM110700), [10](#DLM110705), [10A](#DLM110707), [10B](#DLM110720), [11A](#DLM110737), , [11D to 11F](#DLM110763), [11H(2)](#DLM110779) and [(3)](#DLM110779), [11J](#DLM110790), [11L to 11O](#DLM111016), [11P(2)](#DLM111040), or [11Q](#DLM111046).
+(2) A person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of regulations [2A](#DLM110305), [2B](#DLM110310), [2C](#DLM110316), [3(1)](#DLM110319), [(2)](#DLM110319), or [(4)](#DLM110319), [3A](#DLM110324), [3D](#DLM110335), [4](#DLM110341), [4A](#DLM110344), [4B(1)](#DLM110348), [4C](#DLM110355), [5](#DLM110358), [5AAA](#DLM1659915), [5AAC](#DLM1659917), [5A](#DLM110365), [5B](#DLM110368), [6](#DLM110372), [6A](#DLM110380), [7(a) to (d)](#DLM110384), [7A](#DLM110391), [8](#DLM110394) to [8B](#DLM110700), [10](#DLM110705), [10A](#DLM110707), [10B](#DLM110720), [11A](#DLM110737), , [11D to 11F](#DLM110763), [11H(2)](#DLM110779) and [(3)](#DLM110779), [11J](#DLM110790), [11L to 11O](#DLM111016), [11P(2)](#DLM111040), or [11Q](#DLM111046).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 12 was substituted, as from 1 October 2001, by regulation [11](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84040) Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
+- Regulation 12(1): amended, on 1 June 2009, by [regulation 9(1)(a)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947212) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
+- Regulation 12(1): amended, on 1 June 2009, by [regulation 9(1)(b)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947212) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
 - Regulation 12(1): amended, on 20 November 2008, by [regulation 7](../2008/407-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2008.md#DLM1689212) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2008 (SR 2008/407).
 - Regulation 12(1): amended, on 1 October 2008, by [regulation 11(1)](../2008/277-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563922) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/277).
 - Regulation 12(1): amended, on 1 October 2007, by [regulation 6](../2007/249-fisheries-south-east-area-commercial-fishing-amendment-regulations-2007.md#DLM972127) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2007 (SR 2007/249).
-- Subclause (1) was amended by regulation 5 Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 8 (SR 1989/322) by inserting the words “, or regulations 11A to 11M”.
-- Subclause (1) was amended by regulation 3 Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 16 (SR 1994/28) by substituting the expression “4 to 8A” for the expression “4 to 8”.
-- Subclause (1) was amended, as from 1 October 1995, by regulation [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/51-fisheries-amendment-act-1995.md) Fisheries Amendment Act 1995 (1995 No 51) by inserting the words “or regulations 10A to 10C”.
-- Subclause (1) was substituted, as from 4 December 1997, by regulation [6](../1997/285-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-2-1997.md#DLM240983) Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 2) 1997 (SR 1997/285).
+- Regulation 12(2): amended, on 1 June 2009, by [regulation 9(2)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947212) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
 - Regulation 12(2): amended, on 1 October 2008, by [regulation 11(2)](../2008/277-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563922) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/277).
 - Subclause (2) was amended, as from 1 October 2002, by regulation [9(a)](../2002/277-fisheries-south-east-area-commercial-fishing-amendment-regulations-2002.md#DLM156394) Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2002 (SR 2002/277), by inserting the expression “2C,” after the expression “2B,”.
 - Subclause (2) was amended, as from 1 October 2002, by regulation [9(b)](../2002/277-fisheries-south-east-area-commercial-fishing-amendment-regulations-2002.md#DLM156394) Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2002 (SR 2002/277), by omitting the expression “11C,”.
@@ -2134,13 +2148,15 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is an eprint of the Fisheries (South-East Area Commercial Fishing) Regulations 1986. It incorporates all the amendments to the regulations as at 20 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries (South-East Area Commercial Fishing) Regulations 1986. It incorporates all the amendments to the regulations as at 1 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947200) (SR 2009/103)
 
 [Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2008](../2008/407-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2008.md#DLM1689200) (SR 2008/407)
 
