@@ -2,6 +2,7 @@
 title: "Fisheries (Amateur Fishing) Regulations 1986"
 work: "secondary-legislation/pco-drafted/1986/221"
 number: "SR 1986/221"
+made: "1986-09-02"
 gazetted: "1986-09-04"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1986-09-04"
 
 # Fisheries (Amateur Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/221/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/221/en/2009-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 June 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Agriculture and Fisheries.
 
@@ -491,6 +498,47 @@ No person shall,—
 
 </details>
 
+<a id="DLM2117201"></a>
+
+#### 15A Marking of pots
+
+A person must not use or have on board any vessel or vehicle any pot, unless the pot and the buoy or float attached to the pot or float line are clearly and permanently marked with the person's surname and initials.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15A: inserted, on 1 June 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/93-fisheries-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2009 (SR 2009/93).
+
+</details>
+
+<a id="DLM2117202"></a>
+
+#### 15B Person and vessel limits on number of pots
+
+(1) The maximum number of pots that may be used, set, or possessed in New Zealand fisheries waters is,—
+
+- (a) in the case of pots being used, set, or possessed by an individual (including an individual who is the only person on a vessel), 3 pots:
+- (b) in the case of pots used, set, or possessed by 2 or more individuals from a vessel, 6 pots.
+
+(2) A person contravenes this subclause if the person (being an individual to whom subclause (1)(a) applies), on any day,—
+
+- (a) uses, sets, or possesses—
+  - (i) 4 pots; or
+  - (ii) 5 or 6 pots; or
+- (b) uses, sets, or possesses more than 6 pots.
+
+(3) A person contravenes this subclause if the person (being an individual to whom subclause (1)(b) applies), on any day,—
+
+- (a) uses, sets, or possesses pots from or on a vessel so that—
+  - (i) more than 6 pots but not more than 9 pots are being used, set, or possessed on or from the vessel; or
+  - (ii) more than 9 pots but not more than 12 pots are being used, set, or possessed or on from the vessel; or
+- (b) uses, sets, or possesses pots from or on a vessel so that more than 12 pots are being used, set, or possessed on or from the vessel.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15B: inserted, on 1 June 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/93-fisheries-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2009 (SR 2009/93).
+
+</details>
+
 <a id="DLM113545"></a>
 
 #### 16 Live brown bullhead catfish
@@ -741,7 +789,7 @@ No person shall take or possess any scallops taken between the 15th day of Febru
 
 (3) No person shall use any spear to take rock lobster, or possess any rock lobster that has been speared.
 
-(4) No person shall use or have on any vessel or vehicle any rock lobster pot, unless the pot and the buoy or float attached to the pot or float line are clearly and permanently marked with that person's surname and initials.
+(4) *\[Revoked\]*
 
 (5) *\[Revoked\]*
 
@@ -755,6 +803,7 @@ No person shall take or possess any scallops taken between the 15th day of Febru
 - Subclause (1)(e) was inserted, as from 8 September 1990, by regulation 2 Fisheries (Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1990/217).
 - Subclauses (1A), (1B) and (1C) were inserted, as from 1 October 2001, by regulation [10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/254-fisheries-amateur-fishing-amendment-regulations-no-2-2001.md) Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/254).
 - Subclause (2) was amended, as from 16 December 2005, by regulation [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/322-fisheries-amateur-fishing-amendment-regulations-2005.md) Fisheries (Amateur Fishing) Amendment Regulations 2005 (SR 2005/322) by omitting the words “; but this prohibition shall not apply to the use of ring pots”.
+- Regulation 25(4): revoked, on 1 June 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/93-fisheries-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2009 (SR 2009/93).
 - Regulation 25(5) was revoked, as from 1 July 1992, by regulation 2 Fisheries (Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1992/114).
 - Regulation 25(6) was revoked, as from 1 July 1992, by regulation 2 Fisheries (Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1992/114).
 
@@ -849,40 +898,26 @@ No person shall take or possess any scallops taken between the 15th day of Febru
 
 (6) This regulation does not apply to the use or possession of a bob or ring pot.
 
+(7) This regulation does not prohibit the use or possession of pots without escape apertures for taking species other than rock lobster.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 25B was inserted, as from 1 October 1992, by regulation 4 Fisheries (Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1992/114).
 - Subclause (5) was substituted, as from 2 October 2003, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/229-fisheries-amateur-fishing-amendment-regulations-no-2-2003.md) Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2003 (SR 2003/229).
 - Subclause (6) was inserted, as from 16 December 2005, by regulation [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/322-fisheries-amateur-fishing-amendment-regulations-2005.md) Fisheries (Amateur Fishing) Amendment Regulations 2005 (SR 2005/322).
+- Regulation 25B(7): added, on 1 June 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/93-fisheries-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2009 (SR 2009/93).
 
 </details>
 
 <a id="DLM113802"></a>
 
-#### 25C Person and vessel limits on number of rock lobster pots
+#### 25C Octopus pots
 
-(1) The maximum number of rock lobster pots that may be used, set, or possessed in New Zealand fisheries waters is—
-
-- (a) in the case of pots being used, set, or possessed by an individual (including by an individual who is the only person on a vessel), 3 pots:
-- (b) in the case of pots being used, set, or possessed by 2 or more individuals from a vessel, 6 pots.
-
-(2) A person contravenes this subclause if the person (being an individual to whom subclause [(1)(a)](#DLM113802) applies), on any day,—
-
-- (a) uses, sets, or possesses—
-  - (i) 4 pots; or
-  - (ii) 5 or 6 pots; or
-- (b) uses, sets, or possesses more than 6 pots.
-
-(3) A person contravenes this subclause if the person (being a person to whom subclause [(1)(b)](#DLM113802) applies), on any day,—
-
-- (a) uses, sets, or possesses pots from a vessel so that—
-  - (i) more than 6 pots but not more than 9 pots are being used, set, or possessed from the vessel; or
-  - (ii) more than 9 pots but not more than 12 pots are being used, set, or possessed from the vessel; or
-- (b) uses, sets, or possesses pots from a vessel so that more than 12 pots are being used, set, or possessed from the vessel.
+A person must not use or have on board any vessel or vehicle any pot to take octopus unless the entrance to the pot is covered and secured by a latch or similar device so that an octopus must force its way into the pot.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 25C was inserted, as from 1 October 2004, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/286-fisheries-amateur-fishing-amendment-regulations-2004.md) Fisheries (Amateur Fishing) Amendment Regulations 2004 (SR 2004/286).
+- Regulation 25C: substituted, on 1 June 2009, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/93-fisheries-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2009 (SR 2009/93).
 
 </details>
 
@@ -1016,9 +1051,9 @@ Nothing in these regulations applies to the use by a person of a landing net to 
 
 #### 29 Offences and penalties
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of regulations [6](#DLM113517), [6A(2)](#DLM113527), [7 to 15](#DLM113530), [17(1)](#DLM113548), [(2)](#DLM113548), [(3)](#DLM113548), [(4)](#DLM113548), or [(5A)](#DLM113548), [18](#DLM113551), [19(2)](#DLM113553), [(4)](#DLM113553), or [(5)](#DLM113553), [20](#DLM113573), [21](#DLM113575), [22(2)](#DLM113578), [23](#DLM113580), [24](#DLM113581), [25(1)](#DLM113582), [(1B)](#DLM113582), [(2)](#DLM113582), [(3)](#DLM113582), or [(4)](#DLM113582), [25B](#DLM113598), [25C(2)(a)](#DLM113802), [25C(3)(a)](#DLM113802), [26](#DLM113805), or [27A(7)](#DLM113813).
+(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of regulations [6](#DLM113517), [6A(2)](#DLM113527), [7](#DLM113530), [15A](#DLM2117201), [15B(2)(a)](#DLM2117202), 15B(3)(a), [16](#DLM113545), [17(1)](#DLM113548), [(2)](#DLM113548), [(3)](#DLM113548), [(4)](#DLM113548), or [(5A)](#DLM113548), [18](#DLM113551), [19(2)](#DLM113553), [(4)](#DLM113553), or [(5)](#DLM113553), [20](#DLM113573), [21](#DLM113575), [22(2)](#DLM113578), [23](#DLM113580), [24](#DLM113581), [25(1)](#DLM113582), (1B), (2), or (3), [25B](#DLM113598), [25C](#DLM113802), [26](#DLM113805), or [27A(7)](#DLM113813).
 
-(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of regulations [6A(3)](#DLM113527), [17(5B)](#DLM113548), [19(3)](#DLM113553), [22(3)](#DLM113578), [25(1C)](#DLM113582), [25C(2)(b)](#DLM113802), [25C(3)(b)](#DLM113802), or [28](#DLM113815).
+(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of regulations [6A(3)](#DLM113527), [15B(2)(b)](#DLM2117202) 15B(3)(b), [17(5B)](#DLM113548), [19(3)](#DLM113553), [22(3)](#DLM113578), [25(1C)](#DLM113582), , or [28](#DLM113815).
 
 (3) In the case of any person charged with being unlawfully in possession of more than the maximum number of any species of finfish, shellfish, or aquatic life to which the person is entitled, it is a defence if that person satisfies the court that the number of finfish, shellfish, or aquatic life in excess of the maximum was not taken in breach of these regulations.
 
@@ -1026,16 +1061,16 @@ Nothing in these regulations applies to the use by a person of a landing net to 
 
 <details><summary>Amendment history</summary>
 
-- The original subclause (1) was amended by regulation 3(1) Fisheries (Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1990/217) by substituting the expression “26, and 28” for the expression “and 26”.
-- The original subclause (1) was amended, as from 26 July 2001, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/148-fisheries-amateur-fishing-amendment-regulations-2001.md) Fisheries (Amateur Fishing) Amendment Regulations 2001 (SR 2001/148) by inserting the words “regulation 19 or regulation 21 in respect of paua, or”.
-- The original subclause (2) was amended by regulation 3(2) Fisheries (Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1990/217) by inserting the words “Subject to subclause (2A) of this regulation,”.
-- The original subclause (2A) was inserted by regulation 3(3) Fisheries (Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1990/217).
-- The original subclause (3) was amended by regulation 3(4) Fisheries (Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1990/217) by substituting the expression “section 105” for the expression “section 101”.
 - Regulation 29 was substituted, as from 1 October 2001, by regulation [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/254-fisheries-amateur-fishing-amendment-regulations-no-2-2001.md) Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/254).
+- Regulation 29(1): amended, on 1 June 2009, by [regulation 9(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/93-fisheries-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2009 (SR 2009/93).
+- Regulation 29(1): amended, on 1 June 2009, by [regulation 9(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/93-fisheries-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2009 (SR 2009/93).
+- Regulation 29(1): amended, on 1 June 2009, by [regulation 9(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/93-fisheries-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2009 (SR 2009/93).
 - Subclause (1) was amended, as from 11 July 2002, by regulation [3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/161-fisheries-amateur-fishing-amendment-regulations-2002.md) Fisheries (Amateur Fishing) Amendment Regulations 2002 (SR 2002/161) by substituting the expression “or (5A)” for the expression “(5), or (5A)”.
 - Subclause (1) was amended, as from 11 July 2002, by regulation [3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/161-fisheries-amateur-fishing-amendment-regulations-2002.md) Fisheries (Amateur Fishing) Amendment Regulations 2002 (SR 2002/161) by substituting the expression “25(1), (1B), (2), (3), or (4)” for the expression “25(1) or (1B)”.
 - Subclause (1) was amended, as from 1 October 2004, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/286-fisheries-amateur-fishing-amendment-regulations-2004.md) Fisheries (Amateur Fishing) Amendment Regulations 2004 (SR 2004/286) by inserting the expression “25C(2)(a), 25C(3)(a),” after the expression “25B,”.
 - Subclause (1) was amended, as from 1 March 2006, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/341-fisheries-amateur-fishing-amendment-regulations-no-2-2005.md) Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2005 (SR 2005/341) by substituting the expression “26, or 27A(7)” for the expression “or 26”.
+- Regulation 29(2): amended, on 1 June 2009, by [regulation 9(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/93-fisheries-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2009 (SR 2009/93).
+- Regulation 29(2): amended, on 1 June 2009, by [regulation 9(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/93-fisheries-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Amateur Fishing) Amendment Regulations 2009 (SR 2009/93).
 - Subclause (2) was amended, as from 31 March 2003, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/19-fisheries-amateur-fishing-amendment-regulations-2003.md) Fisheries (Amateur Fishing) Amendment Regulations 2003 (SR 2003/19), by omitting the words “(which are offences of exceeding 3 times the prescribed daily limit)”.
 - Subclause (2) was amended, as from 1 October 2004, by regulation [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/286-fisheries-amateur-fishing-amendment-regulations-2004.md) Fisheries (Amateur Fishing) Amendment Regulations 2004 (SR 2004/286) by inserting the expression “25C(2)(b), 25C(3)(b),” after the expression “25(1C),”.
 
@@ -1101,3 +1136,17 @@ The [Fisheries (South-East Area Amateur Fishing) Regulations 1986](https://githu
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 4 September 1986.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (Amateur Fishing) Regulations 1986. It incorporates all the amendments to the regulations as at 1 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Amateur Fishing) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/93-fisheries-amateur-fishing-amendment-regulations-2009.md) (SR 2009/93)
