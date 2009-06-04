@@ -9,11 +9,19 @@ assent: "2008-09-29"
 
 # Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/98/en/2008-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/98/en/2009-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 June 2009
 
 **Assent:** 29 September 2008
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Office of Treaty Settlements.
 
 <a id="DLM1375530"></a>
 
@@ -35,8 +43,6 @@ assent: "2008-09-29"
 
 (8) The Crown acquired lands of particular significance to the Affiliate through public works and scenery preservation legislation. In the nineteenth century, land was compulsorily acquired for public works purposes, including roading and railway. In the twentieth century, land was taken for internal communications, electricity generation, scenic reserves, forest plantation, and an aerodrome. Compensation was generally paid for the taking of lands. However, some Affiliate lands were used for roading purposes without compensation. Over time, through purchases and public works takings, the Affiliate lost ownership of some important geothermal lands and wahi tapu. The loss of these lands has impeded the ability of the Affiliate to exercise control over its taonga and wahi tapu and maintain and foster spiritual connections with those ancestral lands:
 
-The Parliament of New Zealand therefore enacts as follows:
-
 <a id="DLM1375534"></a>
 
 #### 1 Title
@@ -50,6 +56,12 @@ This Act is the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008.
 (1) [Sections 107](#DLM1375880) and [108](#DLM1375881) come into force on a date to be appointed by the Governor-General by Order in Council.
 
 (2) The rest of this Act comes into force on a date to be appointed by the Governor-General by Order in Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (except sections 107 and 108) brought into force, on 4 June 2009, by the [Affiliate Te Arawa Iwi and Hapu Claims Settlement Act Commencement Order 2009](../../../secondary-legislation/pco-drafted/2009/115-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-commencement-order-2009.md#DLM2011400) (SR 2009/115).
+
+</details>
 
 <a id="DLM1375536"></a>
 
@@ -563,7 +575,7 @@ In this Act, unless the context otherwise requires,—
 
 [Schedule 3](../1975/114-treaty-of-waitangi-act-1975.md#DLM1347539) of the Treaty of Waitangi Act 1975 is amended by inserting the following item in its appropriate alphabetical order: “Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008, [section 13(3)](#DLM1375727) and (4).”
 
-OIC
+OIC SR 2009/115 2009-06-04
 
 [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367)
 
@@ -773,7 +785,7 @@ Protocols do not restrict—
 (2) In [sections 32](#DLM1375761) and [34](#DLM1375763), **statements of association** means the statements—
 
 - (a) made by the Affiliate of the particular cultural, spiritual, historical, and traditional association of the Affiliate with each statutory area; and
-- (b) in the form set out in Part 2 of [Schedule 3](#DLM1376017) of the deed of settlement at the settlement date.
+- (b) in the form set out in Part 2 of Schedule 3 of the deed of settlement at the settlement date.
 
 <a id="DLM1375756"></a>
 
@@ -1035,7 +1047,7 @@ Except as expressly provided in this subpart, the statutory acknowledgement, geo
 
 [Schedule 11](../1991/69-resource-management-act-1991.md#DLM242504) of the Resource Management Act 1991 is amended by inserting the following item in its appropriate alphabetical order: “Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008”.
 
-OIC
+OIC SR 2009/115 2009-06-04
 
 [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
@@ -1799,6 +1811,12 @@ In this Act, **cultural redress property** means any of the following sites, and
 (11) The Minister of Tourism may execute any or all of the documents referred to in subsection (9) on behalf of the New Zealand Maori Arts and Crafts Institute as lessee.
 
 (12) A document executed under subsection (11) has effect as if it were properly executed by the New Zealand Maori Arts and Crafts Institute as lessee in accordance with the New Zealand Maori Arts and Crafts Institute Act 1963 and any rules made under that Act.
+
+OIC SR 2010/364 2010-11-18
+
+[Tourist and Health Resorts Control Act 1908](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175060) [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304)
+
+See 108(3) above for Tourist and Health Resorts Control Act 1908; and 108(4) for Reserves Act 1977
 
 ### School sites
 
@@ -3005,20 +3023,49 @@ The historical CNI forests land claims (as defined in [section 4](99-central-nor
 | Airport land | *South Auckland Land District—Rotorua District*<br>95.3180 hectares, more or less, being Part Lot 1 DPS 49938. All computer freehold register SA52C/128. |
 | Otari Pa | *South Auckland Land District—Western Bay of Plenty District* <br>1.0136 hectares, approximately, being Part Sections 1 and 4 Block X Waihi North Survey District. Part *Gazette* 1937 page 1711 and Part *Gazette* 1938 page 1601. Subject to survey. |
 
-**Legislative history**
+**Notes**
 
-2008-06-17 Introduction (Bill 223–1)
+### 1 General
 
-2008-06-24 First reading and referral to Māori Affairs Committee
+This is a reprint of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008. The reprint incorporates all the amendments to the Act as at 4 June 2009, as specified in the list of amendments at the end of these notes.
 
-2008-08-28 Reported from Māori Affairs Committee
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-2008-09-23 Second reading
+### 2 Status of reprints
 
-2008-09-23 Reported from committee of the whole House
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-2008-09-23 Third reading
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-2008-09-29 Royal assent.
+### 3 How reprints are prepared
 
-This Act is administered by the Office of Treaty Settlements.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Affiliate Te Arawa Iwi and Hapu Claims Settlement Act Commencement Order 2009](../../../secondary-legislation/pco-drafted/2009/115-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-commencement-order-2009.md#DLM2011400) (SR 2009/115)
