@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2008-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2009-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2008
+**Version as at:** 4 June 2009
 
 **Assent:** 10 October 1975
 
@@ -1450,6 +1450,8 @@ The Tribunal shall have a seal which shall be appended to all reports and recomm
 
 </details>
 
+Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008, [section 13(3)](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375727) and (4).
+
 Central North Island Forests Land Collective Settlement Act 2008, [section 7](../2008/99-central-north-island-forests-land-collective-settlement-act-2008.md#DLM1378482).
 
 Ngaa Rauru Kiitahi Claims Settlement Act 2005, [section 15(3)](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359568) and (4).
@@ -1480,6 +1482,7 @@ Waikato Raupatu Claims Settlement Act 1995, [section 9(2)](../1995/58-waikato-ra
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008: inserted, on 4 June 2009, by [section 15](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375730) of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98).
 - Schedule 3 Central North Island Forests Land Collective Settlement Act 2008: inserted, on 30 September 2008, by [section 33(2)](../2008/99-central-north-island-forests-land-collective-settlement-act-2008.md#DLM1378541) of the Central North Island Forests Land Collective Settlement Act 2008 (2008 No 99).
 - Schedule 3 Te Roroa Claims Settlement Act 2008: inserted, on 30 September 2008, by [section 14](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1580100) of the Te Roroa Claims Settlement Act 2008 (2008 No 100).
 
@@ -1489,7 +1492,7 @@ Waikato Raupatu Claims Settlement Act 1995, [section 9(2)](../1995/58-waikato-ra
 
 ### 1 General
 
-This is an eprint of the Treaty of Waitangi Act 1975. It incorporates all the amendments to the Treaty of Waitangi Act 1975 as at 30 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Treaty of Waitangi Act 1975. It incorporates all the amendments to the Act as at 4 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -1500,6 +1503,8 @@ This eprint has not been officialised. For more information about officialisatio
 Te Roroa Claims Settlement Act 2008 (2008 No 100): [section 14](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1580100)
 
 Central North Island Forests Land Collective Settlement Act 2008 (2008 No 99): [section 33(2)](../2008/99-central-north-island-forests-land-collective-settlement-act-2008.md#DLM1378541)
+
+Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98): [section 15](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375730)
 
 [Treaty of Waitangi Amendment Act 2008](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297524) (2008 No 34)
 
