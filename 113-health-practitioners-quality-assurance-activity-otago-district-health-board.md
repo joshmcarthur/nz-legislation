@@ -10,9 +10,9 @@ gazetted: "2004-05-13"
 
 # Health Practitioners (Quality Assurance Activity: Otago District Health Board) Notice 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/113-health-practitioners-quality-assurance-activity-otago-district-health-board.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/113-health-practitioners-quality-assurance-activity-otago-district-health-board.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/113-health-practitioners-quality-assurance-activity-otago-district-health-board.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/113/en/2009-05-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/113-health-practitioners-quality-assurance-activity-otago-district-health-board.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/113-health-practitioners-quality-assurance-activity-otago-district-health-board.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/113-health-practitioners-quality-assurance-activity-otago-district-health-board.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/113/en/2009-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 May 2009
+**Version as at:** 5 June 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -22,7 +22,7 @@ This notice is administered in the Ministry of Health.
 
 <details><summary>Amendment history</summary>
 
-- Health Practitioners (Quality Assurance Activity: Otago District Health Board) Notice 2004: expired, on 4 May 2009, pursuant to [section 54(4)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203852) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Health Practitioners (Quality Assurance Activity: Otago District Health Board) Notice 2004: revoked (after expiring on 4 May 2009), on 5 June 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/156-health-practitioners-quality-assurance-activitiesotago-district-health-board.md) of the Health Practitioners (Quality Assurance Activities—Otago District Health Board) Notice 2009 (SR 2009/156).
 
 </details>
 
@@ -119,12 +119,14 @@ Date of notification in *Gazette*: 13 May 2004.
 
 ### 1 General
 
-This is an eprint of the Health Practitioners (Quality Assurance Activity: Otago District Health Board) Notice 2004. It incorporates all the amendments to the notice as at 4 May 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Health Practitioners (Quality Assurance Activity: Otago District Health Board) Notice 2004. It incorporates all the amendments to the notice as at 5 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Health Practitioners (Quality Assurance Activities—Otago District Health Board) Notice 2009 (SR 2009/156): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/156-health-practitioners-quality-assurance-activitiesotago-district-health-board.md)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 54(4)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203852)
