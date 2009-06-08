@@ -10,15 +10,21 @@ gazetted: "2007-06-07"
 
 # Fisheries (Pukerua Bay Temporary Closure) Notice 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/149-fisheries-pukerua-bay-temporary-closure-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/149-fisheries-pukerua-bay-temporary-closure-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/149-fisheries-pukerua-bay-temporary-closure-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/149/en/2008-04-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/149-fisheries-pukerua-bay-temporary-closure-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/149-fisheries-pukerua-bay-temporary-closure-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/149-fisheries-pukerua-bay-temporary-closure-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/149/en/2009-06-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 April 2008
+**Version as at:** 8 June 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 The Fisheries (Pukerua Bay Temporary Closure) Notice 2007 is administered by the Ministry of Fisheries.
+
+<details><summary>Amendment history</summary>
+
+- Fisheries (Pukerua Bay Temporary Closure) Notice 2007: revoked, on 8 June 2009, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/151-fisheries-pukerua-bay-temporary-closure-notice-2009.md) of the Fisheries (Pukerua Bay Temporary Closure) Notice 2009 (SR 2009/151).
+
+</details>
 
 Pursuant to [section 186A](../../../act/public/1996/88-fisheries-act-1996.md#DLM397974) of the Fisheries Act 1996, the Minister of Fisheries gives the following notice.
 
@@ -75,16 +81,6 @@ Dated at Wellington this 4th day of June 2007.
 
 Jim Anderton,<br>Minister of Fisheries.
 
-<a id="DLM1345900"></a>
-
-## Explanatory note
-
-*This note is not part of the notice, but is intended to indicate its general effect.*
-
-This notice comes into force on 8 June 2007 and expires with the close of 7 June 2009.
-
-While this notice is in force, it bans the taking of fish, aquatic life, and seaweed from Pukerua Bay, except by hand-held line.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 7 June 2007.
@@ -93,7 +89,7 @@ Date of notification in *Gazette*: 7 June 2007.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Pukerua Bay Temporary Closure) Notice 2007. The reprint incorporates all the amendments to the Fisheries (Pukerua Bay Temporary Closure) Notice 2007 as at 15 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Pukerua Bay Temporary Closure) Notice 2007. The reprint incorporates all the amendments to the notice as at 8 June 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -133,3 +129,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Fisheries (Pukerua Bay Temporary Closure) Notice 2009 (SR 2009/151): [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/151-fisheries-pukerua-bay-temporary-closure-notice-2009.md)
