@@ -10,9 +10,9 @@ gazetted: "1991-08-01"
 
 # Civil Aviation Charges Regulations (No 2) 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2008-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2009-06-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 October 2008
+**Version as at:** 10 June 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -385,7 +385,12 @@ Every international operator shall pay any charges for which the operator is lia
 
 #### 20A Domestic passenger security charges
 
-(1) For the purpose of providing funds for the maintenance and operation of the Aviation Security Service, a holder of an air operator certificate, in respect of an air operation conducted in New Zealand on an aircraft with a passenger seating capacity of 90 or more passengers, must pay to the Authority a domestic passenger security charge of $4.66 for each passenger carried on each domestic sector of the operation.
+(1) For the purpose of providing funds for the maintenance and operation of the Aviation Security Service, a person described in subclause (1A), in respect of an air operation conducted in New Zealand on an aircraft with a passenger seating capacity of 90 or more passengers, must pay to the Authority a domestic passenger security charge of $4.66 for each passenger carried on each domestic sector of the operation.
+
+(1A) The persons are—
+
+- (a) a holder of an air operator certificate:
+- (b) a holder of an Australian AOC with ANZA privileges.
 
 (2) However, the charge imposed by subclause [(1)](#DLM148618) is not payable in respect of the following:
 
@@ -398,9 +403,10 @@ Every international operator shall pay any charges for which the operator is lia
 
 <details><summary>Amendment history</summary>
 
-- Regulations 20A and 20B were inserted, as from 1 April 2002, by regulation [4](../2002/43-civil-aviation-charges-amendment-regulations-2002.md#DLM113135) Civil Aviation Charges Amendment Regulations 2002 (SR 2002/43).
+- Regulation 20A: inserted, on 1 April 2002, by [regulation 4](../2002/43-civil-aviation-charges-amendment-regulations-2002.md#DLM113135) of the Civil Aviation Charges Amendment Regulations 2002 (SR 2002/43).
+- Regulation 20A(1): amended, on 10 June 2009, by [regulation 4(1)](../2009/132-civil-aviation-charges-amendment-regulations-2009.md#DLM2003407) of the Civil Aviation Charges Amendment Regulations 2009 (SR 2009/132).
 - Regulation 20A(1): amended, on 13 December 2007, by [regulation 5](../2007/347-civil-aviation-charges-amendment-regulations-no-2-2007.md#DLM1002310) of the Civil Aviation Charges Amendment Regulations (No 2) 2007 (SR 2007/347).
-- Subclause (1) was amended, as from 1 October 2005, by regulation [4](../2005/156-civil-aviation-charges-amendment-regulations-2005.md#DLM333457) Civil Aviation Charges Amendment Regulations 2005 (SR 2005/156) by substituting the expression “$3.57” for the expression “$2.80”..
+- Regulation 20A(1A): inserted, on 10 June 2009, by [regulation 4(2)](../2009/132-civil-aviation-charges-amendment-regulations-2009.md#DLM2003407) of the Civil Aviation Charges Amendment Regulations 2009 (SR 2009/132).
 
 </details>
 
@@ -425,7 +431,7 @@ Every international operator shall pay any charges for which the operator is lia
 
 <details><summary>Amendment history</summary>
 
-- Regulations 20A and 20B were inserted, as from 1 April 2002, by regulation [4](../2002/43-civil-aviation-charges-amendment-regulations-2002.md#DLM113135) Civil Aviation Charges Amendment Regulations 2002 (SR 2002/43).
+- Regulation 20B: inserted, on 1 April 2002, by [regulation 4](../2002/43-civil-aviation-charges-amendment-regulations-2002.md#DLM113135) of the Civil Aviation Charges Amendment Regulations 2002 (SR 2002/43).
 
 </details>
 
@@ -1120,13 +1126,15 @@ Date of notification in *Gazette*: 1 August 1991.
 
 ### 1 General
 
-This is an eprint of the Civil Aviation Charges Regulations (No 2) 1991. It incorporates all the amendments to the regulations as at 23 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Civil Aviation Charges Regulations (No 2) 1991. It incorporates all the amendments to the regulations as at 10 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Civil Aviation Charges Amendment Regulations 2009](../2009/132-civil-aviation-charges-amendment-regulations-2009.md#DLM2003400) (SR 2009/132)
 
 [Civil Aviation Charges Regulations (No 2) Amendment Regulations (No 2) 2008](../2008/322-civil-aviation-charges-regulations-no-2-amendment-regulations-no-2-2008.md#DLM1626600) (SR 2008/322)
 
