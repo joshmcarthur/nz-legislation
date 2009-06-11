@@ -10,9 +10,9 @@ gazetted: "2007-05-31"
 
 # Crown Minerals (Petroleum) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/138/en/2008-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/138/en/2009-06-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 May 2008
+**Version as at:** 11 June 2009
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Crown Minerals (Petroleum) Regulations 2007 are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Economic Development.
 
 Pursuant to [section 105(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247303) of the Crown Minerals Act 1991, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -84,6 +84,8 @@ These regulations come into force on 1 July 2007.
 
 **particulars** means a person's full name, address for service, email address, and contact telephone number
 
+**permit** means a permit in respect of petroleum
+
 **permit area**,—
 
 - (a) in relation to an application for a permit, means the unbroken area (bounded by defined lines and any coastline, sovereign, territorial, or other boundary) to which the application relates; and
@@ -105,6 +107,12 @@ These regulations come into force on 1 July 2007.
 - (b) includes a borehole producing or associated with producing petroleum.
 
 (2) Unless the context otherwise requires, any term used but not defined in these regulations, but defined in the Act, has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **permit**: inserted, on 11 June 2009, by [regulation 4](../2009/126-crown-minerals-petroleum-amendment-regulations-2009.md#DLM2020937) of the Crown Minerals (Petroleum) Amendment Regulations 2009 (SR 2009/126).
+
+</details>
 
 <a id="DLM438007"></a>
 
@@ -465,6 +473,8 @@ The information provided under [regulation 39(2)(b)](#DLM438062) that relates to
 - (b) signed by the permit holder; and
 - (c) lodged with the Secretary.
 
+(3A) If the permit holder is more than 1 person, [regulation 6(2)](#DLM438013) is satisfied, for the purposes of subclause (3) of this regulation, if the application is signed by the permit holder to whom the dealing directly relates.
+
 (4) An application under subclause (3) must be accompanied by—
 
 - (a) the prescribed fee or evidence of it having been paid; and
@@ -478,6 +488,12 @@ The information provided under [regulation 39(2)(b)](#DLM438062) that relates to
 - (a) creating any interest in or affecting any existing or future permit (other than by a transfer or lease of a permit); or
 - (b) transferring or otherwise dealing, either directly or indirectly, with any interest in or affecting any existing or future permit (other than by a transfer or lease of a permit); or
 - (c) imposing any obligation on the permit holder which relates to or affects the production of petroleum from the land to which the permit relates or the proceeds of the production (other than by a transfer or lease of the permit).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(3A): inserted, on 11 June 2009, by [regulation 5](../2009/126-crown-minerals-petroleum-amendment-regulations-2009.md#DLM2020940) of the Crown Minerals (Petroleum) Amendment Regulations 2009 (SR 2009/126).
+
+</details>
 
 <a id="DLM438039"></a>
 
@@ -709,7 +725,7 @@ A permit holder may flare or vent petroleum only if—
 
 #### 40 Half-yearly report on expenditure
 
-(1) A permit holder must supply to the Secretary, not later than 40 workingdays after the end of each half-year, a report on the expenditure incurred under the permit concerned during that half-year.
+(1) A permit holder must supply to the Secretary, not later than 40 working days after the end of each half-year, a report on the expenditure incurred under the permit concerned during that half-year.
 
 (2) The report must—
 
@@ -1121,7 +1137,13 @@ Despite [regulation 61](#DLM438096), the Crown Minerals (Petroleum) Regulations 
 
 [rr 15(3)](#DLM438025), [24(1)(a), (3)(a)](#DLM438037)
 
-![Form 3](138-crown-minerals-petroleum-regulations-2007/crownsch1form3v1.jpg) Permit holder details\*<br>Full name of permit holder:<br>Permit number:<br>Address for service:<br>\*The personal information you must include in this form is needed to process your application under the Crown Minerals Act 1991. You have the right under the Privacy Act 1993 or the Official Information Act 1982 to access and request that this information be corrected.<br>Person to contact concerning this notice<br>Full name of contact person:<br>Email address:<br>Supporting information<br>Please send with your application the prescribed fee required under the Crown Minerals (Petroleum Fees) Regulations 2006 for an application of this type (or evidence of it having been paid) and any information required under the Crown Minerals (Petroleum) Regulations 2007 to accompany an application of this type.<br>Authorised signature†<br>Authorised signature(s):<br>Date:<br>†If made by 2 or more persons, this application must be signed in accordance with regulation 6 of the Crown Minerals (Petroleum) Regulations 2007.
+![Image](138-crown-minerals-petroleum-regulations-2007/crownsch1form3.jpg) Permit holder details\*<br>Full name of permit holder:<br>Permit number:<br>Address for service:<br>\*The personal information you must include in this form is needed to process your application under the Crown Minerals Act 1991. You have the right under the Privacy Act 1993 or the Official Information Act 1982 to access and request that this information be corrected.<br>Person to contact concerning this notice<br>Full name of contact person:<br>Email address:<br>Supporting information<br>Please send with your application the prescribed fee required under the Crown Minerals (Petroleum Fees) Regulations 2006 for an application of this type (or evidence of it having been paid) and any information required under the Crown Minerals (Petroleum) Regulations 2007 to accompany an application of this type.<br>Authorised signature†<br>Authorised signature(s):<br>Date:<br>†If made by 2 or more persons, this application must be signed in accordance with regulation 6 of the Crown Minerals (Petroleum) Regulations 2007. However, under regulation 24(3A) of those regulations, an exception applies if the application is for the Minister's consent to otherwise deal with a permit. In this case, only the permit holder to whom the dealing directly relates is required to sign the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 3: amended, on 11 June 2009, by [regulation 6](../2009/126-crown-minerals-petroleum-amendment-regulations-2009.md#DLM2020941) of the Crown Minerals (Petroleum) Amendment Regulations 2009 (SR 2009/126).
+
+</details>
 
 <a id="DLM438309"></a>
 
@@ -1501,7 +1523,7 @@ Details of formation parameters, including—
 - (e) interpretation and discussion of the results of the matters in paragraphs (a) to (d); and
 - (f) detailed information on reservoir zoning; and
 - (g) data on formation temperature; and
-- (h) methods used to correct deviated hole data to true vertical depth; and—
+- (h) methods used to correct deviated hole data to true vertical depth; and
 - (i) maps for each reservoir zone showing isoporosity, the net to gross ratio, water saturation, and permeability; and
 - (j) results and interpretation of all forms of production logging and allied techniques in cased holes, and all repeat formation testing information (including all wireline formation testing and sampling); and
 - (k) the interpreted position of oil–water, gas–oil, and gas–water contacts and their derivation; and
@@ -1883,7 +1905,7 @@ Appraisal drilling, including any re-entries and side-tracks.
 
 #### 3
 
-Development drilling, including any re-entries and sidetracks.
+Development drilling, including any re-entries and side-tracks.
 
 <a id="DLM1334786"></a>
 
@@ -2798,27 +2820,6 @@ A statement of any refund of overpayment of provisional accounting profits royal
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM1329600"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 July 2007, revoke and replace the Crown Minerals (Petroleum) Regulations 1999 (the **1999 Regulations**).
-
-The regulations relate to the following matters:
-
-- the form and manner in which documents and things must be provided to the Secretary (the chief executive of the Ministry of Economic Development):
-- the form and manner of applications for permits and related matters under the [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242535) (the **Act**):
-- the form and manner of notices that are required under the Act:
-- how permit holders are to conduct mining operations, including the circumstances in which flaring and venting of petroleum may occur:
-- the reports and records that a permit holder is required to produce and supply to the Secretary:
-- the types of samples that a permit holder must obtain and the manner in which they must be supplied to the Secretary:
-- the content of royalty statements and royalty returns that a permit holder must supply to the Secretary:
-- the information supplied by permit holders to the Secretary under these regulations in relation to petroleum reserves and production that the Secretary may publicly disclose:
-- transitional matters in relation to the revocation of the 1999 Regulations:
-- other miscellaneous matters.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 31 May 2007.
@@ -2827,7 +2828,7 @@ Date of notification in *Gazette*: 31 May 2007.
 
 ### 1 General
 
-This is a reprint of the Crown Minerals (Petroleum) Regulations 2007. The reprint incorporates all the amendments to the Crown Minerals (Petroleum) Regulations 2007 as at 29 May 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Minerals (Petroleum) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 11 June 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2867,3 +2868,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Crown Minerals (Petroleum) Amendment Regulations 2009](../2009/126-crown-minerals-petroleum-amendment-regulations-2009.md#DLM2020930) (SR 2009/126)
