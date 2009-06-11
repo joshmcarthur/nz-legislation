@@ -10,9 +10,9 @@ gazetted: "2007-12-20"
 
 # Crown Minerals (Minerals and Coal) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/399/en/2008-06-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/399/en/2009-06-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 June 2008
+**Version as at:** 11 June 2009
 
 Anand Satyanand, Governor-General
 
@@ -50,7 +50,7 @@ These regulations come into force on 1 February 2008.
 
 (1) In these regulations, unless the context requires another meaning,—
 
-**2007 minerals programme** means the Minerals Programme for Minerals (Excluding Petroleum) 2007
+**2008 minerals programme** means the Minerals Programme for Minerals (Excluding Petroleum) 2008
 
 **Act** means the [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242535)
 
@@ -73,11 +73,13 @@ These regulations come into force on 1 February 2008.
 
 **net sales revenue** means net sales revenue calculated in accordance with the relevant minerals programme
 
-**other minerals programme** means any relevant minerals programme (other than the 2007 minerals programme)
+**other minerals programme** means any relevant minerals programme (other than the 2008 minerals programme)
 
 **particulars** means a person's full name, address for service, email address, and contact telephone number
 
 **past year**, in relation to a report, means the year to which the report relates
+
+**permit** means a permit other than a permit in respect of petroleum
 
 **permit area** has the meaning set out in [regulation 5](#DLM1120053)
 
@@ -88,11 +90,21 @@ These regulations come into force on 1 February 2008.
 **specific rate royalty** means a specified price to be paid—
 
 - (a) per unit of minerals sold; and
-- (b) in accordance with the 2007 minerals programme
+- (b) in accordance with the 2008 minerals programme
 
 **survey** means a survey, investigation, or specialised study undertaken in relation to a permit area or samples from a permit area.
 
 (2) Unless the context otherwise requires, any term used but not defined in these regulations, but defined in the Act, has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **2007 minerals programme**: revoked, on 11 June 2009, by [regulation 4(2)](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029821) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+- Regulation 3(1) **2008 minerals programme**: inserted, on 11 June 2009, by [regulation 4(1)](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029821) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+- Regulation 3(1) **other minerals programme**: amended, on 11 June 2009, by [regulation 4(3)](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029821) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+- Regulation 3(1) **permit**: inserted, on 11 June 2009, by [regulation 4(1)](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029821) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+- Regulation 3(1) **specific rate royalty** paragraph (b): amended, on 11 June 2009, by [regulation 4(4)](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029821) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+
+</details>
 
 <a id="DLM1120051"></a>
 
@@ -758,19 +770,32 @@ All reports and records supplied under [regulation 33](#DLM1120093) must be comp
 
 #### 44 Application of this Part
 
-(1) [Regulations 45 to 47](#DLM1120111) apply to a permit holder if the royalties for the permit concerned are calculated in accordance with the 2007 minerals programme.
+(1) [Regulations 45 to 47](#DLM1120111) apply to a permit holder if the royalties for the permit concerned are calculated in accordance with the 2008 minerals programme.
 
 (2) [Regulations 48 to 51](#DLM1120115) apply to a permit holder if the royalties for the permit concerned are calculated in accordance with any other relevant minerals programme.
 
-(3) [Regulation 52](#DLM1120120) applies to all permit holders required to make royalty payments, whether the payments are calculated under the 2007 minerals programme or any other relevant minerals programme.
+(3) [Regulation 52](#DLM1120120) applies to all permit holders required to make royalty payments, whether the payments are calculated under the 2008 minerals programme or any other relevant minerals programme.
 
-### Royalty payments, statements, and returns: 2007 minerals programme
+<details><summary>Amendment history</summary>
+
+- Regulation 44(1): amended, on 11 June 2009, by [regulation 5](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029829) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+- Regulation 44(3): amended, on 11 June 2009, by [regulation 5](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029829) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+
+</details>
+
+### Royalty payments, statements, and returns: 2008 minerals programme
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 11 June 2009, by [regulation 6](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029830) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+
+</details>
 
 <a id="DLM1120111"></a>
 
-#### 45 Interim royalty payment: 2007 minerals programme
+#### 45 Interim royalty payment: 2008 minerals programme
 
-(1) A permit holder who is required to make an interim royalty payment calculated under the 2007 minerals programme must make the payment—
+(1) A permit holder who is required to make an interim royalty payment calculated under the 2008 minerals programme must make the payment—
 
 - (a) to the Secretary (on behalf of the Crown); and
 - (b) not later than 30 July following the period of January to June to which the payment relates.
@@ -782,11 +807,18 @@ All reports and records supplied under [regulation 33](#DLM1120093) must be comp
 - (a) the information described in [Part 1](#DLM1363122) of Schedule 6; and
 - (b) a declaration signed by the permit holder that the interim royalty statement is true and correct.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 45 heading: amended, on 11 June 2009, by [regulation 7](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029831) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+- Regulation 45(1): amended, on 11 June 2009, by [regulation 7](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029831) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+
+</details>
+
 <a id="DLM1120112"></a>
 
-#### 46 Annual royalty return: 2007 minerals programme
+#### 46 Annual royalty return: 2008 minerals programme
 
-(1) A permit holder who is required to supply an annual royalty return in respect of a royalty calculated under the 2007 minerals programme must supply the return—
+(1) A permit holder who is required to supply an annual royalty return in respect of a royalty calculated under the 2008 minerals programme must supply the return—
 
 - (a) to the Secretary; and
 - (b) in a form acceptable to the Secretary; and
@@ -806,9 +838,16 @@ All reports and records supplied under [regulation 33](#DLM1120093) must be comp
 - (a) repay to the permit holder the amount overpaid; or
 - (b) at the request of the permit holder, credit the amount overpaid against the permit holder's liability for future royalties.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 46 heading: amended, on 11 June 2009, by [regulation 8](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029832) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+- Regulation 46(1): amended, on 11 June 2009, by [regulation 8](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029832) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+
+</details>
+
 <a id="DLM1120113"></a>
 
-#### 47 Final royalty return and payment: 2007 minerals programme
+#### 47 Final royalty return and payment: 2008 minerals programme
 
 (1) A permit holder who transfers a permit, or whose permit expires or is surrendered or revoked, must make a final royalty return and payment.
 
@@ -826,6 +865,12 @@ All reports and records supplied under [regulation 33](#DLM1120093) must be comp
   - (i) the quantity of unsold closing stock at the date of the transfer, expiry, surrender or revocation, if the permit is a permit subject to a specific rate royalty; or
   - (ii) the arm's length value of the closing stock that is unsold at the date of the transfer, expiry, surrender, or revocation, if the permit is a permit subject to an *ad valorem* royalty; and
 - (c) a declaration signed by the permit holder that the final royalty return is true and correct.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47 heading: amended, on 11 June 2009, by [regulation 9](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029833) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+
+</details>
 
 ### Royalty payments, statements, and returns: Other minerals programmes
 
@@ -989,11 +1034,19 @@ Despite [regulation 53](#DLM1120122), the [Crown Minerals (Minerals and Coal) Re
 
 <a id="DLM1120127"></a>
 
-#### 57 Permit holders electing to move to 2007 minerals programme
+#### 57 Permit holders electing to move to 2008 minerals programme
 
-(1) This regulation applies to a permit holder who, under [section 22(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246325) of the Act, desires that the 2007 minerals programme apply to the permit concerned instead of the relevant minerals programme.
+(1) This regulation applies to a permit holder who, under [section 22(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246325) of the Act, desires that the 2008 minerals programme apply to the permit concerned instead of the relevant minerals programme.
 
-(2) For the purposes of calculating royalties in respect of the permit, the royalty regime in the 2007 minerals programme takes effect as from 1 January of the year following the permit holder's indication for the 2007 minerals programme to apply.
+(2) For the purposes of calculating royalties in respect of the permit, the royalty regime in the 2008 minerals programme takes effect as from 1 January of the year following the permit holder's indication for the 2008 minerals programme to apply.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 57 heading: amended, on 11 June 2009, by [regulation 10](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029834) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+- Regulation 57(1): amended, on 11 June 2009, by [regulation 10](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029834) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+- Regulation 57(2): amended, on 11 June 2009, by [regulation 10](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029834) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+
+</details>
 
 <a id="DLM1120128"></a>
 
@@ -2311,9 +2364,15 @@ If more than 1 box is required, the boxes must be numbered consecutively.
 
 <a id="DLM1120312"></a>
 
-## Schedule 6 Information required to be supplied with royalty statements and royalty returns: 2007 minerals programme
+## Schedule 6 Information required to be supplied with royalty statements and royalty returns: 2008 minerals programme
 
 [rr 45(3)(a)](#DLM1120111), [46(2)(a)](#DLM1120112), [47(4)(a)](#DLM1120113)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 heading: amended, on 11 June 2009, by [regulation 11](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029835) of the Crown Minerals (Minerals and Coal) Amendment Regulations 2009 (SR 2009/127).
+
+</details>
 
 <a id="DLM1363122"></a>
 
@@ -2477,25 +2536,6 @@ A statement of any refund of overpayment of provisional accounting profits royal
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-<a id="DLM1120331"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 February 2008, revoke and replace the [Crown Minerals (Minerals and Coal) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/312-crown-minerals-minerals-and-coal-regulations-1999.md) (the **1999 Regulations**).
-
-The regulations relate to the following matters:
-
-- the form and manner in which documents and things must be provided to the Secretary (the chief executive of the Ministry of Economic Development):
-- the form and manner of applications for permits and related matters under the [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242535) (the **Act**):
-- the form and manner of notices that are required under the Act:
-- the reports and records that a permit holder is required to produce and supply to the Secretary:
-- the types of samples that a permit holder must obtain and the manner in which they must be supplied to the Secretary:
-- the content of royalty statements and royalty returns that a permit holder must supply to the Secretary:
-- transitional matters in relation to the revocation of the 1999 Regulations:
-- other miscellaneous matters.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 20 December 2007.
@@ -2504,7 +2544,7 @@ Date of notification in *Gazette*: 20 December 2007.
 
 ### 1 General
 
-This is a reprint of the Crown Minerals (Minerals and Coal) Regulations 2007. The reprint incorporates all the amendments to the Crown Minerals (Minerals and Coal) Regulations 2007 as at 18 June 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Minerals (Minerals and Coal) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 11 June 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2544,3 +2584,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Crown Minerals (Minerals and Coal) Amendment Regulations 2009](../2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md#DLM2029814) (SR 2009/127)
