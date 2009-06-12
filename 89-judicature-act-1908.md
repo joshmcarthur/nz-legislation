@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2009-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2009-06-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 May 2009
+**Version as at:** 12 June 2009
 
 **Assent:** 4 August 1908
 
@@ -4575,135 +4575,300 @@ The court’s registries must be open from 9 am to 5 pm on every day that is not
 
 <a id="DLM1818589"></a>
 
-### Subpart 2 Search of court documents
+### Subpart 2 Access to court documents
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 subpart 2: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+
+</details>
 
 <a id="DLM1818590"></a>
 
 #### 3.5 Interpretation
 
-For the purposes of [rules 3.6 to 3.11](#DLM1818595),—
+In this subpart, unless the context otherwise requires,—
 
-**document** includes—
+**access** means to search, inspect, or copy under the supervision of an officer of the court
 
-- (a) a record of oral evidence given at a hearing (other than notes made personally by the Judge):
-- (b) exhibits produced in evidence:
-- (c) a record of the reasons given by the Judge for his or her judgment (other than notes made personally by the Judge)
+**court file** means a collection of documents in the custody or control of the court that relate to a proceeding (including any interlocutory application associated with the proceeding)
 
-**file** includes part of a file.
+**document**—
 
-1908 No 89 Schedule 2 r 66(13)
+- (a) means any written material in the custody or control of the court that relates to a proceeding (including any interlocutory application associated with the proceeding), whether or not kept on a court file; and
+- (b) includes documentary exhibits, video recordings, records in electronic form, films, photographs, and images in electronic form; but
+- (c) excludes—
+  - (i) notes made by or for a Judge for his or her personal use; and
+  - (ii) any material that relates to the administration of the court
+
+**formal court record** means any of the following kept in a registry of the court:
+
+- (a) a register or index:
+- (b) any published list that gives notice of a hearing:
+- (c) a document that—
+  - (i) may be accessed under an enactment other than these rules; or
+  - (ii) constitutes notice of its contents to the public:
+- (d) a judgment, order, or minute of the court, including any record of the reasons given by the Judge:
+- (e) the rolls of barristers and solicitors kept under [section 56](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365776) of the Lawyers and Conveyancers Act 2006 or any former corresponding enactment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 3.5: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+
+</details>
 
 <a id="DLM1818595"></a>
 
-#### 3.6 Search of court records by person
+#### 3.6 Application
 
-(1) A person, on paying the prescribed fee, may search, inspect, and copy the following during office hours:
+(1) This subpart applies to documents while they are in the custody or control of the Court and until they are transferred to Archives New Zealand.
 
-- (a) registers and indexes of court records:
-- (b) a document on a file in the court’s registry if—
-  - (i) any Act provides for the search, inspection, or copying of that document; or
-  - (ii) that document is notice of its contents to the public.
+(2) These rules do not require any person to prepare a document that is not in existence at the time the document is sought.
 
-(2) [Rule 3.11](#DLM1818600) overrides subclause (1).
+<details><summary>Amendment history</summary>
 
-(3) A person may search, inspect, and copy a document on a file that relates to a proceeding that has terminated.
+- Schedule 2 rule 3.6: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
 
-(4) A person may search, inspect, and copy a document on a file relating to an interlocutory application—
-
-- (a) if the interlocutory application relates to—
-  - (i) a proceeding that has terminated; or
-  - (ii) an intended proceeding and leave to bring the proceeding is refused; or
-- (b) with the leave of the Judge if the interlocutory proceeding relates to an intended proceeding and a Judge is satisfied that the proceeding has not been commenced within a reasonable time.
-
-(5) [Rules 3.9](#DLM1818598) and [3.10](#DLM1818599) override subclauses (3) and (4).
-
-1908 No 89 Schedule 2 r 66(1), (3), (3A)
+</details>
 
 <a id="DLM1818596"></a>
 
-#### 3.7 Search of court records by party or solicitor representing party
+#### 3.7 General right of access to formal court record and certain applications under Administration Act 1969
 
-(1) A party to a proceeding or an interlocutory application or the solicitor on the record for that party may, without paying a fee, search, inspect, and copy the file relating to the proceeding or interlocutory application.
+(1) Subject to [rule 3.12](#DLM1818602), every person has the right to access the formal court record kept in a registry of the court.
 
-(2) Subclause (1) applies despite [rule 3.9(1) and (2)](#DLM1818598), but is overridden by rule 3.9(3) and (4).
+(2) Subject to [rule 3.12](#DLM1818602), every person has the right to access any document or court file that relates to an application or action for a grant of administration under the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629) or to a proceeding for the recall of any such grant.
 
-1908 No 89 Schedule 2 r 66(2)
+(3) Despite subclause (1) or (2), a Judge may direct that judgments or orders, or documents or files of the kind described in subclause (2), not be accessed without the permission of the court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 3.7: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+
+</details>
 
 <a id="DLM1818597"></a>
 
-#### 3.8 Search of documents relating to application for administration or recall under Administration Act 1969
+#### 3.8 Right of parties to access court file or documents
 
-(1) A person may search, inspect, or copy a document on a file relating to—
+(1) The parties to a proceeding, and their counsel, may (whether during or after the completion of the proceeding), under the supervision of an officer of the court,—
 
-- (a) an application or a proceeding for a grant of administration under the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629); or
-- (b) a proceeding for the recall of a grant of that kind.
+- (a) search and inspect the court file or any document relating to the proceeding, without payment of a fee; and
+- (b) copy any part or parts of the court file or any document relating to the proceeding on payment of any prescribed fee.
 
-(2) Subclause (1) applies whether or not the application, proceeding, or recall has been determined.
+(2) Despite subclause (1), a record of court proceedings in electronic form may be copied only with the permission of the court.
 
-(3) [Rule 3.9(3)](#DLM1818598) overrides subclauses (1) and (2).
+(3) Despite subclause (1), a Judge may direct that the court file or any document relating to the proceeding not be accessed by the parties or their counsel without the permission of the court.
 
-1908 No 89 Schedule 2 r 66(4)
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 3.8: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+
+</details>
 
 <a id="DLM1818598"></a>
 
-#### 3.9 Restrictions on searching documents relating to certain proceedings
+#### 3.9 Access to documents during substantive hearing stage
 
-(1) A person may not search, inspect, or copy a file or document on a file relating to proceedings under the following enactments:
+(1) This rule applies during the hearing of a proceeding (other than the hearing of an interlocutory application) and until—
 
-- (a) [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660):
-- (b) [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md):
-- (c) [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232):
-- (d) [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384):
-- (e) [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722):
-- (f) [Family Protection Act 1955](../1955/88-family-protection-act-1955.md#DLM291745):
-- (g) [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577):
-- (h) [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027):
-- (i) [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175):
-- (j) [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944):
-- (k) [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
-- (l) [Status of Children Act 1969](../1969/18-status-of-children-act-1969.md#DLM390653):
-- (m) an earlier enactment that corresponds with any of the enactments listed in paragraphs (a) to (l).
+- (a) the close of the 20th working day after the court has given the final judgment on the proceeding; or
+- (b) the discontinuance of the proceeding before the final judgment is given.
 
-(2) A person may not search, inspect, or copy a document filed in a defamation proceeding.
+(2) During the period to which this rule applies, any person may access any of the following documents relating to the proceeding:
 
-(3) A person may search, inspect, or copy a document, which a Judge has directed may not be inspected without leave, only if the person has the leave of a Judge.
+- (a) any pleading, reference, notice, or application filed in the court:
+- (b) affidavits, depositions, or other written statements admitted into evidence for the purposes of the hearing:
+- (c) documents admitted into evidence for the purposes of the hearing:
+- (d) if any evidence given orally at the hearing has been transcribed, a transcript of that evidence.
 
-(4) A person may search, inspect, or copy a file or document on a file relating to an application under [rule 9.60](#DLM1819087) or [28.4](#DLM1819965) only with the leave of a Judge.
+(3) Despite subclause (2), a Judge may, on his or her initiative or on request, direct that any document, or part of a document, relating to the proceeding not be accessed without the permission of a Judge.
 
-1908 No 89 Schedule 2 r 66(5)–(7A)
+(4) A request for access to a document under this rule is made informally to the Registrar by letter that—
+
+- (a) identifies the requested document; and
+- (b) gives the reasons for the request.
+
+(5) The following provisions apply when a request for access to a document is made under subclause (4):
+
+- (a) the Registrar must promptly give the parties or their counsel a copy of the request:
+- (b) a party who wishes to object must, before the relevant deadline (within the meaning of [rule 3.10](#DLM1818599)), give written notice of the objection to the Registrar, to the person who made the request, and to the other parties or their counsel:
+- (c) on receipt of an objection, the Registrar must promptly refer the objection and the request to the Judge for determination:
+- (d) unless the document is subject to a restriction stated in subclause (3) or in [rule 3.12](#DLM1818602), the Registrar must promptly give the person who made the request access to the document—
+  - (i) if the Registrar receives no objection before the expiry of the relevant deadline (within the meaning of [rule 3.10](#DLM1818599)); or
+  - (ii) if the parties or their counsel earlier agree that the person be given access to the document:
+- (e) every request that relates to a document that is subject to a restriction stated in subclause (3) or in [rule 3.12](#DLM1818602) is taken to be a request for the permission of a Judge, and must be promptly referred to the Judge by the Registrar.
+
+(6) The Judge may determine an objection referred to the Judge under subclause (5)(c) or a request for permission under subclause (3) or (5)(e) in any manner the Judge considers just.
+
+(7) For the purposes of subclause 2(b) and (c), **admitted into evidence** does not include evidence admitted provisionally.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 3.9: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+
+</details>
 
 <a id="DLM1818599"></a>
 
-#### 3.10 Time restriction on search of files and documents
+#### 3.10 Meaning of relevant deadline in rule 3.9
 
-A person may not search, inspect, or copy a file or a document on a file in a proceeding or an interlocutory application after the following periods:
+(1) For the purpose of [rule 3.9](#DLM1818598), where a party or counsel receives a copy of a request given to the party or counsel under that rule, **relevant deadline** means whichever of the following times is applicable:
 
-- (a) if there is a sealed judgment or order, the expiry of 6 years from the date of the judgment or order:
-- (b) if there is no sealed judgment or order, the expiry of 6 years from the date of the Judge’s reasons or minute making the order.
+- (a) if the copy of the request is received on a day on which the hearing is proceeding, 3 pm on the first working day after the day on which the copy is received:
+- (b) if the copy of the request is received on any other day, 3 pm on the third working day after the day on which the copy is received.
 
-1908 No 89 Schedule 2 r 66(8)
+(2) For the purposes of subclause (1), a person is deemed to receive a request—
+
+- (a) on the day on which it is emailed, faxed, or handed to the person:
+- (b) on the day after the day on which it is posted to the person.
+
+(3) This rule overrides [rule 6.6](#DLM1818819).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 3.10: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+
+</details>
 
 <a id="DLM1818600"></a>
 
-#### 3.11 Registrar may grant leave to search
+#### 3.11 Access to court files, documents, and formal court record in other cases
 
-(1) A Registrar may grant a person who is not authorised to search, inspect, or copy under [rule 3.6(3)](#DLM1818595) or is prohibited from searching, inspecting, or copying under [rule 3.9(1) or (2)](#DLM1818598) or [3.10](#DLM1818599), leave to search, inspect, or copy a file or document.
+If a person is not eligible to access a document, court file, or any part of the formal court record under any of [rules 3.7 to 3.9](#DLM1818596), the person may access the document, court file, or any part of the formal court record with the permission of the court, given on an application made under [rule 3.13](#DLM1818603).
 
-(2) An application made under subclause (1) may be on an informal basis.
+<details><summary>Amendment history</summary>
 
-(3) A Registrar must (subject to any directions of the Judge) grant leave to a person who has a genuine or proper interest.
+- Schedule 2 rule 3.11: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
 
-(4) A Judge may review a Registrar’s refusal to grant leave under this rule on an informal basis.
+</details>
 
-1908 No 89 Schedule 2 r 66(9)–(11)
+<a id="DLM1818602"></a>
+
+#### 3.12 Restrictions on access
+
+(1) Any right or permission conferred or given by these rules to access a document, court file, or any part of the formal court record is subject to—
+
+- (a) any enactment, court order, or direction limiting or prohibiting access or publication; and
+- (b) the payment of any prescribed fees for access.
+
+(2) A person may not access a document, court file, or any judgment or order, that relates to a proceeding brought under an enactment specified in subclause (3) unless—
+
+- (a) the person is a party to that proceeding; or
+- (b) the court permits the person to do so.
+
+(3) The enactments are as follows:
+
+- (a) [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660):
+- (b) [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md):
+- (c) [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276):
+- (d) [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232):
+- (e) [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384):
+- (f) [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722):
+- (g) [Family Protection Act 1955](../1955/88-family-protection-act-1955.md#DLM291745):
+- (h) [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577):
+- (i) [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027):
+- (j) [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175):
+- (k) [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944):
+- (l) [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
+- (m) [Status of Children Act 1969](../1969/18-status-of-children-act-1969.md#DLM390653):
+- (n) any former provisions corresponding to provisions of any of the Acts mentioned in paragraphs (a) to (m).
+
+(4) A person may search, inspect, or copy a document, court file, or any judgment or order relating to an application under [rule 9.60](#DLM1819087) or [28.4](#DLM1819965) (which relate to the service of New Zealand subpoenas in Australia) only with the leave of a Judge.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 3.12: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+
+</details>
+
+<a id="DLM1818603"></a>
+
+#### 3.13 Applications for permission to access documents, court file, or formal court record other than at hearing stage
+
+(1) This rule applies whenever the permission of the court is necessary under these rules and is sought to access a document, court file, or any part of the formal court record, except where access may be sought under [rule 3.9](#DLM1818598).
+
+(2) An application under this rule is made informally to the Registrar by a letter that—
+
+- (a) identifies the document, court file, or part of the formal court record that the applicant seeks to access; and
+- (b) gives the reasons for the application.
+
+(3) The application is heard and determined by a Judge or, if a Judge directs the Registrar to do so, by the Registrar.
+
+(4) On receipt of an application made in accordance with subclause (2), the Judge or Registrar may direct that the person file an interlocutory application or originating application.
+
+(5) The applicant must give notice of the application to any person who is, in the opinion of the Judge or Registrar, adversely affected by the application.
+
+(6) The Judge or Registrar may dispense with the giving of notice under subclause (5) if it would be impracticable to require notice to be given.
+
+(7) The Judge or Registrar may deal with an application on the papers, at an oral hearing, or in any other manner the Judge or Registrar considers just.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 3.13: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+
+</details>
+
+<a id="DLM1818604"></a>
+
+#### 3.14 Decisions on applications under rule 3.13
+
+(1) The Judge or Registrar may refuse an application made under [rule 3.13](#DLM1818603) or grant it in whole or in part without conditions or subject to any conditions that the Judge or Registrar thinks appropriate.
+
+(2) A Judge may permit access to a series of files for the purposes of research.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 3.14: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+
+</details>
+
+<a id="DLM2142533"></a>
+
+#### 3.15 Review of decisions by Registrar
+
+(1) Any decision by a Registrar under [rule 3.14](#DLM1818604) is subject to review by a Judge on the application of the applicant or any person affected.
+
+(2) [Rule 2.11](#DLM1818582) applies to subclause (1) as if the reference in that rule to a party were a reference to the applicant or any person affected.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 3.15: inserted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+
+</details>
+
+<a id="DLM2142534"></a>
+
+#### 3.16 Matters to be taken into account
+
+In determining an application under [rule 3.13](#DLM1818603), or a request for permission under [rule 3.9](#DLM1818598), or the determination of an objection under that rule, the Judge or Registrar must consider the nature of, and the reasons for, the application or request and take into account each of the following matters that is relevant to the application, request, or objection:
+
+- (a) the orderly and fair administration of justice:
+- (b) the protection of confidentiality, privacy interests (including those of children and other vulnerable members of the community), and any privilege held by, or available to, any person:
+- (c) the principle of open justice, namely, encouraging fair and accurate reporting of, and comment on, court hearings and decisions:
+- (d) the freedom to seek, receive, and impart information:
+- (e) whether a document to which the application or request relates is subject to any restriction under [rule 3.12](#DLM1818602):
+- (f) any other matter that the Judge or Registrar thinks just.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 3.16: inserted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+
+</details>
 
 <a id="DLM1818601"></a>
 
 ### Subpart 3 Investment of funds in court
 
-<a id="DLM1818602"></a>
+<details><summary>Amendment history</summary>
 
-#### 3.12 Application for order
+- Schedule 2 subpart 3: substituted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+
+</details>
+
+<a id="DLM2142535"></a>
+
+#### 3.17 Application for order
 
 (1) Subclause (2) applies if money has been, or is to be, paid into court in a proceeding under—
 
@@ -4716,11 +4881,17 @@ A person may not search, inspect, or copy a file or a document on a file in a pr
 
 1908 No 89 Schedule 2 r 69
 
-<a id="DLM1818603"></a>
+<details><summary>Amendment history</summary>
 
-#### 3.13 Powers of court in relation to application
+- Schedule 2 rule 3.17: inserted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
 
-(1) The court may, when making an order for investment of money under [rule 3.12](#DLM1818602),—
+</details>
+
+<a id="DLM2142536"></a>
+
+#### 3.18 Powers of court in relation to application
+
+(1) The court may, when making an order for investment of money under [rule 3.17](#DLM2142535),—
 
 - (a) direct that the security on which the money is invested must be taken in the name of the Registrar alone or with another person the court nominates; and
 - (b) also give—
@@ -4731,24 +4902,36 @@ A person may not search, inspect, or copy a file or a document on a file in a pr
 
 1908 No 89 Schedule 2 r 70
 
-<a id="DLM1818604"></a>
+<details><summary>Amendment history</summary>
 
-#### 3.14 Disposal of securities and income
+- Schedule 2 rule 3.18: inserted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+
+</details>
+
+<a id="DLM2142537"></a>
+
+#### 3.19 Disposal of securities and income
 
 (1) The court may, on the application of a party to a proceeding, direct that—
 
-- (a) the security on which money is invested under [rule 3.13](#DLM1818603) be transferred to a party or parties in the shares or proportions the court thinks just; or
+- (a) the security on which money is invested under [rule 3.17](#DLM2142535) be transferred to a party or parties in the shares or proportions the court thinks just; or
 - (b) the security be converted into money and the resulting capital and income be paid to a party or parties in the shares or proportions the court thinks just; or
 - (c) the capital be paid to a party or parties and the income be paid to another party or parties in the shares or proportions the court thinks just.
 
 (2) An application may be made—
 
-- (a) at the time of making an order under [rule 3.12](#DLM1818602); or
+- (a) at the time of making an order under [rule 3.17](#DLM2142535); or
 - (b) at a later time.
 
-(3) Unless the court directs otherwise, the income received from an investment under an order under [rule 3.12](#DLM1818602) must be paid to the party or parties who are found by the court to be entitled to the capital, in the shares or proportions the court thinks just.
+(3) Unless the court directs otherwise, the income received from an investment under an order under [rule 3.17](#DLM2142535) must be paid to the party or parties who are found by the court to be entitled to the capital, in the shares or proportions the court thinks just.
 
 1908 No 89 Schedule 2 r 71
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 3.19: inserted, on 12 June 2009, by [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+
+</details>
 
 <a id="DLM1818605"></a>
 
@@ -9926,9 +10109,15 @@ In [rules 9.59 to 9.67](#DLM1819086), unless the context otherwise requires, ter
 
 (4) The file relating to an application must be kept separate from the file relating to the proceeding to which the subpoena relates.
 
-(5) Despite [rule 3.9](#DLM1818598), no document relating to an application under this rule may be searched, inspected, or copied without the leave of a Judge.
+(5) As provided in [rule 3.11](#DLM1818600), no document relating to an application under this rule may be searched, inspected, or copied without the leave of a Judge.
 
 1908 No 89 Schedule 2 r 502C
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 9.60(5): amended, on 12 June 2009, by [rule 5](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034214) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+
+</details>
 
 <a id="DLM1819088"></a>
 
@@ -19479,9 +19668,15 @@ and includes a related interlocutory proceeding and an application for the issue
 
 (8) The file relating to every such application must be kept separate from the file relating to the New Zealand proceeding.
 
-(9) Despite [rule 3.9](#DLM1818598), no document relating to an application under this rule may be searched, inspected, or copied without the leave of a Judge.
+(9) As provided in [rule 3.11](#DLM1818600), no document relating to an application under this rule may be searched, inspected, or copied without the leave of a Judge.
 
 1908 No 89 Schedule 2 r 446U
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 28.4(9): amended, on 12 June 2009, by [rule 6](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034216) of the High Court (Access to Court Documents) Amendment Rules 2009 (SR 2009/133).
+
+</details>
 
 <a id="DLM1819966"></a>
 
@@ -27593,17 +27788,57 @@ then the period required or permitted for that step is the longer period.
 
 **proceeding** means any application to the court, however commenced, for the exercise of the civil jurisdiction of the court.
 
+**High Court (Access to Court Documents) Amendment Rules 2009**
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 11th day of May 2009
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to [section 51C](#DLM146607) of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
+
+**Rules**
+
+<a id="DLM2142579"></a>
+
+#### 1 Title
+
+These rules are the High Court (Access to Court Documents) Amendment Rules 2009.
+
+<a id="DLM2142580"></a>
+
+#### 2 Commencement
+
+These rules come into force on 12 June 2009.
+
+<a id="DLM2142581"></a>
+
+#### 7 Transitional provision
+
+Any application or appeal under [subpart 2](#DLM1818589) of Part 3 of the High Court Rules (as in force immediately before the commencement of these rules) that is not disposed of on the commencement of these rules must be dealt with as if [rule 4](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034211) of these rules had not been made.
+
+Michael Webster,<br>for Clerk of the Executive Council.
+
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+
+Date of notification in *Gazette*: 14 May 2009.
+
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Judicature Act 1908. It incorporates all the amendments to the Act as at 15 May 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Judicature Act 1908. It incorporates all the amendments to the Act as at 12 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[High Court (Access to Court Documents) Amendment Rules 2009](../../../secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md#DLM2034220) (SR 2009/133)
 
 [High Court Amendment Rules 2009](../../../secondary-legislation/pco-drafted/2009/75-high-court-amendment-rules-2009.md#DLM1933000) (SR 2009/75)
 
