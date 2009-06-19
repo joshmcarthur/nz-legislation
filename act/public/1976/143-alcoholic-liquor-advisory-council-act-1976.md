@@ -9,9 +9,9 @@ assent: "1976-12-09"
 
 # Alcohol Advisory Council Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/143-alcoholic-liquor-advisory-council-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/143-alcoholic-liquor-advisory-council-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/143-alcoholic-liquor-advisory-council-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/143/en/2009-03-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/143-alcoholic-liquor-advisory-council-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/143-alcoholic-liquor-advisory-council-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/143-alcoholic-liquor-advisory-council-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/143/en/2009-06-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 March 2009
+**Version as at:** 19 June 2009
 
 **Assent:** 9 December 1976
 
@@ -1067,18 +1067,24 @@ Where, pursuant to the terms of any will or other instrument creating a trust, a
 
 | **Class** | **Legal definition of class**<br>*Liquor which, if imported, would be classified within the following tariff items* | **Indicative description**<br>*Percentage of alcohol by volume in most items in class* | **Rate** |
 | --- | --- | --- | --- |
-| A | 2203.00.12, 2206.00.37, 2208.70.30, 2208.90.56 | More than 1.15% but not more than 2.5% | 1.5% |
-| B | 2203.00.22, 2203.00.31, 2203.00.39, 2206.00.47, 2208.70.40, 2208.90.60 | More than 2.5% but not more than 6% | Variable |
-| C | 2206.00.57, 2208.70.50, 2208.90.67 | More than 6% but not more than 9% | 8% |
-| D | 2204.10.01, 2204.10.18, 2204.21.18, 2204.29.18, 2205.10.19, 2205.10.38, 2205.90.19, 2205.90.38, 2206.00.08, 2206.00.68, 2208.70.60, 2208.90.79 | More than 9% but not more than 14% | 10% |
-| E | 2204.21.13, 2204.29.13, 2205.10.12, 2205.10.33, 2205.90.12, 2205.90.33, 2206.00.17, 2206.00.78, 2208.70.71, 2208.90.06, 2208.90.88 | More than 14% but not more than 23% | Variable |
-| F | 2206.00.28, 2206.00.89, 2208.20.04, 2208.20.08, 2208.20.19, 2208.20.29, 2208.30.04, 2208.30.08, 2208.30.19, 2208.40.04, 2208.40.08, 2208.40.19, 2208.50.04, 2208.50.08, 2208.50.19, 2208.60.19, 2208.60.29, 2208.60.99, 2208.70.80, 2208.90.08, 2208.90.48, 2208.90.99 | More than 23% | Variable |
+| A | 2203.00.12, 2206.00.37, 2208.70.30, 2208.90.62 | More than 1.15% but not more than 2.5% | 1.5% |
+| B | 2203.00.22, 2203.00.31, 2203.00.39, 2206.00.47, 2208.70.40, 2208.90.68 | More than 2.5% but not more than 6% | Variable |
+| C | 2206.00.57, 2208.70.50, 2208.90.72 | More than 6% but not more than 9% | 8% |
+| D | 2204.10.01, 2204.10.18, 2204.21.18, 2204.29.18, 2205.10.19, 2205.10.38, 2205.90.19, 2205.90.38, 2206.00.08, 2206.00.68, 2208.70.60, 2208.90.78 | More than 9% but not more than 14% | 10% |
+| E | 2204.21.13, 2204.29.13, 2205.10.12, 2205.10.33, 2205.90.12, 2205.90.33, 2206.00.17, 2206.00.78, 2208.70.71, 2208.90.06, 2208.90.85 | More than 14% but not more than 23% | Variable |
+| F | 2206.00.28, 2206.00.89, 2208.20.04, 2208.20.08, 2208.20.19, 2208.20.29, 2208.30.04, 2208.30.08, 2208.30.19, 2208.40.04, 2208.40.08, 2208.40.19, 2208.50.04, 2208.50.08, 2208.50.19, 2208.60.19, 2208.60.29, 2208.60.99, 2208.70.80, 2208.90.08, 2208.90.48, 2208.90.97 | More than 23% | Variable |
 
 <a id="DLM1913144"></a>
 
 ###### Method for determining variable rates
 
 For a given financial year, the variable rate for a class is the average alcohol content by volume of all the liquor of that class that was imported into or manufactured in New Zealand in the preceding statistical year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule table: substituted, on 19 June 2009, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/142-alcohol-advisory-council-schedule-amendment-order-2009.md) of the Alcohol Advisory Council (Schedule Amendment) Order 2009 (SR 2009/142).
+
+</details>
 
 **Alcohol Advisory Council Amendment Act 2009**
 
@@ -1110,12 +1116,14 @@ Section 28(1) of the principal Act, as in force immediately before the commencem
 
 ### 1 General
 
-This is an eprint of the Alcohol Advisory Council Act 1976. It incorporates all the amendments to the Act as at 17 March 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Alcohol Advisory Council Act 1976. It incorporates all the amendments to the Act as at 19 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Alcohol Advisory Council (Schedule Amendment) Order 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/142-alcohol-advisory-council-schedule-amendment-order-2009.md) (SR 2009/142)
 
 [Alcohol Advisory Council Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/4-alcohol-advisory-council-amendment-act-2009.md) (2009 No 4)
