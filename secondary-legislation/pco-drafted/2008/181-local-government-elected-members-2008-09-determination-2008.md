@@ -10,13 +10,15 @@ gazetted: "2008-07-03"
 
 # Local Government Elected Members (2008/09) Determination 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/181/en/2009-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/181/en/2009-06-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2009
+**Version as at:** 19 June 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This determination is administered by theRemuneration Authority.
 
 Pursuant to clause 6 of [Schedule 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175643) of the Local Government Act 2002 and to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
 
@@ -1419,7 +1421,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 |  |  |
 | --- | --- |
 | **Office** | **Annual salary**<br>**($)** |
-| Mayor | 143,848 |
+| Mayor | 144,029 |
 | Deputy Mayor | 74,197 |
 | Committee Chair (4) | 70,126 |
 | Deputy Committee Chair (5) | 59,439 |
@@ -2515,7 +2517,7 @@ The Council salary and any meeting fees allocated to councillors who have been a
 
 | **Office** | **Annual salary**<br>**($)** |
 | --- | --- |
-| Mayor | 77,414 |
+| Mayor | 76,750 |
 | Deputy Mayor | 34,103 |
 | Committee Chair (6) | 26,507 |
 | Councillor | 21,039 |
@@ -2634,9 +2636,11 @@ The Council salary and any meeting fees allocated to councillors who have been a
 - Schedule 2 **Gore District Council**: amended (with effect from 1 July 2008), on 3 October 2008, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/361-local-government-elected-members-2008-09-determination-2008-amendment.md) of the Local Government Elected Members (2008/09) Determination 2008 Amendment Determination 2008 (SR 2008/361).
 - Schedule 2 **Gore District Council**: amended (with effect from 1 July 2008), on 3 October 2008, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/361-local-government-elected-members-2008-09-determination-2008-amendment.md) of the Local Government Elected Members (2008/09) Determination 2008 Amendment Determination 2008 (SR 2008/361).
 - Schedule 2 **Hutt City Council**: substituted (with effect from 5 March 2009), on 1 May 2009, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/110-local-government-elected-members-2008-09-amendment-determination-2009.md) of the Local Government Elected Members (2008/09) Amendment Determination 2009 (SR 2009/110).
+- Schedule 2 **North Shore City Council**: amended (with effect from 20 April 2009), on 19 June 2009, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/170-local-government-elected-members-2008-09-amendment-determination-no-2-2009.md) of the Local Government Elected Members (2008/09) Amendment Determination (No 2) 2009 (SR 2009/170).
 - Schedule 2 **Ruapehu District Council**: amended (with effect from 1 July 2008), on 1 May 2009, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/110-local-government-elected-members-2008-09-amendment-determination-2009.md) of the Local Government Elected Members (2008/09) Amendment Determination 2009 (SR 2009/110).
 - Schedule 2 **Tauranga City Council**: amended (with effect from 1 July 2008), on 3 October 2008, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/361-local-government-elected-members-2008-09-determination-2008-amendment.md) of the Local Government Elected Members (2008/09) Determination 2008 Amendment Determination 2008 (SR 2008/361).
 - Schedule 2 **Waitakere City Council**: amended (with effect from 9 July 2008), on 3 October 2008, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/361-local-government-elected-members-2008-09-determination-2008-amendment.md) of the Local Government Elected Members (2008/09) Determination 2008 Amendment Determination 2008 (SR 2008/361).
+- Schedule 2 **Western Bay of Plenty District Council**: amended (with effect from 26 May 2009), on 19 June 2009, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/170-local-government-elected-members-2008-09-amendment-determination-no-2-2009.md) of the Local Government Elected Members (2008/09) Amendment Determination (No 2) 2009 (SR 2009/170).
 - Schedule 2 **Whangarei District Council**: substituted (with effect from 27 August 2008), on 3 October 2008, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/361-local-government-elected-members-2008-09-determination-2008-amendment.md) of the Local Government Elected Members (2008/09) Determination 2008 Amendment Determination 2008 (SR 2008/361).
 
 </details>
@@ -2733,7 +2737,7 @@ Date of notification in *Gazette*: 30 April 2009.
 
 ### 1 General
 
-This is a reprint of the Local Government Elected Members (2008/09) Determination 2008. The reprint incorporates all the amendments to the determination as at 1 May 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Elected Members (2008/09) Determination 2008. The reprint incorporates all the amendments to the determination as at 19 June 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2773,6 +2777,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Local Government Elected Members (2008/09) Amendment Determination (No 2) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/170-local-government-elected-members-2008-09-amendment-determination-no-2-2009.md) (SR 2009/170)
 
 [Local Government Elected Members (2008/09) Amendment Determination 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/110-local-government-elected-members-2008-09-amendment-determination-2009.md) (SR 2009/110)
 
