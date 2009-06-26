@@ -10,9 +10,9 @@ gazetted: "2004-06-29"
 
 # Securities Act (Airedale Developments (Auckland) Limited) Exemption Notice 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/197-securities-act-airedale-developments-auckland-limited-exemption-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/197-securities-act-airedale-developments-auckland-limited-exemption-notice-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/197-securities-act-airedale-developments-auckland-limited-exemption-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/197/en/2008-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/197-securities-act-airedale-developments-auckland-limited-exemption-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/197-securities-act-airedale-developments-auckland-limited-exemption-notice-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/197-securities-act-airedale-developments-auckland-limited-exemption-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/197/en/2009-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 March 2008
+**Version as at:** 26 June 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -20,7 +20,15 @@ A general outline of these changes is set out in the notes at the end of this ep
 
 This notice is administered by the Securities Commission.
 
+<details><summary>Amendment history</summary>
+
+- Securities Act (Airedale Developments (Auckland) Limited) Exemption Notice 2004: expired, on 26 June 2009, by [clause 3](#DLM270214).
+
+</details>
+
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
+
+**Notice**
 
 <a id="DLM270212"></a>
 
@@ -68,7 +76,7 @@ This notice expires on the close of 25 June 2009.
 
 **certificate of title** means a certificate of title or a computer unit title register, as appropriate, issued under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
 
-**key event** means the providing of a registrable transfer instrument to a subscriber in accordance with clause [6(a)(i)](#DLM270246)
+**key event** means the providing of a registrable transfer instrument to a subscriber in accordance with [clause 6(a)(i)](#DLM270246)
 
 **proportionate ownership scheme** means a contributory scheme that involves the investment of money in circumstances where—
 
@@ -77,11 +85,11 @@ This notice expires on the close of 25 June 2009.
 
 **registered valuer** means a person who is a registered valuer within the meaning of the [Valuers Act 1948](../../../act/public/1948/63-valuers-act-1948.md#DLM249941)
 
-**registrable transfer instrument** means a transfer instrument that may be used for the purpose of registering the transfer of any land or estate or interest in land in accordance with section [90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+**registrable transfer instrument** means a transfer instrument that may be used for the purpose of registering the transfer of any land or estate or interest in land in accordance with [section 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952
 
 **Regulations** means the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
 
-**relevant accommodation units** has the meaning set out in clause [4](#DLM270291) of Schedule 2
+**relevant accommodation units** has the meaning set out in [clause 4](#DLM270291) of Schedule 2
 
 **specified participatory securities** means participatory securities issued by ADAL in respect of the proportionate owner-ship scheme
 
@@ -109,41 +117,41 @@ This notice expires on the close of 25 June 2009.
 
 <a id="DLM270245"></a>
 
-#### 5 Exemption from sections [33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [51 to 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of Act
+#### 5 Exemption from sections 33(3), 37, 37A, and 51 to 54 of Act
 
-ADAL and every person acting on ADAL's behalf are exempted from sections [33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [51 to 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of specified participatory securities.
+ADAL and every person acting on ADAL's behalf are exempted from [sections 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [51 to 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of specified participatory securities.
 
 <a id="DLM270246"></a>
 
 #### 6 Conditions of exemption
 
-The exemption in clause [5](#DLM270245) is subject to the following conditions: Each subscriber must receive registrable transfer instrument (key event) and audited financial statements
+The exemption in [clause 5](#DLM270245) is subject to the following conditions: Each subscriber must receive registrable transfer instrument (key event) and audited financial statements
 
 - (a) that it is a term of each subscription contract that—
   - (i) each subscriber for specified participatory securities will be provided (on the settlement by the subscriber of the purchase of the accommodation unit) with a registrable transfer instrument that enables that subscriber to be registered as the proprietor of the stratum estate for that accommodation unit; and
   - (ii) each subscriber for specified participatory securities will receive a copy of audited annual financial statements in respect of the performance, financial position, and cash flows of the proportionate ownership scheme, being financial statements that comply with the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), no later than 5 months after each balance date of the proportionate ownership scheme:
-- (b) that no subscriptions for specified participatory securities will be received by, or on behalf of, ADAL unless a subscription contract with the terms referred to in paragraph [(a)](#DLM270246) has been entered into with the relevant subscriber:
+- (b) that no subscriptions for specified participatory securities will be received by, or on behalf of, ADAL unless a subscription contract with the terms referred to in paragraph (a) has been entered into with the relevant subscriber:
 
 Subscriptions must be held in trust
 
 - (c) that all subscriptions for specified participatory securities and any interest on those subscriptions are held in trust and must, immediately after each of them is received, be paid into a trust account:
-- (d) that no subscription is paid out of the trust account referred to in paragraph [(c)](#DLM270246) unless it is paid—
+- (d) that no subscription is paid out of the trust account referred to in paragraph (c) unless it is paid—
   - (i) to ADAL after—
     - (A) the key event has occurred for the relevant subscriber; and
     - (B) all conditions relating to the receipt of subscriptions by ADAL contained in the relevant subscription contract have been satisfied; or
   - (ii) to—
     - (A) ADAL in satisfaction of ADAL's right to forfeit and retain the part of a subscription that forms a deposit in accordance with the relevant subscription contract; and
     - (B) the relevant subscriber, to the extent that any of the relevant subscription remains after the deposit referred to in subsubparagraph (A) has been retained:
-- (e) that the trust account referred to in paragraph [(c)](#DLM270246) is maintained by a solicitor of the High Court of New Zealand and is subject to the [Solicitors' Trust Account Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md) and the money held in the trust account is money to which section [169A(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the [Law Practitioners Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) applies:
+- (e) that the trust account referred to in paragraph (c) is maintained by a solicitor of the High Court of New Zealand and is subject to the [Solicitors' Trust Account Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/17-solicitors-trust-account-regulations-1998.md) and the money held in the trust account is money to which [section 169A(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982 applies:
 
 Each subscriber must receive written statement from ADAL and independent registered valuer's report
 
 - (f) that each subscriber for specified participatory securities has, before entering into the subscription contract, received a copy of a written statement that—
-  - (i) sets out the matters referred to in Schedule [1](#DLM270247); and
+  - (i) sets out the matters referred to in [Schedule 1](#DLM270247); and
   - (ii) is signed by the directors of ADAL; and
   - (iii) is dated not more than 2 months before the subscriber's receipt of the written statement:
 - (g) that ADAL's written statement contains, or has attached, a copy of a report by an independent registered valuer that—
-  - (i) sets out the matters referred to in Schedule [2](#DLM270287); and
+  - (i) sets out the matters referred to in [Schedule 2](#DLM270287); and
   - (ii) is signed by the registered valuer; and
   - (iii) is dated not more than 4 months before the date of ADAL's written statement:
 
@@ -152,13 +160,13 @@ Subscriptions must be returned and no participatory securities allotted if key e
 - (h) that, if the key event has not occurred for a subscriber within 36 months of a subscription being received by, or on behalf of, ADAL (the settlement period), no specified participatory securities may be allotted to the relevant subscriber in relation to that subscription and that subscription must promptly be returned to the relevant subscriber, unless, before the end of the settlement period,—
   - (i) ADAL has given the relevant subscriber written notice that the key event will not occur before the end of the settlement period and that the subscriber is entitled to have that subscription returned at the end of the settlement period; and
   - (ii) the subscriber and ADAL have both signed a written agreement that clearly states that the settlement period is to be extended and specifies the period of time by which the settlement period is to be extended:
-- (i) that, if a subscriber signs a written agreement in accordance with paragraph [(h)(ii)](#DLM270246) and the key event has not occurred within the extended period of time specified in that agreement, no specified participatory securities may be allotted to that subscriber in relation to his or her or its subscription and that subscription must promptly be returned to that subscriber.
+- (i) that, if a subscriber signs a written agreement in accordance with paragraph (h)(ii) and the key event has not occurred within the extended period of time specified in that agreement, no specified participatory securities may be allotted to that subscriber in relation to his or her or its subscription and that subscription must promptly be returned to that subscriber.
 
 <a id="DLM270247"></a>
 
 ## Schedule 1 Matters to be specified or contained in ADAL's statement
 
-cl [6(f)](#DLM270246)
+[cl 6(f)](#DLM270246)
 
 <a id="DLM270248"></a>
 
@@ -286,7 +294,7 @@ The names and addresses of the following persons associated with the proportiona
 
 - (a) ADAL and its directors; and
 - (b) the manager of the scheme and, if that person was not the person first appointed as the manager of the scheme, the person first appointed as the manager of the scheme; and
-- (c) the solicitor referred to in clause [6(e)](#DLM270246) of this notice; and
+- (c) the solicitor referred to in [clause 6(e)](#DLM270246) of this notice; and
 - (d) the sales organisation (if any) through which the offer of specified participatory securities is to be made to the subscribers; and
 - (e) the names and addresses of any promoters:
 
@@ -328,7 +336,7 @@ The qualifications and experience of the manager of the proportionate ownership 
 
 <details><summary>Amendment history</summary>
 
-- Subclause (1)(d) was amended, as from 20 January 2006, by clause [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/2-securities-act-airedale-developments-auckland-limited-exemption-amendment.md) Securities Act (Airedale Developments (Auckland) Limited) Exemption Amendment Notice 2006 (SR 2006/2) by inserting the words “or civil union partner” after the word “spouse”.
+- Subclause (1)(d) was amended, as from 20 January 2006, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/2-securities-act-airedale-developments-auckland-limited-exemption-amendment.md) Securities Act (Airedale Developments (Auckland) Limited) Exemption Amendment Notice 2006 (SR 2006/2) by inserting the words “or civil union partner” after the word “spouse”.
 
 </details>
 
@@ -361,7 +369,7 @@ The purchase price to be paid by a subscriber for his or her or its accommodatio
 - (g) alteration charges :
 - (h) other charges.
 
-(2) A statement as to which of the types of charges specified in subclause [(1)](#DLM270266) are or may be payable by ADAL, or from the proportionate ownership scheme, to a promoter or administration manager or investment manager, or to an associated person of ADAL or of the promoter or of the administration manager or of the investment manager, being charges that will or may affect the amount of the returns to subscribers.
+(2) A statement as to which of the types of charges specified in subclause (1) are or may be payable by ADAL, or from the proportionate ownership scheme, to a promoter or administration manager or investment manager, or to an associated person of ADAL or of the promoter or of the administration manager or of the investment manager, being charges that will or may affect the amount of the returns to subscribers.
 
 (3) A brief description of any practices of ADAL or any associated person in relation to charges that will or may affect the amount of the returns to subscribers.
 
@@ -371,9 +379,9 @@ The purchase price to be paid by a subscriber for his or her or its accommodatio
 
 #### 14 Amount of charges
 
-(1) If a charge, or the minimum or maximum amount of a charge, referred to in clause [13(1)](#DLM270266) can, at the date of ADAL's statement, be expressed as a dollar amount (or as a percentage of another dollar amount), a statement of the dollar amount (or of the percentage and a description of the other dollar amount).
+(1) If a charge, or the minimum or maximum amount of a charge, referred to in [clause 13(1)](#DLM270266) can, at the date of ADAL's statement, be expressed as a dollar amount (or as a percentage of another dollar amount), a statement of the dollar amount (or of the percentage and a description of the other dollar amount).
 
-(2) If a charge, or the minimum or maximum amount of a charge, referred to in clause [13(1)](#DLM270266) cannot, at the date of ADAL's statement, be expressed as a dollar amount (or as a percentage of another dollar amount), a statement describing how the charge will be calculated and what procedure is available to the subscriber to ascertain the amount at the time of, and following, the subscription.
+(2) If a charge, or the minimum or maximum amount of a charge, referred to in [clause 13(1)](#DLM270266) cannot, at the date of ADAL's statement, be expressed as a dollar amount (or as a percentage of another dollar amount), a statement describing how the charge will be calculated and what procedure is available to the subscriber to ascertain the amount at the time of, and following, the subscription.
 
 <a id="DLM270268"></a>
 
@@ -487,7 +495,7 @@ Any other information that would be material to a prospective subscriber's decis
 
 ## Schedule 2 Matters to be specified in independent registered valuer's report
 
-cl [6(g)](#DLM270246)
+[cl 6(g)](#DLM270246)
 
 <a id="DLM270288"></a>
 
@@ -531,7 +539,7 @@ The present use of the relevant accommodation units.
 
 (1) The nature of any regional or district plan rules, existing use rights, resource consents, or other statutory requirements relating to the relevant accommodation units.
 
-(2) Whether or not the intended use of the relevant accommodation units for the purposes of the proportionate ownership scheme complies with the rules, rights, consents, or other, statutory requirements referred to in subclause [(1)](#DLM270294).
+(2) Whether or not the intended use of the relevant accommodation units for the purposes of the proportionate ownership scheme complies with the rules, rights, consents, or other, statutory requirements referred to in subclause (1).
 
 <a id="DLM270295"></a>
 
@@ -581,11 +589,9 @@ Dated at Wellington this 28th day of June 2004.
 
 The Common Seal of the Securities Commission was affixed in the presence of:
 
-J Diplock,
-
-Chairperson.
-
 \[LS\]
+
+J Diplock,<br>Chairperson.
 
 <a id="DLM270803"></a>
 
@@ -595,15 +601,15 @@ This notice comes into force on the day after the date of its notification in th
 
 The notice applies to offers by Airedale Developments (Auckland) Limited of participatory securities in a contributory scheme for ownership interests in accommodation units (which are real property).
 
-The notice exempts those offers, subject to conditions, from sections [33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [51 to 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (which include the prospectus and investment statement requirements).
+The notice exempts those offers, subject to conditions, from [sections 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [51 to 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 (which include the prospectus and investment statement requirements).
 
-These conditions include a requirement for investors to be supplied with a written statement containing the information specified in Schedule [1](#DLM270247) and with a report by a registered valuer that contains the information specified in Schedule [2](#DLM270287). It must be a term of each subscription contract that the subscriber receives a registrable transfer instrument (and so the certificate of title) for each accommodation unit.
+These conditions include a requirement for investors to be supplied with a written statement containing the information specified in [Schedule 1](#DLM270247) and with a report by a registered valuer that contains the information specified in [Schedule 2](#DLM270287). It must be a term of each subscription contract that the subscriber receives a registrable transfer instrument (and so the certificate of title) for each accommodation unit.
 
 The Securities Commission considers that it is appropriate to grant this exemption because—
 
-- • the detailed disclosure provisions of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) are not ideally suited to offers of real property; and
-- • the exemption recognises the protection afforded to investors by the receipt of a certificate of title for each unit under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) and provides extended valuation information that provides the most relevant information to investors; and
-- • the exemption is consistent with the Commission's previous exemptions for similar offers of securities relating to interests in real property.
+- the detailed disclosure provisions of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) are not ideally suited to offers of real property; and
+- the exemption recognises the protection afforded to investors by the receipt of a certificate of title for each unit under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md) and provides extended valuation information that provides the most relevant information to investors; and
+- the exemption is consistent with the Commission's previous exemptions for similar offers of securities relating to interests in real property.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -639,12 +645,14 @@ Date of notification in *Gazette*: 6 March 2008.
 
 ### 1 General
 
-This is an eprint of the Securities Act (Airedale Developments (Auckland) Limited) Exemption Notice 2004. It incorporates all the amendments to the Securities Act (Airedale Developments (Auckland) Limited) Exemption Notice 2004 as at 7 March 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Act (Airedale Developments (Auckland) Limited) Exemption Notice 2004. It incorporates all the amendments to the notice as at 26 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Securities Act (Airedale Developments (Auckland) Limited) Exemption Notice 2004 (SR 2004/197): [clause 3](#DLM270214)
 
 Securities Act (Amendments to Exemption Notices Affecting Investment Adviser Information) Exemption Notice 2008 (SR 2008/60): [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/60-securities-act-amendments-to-exemption-notices-affecting-investment-adviser.md)
