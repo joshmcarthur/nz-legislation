@@ -9,9 +9,9 @@ assent: "1956-10-25"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2009-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2009-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 April 2009
+**Version as at:** 26 June 2009
 
 **Assent:** 25 October 1956
 
@@ -2173,23 +2173,23 @@ The local authority shall cause printed copies of all its bylaws under this Act 
 
 #### 69C Application of sections 69S to 69ZC generally
 
-(1) A drinking-water supplier who, on or after 1 July 2009 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council, commences supplying drinking water using a new drinking-water supply that is a large, medium, minor, small, neighbourhood, or rural agricultural drinking-water supply, must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that drinking-water supply, on and after the commencement of supply.
+(1) A drinking-water supplier who, on or after 1 July 2009 or any later date appointed for the purposes of this subsection by the Governor-General by [Order in Council](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md), commences supplying drinking water using a new drinking-water supply that is a large, medium, minor, small, neighbourhood, or rural agricultural drinking-water supply, must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that drinking-water supply, on and after the commencement of supply.
 
-(2) A networked supplier or operator of a designated port or airport who uses a large drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2009 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
+(2) A networked supplier or operator of a designated port or airport who uses a large drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2009 or any later date appointed for the purposes of this subsection by the Governor-General by [Order in Council](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md).
 
-(3) A networked supplier or operator of a designated port or airport who uses a medium drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2010 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
+(3) A networked supplier or operator of a designated port or airport who uses a medium drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2010 or any later date appointed for the purposes of this subsection by the Governor-General by [Order in Council](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md).
 
-(4) A networked supplier or operator of a designated port or airport who uses a minor drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2011 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
+(4) A networked supplier or operator of a designated port or airport who uses a minor drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2011 or any later date appointed for the purposes of this subsection by the Governor-General by [Order in Council](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md).
 
-(5) A networked supplier or operator of a designated port or airport who uses a small drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2012 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
+(5) A networked supplier or operator of a designated port or airport who uses a small drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2012 or any later date appointed for the purposes of this subsection by the Governor-General by [Order in Council](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md).
 
-(6) A networked supplier or operator of a designated port or airport who uses a neighbourhood drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2013 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
+(6) A networked supplier or operator of a designated port or airport who uses a neighbourhood drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply, on and after 1 July 2013 or any later date appointed for the purposes of this subsection by the Governor-General by [Order in Council](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md).
 
 (7) Despite subsections (2) to (6), a networked supplier or operator of a designated port or airport who uses a rural agricultural drinking-water supply must comply with [sections 69S to 69ZC](#DLM1410277) in respect of that supply on the latest of the following dates:
 
 - (a) 1 July 2013:
 - (b) the date on which the drinking-water standards are amended to make specific provision in respect of rural agricultural drinking-water supplies:
-- (c) any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
+- (c) any later date appointed for the purposes of this subsection by the Governor-General by [Order in Council](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md).
 
 (8) [sections 69S to 69ZC](#DLM1410277) do not apply to a drinking-water supplier who—
 
@@ -2199,6 +2199,13 @@ The local authority shall cause printed copies of all its bylaws under this Act 
 <details><summary>Amendment history</summary>
 
 - Section 69C: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69C(1): 1 July 2012 appointed as later date for the purposes of section 69C(1) of the Health Act 1956, on 26 June 2009, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
+- Section 69C(2): 1 July 2012 appointed as later date for the purposes of section 69C(2) of the Health Act 1956, on 26 June 2009, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
+- Section 69C(3): 1 July 2013 appointed as later date for the purposes of section 69C(3) of the Health Act 1956, on 26 June 2009, by [clause 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
+- Section 69C(4): 1 July 2014 appointed as later date for the purposes of section 69C(4) of the Health Act 1956, on 26 June 2009, by [clause 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
+- Section 69C(5): 1 July 2015 appointed as later date for the purposes of section 69C(5) of the Health Act 1956, on 26 June 2009, by [clause 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
+- Section 69C(6): 1 July 2016 appointed as later date for the purposes of section 69C(1) of the Health Act 1956, on 26 June 2009, by [clause 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
+- Section 69C(7): 1 July 2016 appointed as later date for the purposes of section 69C(7) of the Health Act 1956, on 26 June 2009, by [clause 3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) of the Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009 (SR 2009/176).
 
 </details>
 
@@ -7924,13 +7931,15 @@ This Act is the Human Tissue Act 2008.
 
 ### 1 General
 
-This is an eprint of the Health Act 1956. It incorporates all the amendments to the Act as at 29 April 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Health Act 1956. It incorporates all the amendments to the Act as at 26 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/176-health-deferral-of-general-application-of-sections-69s-to-69zc-order-2009.md) (SR 2009/176)
 
 [Health (Non-Seasonal Influenza) Order 2009](../../../secondary-legislation/pco-drafted/2009/113-health-non-seasonal-influenza-order-2009.md#DLM2008600) (SR 2009/113)
 
