@@ -10,9 +10,19 @@ gazetted: "2007-09-20"
 
 # State-Owned Enterprises (Asure New Zealand Limited) Order 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/273-state-owned-enterprises-asure-new-zealand-limited-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/273-state-owned-enterprises-asure-new-zealand-limited-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/273-state-owned-enterprises-asure-new-zealand-limited-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/273/en/2007-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/273-state-owned-enterprises-asure-new-zealand-limited-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/273-state-owned-enterprises-asure-new-zealand-limited-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/273-state-owned-enterprises-asure-new-zealand-limited-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/273/en/2009-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 27 June 2009
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 This order is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- State-Owned Enterprises (Asure New Zealand Limited) Order 2007: revoked, on the close of 26 June 2009, by [section 11](../../../act/public/2007/21-state-owned-enterprises-agriquality-limited-and-asure-new-zealand-limited-act.md#DLM409300) of the State-Owned Enterprises (AgriQuality Limited and Asure New Zealand Limited) Act 2007 (2007 No 21).
+
+</details>
 
 <a id="DLM972977"></a>
 
@@ -20,7 +30,7 @@ This order is administered by the Treasury.
 
 At Wellington this 17th day of September 2007
 
-Pursuant to section 8 of the State-Owned Enterprises (AgriQuality Limited and Asure New Zealand Limited) Act 2007, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister for State Owned Enterprises, makes the following order.
+Pursuant to [section 8](../../../act/public/2007/21-state-owned-enterprises-agriquality-limited-and-asure-new-zealand-limited-act.md#DLM409097) of the [State-Owned Enterprises (AgriQuality Limited and Asure New Zealand Limited) Act 2007](../../../act/public/2007/21-state-owned-enterprises-agriquality-limited-and-asure-new-zealand-limited-act.md#DLM409062), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister for State Owned Enterprises, makes the following order.
 
 <a id="DLM972980"></a>
 
@@ -38,7 +48,7 @@ This order comes into force on 1 October 2007.
 
 #### 3 Amendment to Acts
 
-The Acts specified in the Schedule are amended in the manner indicated in that schedule.
+The Acts specified in the [Schedule](#DLM972984) are amended in the manner indicated in that schedule.
 
 2007-10-01
 
@@ -58,7 +68,7 @@ The State-Owned Enterprises (Agriquality New Zealand Limited and Asure New Zeala
 
 ## Schedule Enactments amended
 
-cl [3](#DLM972982)
+[cl 3](#DLM972982)
 
 <a id="DLM972985"></a>
 
@@ -94,6 +104,20 @@ This order, which comes into force on 1 October 2007, amends a number of enactme
 
 It also revokes the State-Owned Enterprises (Agriquality New Zealand Limited and Asure New Zealand Limited) Order 1998.
 
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 20 September 2007.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the State-Owned Enterprises (Asure New Zealand Limited) Order 2007 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+State-Owned Enterprises (AgriQuality Limited and Asure New Zealand Limited) Act 2007 (2007 No 21): [section 11](../../../act/public/2007/21-state-owned-enterprises-agriquality-limited-and-asure-new-zealand-limited-act.md#DLM409300)
