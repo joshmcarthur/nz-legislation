@@ -9,9 +9,9 @@ assent: "2007-06-26"
 
 # State-Owned Enterprises (AgriQuality Limited and Asure New Zealand Limited) Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/21-state-owned-enterprises-agriquality-limited-and-asure-new-zealand-limited-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/21-state-owned-enterprises-agriquality-limited-and-asure-new-zealand-limited-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/21-state-owned-enterprises-agriquality-limited-and-asure-new-zealand-limited-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/21/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/21-state-owned-enterprises-agriquality-limited-and-asure-new-zealand-limited-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/21-state-owned-enterprises-agriquality-limited-and-asure-new-zealand-limited-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/21-state-owned-enterprises-agriquality-limited-and-asure-new-zealand-limited-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/21/en/2009-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 27 June 2009
 
 **Assent:** 26 June 2007
 
@@ -21,7 +21,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The State-Owned Enterprises (AgriQuality Limited and Asure New Zealand Limited) Act 2007 is administered by the Treasury.
+This Act is administered by the Treasury.
 
 <a id="DLM409066"></a>
 
@@ -115,93 +115,75 @@ This Act binds the Crown.
 
 ### Subpart 2 Merger of AgriQuality Limited and Asure New Zealand Limited
 
+<details><summary>Amendment history</summary>
+
+- Subpart 2: expired, on 27 June 2009, by [section 11](#DLM409300).
+
+</details>
+
 <a id="DLM409088"></a>
 
 #### 7 Interpretation
 
-In this subpart, unless the context otherwise requires,—
+<details><summary>Amendment history</summary>
 
-**merger of AgriQuality and Asure** means any arrangement concerning AgriQuality Limited and Asure New Zealand Limited under which—
+- Section 7: expired, on 27 June 2009, by [section 11](#DLM409300).
 
-- (a) those 2 companies amalgamate and continue as 1 company, which may be AgriQuality Limited, Asure New Zealand Limited, or a new company (which must be a State enterprise); or
-- (b) one of those companies becomes a subsidiary of the other company; or
-- (c) both of those companies become subsidiaries of another company (which must be a State enterprise)
+</details>
 
-**responsible Minister** means the Minister or (as the case may be) Ministers of the Crown for the time being responsible for AgriQuality Limited and Asure New Zealand Limited
-
-**State enterprise** means an organisation named in [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986
-
-**subsidiary** has the same meaning as in [sections 5](../1993/105-companies-act-1993.md#DLM319999) and [6](../1993/105-companies-act-1993.md#DLM320101) of the Companies Act 1993.
+*\[Expired\]*
 
 <a id="DLM409097"></a>
 
 #### 8 Amendments and repeals to enactments resulting from merger of AgriQuality and Asure
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the responsible Minister, do 1 or more of the following:
-
-- (a) amend Schedule 36 of the Income Tax Act 2006 by omitting either or both of the following items:
-  - (i) AgriQuality New Zealand Limited:
-  - (ii) Asure New Zealand Limited:
-- (b) amend [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the Ombudsmen Act 1975 by omitting either or both of the following items:
-  - (i) AgriQuality Limited:
-  - (ii) Asure New Zealand Limited:
-- (c) amend [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986 by omitting either or both of the following items:
-  - (i) AgriQuality Limited:
-  - (ii) Asure New Zealand Limited:
-- (d) amend [Schedule 2](../1986/124-state-owned-enterprises-act-1986.md#DLM98602) of the State-Owned Enterprises Act 1986 by omitting either or both of the following items:
-  - (i) AgriQuality Limited:
-  - (ii) Asure New Zealand Limited:
-- (e) amend the definition of **organic milk** in [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) of the Dairy Industry Restructuring (Raw Milk) Regulations 2001 by—
-  - (i) repealing paragraph (c); or
-  - (ii) amending paragraph (c) by omitting “AgriQuality Limited” and substituting—
-    - (A) “Asure New Zealand Limited” ; or
-    - (B) the new company name used by Asure New Zealand Limited if Asure New Zealand Limited changes its company name as a result of a merger of AgriQuality and Asure; or
-    - (C) the name of a new company (which must be a State enterprise) formed as a result of a merger of AgriQuality and Asure:
-- (f) repeal the [Ministry of Agriculture and Forestry (Restructuring) Act 1998](../1998/106-ministry-of-agriculture-and-forestry-restructuring-act-1998.md#DLM433409):
-- (g) revoke the [State-Owned Enterprises (Agriquality New Zealand Limited and Asure New Zealand Limited) Order 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/322-state-owned-enterprises-agriquality-new-zealand-limited-and-asure-new-zealand.md):
-- (h) revoke the [State-Owned Enterprises (AgriQuality Limited) Order 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/87-state-owned-enterprises-agriquality-limited-order-2004.md).
-
-(2) The responsible Minister may only recommend the making of an order under subsection (1) if he or she is satisfied that a merger of AgriQuality and Asure has occurred or is going to occur.
-
-(3) Nothing in [section 32](../1975/9-ombudsmen-act-1975.md#DLM431199) of the Ombudsmen Act 1975 limits or affects subsection (1) or an Order in Council made under subsection (1).
-
 <details><summary>Amendment history</summary>
 
-- Section 8(1)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 8: expired, on 27 June 2009, by [section 11](#DLM409300).
 
 </details>
+
+*\[Expired\]*
 
 <a id="DLM409098"></a>
 
 #### 9 Part 3 of Commerce Act 1986 does not apply to merger of AgriQuality and Asure
 
-Nothing in [Part 3](../1986/5-commerce-act-1986.md#DLM88419) of the Commerce Act 1986 applies to any merger of AgriQuality and Asure.
+<details><summary>Amendment history</summary>
+
+- Section 9: expired, on 27 June 2009, by [section 11](#DLM409300).
+
+</details>
+
+*\[Expired\]*
 
 <a id="DLM409099"></a>
 
 #### 10 Certain matters not affected by merger of AgriQuality and Asure
 
-(1) A merger of AgriQuality and Asure, including any transfer or sale of shares in AgriQuality Limited or Asure New Zealand Limited carried out as part of that merger, does not, by itself,—
+<details><summary>Amendment history</summary>
 
-- (a) give rise to a right for any person to terminate or cancel any lease, contract, or arrangement or to accelerate the performance of any obligation; or
-- (b) release any surety wholly or in part from any obligation; or
-- (c) invalidate or discharge any contract or security; or
-- (d) give rise to a claim for breach of contract; or
-- (e) break any person's employment for the purposes of any provision of an employment contract relating to continuity of service; or
-- (f) give rise to a claim for, or entitle any person to, compensation for redundancy or any severance payment; or
-- (g) break any person's Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) (if that person is a contributor to the Government Superannuation Fund).
+- Section 10: expired, on 27 June 2009, by [section 11](#DLM409300).
 
-(2) However, subsection (1)(e) to (g) does not apply to any termination of employment specifically agreed to by the board of directors of AgriQuality Limited or Asure New Zealand Limited as part of a merger of AgriQuality and Asure.
+</details>
+
+*\[Expired\]*
 
 <a id="DLM409300"></a>
 
 #### 11 Expiry of subpart 2 of Part 2
 
-This subpart expires on the close of the day that is 2 years after the date on which this Act receives the Royal assent.
-
 2009-06-27
 
 [subpart 2 of Part 2 of the State-Owned Enterprises (AgriQuality Limited and Asure New Zealand Limited) Act 2007 (2007 No 21)](#DLM409087)
+
+<details><summary>Amendment history</summary>
+
+- Section 11: expired, on 27 June 2009, by [section 11](#DLM409300).
+
+</details>
+
+*\[Expired\]*
 
 <a id="DLM409301"></a>
 
@@ -263,7 +245,7 @@ The Commerce Commission must carry out its investigation and report to the Minis
 
 ### 1 General
 
-This is a reprint of the State-Owned Enterprises (AgriQuality Limited and Asure New Zealand Limited) Act 2007. The reprint incorporates all the amendments to the State-Owned Enterprises (AgriQuality Limited and Asure New Zealand Limited) Act 2007 as at 1 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the State-Owned Enterprises (AgriQuality Limited and Asure New Zealand Limited) Act 2007. The reprint incorporates all the amendments to the Act as at 27 June 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -304,4 +286,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+State-Owned Enterprises (AgriQuality Limited and Asure New Zealand Limited) Act 2007 (2007 No 21): [section 11](#DLM409300)
