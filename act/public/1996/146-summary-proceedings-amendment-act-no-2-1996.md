@@ -9,9 +9,15 @@ assent: "1996-09-02"
 
 # Summary Proceedings Amendment Act (No 2) 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/146-summary-proceedings-amendment-act-no-2-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/146-summary-proceedings-amendment-act-no-2-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/146-summary-proceedings-amendment-act-no-2-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/146/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/146-summary-proceedings-amendment-act-no-2-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/146-summary-proceedings-amendment-act-no-2-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/146-summary-proceedings-amendment-act-no-2-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/146/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 June 2009
 
 **Assent:** 2 September 1996
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 An Act to amend the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)
 
@@ -35,41 +41,56 @@ This Act may be cited as the Summary Proceedings Amendment Act (No 2) 1996, and 
 
 #### 3 Defendant may plead guilty before or during preliminary hearing
 
-(1) *This subsection amended s [153A](../1957/87-summary-proceedings-act-1957.md#DLM313162) of the principal Act.*
-
-(2) *This subsection amended s [153A](../1957/87-summary-proceedings-act-1957.md#DLM313162) of the principal Act.*
-
-(3) The following enactments are hereby consequentially repealed:
-
-- (a) *\[Repealed\]*
-- (b) Section 6 of the Summary Proceedings Amendment Act 1991.
-
 <details><summary>Amendment history</summary>
 
-- Subsection (3)(a) was repealed, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9). *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. See clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+- Section 3: repealed, on 29 June 2009, by [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM407209"></a>
 
 #### 4 If evidence sufficient defendant may be committed for trial or sentence
 
-(1) *This subsection substituted section [168(1)(b)](../1957/87-summary-proceedings-act-1957.md#DLM313513) of the principal Act.*
+(1) *\[Repealed\]*
 
-(2) Section [168(1)](../1957/87-summary-proceedings-act-1957.md#DLM313513) of the principal Act is hereby amended—
+(2) *\[Repealed\]*
 
-- (a) By omitting from paragraph [(a)](../1957/87-summary-proceedings-act-1957.md#DLM313513) the words “Except where the offence is punishable by death,”:
-- (b) By omitting from paragraph [(c)](../1957/87-summary-proceedings-act-1957.md#DLM313513) the words “If the offence is punishable by death or”.
-
-(3) The following enactments are hereby consequentially repealed:
-
-- (a) Section 11(3) of the Summary Proceedings Amendment Act 1980:
-- (b) Section [17](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371203) of the [Summary Proceedings Amendment Act 1995](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371078).
+(3) *\[Repealed\]*
 
 (4) The repeal, by subsection [(3)](#DLM407209) of this section, of section [17](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371203) of the [Summary Proceedings Amendment Act 1995](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371078) does not affect the validity of anything validated by subsection [(2)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371203) of that section.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1): repealed, on 29 June 2009, by [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 4(2): repealed, on 29 June 2009, by [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 4(3): repealed, on 29 June 2009, by [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
 
 <a id="DLM407210"></a>
 
 #### 5 Certain hearings to be conducted by Judge
 
-*This section substituted s [185B(2)](../1957/87-summary-proceedings-act-1957.md#DLM313738) of the principal Act.*
+<details><summary>Amendment history</summary>
+
+- Section 5: repealed, on 29 June 2009, by [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
+
+*\[Repealed\]*
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Summary Proceedings Amendment Act (No 2) 1996. It incorporates all the amendments to the Act as at 29 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049)
