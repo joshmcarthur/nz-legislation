@@ -9,9 +9,9 @@ assent: "1981-09-03"
 
 # Juries Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2008-12-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 December 2008
+**Version as at:** 29 June 2009
 
 **Assent:** 3 September 1981
 
@@ -838,6 +838,72 @@ Every challenge shall be made before the juror takes a seat.
 
 </details>
 
+### Majority verdicts
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 June 2009, by [section 19](../2008/40-juries-amendment-act-2008.md#DLM1379248) of the Juries Amendment Act 2008 (2008 No 40).
+
+</details>
+
+<a id="DLM2191701"></a>
+
+#### 29C Criminal cases
+
+(1) In this section, **majority verdict** means, in relation to a jury that, at the time of its verdict, consists of a certain number of jurors, a verdict agreed to by all except 1 of them.
+
+(2) The Court may accept a majority verdict in a criminal case if—
+
+- (a) the jury, having retired to consider its verdict, has deliberated for at least 4 hours; and
+- (b) the jurors have not reached a unanimous verdict; and
+- (c) the foreperson of the jury has stated in open Court—
+  - (i) that there is no probability of the jury reaching a unanimous verdict; and
+  - (ii) that the jury has reached a majority verdict; and
+- (d) the Court considers that the jury has had a period of time for deliberation that the Court thinks reasonable, having regard to the nature and complexity of the trial.
+
+(3) If the case involves 2 or more charges, or 2 or more persons charged, the Court may accept a majority verdict in relation to 1 or some of the charges or persons charged, in which case nothing in this section applies to the other charges or the other persons charged.
+
+(4) Nothing in this section—
+
+- (a) prevents the Court from taking a poll of the jury; or
+- (b) affects [section 339](../1961/43-crimes-act-1961.md#DLM331425) of the Crimes Act 1961 (which relates to criminal cases where part of the charge is proved).
+
+(5) If, in terms of [section 339](../1961/43-crimes-act-1961.md#DLM331425) of the Crimes Act 1961, the crime charged, as described in the enactment creating the crime or as charged in the count, includes the commission of any other crime, the Court may accept a majority verdict on the crime charged instead of a unanimous verdict on the included crime.
+
+<details><summary>Amendment history</summary>
+
+- Section 29C: inserted, on 29 June 2009, by [section 19](../2008/40-juries-amendment-act-2008.md#DLM1379248) of the Juries Amendment Act 2008 (2008 No 40).
+
+</details>
+
+<a id="DLM2191703"></a>
+
+#### 29D Civil cases
+
+(1) In this section, **majority verdict** means, in relation to a jury that, at the time of its verdict, consists of a certain number of jurors, a verdict agreed to by at least three-fourths of them.
+
+(2) The Court may accept a majority verdict in a civil case if—
+
+- (a) the jury, having retired to consider its verdict, has deliberated for at least 4 hours; and
+- (b) the jurors have not reached a unanimous verdict; and
+- (c) the foreperson of the jury has stated in open Court—
+  - (i) that there is no probability of the jury reaching a unanimous verdict; and
+  - (ii) that the jury has reached a majority verdict; and
+- (d) the Court considers that the jury has had a period of time for deliberation that the Court thinks reasonable, having regard to the nature and complexity of the trial.
+
+(3) Nothing in this section—
+
+- (a) prevents the Court from taking a poll of the jury; or
+- (b) affects any practice in civil cases by which a Court may, with the consent of all parties, accept a verdict that is not a unanimous verdict.
+
+1908 No 89 [s 54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 29D: inserted, on 29 June 2009, by [section 19](../2008/40-juries-amendment-act-2008.md#DLM1379248) of the Juries Amendment Act 2008 (2008 No 40).
+
+</details>
+
 ### Miscellaneous provisions
 
 <a id="DLM44837"></a>
@@ -1175,7 +1241,7 @@ This Act is the Juries Amendment Act 2008.
 
 ### 1 General
 
-This is a reprint of the Juries Act 1981. The reprint incorporates all the amendments to the Act as at 25 December 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Juries Act 1981. The reprint incorporates all the amendments to the Act as at 29 June 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
