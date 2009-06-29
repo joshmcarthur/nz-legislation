@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Evidence Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 29 June 2009
 
 **Assent:** 4 December 2006
 
@@ -1980,8 +1980,8 @@ If an application for directions is made under [section 103](#DLM393936), before
 
 (1) In a criminal proceeding tried on indictment, the video record evidence of a witness that is to be offered as an alternative way of giving evidence at the trial—
 
-- (a) must, if a video record of that witness’s evidence was offered in evidence at the preliminary hearing, include the same video record; and
-- (b) may include a video record made after the preliminary hearing.
+- (a) must, if a video record of that witness’s evidence was offered in evidence at the standard committal or the committal hearing, include the same video record; and
+- (b) may include a video record made after the standard committal or the committal hearing.
 
 (2) A video record offered as an alternative way of giving evidence must be recorded in compliance with any regulations made under this Act.
 
@@ -1999,6 +1999,13 @@ If an application for directions is made under [section 103](#DLM393936), before
 (7) The Judge may order to be excised from a video record offered as evidence any material that, if the evidence were given in the ordinary way, would or could be excluded in accordance with this Act.
 
 (8) The Judge may admit a video record that is recorded and offered as evidence substantially in accordance with the terms of any direction under this subpart and the terms of regulations referred to in subsection (2), despite a failure to observe strictly all of those terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 106(1)(a): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 106(1)(b): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
 
 ### Directions about child complainants’ evidence
 
@@ -2116,8 +2123,8 @@ If an application for directions is made under [section 103](#DLM393936), before
 
 (2) At any time after the person is charged, the prosecution or the defendant may apply to a Judge for an order—
 
-- (a) excusing the applicant from disclosing to the other party prior to the preliminary hearing the name, address, and occupation of any witness, and (except with leave of the Judge) any other particulars likely to lead to the witness’s identification; and
-- (b) excusing the witness from stating at the preliminary hearing his or her name, address, and occupation, and (except with leave of the Judge) any other particulars likely to lead to the witness’s identification.
+- (a) excusing the applicant from disclosing to the other party prior to the standard committal or the committal hearing (if required) the name, address, and occupation of any witness, and (except with leave of the Judge) any other particulars likely to lead to the witness’s identification; and
+- (b) excusing the witness from stating for the purposes of or at the standard committal or committal hearing (if required) his or her name, address, and occupation, and (except with leave of the Judge) any other particulars likely to lead to the witness’s identification.
 
 (3) The Judge must hear and determine the application in chambers, and—
 
@@ -2146,6 +2153,13 @@ If an application for directions is made under [section 103](#DLM393936), before
 
 1908 No 56 [s 13B(1)–(5), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 110(2)(a): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 110(2)(b): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
+
 <a id="DLM393948"></a>
 
 #### 111 Effect of pre-trial witness anonymity order
@@ -2153,13 +2167,20 @@ If an application for directions is made under [section 103](#DLM393936), before
 If a pre-trial witness anonymity order is made under [section 110](#DLM393947),—
 
 - (a) the party who applied for the order must give the Judge the name, address, and occupation of the witness; and
-- (b) during the course of the preliminary hearing, no lawyer, officer of the court, or other person involved in the preliminary hearing may disclose the name, address, or occupation of the witness, or any other particulars likely to lead to the witness’s identification; and
-- (c) during the course of the preliminary hearing,—
+- (b) at the standard committal or during the course of the committal hearing (if required), no lawyer, officer of the court, or other person involved in that process may disclose the name, address, or occupation of the witness, or any other particulars likely to lead to the witness’s identification; and
+- (c) during the course of the committal hearing (if required),—
   - (i) no oral evidence may be given, and no question may be put to any witness, if the evidence or question relates to the name, address, or occupation of the witness who is subject to the order; and
   - (ii) except with leave of the Judge, no oral evidence may be given, and no question may be put to any witness, if the evidence or question relates to any other particulars likely to lead to the identification of the witness who is subject to the order; and
 - (d) no person may publish, in any report or account relating to the proceeding, the name, address, or occupation of the witness, or any other particulars likely to lead to the witness’s identification.
 
 1908 No 56 [s 13B(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 111(b): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 111(c): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
 
 <a id="DLM393949"></a>
 
@@ -2252,13 +2273,13 @@ If a witness anonymity order is made under [section 112](#DLM393949),—
 
 #### 116 Judge may make orders and give directions to preserve anonymity of witness
 
-(1) A Judge who makes an order under [section 110](#DLM393947) or [112](#DLM393949) may, for the purposes of the preliminary hearing or trial (as the case may be), also make any orders and give any directions that the Judge considers necessary to preserve the anonymity of the witness, including (without limitation) 1 or more of the following directions:
+(1) A Judge who makes an order under [section 110](#DLM393947) or [112](#DLM393949) may, for the purposes of any committal hearing or the trial (as the case may be), also make any orders and give any directions that the Judge considers necessary to preserve the anonymity of the witness, including (without limitation) 1 or more of the following directions:
 
 - (a) that the court be cleared of members of the public:
 - (b) that the witness be screened from the defendant:
 - (c) that the witness give evidence by closed-circuit television or by video link.
 
-(2) In considering whether to give directions concerning the mode in which the witness is to give his or her evidence at the preliminary hearing or trial, the Judge must have regard to the need to protect the witness while at the same time ensuring a fair hearing for the defendant.
+(2) In considering whether to give directions concerning the mode in which the witness is to give his or her evidence at any committal hearing or the trial, the Judge must have regard to the need to protect the witness while at the same time ensuring a fair hearing for the defendant.
 
 (3) This section does not limit—
 
@@ -2267,6 +2288,13 @@ If a witness anonymity order is made under [section 112](#DLM393949),—
 - (c) any power of the court to direct that evidence be given, or to permit evidence to be given, by a particular mode.
 
 1908 No 56 [s 13G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 116(1): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 116(2): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
 
 <a id="DLM393954"></a>
 
@@ -4205,7 +4233,7 @@ Repeal [section 3(5)](../1996/69-united-nations-convention-on-the-law-of-the-sea
 
 ### 1 General
 
-This is a reprint of the Evidence Act 2006. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Evidence Act 2006. The reprint incorporates all the amendments to the Act as at 29 June 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -4247,6 +4275,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+
+Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050)
 
 [Evidence Amendment Act 2007](../2007/24-evidence-amendment-act-2007.md#DLM410010) (2007 No 24)
 
