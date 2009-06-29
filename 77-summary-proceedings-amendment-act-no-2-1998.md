@@ -9,9 +9,15 @@ assent: "1998-06-30"
 
 # Summary Proceedings Amendment Act (No 2) 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/77-summary-proceedings-amendment-act-no-2-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/77-summary-proceedings-amendment-act-no-2-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/77-summary-proceedings-amendment-act-no-2-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/77/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/77-summary-proceedings-amendment-act-no-2-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/77-summary-proceedings-amendment-act-no-2-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/77-summary-proceedings-amendment-act-no-2-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/77/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 June 2009
 
 **Assent:** 30 June 1998
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 An Act to amend the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)
 
@@ -51,7 +57,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) This subsection amended s [19(1)(a)](../1957/87-summary-proceedings-act-1957.md#DLM311300) of the principal Act.
 
-(2)
+(2) Section 19(1)(b) of the principal Act was amended—
 
 - (a) This paragraph amended s [19(1)(b)](../1957/87-summary-proceedings-act-1957.md#DLM311300) of the principal Act.
 - (b) This paragraph amended s [19(1)(b)(i)](../1957/87-summary-proceedings-act-1957.md#DLM311300) of the principal Act.
@@ -174,6 +180,8 @@ This section amended s [71](../1957/87-summary-proceedings-act-1957.md#DLM311813
 
 #### 19 District Court Judge or Justice or Community Magistrate may grant rehearing
 
+Section 75 of the principal Act was amended—
+
 - (a) This paragraph amended s [75(1)](../1957/87-summary-proceedings-act-1957.md#DLM311833) and [(3)](../1957/87-summary-proceedings-act-1957.md#DLM311833) of the principal Act.
 - (b) This paragraph amended the proviso to s [75(1)](../1957/87-summary-proceedings-act-1957.md#DLM311833) of the principal Act.
 
@@ -213,6 +221,8 @@ This section amended s [77(1)](../1957/87-summary-proceedings-act-1957.md#DLM311
 
 #### 23 Restriction on imprisonment
 
+Section 106E of the principal Act (as substituted by section 20(1) of the Summary Proceedings Amendment Act 1993) was amended—
+
 - (a) This paragraph amended s [106E(1)](../1957/87-summary-proceedings-act-1957.md#DLM312642) of the principal Act.
 - (b) This paragraph amended s [106E(5)](../1957/87-summary-proceedings-act-1957.md#DLM312642) of the principal Act.
 
@@ -242,21 +252,39 @@ This section inserted s [114B](../1957/87-summary-proceedings-act-1957.md#DLM312
 
 <a id="DLM427964"></a>
 
-#### 27 Proceedings under Part [5](../1957/87-summary-proceedings-act-1957.md#DLM313128)
+#### 27 Proceedings under Part 5
 
-This section amended s [145(2)](../1957/87-summary-proceedings-act-1957.md#DLM313129) of the principal Act.
+<details><summary>Amendment history</summary>
+
+- Section 27: repealed, on 29 June 2009, by [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427965"></a>
 
 #### 28 Issue of summons to or warrant to arrest defendant
 
-This section amended s [147](../1957/87-summary-proceedings-act-1957.md#DLM313135) of the principal Act.
+<details><summary>Amendment history</summary>
+
+- Section 28: repealed, on 29 June 2009, by [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427966"></a>
 
 #### 29 Issue of warrant where defendant who has been summoned does not attend
 
-This section amended s [148](../1957/87-summary-proceedings-act-1957.md#DLM313137) of the principal Act.
+<details><summary>Amendment history</summary>
+
+- Section 29: repealed, on 29 June 2009, by [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427967"></a>
 
@@ -286,41 +314,61 @@ This section amended s [148](../1957/87-summary-proceedings-act-1957.md#DLM31313
 
 #### 32 Place of preliminary hearing
 
-This section amended s [155](../1957/87-summary-proceedings-act-1957.md#DLM313175) of the principal Act.
+<details><summary>Amendment history</summary>
+
+- Section 32: repealed, on 29 June 2009, by [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427972"></a>
 
 #### 33 Depositions of witnesses
 
-This section amended s [161(2)](../1957/87-summary-proceedings-act-1957.md#DLM313196) of the principal Act.
+<details><summary>Amendment history</summary>
+
+- Section 33: repealed, on 29 June 2009, by [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427973"></a>
 
 #### 34 Statement of defendant who is unrepresented
 
-This section amended s [163](../1957/87-summary-proceedings-act-1957.md#DLM313503) of the principal Act.
+<details><summary>Amendment history</summary>
+
+- Section 34: repealed, on 29 June 2009, by [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427974"></a>
 
 #### 35 Witnesses on behalf of defendant to be examined if defendant wishes
 
-This section amended s [165(2)](../1957/87-summary-proceedings-act-1957.md#DLM313507) of the principal Act.
+<details><summary>Amendment history</summary>
+
+- Section 35: repealed, on 29 June 2009, by [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427975"></a>
 
 #### 36 If evidence sufficient defendant may be committed for trial or sentence
 
-(1) *\[Repealed\]*
-
-(2) This subsection amended s [168(3)](../1957/87-summary-proceedings-act-1957.md#DLM313513) of the principal Act.
-
-(3) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Subsections (1) and (3) were repealed, as from 1 January 2001, by section [74(2)](../2000/38-bail-act-2000.md#DLM69643) Bail Act 2000 (2000 No 38). *See* section [75](../2000/38-bail-act-2000.md#DLM69644) of that Act as to the savings provisions.
+- Section 36: repealed, on 29 June 2009, by [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM427977"></a>
 
@@ -362,31 +410,49 @@ This section amended s [165(2)](../1957/87-summary-proceedings-act-1957.md#DLM31
 
 #### 40 Provision for person in custody to be present at taking of statement
 
-This section amended s [177](../1957/87-summary-proceedings-act-1957.md#DLM313594) of the principal Act.
+<details><summary>Amendment history</summary>
+
+- Section 40: repealed, on 29 June 2009, by [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427984"></a>
 
 #### 41 Notice to witnesses to attend at High Court
 
-(1) This subsection substituted s [181(1)](../1957/87-summary-proceedings-act-1957.md#DLM313708) of the principal Act
+<details><summary>Amendment history</summary>
 
-(2) The following enactments are consequentially repealed:
+- Section 41: repealed, on 29 June 2009, by [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-- (a) Section 23(1) of the Summary Proceedings Amendment Act 1973:
-- (b) So much of the Schedule of the [Summary Proceedings Amendment Act 1976](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442136) as relates to section [181(1)](../1957/87-summary-proceedings-act-1957.md#DLM313708) of the principal Act (as substituted by section 23(1) of the Summary Proceedings Amendment Act 1973):
-- (c) Section 17(1) of the Summary Proceedings Amendment Act 1980.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427985"></a>
 
 #### 42 When deposition or written statement may be read in evidence
 
-This section amended s [184](../1957/87-summary-proceedings-act-1957.md#DLM313725) of the principal Act.
+<details><summary>Amendment history</summary>
+
+- Section 42: repealed, on 29 June 2009, by [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427986"></a>
 
 #### 43 Witness about to leave New Zealand may be arrested
 
-This section amended s [185(1)](../1957/87-summary-proceedings-act-1957.md#DLM313728) of the principal Act.
+<details><summary>Amendment history</summary>
+
+- Section 43: repealed, on 29 June 2009, by [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM427987"></a>
 
@@ -397,6 +463,8 @@ This section substituted the heading of Part [7](../1957/87-summary-proceedings-
 <a id="DLM427988"></a>
 
 #### 45 No action against District Court Judge, Justice, or Community Magistrate unless act in excess of jurisdiction or without jurisdiction
+
+Section 193 of the principal Act was amended—
 
 - (a) This paragraph amended s [193(1)](../1957/87-summary-proceedings-act-1957.md#DLM313782) of the principal Act.
 - (b) This paragraph amended s [193(2)](../1957/87-summary-proceedings-act-1957.md#DLM313782) of the principal Act.
@@ -429,6 +497,8 @@ This section amended s [197](../1957/87-summary-proceedings-act-1957.md#DLM31400
 <a id="DLM427993"></a>
 
 #### 50 Search warrants
+
+Section 198 of the principal Act was amended—
 
 - (a) This paragraph amended s [198(1)](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the principal Act.
 - (b) This paragraph amended s [198(6)](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the principal Act.
@@ -468,3 +538,17 @@ This section and the Schedule to this Act inserted Schedule [2A](../1957/87-summ
 ## Schedule New Schedule [2A](../1957/87-summary-proceedings-act-1957.md#DLM314533) of [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)
 
 Section [55](#DLM427998)
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Summary Proceedings Amendment Act (No 2) 1998. It incorporates all the amendments to the Act as at 29 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049)
