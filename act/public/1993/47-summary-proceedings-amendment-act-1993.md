@@ -9,9 +9,15 @@ assent: "1993-06-23"
 
 # Summary Proceedings Amendment Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/47-summary-proceedings-amendment-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/47-summary-proceedings-amendment-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/47-summary-proceedings-amendment-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/47/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/47-summary-proceedings-amendment-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/47-summary-proceedings-amendment-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/47-summary-proceedings-amendment-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/47/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 June 2009
 
 **Assent:** 23 June 1993
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice.
 
@@ -179,7 +185,15 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <a id="DLM302510"></a>
 
-#### 25
+#### 25 Order for taking evidence of defence witness
+
+<details><summary>Amendment history</summary>
+
+- Section 25: repealed, on 29 June 2009, by [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM302511"></a>
 
@@ -195,8 +209,30 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <a id="DLM302513"></a>
 
-#### 27
+#### 27 Child complainant's evidence may be given by videotape
+
+<details><summary>Amendment history</summary>
+
+- Section 27: repealed, on 29 June 2009, by [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM302514"></a>
 
 #### 28
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Summary Proceedings Amendment Act 1993. It incorporates all the amendments to the Act as at 29 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049)
