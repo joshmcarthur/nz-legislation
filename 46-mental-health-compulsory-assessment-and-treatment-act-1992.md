@@ -9,9 +9,9 @@ assent: "1992-06-15"
 
 # Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2009-05-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 May 2009
+**Version as at:** 29 June 2009
 
 **Assent:** 15 June 1992
 
@@ -251,18 +251,11 @@ and **mentally disordered**, in relation to any such person, has a corresponding
 
 - (a) a person who is liable to be detained in a hospital under an order made under—
   - (i) section [24(2)(a)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223889) or section [38(2)(c)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224509) or section [44(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224521) of the [Criminal Procedure (Mentally Impaired Persons) Act 2003](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223817); or
-  - (ii) section [171(2)](../1957/87-summary-proceedings-act-1957.md#DLM313552) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742); or
+  - (ii) [section 184T(3)](../1957/87-summary-proceedings-act-1957.md#DLM2185875) of the Summary Proceedings Act 1957; or
 - (b) a person who is remanded to a hospital under section [23](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223888) or section [35](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224505) of the [Criminal Procedure (Mentally Impaired Persons) Act 2003](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223817); or
 - (c) a person who is liable to be detained in a hospital under section [34(1)(a)(i)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224504) of the [Criminal Procedure (Mentally Impaired Persons) Act 2003](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223817), and who has not ceased, under section [48](#DLM263421) of this Act, to be a special patient; or
 - (d) a person who is liable to be detained in a hospital, either following an application under section [45(2)](#DLM263090) or arrangements made under section [46](#DLM263406), and who has not ceased, under section [48](#DLM263421), to be a special patient; or
 - (e) a person who, in accordance with section [136(5)(a)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225986) of the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577), must be held as a special patient.
-
-<details><summary>Amendment history</summary>
-
-- Special patient: this definition was substituted, as from 1 April 2000, by section [2(5)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48978) Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
-- Special patient: this definition was substituted, as from 1 September 2004, by section [51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause [2](../../../secondary-legislation/pco-drafted/2004/147-criminal-procedure-mentally-impaired-persons-act-commencement-order-2004.md#DLM261165) [Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/147-criminal-procedure-mentally-impaired-persons-act-commencement-order-2004.md#DLM261160) (SR 2004/147).
-
-</details>
 
 **Welfare guardian** has the same meaning as it has in section [2](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126533) of the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527).
 
@@ -272,6 +265,9 @@ and **mentally disordered**, in relation to any such person, has a corresponding
 
 <details><summary>Amendment history</summary>
 
+- Special patient: this definition was substituted, as from 1 April 2000, by section [2(5)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48978) Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
+- Special patient: this definition was substituted, as from 1 September 2004, by section [51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause [2](../../../secondary-legislation/pco-drafted/2004/147-criminal-procedure-mentally-impaired-persons-act-commencement-order-2004.md#DLM261165) [Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/147-criminal-procedure-mentally-impaired-persons-act-commencement-order-2004.md#DLM261160) (SR 2004/147).
+- Section 2(1) **special patient** paragraph (a)(ii): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Subsection (2) was repealed, as from 1 April 2000, by section [2(6)](../1999/140-mental-health-compulsory-assessment-and-treatment-amendment-act-1999.md#DLM48978) Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 
 </details>
@@ -3904,7 +3900,7 @@ Section [140(2)](#DLM264254)
 
 ### 1 General
 
-This is an eprint of the Mental Health (Compulsory Assessment and Treatment) Act 1992. It incorporates all the amendments to the Act as at 18 May 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Mental Health (Compulsory Assessment and Treatment) Act 1992. It incorporates all the amendments to the Act as at 29 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -3913,3 +3909,5 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 [Mental Health (Compulsory Assessment and Treatment) Amendment Act 2008](../2008/82-mental-health-compulsory-assessment-and-treatment-amendment-act-2008.md#DLM1303702) (2008 No 82)
+
+Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050)
