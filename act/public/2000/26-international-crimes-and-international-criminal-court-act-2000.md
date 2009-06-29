@@ -9,9 +9,9 @@ assent: "2000-09-06"
 
 # International Crimes and International Criminal Court Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/26/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/26/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 29 June 2009
 
 **Assent:** 6 September 2000
 
@@ -33,7 +33,7 @@ This Act is the International Crimes and International Criminal Court Act 2000.
 
 #### 2 Commencement
 
-(1) Sections [6](#DLM64140) and [7](#DLM64141), sections [14 to 23](#DLM64158), Parts [3 to 10](#DLM64179), sections [178 to 180](#DLM65512), sections [182 to 184](#DLM65518), sections [186](#DLM65530) and [187](#DLM65533), and the [Schedule](#DLM65536) come into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made appointing different dates for different provisions.
+(1) [Sections 6](#DLM64140) and [7](#DLM64141), [sections 14 to 23](#DLM64158), [Parts 3 to 10](#DLM64179), [sections 178 to 180](#DLM65512), [sections 182 to 184](#DLM65518), [sections 186](#DLM65530) and [187](#DLM65533), and the [Schedule](#DLM65536) come into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made appointing different dates for different provisions.
 
 (2) The rest of this Act comes into force on 1 October 2000.
 
@@ -60,67 +60,49 @@ The purpose of this Act is—
 
 **forfeiture order**—
 
-- (a) means an order made by the ICC under article [77(2)(b)](#DLM66038) of the Statute or under the Rules for the forfeiture of tainted property; and
-- (b) includes a forfeiture order that is treated for the purposes of enforcement as a pecuniary penalty order under section [131](#DLM64944)
+- (a) means an order made by the ICC under [article 77(2)(b)](#DLM66038) of the Statute or under the Rules for the forfeiture of tainted property; and
+- (b) includes a forfeiture order that is treated for the purposes of enforcement as a pecuniary penalty order under [section 131](#DLM64944)
 
 **ICC** means the International Criminal Court established under the Statute; and includes any of the organs of the International Criminal Court referred to in the Statute
 
 **ICC prisoner** means a person who is—
 
 - (a) sentenced to imprisonment by the ICC; or
-- (b) the subject of a request by the ICC under section [171(1)(b)](#DLM65501) to be held in custody during a sitting of the ICC in New Zealand
+- (b) the subject of a request by the ICC under [section 171(1)(b)](#DLM65501) to be held in custody during a sitting of the ICC in New Zealand
 
-**international crime** means, in relation to the ICC, a crime in respect of which the ICC has jurisdiction under article [5](#DLM65561) of the Statute
+**international crime** means, in relation to the ICC, a crime in respect of which the ICC has jurisdiction under [article 5](#DLM65561) of the Statute
 
 **Minister** means the Minister of Justice
 
-**New Zealand prison** or **prison** means a prison within the meaning of section [3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848)
-
-<details><summary>Amendment history</summary>
-
-- New Zealand prison: this definition was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the words “prison within the meaning of section 3(1) of the Corrections Act 2004” for the words “penal institution within the meaning of section 2 of the Penal Institutions Act 1954”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
-
-</details>
+**New Zealand prison** or **prison** means a prison within the meaning of [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004
 
 **New Zealand prisoner** or **prisoner** means a person who is for the time being in in legal custody at any New Zealand prison, whether or not that person has been convicted of an offence
 
-<details><summary>Amendment history</summary>
-
-- New Zealand prisoner: this definition was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the words “in legal custody at” for the words “the legal custody of the superintendent of”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
-
-</details>
-
 **Pre-Trial Chamber** means the Pre-Trial Chamber of the ICC
 
-**prison officer** means a person who is an officer as defined in section [3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848)
-
-<details><summary>Amendment history</summary>
-
-- prison officer: this definition was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the words “section 3(1) of the Corrections Act 2004” for the words “section 2 of the Penal Institutions Act 1954”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
-
-</details>
+**prison officer** means a person who is an officer as defined in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004
 
 **property** means real or personal property of every description, whether situated in New Zealand or elsewhere and whether tangible or intangible; and includes an interest in any such real or personal property
 
 **Prosecutor** means the Prosecutor of the ICC
 
-**Rules** means the Rules of Procedure and Evidence made under article [51](#DLM66009) of the Statute
+**Rules** means the Rules of Procedure and Evidence made under [article 51](#DLM66009) of the Statute
 
 **Statute** means the Rome Statute of the ICC dated 17 July 1998, a copy of the English text of which is set out in the [Schedule](#DLM65536)
 
-**tainted property** has, in relation to an international crime, the same meaning as in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+**tainted property** has, in relation to an international crime, the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991
 
 **Trial Chamber** means the Trial Chamber of the ICC.
 
 (2) For the purposes of this Act, a person is not liable to be detained in a New Zealand prison if the person is—
 
 - (a) subject to a suspended sentence of imprisonment imposed under the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) that has not been activated; or
-- (b) on parole, home detention, or compassionate release, or is subject to release conditions, under Part [1](../2002/10-parole-act-2002.md#DLM137638) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631); or
+- (b) on parole, home detention, or compassionate release, or is subject to release conditions, under [Part 1](../2002/10-parole-act-2002.md#DLM137638) of the Parole Act 2002; or
 - (ba) subject to a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002; or
 - (c) *\[Repealed\]*
-- (d) subject to a community-based sentence (within the meaning of section [4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341)).
+- (d) subject to a community-based sentence (within the meaning of [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002).
 
-(3) For the purposes of Parts [1 to 11](#DLM63097),—
+(3) For the purposes of [Parts 1 to 11](#DLM63097),—
 
 - (a) a reference in those Parts to a request by the ICC for assistance includes a reference to a request by the ICC for co-operation; and
 - (b) a reference in those Parts to a request by the ICC for assistance under a specified provision or in relation to a particular matter includes a reference to a request by the ICC for co-operation under that provision or in relation to that matter; and
@@ -130,10 +112,13 @@ The purpose of this Act is—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(b) was substituted, as from 30 June 2002, by section [125](../2002/10-parole-act-2002.md#DLM140118) Parole Act 2002 (2002 No 10). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131767) [Parole Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131762) (SR 2002/177).
+- Section 4(1) **New Zealand prison**: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 4(1) **New Zealand prisoner**: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 4(1) **prison officer**: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 4(2)(b): substituted, on 30 June 2002, by [section 125](../2002/10-parole-act-2002.md#DLM140118) of the Parole Act 2002 (2002 No 10).
 - Section 4(2)(ba): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (2)(c) was repealed, as from 30 June 2002, by section [125](../2002/10-parole-act-2002.md#DLM140118) Parole Act 2002 (2002 No 10). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131767) [Parole Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131762) (SR 2002/177).
-- Subsection (2)(d) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9) by substituting “section 4(1) of the Sentencing Act 2002” for “section 2 of the Criminal Justice Act 1985”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+- Section 4(2)(c): repealed, on 30 June 2002, by [section 125](../2002/10-parole-act-2002.md#DLM140118) of the Parole Act 2002 (2002 No 10).
+- Section 4(2)(d): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 
 </details>
 
@@ -147,7 +132,7 @@ This Act binds the Crown.
 
 #### 6 Statute to have force of law
 
-(1) The provisions of the Statute specified in subsection [(2)](#DLM64140) have the force of law in New Zealand in relation to the following matters:
+(1) The provisions of the Statute specified in subsection (2) have the force of law in New Zealand in relation to the following matters:
 
 - (a) the making of requests by the ICC to New Zealand for assistance and the method of dealing with those requests:
 - (b) the conduct of an investigation by the Prosecutor or the ICC:
@@ -155,17 +140,17 @@ This Act binds the Crown.
 - (d) the enforcement in New Zealand of sentences of imprisonment or other measures imposed by the ICC, and any related matters:
 - (e) the making of requests by New Zealand to the ICC for assistance and the method of dealing with those requests.
 
-(2) Subsection [(1)](#DLM64140) applies in relation to the following provisions of the Statute:
+(2) Subsection (1) applies in relation to the following provisions of the Statute:
 
-- (a) Part [2](#DLM65560) (which relates to jurisdiction, admissibility, and applicable law):
-- (b) Part [3](#DLM65578) (which relates to general principles of criminal law):
-- (c) articles [51](#DLM66009) and [52](#DLM66010) of the Statute (which relate respectively to the Rules of Procedure and Evidence, and Regulations of the Court):
-- (d) Part [5](#DLM66011) (which relates to the investigation and prosecution of crimes within the jurisdiction of the ICC):
-- (e) Part [6](#DLM66021) (which relates to the conduct of trials):
-- (f) Part [7](#DLM66037) (which relates to penalties):
-- (g) Part [8](#DLM66042) (which relates to appeals and revision of acquittals, convictions, or sentences):
-- (h) Part [9](#DLM66048) (which relates to international co-operation and judicial assistance):
-- (i) Part [10](#DLM66066) (which relates to the enforcement of sentences and other measures imposed by the ICC).
+- (a) [Part 2](#DLM65560) (which relates to jurisdiction, admissibility, and applicable law):
+- (b) [Part 3](#DLM65578) (which relates to general principles of criminal law):
+- (c) [articles 51](#DLM66009) and [52](#DLM66010) of the Statute (which relate respectively to the Rules of Procedure and Evidence, and Regulations of the Court):
+- (d) [Part 5](#DLM66011) (which relates to the investigation and prosecution of crimes within the jurisdiction of the ICC):
+- (e) [Part 6](#DLM66021) (which relates to the conduct of trials):
+- (f) [Part 7](#DLM66037) (which relates to penalties):
+- (g) [Part 8](#DLM66042) (which relates to appeals and revision of acquittals, convictions, or sentences):
+- (h) [Part 9](#DLM66048) (which relates to international co-operation and judicial assistance):
+- (i) [Part 10](#DLM66066) (which relates to the enforcement of sentences and other measures imposed by the ICC).
 
 <a id="DLM64141"></a>
 
@@ -185,26 +170,26 @@ For the purposes of any provision of the Statute or the Rules that confers a pow
 
 (1) Proceedings may be brought for an offence—
 
-- (a) against section [9](#DLM64147) or section [10](#DLM64149), if the act constituting the offence charged is alleged to have occurred—
+- (a) against [section 9](#DLM64147) or [section 10](#DLM64149), if the act constituting the offence charged is alleged to have occurred—
   - (i) on or after the commencement of this section; or
   - (ii) on or after the applicable date but before the commencement of this section; and would have been an offence under the law of New Zealand in force at the time the act occurred, had it occurred in New Zealand; and
-- (b) against section [11](#DLM64151), if the act constituting the offence charged is alleged to have occurred on or after the commencement of this section; and
-- (c) against section [9](#DLM64147) or section [10](#DLM64149) or section [11](#DLM64151) regardless of—
+- (b) against [section 11](#DLM64151), if the act constituting the offence charged is alleged to have occurred on or after the commencement of this section; and
+- (c) against [section 9](#DLM64147) or [section 10](#DLM64149) or [section 11](#DLM64151) regardless of—
   - (i) the nationality or citizenship of the person accused; or
   - (ii) whether or not any act forming part of the offence occurred in New Zealand; or
   - (iii) whether or not the person accused was in New Zealand at the time that the act constituting the offence occurred or at the time a decision was made to charge the person with an offence.
 
-(2) Subsection [(3)](#DLM64144) applies if a person to whom subsection [(1)(a)(ii)](#DLM64144) applies is convicted of an offence against section [9](#DLM64147) or section [10](#DLM64149).
+(2) Subsection (3) applies if a person to whom subsection (1)(a)(ii) applies is convicted of an offence against [section 9](#DLM64147) or [section 10](#DLM64149).
 
 (3) If this subsection applies, the maximum term of imprisonment or the maximum fine that may be imposed on the offender is either—
 
 - (a) the maximum term or the maximum fine that could have been imposed under the laws of New Zealand at the time of the offence, if that maximum has subsequently been increased; or
 - (b) the maximum term or the maximum fine that can be imposed on the day on which sentence is to be passed, if that maximum is less than that prescribed at the time of the offence.
 
-(4) In subsection [(1)(a)(ii)](#DLM64144), **applicable date** means,—
+(4) In subsection (1)(a)(ii), **applicable date** means,—
 
-- (a) in relation to an offence against section [9](#DLM64147), 28 March 1979:
-- (b) in relation to an offence against section [10](#DLM64149), 1 January 1991.
+- (a) in relation to an offence against [section 9](#DLM64147), 28 March 1979:
+- (b) in relation to an offence against [section 10](#DLM64149), 1 January 1991.
 
 ### International crimes
 
@@ -212,56 +197,56 @@ For the purposes of any provision of the Statute or the Rules that confers a pow
 
 #### 9 Genocide
 
-(1) Every person is liable on conviction on indictment to the penalty specified in subsection [(3)](#DLM64147) who, in New Zealand or elsewhere,—
+(1) Every person is liable on conviction on indictment to the penalty specified in subsection (3) who, in New Zealand or elsewhere,—
 
 - (a) commits genocide; or
 - (b) conspires or agrees with any person to commit genocide, whether that genocide is to take place in New Zealand or elsewhere.
 
-(2) For the purposes of this section, **genocide** is an act referred to in article [6](#DLM65562) of the Statute.
+(2) For the purposes of this section, **genocide** is an act referred to in [article 6](#DLM65562) of the Statute.
 
 (3) The penalty for genocide, or conspiring with, or agreeing with any person to commit genocide is,—
 
 - (a) if the offence involves the wilful killing of a person, the same as the penalty for murder:
 - (b) in any other case, imprisonment for life or a lesser term.
 
-Statute, article [6](#DLM65562)
+Statute, [article 6](#DLM65562)
 
 <a id="DLM64149"></a>
 
 #### 10 Crimes against humanity
 
-(1) Every person is liable on conviction on indictment to the penalty specified in subsection [(3)](#DLM64149) who, in New Zealand or elsewhere, commits a crime against humanity.
+(1) Every person is liable on conviction on indictment to the penalty specified in subsection (3) who, in New Zealand or elsewhere, commits a crime against humanity.
 
-(2) For the purposes of this section, a **crime against humanity** is an act specified in article [7](#DLM65563) of the Statute.
+(2) For the purposes of this section, a **crime against humanity** is an act specified in [article 7](#DLM65563) of the Statute.
 
 (3) The penalty for a crime against humanity is,—
 
 - (a) if the offence involves the wilful killing of a person, the same as the penalty for murder:
 - (b) in any other case, imprisonment for life or a lesser term.
 
-Statute, article [7](#DLM65563)
+Statute, [article 7](#DLM65563)
 
 <a id="DLM64151"></a>
 
 #### 11 War crimes
 
-(1) Every person is liable on conviction on indictment to the penalty specified in subsection [(3)](#DLM64151) who, in New Zealand or elsewhere, commits a war crime.
+(1) Every person is liable on conviction on indictment to the penalty specified in subsection (3) who, in New Zealand or elsewhere, commits a war crime.
 
 (2) For the purposes of this section, a **war crime** is an act specified in—
 
-- (a) article [8(2)(a)](#DLM65564) of the Statute (which relates to grave breaches of the First, Second, Third, and Fourth Geneva Conventions); or
-- (b) article [8(2)(b)](#DLM65564) of the Statute (which relates to other serious violations of the laws and customs applicable in international armed conflict); or
-- (c) article [8(2)(c)](#DLM65564) of the Statute (which relates to armed conflict not of an international character involving serious violations of article [3](#DLM65558) common to the 4 Geneva Conventions of 12 August 1949); or
-- (d) article [8(2)(e)](#DLM65564) of the Statute (which relates to other serious violations of the laws and customs applicable in armed conflict not of an international character).
+- (a) [article 8(2)(a)](#DLM65564) of the Statute (which relates to grave breaches of the First, Second, Third, and Fourth Geneva Conventions); or
+- (b) [article 8(2)(b)](#DLM65564) of the Statute (which relates to other serious violations of the laws and customs applicable in international armed conflict); or
+- (c) [article 8(2)(c)](#DLM65564) of the Statute (which relates to armed conflict not of an international character involving serious violations of article [3](#DLM65558) common to the 4 Geneva Conventions of 12 August 1949); or
+- (d) [article 8(2)(e)](#DLM65564) of the Statute (which relates to other serious violations of the laws and customs applicable in armed conflict not of an international character).
 
 (3) The penalty for a war crime is,—
 
 - (a) if the offence involves the wilful killing of a person, the same as the penalty for murder:
 - (b) in any other case, imprisonment for life or a lesser term.
 
-(4) Nothing in this section affects or limits the operation of section [3](../1958/19-geneva-conventions-act-1958.md#DLM318045) of the [Geneva Conventions Act 1958](../1958/19-geneva-conventions-act-1958.md#DLM318001) (which makes a grave breach of the Geneva Conventions an offence under New Zealand law).
+(4) Nothing in this section affects or limits the operation of [section 3](../1958/19-geneva-conventions-act-1958.md#DLM318045) of the Geneva Conventions Act 1958 (which makes a grave breach of the Geneva Conventions an offence under New Zealand law).
 
-Statute, article [8](#DLM65564)
+Statute, [article 8](#DLM65564)
 
 ### General principles of criminal law
 
@@ -269,35 +254,35 @@ Statute, article [8](#DLM65564)
 
 #### 12 General principles of criminal law
 
-(1) For the purposes of proceedings for an offence against section [9](#DLM64147) or section [10](#DLM64149) or section [11](#DLM64151),—
+(1) For the purposes of proceedings for an offence against [section 9](#DLM64147) or [section 10](#DLM64149) or [section 11](#DLM64151),—
 
 - (a) the following provisions of the Statute apply, with any necessary modifications:
-  - (i) article [20](#DLM65576) (which relates to crimes for which a person has previously been acquitted or convicted):
-  - (ii) article [22(2)](#DLM65579) (which relates to principles of interpretation to be applied to the definition of crimes):
-  - (iii) article [24(2)](#DLM65581) (which relates to the effect of changes in the law):
-  - (iv) article [25](#DLM65582) (which relates to principles of individual criminal responsibility):
-  - (v) article [26](#DLM65583) (which relates to the exclusion of jurisdiction over persons under 18 years):
-  - (vi) article [28](#DLM65585) (which relates to the responsibility of commanders and other superiors):
-  - (vii) article [29](#DLM65586) (which excludes any statute of limitations):
-  - (viii) article [30](#DLM65587) (which relates to the mental element of crimes):
-  - (ix) article [31](#DLM65588) (which specifies grounds for excluding criminal responsibility):
-  - (x) article [32](#DLM65589) (which relates to mistakes of fact or law):
-  - (xi) article [33](#DLM65590) (which relates to superior orders and prescription of law); and
+  - (i) [article 20](#DLM65576) (which relates to crimes for which a person has previously been acquitted or convicted):
+  - (ii) [article 22(2)](#DLM65579) (which relates to principles of interpretation to be applied to the definition of crimes):
+  - (iii) [article 24(2)](#DLM65581) (which relates to the effect of changes in the law):
+  - (iv) [article 25](#DLM65582) (which relates to principles of individual criminal responsibility):
+  - (v) [article 26](#DLM65583) (which relates to the exclusion of jurisdiction over persons under 18 years):
+  - (vi) [article 28](#DLM65585) (which relates to the responsibility of commanders and other superiors):
+  - (vii) [article 29](#DLM65586) (which excludes any statute of limitations):
+  - (viii) [article 30](#DLM65587) (which relates to the mental element of crimes):
+  - (ix) [article 31](#DLM65588) (which specifies grounds for excluding criminal responsibility):
+  - (x) [article 32](#DLM65589) (which relates to mistakes of fact or law):
+  - (xi) [article 33](#DLM65590) (which relates to superior orders and prescription of law); and
 - (b) the provisions of New Zealand law and the principles of criminal law applicable to the offence under New Zealand law apply; and
 - (c) a person charged with the offence may rely on any justification, excuse, or defence available under the laws of New Zealand or under international law; and
-- (d) despite paragraphs [(b)](#DLM64154) and [(c)](#DLM64154), the fact that an act done outside New Zealand is not an offence under the law of the place where it was done is not a justification, excuse, or defence.
+- (d) despite paragraphs (b) and (c), the fact that an act done outside New Zealand is not an offence under the law of the place where it was done is not a justification, excuse, or defence.
 
-(2) For the purposes of subsection [(1)(a)](#DLM64154), the articles of the Statute specified in that subsection (other than article [20](#DLM65576)) apply as if—
+(2) For the purposes of subsection (1)(a), the articles of the Statute specified in that subsection (other than [article 20](#DLM65576)) apply as if—
 
 - (a) a reference to the ICC were a reference to the New Zealand court exercising jurisdiction in respect of the proceedings; and
 - (b) a reference to the Statute includes a reference to this Act.
 
-(3) If there is any inconsistency between the provisions specified in subsection [(1)(a)](#DLM64154) and the provisions and principles specified in subsections [(1)(b)](#DLM64154) and [(1)(c)](#DLM64154), the provisions specified in subsection [(1)(a)](#DLM64154) prevail.
+(3) If there is any inconsistency between the provisions specified in subsection (1)(a) and the provisions and principles specified in subsections (1)(b) and (1)(c), the provisions specified in subsection (1)(a) prevail.
 
-(4) For the purposes of interpreting and applying articles [6 to 8](#DLM65562) of the Statute in proceedings for an offence against section [9](#DLM64147) or section [10](#DLM64149) or section [11](#DLM64151),—
+(4) For the purposes of interpreting and applying [articles 6 to 8](#DLM65562) of the Statute in proceedings for an offence against [section 9](#DLM64147) or [section 10](#DLM64149) or [section 11](#DLM64151),—
 
-- (a) the New Zealand Court exercising jurisdiction in the proceedings may have regard to any elements of crimes adopted or amended in accordance with article [9](#DLM65565) of the Statute:
-- (b) the provisions of Parts [5 to 10](../1961/43-crimes-act-1961.md#DLM328518) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) do not apply.
+- (a) the New Zealand Court exercising jurisdiction in the proceedings may have regard to any elements of crimes adopted or amended in accordance with [article 9](#DLM65565) of the Statute:
+- (b) the provisions of [Parts 5 to 10](../1961/43-crimes-act-1961.md#DLM328518) of the Crimes Act 1961 do not apply.
 
 ### Consent to prosecutions for international crimes
 
@@ -305,11 +290,11 @@ Statute, article [8](#DLM65564)
 
 #### 13 Attorney-General's consent to prosecutions required
 
-(1) Proceedings for an offence against section [9](#DLM64147) or section [10](#DLM64149) or section [11](#DLM64151) may not be instituted in any New Zealand court without the consent of the Attorney-General.
+(1) Proceedings for an offence against [section 9](#DLM64147) or [section 10](#DLM64149) or [section 11](#DLM64151) may not be instituted in any New Zealand court without the consent of the Attorney-General.
 
-(2) Despite subsection [(1)](#DLM64156), a person charged with an offence against section [9](#DLM64147) or section [10](#DLM64149) or section [11](#DLM64151) may be arrested, or a warrant for his or her arrest may be issued and executed, and the person may be remanded in custody or on bail, even though the consent of the Attorney-General to the institution of a prosecution for the offence has not been obtained, but no further proceedings can be taken until that consent has been obtained.
+(2) Despite subsection (1), a person charged with an offence against [section 9](#DLM64147) or [section 10](#DLM64149) or [section 11](#DLM64151) may be arrested, or a warrant for his or her arrest may be issued and executed, and the person may be remanded in custody or on bail, even though the consent of the Attorney-General to the institution of a prosecution for the offence has not been obtained, but no further proceedings can be taken until that consent has been obtained.
 
-[1989 No 106](../1989/106-crimes-of-torture-act-1989.md#DLM192817) s [12](../1989/106-crimes-of-torture-act-1989.md#DLM192862)
+1989 No 106 [s 12](../1989/106-crimes-of-torture-act-1989.md#DLM192862)
 
 ### Jurisdiction to try offences against administration of justice
 
@@ -317,12 +302,12 @@ Statute, article [8](#DLM65564)
 
 #### 14 Jurisdiction in respect of offences against administration of justice
 
-Proceedings may be brought for an offence against any of sections [15 to 21](#DLM64160) if—
+Proceedings may be brought for an offence against any of [sections 15 to 21](#DLM64160) if—
 
 - (a) the act or omission constituting the offence charged is alleged to have occurred in New Zealand or on board a ship or aircraft that is registered in New Zealand; or
 - (b) the person charged is a New Zealand citizen.
 
-[1989 No 106](../1989/106-crimes-of-torture-act-1989.md#DLM192817) s [4](../1989/106-crimes-of-torture-act-1989.md#DLM192847); Statute, article [70(4)(a)](#DLM66030)
+1989 No 106 [s 4](../1989/106-crimes-of-torture-act-1989.md#DLM192847); Statute, [article 70(4)(a)](#DLM66030)
 
 ### Offences against administration of justice
 
@@ -337,10 +322,10 @@ Proceedings may be brought for an offence against any of sections [15 to 21](#DL
 
 (2) Every Judge, the Registrar, and the Deputy Registrar is liable on conviction on indictment to imprisonment for a term not exceeding 7 years if, in New Zealand or elsewhere, that Judge, Registrar, or Deputy Registrar corruptly accepts or obtains, or agrees or offers to accept or attempts to obtain, a bribe for himself or herself or any other person in respect of an act—
 
-- (a) done or omitted by that Judge, Registrar, or Deputy Registrar, in his or her official capacity (other than an act or omission to which subsection [(1)](#DLM64160) applies); or
-- (b) to be done or omitted by that Judge, Registrar, or Deputy Registrar, in his or her official capacity (other than an act or omission to which subsection [(1)](#DLM64160) applies).
+- (a) done or omitted by that Judge, Registrar, or Deputy Registrar, in his or her official capacity (other than an act or omission to which subsection (1) applies); or
+- (b) to be done or omitted by that Judge, Registrar, or Deputy Registrar, in his or her official capacity (other than an act or omission to which subsection (1) applies).
 
-(3) In this section and in sections [16](#DLM64168) and [21](#DLM64174),—
+(3) In this section and in [sections 16](#DLM64168) and [21](#DLM64174),—
 
 **Deputy Registrar** means the Deputy Registrar of the ICC
 
@@ -348,9 +333,9 @@ Proceedings may be brought for an offence against any of sections [15 to 21](#DL
 
 **Registrar** means the Registrar of the ICC.
 
-(4) In this section and in sections [16](#DLM64168) and [17](#DLM64169), **bribe** has the same meaning as it has in section [99](../1961/43-crimes-act-1961.md#DLM328730) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
+(4) In this section and in [sections 16](#DLM64168) and [17](#DLM64169), **bribe** has the same meaning as it has in [section 99](../1961/43-crimes-act-1961.md#DLM328730) of the Crimes Act 1961.
 
-[1961 No 43](../1961/43-crimes-act-1961.md#DLM327381) s [100](../1961/43-crimes-act-1961.md#DLM328743)
+1961 No 43 [s 100](../1961/43-crimes-act-1961.md#DLM328743)
 
 <a id="DLM64168"></a>
 
@@ -358,9 +343,9 @@ Proceedings may be brought for an offence against any of sections [15 to 21](#DL
 
 (1) Every person is liable on conviction on indictment to imprisonment for a term not exceeding 7 years who, in New Zealand or elsewhere, corruptly gives or offers, or agrees to give, a bribe to any person with intent to influence a Judge in respect of any act or omission by that Judge in his or her judicial capacity.
 
-(2) Every person is liable on conviction on indictment to imprisonment for a term not exceeding 5 years who, in New Zealand or elsewhere, corruptly gives or offers, or agrees to give, a bribe to any person with intent to influence a Judge or the Registrar or the Deputy Registrar in respect of an act or omission by that Judge, Registrar, or Deputy Registrar in his or her official capacity (other than an act or omission to which subsection [(1)](#DLM64168) applies).
+(2) Every person is liable on conviction on indictment to imprisonment for a term not exceeding 5 years who, in New Zealand or elsewhere, corruptly gives or offers, or agrees to give, a bribe to any person with intent to influence a Judge or the Registrar or the Deputy Registrar in respect of an act or omission by that Judge, Registrar, or Deputy Registrar in his or her official capacity (other than an act or omission to which subsection (1) applies).
 
-[1961 No 43](../1961/43-crimes-act-1961.md#DLM327381) s [101](../1961/43-crimes-act-1961.md#DLM328744)
+1961 No 43 [s 101](../1961/43-crimes-act-1961.md#DLM328744)
 
 <a id="DLM64169"></a>
 
@@ -373,9 +358,9 @@ Proceedings may be brought for an offence against any of sections [15 to 21](#DL
 
 (2) Every person is liable on conviction on indictment to imprisonment for a term not exceeding 3 years who, in New Zealand or elsewhere, corruptly gives or offers, or agrees to give, a bribe to any person with intent to influence an official of the ICC in respect of an act or omission by that officer in his or her official capacity.
 
-(3) In this section and in section [21](#DLM64174), an **official of the ICC** means a person employed under article [44](#DLM66002) of the Statute.
+(3) In this section and in [section 21](#DLM64174), an **official of the ICC** means a person employed under [article 44](#DLM66002) of the Statute.
 
-[1961 No 43](../1961/43-crimes-act-1961.md#DLM327381) s [105](../1961/43-crimes-act-1961.md#DLM328753)
+1961 No 43 [s 105](../1961/43-crimes-act-1961.md#DLM328753)
 
 <a id="DLM64171"></a>
 
@@ -385,9 +370,9 @@ Proceedings may be brought for an offence against any of sections [15 to 21](#DL
 
 (2) A person is liable on conviction on indictment to imprisonment for a term not exceeding 7 years who, in New Zealand or elsewhere, gives false evidence.
 
-(3) Despite subsection [(2)](#DLM64171), if the false evidence is given in order to obtain the conviction of a person for an offence for which the maximum punishment is not less than 3 years' imprisonment, the punishment may be imprisonment for a term not exceeding 14 years.
+(3) Despite subsection (2), if the false evidence is given in order to obtain the conviction of a person for an offence for which the maximum punishment is not less than 3 years' imprisonment, the punishment may be imprisonment for a term not exceeding 14 years.
 
-[1961 No 43](../1961/43-crimes-act-1961.md#DLM327381) s [109](../1961/43-crimes-act-1961.md#DLM328796)
+1961 No 43 [s 109](../1961/43-crimes-act-1961.md#DLM328796)
 
 <a id="DLM64172"></a>
 
@@ -395,7 +380,7 @@ Proceedings may be brought for an offence against any of sections [15 to 21](#DL
 
 Every person is liable on conviction on indictment to imprisonment for a term not exceeding 7 years who, in New Zealand or elsewhere, with intent to mislead the ICC, fabricates evidence by any means other than the giving of false evidence.
 
-[1961 No 43](../1961/43-crimes-act-1961.md#DLM327381) s [113](../1961/43-crimes-act-1961.md#DLM329001)
+1961 No 43 [s 113](../1961/43-crimes-act-1961.md#DLM329001)
 
 <a id="DLM64173"></a>
 
@@ -403,7 +388,7 @@ Every person is liable on conviction on indictment to imprisonment for a term no
 
 Every person is liable on conviction on indictment to imprisonment for a term not exceeding 7 years who, in New Zealand or elsewhere, in relation to any proceedings, request, or other matter referred to in the Statute, conspires to obstruct, prevent, pervert, or defeat the course of justice.
 
-[1961 No 43](../1961/43-crimes-act-1961.md#DLM327381) s [116](../1961/43-crimes-act-1961.md#DLM329005)
+1961 No 43 [s 116](../1961/43-crimes-act-1961.md#DLM329005)
 
 <a id="DLM64174"></a>
 
@@ -417,7 +402,7 @@ Every person is liable on conviction on indictment to imprisonment for a term no
   - (ii) to be done or omitted by that person or any Judge, the Registrar, the Deputy Registrar, or any official of the ICC, in his or her official capacity; or
 - (c) intentionally attempts in any other way to obstruct, prevent, pervert, or defeat the course of justice, in relation to any proceedings, request, or other matter referred to in the Statute.
 
-[1961 No 43](../1961/43-crimes-act-1961.md#DLM327381) s [117](../1961/43-crimes-act-1961.md#DLM329007)
+1961 No 43 [s 117](../1961/43-crimes-act-1961.md#DLM329007)
 
 ### Consent to prosecutions for offences against administration of justice
 
@@ -425,11 +410,11 @@ Every person is liable on conviction on indictment to imprisonment for a term no
 
 #### 22 Attorney-General's consent to prosecutions required
 
-(1) Proceedings for an offence against any of sections [15 to 21](#DLM64160) may not be instituted in any New Zealand court without the consent of the Attorney-General.
+(1) Proceedings for an offence against any of [sections 15 to 21](#DLM64160) may not be instituted in any New Zealand court without the consent of the Attorney-General.
 
-(2) Despite subsection [(1)](#DLM64176), a person charged with an offence against any of sections [15 to 21](#DLM64160) may be arrested, or a warrant for his or her arrest may be issued and executed, and the person may be remanded in custody or on bail, even though the consent of the Attorney-General to the institution of a prosecution for the offence has not been obtained, but no further proceedings can be taken until that consent has been obtained.
+(2) Despite subsection (1), a person charged with an offence against any of [sections 15 to 21](#DLM64160) may be arrested, or a warrant for his or her arrest may be issued and executed, and the person may be remanded in custody or on bail, even though the consent of the Attorney-General to the institution of a prosecution for the offence has not been obtained, but no further proceedings can be taken until that consent has been obtained.
 
-[1989 No 106](../1989/106-crimes-of-torture-act-1989.md#DLM192817) s [12](../1989/106-crimes-of-torture-act-1989.md#DLM192862)
+1989 No 106 [s 12](../1989/106-crimes-of-torture-act-1989.md#DLM192862)
 
 ### Co-operation relating to offences against administration of justice
 
@@ -439,14 +424,14 @@ Every person is liable on conviction on indictment to imprisonment for a term no
 
 (1) If the ICC makes a request for assistance in an investigation or proceeding involving an offence against the administration of justice, that request must be dealt with,—
 
-- (a) in the case of a request for surrender, in the manner provided in Parts [3](#DLM64179) and [4](#DLM64191), and those Parts apply accordingly and with the necessary modifications, subject to any contrary provision in the Statute or the Rules; and
-- (b) in the case of a request for enforcement of an order requiring reparation or the payment of a fine or a forfeiture order, in the manner provided in Parts [3](#DLM64179) and [6](#DLM64931), and those Parts apply accordingly and with the necessary modifications, subject to any contrary provision in the Statute or the Rules; and
-- (c) in the case of a request for transit, in the manner provided in sections [136 to 138](#DLM64952) and [150 to 156](#DLM64975), and those sections apply accordingly and with the necessary modifications, subject to any contrary provision in the Statute or the Rules; and
-- (d) in the case of a request for any other type of assistance, in the manner provided in Parts [3](#DLM64179) and [5](#DLM64464), and those Parts and, if applicable, Part [8](#DLM64983), apply accordingly and with the necessary modifications, subject to any contrary provision in the Statute or the Rules.
+- (a) in the case of a request for surrender, in the manner provided in [Parts 3](#DLM64179) and [4](#DLM64191), and those Parts apply accordingly and with the necessary modifications, subject to any contrary provision in the Statute or the Rules; and
+- (b) in the case of a request for enforcement of an order requiring reparation or the payment of a fine or a forfeiture order, in the manner provided in [Parts 3](#DLM64179) and [6](#DLM64931), and those Parts apply accordingly and with the necessary modifications, subject to any contrary provision in the Statute or the Rules; and
+- (c) in the case of a request for transit, in the manner provided in [sections 136 to 138](#DLM64952) and [150 to 156](#DLM64975), and those sections apply accordingly and with the necessary modifications, subject to any contrary provision in the Statute or the Rules; and
+- (d) in the case of a request for any other type of assistance, in the manner provided in [Parts 3](#DLM64179) and [5](#DLM64464), and those Parts and, if applicable, [Part 8](#DLM64983), apply accordingly and with the necessary modifications, subject to any contrary provision in the Statute or the Rules.
 
-(2) In addition to the grounds of refusal or postponement specified in Parts [4](#DLM64191) and [5](#DLM64464), a request for surrender or other assistance that relates to an offence involving the administration of justice may be refused if, in the opinion of the Minister of Justice or Attorney-General, as the case may be, there are exceptional circumstances that would make it unjust or oppressive to surrender the person or give the assistance requested.
+(2) In addition to the grounds of refusal or postponement specified in [Parts 4](#DLM64191) and [5](#DLM64464), a request for surrender or other assistance that relates to an offence involving the administration of justice may be refused if, in the opinion of the Minister of Justice or Attorney-General, as the case may be, there are exceptional circumstances that would make it unjust or oppressive to surrender the person or give the assistance requested.
 
-Statute, article [70(2)](#DLM66030)
+Statute, [article 70(2)](#DLM66030)
 
 <a id="DLM64179"></a>
 
@@ -458,7 +443,7 @@ Statute, article [70(2)](#DLM66030)
 
 (1) This Part applies to a request by the ICC for assistance that is made under—
 
-- (a) Part [9](#DLM66048) of the Statute, namely,—
+- (a) [Part 9](#DLM66048) of the Statute, namely,—
   - (i) the provisional arrest, arrest, and surrender to the ICC of a person in relation to whom the ICC has issued an arrest warrant or given a judgment of conviction; or
   - (ii) the identification and whereabouts of persons or the location of items; or
   - (iii) the taking of evidence, including testimony under oath, and the production of evidence, expert opinions, and reports necessary to the ICC; or
@@ -473,18 +458,18 @@ Statute, article [70(2)](#DLM66030)
   - (xii) the identification, tracing and freezing, or seizure of proceeds, property and assets, and instrumentalities of crimes for the purpose of eventual forfeiture, without prejudice to the rights of bona fide third parties; or
   - (xiii) any other type of assistance that is not prohibited by the law of New Zealand, with a view to facilitating the investigation and prosecution of crimes within the jurisdiction of the ICC; or
 - (b) any of the following articles of the Statute:
-  - (i) article [19(8)](#DLM65575) (which relates to various steps that the Prosecutor may take with the authority of the ICC):
-  - (ii) article [56](#DLM66015) (which relates to various measures that can be taken by the Pre-Trial Chamber):
-  - (iii) article [64](#DLM66024) (which relates to various measures that can be taken by the Trial Chamber):
-  - (iv) article [76](#DLM66036) (which relates to the imposition of sentence by the Trial Chamber):
-  - (v) article [109](#DLM66073) of the Statute (which relates to the enforcement of fines and forfeiture measures).
+  - (i) [article 19(8)](#DLM65575) (which relates to various steps that the Prosecutor may take with the authority of the ICC):
+  - (ii) [article 56](#DLM66015) (which relates to various measures that can be taken by the Pre-Trial Chamber):
+  - (iii) [article 64](#DLM66024) (which relates to various measures that can be taken by the Trial Chamber):
+  - (iv) [article 76](#DLM66036) (which relates to the imposition of sentence by the Trial Chamber):
+  - (v) [article 109](#DLM66073) of the Statute (which relates to the enforcement of fines and forfeiture measures).
 
 (2) Nothing in this section—
 
 - (a) limits the type of assistance that the ICC may request under the Statute or the Rules (whether in relation to the provision of information or otherwise):
 - (b) prevents the provision of assistance to the ICC otherwise than under this Act, including assistance of an informal nature.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) ss [4](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365053), [56](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365944); Statute, articles [86](#DLM66049), [87(1)(a)](#DLM66050), [93(1)](#DLM66056)
+1995 No 27 [ss 4](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365053), [56](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365944); Statute, [articles 86](#DLM66049), [87(1)(a)](#DLM66050), [93(1)](#DLM66056)
 
 <a id="DLM64181"></a>
 
@@ -492,17 +477,17 @@ Statute, article [70(2)](#DLM66030)
 
 (1) A request for assistance must be made through an authorised channel and,—
 
-- (a) in the case of a request to which Part [4](#DLM64191) applies, be transmitted to the Minister; or
+- (a) in the case of a request to which [Part 4](#DLM64191) applies, be transmitted to the Minister; or
 - (b) in any other case, be transmitted to the Attorney-General or a person authorised by the Attorney-General to receive requests.
 
-(2) For the purposes of subsection [(1)](#DLM64181) and section [26(1)](#DLM64183), an **authorised channel** is—
+(2) For the purposes of subsection (1) and [section 26(1)](#DLM64183), an **authorised channel** is—
 
 - (a) the diplomatic channel to the Minister of Foreign Affairs and Trade; or
 - (b) any other appropriate channel that New Zealand may designate at the time it ratifies the Statute or at any subsequent time in accordance with the Rules.
 
-(3) This section is subject to section [26](#DLM64183) (which relates to urgent requests).
+(3) This section is subject to [section 26](#DLM64183) (which relates to urgent requests).
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [18(2)](../1999/55-extradition-act-1999.md#DLM26211); Statute, articles [87(1)(a)](#DLM66050) and [(b)](#DLM66050)
+1999 No 55 [s 18(2)](../1999/55-extradition-act-1999.md#DLM26211); Statute, [articles 87(1)(a)](#DLM66050) and [(b)](#DLM66050)
 
 <a id="DLM64183"></a>
 
@@ -513,9 +498,9 @@ Statute, article [70(2)](#DLM66030)
 - (a) made using any medium capable of delivering a written record:
 - (b) transmitted through the International Criminal Police Organisation or any other appropriate regional organisation, instead of through an authorised channel.
 
-(2) If a request is made or transmitted in the first instance in the manner specified in subsection [(1)](#DLM64183), it must be followed as soon as practicable by a formal request transmitted in the manner specified in section [25](#DLM64181).
+(2) If a request is made or transmitted in the first instance in the manner specified in subsection (1), it must be followed as soon as practicable by a formal request transmitted in the manner specified in [section 25](#DLM64181).
 
-Statute, articles [87(1)(b)](#DLM66050), [91(1)](#DLM66054), [92(1)](#DLM66055), [96(1)](#DLM66059)
+Statute, [articles 87(1)(b)](#DLM66050), [91(1)](#DLM66054), [92(1)](#DLM66055), [96(1)](#DLM66059)
 
 <a id="DLM64184"></a>
 
@@ -525,7 +510,7 @@ Statute, articles [87(1)(b)](#DLM66050), [91(1)](#DLM66054), [92(1)](#DLM66055),
 
 (2) If the request for assistance specifies that it should be executed in a particular manner that is not prohibited by New Zealand law or by using a particular procedure that is not prohibited by New Zealand law, the Attorney-General or the Minister, as the case may be, must use his or her best endeavours to ensure that the request is executed in that manner or using that procedure, as the case may be.
 
-Statute, articles [88](#DLM66051), [99(1)](#DLM66062)
+Statute, [articles 88](#DLM66051), [99(1)](#DLM66062)
 
 <a id="DLM64185"></a>
 
@@ -533,7 +518,7 @@ Statute, articles [88](#DLM66051), [99(1)](#DLM66062)
 
 (1) The Attorney-General or the Minister, as the case may be, must consult with the ICC, without delay, if—
 
-- (a) a request for assistance is received from the ICC that does not contain or is not accompanied by the appropriate information or the appropriate documents specified in articles [87](#DLM66050), [91](#DLM66054), [92](#DLM66055), [93](#DLM66056), or [96](#DLM66059) of the Statute; or
+- (a) a request for assistance is received from the ICC that does not contain or is not accompanied by the appropriate information or the appropriate documents specified in [articles 87](#DLM66050), [91](#DLM66054), [92](#DLM66055), [93](#DLM66056), or [96](#DLM66059) of the Statute; or
 - (b) the ICC has not provided sufficient information for a request for assistance to be executed; or
 - (c) in the case of a request for surrender,—
   - (i) the person sought cannot be located in New Zealand; or
@@ -548,9 +533,9 @@ Statute, articles [88](#DLM66051), [99(1)](#DLM66062)
 
 (3) Without limiting the types of conditions under which assistance may be provided, the Attorney-General may agree to the transmission of documents or information to the Prosecutor on a confidential basis, on the condition that the Prosecutor will use them solely for the purpose of generating new evidence.
 
-(4) If the Attorney-General transmits documents or information subject to the condition specified in subsection [(3)](#DLM64185), the Attorney-General may subsequently consent to the disclosure of such documents or information for use as evidence under the provisions of Parts [5](#DLM66011) and [6](#DLM66021) of the Statute and in accordance with the Rules.
+(4) If the Attorney-General transmits documents or information subject to the condition specified in subsection (3), the Attorney-General may subsequently consent to the disclosure of such documents or information for use as evidence under the provisions of [Parts 5](#DLM66011) and [6](#DLM66021) of the Statute and in accordance with the Rules.
 
-Statute, articles [93(5)](#DLM66056), [93(8)(b)](#DLM66056) and [(c)](#DLM66056), [97](#DLM66060)
+Statute, [articles 93(5)](#DLM66056), [93(8)(b)](#DLM66056) and (c), [97](#DLM66060)
 
 <a id="DLM64186"></a>
 
@@ -568,9 +553,9 @@ Statute, articles [93(5)](#DLM66056), [93(8)(b)](#DLM66056) and [(c)](#DLM66056)
 - (d) every prison officer:
 - (e) every employee of or contractor engaged by a New Zealand agency that is authorised to deal with the request.
 
-(4) Subsection [(2)](#DLM64186) does not limit subsection [(1)](#DLM64186).
+(4) Subsection (2) does not limit subsection (1).
 
-Statute, articles [87(3)](#DLM66050) and [(4)](#DLM66050)
+Statute, [articles 87(3)](#DLM66050) and (4)
 
 <details><summary>Amendment history</summary>
 
@@ -592,7 +577,7 @@ Statute, articles [87(3)](#DLM66050) and [(4)](#DLM66050)
 
 (5) Documents or evidence provided or produced in response to a request for assistance from the ICC must be transmitted to the ICC in their original language and form.
 
-[1992 No 86](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) ss [28](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274409) and [29](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274410); [1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [59](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365947); Statute, articles [86](#DLM66049), [90(8)](#DLM66053), [93(6)](#DLM66056)
+1992 No 86 [ss 28](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274409) and [29](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274410); 1995 No 27 [s 59](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365947); Statute, [articles 86](#DLM66049), [90(8)](#DLM66053), [93(6)](#DLM66056)
 
 ### Official capacity of suspect or accused no bar to request
 
@@ -606,9 +591,9 @@ Statute, articles [87(3)](#DLM66050) and [(4)](#DLM66050)
 - (b) holding that a person is ineligible for surrender, transfer, or removal to the ICC or another State under this Act; or
 - (c) holding that a person is not obliged to provide the assistance sought in a request by the ICC.
 
-(2) Subsection [(1)](#DLM64190) applies subject to section [66](#DLM64441) and section [120](#DLM64926), but despite any other enactment or rule of law.
+(2) Subsection (1) applies subject to [section 66](#DLM64441) and [section 120](#DLM64926), but despite any other enactment or rule of law.
 
-Statute, article [27(2)](#DLM65584)
+Statute, [article 27(2)](#DLM65584)
 
 <a id="DLM64191"></a>
 
@@ -620,22 +605,22 @@ Statute, article [27(2)](#DLM65584)
 
 #### 32 Request for arrest and surrender
 
-(1) This Part applies to a request made by the ICC under article [89(1)](#DLM66052) of the Statute for the arrest and surrender from New Zealand of—
+(1) This Part applies to a request made by the ICC under [article 89(1)](#DLM66052) of the Statute for the arrest and surrender from New Zealand of—
 
-- (a) a person in respect of whom the Pre-Trial Chamber has issued a warrant of arrest under article [58](#DLM66017) or article [60](#DLM66019) of the Statute for an international crime:
+- (a) a person in respect of whom the Pre-Trial Chamber has issued a warrant of arrest under [article 58](#DLM66017) or [article 60](#DLM66019) of the Statute for an international crime:
 - (b) a person who has been convicted by the ICC of an international crime.
 
-(2) This Part applies to a request made under article [92](#DLM66055) of the Statute for the provisional arrest of a person accused or convicted of an international crime.
+(2) This Part applies to a request made under [article 92](#DLM66055) of the Statute for the provisional arrest of a person accused or convicted of an international crime.
 
-(3) The following provisions of this Part apply subject to sections [55 to 66](#DLM64430) (which deal with restrictions on surrender and the execution of a request for surrender):
+(3) The following provisions of this Part apply subject to [sections 55 to 66](#DLM64430) (which deal with restrictions on surrender and the execution of a request for surrender):
 
-- (a) sections [33 to 35](#DLM64195) (which deal with arrest where a request for surrender is received):
-- (b) sections [36 to 38](#DLM64199) (which deal with provisional arrest in urgent cases):
-- (c) sections [39 to 42](#DLM64403) (which deal with remand and bail):
-- (d) sections [43 to 46](#DLM64415) (which deal with eligibility for surrender):
-- (e) sections [47 to 54](#DLM64421) (which deal with surrender and temporary surrender).
+- (a) [sections 33 to 35](#DLM64195) (which deal with arrest where a request for surrender is received):
+- (b) [sections 36 to 38](#DLM64199) (which deal with provisional arrest in urgent cases):
+- (c) [sections 39 to 42](#DLM64403) (which deal with remand and bail):
+- (d) [sections 43 to 46](#DLM64415) (which deal with eligibility for surrender):
+- (e) [sections 47 to 54](#DLM64421) (which deal with surrender and temporary surrender).
 
-Statute, articles [58](#DLM66017), [60(5)](#DLM66019), [91(2)-(4)](#DLM66054), [92(1)](#DLM66055)
+Statute, [articles 58](#DLM66017), [60(5)](#DLM66019), [91(2)-(4)](#DLM66054), [92(1)](#DLM66055)
 
 ### Arrest where request for surrender received
 
@@ -643,24 +628,24 @@ Statute, articles [58](#DLM66017), [60(5)](#DLM66019), [91(2)-(4)](#DLM66054), [
 
 #### 33 Minister to request issue of arrest warrant
 
-(1) If a request for surrender is received, other than a request for provisional arrest referred to in section [32(2)](#DLM64193), the Minister may notify a District Court Judge in writing that it has been made and request that the Judge issue a warrant for the arrest of the person whose surrender is sought.
+(1) If a request for surrender is received, other than a request for provisional arrest referred to in [section 32(2)](#DLM64193), the Minister may notify a District Court Judge in writing that it has been made and request that the Judge issue a warrant for the arrest of the person whose surrender is sought.
 
-(2) If a notice is sent to a Judge under subsection [(1)](#DLM64195), the Minister must also send to the Judge a copy of the request and supporting documents.
+(2) If a notice is sent to a Judge under subsection (1), the Minister must also send to the Judge a copy of the request and supporting documents.
 
 (3) The Minister may, if the Minister thinks fit, refuse to notify a District Court Judge under this section.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [6](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365057); [1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [19(1)](../1999/55-extradition-act-1999.md#DLM26215) and [(3)](../1999/55-extradition-act-1999.md#DLM26215); Statute, article [59(1)](#DLM66018)
+1995 No 27 [s 6](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365057); 1999 No 55 [s 19(1)](../1999/55-extradition-act-1999.md#DLM26215) and (3); Statute, [article 59(1)](#DLM66018)
 
 <a id="DLM64196"></a>
 
 #### 34 Issue of arrest warrant
 
-After receiving a request under section [33](#DLM64195), the District Court Judge must issue a warrant in the prescribed form for the arrest of the person if the Judge is satisfied on the basis of information presented to him or her that—
+After receiving a request under [section 33](#DLM64195), the District Court Judge must issue a warrant in the prescribed form for the arrest of the person if the Judge is satisfied on the basis of information presented to him or her that—
 
 - (a) the person is or is suspected of being in New Zealand or may come to New Zealand; and
 - (b) there are reasonable grounds to believe that that person is the person to whom the request for surrender from the ICC relates.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [7](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365058); [1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [19(2)](../1999/55-extradition-act-1999.md#DLM26215)
+1995 No 27 [s 7](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365058); 1999 No 55 [s 19(2)](../1999/55-extradition-act-1999.md#DLM26215)
 
 <a id="DLM64197"></a>
 
@@ -668,9 +653,9 @@ After receiving a request under section [33](#DLM64195), the District Court Judg
 
 (1) The Minister may, at any time, by notice in writing, order the cancellation of the warrant.
 
-(2) If the Minister orders the cancellation of a warrant under subsection [(1)](#DLM64197), the warrant ceases to have effect and any person arrested under the warrant must be released, unless the person is otherwise liable to be detained in custody.
+(2) If the Minister orders the cancellation of a warrant under subsection (1), the warrant ceases to have effect and any person arrested under the warrant must be released, unless the person is otherwise liable to be detained in custody.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [8](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365059)
+1995 No 27 [s 8](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365059)
 
 ### Provisional arrest in urgent cases
 
@@ -686,41 +671,41 @@ After receiving a request under section [33](#DLM64195), the District Court Judg
 
 (2) A warrant may be issued under this section even though no request for surrender has yet been made or received from the ICC.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [20](../1999/55-extradition-act-1999.md#DLM26216); Statute, article [92](#DLM66055)
+1999 No 55 [s 20](../1999/55-extradition-act-1999.md#DLM26216); Statute, [article 92](#DLM66055)
 
 <a id="DLM64400"></a>
 
 #### 37 Notice to be given to Minister
 
-(1) If a District Court Judge issues a provisional arrest warrant under section [36](#DLM64199), the applicant for the warrant must report the issue of the warrant to the Minister without delay.
+(1) If a District Court Judge issues a provisional arrest warrant under [section 36](#DLM64199), the applicant for the warrant must report the issue of the warrant to the Minister without delay.
 
 (2) The applicant must include in the report to the Minister a copy of the warrant issued by the ICC, or the judgment of conviction, as applicable, and the other documentary evidence that the applicant produced to the Judge.
 
-(3) On receipt of the report under subsection [(1)](#DLM64400), the Minister may, if the Minister thinks fit, order that the proceedings be discontinued.
+(3) On receipt of the report under subsection (1), the Minister may, if the Minister thinks fit, order that the proceedings be discontinued.
 
 (4) If the Minister orders that the proceedings be discontinued, the Minister may cancel any warrant of arrest and order the discharge of any person arrested under the warrant.
 
-(5) The Minister must notify the District Court of any action taken under subsection [(3)](#DLM64400) or subsection [(4)](#DLM64400).
+(5) The Minister must notify the District Court of any action taken under subsection (3) or subsection (4).
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [21](../1999/55-extradition-act-1999.md#DLM26218)
+1999 No 55 [s 21](../1999/55-extradition-act-1999.md#DLM26218)
 
 <a id="DLM64401"></a>
 
 #### 38 Procedure where provisional arrest warrant issued
 
-(1) If a person has been arrested on a provisional arrest warrant issued under section [36](#DLM64199), the following provisions apply:
+(1) If a person has been arrested on a provisional arrest warrant issued under [section 36](#DLM64199), the following provisions apply:
 
-- (a) the hearing of the proceedings must not proceed until the District Court receives from the Minister a notice in writing stating that a request for the surrender of the person has been transmitted to the Minister in the manner specified in section [25](#DLM64181):
+- (a) the hearing of the proceedings must not proceed until the District Court receives from the Minister a notice in writing stating that a request for the surrender of the person has been transmitted to the Minister in the manner specified in [section 25](#DLM64181):
 - (b) pending the receipt of the notice from the Minister, the proceedings may from time to time be adjourned:
 - (c) the District Court must set a date by which the notice is to be transmitted to it, which must be a reasonable time having regard to—
   - (i) any provision in the Rules that prescribes the maximum period for transmission by the ICC of the request and supporting documents to the requested State:
   - (ii) if there is no such provision, the time it is likely to take for the ICC to prepare and transmit the request and supporting documents to New Zealand:
   - (iii) the time it is likely to take for the Minister to consider the request after receipt and for the notice to be transmitted to the District Court:
-- (d) if the District Court does not receive the notice within the time fixed by the District Court under paragraph [(c)](#DLM64401), and does not extend that time under subsection [(2)](#DLM64401), the District Court must discharge the person.
+- (d) if the District Court does not receive the notice within the time fixed by the District Court under paragraph (c), and does not extend that time under subsection (2), the District Court must discharge the person.
 
-(2) The District Court may, from time to time, in its discretion, extend any time fixed by it under subsection [(1)(c)](#DLM64401).
+(2) The District Court may, from time to time, in its discretion, extend any time fixed by it under subsection (1)(c).
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [23(4)](../1999/55-extradition-act-1999.md#DLM26225); Statute, article [92(1)](#DLM66055)
+1999 No 55 [s 23(4)](../1999/55-extradition-act-1999.md#DLM26225); Statute, [article 92(1)](#DLM66055)
 
 ### Remand and bail
 
@@ -728,14 +713,14 @@ After receiving a request under section [33](#DLM64195), the District Court Judg
 
 #### 39 Procedure following arrest
 
-(1) A person arrested on a warrant issued under section [34](#DLM64196) or section [36](#DLM64199) must, unless sooner discharged, be brought before a District Court as soon as possible.
+(1) A person arrested on a warrant issued under [section 34](#DLM64196) or [section 36](#DLM64199) must, unless sooner discharged, be brought before a District Court as soon as possible.
 
 (2) The person—
 
 - (a) is not entitled to bail as of right; and
 - (b) may not go at large without bail.
 
-(3) If the District Court remands the person on bail, the District Court may impose any conditions of bail that the District Court thinks fit in addition to any conditions that the District Court may impose under section [31(1) to (3)](38-bail-act-2000.md#DLM68947) of the [Bail Act 2000](38-bail-act-2000.md#DLM68379) (as applied by section [49](38-bail-act-2000.md#DLM68989) of that Act).
+(3) If the District Court remands the person on bail, the District Court may impose any conditions of bail that the District Court thinks fit in addition to any conditions that the District Court may impose under [section 31(1) to (3)](38-bail-act-2000.md#DLM68947) of the Bail Act 2000 (as applied by [section 49](38-bail-act-2000.md#DLM68989) of that Act).
 
 (4) Without limiting the other factors that may be taken into account in making a decision to grant bail, the District Court must have regard to the following:
 
@@ -745,11 +730,11 @@ After receiving a request under section [33](#DLM64195), the District Court Judg
 
 (5) Without limiting the other factors that may be taken into account in making a decision to grant bail, the District Court may not consider whether any warrant of arrest or judgment issued by the ICC was properly issued in accordance with the Statute.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [23(1)-(3)](../1999/55-extradition-act-1999.md#DLM26225); Statute, article [59(2)-(4)](#DLM66018)
+1999 No 55 [s 23(1)-(3)](../1999/55-extradition-act-1999.md#DLM26225); Statute, [article 59(2)-(4)](#DLM66018)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was substituted, as from 19 December 2002, by section [3](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169017) International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 39(3): substituted, on 19 December 2002, by [section 3](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169017) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
 
 </details>
 
@@ -765,40 +750,41 @@ After receiving a request under section [33](#DLM64195), the District Court Judg
 
 (4) This section applies with any necessary modifications to any bail application made during the period until the person is surrendered to the ICC or discharged according to law.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [44(1)-(3)](../1999/55-extradition-act-1999.md#DLM26284); Statute, article [59(2)-(6)](#DLM66018)
+1999 No 55 [s 44(1)-(3)](../1999/55-extradition-act-1999.md#DLM26284); Statute, [article 59(2)-(6)](#DLM66018)
 
 <a id="DLM64406"></a>
 
 #### 41 Powers of District Court
 
-(1) In proceedings under this Part, except as expressly provided in this Act or in regulations made under section [179](#DLM65513) or section [180](#DLM65514),—
+(1) In proceedings under this Part, except as expressly provided in this Act or in regulations made under [section 179](#DLM65513) or [section 180](#DLM65514),—
 
 - (a) a District Court has the same jurisdiction and powers, and must conduct the proceedings in the same manner, as if the person were charged with a summary offence alleged to have been committed within the jurisdiction of New Zealand; and
 - (b) the following provisions apply to the proceedings, so far as applicable and with the necessary modifications:
-  - (i) Part [2](../1957/87-summary-proceedings-act-1957.md#DLM311185) and sections [203](../1957/87-summary-proceedings-act-1957.md#DLM314068), [204](../1957/87-summary-proceedings-act-1957.md#DLM314078), and [206](../1957/87-summary-proceedings-act-1957.md#DLM314081) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742):
-  - (ii) Parts [1](38-bail-act-2000.md#DLM68901) (except sections [9 to 12](38-bail-act-2000.md#DLM68906)), [2](38-bail-act-2000.md#DLM68930), and [3](38-bail-act-2000.md#DLM68938) of the [Bail Act 2000](38-bail-act-2000.md#DLM68379):
-  - (iii) sections [38 to 44](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224509) of the [Criminal Procedure (Mentally Impaired Persons) Act 2003](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223817).
+  - (i) [Part 2](../1957/87-summary-proceedings-act-1957.md#DLM311185) and [sections 203](../1957/87-summary-proceedings-act-1957.md#DLM314068), [204](../1957/87-summary-proceedings-act-1957.md#DLM314078), and [206](../1957/87-summary-proceedings-act-1957.md#DLM314081) of the Summary Proceedings Act 1957:
+  - (ii) [Parts 1](38-bail-act-2000.md#DLM68901) (except sections [9 to 12](38-bail-act-2000.md#DLM68906)), [2](38-bail-act-2000.md#DLM68930), and [3](38-bail-act-2000.md#DLM68938) of the Bail Act 2000:
+  - (iii) [sections 38 to 44](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224509) of the Criminal Procedure (Mentally Impaired Persons) Act 2003.
 
-(2) Despite section [4](../1957/87-summary-proceedings-act-1957.md#DLM311140) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), a District Court presided over by 1 or more Justices or 1 or more Community Magistrates does not have jurisdiction to conduct proceedings under this Part.
+(2) Despite [section 4](../1957/87-summary-proceedings-act-1957.md#DLM311140) of the Summary Proceedings Act 1957, a District Court presided over by 1 or more Justices or 1 or more Community Magistrates does not have jurisdiction to conduct proceedings under this Part.
 
-(3) Despite subsections [(1)](../1957/87-summary-proceedings-act-1957.md#DLM311662) and [(2)](../1957/87-summary-proceedings-act-1957.md#DLM311662) of section 46 of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), a decision to remand a person in custody or on bail may be made only by a Judge.
+(3) Despite subsections (1) and (2) of [section 46](../1957/87-summary-proceedings-act-1957.md#DLM311662) of the Summary Proceedings Act 1957, a decision to remand a person in custody or on bail may be made only by a Judge.
 
 (4) *\[Repealed\]*
 
-(5) Section [171](../1957/87-summary-proceedings-act-1957.md#DLM313552) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) and sections [52](38-bail-act-2000.md#DLM68993) and [54](38-bail-act-2000.md#DLM68995) of the [Bail Act 2000](38-bail-act-2000.md#DLM68379) apply, so far as applicable and with the necessary modifications, to a person who is detained under section [46](#DLM64418) or section [49](#DLM64423).
+(5) [Section 184T](../1957/87-summary-proceedings-act-1957.md#DLM2185875) of the Summary Proceedings Act 1957 and [sections 52](38-bail-act-2000.md#DLM68993) and [54](38-bail-act-2000.md#DLM68995) of the Bail Act 2000 apply, so far as applicable and with the necessary modifications, to a person who is detained under [section 46](#DLM64418) or [section 49](#DLM64423).
 
-(6) To avoid doubt, if an application is made for the variation of conditions of bail of a person who is detained under section [46](#DLM64418) or section [49](#DLM64423), the procedure in section [40(1)](#DLM64405) and [(2)](#DLM64405) applies.
+(6) To avoid doubt, if an application is made for the variation of conditions of bail of a person who is detained under [section 46](#DLM64418) or [section 49](#DLM64423), the procedure in [section 40(1)](#DLM64405) and (2) applies.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [43](../1999/55-extradition-act-1999.md#DLM26277)
+1999 No 55 [s 43](../1999/55-extradition-act-1999.md#DLM26277)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b) was substituted, as from 19 December 2002, by section [4(1)](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169018) International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
-- Subsection (1)(b)(iii) was amended, as from 1 September 2004, by section [51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) by substituting the words “sections 38 to 44 of the Criminal Procedure (Mentally Impaired Persons) Act 2003” for the words “section 121 of the Criminal Justice Act 1985”. *See* clause [2](../../../secondary-legislation/pco-drafted/2004/147-criminal-procedure-mentally-impaired-persons-act-commencement-order-2004.md#DLM261165) [Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/147-criminal-procedure-mentally-impaired-persons-act-commencement-order-2004.md#DLM261160) (SR 2004/147).
-- Subsection (3) was amended, as from 19 December 2002, by section [4(2)](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169018) International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67) by substituting the expression “(1) and (2)” for the expression “(1) to (3)”.
-- Subsection (4) was repealed, as from 19 December 2002, by section [4(3)](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169018) International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
-- Subsection (5) was substituted, as from 19 December 2002, by section [4(4)](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169018) International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
-- Subsection (6) was inserted, as from 19 December 2002, by section [4(4)](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169018) International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 41(1)(b): substituted, on 19 December 2002, by [section 4(1)](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169018) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 41(1)(b)(iii): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 41(3): amended, on 19 December 2002, by [section 4(2)](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169018) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 41(4): repealed, on 19 December 2002, by [section 4(3)](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169018) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 41(5): substituted, on 19 December 2002, by [section 4(4)](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169018) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 41(5): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 41(6): added, on 19 December 2002, by [section 4(4)](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169018) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
 
 </details>
 
@@ -813,15 +799,15 @@ After receiving a request under section [33](#DLM64195), the District Court Judg
 - (a) at the place where the person is for the time being; or
 - (b) at any other place that the District Court considers appropriate, having regard to the risk or reason involved.
 
-(3) The person may be held as specified in subsection [(2)](#DLM64413) until—
+(3) The person may be held as specified in subsection (2) until—
 
 - (a) the person can be detained in a prison without risk to that person's life or health; or
 - (b) the reason for not detaining the person in prison no longer applies; or
 - (c) the person is surrendered or discharged according to law.
 
-(4) In making the order specified in subsection [(2)](#DLM64413), the District Court must have regard to any recommendations that the ICC may make regarding the place of the person's detention.
+(4) In making the order specified in subsection (2), the District Court must have regard to any recommendations that the ICC may make regarding the place of the person's detention.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [52](../1999/55-extradition-act-1999.md#DLM26702); Statute, article [59(5)](#DLM66018)
+1999 No 55 [s 52](../1999/55-extradition-act-1999.md#DLM26702); Statute, [article 59(5)](#DLM66018)
 
 ### Eligibility for surrender
 
@@ -831,25 +817,25 @@ After receiving a request under section [33](#DLM64195), the District Court Judg
 
 (1) If a person is brought before a District Court under this Part, the District Court must determine whether the person is eligible for surrender in relation to the international crime or crimes for which surrender is sought.
 
-(2) Subsection [(1)](#DLM64415) applies subject to sections [38](#DLM64401) and [45](#DLM64417).
+(2) Subsection (1) applies subject to [sections 38](#DLM64401) and [45](#DLM64417).
 
 (3) The person is eligible for surrender if—
 
 - (a) a warrant for the arrest of the person issued by the ICC or a judgment of conviction for an international crime given by the ICC has been produced to the District Court; and
 - (b) the District Court is satisfied that the person is the person to whom the warrant or judgment relates; and
-- (c) the District Court is satisfied that the person was arrested in accordance with the proper process as provided in article [59(2)(b)](#DLM66018) of the Statute; and
-- (d) the District Court is satisfied that the person's rights were respected as provided in article [59(2)(c)](#DLM66018) of the Statute.
+- (c) the District Court is satisfied that the person was arrested in accordance with the proper process as provided in [article 59(2)(b)](#DLM66018) of the Statute; and
+- (d) the District Court is satisfied that the person's rights were respected as provided in [article 59(2)(c)](#DLM66018) of the Statute.
 
-(4) Neither subsection [(3)(c)](#DLM64415) nor subsection [(3)(d)](#DLM64415) applies unless the person puts the matter at issue.
+(4) Neither subsection (3)(c) nor subsection (3)(d) applies unless the person puts the matter at issue.
 
-(5) Despite subsection [(3)](#DLM64415), the person is not eligible for surrender if the person satisfies the District Court that a mandatory restriction on the surrender of the person specified in section [55(1)](#DLM64430) applies.
+(5) Despite subsection (3), the person is not eligible for surrender if the person satisfies the District Court that a mandatory restriction on the surrender of the person specified in [section 55(1)](#DLM64430) applies.
 
-(6) Despite subsection [(3)](#DLM64415), in the proceedings under this section,—
+(6) Despite subsection (3), in the proceedings under this section,—
 
 - (a) the person to whom the proceedings relate is not entitled to adduce, and the District Court is not entitled to receive, evidence to contradict an allegation that the person has engaged in conduct that constitutes the offence for which the surrender is sought; and
 - (b) in the case of a person accused of an offence, nothing in this section requires evidence to be produced or given at the hearing to establish, according to the law of New Zealand, that the trial of the person would be justified if the conduct constituting the offence had occurred within the jurisdiction of New Zealand.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [45](../1999/55-extradition-act-1999.md#DLM26286); Statute, article [59(2)](#DLM66018)
+1999 No 55 [s 45](../1999/55-extradition-act-1999.md#DLM26286); Statute, [article 59(2)](#DLM66018)
 
 <a id="DLM64416"></a>
 
@@ -860,7 +846,7 @@ After receiving a request under section [33](#DLM64195), the District Court Judg
 - (a) a document or documents containing a deficiency or deficiencies of relevance to the proceedings are produced; and
 - (b) the District Court considers the deficiency or deficiencies to be of a minor nature.
 
-(2) Subsection [(1)](#DLM64416) does not limit the circumstances in which the District Court may adjourn a hearing.
+(2) Subsection (1) does not limit the circumstances in which the District Court may adjourn a hearing.
 
 <a id="DLM64417"></a>
 
@@ -868,20 +854,20 @@ After receiving a request under section [33](#DLM64195), the District Court Judg
 
 (1) A person may at any time notify the District Court that he or she consents to being surrendered to the ICC for the international crime or crimes for which surrender is sought.
 
-(2) The District Court may accept the notification of consent under subsection [(1)](#DLM64417) if—
+(2) The District Court may accept the notification of consent under subsection (1) if—
 
 - (a) the person is before the District Court when notification of the consent to surrender is given; and
 - (b) the person has been legally represented in the proceedings; and
 - (c) the District Court is satisfied that the person has freely consented to the surrender in full knowledge of its consequences.
 
-(3) Nothing in this section prevents a person, in respect of whom a determination of eligibility for surrender is made by the District Court under section [43](#DLM64415), from subsequently notifying the Minister that the person consents to surrender.
+(3) Nothing in this section prevents a person, in respect of whom a determination of eligibility for surrender is made by the District Court under [section 43](#DLM64415), from subsequently notifying the Minister that the person consents to surrender.
 
 (4) To avoid doubt,—
 
 - (a) a person arrested under a provisional warrant may consent to surrender before a request for surrender is received, in which case the Minister may make a surrender order as if a request for surrender had been received; and
-- (b) if paragraph [(a)](#DLM64417) applies, section [38(1)(a)](#DLM64401) does not apply.
+- (b) if paragraph (a) applies, [section 38(1)(a)](#DLM64401) does not apply.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [28](../1999/55-extradition-act-1999.md#DLM26241); Statute, article [92(3)](#DLM66055)
+1999 No 55 [s 28](../1999/55-extradition-act-1999.md#DLM26241); Statute, [article 92(3)](#DLM66055)
 
 <a id="DLM64418"></a>
 
@@ -889,29 +875,29 @@ After receiving a request under section [33](#DLM64195), the District Court Judg
 
 (1) This section applies if—
 
-- (a) the District Court has determined in accordance with section [43](#DLM64415) that a person is eligible for surrender; or
-- (b) a person has consented to surrender to the ICC in accordance with section [45](#DLM64417).
+- (a) the District Court has determined in accordance with [section 43](#DLM64415) that a person is eligible for surrender; or
+- (b) a person has consented to surrender to the ICC in accordance with [section 45](#DLM64417).
 
 (2) If this section applies, the District Court must—
 
-- (a) issue a warrant for the detention of the person in a prison or other place authorised in accordance with section [42](#DLM64413) of this Act or section [171(2)](../1957/87-summary-proceedings-act-1957.md#DLM313552) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) pending the surrender of the person to the ICC or the person's discharge according to law; and
+- (a) issue a warrant for the detention of the person in a prison or other place authorised in accordance with [section 42](#DLM64413) of this Act or [section 184T(3)](../1957/87-summary-proceedings-act-1957.md#DLM2185875) of the Summary Proceedings Act 1957 pending the surrender of the person to the ICC or the person's discharge according to law; and
 - (b) send to the Minister a copy of the warrant of detention and such report on the case as the court thinks fit; and
-- (c) inform a person to whom subsection [(1)(a)](#DLM64418) applies that,—
-  - (i) subject to section [70](#DLM64449), the person will not be surrendered until the expiration of 15 days after the date of the issue of the warrant; and
+- (c) inform a person to whom subsection (1)(a) applies that,—
+  - (i) subject to [section 70](#DLM64449), the person will not be surrendered until the expiration of 15 days after the date of the issue of the warrant; and
   - (ii) during that time the person has the right to make an application for a writ of habeas corpus; and
-  - (iii) the person has the right to lodge an appeal under section [67](#DLM64443); and
-- (d) inform a person to whom subsection [(1)](#DLM64418) applies that the Minister must determine whether to issue a surrender order before the person can be surrendered to the ICC; and
-- (e) inform the person that if a surrender order is made and the person is not removed within 2 months, the person may apply to be discharged under section [74](#DLM64454).
+  - (iii) the person has the right to lodge an appeal under [section 67](#DLM64443); and
+- (d) inform a person to whom subsection (1) applies that the Minister must determine whether to issue a surrender order before the person can be surrendered to the ICC; and
+- (e) inform the person that if a surrender order is made and the person is not removed within 2 months, the person may apply to be discharged under [section 74](#DLM64454).
 
-(3) If the District Court issues a warrant under subsection [(2)](#DLM64418), the District Court may grant bail to the person in accordance with section [39](#DLM64403).
+(3) If the District Court issues a warrant under subsection (2), the District Court may grant bail to the person in accordance with [section 39](#DLM64403).
 
-(4) If the District Court is not satisfied that the person is eligible for surrender, it must discharge the person, unless under section [69](#DLM64448) it orders that the person continue to be detained or issues a warrant for the arrest and detention of the person, pending the determination of an appeal under section [67](#DLM64443).
+(4) If the District Court is not satisfied that the person is eligible for surrender, it must discharge the person, unless under [section 69](#DLM64448) it orders that the person continue to be detained or issues a warrant for the arrest and detention of the person, pending the determination of an appeal under [section 67](#DLM64443).
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [46](../1999/55-extradition-act-1999.md#DLM26287)
+1999 No 55 [s 46](../1999/55-extradition-act-1999.md#DLM26287)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(a) was amended, as from 19 December 2002, by section [5](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169019) International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67) by substituting the expression “171(2)” for the expression “171(3)”.
+- Section 46(2)(a): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
 </details>
 
@@ -921,47 +907,47 @@ After receiving a request under section [33](#DLM64195), the District Court Judg
 
 #### 47 Minister must determine whether person to be surrendered
 
-(1) If the District Court issues a warrant for the detention of a person under section [46](#DLM64418), the Minister must determine whether to order that the person be surrendered.
+(1) If the District Court issues a warrant for the detention of a person under [section 46](#DLM64418), the Minister must determine whether to order that the person be surrendered.
 
 (2) The Minister must make a surrender order in respect of the person unless—
 
-- (a) the Minister is satisfied that surrender of the person must be refused because a mandatory restriction on surrender specified in section [55(1)](#DLM64430) applies; or
-- (b) the Minister is satisfied that 1 of the discretionary restrictions on surrender specified in section [55(2)](#DLM64430) applies and that it is appropriate in the circumstances that surrender be refused; or
-- (c) the Minister postpones the execution of a request for surrender in accordance with section [56](#DLM64431); or
-- (d) the Minister makes a temporary surrender order under section [49](#DLM64423).
+- (a) the Minister is satisfied that surrender of the person must be refused because a mandatory restriction on surrender specified in [section 55(1)](#DLM64430) applies; or
+- (b) the Minister is satisfied that 1 of the discretionary restrictions on surrender specified in [section 55(2)](#DLM64430) applies and that it is appropriate in the circumstances that surrender be refused; or
+- (c) the Minister postpones the execution of a request for surrender in accordance with [section 56](#DLM64431); or
+- (d) the Minister makes a temporary surrender order under [section 49](#DLM64423).
 
 (3) The Minister must not make a surrender order in respect of a person until the later of the following times:
 
-- (a) until the expiration of 15 days after the date of the issue of the warrant of detention of that person under section [46(2)(a)](#DLM64418); or
+- (a) until the expiration of 15 days after the date of the issue of the warrant of detention of that person under [section 46(2)(a)](#DLM64418); or
 - (b) if an appeal, or an application for review or habeas corpus in respect of a determination under this Act, or any appeal from such an appeal or application, is pending, until after the date that the proceedings are finally determined and the result is that the person is eligible to be surrendered.
 
-(4) Nothing in subsection [(3)](#DLM64421) applies to—
+(4) Nothing in subsection (3) applies to—
 
-- (a) a person who has consented to surrender under section [45](#DLM64417), whether before the District Court or subsequently by notice to the Minister; or
-- (b) a person to whom section [43](#DLM64415) applies but who has, in accordance with section [70](#DLM64449), notified the Minister that he or she has waived—
+- (a) a person who has consented to surrender under [section 45](#DLM64417), whether before the District Court or subsequently by notice to the Minister; or
+- (b) a person to whom [section 43](#DLM64415) applies but who has, in accordance with [section 70](#DLM64449), notified the Minister that he or she has waived—
   - (i) the right to make an application for a writ of habeas corpus within 15 days after the date of the issue of the warrant; and
-  - (ii) the right, in relation to every international crime for which the District Court has determined that the person is eligible to be surrendered, to lodge an appeal under section [67](#DLM64443); or
-- (c) a person whom the District Court determines is eligible for surrender for 2 or more international crimes and who, under section [70](#DLM64449), has waived—
+  - (ii) the right, in relation to every international crime for which the District Court has determined that the person is eligible to be surrendered, to lodge an appeal under [section 67](#DLM64443); or
+- (c) a person whom the District Court determines is eligible for surrender for 2 or more international crimes and who, under [section 70](#DLM64449), has waived—
   - (i) the right to make an application for habeas corpus within 15 days after the date of the issue of the warrant; and
-  - (ii) the right, in relation to only 1 or some of those international crimes, to lodge an appeal under section [67](#DLM64443),—
+  - (ii) the right, in relation to only 1 or some of those international crimes, to lodge an appeal under [section 67](#DLM64443),—
 
   if the ICC withdraws its request for the surrender of the person for the international crime or crimes to which the waiver does not relate.
 
-(5) If the Minister makes a surrender order in respect of a person described in section [4(2)](#DLM63098), the Minister may arrange for any approvals, authorities, and permissions that may be needed to be obtained before surrender, including the variation, cancellation, or suspension of the sentence, or of any conditions of the sentence.
+(5) If the Minister makes a surrender order in respect of a person described in [section 4(2)](#DLM63098), the Minister may arrange for any approvals, authorities, and permissions that may be needed to be obtained before surrender, including the variation, cancellation, or suspension of the sentence, or of any conditions of the sentence.
 
-(6) Subject to section [48](#DLM64422), once the Minister has made a surrender order, the Minister must use his or her best endeavours to ensure that the person is delivered up to the ICC without delay in accordance with this Act and any applicable Rules.
+(6) Subject to [section 48](#DLM64422), once the Minister has made a surrender order, the Minister must use his or her best endeavours to ensure that the person is delivered up to the ICC without delay in accordance with this Act and any applicable Rules.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [50](../1999/55-extradition-act-1999.md#DLM26299); Statute, article [59(1)](#DLM66018) and [(7)](#DLM66018)
+1999 No 55 [s 50](../1999/55-extradition-act-1999.md#DLM26299); Statute, [article 59(1)](#DLM66018) and (7)
 
 <a id="DLM64422"></a>
 
 #### 48 Surrender order may take effect at later date
 
-(1) This section applies if the Minister has determined under section [47](#DLM64421) that in all other respects it is appropriate to make a surrender order, but the person is liable to be detained in a prison because of a sentence of imprisonment imposed for a different offence against the law of New Zealand.
+(1) This section applies if the Minister has determined under [section 47](#DLM64421) that in all other respects it is appropriate to make a surrender order, but the person is liable to be detained in a prison because of a sentence of imprisonment imposed for a different offence against the law of New Zealand.
 
-(2) If this section applies, the Minister may, after consultation with the ICC, instead of making a surrender order that has immediate effect, or a temporary surrender order under section [49](#DLM64423), make an order for the surrender of the person that is to come into effect when the person ceases to be liable to be detained.
+(2) If this section applies, the Minister may, after consultation with the ICC, instead of making a surrender order that has immediate effect, or a temporary surrender order under [section 49](#DLM64423), make an order for the surrender of the person that is to come into effect when the person ceases to be liable to be detained.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [32](../1999/55-extradition-act-1999.md#DLM26251); Statute, article [89(4)](#DLM66052)
+1999 No 55 [s 32](../1999/55-extradition-act-1999.md#DLM26251); Statute, [article 89(4)](#DLM66052)
 
 <a id="DLM64423"></a>
 
@@ -970,7 +956,7 @@ After receiving a request under section [33](#DLM64195), the District Court Judg
 (1) This section applies if—
 
 - (a) the request by the ICC for surrender relates to an international crime of which the person is accused; and
-- (b) the Minister has determined under section [47](#DLM64421) that in all other respects it is appropriate to make a surrender order but the person sought is either—
+- (b) the Minister has determined under [section 47](#DLM64421) that in all other respects it is appropriate to make a surrender order but the person sought is either—
   - (i) the subject of proceedings for a different offence against New Zealand law that has not been finally disposed of; or
   - (ii) liable to be detained in a prison because of a sentence of imprisonment imposed for a different offence against the law of New Zealand; and
 - (c) after consultation by the Minister with the ICC, the ICC requests that the person be surrendered temporarily.
@@ -983,7 +969,7 @@ After receiving a request under section [33](#DLM64195), the District Court Judg
 - (b) the custody of the person while travelling to and from and while in the ICC's jurisdiction:
 - (c) such other matters, if any, that the Minister thinks appropriate.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [33(1)](../1999/55-extradition-act-1999.md#DLM26253) and [(2)](../1999/55-extradition-act-1999.md#DLM26253); Statute, article [89(4)](#DLM66052)
+1999 No 55 [s 33(1)](../1999/55-extradition-act-1999.md#DLM26253) and (2); Statute, [article 89(4)](#DLM66052)
 
 <a id="DLM64424"></a>
 
@@ -1003,38 +989,38 @@ After receiving a request under section [33](#DLM64195), the District Court Judg
 - (b) the person is returned to New Zealand in order for the New Zealand proceedings or sentence to be completed; and
 - (c) the ICC makes a request at any time before the person is no longer the subject of New Zealand proceedings or ceases to be liable to be detained in a New Zealand prison, that, when he or she is no longer the subject of proceedings or ceases to be so liable, the person be surrendered to serve the sentence imposed by the ICC.
 
-(2) Before making an order under subsection [(1)](#DLM64425), the Minister must determine in accordance with section [47(2)](#DLM64421) that the person is to be surrendered.
+(2) Before making an order under subsection (1), the Minister must determine in accordance with [section 47(2)](#DLM64421) that the person is to be surrendered.
 
 (3) If a surrender order is made under this section, the order takes effect on the same day that the person ceases to be subject to the New Zealand proceedings or ceases to be liable to be detained in a New Zealand prison.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [34](../1999/55-extradition-act-1999.md#DLM26255)
+1999 No 55 [s 34](../1999/55-extradition-act-1999.md#DLM26255)
 
 <a id="DLM64426"></a>
 
 #### 52 New Zealand sentence continues to run
 
-(1) If a person who is subject to a sentence of imprisonment is released from a New Zealand prison under a surrender order made under section [47](#DLM64421) or a temporary surrender order made under section [49](#DLM64423), the person is to be treated, while in custody in connection with the request or the crime to which the request related, as the case may be (including custody outside New Zealand), as being in custody for the purposes of the New Zealand sentence, which continues to run.
+(1) If a person who is subject to a sentence of imprisonment is released from a New Zealand prison under a surrender order made under [section 47](#DLM64421) or a temporary surrender order made under [section 49](#DLM64423), the person is to be treated, while in custody in connection with the request or the crime to which the request related, as the case may be (including custody outside New Zealand), as being in custody for the purposes of the New Zealand sentence, which continues to run.
 
-(2) If, while a person is within the jurisdiction of the ICC under a temporary surrender order or surrender order, the person ceases to be liable to be detained in a New Zealand prison, the Minister must inform the ICC that any undertakings relating to custody referred to in section [49(3)(a)](#DLM64423) and section [49(3)(b)](#DLM64423) no longer need to be complied with.
+(2) If, while a person is within the jurisdiction of the ICC under a temporary surrender order or surrender order, the person ceases to be liable to be detained in a New Zealand prison, the Minister must inform the ICC that any undertakings relating to custody referred to in [section 49(3)(a)](#DLM64423) and [section 49(3)(b)](#DLM64423) no longer need to be complied with.
 
 (3) Nothing in this section affects the ICC's power to direct that any sentence of imprisonment that it imposes is to be cumulative on a sentence imposed under New Zealand law.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [33(3)](../1999/55-extradition-act-1999.md#DLM26253) and [(4)](../1999/55-extradition-act-1999.md#DLM26253)
+1999 No 55 [s 33(3)](../1999/55-extradition-act-1999.md#DLM26253) and (4)
 
 <a id="DLM64427"></a>
 
 #### 53 Form and execution of surrender order or temporary surrender order
 
-A surrender order made under section [47](#DLM64421) or a temporary surrender order made under section [49](#DLM64423) must be in the prescribed form, if any, and must—
+A surrender order made under [section 47](#DLM64421) or a temporary surrender order made under [section 49](#DLM64423) must be in the prescribed form, if any, and must—
 
 - (a) specify all the international crimes in relation to which the person is being surrendered; and
 - (b) either—
   - (i) require the person in whose custody the person to be surrendered is being held (if the person is being held in custody) to release the person to be surrendered into the custody of a Police employee, or a prison officer; or
   - (ii) if the person to be surrendered is on bail, authorise any Police employee to take the person into custody; and
 - (c) authorise the Police employee, or prison officer, as the case may be, to transport the person in custody and, if necessary or convenient, to detain the person in custody, for the purpose of enabling the person to be placed in the custody of a person who is, in the opinion of the Minister, duly authorised to receive the person to be surrendered in the name of and on behalf of the ICC; and
-- (d) authorise the duly authorised person referred to in paragraph [(c)](#DLM64427) to take the person to be surrendered into custody and transport the person out of New Zealand as soon as practicable to the ICC to be dealt with there according to law.
+- (d) authorise the duly authorised person referred to in paragraph (c) to take the person to be surrendered into custody and transport the person out of New Zealand as soon as practicable to the ICC to be dealt with there according to law.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [67](../1999/55-extradition-act-1999.md#DLM26744)
+1999 No 55 [s 67](../1999/55-extradition-act-1999.md#DLM26744)
 
 <details><summary>Amendment history</summary>
 
@@ -1048,11 +1034,11 @@ A surrender order made under section [47](#DLM64421) or a temporary surrender or
 
 #### 54 Surrender to State of enforcement
 
-(1) If a request for surrender relates to a convicted person who has escaped from custody and the ICC directs, under article [111](#DLM66075) of the Statute, that the person be delivered to the State in which the person was serving the sentence or to any other State designated by the ICC, the Minister must arrange for the person to be delivered to the State specified in the direction.
+(1) If a request for surrender relates to a convicted person who has escaped from custody and the ICC directs, under [article 111](#DLM66075) of the Statute, that the person be delivered to the State in which the person was serving the sentence or to any other State designated by the ICC, the Minister must arrange for the person to be delivered to the State specified in the direction.
 
-(2) In any case in which subsection [(1)](#DLM64428) applies, the surrender order may specify that the person be surrendered into the custody of duly authorised representatives of the State specified in the direction.
+(2) In any case in which subsection (1) applies, the surrender order may specify that the person be surrendered into the custody of duly authorised representatives of the State specified in the direction.
 
-Statute, article [111](#DLM66075)
+Statute, [article 111](#DLM66075)
 
 ### Restrictions on surrender
 
@@ -1062,18 +1048,18 @@ Statute, article [111](#DLM66075)
 
 (1) The Minister must refuse a request by the ICC for the surrender of a person if—
 
-- (a) there have been previous proceedings against the person and section [57(4)](#DLM64432) applies; or
-- (b) the ICC determines that the case is inadmissible and section [59(3)](#DLM64434) or section [60(2)](#DLM64435) applies; or
-- (c) section [66(3)](#DLM64441) applies.
+- (a) there have been previous proceedings against the person and [section 57(4)](#DLM64432) applies; or
+- (b) the ICC determines that the case is inadmissible and [section 59(3)](#DLM64434) or [section 60(2)](#DLM64435) applies; or
+- (c) [section 66(3)](#DLM64441) applies.
 
 (2) The Minister may refuse a request by the ICC for the surrender of a person if—
 
-- (a) there are competing requests from the ICC and a State that is not a party to the Statute relating to the same conduct and section [63(4)](#DLM64438) applies; or
-- (b) there are competing requests from the ICC and a State that is not a party to the Statute relating to different conduct and section [64(3)](#DLM64439) applies.
+- (a) there are competing requests from the ICC and a State that is not a party to the Statute relating to the same conduct and [section 63(4)](#DLM64438) applies; or
+- (b) there are competing requests from the ICC and a State that is not a party to the Statute relating to different conduct and [section 64(3)](#DLM64439) applies.
 
 (3) To avoid doubt,—
 
-- (a) the only grounds on which surrender to the ICC may be refused are those specified in this section and, if applicable, section [23(2)](#DLM64178) (which relates to offences involving the administration of justice); and
+- (a) the only grounds on which surrender to the ICC may be refused are those specified in this section and, if applicable, [section 23(2)](#DLM64178) (which relates to offences involving the administration of justice); and
 - (b) the restrictions on surrender specified in the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) do not apply in relation to a request for surrender from the ICC.
 
 <a id="DLM64431"></a>
@@ -1082,11 +1068,11 @@ Statute, article [111](#DLM66075)
 
 (1) The Minister may postpone the execution of a request for surrender under this Part at any time before the person sought is surrendered if, and only if,—
 
-- (a) a ruling on admissibility of the kind specified in section [57(1)](#DLM64432) or section [59(1)](#DLM64434) or section [60](#DLM64435) is pending before the ICC; or
-- (b) the request would interfere with an investigation or prosecution for a different offence against New Zealand law, as provided in section [58](#DLM64433); or
-- (c) a request of the kind referred to in section [66(1)(c)](#DLM64441) is made to the ICC.
+- (a) a ruling on admissibility of the kind specified in [section 57(1)](#DLM64432) or [section 59(1)](#DLM64434) or [section 60](#DLM64435) is pending before the ICC; or
+- (b) the request would interfere with an investigation or prosecution for a different offence against New Zealand law, as provided in [section 58](#DLM64433); or
+- (c) a request of the kind referred to in [section 66(1)(c)](#DLM64441) is made to the ICC.
 
-(2) Even if a case is one to which subsection [(1)](#DLM64431) applies, the Minister may decide not to postpone the execution of the request; and, in that event, the Minister may take such steps under this Part as may be appropriate in the circumstances, including making a surrender order with immediate effect under section [47](#DLM64421) or with effect at a later date under section [48](#DLM64422) or a temporary surrender order under section [49](#DLM64423).
+(2) Even if a case is one to which subsection (1) applies, the Minister may decide not to postpone the execution of the request; and, in that event, the Minister may take such steps under this Part as may be appropriate in the circumstances, including making a surrender order with immediate effect under [section 47](#DLM64421) or with effect at a later date under [section 48](#DLM64422) or a temporary surrender order under [section 49](#DLM64423).
 
 (3) If the Minister postpones the execution of the request, the postponement may be for a reasonable time and may, if the Minister considers it desirable, be extended from time to time.
 
@@ -1099,7 +1085,7 @@ Statute, article [111](#DLM66075)
 
 (5) If no decision on the execution of the request for surrender is made within 6 months after the date of the Minister's decision to postpone the execution of the request, the person may apply to a Judge of the High Court to be discharged.
 
-(6) If an application to be discharged is made under subsection [(5)](#DLM64431), the Judge may, on proof that reasonable notice of the intention to make the application has been given to the Minister, unless sufficient cause is shown against the discharge,—
+(6) If an application to be discharged is made under subsection (5), the Judge may, on proof that reasonable notice of the intention to make the application has been given to the Minister, unless sufficient cause is shown against the discharge,—
 
 - (a) discharge any order made under this Act:
 - (b) order the discharge of the person from the place where the person is detained, if the person is not liable to be detained under any other order for detention.
@@ -1110,18 +1096,18 @@ Statute, article [111](#DLM66075)
 
 (1) This section applies if the person whose surrender is sought alleges that—
 
-- (a) the case is one to which article [20(1)](#DLM65576) of the Statute applies (because it relates to conduct that formed the basis of crimes for which the person has been convicted or acquitted by the ICC); or
-- (b) the person has been tried by another court for conduct also proscribed under article [6](#DLM65562), [7](#DLM65563), or [8](#DLM65564) of the Statute and the case is not one to which paragraphs [(a)](#DLM65576) and [(b)](#DLM65576) of article 20(3) of the Statute applies.
+- (a) the case is one to which [article 20(1)](#DLM65576) of the Statute applies (because it relates to conduct that formed the basis of crimes for which the person has been convicted or acquitted by the ICC); or
+- (b) the person has been tried by another court for conduct also proscribed under [article 6](#DLM65562), [7](#DLM65563), or [8](#DLM65564) of the Statute and the case is not one to which paragraphs (a) and (b) of [article 20(3)](#DLM65576) of the Statute applies.
 
 (2) If this section applies, the Minister must immediately consult with the ICC to determine if there has been a relevant ruling on admissibility under the Statute.
 
 (3) If the ICC has ruled that the case is admissible, surrender cannot be refused on the ground there have been previous proceedings.
 
-(4) If the ICC has ruled that the case is inadmissible under article [20](#DLM65576) of the Statute, surrender must be refused on the ground that there have been previous proceedings.
+(4) If the ICC has ruled that the case is inadmissible under [article 20](#DLM65576) of the Statute, surrender must be refused on the ground that there have been previous proceedings.
 
 (5) If an admissibility ruling is pending, the Minister may postpone the execution of a request until the ICC has made a determination on admissibility.
 
-Statute, articles [20(1)](#DLM65576) and [(3)](#DLM65576), [89(2)](#DLM66052)
+Statute, [articles 20(1)](#DLM65576) and (3), [89(2)](#DLM66052)
 
 <a id="DLM64433"></a>
 
@@ -1131,12 +1117,12 @@ Statute, articles [20(1)](#DLM65576) and [(3)](#DLM65576), [89(2)](#DLM66052)
 
 (2) If this section applies, the Minister may, after consultation with the ICC,—
 
-- (a) proceed with the execution of the request in accordance with section [56(2)](#DLM64431), despite the New Zealand investigation or proceedings; or
+- (a) proceed with the execution of the request in accordance with [section 56(2)](#DLM64431), despite the New Zealand investigation or proceedings; or
 - (b) postpone the execution of the request until the New Zealand investigation or proceedings have been finally disposed of.
 
-(3) Nothing in this section limits or affects section [48](#DLM64422) which allows the Minister to make a surrender order that comes into force at a later date if a person is serving a sentence for a different offence against New Zealand law.
+(3) Nothing in this section limits or affects [section 48](#DLM64422) which allows the Minister to make a surrender order that comes into force at a later date if a person is serving a sentence for a different offence against New Zealand law.
 
-Statute, article [94](#DLM66057)
+Statute, [article 94](#DLM66057)
 
 <a id="DLM64434"></a>
 
@@ -1149,7 +1135,7 @@ Statute, article [94](#DLM66057)
 - (c) either—
   - (i) the conduct is being investigated or prosecuted in New Zealand; or
   - (ii) the conduct had been investigated in New Zealand and a decision was made not to prosecute the person sought, that decision not being due to the unwillingness or genuine inability to prosecute; and
-- (d) a challenge to the admissibility of the case is being or has been made to the ICC under article [19(2)(b)](#DLM65575) of the Statute.
+- (d) a challenge to the admissibility of the case is being or has been made to the ICC under [article 19(2)(b)](#DLM65575) of the Statute.
 
 (2) If this section applies, the Minister may postpone the execution of the request for surrender until the ICC has made its determination on admissibility.
 
@@ -1157,19 +1143,19 @@ Statute, article [94](#DLM66057)
 
 (4) If the ICC determines that the case is admissible and there is no other ground for refusing or postponing the request, the request must continue to be dealt with under this Part.
 
-Statute, articles [17(1)](#DLM65573), [19(2)(b)](#DLM65575), [95](#DLM66058)
+Statute, [articles 17(1)](#DLM65573), [19(2)(b)](#DLM65575), [95](#DLM66058)
 
 <a id="DLM64435"></a>
 
 #### 60 Other challenges to admissibility
 
-(1) If the ICC is considering an admissibility challenge under article [18](#DLM65574) or article [19](#DLM65575) of the Statute, other than a challenge of the kind referred to in section [57](#DLM64432) or section [59](#DLM64434), the Minister may postpone the execution of a request under this Part pending a determination by the ICC.
+(1) If the ICC is considering an admissibility challenge under [article 18](#DLM65574) or [article 19](#DLM65575) of the Statute, other than a challenge of the kind referred to in [section 57](#DLM64432) or [section 59](#DLM64434), the Minister may postpone the execution of a request under this Part pending a determination by the ICC.
 
 (2) If the ICC determines that the case is inadmissible, surrender must be refused.
 
 (3) If the ICC determines that the case is admissible, and there is no other ground for refusing or postponing the request, the request must continue to be dealt with under this Part.
 
-Statute, article [95](#DLM66058)
+Statute, [article 95](#DLM66058)
 
 <a id="DLM64436"></a>
 
@@ -1178,53 +1164,53 @@ Statute, article [95](#DLM66058)
 If a request for surrender of a person is received from the ICC and 1 or more States also request the extradition of the person for the same conduct that forms the basis of the crime for which the ICC seeks the person's surrender, the Minister—
 
 - (a) must notify the ICC and the requesting State of that fact:
-- (b) must determine, in accordance with section [62](#DLM64437) or section [63](#DLM64438), but despite section [99](../1999/55-extradition-act-1999.md#DLM26795) of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627), whether the person is to be surrendered to the ICC or to the requesting State.
+- (b) must determine, in accordance with [section 62](#DLM64437) or [section 63](#DLM64438), but despite [section 99](../1999/55-extradition-act-1999.md#DLM26795) of the Extradition Act 1999, whether the person is to be surrendered to the ICC or to the requesting State.
 
-Statute, article [90(1)](#DLM66053)
+Statute, [article 90(1)](#DLM66053)
 
 <a id="DLM64437"></a>
 
 #### 62 Procedure where competing request from State Party
 
-(1) If section [61](#DLM64436) applies and the requesting State is a party to the Statute, priority must be given to the request from the ICC if—
+(1) If [section 61](#DLM64436) applies and the requesting State is a party to the Statute, priority must be given to the request from the ICC if—
 
-- (a) the ICC has, under article [18](#DLM65574) or article [19](#DLM65575) of the Statute, made a determination that the case in respect of which surrender is sought is admissible and that determination takes into account the investigation or prosecution conducted by the requesting State in respect of its request for extradition; or
+- (a) the ICC has, under [article 18](#DLM65574) or [article 19](#DLM65575) of the Statute, made a determination that the case in respect of which surrender is sought is admissible and that determination takes into account the investigation or prosecution conducted by the requesting State in respect of its request for extradition; or
 - (b) the ICC makes such a determination after receiving notification of the competing request.
 
-(2) If the request is one to which subsection [(1)(b)](#DLM64437) relates, then, pending the ICC's determination,—
+(2) If the request is one to which subsection (1)(b) relates, then, pending the ICC's determination,—
 
 - (a) the steps required to be taken under the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) in relation to a request for extradition may continue to be taken; but
 - (b) No person may be surrendered under that Act unless and until the ICC makes its decision on admissibility and determines that the case is inadmissible.
 
-Statute, article [90(2)](#DLM66053)
+Statute, [article 90(2)](#DLM66053)
 
 <a id="DLM64438"></a>
 
 #### 63 Procedure where competing request from non-State Party
 
-(1) If section [61](#DLM64436) applies and the requesting State is not a party to the Statute, priority must be given to the request for surrender from the ICC if—
+(1) If [section 61](#DLM64436) applies and the requesting State is not a party to the Statute, priority must be given to the request for surrender from the ICC if—
 
 - (a) New Zealand is not under an international obligation to extradite the person to the requesting State; and
-- (b) the ICC has determined under article [18](#DLM65574) or article [19](#DLM65575) of the Statute that the case is admissible.
+- (b) the ICC has determined under [article 18](#DLM65574) or [article 19](#DLM65575) of the Statute that the case is admissible.
 
-(2) If section [61](#DLM64436) applies and the requesting State is not a party to the Statute, the request for extradition may continue to be dealt with if—
+(2) If [section 61](#DLM64436) applies and the requesting State is not a party to the Statute, the request for extradition may continue to be dealt with if—
 
 - (a) New Zealand is not under an international obligation to extradite the person to the requesting State; and
-- (b) the ICC has not yet determined under article [18](#DLM65574) and article [19](#DLM65575) of the Statute that the case is admissible.
+- (b) the ICC has not yet determined under [article 18](#DLM65574) and [article 19](#DLM65575) of the Statute that the case is admissible.
 
-(3) Despite subsection [(2)](#DLM64438), no person may be surrendered under the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) unless and until the ICC makes its decision on admissibility and determines that the case is inadmissible.
+(3) Despite subsection (2), no person may be surrendered under the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) unless and until the ICC makes its decision on admissibility and determines that the case is inadmissible.
 
-(4) If section [61](#DLM64436) applies, the requesting State is not a party to the Statute, and New Zealand is under an international obligation to extradite the person to the requesting State, the Minister must determine whether to surrender the person to the ICC or extradite the person to the requesting State.
+(4) If [section 61](#DLM64436) applies, the requesting State is not a party to the Statute, and New Zealand is under an international obligation to extradite the person to the requesting State, the Minister must determine whether to surrender the person to the ICC or extradite the person to the requesting State.
 
-(5) Section [99(1)](../1999/55-extradition-act-1999.md#DLM26795) of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) does not apply to a determination made under subsection [(4)](#DLM64438).
+(5) [Section 99(1)](../1999/55-extradition-act-1999.md#DLM26795) of the Extradition Act 1999 does not apply to a determination made under subsection (4).
 
-(6) In making the determination under subsection [(4)](#DLM64438), the Minister must consider all the relevant factors including, without limitation,—
+(6) In making the determination under subsection (4), the Minister must consider all the relevant factors including, without limitation,—
 
 - (a) the respective dates of the requests; and
 - (b) the interests of the requesting State, including, if relevant, whether the crime was committed in its territory and the nationality of the victims and of the person sought; and
 - (c) the possibility of subsequent surrender between the ICC and the requesting State.
 
-Statute, article [90(4)-(6)](#DLM66053)
+Statute, [article 90(4)-(6)](#DLM66053)
 
 <a id="DLM64439"></a>
 
@@ -1236,19 +1222,19 @@ Statute, article [90(4)-(6)](#DLM66053)
 
 (3) If New Zealand is under an existing international obligation to extradite the person to the requesting State, the Minister must determine whether to surrender the person to the ICC or to extradite the person to the requesting State.
 
-(4) In making the determination under subsection [(3)](#DLM64439), the Minister must consider all the relevant factors, including, without limitation, those matters specified in section [63](#DLM64438) of this Act and section [99](../1999/55-extradition-act-1999.md#DLM26795) of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627), but must give special consideration to the relative seriousness of the offences for which surrender is sought.
+(4) In making the determination under subsection (3), the Minister must consider all the relevant factors, including, without limitation, those matters specified in [section 63](#DLM64438) of this Act and [section 99](../1999/55-extradition-act-1999.md#DLM26795) of the Extradition Act 1999, but must give special consideration to the relative seriousness of the offences for which surrender is sought.
 
-Statute, article [90(7)](#DLM66053)
+Statute, [article 90(7)](#DLM66053)
 
 <a id="DLM64440"></a>
 
 #### 65 Notification of decision on extradition to requesting State
 
-(1) If, following notification under article [90](#DLM66053) of the Statute, the ICC has determined that a case is inadmissible and the Minister subsequently refuses extradition of the person to the requesting State under the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627), the Minister must notify the ICC of this decision.
+(1) If, following notification under [article 90](#DLM66053) of the Statute, the ICC has determined that a case is inadmissible and the Minister subsequently refuses extradition of the person to the requesting State under the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627), the Minister must notify the ICC of this decision.
 
-(2) The obligation in this section is in addition to the requirement in section [30](#DLM64188) for the Minister to respond formally to the request from the ICC.
+(2) The obligation in this section is in addition to the requirement in [section 30](#DLM64188) for the Minister to respond formally to the request from the ICC.
 
-Statute, article [90(8)](#DLM66053)
+Statute, [article 90(8)](#DLM66053)
 
 <a id="DLM64441"></a>
 
@@ -1257,8 +1243,8 @@ Statute, article [90(8)](#DLM66053)
 (1) This section applies if—
 
 - (a) the ICC makes a request for surrender; and
-- (b) the ICC has not previously made a final determination on whether or not article [98](#DLM66061) of the Statute applies to that request; and
-- (c) a request is made to the ICC to determine whether or not article [98](#DLM66061) of the Statute applies to the request for surrender.
+- (b) the ICC has not previously made a final determination on whether or not [article 98](#DLM66061) of the Statute applies to that request; and
+- (c) a request is made to the ICC to determine whether or not [article 98](#DLM66061) of the Statute applies to the request for surrender.
 
 (2) If this section applies, the Minister may postpone the request for surrender until the ICC advises whether or not it intends to proceed with the request for surrender.
 
@@ -1266,7 +1252,7 @@ Statute, article [90(8)](#DLM66053)
 
 (4) If the ICC advises that it intends to proceed with the request for surrender, and there is no other ground for refusing or postponing the request, the request must continue to be dealt with under this Part.
 
-Statute, article [98](#DLM66061)
+Statute, [article 98](#DLM66061)
 
 ### Appeals against determinations of eligibility for surrender
 
@@ -1274,46 +1260,46 @@ Statute, article [98](#DLM66061)
 
 #### 67 Appeal on question of law only by way of case stated
 
-(1) This section applies if a District Court determines under section [43](#DLM64415) that a person is or is not eligible for surrender in relation to any crime for which surrender is sought, and either party considers the determination erroneous in point of law.
+(1) This section applies if a District Court determines under [section 43](#DLM64415) that a person is or is not eligible for surrender in relation to any crime for which surrender is sought, and either party considers the determination erroneous in point of law.
 
 (2) If this section applies, the party may appeal against the determination to the High Court by way of case stated for the opinion of the High Court on a question of law only.
 
 (3) To lodge an appeal the party must, within 15 days after the determination, file in the office of the court that made the determination a notice of appeal in the prescribed form.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [68](../1999/55-extradition-act-1999.md#DLM26747)
+1999 No 55 [s 68](../1999/55-extradition-act-1999.md#DLM26747)
 
 <a id="DLM64444"></a>
 
 #### 68 Application to appeal of certain provisions of Summary Proceedings Act 1957 and Bail Act 2000
 
-(1) The following provisions of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) apply with any necessary modifications to an appeal under this Part as if it were an appeal under Part [4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of that Act against the determination by a District Court of an information or complaint:
+(1) The following provisions of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) apply with any necessary modifications to an appeal under this Part as if it were an appeal under [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of that Act against the determination by a District Court of an information or complaint:
 
-- (a) section [107(3) to (8)](../1957/87-summary-proceedings-act-1957.md#DLM312658) (appeal on question of law only by way of case stated):
-- (b) section [108](../1957/87-summary-proceedings-act-1957.md#DLM312661) (no appeal on ground of improper admission or rejection of evidence):
-- (c) section [109](../1957/87-summary-proceedings-act-1957.md#DLM312662) (District Court Judge or Justice may refuse a case if appeal frivolous):
-- (d) section [110](../1957/87-summary-proceedings-act-1957.md#DLM312663) (certiorari not to be required when appeal upon case stated):
-- (e) section [111](../1957/87-summary-proceedings-act-1957.md#DLM312664) (case may be sent back for amendment):
-- (f) section [113](../1957/87-summary-proceedings-act-1957.md#DLM312666) (appeal on point of law may be removed into Court of Appeal):
-- (g) section [123](../1957/87-summary-proceedings-act-1957.md#DLM312919) (powers of Judge of High Court as to extension of time):
+- (a) [section 107(3) to (8)](../1957/87-summary-proceedings-act-1957.md#DLM312658) (appeal on question of law only by way of case stated):
+- (b) [section 108](../1957/87-summary-proceedings-act-1957.md#DLM312661) (no appeal on ground of improper admission or rejection of evidence):
+- (c) [section 109](../1957/87-summary-proceedings-act-1957.md#DLM312662) (District Court Judge or Justice may refuse a case if appeal frivolous):
+- (d) [section 110](../1957/87-summary-proceedings-act-1957.md#DLM312663) (certiorari not to be required when appeal upon case stated):
+- (e) [section 111](../1957/87-summary-proceedings-act-1957.md#DLM312664) (case may be sent back for amendment):
+- (f) [section 113](../1957/87-summary-proceedings-act-1957.md#DLM312666) (appeal on point of law may be removed into Court of Appeal):
+- (g) [section 123](../1957/87-summary-proceedings-act-1957.md#DLM312919) (powers of Judge of High Court as to extension of time):
 - (h) *\[Repealed\]*
-- (i) section [129](../1957/87-summary-proceedings-act-1957.md#DLM312951) (abandonment of appeal):
-- (j) section [130](../1957/87-summary-proceedings-act-1957.md#DLM312952) (presentation of case by party in custody):
-- (k) section [131](../1957/87-summary-proceedings-act-1957.md#DLM312959) (power of High Court to direct rehearing of information or complaint):
-- (l) section [133](../1957/87-summary-proceedings-act-1957.md#DLM312961) (dismissal of appeal for non-prosecution):
-- (m) section [134](../1957/87-summary-proceedings-act-1957.md#DLM312962) (registrar to certify decision on appeal):
-- (n) section [136](../1957/87-summary-proceedings-act-1957.md#DLM312974) (custody of person after determination of appeal):
-- (o) section [143](../1957/87-summary-proceedings-act-1957.md#DLM313119) (no Court fees payable on appeal by person sentenced to detention):
-- (p) section [144](../1957/87-summary-proceedings-act-1957.md#DLM313122) (appeal to Court of Appeal).
+- (i) [section 129](../1957/87-summary-proceedings-act-1957.md#DLM312951) (abandonment of appeal):
+- (j) [section 130](../1957/87-summary-proceedings-act-1957.md#DLM312952) (presentation of case by party in custody):
+- (k) [section 131](../1957/87-summary-proceedings-act-1957.md#DLM312959) (power of High Court to direct rehearing of information or complaint):
+- (l) [section 133](../1957/87-summary-proceedings-act-1957.md#DLM312961) (dismissal of appeal for non-prosecution):
+- (m) [section 134](../1957/87-summary-proceedings-act-1957.md#DLM312962) (registrar to certify decision on appeal):
+- (n) [section 136](../1957/87-summary-proceedings-act-1957.md#DLM312974) (custody of person after determination of appeal):
+- (o) [section 143](../1957/87-summary-proceedings-act-1957.md#DLM313119) (no Court fees payable on appeal by person sentenced to detention):
+- (p) [section 144](../1957/87-summary-proceedings-act-1957.md#DLM313122) (appeal to Court of Appeal).
 
-(2) Section [47](38-bail-act-2000.md#DLM68983) of the [Bail Act 2000](38-bail-act-2000.md#DLM68379) (which relates to the surrender of an appellant released on bail) applies with any necessary modifications to an appeal under this Part as if it were an appeal under Part [4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) against the determination by a District Court of an information or complaint.
+(2) [Section 47](38-bail-act-2000.md#DLM68983) of the Bail Act 2000 (which relates to the surrender of an appellant released on bail) applies with any necessary modifications to an appeal under this Part as if it were an appeal under [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 against the determination by a District Court of an information or complaint.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [69](../1999/55-extradition-act-1999.md#DLM26748)
+1999 No 55 [s 69](../1999/55-extradition-act-1999.md#DLM26748)
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 68 was amended, as from 19 December 2002, by section [6(1)](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169020) International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67) by inserting the words “and Bail Act 2000”.
-- Subsection (1)(h) was repealed, as from 19 December 2002, by section [6(2)](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169020) International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
-- Subsection (2) was inserted, as from 19 December 2002, by section [6(3)](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169020) International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 68 heading: amended, on 19 December 2002, by [section 6(1)](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169020) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 68(1)(h): repealed, on 19 December 2002, by [section 6(2)](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169020) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 68(2): added, on 19 December 2002, by [section 6(3)](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169020) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
 
 </details>
 
@@ -1323,28 +1309,28 @@ Statute, article [98](#DLM66061)
 
 (1) A District Court may order that the person who is the subject of the determination continue to be detained or, as the case may be, issue a warrant for the arrest and detention of the person, pending the determination of the appeal if—
 
-- (a) the District Court makes a determination under section [43](#DLM64415); and
+- (a) the District Court makes a determination under [section 43](#DLM64415); and
 - (b) immediately after the District Court makes the determination, either party informs the District Court that the party intends to appeal against the determination.
 
 (2) Any District Court or the High Court may order that the person who is the subject of the determination continue to be detained or, as the case may be, issue a warrant for the arrest and detention of the person, pending the determination of the appeal if—
 
-- (a) a District Court makes a determination under section [43](#DLM64415); and
+- (a) a District Court makes a determination under [section 43](#DLM64415); and
 - (b) either party files a notice of appeal against the determination.
 
-(3) If a person is detained under an order made under this section or is arrested and detained under a warrant issued under this section, sections [39 to 42](#DLM64403) apply to the detention of the person with any necessary modifications as if the appeal proceedings were proceedings under section [43](#DLM64415) to determine whether or not the person is eligible for surrender.
+(3) If a person is detained under an order made under this section or is arrested and detained under a warrant issued under this section, [sections 39 to 42](#DLM64403) apply to the detention of the person with any necessary modifications as if the appeal proceedings were proceedings under [section 43](#DLM64415) to determine whether or not the person is eligible for surrender.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [70](../1999/55-extradition-act-1999.md#DLM26755)
+1999 No 55 [s 70](../1999/55-extradition-act-1999.md#DLM26755)
 
 <a id="DLM64449"></a>
 
 #### 70 Waiver of rights to apply for habeas corpus or to lodge appeal
 
-Without limiting section [45](#DLM64417), a person whose surrender is sought may, by a waiver in the prescribed form, waive the following rights:
+Without limiting [section 45](#DLM64417), a person whose surrender is sought may, by a waiver in the prescribed form, waive the following rights:
 
 - (a) the right to make an application for a writ of habeas corpus within 15 days after the issue of a warrant of detention; and
 - (b) the right, in relation to any international crime or crimes for which the District Court has determined that the person is eligible for surrender, to lodge an appeal under this Part.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [71](../1999/55-extradition-act-1999.md#DLM26756)
+1999 No 55 [s 71](../1999/55-extradition-act-1999.md#DLM26756)
 
 <a id="DLM64450"></a>
 
@@ -1362,7 +1348,7 @@ Without limiting section [45](#DLM64417), a person whose surrender is sought may
 - (a) must not have regard to any evidence of a fact or opinion that was not before the District Court when it made the determination appealed against; and
 - (b) may in the same proceeding hear and determine any application for a writ of habeas corpus made in respect of the detention of the person whose surrender is sought.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [72](../1999/55-extradition-act-1999.md#DLM26757)
+1999 No 55 [s 72](../1999/55-extradition-act-1999.md#DLM26757)
 
 <a id="DLM64451"></a>
 
@@ -1378,16 +1364,16 @@ Without limiting section [45](#DLM64417), a person whose surrender is sought may
 - (a) discharge the person in respect of that international crime or those international crimes; or
 - (b) remit the determination to the District Court with a direction that the proceedings to determine whether the person is eligible for surrender be reheard in respect of that international crime or those international crimes.
 
-(3) Despite subsections [(1)](#DLM64451) and [(2)](#DLM64451), if an appeal is against a determination that a person is eligible for surrender, and the High Court determines that there has been an error of law, it may nevertheless decline to reverse or amend the determination in respect of which the case has been stated if it considers that no substantial wrong or miscarriage of justice has occurred and that the determination ought to be upheld.
+(3) Despite subsections (1) and (2), if an appeal is against a determination that a person is eligible for surrender, and the High Court determines that there has been an error of law, it may nevertheless decline to reverse or amend the determination in respect of which the case has been stated if it considers that no substantial wrong or miscarriage of justice has occurred and that the determination ought to be upheld.
 
 (4) If the appeal is against a determination that a person is not eligible for surrender, and the High Court determines that the determination includes an error of law, the High Court may—
 
-- (a) exercise the powers of a District Court under section [46](#DLM64418) as if it were a District Court, although subsection [(2)(c)](#DLM64418) of that section does not apply:
-- (b) if it remits the determination to the District Court, issue a warrant for the arrest and detention of the person pending the District Court's reconsideration of the determination or rehearing of the proceedings to determine whether the person is eligible for surrender; and section [69(3)](#DLM64448) applies to any warrant issued under this paragraph as if the warrant were issued under that section.
+- (a) exercise the powers of a District Court under [section 46](#DLM64418) as if it were a District Court, although subsection (2)(c) of that section does not apply:
+- (b) if it remits the determination to the District Court, issue a warrant for the arrest and detention of the person pending the District Court's reconsideration of the determination or rehearing of the proceedings to determine whether the person is eligible for surrender; and [section 69(3)](#DLM64448) applies to any warrant issued under this paragraph as if the warrant were issued under that section.
 
-(5) Subsections [(1)](#DLM64451), [(2)](#DLM64451), and [(4)](#DLM64451) do not limit section [71](#DLM64450).
+(5) Subsections (1), (2), and (4) do not limit [section 71](#DLM64450).
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [73](../1999/55-extradition-act-1999.md#DLM26758)
+1999 No 55 [s 73](../1999/55-extradition-act-1999.md#DLM26758)
 
 ### Discharge of person
 
@@ -1395,9 +1381,9 @@ Without limiting section [45](#DLM64417), a person whose surrender is sought may
 
 #### 73 Discharge of person if Minister declines to order surrender
 
-If the Minister determines under section [47](#DLM64421) that the person is not to be surrendered, the person must be discharged from custody immediately unless the person is subject to any other order for detention.
+If the Minister determines under [section 47](#DLM64421) that the person is not to be surrendered, the person must be discharged from custody immediately unless the person is subject to any other order for detention.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [35](../1999/55-extradition-act-1999.md#DLM26258)
+1999 No 55 [s 35](../1999/55-extradition-act-1999.md#DLM26258)
 
 <a id="DLM64454"></a>
 
@@ -1405,35 +1391,35 @@ If the Minister determines under section [47](#DLM64421) that the person is not 
 
 (1) This section applies if a person is not surrendered and conveyed out of New Zealand under a surrender order or a temporary surrender order made under this Part within 2 months—
 
-- (a) after the date of the issue of the warrant for the detention of the person under section [46](#DLM64418) pending surrender, if no appeal or application for review or habeas corpus, in respect of a determination under this Act, or any appeal from such an appeal or application, is pending; or
+- (a) after the date of the issue of the warrant for the detention of the person under [section 46](#DLM64418) pending surrender, if no appeal or application for review or habeas corpus, in respect of a determination under this Act, or any appeal from such an appeal or application, is pending; or
 - (b) if an appeal, or an application for review or habeas corpus, in respect of a determination under this Act, or any appeal from such an appeal or application, is pending, after the date that the proceedings are finally determined; or
-- (c) if a surrender order is made under section [48](#DLM64422), after the date that the order takes effect.
+- (c) if a surrender order is made under [section 48](#DLM64422), after the date that the order takes effect.
 
 (2) If this section applies, the person may apply to a Judge of the High Court to be discharged.
 
-(3) If an application to be discharged is made under subsection [(2)](#DLM64454), the Judge may, on proof that reasonable notice of the intention to make the application has been given to the Minister, unless sufficient cause is shown against the discharge,—
+(3) If an application to be discharged is made under subsection (2), the Judge may, on proof that reasonable notice of the intention to make the application has been given to the Minister, unless sufficient cause is shown against the discharge,—
 
 - (a) discharge the surrender order or temporary surrender order, as the case may be; and
 - (b) order the discharge of the person from the place where the person is detained, if the person is not liable to be detained under any other order for detention.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [36](../1999/55-extradition-act-1999.md#DLM26259)
+1999 No 55 [s 36](../1999/55-extradition-act-1999.md#DLM26259)
 
 <a id="DLM64455"></a>
 
 #### 75 Discharge of person if not resurrendered
 
-(1) If a person has been surrendered under a temporary surrender order made under section [49](#DLM64423), nothing in section [74](#DLM64454) prevents an order being made under section [51](#DLM64425).
+(1) If a person has been surrendered under a temporary surrender order made under [section 49](#DLM64423), nothing in [section 74](#DLM64454) prevents an order being made under [section 51](#DLM64425).
 
-(2) Subsection [(3)](#DLM64455) applies if an order is made under section [51](#DLM64425) and the person is not surrendered and conveyed out of New Zealand under this Part within 2 months after the date that the person ceases to be liable to be detained under the sentence of imprisonment imposed by a New Zealand court.
+(2) Subsection (3) applies if an order is made under [section 51](#DLM64425) and the person is not surrendered and conveyed out of New Zealand under this Part within 2 months after the date that the person ceases to be liable to be detained under the sentence of imprisonment imposed by a New Zealand court.
 
 (3) If this subsection applies, the person may apply to a Judge of the High Court to be discharged.
 
-(4) If an application to be discharged is made under subsection [(3)](#DLM64455), the Judge may, on proof that reasonable notice of the intention to make the application has been given to the Minister, unless sufficient cause is shown against the discharge,—
+(4) If an application to be discharged is made under subsection (3), the Judge may, on proof that reasonable notice of the intention to make the application has been given to the Minister, unless sufficient cause is shown against the discharge,—
 
 - (a) discharge the surrender order; and
 - (b) order the discharge of the person from the place where the person is detained, if the person is not liable to be detained under any other order for detention.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [37](../1999/55-extradition-act-1999.md#DLM26262)
+1999 No 55 [s 37](../1999/55-extradition-act-1999.md#DLM26262)
 
 <a id="DLM64456"></a>
 
@@ -1441,7 +1427,7 @@ If the Minister determines under section [47](#DLM64421) that the person is not 
 
 To avoid doubt, the discharge of a person under any provision of this Part does not preclude further proceedings under this Act, whether or not they are based on the same conduct, to surrender the person to the ICC.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [38](../1999/55-extradition-act-1999.md#DLM26264); Statute, article [92(4)](#DLM66055)
+1999 No 55 [s 38](../1999/55-extradition-act-1999.md#DLM26264); Statute, [article 92(4)](#DLM66055)
 
 ### Miscellaneous provisions relating to arrest and surrender
 
@@ -1455,12 +1441,12 @@ To avoid doubt, the discharge of a person under any provision of this Part does 
 
 (3) Nothing in this section limits or affects the right at common law of a constable to search a person on that person's arrest or any power under [section 37](../2008/72-policing-act-2008.md#DLM1102237) of the Policing Act 2008.
 
-(4) If any thing is seized under subsection [(1)](#DLM64458) from the person arrested,—
+(4) If any thing is seized under subsection (1) from the person arrested,—
 
 - (a) the member of the police must make a report to the Minister specifying the items seized and any other relevant information:
-- (b) the Minister must, on receipt of the report referred to in paragraph [(a)](#DLM64458), provide the ICC with a report on the seizure.
+- (b) the Minister must, on receipt of the report referred to in paragraph (a), provide the ICC with a report on the seizure.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [82](../1999/55-extradition-act-1999.md#DLM26769)
+1999 No 55 [s 82](../1999/55-extradition-act-1999.md#DLM26769)
 
 <details><summary>Amendment history</summary>
 
@@ -1472,21 +1458,21 @@ To avoid doubt, the discharge of a person under any provision of this Part does 
 
 #### 78 Disposal of property seized
 
-(1) If the Minister makes a surrender order or temporary surrender order under this Act, the Minister may also direct that any thing that was seized under section [77](#DLM64458) that may be evidence of the offence the person is alleged to have committed or has committed be delivered with the person on the person's surrender to the ICC.
+(1) If the Minister makes a surrender order or temporary surrender order under this Act, the Minister may also direct that any thing that was seized under [section 77](#DLM64458) that may be evidence of the offence the person is alleged to have committed or has committed be delivered with the person on the person's surrender to the ICC.
 
-(2) If the person cannot be surrendered or temporarily surrendered by reason of the person's death or escape from custody, the Minister may direct that any thing that was seized under section [77](#DLM64458) that may be evidence of the offence the person is alleged to have committed or has committed be delivered up to the ICC.
+(2) If the person cannot be surrendered or temporarily surrendered by reason of the person's death or escape from custody, the Minister may direct that any thing that was seized under [section 77](#DLM64458) that may be evidence of the offence the person is alleged to have committed or has committed be delivered up to the ICC.
 
-(3) If a person is discharged under this Act without being surrendered or temporarily surrendered, the Minister may direct that any thing seized under section [77](#DLM64458) be returned to the person from whom it was seized.
+(3) If a person is discharged under this Act without being surrendered or temporarily surrendered, the Minister may direct that any thing seized under [section 77](#DLM64458) be returned to the person from whom it was seized.
 
-(4) The Minister may refuse to direct that any thing referred to in subsection [(1)](#DLM64459) or subsection [(2)](#DLM64459) be delivered to the ICC if the thing is required for the investigation of an offence within the jurisdiction of New Zealand.
+(4) The Minister may refuse to direct that any thing referred to in subsection (1) or subsection (2) be delivered to the ICC if the thing is required for the investigation of an offence within the jurisdiction of New Zealand.
 
-(5) The Minister may refuse to direct that any thing referred to in subsection [(3)](#DLM64459) be returned to the person if—
+(5) The Minister may refuse to direct that any thing referred to in subsection (3) be returned to the person if—
 
 - (a) the thing is the subject of a dispute as to who is entitled to it; or
 - (b) the thing is required for the investigation of an offence within the jurisdiction of New Zealand; or
 - (c) possession of the thing by the person would be unlawful in New Zealand.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [89](../1999/55-extradition-act-1999.md#DLM26777)
+1999 No 55 [s 89](../1999/55-extradition-act-1999.md#DLM26777)
 
 <a id="DLM64460"></a>
 
@@ -1500,14 +1486,15 @@ To avoid doubt, the discharge of a person under any provision of this Part does 
 - (b) the total period during which the person was detained in custody during the process leading to the surrender of the person to New Zealand in relation to the offence or offences; and
 - (c) whether the person was, at any time during the period in custody in relation to the surrender, also serving a sentence for an offence against New Zealand law.
 
-(3) The Minister must provide to the ICC at the time of the surrender of the person, or as soon as possible after that, a certificate recording the information specified in subsection [(2)](#DLM64460) and such other information relating to any period spent in custody in relation to the surrender as the ICC may request.
+(3) The Minister must provide to the ICC at the time of the surrender of the person, or as soon as possible after that, a certificate recording the information specified in subsection (2) and such other information relating to any period spent in custody in relation to the surrender as the ICC may request.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [62(1)](../1999/55-extradition-act-1999.md#DLM26733); Statute, article [78(2)](#DLM66039)
+1999 No 55 [s 62(1)](../1999/55-extradition-act-1999.md#DLM26733); Statute, [article 78(2)](#DLM66039)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 30 June 2002, by section [125](../2002/10-parole-act-2002.md#DLM140118) Parole Act 2002 (2002 No 10), by omitting the words “under section 81(1) of the Criminal Justice Act 1985”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131767) [Parole Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131762) (SR 2002/177).
-- Subsections (1) and (2) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the words “prison manager” for the word “superintendent”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+- Section 79(1): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 79(1): amended, on 30 June 2002, by [section 125](../2002/10-parole-act-2002.md#DLM140118) of the Parole Act 2002 (2002 No 10).
+- Section 79(2): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -1518,18 +1505,18 @@ To avoid doubt, the discharge of a person under any provision of this Part does 
 (1) This section applies if—
 
 - (a) a person is surrendered to the ICC under this Act; and
-- (b) the ICC requests a waiver of the requirements of article [101(1)](#DLM66064) of the Statute (which relates to the rule of speciality).
+- (b) the ICC requests a waiver of the requirements of [article 101(1)](#DLM66064) of the Statute (which relates to the rule of speciality).
 
 (2) If this section applies, the Minister may consent to the person being proceeded against, punished, or detained for conduct committed before surrender (not being the conduct or course of conduct that forms the basis of the crimes for which that person has been surrendered).
 
-(3) The consent given under subsection [(2)](#DLM64463) may relate to the person's surrender to another State.
+(3) The consent given under subsection (2) may relate to the person's surrender to another State.
 
-(4) Before giving consent under subsection [(2)](#DLM64463), the Minister—
+(4) Before giving consent under subsection (2), the Minister—
 
-- (a) may request that additional information be provided in accordance with article [91](#DLM66054) of the Statute:
+- (a) may request that additional information be provided in accordance with [article 91](#DLM66054) of the Statute:
 - (b) may seek any assurances from the ICC that the Minister thinks fit.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [30(5)](../1999/55-extradition-act-1999.md#DLM26248); Statute, articles [91](#DLM66054), [101](#DLM66064)
+1999 No 55 [s 30(5)](../1999/55-extradition-act-1999.md#DLM26248); Statute, [articles 91](#DLM66054), [101](#DLM66064)
 
 <a id="DLM64464"></a>
 
@@ -1541,7 +1528,7 @@ To avoid doubt, the discharge of a person under any provision of this Part does 
 
 #### 81 Assistance in locating or identifying persons or things
 
-(1) This section applies if the ICC requests assistance under any of articles [19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), or [93(1)(a)](#DLM66056) of the Statute in locating, or identifying and locating, a person or a thing believed to be in New Zealand.
+(1) This section applies if the ICC requests assistance under any of [articles 19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), or [93(1)(a)](#DLM66056) of the Statute in locating, or identifying and locating, a person or a thing believed to be in New Zealand.
 
 (2) The Attorney-General may give authority for the request to proceed if the Attorney-General is satisfied that—
 
@@ -1557,7 +1544,7 @@ To avoid doubt, the discharge of a person under any provision of this Part does 
 
 (4) This section does not give any person a power to enter property in order to locate a person or item.
 
-Statute, articles [19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), [93(1)(a)](#DLM66056)
+Statute, [articles 19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), [93(1)(a)](#DLM66056)
 
 ### Taking evidence and producing documents
 
@@ -1565,7 +1552,7 @@ Statute, articles [19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), [93(1)(a
 
 #### 82 Assistance in gathering evidence
 
-(1) This section applies if the ICC requests, under any of articles [19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), or [93(1)(b)](#DLM66056) of the Statute, that—
+(1) This section applies if the ICC requests, under any of [articles 19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), or [93(1)(b)](#DLM66056) of the Statute, that—
 
 - (a) evidence be taken in New Zealand; or
 - (b) documents or other articles in New Zealand be produced.
@@ -1575,7 +1562,7 @@ Statute, articles [19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), [93(1)(a
 - (a) the request relates to an investigation being conducted by the Prosecutor or to a proceeding before the ICC; and
 - (b) there are reasonable grounds for believing that the evidence can be taken or, as the case may be, the documents or other articles can be produced in New Zealand.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [21](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365084); Statute, articles [19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), [93(1)(b)](#DLM66056)
+1995 No 27 [s 21](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365084); Statute, [articles 19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), [93(1)(b)](#DLM66056)
 
 <a id="DLM64469"></a>
 
@@ -1583,12 +1570,12 @@ Statute, articles [19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), [93(1)(a
 
 (1) If the Attorney-General gives authority for a request relating to the taking of evidence to proceed, the statement of each witness must be taken in writing on the oath or affirmation of that witness by a District Court Judge.
 
-(2) The Judge who takes evidence under subsection [(1)](#DLM64469), must—
+(2) The Judge who takes evidence under subsection (1), must—
 
 - (a) certify that the evidence was taken by the Judge; and
 - (b) ensure that the evidence, as certified, is sent to the Attorney-General.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [22](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365085)
+1995 No 27 [s 22](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365085)
 
 <a id="DLM64470"></a>
 
@@ -1598,32 +1585,32 @@ Statute, articles [19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), [93(1)(a
 
 (2) If the documents or other articles are produced, the Judge must send them to the Attorney-General together with a written statement certifying that they were produced to the Judge.
 
-(3) Despite subsection [(2)](#DLM64470), in the case of documents that are produced, the Judge may send to the Attorney-General copies of the documents certified by the Judge to be true copies instead of the originals.
+(3) Despite subsection (2), in the case of documents that are produced, the Judge may send to the Attorney-General copies of the documents certified by the Judge to be true copies instead of the originals.
 
-(4) Subsections [(2)](#DLM64470) and [(3)](#DLM64470) apply subject to any contrary order by the Judge.
+(4) Subsections (2) and (3) apply subject to any contrary order by the Judge.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [23](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365086)
+1995 No 27 [s 23](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365086)
 
 <a id="DLM64471"></a>
 
 #### 85 Protection of witnesses
 
-(1) The applicable law with respect to compelling a person to appear before Judge under section [83](#DLM64469) or section [84](#DLM64470) and to give evidence or answer questions, or to produce documents or other articles, is the law specified in subsection [(2)](#DLM64471); and that law applies with any necessary modifications.
+(1) The applicable law with respect to compelling a person to appear before Judge under [section 83](#DLM64469) or [section 84](#DLM64470) and to give evidence or answer questions, or to produce documents or other articles, is the law specified in subsection (2); and that law applies with any necessary modifications.
 
-(2) For the purposes of subsection [(1)](#DLM64471), the applicable law is the law of New Zealand that applies to the giving of evidence or the answering of questions or the production of documents or other articles on the hearing of a charge against a person for an offence against the law of New Zealand.
+(2) For the purposes of subsection (1), the applicable law is the law of New Zealand that applies to the giving of evidence or the answering of questions or the production of documents or other articles on the hearing of a charge against a person for an offence against the law of New Zealand.
 
-(3) Despite subsection [(1)](#DLM64471), for the purposes of section [83](#DLM64469) and section [84](#DLM64470), the person to whom the investigation being conducted by the Prosecutor, or the proceeding before the ICC, relates is competent but not compellable to give evidence.
+(3) Despite subsection (1), for the purposes of [section 83](#DLM64469) and [section 84](#DLM64470), the person to whom the investigation being conducted by the Prosecutor, or the proceeding before the ICC, relates is competent but not compellable to give evidence.
 
-(4) Despite subsection [(1)](#DLM64471), a person who is required under section [83](#DLM64469) or section [84](#DLM64470) to give evidence, or to produce documents or other articles, is not required to give any evidence, or to produce any document or article, that the person could not be compelled to give or produce in the investigation being conducted by the Prosecutor or the proceeding before the ICC.
+(4) Despite subsection (1), a person who is required under [section 83](#DLM64469) or [section 84](#DLM64470) to give evidence, or to produce documents or other articles, is not required to give any evidence, or to produce any document or article, that the person could not be compelled to give or produce in the investigation being conducted by the Prosecutor or the proceeding before the ICC.
 
-(5) A person who is required under section [83](#DLM64469) or section [84](#DLM64470) to give evidence or to produce documents or other articles—
+(5) A person who is required under [section 83](#DLM64469) or [section 84](#DLM64470) to give evidence or to produce documents or other articles—
 
 - (a) has the same privileges in relation to the answering of questions and the production of documents or articles as if the investigation were being conducted in New Zealand or the proceeding were pending in a New Zealand court, as the case may be; and
 - (b) must be given a copy of any statement required to be given to a witness under the Rules in the manner and form required by the Rules.
 
-(6) Subsections [(4)](#DLM64471) and [(5)](#DLM64471) apply subject to section [31](#DLM64190) and any contrary provision in the Statute or the Rules.
+(6) Subsections (4) and (5) apply subject to [section 31](#DLM64190) and any contrary provision in the Statute or the Rules.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [26](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365089)
+1995 No 27 [s 26](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365089)
 
 <a id="DLM64472"></a>
 
@@ -1637,47 +1624,47 @@ Statute, articles [19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), [93(1)(a
   - (ii) in specified proceedings; or
   - (iii) in specified circumstances.
 
-(2) An evidence certificate authenticated under subsection [(3)](#DLM64472) is admissible in proceedings for the purposes of the application of section [85(4)](#DLM64471) as prima facie evidence of the matters stated in the certificate.
+(2) An evidence certificate authenticated under subsection (3) is admissible in proceedings for the purposes of the application of [section 85(4)](#DLM64471) as prima facie evidence of the matters stated in the certificate.
 
-(3) A certificate is authenticated for the purposes of subsection [(2)](#DLM64472) if it purports to be—
+(3) A certificate is authenticated for the purposes of subsection (2) if it purports to be—
 
 - (a) signed or certified by a Judge, the Registrar, the Deputy Registrar, or a member of the staff of the ICC; or
 - (b) authenticated in any other manner authorised by the Statute or the Rules.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365090)
+1995 No 27 [s 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365090)
 
 <a id="DLM64474"></a>
 
 #### 87 Certain persons may appear
 
-(1) The following persons may appear and be legally represented at a hearing held under section [83](#DLM64469) or section [84](#DLM64470):
+(1) The following persons may appear and be legally represented at a hearing held under [section 83](#DLM64469) or [section 84](#DLM64470):
 
 - (a) the person to whom the proceeding before the ICC or the investigation conducted by the Prosecutor relates:
 - (b) any other person giving evidence or producing documents or other articles at the hearing:
 - (c) a representative of the Prosecutor or ICC.
 
-(2) Subsection [(1)](#DLM64474) applies subject to any contrary provision of the Statute or the Rules.
+(2) Subsection (1) applies subject to any contrary provision of the Statute or the Rules.
 
-(3) A certificate by a Judge under section [83(2)](#DLM64469) or section [84(2)](#DLM64470) must state whether any of the persons specified in subsection [(1)](#DLM64474) were present when the evidence was taken or the documents or other articles were produced.
+(3) A certificate by a Judge under [section 83(2)](#DLM64469) or [section 84(2)](#DLM64470) must state whether any of the persons specified in subsection (1) were present when the evidence was taken or the documents or other articles were produced.
 
-[1992 No 86](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) s [34](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274419)
+1992 No 86 [s 34](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274419)
 
 <a id="DLM64475"></a>
 
 #### 88 Powers of Judge may be exercised by Registrar
 
-(1) Any Judge may authorise a Registrar of the District Court to exercise the powers of a Judge under section [83](#DLM64469) or section [84](#DLM64470) in respect of any particular case.
+(1) Any Judge may authorise a Registrar of the District Court to exercise the powers of a Judge under [section 83](#DLM64469) or [section 84](#DLM64470) in respect of any particular case.
 
-(2) An authorisation given under subsection [(1)](#DLM64475) may be revoked at any time by any Judge.
+(2) An authorisation given under subsection (1) may be revoked at any time by any Judge.
 
-(3) If a matter in respect of which a Registrar has jurisdiction under an authorisation given under subsection [(1)](#DLM64475) appears to the Registrar to be one of special difficulty, the Registrar may refer the matter to a Judge, who may—
+(3) If a matter in respect of which a Registrar has jurisdiction under an authorisation given under subsection (1) appears to the Registrar to be one of special difficulty, the Registrar may refer the matter to a Judge, who may—
 
 - (a) dispose of the matter; or
 - (b) refer it back to the Registrar with such directions as the Judge thinks fit.
 
 (4) Nothing in this section prevents the exercise by any Judge of any jurisdiction or powers conferred on any Registrar under this section.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [28](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365092)
+1995 No 27 [s 28](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365092)
 
 ### Questioning persons
 
@@ -1685,7 +1672,7 @@ Statute, articles [19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), [93(1)(a
 
 #### 89 Assistance in questioning persons
 
-(1) This section applies if the ICC requests assistance under any of articles [19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), or [93(1)(c)](#DLM66056) of the Statute in questioning a person who is being investigated or prosecuted.
+(1) This section applies if the ICC requests assistance under any of [articles 19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), or [93(1)(c)](#DLM66056) of the Statute in questioning a person who is being investigated or prosecuted.
 
 (2) The Attorney-General may give authority for the request to proceed if the Attorney-General is satisfied that—
 
@@ -1700,13 +1687,13 @@ Statute, articles [19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), [93(1)(a
   - (ii) ensure that the answers to the questions put are recorded in writing and make any other report on the questioning as it considers to be appropriate in the circumstances; and
   - (iii) advise the Attorney-General of the outcome of those endeavours and, if relevant, deliver the record and any report of the questioning to the Attorney-General.
 
-Statute; articles [19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), [93(1)(c)](#DLM66056)
+Statute; [articles 19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), [93(1)(c)](#DLM66056)
 
 <a id="DLM64478"></a>
 
 #### 90 Procedure where questioning by New Zealand agency
 
-(1) This section applies if there are grounds to believe that a person who is to be questioned by a New Zealand agency following a request under article [91(1)(c)](#DLM66056) of the Statute has committed a crime within the jurisdiction of the ICC.
+(1) This section applies if there are grounds to believe that a person who is to be questioned by a New Zealand agency following a request under [article 91(1)(c)](#DLM66056) of the Statute has committed a crime within the jurisdiction of the ICC.
 
 (2) If this section applies, the person to be questioned must be informed, before being questioned, that there are grounds to believe that the person has committed a crime within the jurisdiction of the ICC and that the person has the right—
 
@@ -1714,13 +1701,13 @@ Statute; articles [19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), [93(1)(c
 - (b) to have legal assistance of the person's choosing, or, if the person does not have legal assistance, to have legal assistance assigned to the person, in any case where the interests of justice so require, and without payment by the person in any such case if the person does not have sufficient means to pay for it; and
 - (c) to be questioned in the presence of a lawyer unless the person voluntarily waives the right to counsel.
 
-(3) If there is any inconsistency between subsection [(2)](#DLM64478) and any other enactment, subsection [(2)](#DLM64478) prevails.
+(3) If there is any inconsistency between subsection (2) and any other enactment, subsection (2) prevails.
 
-(4) If the person seeks to have legal assistance assigned under subsection [(2)(b)](#DLM64478), that assistance may be provided under the Legal Services Act 1991.
+(4) If the person seeks to have legal assistance assigned under subsection (2)(b), that assistance may be provided under the Legal Services Act 1991.
 
 (5) This section does not give any person a power to require another person to answer questions.
 
-Statute, article [55(2)](#DLM66014)
+Statute, [article 55(2)](#DLM66014)
 
 ### Assistance in arranging service
 
@@ -1728,7 +1715,7 @@ Statute, article [55(2)](#DLM66014)
 
 #### 91 Assistance in arranging service of documents
 
-(1) This section applies if the ICC requests assistance under any of articles [19(8)](#DLM65575), [56](#DLM66015), [58(7)](#DLM66017), [64](#DLM66024), or [93(1)(d)](#DLM66056) of the Statute in arranging for the service of a document in New Zealand.
+(1) This section applies if the ICC requests assistance under any of [articles 19(8)](#DLM65575), [56](#DLM66015), [58(7)](#DLM66017), [64](#DLM66024), or [93(1)(d)](#DLM66056) of the Statute in arranging for the service of a document in New Zealand.
 
 (2) The Attorney-General may give authority for the request to proceed if the Attorney-General is satisfied that—
 
@@ -1747,9 +1734,9 @@ Statute, article [55(2)](#DLM66014)
 (4) In this section, **document** includes—
 
 - (a) a summons requiring a person to appear as a witness; and
-- (b) a summons to an accused that has been issued under article [58(7)](#DLM66017) of the Statute.
+- (b) a summons to an accused that has been issued under [article 58(7)](#DLM66017) of the Statute.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [35](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365912); Statute, articles [19(8)](#DLM65575), [56](#DLM66015), [58(7)](#DLM66017), [59(7)](#DLM66018), [64](#DLM66024), [93(1)(d)](#DLM66056)
+1995 No 27 [s 35](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365912); Statute, [articles 19(8)](#DLM65575), [56](#DLM66015), [58(7)](#DLM66017), [59(7)](#DLM66018), [64](#DLM66024), [93(1)(d)](#DLM66056)
 
 ### Facilitating appearance of witnesses
 
@@ -1757,7 +1744,7 @@ Statute, article [55(2)](#DLM66014)
 
 #### 92 Request for voluntary appearance of witness
 
-(1) This section applies if the ICC requests assistance under any of articles [19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), or [93(1)(e)](#DLM66056) of the Statute in facilitating the voluntary appearance of a witness before the ICC.
+(1) This section applies if the ICC requests assistance under any of [articles 19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), or [93(1)(e)](#DLM66056) of the Statute in facilitating the voluntary appearance of a witness before the ICC.
 
 (2) The Attorney-General may give authority for the request to proceed if the Attorney-General is satisfied that—
 
@@ -1765,12 +1752,12 @@ Statute, article [55(2)](#DLM66014)
 - (b) the witness's attendance is sought so that the witness can give evidence or information relating to the investigation or proceeding; and
 - (c) the witness is or may be in New Zealand.
 
-(3) In this section and sections [93](#DLM64485) and [94](#DLM64486), **witness** includes a person who may give expert evidence; but does not include either—
+(3) In this section and [sections 93](#DLM64485) and [94](#DLM64486), **witness** includes a person who may give expert evidence; but does not include either—
 
 - (a) a person who has been accused of an international crime in the proceedings to which the request relates; or
 - (b) a prisoner who is detained in relation to an offence against New Zealand law.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [30(1)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365096); Statute, articles [19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), [93(1)(e)](#DLM66056)
+1995 No 27 [s 30(1)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365096); Statute, [articles 19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), [93(1)(e)](#DLM66056)
 
 <a id="DLM64485"></a>
 
@@ -1778,7 +1765,7 @@ Statute, article [55(2)](#DLM66014)
 
 (1) If the Attorney-General gives authority for the request to facilitate the voluntary appearance of a witness to proceed, the Attorney-General must forward the request to the appropriate New Zealand agency.
 
-(2) The New Zealand agency to which a request is forwarded under subsection [(1)](#DLM64485) must make such inquiries as may be necessary to ascertain if the prospective witness consents to giving evidence or assisting the ICC.
+(2) The New Zealand agency to which a request is forwarded under subsection (1) must make such inquiries as may be necessary to ascertain if the prospective witness consents to giving evidence or assisting the ICC.
 
 (3) The Attorney-General may, at any time, ask the ICC to give 1 or more of the following assurances:
 
@@ -1786,7 +1773,7 @@ Statute, article [55(2)](#DLM66014)
 - (b) that the witness will be returned to New Zealand as soon as practicable in accordance with arrangements agreed to by the Attorney-General:
 - (c) an assurance relating to such other matters as the Attorney-General thinks appropriate.
 
-Statute, article [93(2)](#DLM66056)
+Statute, [article 93(2)](#DLM66056)
 
 <a id="DLM64486"></a>
 
@@ -1803,9 +1790,9 @@ Statute, article [93(2)](#DLM66056)
 - (b) obtain such approvals, authorities, and permissions as are required for that purpose, including, in the case of a person who although not liable to be detained in a prison is subject to a sentence,—
   - (i) the variation, discharge, or suspension of the conditions of the person's release from prison; or
   - (ii) the variation, cancellation, or suspension of the person's sentence, or of the conditions of the person's sentence; and
-- (c) take such other action for the purposes of subsection [(1)](#DLM64486) as the Attorney-General thinks appropriate.
+- (c) take such other action for the purposes of subsection (1) as the Attorney-General thinks appropriate.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) ss [30(2)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365096), [31(3)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365097)
+1995 No 27 [ss 30(2)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365096), [31(3)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365097)
 
 ### Temporary transfer of prisoners
 
@@ -1813,14 +1800,14 @@ Statute, article [93(2)](#DLM66056)
 
 #### 95 Request for temporary transfer of prisoner
 
-(1) This section applies if the ICC requests assistance under article [93(1)(f)](#DLM66056) of the Statute in facilitating the temporary transfer to the ICC of a New Zealand prisoner.
+(1) This section applies if the ICC requests assistance under [article 93(1)(f)](#DLM66056) of the Statute in facilitating the temporary transfer to the ICC of a New Zealand prisoner.
 
 (2) The Attorney-General may give authority for the request to proceed if the Attorney-General is satisfied that—
 
 - (a) the request relates to an investigation being conducted by the Prosecutor or a proceeding before the ICC; and
 - (b) the prisoner's attendance is sought for the purposes of identification or for obtaining evidence or other assistance.
 
-Statute, articles [93(1)(f)](#DLM66056) and [(7)](#DLM66056)
+Statute, [articles 93(1)(f)](#DLM66056) and (7)
 
 <a id="DLM64489"></a>
 
@@ -1828,7 +1815,7 @@ Statute, articles [93(1)(f)](#DLM66056) and [(7)](#DLM66056)
 
 (1) If the Attorney-General gives authority for the request to facilitate the temporary transfer of a New Zealand prisoner to proceed, the Attorney-General must forward the request to the appropriate New Zealand agency.
 
-(2) The New Zealand agency to which a request is forwarded under subsection [(1)](#DLM64489) must make such inquiries as may be necessary to ascertain if the prisoner will consent to the transfer.
+(2) The New Zealand agency to which a request is forwarded under subsection (1) must make such inquiries as may be necessary to ascertain if the prisoner will consent to the transfer.
 
 (3) The Attorney-General may ask the ICC to give 1 or more of the following assurances:
 
@@ -1853,19 +1840,19 @@ Statute, articles [93(1)(f)](#DLM66056) and [(7)](#DLM66056)
   - (ii) a prison officer; or
   - (iii) a person authorised for the purpose by the ICC.
 
-(3) A direction given by the Attorney-General under subsection [(2)](#DLM64490) in respect of a prisoner is sufficient authority for the release of the prisoner from the prison in which the prisoner is detained, for the purposes of the direction.
+(3) A direction given by the Attorney-General under subsection (2) in respect of a prisoner is sufficient authority for the release of the prisoner from the prison in which the prisoner is detained, for the purposes of the direction.
 
-(4) Every person released under a direction given under subsection [(2)](#DLM64490) is to be treated, for the purposes of section [120](../1961/43-crimes-act-1961.md#DLM329014) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (which relates to escaping from lawful custody) and for that purpose only, as continuing to be in legal custody for the time being under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848), while in New Zealand during the period of that release.
+(4) Every person released under a direction given under subsection (2) is to be treated, for the purposes of [section 120](../1961/43-crimes-act-1961.md#DLM329014) of the Crimes Act 1961 (which relates to escaping from lawful custody) and for that purpose only, as continuing to be in legal custody for the time being under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848), while in New Zealand during the period of that release.
 
-(5) If there is any inconsistency between subsection [(4)](#DLM64490) and the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848), subsection [(4)](#DLM64490) prevails.
+(5) If there is any inconsistency between subsection (4) and the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848), subsection (4) prevails.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [31](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365097)
+1995 No 27 [s 31](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365097)
 
 <details><summary>Amendment history</summary>
 
 - Section 97(2)(b)(i): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Subsection (4) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the words “in legal custody for the time being under the Corrections Act 2004” for the words “in the legal custody of the superintendent of the penal institution from which he or she is so released”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
-- Subsection (5) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the words “Corrections Act 2004” for the words “Penal Institutions Act 1954”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+- Section 97(4): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 97(5): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -1873,20 +1860,20 @@ Statute, articles [93(1)(f)](#DLM66056) and [(7)](#DLM66056)
 
 #### 98 Effect of transfer on prisoner's sentence
 
-(1) If a prisoner who is charged with or convicted of an offence against the law of New Zealand is transferred to the ICC under section [97](#DLM64490), the provisions of section [99](#DLM64495) of this Act and section [90](../2002/10-parole-act-2002.md#DLM139345) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) apply to any period that the person spends in custody outside New Zealand in connection with the request before sentence is imposed for the New Zealand offence.
+(1) If a prisoner who is charged with or convicted of an offence against the law of New Zealand is transferred to the ICC under [section 97](#DLM64490), the provisions of [section 99](#DLM64495) of this Act and [section 90](../2002/10-parole-act-2002.md#DLM139345) of the Parole Act 2002 apply to any period that the person spends in custody outside New Zealand in connection with the request before sentence is imposed for the New Zealand offence.
 
-(2) If a prisoner who is serving a sentence for a New Zealand offence is transferred to the ICC under section [97](#DLM64490),—
+(2) If a prisoner who is serving a sentence for a New Zealand offence is transferred to the ICC under [section 97](#DLM64490),—
 
 - (a) the prisoner is to be treated, while in custody outside New Zealand in connection with the request, as being in custody for the purposes of the New Zealand sentence, which continues to run; and
 - (b) the Attorney-General—
   - (i) may at any time notify the ICC that the prisoner is no longer required to be kept in custody; and
   - (ii) must notify the ICC if the prisoner is no longer liable to be detained in a New Zealand prison.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [32](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365906)
+1995 No 27 [s 32](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365906)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 30 June 2002, by section [125](../2002/10-parole-act-2002.md#DLM140118) Parole Act 2002 (2002 No 10), by substituting the words “section 90 of the Parole Act 2002” for the words “section 81B of the Criminal Justice Act 1985”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131767) [Parole Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131762) (SR 2002/177).
+- Section 98(1): amended, on 30 June 2002, by [section 125](../2002/10-parole-act-2002.md#DLM140118) of the Parole Act 2002 (2002 No 10).
 
 </details>
 
@@ -1894,31 +1881,31 @@ Statute, articles [93(1)(f)](#DLM66056) and [(7)](#DLM66056)
 
 #### 99 Request for information about time spent in custody overseas
 
-(1) If a prisoner who is charged with or convicted of an offence against the law of New Zealand (the **New Zealand offence**) is transferred to the ICC under section [97](#DLM64490) before sentence is imposed for the New Zealand offence, the Attorney-General may—
+(1) If a prisoner who is charged with or convicted of an offence against the law of New Zealand (the **New Zealand offence**) is transferred to the ICC under [section 97](#DLM64490) before sentence is imposed for the New Zealand offence, the Attorney-General may—
 
 - (a) advise the ICC of the date on which the prisoner was sentenced for the New Zealand offence; and
 - (b) request the ICC to provide a certificate recording the total period during which the prisoner was detained outside New Zealand in connection with the request until sentence was imposed for the New Zealand offence.
 
-(2) A certificate obtained under subsection [(1)](#DLM64495) is presumed to be accurate in the absence of any evidence to the contrary.
+(2) A certificate obtained under subsection (1) is presumed to be accurate in the absence of any evidence to the contrary.
 
-(3) The Attorney-General may issue a certificate setting out the date and period specified in subsection [(1)](#DLM64495) if—
+(3) The Attorney-General may issue a certificate setting out the date and period specified in subsection (1) if—
 
-- (a) the ICC does not provide a certificate within a reasonable time after the Attorney-General makes a request under subsection [(1)](#DLM64495); and
-- (b) the Attorney-General is satisfied from the information that the Attorney-General has that an accurate calculation can be made of the period referred to in paragraph [(b)](#DLM64495) of subsection (1).
+- (a) the ICC does not provide a certificate within a reasonable time after the Attorney-General makes a request under subsection (1); and
+- (b) the Attorney-General is satisfied from the information that the Attorney-General has that an accurate calculation can be made of the period referred to in paragraph (b) of subsection (1).
 
-(4) For the purposes of section [91(4)](../2002/10-parole-act-2002.md#DLM139346) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), a certificate given by the Attorney-General under subsection [(3)](#DLM64495) has the same effect as a certificate under subsection [(1)](#DLM64495).
+(4) For the purposes of [section 91(4)](../2002/10-parole-act-2002.md#DLM139346) of the Parole Act 2002, a certificate given by the Attorney-General under subsection (3) has the same effect as a certificate under subsection (1).
 
-(5) Subsection [(6)](#DLM64495) applies if, after the Attorney-General has given a certificate under subsection [(3)](#DLM64495),—
+(5) Subsection (6) applies if, after the Attorney-General has given a certificate under subsection (3),—
 
-- (a) a certificate requested under subsection [(1)](#DLM64495) is obtained from the ICC; and
+- (a) a certificate requested under subsection (1) is obtained from the ICC; and
 - (b) the time period specified in that certificate is different from that specified in the Attorney-General's certificate.
 
-(6) If this subsection applies, the new certificate is a substitute certificate for the purposes of section [91(4)](../2002/10-parole-act-2002.md#DLM139346) of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631).
+(6) If this subsection applies, the new certificate is a substitute certificate for the purposes of [section 91(4)](../2002/10-parole-act-2002.md#DLM139346) of the Parole Act 2002.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (4) was amended, as from 30 June 2002, by section [125](../2002/10-parole-act-2002.md#DLM140118) Parole Act 2002 (2002 No 10), by substituting the words “section 91(4) of the Parole Act 2002” for the words “section 81B of the Criminal Justice Act 1985”. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131767) [Parole Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131762) (SR 2002/177).
-- Subsection (6) was substituted, as from 30 June 2002, by section [125](../2002/10-parole-act-2002.md#DLM140118) Parole Act 2002 (2002 No 10). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131767) [Parole Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131762) (SR 2002/177).
+- Section 99(4): amended, on 30 June 2002, by [section 125](../2002/10-parole-act-2002.md#DLM140118) of the Parole Act 2002 (2002 No 10).
+- Section 99(6): substituted, on 30 June 2002, by [section 125](../2002/10-parole-act-2002.md#DLM140118) of the Parole Act 2002 (2002 No 10).
 
 </details>
 
@@ -1928,7 +1915,7 @@ Statute, articles [93(1)(f)](#DLM66056) and [(7)](#DLM66056)
 
 #### 100 Assistance in examining places or sites
 
-(1) This section applies if the ICC requests assistance under any of articles [19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), or [93(1)(g)](#DLM66056) of the Statute in examining places or sites in New Zealand.
+(1) This section applies if the ICC requests assistance under any of [articles 19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), or [93(1)(g)](#DLM66056) of the Statute in examining places or sites in New Zealand.
 
 (2) The Attorney-General may give authority for the request to proceed if the Attorney-General is satisfied that the request relates to an investigation being conducted by the Prosecutor or a proceeding before the ICC.
 
@@ -1942,7 +1929,7 @@ Statute, articles [93(1)(f)](#DLM66056) and [(7)](#DLM66056)
 
 (4) This section does not give any person a power to enter a place or site.
 
-Statute, articles [19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), [93(1)(g)](#DLM66056)
+Statute, [articles 19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), [93(1)(g)](#DLM66056)
 
 ### Search and seizure
 
@@ -1950,16 +1937,16 @@ Statute, articles [19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), [93(1)(g
 
 #### 101 Request for search and seizure
 
-(1) This section applies if the ICC makes a request under any of articles [19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), or [93(1)(h)](#DLM66056) of the Statute for search and seizure.
+(1) This section applies if the ICC makes a request under any of [articles 19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), or [93(1)(h)](#DLM66056) of the Statute for search and seizure.
 
 (2) The Attorney-General may give authority for the request to proceed if he or she is satisfied that—
 
 - (a) the request relates to an investigation being conducted by the Prosecutor or a proceeding before the ICC; and
 - (b) any thing relevant to the investigation or proceedings is or may be located in New Zealand.
 
-(3) If the Attorney-General gives authority for the request to proceed, he or she may authorise a member of the police, in writing, to apply to a District Court Judge for a search warrant under section [102](#DLM64903).
+(3) If the Attorney-General gives authority for the request to proceed, he or she may authorise a member of the police, in writing, to apply to a District Court Judge for a search warrant under [section 102](#DLM64903).
 
-[1992 No 86](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) s [43](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274456); Statute, articles [19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), [93(1)(h)](#DLM66056)
+1992 No 86 [s 43](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274456); Statute, [articles 19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), [93(1)(h)](#DLM66056)
 
 <a id="DLM64903"></a>
 
@@ -1970,82 +1957,82 @@ Statute, articles [19(8)](#DLM65575), [56](#DLM66015), [64](#DLM66024), [93(1)(g
 - (a) any thing on or in respect of which an international crime has been, or is suspected of having been, committed; or
 - (b) any thing that may be evidence as to the commission of any such crime.
 
-(2) If this section applies, the District Court Judge may issue a warrant in respect of any thing referred to in subsection [(1)](#DLM64903).
+(2) If this section applies, the District Court Judge may issue a warrant in respect of any thing referred to in subsection (1).
 
 (3) A Judge must not issue a warrant under this section unless the application contains, or the applicant otherwise supplies to the Judge, such information as the Judge requires concerning the grounds on which the warrant is sought.
 
 (4) A Judge may issue a warrant under this section subject to such conditions as the Judge thinks fit.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [48](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365929)
+1995 No 27 [s 48](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365929)
 
 <a id="DLM64904"></a>
 
 #### 103 Form and content of search warrant
 
-A warrant issued under section [102](#DLM64903) must—
+A warrant issued under [section 102](#DLM64903) must—
 
 - (a) be in the prescribed form; and
 - (b) be directed to a member of the police by name, or to any class of members of the police specified in the warrant, or generally to every member of the police; and
-- (c) specify any conditions that the District Court Judge has imposed under section [102(4)](#DLM64903).
+- (c) specify any conditions that the District Court Judge has imposed under [section 102(4)](#DLM64903).
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [84](../1999/55-extradition-act-1999.md#DLM26771)
+1999 No 55 [s 84](../1999/55-extradition-act-1999.md#DLM26771)
 
 <a id="DLM64905"></a>
 
 #### 104 Powers conferred by warrant
 
-(1) Subject to any conditions specified in the warrant under section [103](#DLM64904), a warrant issued under section [102](#DLM64903) authorises the member of the police executing the warrant—
+(1) Subject to any conditions specified in the warrant under [section 103](#DLM64904), a warrant issued under [section 102](#DLM64903) authorises the member of the police executing the warrant—
 
 - (a) to enter and search the place or thing specified in the warrant at any time by day or night during the currency of the warrant; and
 - (b) to use such assistants as may be reasonable in the circumstances for the purpose of the entry and search; and
 - (c) to use such force as is reasonable in the circumstances for the purposes of effecting entry, and for breaking open any thing in or on the place searched; and
-- (d) to search for and seize any thing referred to in section [102(1)](#DLM64903).
+- (d) to search for and seize any thing referred to in [section 102(1)](#DLM64903).
 
-(2) A person called on to assist any member of the police executing a warrant issued under section [102](#DLM64903) has the powers described in paragraphs [(c)](#DLM64905) and [(d)](#DLM64905) of subsection (1).
+(2) A person called on to assist any member of the police executing a warrant issued under [section 102](#DLM64903) has the powers described in paragraphs (c) and (d) of subsection (1).
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [85](../1999/55-extradition-act-1999.md#DLM26772)
+1999 No 55 [s 85](../1999/55-extradition-act-1999.md#DLM26772)
 
 <a id="DLM64906"></a>
 
 #### 105 Power to stop vehicles
 
-If it is necessary for a member of the police to stop a vehicle for the purpose of exercising a search power conferred by a warrant issued under section [102](#DLM64903) of this Act, sections [314B to 314D](../1961/43-crimes-act-1961.md#DLM331223) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) apply with any necessary modifications as if references in those sections to a statutory search power were references to section [104(1)](#DLM64905) of this Act.
+If it is necessary for a member of the police to stop a vehicle for the purpose of exercising a search power conferred by a warrant issued under [section 102](#DLM64903) of this Act, [sections 314B to 314D](../1961/43-crimes-act-1961.md#DLM331223) of the Crimes Act 1961 apply with any necessary modifications as if references in those sections to a statutory search power were references to [section 104(1)](#DLM64905) of this Act.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [86](../1999/55-extradition-act-1999.md#DLM26773)
+1999 No 55 [s 86](../1999/55-extradition-act-1999.md#DLM26773)
 
 <a id="DLM64907"></a>
 
 #### 106 Person executing warrant to produce evidence of authority
 
-Every member of the police executing any warrant issued under section [102](#DLM64903)—
+Every member of the police executing any warrant issued under [section 102](#DLM64903)—
 
 - (a) must have that warrant with him or her; and
 - (b) must produce it on initial entry and, if requested, at any subsequent time; and
 - (c) must, if requested at the time of the execution of the warrant or at any subsequent time, provide a copy of the warrant within 7 days after the request is made.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [87](../1999/55-extradition-act-1999.md#DLM26774)
+1999 No 55 [s 87](../1999/55-extradition-act-1999.md#DLM26774)
 
 <a id="DLM64908"></a>
 
 #### 107 Notice of execution of warrant
 
-(1) Every member of the police who executes a warrant issued under section [102](#DLM64903) must, not later than 7 days after the seizure of any thing under that warrant, give to the owner or occupier of the place or thing searched, and to every other person whom the member of the police has reason to believe may have an interest in the thing seized, a written notice specifying—
+(1) Every member of the police who executes a warrant issued under [section 102](#DLM64903) must, not later than 7 days after the seizure of any thing under that warrant, give to the owner or occupier of the place or thing searched, and to every other person whom the member of the police has reason to believe may have an interest in the thing seized, a written notice specifying—
 
 - (a) the date and time of the execution of the warrant; and
 - (b) the identity of the person who executed the warrant; and
 - (c) the thing seized under the warrant.
 
-(2) If the warrant is executed, a report on the execution of the warrant, together with a copy of any notice given under subsection [(1)](#DLM64908) must be sent to the Attorney-General, without delay.
+(2) If the warrant is executed, a report on the execution of the warrant, together with a copy of any notice given under subsection (1) must be sent to the Attorney-General, without delay.
 
 (3) If the warrant is not able to be executed, a report explaining the reasons for this must be sent to the Attorney-General, without delay.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [88](../1999/55-extradition-act-1999.md#DLM26775)
+1999 No 55 [s 88](../1999/55-extradition-act-1999.md#DLM26775)
 
 <a id="DLM64909"></a>
 
 #### 108 Disposal of things seized
 
-(1) If a member of the police seizes a thing under a warrant issued under section [102](#DLM64903), it must be delivered into the custody and control of—
+(1) If a member of the police seizes a thing under a warrant issued under [section 102](#DLM64903), it must be delivered into the custody and control of—
 
 - (a) the Commissioner of Police; or
 - (b) a commissioned officer of police designated by the Commissioner to receive things seized under this Act.
@@ -2053,7 +2040,7 @@ Every member of the police executing any warrant issued under section [102](#DLM
 (2) The Commissioner of Police or designated officer must—
 
 - (a) inform the Attorney-General, without delay, that the thing has been so delivered; and
-- (b) retain the thing for a period not exceeding 3 months from the day on which the thing was seized, pending the Attorney-General's direction under subsection [(3)](#DLM64909) about how to deal with the thing; and
+- (b) retain the thing for a period not exceeding 3 months from the day on which the thing was seized, pending the Attorney-General's direction under subsection (3) about how to deal with the thing; and
 - (c) comply with any direction that the Attorney-General gives.
 
 (3) The Attorney-General may, by written notice, give the Commissioner of Police or designated officer a direction—
@@ -2066,13 +2053,13 @@ Every member of the police executing any warrant issued under section [102](#DLM
 - (a) the ICC advises that the thing is not required for the Prosecutor's investigation or its proceeding; or
 - (b) no other direction is given by the Attorney-General before the expiry of 3 months from the day on which the thing was seized.
 
-(5) Despite subsection [(4)](#DLM64909), the Attorney-General may refuse to return the thing to the person from whom it was seized if—
+(5) Despite subsection (4), the Attorney-General may refuse to return the thing to the person from whom it was seized if—
 
 - (a) the thing is the subject of a dispute as to who is entitled to it; or
 - (b) the thing is required for the investigation of an offence within the jurisdiction of New Zealand; or
 - (c) possession of the thing by the person would be unlawful in New Zealand.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [55](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365942); [1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [89(3)](../1999/55-extradition-act-1999.md#DLM26777)
+1995 No 27 [s 55](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365942); 1999 No 55 [s 89(3)](../1999/55-extradition-act-1999.md#DLM26777)
 
 ### Provision of records and documents
 
@@ -2080,7 +2067,7 @@ Every member of the police executing any warrant issued under section [102](#DLM
 
 #### 109 Facilitating provision of records and documents
 
-(1) This section applies if the ICC makes a request under article [93(1)(i)](#DLM66056) of the Statute for the provision of records and documents, including official records and documents.
+(1) This section applies if the ICC makes a request under [article 93(1)(i)](#DLM66056) of the Statute for the provision of records and documents, including official records and documents.
 
 (2) The Attorney-General may give authority for the request to proceed if the Attorney-General is satisfied that—
 
@@ -2097,7 +2084,7 @@ Every member of the police executing any warrant issued under section [102](#DLM
 
 (4) This section does not give any person power to require the production of a document or record.
 
-[1992 No 86](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) s [32(2)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274417); Statute, article [93(1)(i)](#DLM66056)
+1992 No 86 [s 32(2)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274417); Statute, [article 93(1)(i)](#DLM66056)
 
 ### Protecting victims and witnesses and preserving evidence
 
@@ -2107,8 +2094,8 @@ Every member of the police executing any warrant issued under section [102](#DLM
 
 (1) This section applies if the ICC requests—
 
-- (a) assistance under article [93(1)(j)](#DLM66056) of the Statute in protecting victims and witnesses or preserving evidence:
-- (b) assistance under article [19(8)](#DLM65575), or paragraphs [(2)](#DLM66015) or [(3)](#DLM66015) of article 56, in preserving evidence.
+- (a) assistance under [article 93(1)(j)](#DLM66056) of the Statute in protecting victims and witnesses or preserving evidence:
+- (b) assistance under [article 19(8)](#DLM65575), or paragraphs (2) or (3) of [article 56](#DLM66015), in preserving evidence.
 
 (2) The Attorney-General may give authority for the request to proceed if the Attorney-General is satisfied that—
 
@@ -2125,7 +2112,7 @@ Every member of the police executing any warrant issued under section [102](#DLM
   - (ii) make such report on its endeavours as it considers to be appropriate in the circumstances; and
   - (iii) deliver the report to the Attorney-General.
 
-Statute, articles [19(8)](#DLM65575), [56(2)](#DLM66015) and [(3)](#DLM66015), [68](#DLM66028), [93(1)(j)](#DLM66056)
+Statute, [articles 19(8)](#DLM65575), [56(2)](#DLM66015) and (3), [68](#DLM66028), [93(1)(j)](#DLM66056)
 
 ### Identifying, freezing, or seizing property associated with international crimes
 
@@ -2133,14 +2120,14 @@ Statute, articles [19(8)](#DLM65575), [56(2)](#DLM66015) and [(3)](#DLM66015), [
 
 #### 111 Request relating to property associated with crime
 
-(1) This section applies if the ICC requests assistance under article [93(1)(k)](#DLM66056) of the Statute in identifying, tracing and freezing, or seizing tainted property for the purpose of eventual forfeiture.
+(1) This section applies if the ICC requests assistance under [article 93(1)(k)](#DLM66056) of the Statute in identifying, tracing and freezing, or seizing tainted property for the purpose of eventual forfeiture.
 
 (2) The Attorney-General may give authority for the request to proceed if the Attorney-General is satisfied that—
 
 - (a) the request relates to an international crime that is being investigated by the Prosecutor, or which is the subject of proceedings before the ICC; and
 - (b) tainted property is or may be located in New Zealand.
 
-Statute, articles [57(3)(e)](#DLM66016), [93(1)(k)](#DLM66056)
+Statute, [articles 57(3)(e)](#DLM66016), [93(1)(k)](#DLM66056)
 
 <a id="DLM64916"></a>
 
@@ -2148,14 +2135,14 @@ Statute, articles [57(3)(e)](#DLM66016), [93(1)(k)](#DLM66056)
 
 (1) If the Attorney-General gives authority for the request for assistance in identifying, tracing and freezing, or seizing tainted property to proceed, the Attorney-General may authorise the appropriate New Zealand authority to apply for 1 or more of the following orders or warrants:
 
-- (a) a search warrant in respect of tainted property under section [38A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md):
-- (b) a restraining order under section [66A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md):
-- (c) a production order under section [76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md):
-- (d) a monitoring order under section [81A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md).
+- (a) a search warrant in respect of tainted property under [section 38A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991:
+- (b) a restraining order under [section 66A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991:
+- (c) a production order under [section 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991:
+- (d) a monitoring order under [section 81A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991.
 
-(2) If the ICC's request relates to the freezing of tainted property, and the ICC has made an order in the nature of a restraining order, the Attorney-General may authorise the appropriate authority to register that order, and section [130](#DLM64943) applies accordingly, with the necessary modifications.
+(2) If the ICC's request relates to the freezing of tainted property, and the ICC has made an order in the nature of a restraining order, the Attorney-General may authorise the appropriate authority to register that order, and [section 130](#DLM64943) applies accordingly, with the necessary modifications.
 
-[1992 No 86](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) ss [59-62](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274481)
+1992 No 86 [ss 59-62](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274481)
 
 ### Other types of assistance
 
@@ -2163,7 +2150,7 @@ Statute, articles [57(3)(e)](#DLM66016), [93(1)(k)](#DLM66056)
 
 #### 113 Request for other types of assistance
 
-(1) This section applies if the ICC requests any other type of assistance under article [93(1)(l)](#DLM66056) of the Statute for the purposes of facilitating the investigation and prosecution of crimes within the jurisdiction of the ICC.
+(1) This section applies if the ICC requests any other type of assistance under [article 93(1)(l)](#DLM66056) of the Statute for the purposes of facilitating the investigation and prosecution of crimes within the jurisdiction of the ICC.
 
 (2) The Attorney-General may give authority for the request to proceed if the Attorney-General is satisfied that—
 
@@ -2180,12 +2167,12 @@ Statute, articles [57(3)(e)](#DLM66016), [93(1)(k)](#DLM66056)
   - (ii) make such report on its endeavours as it considers to be appropriate in the circumstances; and
   - (iii) deliver the report to the Attorney-General.
 
-(4) If the Attorney-General considers that the assistance sought cannot lawfully be provided, the Attorney-General must, before refusing the request, and in accordance with article [93(5)](#DLM66056) of the Statute,—
+(4) If the Attorney-General considers that the assistance sought cannot lawfully be provided, the Attorney-General must, before refusing the request, and in accordance with [article 93(5)](#DLM66056) of the Statute,—
 
 - (a) consult with the ICC:
 - (b) consider whether the assistance can be provided subject to conditions or whether it can be provided at a later date or in an alternative manner.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [56](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365944); Statute, article [93(1)(l)](#DLM66056), [(2)](#DLM66056), and [(5)](#DLM66056)
+1995 No 27 [s 56](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365944); Statute, [article 93(1)(l)](#DLM66056), (2), and (5)
 
 ### Restrictions on provision of assistance
 
@@ -2195,19 +2182,19 @@ Statute, articles [57(3)(e)](#DLM66016), [93(1)(k)](#DLM66056)
 
 (1) The Attorney-General must refuse a request by the ICC for assistance to which this Part applies if—
 
-- (a) the ICC does not accept the conditions or other modifications suggested in order to implement the request as contemplated by article [93(5)](#DLM66056) of the Statute and section [113(4)](#DLM64918); or
-- (b) the ICC determines under article [18](#DLM65574) or article [19](#DLM65575) of the Statute that the case to which the request relates is inadmissible and section [118(4)](#DLM64924) applies; or
-- (c) section [120(4)](#DLM64926) applies.
+- (a) the ICC does not accept the conditions or other modifications suggested in order to implement the request as contemplated by [article 93(5)](#DLM66056) of the Statute and [section 113(4)](#DLM64918); or
+- (b) the ICC determines under [article 18](#DLM65574) or [article 19](#DLM65575) of the Statute that the case to which the request relates is inadmissible and [section 118(4)](#DLM64924) applies; or
+- (c) [section 120(4)](#DLM64926) applies.
 
 (2) The Attorney-General may refuse a request by the ICC to which this Part applies if—
 
-- (a) Part [8](#DLM64983) (which relates to the protection of national security or third party information) applies; or
-- (b) there are competing requests from the ICC and a State that is not a party to the Statute relating to the same conduct and section [63(4)](#DLM64438) (as applied by section [119](#DLM64925)) applies; or
-- (c) there are competing requests from the ICC and a State that is not a party to the Statute relating to different conduct and section [64(3)](#DLM64439) (as applied by section [119](#DLM64925)) applies.
+- (a) [Part 8](#DLM64983) (which relates to the protection of national security or third party information) applies; or
+- (b) there are competing requests from the ICC and a State that is not a party to the Statute relating to the same conduct and [section 63(4)](#DLM64438) (as applied by [section 119](#DLM64925)) applies; or
+- (c) there are competing requests from the ICC and a State that is not a party to the Statute relating to different conduct and [section 64(3)](#DLM64439) (as applied by [section 119](#DLM64925)) applies.
 
 (3) To avoid doubt,—
 
-- (a) the only grounds on which assistance to the ICC may be refused are those specified in this section and, if applicable, section [23(2)](#DLM64178) (which relates to offences involving the administration of justice); and
+- (a) the only grounds on which assistance to the ICC may be refused are those specified in this section and, if applicable, [section 23(2)](#DLM64178) (which relates to offences involving the administration of justice); and
 - (b) the restrictions on assistance specified in the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) do not apply in relation to a request by the ICC for assistance to which this Part applies.
 
 <a id="DLM64921"></a>
@@ -2216,17 +2203,17 @@ Statute, articles [57(3)(e)](#DLM66016), [93(1)(k)](#DLM66056)
 
 (1) The Attorney-General may postpone the execution of a request for assistance under this Part if, and only if,—
 
-- (a) the execution of the request would interfere with an ongoing investigation or prosecution for a different offence and section [117](#DLM64923) applies; or
-- (b) a ruling on admissibility is pending before the ICC and section [118](#DLM64924) applies; or
-- (c) there are competing requests from the ICC and from another State to which New Zealand is under an international obligation and section [119(2)(a)](#DLM64925) applies; or
-- (d) the request is for assistance under article [93(1)(l)](#DLM66056) of the Statute and is one to which section [113(4)](#DLM64918) applies; or
-- (e) a request of the kind referred to in section [120(2)(c)](#DLM64926) is made to the ICC.
+- (a) the execution of the request would interfere with an ongoing investigation or prosecution for a different offence and [section 117](#DLM64923) applies; or
+- (b) a ruling on admissibility is pending before the ICC and [section 118](#DLM64924) applies; or
+- (c) there are competing requests from the ICC and from another State to which New Zealand is under an international obligation and [section 119(2)(a)](#DLM64925) applies; or
+- (d) the request is for assistance under [article 93(1)(l)](#DLM66056) of the Statute and is one to which [section 113(4)](#DLM64918) applies; or
+- (e) a request of the kind referred to in [section 120(2)(c)](#DLM64926) is made to the ICC.
 
-(2) Even if a case is one to which subsection [(1)](#DLM64921) applies, the Attorney-General may decide not to postpone the execution of the request, and in that event the request must be dealt with in accordance with this Part.
+(2) Even if a case is one to which subsection (1) applies, the Attorney-General may decide not to postpone the execution of the request, and in that event the request must be dealt with in accordance with this Part.
 
 (3) If the Attorney-General postpones the execution of a request for assistance under this Part, the postponement may be for a reasonable time and may, if the Attorney-General considers it desirable, be extended from time to time.
 
-Statute, articles [93(9)](#DLM66056), [94](#DLM66057), [95](#DLM66058)
+Statute, [articles 93(9)](#DLM66056), [94](#DLM66057), [95](#DLM66058)
 
 <a id="DLM64922"></a>
 
@@ -2237,7 +2224,7 @@ If the execution of a particular measure of assistance specified in a request to
 - (a) consider whether the assistance can be provided in another manner or subject to conditions; and
 - (b) promptly consult with the ICC in order to resolve the matter.
 
-Statute, article [93(3)](#DLM66056)
+Statute, [article 93(3)](#DLM66056)
 
 <a id="DLM64923"></a>
 
@@ -2245,29 +2232,29 @@ Statute, article [93(3)](#DLM66056)
 
 (1) If the immediate execution of a request by the ICC for assistance to which this Part applies would interfere with an ongoing investigation or prosecution of a case different from that to which the request relates, the Attorney-General may postpone the execution of the request for a period of time agreed between the Attorney-General and the ICC.
 
-(2) Despite section [115(3)](#DLM64921), the period of postponement may be no longer than is reasonably necessary to complete the investigation or prosecution.
+(2) Despite [section 115(3)](#DLM64921), the period of postponement may be no longer than is reasonably necessary to complete the investigation or prosecution.
 
 (3) Before making a decision to postpone the execution of a request, the Attorney-General must consider whether the assistance could be provided immediately subject to certain conditions.
 
-(4) If the Attorney-General decides to postpone the execution of a request and the ICC seeks assistance in the preservation of evidence under article [93(1)(j)](#DLM66056) of the Statute, the Attorney-General must deal with that request in accordance with this Part.
+(4) If the Attorney-General decides to postpone the execution of a request and the ICC seeks assistance in the preservation of evidence under [article 93(1)(j)](#DLM66056) of the Statute, the Attorney-General must deal with that request in accordance with this Part.
 
-Statute, article [94](#DLM66057)
+Statute, [article 94](#DLM66057)
 
 <a id="DLM64924"></a>
 
 #### 118 Postponement where admissibility challenge
 
-(1) This section applies if the ICC is considering an admissibility challenge under article [18](#DLM65574) or article [19](#DLM65575) of the Statute in respect of a case that a request to which this Part applies relates.
+(1) This section applies if the ICC is considering an admissibility challenge under [article 18](#DLM65574) or [article 19](#DLM65575) of the Statute in respect of a case that a request to which this Part applies relates.
 
-(2) If the ICC has not made an order under article [18](#DLM65574) or article [19](#DLM65575) of the Statute allowing the Prosecutor to collect evidence to which the request relates, the Attorney-General may postpone the execution of the request until the ICC's determination on admissibility is issued.
+(2) If the ICC has not made an order under [article 18](#DLM65574) or [article 19](#DLM65575) of the Statute allowing the Prosecutor to collect evidence to which the request relates, the Attorney-General may postpone the execution of the request until the ICC's determination on admissibility is issued.
 
-(3) If the ICC has made an order under article [18](#DLM65574) or article [19](#DLM65575) of the Statute allowing the Prosecutor to collect evidence to which the request relates, the Attorney-General may not postpone the execution of a request under this section but must deal with it under this Part.
+(3) If the ICC has made an order under [article 18](#DLM65574) or [article 19](#DLM65575) of the Statute allowing the Prosecutor to collect evidence to which the request relates, the Attorney-General may not postpone the execution of a request under this section but must deal with it under this Part.
 
 (4) If the ICC determines that the case to which the request relates is inadmissible, the request must be refused.
 
 (5) If the ICC determines that the case to which the request relates is admissible, and there is no other ground for refusing or postponing the request, the request must continue to be dealt with under this Part.
 
-Statute, article [95](#DLM66058)
+Statute, [article 95](#DLM66058)
 
 <a id="DLM64925"></a>
 
@@ -2275,14 +2262,14 @@ Statute, article [95](#DLM66058)
 
 (1) If the Attorney-General receives competing requests for assistance from the ICC and from another State to which New Zealand is under an obligation to respond, the Attorney-General must endeavour, after consultation with the ICC and the other State, to satisfy both requests.
 
-(2) For the purposes of subsection [(1)](#DLM64925), the Attorney-General may do either or both of the following:
+(2) For the purposes of subsection (1), the Attorney-General may do either or both of the following:
 
 - (a) postpone the execution of either of the competing requests:
 - (b) attach conditions to the provision of assistance under either or both of the requests.
 
-(3) If it is not possible to resolve the issue by consultation, the method of dealing with the competing requests must be resolved in accordance with article [90](#DLM66053) of the Statute, and sections [61 to 65](#DLM64436) apply with any necessary modifications.
+(3) If it is not possible to resolve the issue by consultation, the method of dealing with the competing requests must be resolved in accordance with [article 90](#DLM66053) of the Statute, and [sections 61 to 65](#DLM64436) apply with any necessary modifications.
 
-Statute, articles [90](#DLM66053), [93(9)(a)](#DLM66056)
+Statute, [articles 90](#DLM66053), [93(9)(a)](#DLM66056)
 
 <a id="DLM64926"></a>
 
@@ -2290,11 +2277,11 @@ Statute, articles [90](#DLM66053), [93(9)(a)](#DLM66056)
 
 (1) If a request by the ICC for assistance to which this Part applies concerns persons who, or information or property that, are subject to the control of another State or an international organisation under an international agreement, the Attorney-General must inform the ICC to enable it to direct its request to the other State or international organisation.
 
-(2) Subsections [(3) to (5)](#DLM64926) apply if—
+(2) Subsections (3) to (5) apply if—
 
 - (a) the ICC makes a request for assistance; and
-- (b) the ICC has not previously made a final determination on whether or not article [98(1)](#DLM66061) of the Statute applies to that request; and
-- (c) a request is made to the ICC to determine whether or not article [98(1)](#DLM66061) applies to the request for surrender.
+- (b) the ICC has not previously made a final determination on whether or not [article 98(1)](#DLM66061) of the Statute applies to that request; and
+- (c) a request is made to the ICC to determine whether or not [article 98(1)](#DLM66061) applies to the request for surrender.
 
 (3) If this subsection applies, the Minister may postpone the request for assistance until the ICC advises whether or not it wishes to proceed with the request for assistance.
 
@@ -2302,7 +2289,7 @@ Statute, articles [90](#DLM66053), [93(9)(a)](#DLM66056)
 
 (5) If the ICC advises that it intends to proceed with the request for assistance, and there is no other ground for refusing or postponing the request, the request must continue to be dealt with under this Part.
 
-Statute, article [98(1)](#DLM66061)
+Statute, [article 98(1)](#DLM66061)
 
 ### Miscellaneous
 
@@ -2310,27 +2297,27 @@ Statute, article [98(1)](#DLM66061)
 
 #### 121 Effect of authority to proceed
 
-At any time before a formal response is sent to the ICC, the Attorney-General may decide that a request by the ICC for assistance to which this Part applies will be refused or the execution of the request postponed, on a ground specified in section [114](#DLM64920) or section [115](#DLM64921), even if the Attorney-General has previously given authority for the request to proceed.
+At any time before a formal response is sent to the ICC, the Attorney-General may decide that a request by the ICC for assistance to which this Part applies will be refused or the execution of the request postponed, on a ground specified in [section 114](#DLM64920) or [section 115](#DLM64921), even if the Attorney-General has previously given authority for the request to proceed.
 
 <a id="DLM64929"></a>
 
 #### 122 Request may relate to assistance sought by defence
 
-To avoid doubt, if the ICC makes a request under Part [9](#DLM66048) of the Statute to assist a defendant in the preparation of his or her defence, that request must be dealt with in the same manner as a request for assistance of a similar type, to assist the Prosecutor.
+To avoid doubt, if the ICC makes a request under [Part 9](#DLM66048) of the Statute to assist a defendant in the preparation of his or her defence, that request must be dealt with in the same manner as a request for assistance of a similar type, to assist the Prosecutor.
 
-Statute, article [57(3)(b)](#DLM66016)
+Statute, [article 57(3)(b)](#DLM66016)
 
 <a id="DLM64930"></a>
 
 #### 123 Execution of request by Prosecutor
 
-(1) The Prosecutor may execute a request that does not involve any compulsory measures on New Zealand territory in the circumstances specified in article [99(4)](#DLM66062) of the Statute.
+(1) The Prosecutor may execute a request that does not involve any compulsory measures on New Zealand territory in the circumstances specified in [article 99(4)](#DLM66062) of the Statute.
 
-(2) If the Attorney-General identifies difficulties with the execution of a request to which article [99(4)(b)](#DLM66062) of the Statute relates, the Attorney-General must, without delay, consult with the ICC in order to resolve the matter.
+(2) If the Attorney-General identifies difficulties with the execution of a request to which [article 99(4)(b)](#DLM66062) of the Statute relates, the Attorney-General must, without delay, consult with the ICC in order to resolve the matter.
 
-(3) The provisions of this Act and the Statute, allowing a person heard or examined by the ICC under article [72](#DLM66032) of the Statute to invoke restrictions designed to prevent disclosure of confidential information connected with national security, apply to the execution of requests for assistance under article [99](#DLM66062) of the Statute.
+(3) The provisions of this Act and the Statute, allowing a person heard or examined by the ICC under [article 72](#DLM66032) of the Statute to invoke restrictions designed to prevent disclosure of confidential information connected with national security, apply to the execution of requests for assistance under [article 99](#DLM66062) of the Statute.
 
-Statute, article [99(4)](#DLM66062) and [(5)](#DLM66062)
+Statute, [article 99(4)](#DLM66062) and (5)
 
 <a id="DLM64931"></a>
 
@@ -2345,8 +2332,8 @@ Statute, article [99(4)](#DLM66062) and [(5)](#DLM66062)
 (1) This section applies if—
 
 - (a) the ICC—
-  - (i) makes an order under article [75](#DLM66035) of the Statute requiring reparation; and
-  - (ii) requests that the order be enforced in accordance with article [109](#DLM66073) of the Statute; and
+  - (i) makes an order under [article 75](#DLM66035) of the Statute requiring reparation; and
+  - (ii) requests that the order be enforced in accordance with [article 109](#DLM66073) of the Statute; and
 - (b) neither the conviction in respect of which the order was imposed nor the order requiring reparation is subject to further appeal.
 
 (2) The Attorney-General may give authority for the request to proceed if he or she is satisfied that the order—
@@ -2358,30 +2345,30 @@ Statute, article [99(4)](#DLM66062) and [(5)](#DLM66062)
 
 - (a) the Attorney-General must refer the request to the appropriate New Zealand agency; and
 - (b) that agency must, without delay,—
-  - (i) in a case where the order requires a monetary payment, take such steps as are necessary to enforce the order as if it were a sentence of reparation imposed under section [32](../2002/9-sentencing-act-2002.md#DLM135596) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341); or
-  - (ii) in a case where the order requires the restitution of assets, property or other tangible items, take such steps as are necessary to enforce the order as if it were an order for the restitution of property made under section [404(1)](../1961/43-crimes-act-1961.md#DLM332179) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381); or
-  - (iii) in a case where the order requires another remedy, take such steps as are necessary to enforce the order as if it were enforceable under Part [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules; and
+  - (i) in a case where the order requires a monetary payment, take such steps as are necessary to enforce the order as if it were a sentence of reparation imposed under [section 32](../2002/9-sentencing-act-2002.md#DLM135596) of the Sentencing Act 2002; or
+  - (ii) in a case where the order requires the restitution of assets, property or other tangible items, take such steps as are necessary to enforce the order as if it were an order for the restitution of property made under [section 404(1)](../1961/43-crimes-act-1961.md#DLM332179) of the Crimes Act 1961; or
+  - (iii) in a case where the order requires another remedy, take such steps as are necessary to enforce the order as if it were enforceable under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules; and
 - (c) that agency must, without delay, make such report to the Attorney-General on the results of any action taken as it considers to be appropriate in the circumstances.
 
 (4) For the purposes of this section,—
 
-- (a) section [145](../2002/9-sentencing-act-2002.md#DLM136879) of the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) and Part [3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (which relate, respectively, to the enforcement of a sentence of reparation and the enforcement of fines) apply with any necessary modifications to an order of the ICC for monetary payment as if it were an order of the District Court made in summary proceedings; and
-- (b) Part [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules apply, with any necessary modifications, to an order referred to in subsection [(3)(b)(iii)](#DLM64933).
+- (a) [section 145](../2002/9-sentencing-act-2002.md#DLM136879) of the Sentencing Act 2002 and [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 (which relate, respectively, to the enforcement of a sentence of reparation and the enforcement of fines) apply with any necessary modifications to an order of the ICC for monetary payment as if it were an order of the District Court made in summary proceedings; and
+- (b) [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules apply, with any necessary modifications, to an order referred to in subsection (3)(b)(iii).
 
-(5) Despite subsection [(4)](#DLM64933), an order may not be made under Part [3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)—
+(5) Despite subsection (4), an order may not be made under [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957—
 
 - (a) imposing a sentence for non-payment of an order of the ICC requiring monetary payment; or
-- (b) modifying an order of the ICC made under article [75](#DLM66035) of the Statute, without the prior agreement of the ICC; or
+- (b) modifying an order of the ICC made under [article 75](#DLM66035) of the Statute, without the prior agreement of the ICC; or
 - (c) remitting or directing that no further steps be taken to enforce all or any part of a sum of money due under an order made by the ICC, without the prior agreement of the ICC.
 
-(6) Nothing in this section limits or affects the provision of other types of assistance to the ICC in relation to an order made under article [75](#DLM66035) of the Statute.
+(6) Nothing in this section limits or affects the provision of other types of assistance to the ICC in relation to an order made under [article 75](#DLM66035) of the Statute.
 
-Statute, articles [75(5)](#DLM66035) and [(6)](#DLM66035), [109(1)](#DLM66073)
+Statute, [articles 75(5)](#DLM66035) and (6), [109(1)](#DLM66073)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3)(b)(i) was amended, as from 30 June 2002 by section 186 Sentencing Act 2002 (2002 No 9) by substituting the words “section 32 of the Sentencing Act 2002” for the words “section 22 of the Criminal Justice Act 1985”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
-- Subsection (4)(1) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9) by substituting the words “section 145 of the Sentencing Act 2002” for the words “section 25 of the Criminal Justice Act 1985”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+- Section 124(3)(b)(i): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 124(4)(a): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 
 </details>
 
@@ -2392,8 +2379,8 @@ Statute, articles [75(5)](#DLM66035) and [(6)](#DLM66035), [109(1)](#DLM66073)
 (1) This section applies if—
 
 - (a) the ICC—
-  - (i) orders payment of a fine under article [77(2)(a)](#DLM66038) of the Statute; and
-  - (ii) requests that the order be enforced in accordance with article [109](#DLM66073) of the Statute; and
+  - (i) orders payment of a fine under [article 77(2)(a)](#DLM66038) of the Statute; and
+  - (ii) requests that the order be enforced in accordance with [article 109](#DLM66073) of the Statute; and
 - (b) neither the conviction in respect of which the order was imposed nor the order for payment of a fine is subject to further appeal.
 
 (2) The Attorney-General may give authority for the request to proceed if the Attorney-General is satisfied that the order—
@@ -2408,21 +2395,21 @@ Statute, articles [75(5)](#DLM66035) and [(6)](#DLM66035), [109(1)](#DLM66073)
   - (i) take such steps as are necessary to enforce the order as if it were a fine imposed on conviction; and
   - (ii) make such report to the Attorney-General on the results of any action taken as it considers to be appropriate in the circumstances.
 
-(4) For the purposes of this section, Part [3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (which relates to the enforcement of fines) applies, with any necessary modifications, to a fine imposed by the ICC.
+(4) For the purposes of this section, [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 (which relates to the enforcement of fines) applies, with any necessary modifications, to a fine imposed by the ICC.
 
-(5) Despite subsection [(4)](#DLM64936), an order may not be made under Part [3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)—
+(5) Despite subsection (4), an order may not be made under [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957—
 
 - (a) imposing a sentence for non-payment of a fine imposed by the ICC; or
 - (b) modifying an order of the ICC for payment of a fine, without the prior agreement of the ICC; or
 - (c) remitting or directing that no further steps be taken to enforce all or any part of a fine payable under an order made by the ICC, without the prior agreement of the ICC.
 
-(6) Nothing in this section limits or affects the provision of other types of assistance to the ICC in relation to a penalty imposed under article [77](#DLM66038) of the Statute.
+(6) Nothing in this section limits or affects the provision of other types of assistance to the ICC in relation to a penalty imposed under [article 77](#DLM66038) of the Statute.
 
-Statute, articles [77(2)(a)](#DLM66038), [109(1)](#DLM66073)
+Statute,[articles 77(2)(a)](#DLM66038), [109(1)](#DLM66073)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3)(b)(i) was amended, as from 30 June 2002, by section [186](../2002/9-sentencing-act-2002.md#DLM137267) Sentencing Act 2002 (2002 No 9) by omitting the words “under section 26 of the Criminal Justice Act 1985”. *See* sections [148 to 160](../2002/9-sentencing-act-2002.md#DLM136897) of that Act for the transitional and savings provisions. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131759) [Sentencing Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md#DLM131754) (SR 2002/176).
+- Section 125(3)(b)(i): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 
 </details>
 
@@ -2435,15 +2422,15 @@ Statute, articles [77(2)(a)](#DLM66038), [109(1)](#DLM66073)
 (1) This section applies if—
 
 - (a) the ICC—
-  - (i) makes an order under article [77(2)(b)](#DLM66038) of the Statute for the forfeiture of tainted property; and
-  - (ii) requests assistance under article [109(1)](#DLM66073) of the Statute to enforce the forfeiture order; and
+  - (i) makes an order under [article 77(2)(b)](#DLM66038) of the Statute for the forfeiture of tainted property; and
+  - (ii) requests assistance under [article 109(1)](#DLM66073) of the Statute to enforce the forfeiture order; and
 - (b) neither the conviction in respect of which the order was imposed nor the forfeiture order is subject to further appeal.
 
-(2) The Attorney-General may give authority for the request to proceed if the Attorney-General is satisfied that the order is of a kind that can be enforced in the manner provided in sections [127 to 131](#DLM64940).
+(2) The Attorney-General may give authority for the request to proceed if the Attorney-General is satisfied that the order is of a kind that can be enforced in the manner provided in [sections 127 to 131](#DLM64940).
 
-(3) If the Attorney-General gives authority for the request to proceed, the Attorney-General must refer the request to the Solicitor-General for registration of the forfeiture order in the manner provided in sections [127 to 129](#DLM64940).
+(3) If the Attorney-General gives authority for the request to proceed, the Attorney-General must refer the request to the Solicitor-General for registration of the forfeiture order in the manner provided in [sections 127 to 129](#DLM64940).
 
-[1992 No 86](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) s [54](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274473); Statute, articles [77(2)(b)](#DLM66038), [109(1)](#DLM66073)
+1992 No 86 [s 54](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274473); Statute, [articles 77(2)(b)](#DLM66038), [109(1)](#DLM66073)
 
 <a id="DLM64940"></a>
 
@@ -2451,7 +2438,7 @@ Statute, articles [77(2)(a)](#DLM66038), [109(1)](#DLM66073)
 
 (1) The Solicitor-General may apply to the High Court for the registration of a forfeiture order or an amendment to such an order.
 
-(2) On an application under subsection [(1)](#DLM64940), the Court must register the order or the amendment to the order under section [128](#DLM64941) if it is satisfied that the order or amendment to the order is in force.
+(2) On an application under subsection (1), the Court must register the order or the amendment to the order under [section 128](#DLM64941) if it is satisfied that the order or amendment to the order is in force.
 
 <a id="DLM64941"></a>
 
@@ -2460,9 +2447,9 @@ Statute, articles [77(2)(a)](#DLM66038), [109(1)](#DLM66073)
 (1) A forfeiture order, or an amendment to such an order, must be registered in the High Court by the registration in accordance with the prescribed procedure, if any, of—
 
 - (a) a copy of the order or amendment sealed by the ICC; or
-- (b) a copy of the order or amendment authenticated in accordance with subsection [(2)](#DLM64941).
+- (b) a copy of the order or amendment authenticated in accordance with subsection (2).
 
-(2) A document is authenticated for the purposes of subsection [(1)(b)](#DLM64941) if it purports to be—
+(2) A document is authenticated for the purposes of subsection (1)(b) if it purports to be—
 
 - (a) signed or certified by a Judge, the Registrar, the Deputy Registrar, or a member of the staff of the ICC; or
 - (b) authenticated in any other manner authorised by the Statute or the Rules.
@@ -2471,44 +2458,44 @@ Statute, articles [77(2)(a)](#DLM66038), [109(1)](#DLM66073)
 
 (4) A facsimile copy of a sealed or authenticated copy of an order or an amendment of an order has the same effect, for the purposes of this Act and of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md), as the sealed or authenticated copy that is not a facsimile.
 
-(5) Despite subsection [(4)](#DLM64941), registration effected by means of a facsimile copy ceases to have effect on the expiry of the period of 21 days commencing on the date of registration unless, before the expiry of that period, the sealed or authenticated copy is registered.
+(5) Despite subsection (4), registration effected by means of a facsimile copy ceases to have effect on the expiry of the period of 21 days commencing on the date of registration unless, before the expiry of that period, the sealed or authenticated copy is registered.
 
 <a id="DLM64942"></a>
 
 #### 129 Notice of registration of order
 
-If the High Court registers an order under section [128](#DLM64941), the Court may direct the Solicitor-General to do either or both of the following:
+If the High Court registers an order under [section 128](#DLM64941), the Court may direct the Solicitor-General to do either or both of the following:
 
 - (a) give notice of the registration, in the manner and within the time the Court considers appropriate, to such persons (other than a person convicted of an offence in respect of which the order was made) as the Court has reason to believe may have an interest in the property:
 - (b) publish notice of the registration in the manner and within the time the Court considers appropriate.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [42(4)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365921)
+1995 No 27 [s 42(4)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365921)
 
 <a id="DLM64943"></a>
 
 #### 130 Effect of registration of order
 
-(1) A forfeiture order registered under section [128](#DLM64941) has effect and may be enforced as if it were a forfeiture order—
+(1) A forfeiture order registered under [section 128](#DLM64941) has effect and may be enforced as if it were a forfeiture order—
 
 - (a) made by the High Court under the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md); and
 - (b) entered on the date of registration.
 
-(2) Subsection [(1)](#DLM64943) applies subject to sections [132](#DLM64945) and [133](#DLM64946).
+(2) Subsection (1) applies subject to [sections 132](#DLM64945) and [133](#DLM64946).
 
-(3) If a forfeiture order is registered under section [128](#DLM64941),—
+(3) If a forfeiture order is registered under [section 128](#DLM64941),—
 
-- (a) Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) (other than sections [15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md), [16(4) to (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md), and [17 to 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)), so far as is applicable and with any necessary modifications, applies in relation to the order; and
+- (a) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991 (other than [sections 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md), [16(4) to (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md), and [17 to 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)), so far as is applicable and with any necessary modifications, applies in relation to the order; and
 - (b) the property must be disposed of, or otherwise dealt with, in accordance with the order of, or directions given by, the ICC and the Attorney-General may give such directions as may be necessary to give effect to that order or those directions; and
 - (c) if, for any reason, the Attorney-General is not able to dispose of the property in accordance with the ICC's order or directions, the Attorney-General may, after consulting with the ICC, arrange for the property to be transferred to the person in whom it was vested immediately before the forfeiture order was made.
 
-(4) A restraining order registered in accordance with section [112(2)](#DLM64916) has effect, and may be enforced, as if it were a restraining order—
+(4) A restraining order registered in accordance with [section 112(2)](#DLM64916) has effect, and may be enforced, as if it were a restraining order—
 
 - (a) made by the High Court under the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md); and
 - (b) entered on the date of registration.
 
-(5) Subsection [(4)](#DLM64943) applies subject to section [66B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md).
+(5) Subsection (4) applies subject to [section 66B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991.
 
-[1991 No 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) s [23A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md); [1992 No 86](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) s [57(1)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274478) and [(3)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274478)
+1991 No 120 [s 23A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md); 1992 No 86 [s 57(1)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274478) and (3)
 
 <a id="DLM64944"></a>
 
@@ -2519,36 +2506,36 @@ If the High Court registers an order under section [128](#DLM64941), the Court m
 - (a) the value specified by the ICC as the value of the tainted property ordered by the ICC to be forfeited; or
 - (b) if the ICC has not specified the value of the tainted property, the value that, in the opinion of the Attorney-General, is the value of the tainted property ordered by the ICC to be forfeited.
 
-(2) In a case to which subsection [(1)](#DLM64944) applies, the forfeiture order is to be treated as a pecuniary penalty order for the equivalent amount and may be enforced accordingly as if it were a pecuniary penalty order—
+(2) In a case to which subsection (1) applies, the forfeiture order is to be treated as a pecuniary penalty order for the equivalent amount and may be enforced accordingly as if it were a pecuniary penalty order—
 
 - (a) made by the High Court under the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md); and
 - (b) entered on the date of registration.
 
-Statute, article [109(2)](#DLM66073)
+Statute, [article 109(2)](#DLM66073)
 
 <a id="DLM64945"></a>
 
 #### 132 Third parties may apply for relief
 
-(1) If a forfeiture order is registered under section [128](#DLM64941), a person (other than a person convicted of an offence in respect of which the order was made) who claims an interest in any of the property to which the order relates may apply to the High Court for an order under section [133](#DLM64946).
+(1) If a forfeiture order is registered under [section 128](#DLM64941), a person (other than a person convicted of an offence in respect of which the order was made) who claims an interest in any of the property to which the order relates may apply to the High Court for an order under [section 133](#DLM64946).
 
-(2) A person on whom notice of the hearing of the ICC held in connection with the making of the forfeiture order was served, or who appeared at the hearing, may not make an application under subsection [(1)](#DLM64945) without the leave of the High Court.
+(2) A person on whom notice of the hearing of the ICC held in connection with the making of the forfeiture order was served, or who appeared at the hearing, may not make an application under subsection (1) without the leave of the High Court.
 
-(3) The High Court must not grant leave under subsection [(2)](#DLM64945) unless it is satisfied that—
+(3) The High Court must not grant leave under subsection (2) unless it is satisfied that—
 
 - (a) the applicant had good reason for failing to attend the hearing held by the ICC in connection with the making of the forfeiture order; or
-- (b) evidence proposed to be adduced by the applicant in connection with the application under subsection [(1)](#DLM64945) was not reasonably available to the applicant at the time of the hearing of the ICC; or
+- (b) evidence proposed to be adduced by the applicant in connection with the application under subsection (1) was not reasonably available to the applicant at the time of the hearing of the ICC; or
 - (c) there are special reasons justifying the grant of leave.
 
-(4) An application under subsection [(1)](#DLM64945) must be made before the expiry of the period of 2 months beginning on the date on which the forfeiture order is registered in the High Court.
+(4) An application under subsection (1) must be made before the expiry of the period of 2 months beginning on the date on which the forfeiture order is registered in the High Court.
 
-(5) Despite subsection [(4)](#DLM64945), the High Court may grant a person leave to make an application under subsection [(1)](#DLM64945) after the expiry of the period referred to in subsection [(4)](#DLM64945) if it is satisfied that the person's failure to apply within that period was not owing to any neglect on the person's part.
+(5) Despite subsection (4), the High Court may grant a person leave to make an application under subsection (1) after the expiry of the period referred to in subsection (4) if it is satisfied that the person's failure to apply within that period was not owing to any neglect on the person's part.
 
-(6) A person who makes an application under subsection [(1)](#DLM64945) must serve notice of the application on the Solicitor-General, who must be a party to any proceedings on the application.
+(6) A person who makes an application under subsection (1) must serve notice of the application on the Solicitor-General, who must be a party to any proceedings on the application.
 
-(7) This section and section [133](#DLM64946) apply subject to any contrary provision in the Statute or the Rules.
+(7) This section and [section 133](#DLM64946) apply subject to any contrary provision in the Statute or the Rules.
 
-[1991 No 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) s [23C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md); [1992 No 86](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) s [57(1)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274478) and [(3)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274478); Statute, articles [77(2)(b)](#DLM66038), [109(1)](#DLM66073)
+1991 No 120 [s 23C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md); 1992 No 86 [s 57(1)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274478) and (3); Statute, [articles 77(2)(b)](#DLM66038), [109(1)](#DLM66073)
 
 <a id="DLM64946"></a>
 
@@ -2566,31 +2553,31 @@ Statute, article [109(2)](#DLM66073)
   - (i) directing that the interest be transferred to the applicant; or
   - (ii) declaring that payment be made to the applicant of an amount equal to the value of the interest declared by the Court.
 
-(3) Despite subsection [(2)](#DLM64946), the Court may, if it thinks fit, refuse to make an order under that subsection if it is satisfied that—
+(3) Despite subsection (2), the Court may, if it thinks fit, refuse to make an order under that subsection if it is satisfied that—
 
 - (a) the applicant was, in any respect, involved in the commission of the offence in respect of which the order was made; or
 - (b) although the applicant acquired the interest at the time of or after the commission of the offence, it was not acquired in good faith and for value.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [46](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365925)
+1995 No 27 [s 46](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365925)
 
 <a id="DLM64947"></a>
 
 #### 134 Cancellation of registration of order
 
-(1) If a forfeiture order has been registered under section [128](#DLM64941), the Attorney-General may direct the Solicitor-General to apply to the High Court for cancellation of the registration.
+(1) If a forfeiture order has been registered under [section 128](#DLM64941), the Attorney-General may direct the Solicitor-General to apply to the High Court for cancellation of the registration.
 
-(2) Without limiting the generality of subsection [(1)](#DLM64947), the Attorney-General may give a direction under that subsection in relation to a forfeiture order if—
+(2) Without limiting the generality of subsection (1), the Attorney-General may give a direction under that subsection in relation to a forfeiture order if—
 
 - (a) the order has, since its registration in New Zealand, ceased to have effect; or
-- (b) the order was registered in contravention of section [126](#DLM64939); or
+- (b) the order was registered in contravention of [section 126](#DLM64939); or
 - (c) the Attorney-General considers that cancellation is appropriate having regard to the arrangements in force with the ICC in relation to the enforcement of orders of that kind; or
 - (d) the ICC so requests.
 
-(3) If, in accordance with a direction given under subsection [(1)](#DLM64947), the Solicitor-General applies to the High Court for cancellation of the registration of a forfeiture order, the Court must cancel the registration accordingly.
+(3) If, in accordance with a direction given under subsection (1), the Solicitor-General applies to the High Court for cancellation of the registration of a forfeiture order, the Court must cancel the registration accordingly.
 
-(4) If, under the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md), a forfeiture order registered under section [128](#DLM64941) of this Act is discharged (in whole or in part) or is revoked, that discharge or revocation constitutes a ground for an application for cancellation of the order under this section.
+(4) If, under the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md), a forfeiture order registered under [section 128](#DLM64941) of this Act is discharged (in whole or in part) or is revoked, that discharge or revocation constitutes a ground for an application for cancellation of the order under this section.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [47](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365926)
+1995 No 27 [s 47](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365926)
 
 ### Transfer of money or property recovered under this Part
 
@@ -2600,12 +2587,12 @@ Statute, article [109(2)](#DLM66073)
 
 (1) Any money or property, including the proceeds of sale of property, recovered as a result of the enforcement under this Part of an order of the ICC must be transferred to the ICC.
 
-(2) Subsection [(1)](#DLM64949) applies—
+(2) Subsection (1) applies—
 
-- (a) subject to section [130(3)(b)](#DLM64943) and [(3)(c)](#DLM64943); but
+- (a) subject to [section 130(3)(b)](#DLM64943) and (3)(c); but
 - (b) despite any other provision in this Part or in any other Act.
 
-Statute, articles [75(5)](#DLM66035), [109(3)](#DLM66073)
+Statute, [articles 75(5)](#DLM66035), [109(3)](#DLM66073)
 
 <a id="DLM64950"></a>
 
@@ -2617,66 +2604,66 @@ Statute, articles [75(5)](#DLM66035), [109(3)](#DLM66073)
 
 #### 136 Transit by person being surrendered or transferred to ICC
 
-(1) This section and sections [137](#DLM64954), [138](#DLM64955), and [150 to 156](#DLM64975) apply to a person (the **transferee**) who—
+(1) This section and [sections 137](#DLM64954), [138](#DLM64955), and [150 to 156](#DLM64975) apply to a person (the **transferee**) who—
 
-- (a) is being surrendered to the ICC by another State under article [89](#DLM66052) of the Statute; or
-- (b) is a person to whom article [93(7)](#DLM66056) of the Statute applies, and is being temporarily transferred to the ICC by another State; or
+- (a) is being surrendered to the ICC by another State under [article 89](#DLM66052) of the Statute; or
+- (b) is a person to whom [article 93(7)](#DLM66056) of the Statute applies, and is being temporarily transferred to the ICC by another State; or
 - (c) is a person sentenced to imprisonment by the ICC and who is being transferred to or from the ICC, or between States, in connection with that sentence.
 
 (2) The transferee may be transported through New Zealand for the purpose of being surrendered or transferred to the ICC or to another State, as the case may be.
 
-(3) Before the transferee is transported through New Zealand under subsection [(2)](#DLM64952), the ICC must first transmit a request for transit in accordance with article [87](#DLM66050) of the Statute that contains the following information and documents:
+(3) Before the transferee is transported through New Zealand under subsection (2), the ICC must first transmit a request for transit in accordance with [article 87](#DLM66050) of the Statute that contains the following information and documents:
 
 - (a) a description of the transferee:
-- (b) in the case of a person described in subsection [(1)(a)](#DLM64952),—
+- (b) in the case of a person described in subsection (1)(a),—
   - (i) a brief statement of the facts of the case and their legal characterisation; and
   - (ii) a copy of the warrant for arrest and surrender:
-- (c) in the case of a person described in subsection [(1)(b)](#DLM64952), such information as the Minister may request about the reasons for the temporary transfer.
+- (c) in the case of a person described in subsection (1)(b), such information as the Minister may request about the reasons for the temporary transfer.
 
-(4) Despite subsection [(3)](#DLM64952), the Minister must not refuse a request for transit unless the Minister considers that transit through New Zealand would impede or delay the surrender or transfer of the transferee.
+(4) Despite subsection (3), the Minister must not refuse a request for transit unless the Minister considers that transit through New Zealand would impede or delay the surrender or transfer of the transferee.
 
-(5) Despite subsection [(3)](#DLM64952), no authorisation for transit is required if the transferee is transported by air and no landing is scheduled on New Zealand territory.
+(5) Despite subsection (3), no authorisation for transit is required if the transferee is transported by air and no landing is scheduled on New Zealand territory.
 
-(6) If an unscheduled landing occurs on New Zealand territory, the Minister may require the ICC to submit a request for transit of the transferee under subsection [(3)](#DLM64952) as soon as is reasonably practicable.
+(6) If an unscheduled landing occurs on New Zealand territory, the Minister may require the ICC to submit a request for transit of the transferee under subsection (3) as soon as is reasonably practicable.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [90(1)](../1999/55-extradition-act-1999.md#DLM26779) and [(2)](../1999/55-extradition-act-1999.md#DLM26779); [1992 No 86](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) s [42](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274453); Statute, articles [89(3)](#DLM66052), [93(1)(f)](#DLM66056) and [(7)](#DLM66056)
+1999 No 55 [s 90(1)](../1999/55-extradition-act-1999.md#DLM26779) and (2); 1992 No 86 [s 42](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274453); Statute, [articles 89(3)](#DLM66052), [93(1)(f)](#DLM66056) and (7)
 
 <a id="DLM64954"></a>
 
 #### 137 Transferee to be held in custody
 
-(1) The transferee must, during the period of transit, be detained in custody in accordance with subsection [(2)](#DLM64954).
+(1) The transferee must, during the period of transit, be detained in custody in accordance with subsection (2).
 
 (2) If the aircraft or ship that transports a transferee lands or calls at any place in New Zealand,—
 
 - (a) the person holding the transferee in custody before the landing or call is made may hold the transferee in his or her custody or in police custody for a period not exceeding 96 hours; and
 - (b) a District Court may, on the application of a member of the police, order that the transferee be held in custody for such further period or periods as the Court considers reasonably necessary to facilitate the transportation of the transferee to the ICC or to another State, as the case may be.
 
-(3) If an unscheduled landing occurs and the ICC is required under section [136(6)](#DLM64952) to submit a request for transit, the transferee must be held in custody under subsection [(2)](#DLM64954).
+(3) If an unscheduled landing occurs and the ICC is required under [section 136(6)](#DLM64952) to submit a request for transit, the transferee must be held in custody under subsection (2).
 
-(4) If subsection [(3)](#DLM64954) applies, the period of detention of the transferee may not be extended beyond 96 hours from the time of the unscheduled landing, unless the request for transit from the ICC is received within that time.
+(4) If subsection (3) applies, the period of detention of the transferee may not be extended beyond 96 hours from the time of the unscheduled landing, unless the request for transit from the ICC is received within that time.
 
-(5) If a District Court orders, under subsection [(2)(b)](#DLM64954), that a transferee be held in custody, the transferee may be detained in a prison or any other place in which a person could be detained under section [42](#DLM64413).
+(5) If a District Court orders, under subsection (2)(b), that a transferee be held in custody, the transferee may be detained in a prison or any other place in which a person could be detained under [section 42](#DLM64413).
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [90(4)](../1999/55-extradition-act-1999.md#DLM26779); Statute, article [89(3)](#DLM66052)
+1999 No 55 [s 90(4)](../1999/55-extradition-act-1999.md#DLM26779); Statute, [article 89(3)](#DLM66052)
 
 <a id="DLM64955"></a>
 
 #### 138 Minister must make removal order or issue certificate
 
-(1) If a transferee is not removed before or at the expiry of all periods of custody under section [137(2)](#DLM64954), the Minister must either—
+(1) If a transferee is not removed before or at the expiry of all periods of custody under [section 137(2)](#DLM64954), the Minister must either—
 
-- (a) make a removal order under section [153](#DLM64978); or
-- (b) issue a certificate under section [150](#DLM64975) giving the transferee temporary authority to remain in New Zealand.
+- (a) make a removal order under [section 153](#DLM64978); or
+- (b) issue a certificate under [section 150](#DLM64975) giving the transferee temporary authority to remain in New Zealand.
 
-(2) Despite subsection [(1)](#DLM64955), no removal order may be made under section [153](#DLM64978) unless—
+(2) Despite subsection (1), no removal order may be made under [section 153](#DLM64978) unless—
 
 - (a) the Minister first consults with the ICC; and
 - (b) it is not possible for the Minister and the ICC to reach agreement relating to the prompt removal of the transferee.
 
-(3) The Minister may not issue the certificate referred to in subsection [(1)(b)](#DLM64955) unless the Minister is satisfied that, because of the special circumstances of the transferee, it would be inappropriate to make a removal order.
+(3) The Minister may not issue the certificate referred to in subsection (1)(b) unless the Minister is satisfied that, because of the special circumstances of the transferee, it would be inappropriate to make a removal order.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [93(1)](../1999/55-extradition-act-1999.md#DLM26782)
+1999 No 55 [s 93(1)](../1999/55-extradition-act-1999.md#DLM26782)
 
 ### Enforcement of sentences in New Zealand
 
@@ -2686,34 +2673,34 @@ Statute, articles [75(5)](#DLM66035), [109(3)](#DLM66073)
 
 (1) The Minister may advise the ICC that New Zealand is willing to allow persons who are ICC prisoners as a result of being sentenced to imprisonment by the ICC to serve those sentences in New Zealand, subject to any specified conditions.
 
-(2) If advice is given under subsection [(1)](#DLM64957), the Minister may, at any time, advise the ICC—
+(2) If advice is given under subsection (1), the Minister may, at any time, advise the ICC—
 
 - (a) of further conditions that New Zealand wishes to impose in relation to the serving of sentences in New Zealand by ICC prisoners; or
-- (b) that it wishes to withdraw a condition referred to in subsection [(1)](#DLM64957) or paragraph [(a)](#DLM64957).
+- (b) that it wishes to withdraw a condition referred to in subsection (1) or paragraph (a).
 
-(3) Before providing advice under subsection [(1)](#DLM64957) or subsection [(2)](#DLM64957), the Minister must consult with—
+(3) Before providing advice under subsection (1) or subsection (2), the Minister must consult with—
 
 - (a) the Commissioner of Police; and
 - (b) the chief executive of the Department of Corrections; and
 - (c) the chief executive of the Department of Labour.
 
-(4) If advice is given under subsection [(1)](#DLM64957), the Minister may, at any time, advise the ICC that New Zealand is no longer willing to allow ICC prisoners to serve their sentences in New Zealand.
+(4) If advice is given under subsection (1), the Minister may, at any time, advise the ICC that New Zealand is no longer willing to allow ICC prisoners to serve their sentences in New Zealand.
 
-(5) Any advice given under subsection [(4)](#DLM64957) does not affect the enforcement of sentences for which the Minister has accepted the designation of the ICC under section [140(1)(c)](#DLM64958).
+(5) Any advice given under subsection (4) does not affect the enforcement of sentences for which the Minister has accepted the designation of the ICC under [section 140(1)(c)](#DLM64958).
 
-Statute, article [103(1)](#DLM66067) and [(2)](#DLM66067)
+Statute, [article 103(1)](#DLM66067) and (2)
 
 <a id="DLM64958"></a>
 
 #### 140 Request for sentence to be served in New Zealand
 
-(1) This section and sections [141 to 156](#DLM64959) apply if—
+(1) This section and [sections 141 to 156](#DLM64959) apply if—
 
-- (a) the Minister has given advice under section [139(1)](#DLM64957) and has not withdrawn that advice under section [139(4)](#DLM64957); and
+- (a) the Minister has given advice under [section 139(1)](#DLM64957) and has not withdrawn that advice under [section 139(4)](#DLM64957); and
 - (b) the ICC imposes a sentence of imprisonment on a person—
   - (i) convicted of an international crime; or
   - (ii) convicted of an offence against the administration of justice; and
-- (c) the ICC designates New Zealand, under article [103](#DLM66067) of the Statute, as the State in which the sentence is to be served.
+- (c) the ICC designates New Zealand, under [article 103](#DLM66067) of the Statute, as the State in which the sentence is to be served.
 
 (2) If the Minister accepts the designation, the Minister must issue an order for detention in the prescribed form, and forward that order and any information about the person supplied by the ICC to each of the following persons:
 
@@ -2741,22 +2728,23 @@ Statute, article [103(1)](#DLM66067) and [(2)](#DLM66067)
 
 (2) On arrival in New Zealand or, if the person is already in New Zealand when the sentence is imposed, on the imposition of the sentence, the ICC prisoner must be detained in accordance with the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) as if the prisoner had been sentenced to imprisonment under New Zealand law.
 
-(3) Despite subsection [(2)](#DLM64959) and any other enactment,—
+(3) Despite subsection (2) and any other enactment,—
 
 - (a) the ICC prisoner has the right to communicate on a confidential basis with the ICC, without impediment from any person:
 - (b) a Judge of the ICC or a member of the staff of the ICC may visit the ICC prisoner for the purpose of hearing any representations by the prisoner without the presence of any other person, except any representative of the prisoner:
 - (c) the ICC prisoner must not, without the prior agreement of the ICC, be—
-  - (i) temporarily released from custody under section [62](../2004/50-corrections-act-2004.md#DLM295478) of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848); or
-  - (ii) temporarily removed from prison under section [62](../2004/50-corrections-act-2004.md#DLM295478) of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) unless that removal is to a hospital:
-- (d) the Minister must advise the ICC if the ICC prisoner is transferred to a hospital under section [62](../2004/50-corrections-act-2004.md#DLM295478) of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848)
+  - (i) temporarily released from custody under [section 62](../2004/50-corrections-act-2004.md#DLM295478) of the Corrections Act 2004; or
+  - (ii) temporarily removed from prison under [section 62](../2004/50-corrections-act-2004.md#DLM295478) of the Corrections Act 2004 unless that removal is to a hospital:
+- (d) the Minister must advise the ICC if the ICC prisoner is transferred to a hospital under [section 62](../2004/50-corrections-act-2004.md#DLM295478) of the Corrections Act 2004
 
-Statute, articles [106](#DLM66070), [110(1)](#DLM66074)
+Statute, [articles 106](#DLM66070), [110(1)](#DLM66074)
 
 <details><summary>Amendment history</summary>
 
 - Section 141(1)(a): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Subsection (2) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the words “Corrections Act 2004” for the words “Penal Institutions Act 1954”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
-- Subsection (3)(c) and (d) was substituted, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50). *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+- Section 141(2): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 141(3)(c): substituted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 141(3)(d): substituted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -2764,14 +2752,14 @@ Statute, articles [106](#DLM66070), [110(1)](#DLM66074)
 
 #### 142 Order for detention to act as authority for detention
 
-The order for detention issued by the Minister under section [140(2)](#DLM64958) is sufficient authority for the detention of the prisoner to which the notice relates for the purposes of this Part and the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848)—
+The order for detention issued by the Minister under [section 140(2)](#DLM64958) is sufficient authority for the detention of the prisoner to which the notice relates for the purposes of this Part and the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848)—
 
 - (a) until the ICC prisoner completes, or is released from, the sentence or is transferred to another country; and
 - (b) during any further period that the ICC prisoner is required to serve the sentence if the ICC makes an order for recall of the prisoner.
 
 <details><summary>Amendment history</summary>
 
-- Section 142 was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the words “Corrections Act 2004” for the words “Penal Institutions Act 1954”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+- Section 142: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -2779,17 +2767,17 @@ The order for detention issued by the Minister under section [140(2)](#DLM64958)
 
 #### 143 Parole Act 2002 does not apply in certain cases
 
-(1) The administration of a sentence of imprisonment imposed by the ICC that is served in New Zealand, including any decision to release or transfer the ICC prisoner, must be undertaken in accordance with Part [10](#DLM66066) of the Statute and the Rules.
+(1) The administration of a sentence of imprisonment imposed by the ICC that is served in New Zealand, including any decision to release or transfer the ICC prisoner, must be undertaken in accordance with [Part 10](#DLM66066) of the Statute and the Rules.
 
 (2) The [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) does not apply to a sentence of imprisonment imposed by the ICC that is served in New Zealand unless the sentence has been imposed for an offence against the administration of justice.
 
 (3) If, in relation to the administration of a sentence of imprisonment imposed for an offence against the administration of justice that is served in New Zealand by an ICC prisoner, there is any inconsistency between the provisions of the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) and the provisions of the Statute and the Rules, the provisions of the Statute and the Rules prevail.
 
-Statute, articles [106(1)](#DLM66070), [110(1)](#DLM66074) and [(2)](#DLM66074)
+Statute, [articles 106(1)](#DLM66070), [110(1)](#DLM66074) and (2)
 
 <details><summary>Amendment history</summary>
 
-- Section 143 was amended, as from 30 June 2002, by section [125](../2002/10-parole-act-2002.md#DLM140118) Parole Act 2002 (2002 No 10), by substituting the expression “Parole Act 2002” for the expression “Criminal Justice Act 1985” wherever it appears. *See* clause [2](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131767) [Parole Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131762) (SR 2002/177).
+- Section 143: amended, on 30 June 2002, by [section 125](../2002/10-parole-act-2002.md#DLM140118) of the Parole Act 2002 (2002 No 10).
 
 </details>
 
@@ -2797,7 +2785,7 @@ Statute, articles [106(1)](#DLM66070), [110(1)](#DLM66074) and [(2)](#DLM66074)
 
 #### 144 Transfer of prisoner to ICC for review of sentence
 
-(1) This section applies if the ICC, under article [110](#DLM66074) of the Statute, decides to review the sentence of an ICC prisoner who is serving that sentence in New Zealand.
+(1) This section applies if the ICC, under [article 110](#DLM66074) of the Statute, decides to review the sentence of an ICC prisoner who is serving that sentence in New Zealand.
 
 (2) The Minister must direct that the prisoner be transferred to the ICC for the purposes of enabling the ICC to review the prisoner's sentence if the Minister is satisfied that—
 
@@ -2805,19 +2793,19 @@ Statute, articles [106(1)](#DLM66070), [110(1)](#DLM66074) and [(2)](#DLM66074)
 - (b) the ICC has requested the prisoner to appear before it at the review; or
 - (c) the interests of justice require the prisoner's attendance at the ICC.
 
-(3) If the Minister gives a direction under subsection [(2)](#DLM64966), the Minister must forward a notice of the direction to each of the following persons:
+(3) If the Minister gives a direction under subsection (2), the Minister must forward a notice of the direction to each of the following persons:
 
 - (a) the Commissioner of Police:
 - (b) the chief executive of the Department of Corrections:
 - (c) the chief executive of the Department of Labour.
 
-(4) On the giving of a direction under subsection [(2)](#DLM64966), the prisoner may be transported to the ICC and, if necessary, from the ICC in the custody of—
+(4) On the giving of a direction under subsection (2), the prisoner may be transported to the ICC and, if necessary, from the ICC in the custody of—
 
 - (a) a Police employee; or
 - (b) a prison officer; or
 - (c) a person authorised for the purpose by the ICC.
 
-Statute, articles [105(2)](#DLM66069), [110(3)](#DLM66074) and [(5)](#DLM66074)
+Statute, [articles 105(2)](#DLM66069), [110(3)](#DLM66074) and (5)
 
 <details><summary>Amendment history</summary>
 
@@ -2836,12 +2824,12 @@ Statute, articles [105(2)](#DLM66069), [110(3)](#DLM66074) and [(5)](#DLM66074)
 
 (2) The Minister,—
 
-- (a) if subsection [(1)(a)](#DLM64967) applies, must direct that the ICC prisoner be transferred to the ICC:
-- (b) if subsection [(1)(b)](#DLM64967) applies, may direct that the ICC prisoner be transferred to the ICC if the Minister is satisfied that the interests of justice require the prisoner's attendance at the ICC.
+- (a) if subsection (1)(a) applies, must direct that the ICC prisoner be transferred to the ICC:
+- (b) if subsection (1)(b) applies, may direct that the ICC prisoner be transferred to the ICC if the Minister is satisfied that the interests of justice require the prisoner's attendance at the ICC.
 
-(3) If the Minister gives a direction under subsection [(2)](#DLM64967), section [144(3)](#DLM64966) and [(4)](#DLM64966) apply, with any necessary modifications.
+(3) If the Minister gives a direction under subsection (2), [section 144(3)](#DLM64966) and (4) apply, with any necessary modifications.
 
-(4) This section does not apply if the request by the ICC is a request to which section [95(1)](#DLM64488) applies.
+(4) This section does not apply if the request by the ICC is a request to which [section 95(1)](#DLM64488) applies.
 
 <a id="DLM64968"></a>
 
@@ -2853,7 +2841,7 @@ If an ICC prisoner of any nationality is to be transferred from New Zealand to a
 - (b) a prison officer; or
 - (c) a person authorised for the purpose by the ICC.
 
-Statute, article [104(1)](#DLM66068)
+Statute, [article 104(1)](#DLM66068)
 
 <details><summary>Amendment history</summary>
 
@@ -2867,17 +2855,17 @@ Statute, article [104(1)](#DLM66068)
 
 (1) If an ICC prisoner is to complete his or her sentence in New Zealand or to be released at the direction of the ICC while in New Zealand and the prisoner is not a New Zealand citizen, the Minister must, before the date of completion or release, either—
 
-- (a) make a removal order under section [153](#DLM64978); or
-- (b) issue a certificate under section [150](#DLM64975) giving the prisoner temporary authority to remain in New Zealand.
+- (a) make a removal order under [section 153](#DLM64978); or
+- (b) issue a certificate under [section 150](#DLM64975) giving the prisoner temporary authority to remain in New Zealand.
 
-(2) The Minister must not issue the certificate referred to in subsection [(1)(b)](#DLM64969) unless the Minister is satisfied that,—
+(2) The Minister must not issue the certificate referred to in subsection (1)(b) unless the Minister is satisfied that,—
 
 - (a) because of the special circumstances of the ICC prisoner, it would be inappropriate to make a removal order; or
-- (b) it is desirable to issue a certificate under section [150](#DLM64975) in order to facilitate the processing of a request for extradition of the ICC prisoner, or the investigation of an offence, or to enable the prisoner to serve another sentence in New Zealand, or for any other reason in the interests of justice.
+- (b) it is desirable to issue a certificate under [section 150](#DLM64975) in order to facilitate the processing of a request for extradition of the ICC prisoner, or the investigation of an offence, or to enable the prisoner to serve another sentence in New Zealand, or for any other reason in the interests of justice.
 
-(3) This section applies subject to section [148](#DLM64970).
+(3) This section applies subject to [section 148](#DLM64970).
 
-Statute, article [107(1)](#DLM66071)
+Statute, [article 107(1)](#DLM66071)
 
 <a id="DLM64970"></a>
 
@@ -2891,43 +2879,43 @@ Statute, article [107(1)](#DLM66071)
 - (b) be required to remain in New Zealand in order to serve any sentence that the prisoner is liable to serve under New Zealand law; or
 - (c) be required to remain in New Zealand to undergo trial for an offence under New Zealand law.
 
-(2) Despite subsection [(1)](#DLM64970),—
+(2) Despite subsection (1),—
 
-- (a) a person to whom subsection [(1)(a)](#DLM64970) applies may not be extradited to another country without the prior agreement of the ICC:
-- (b) a person to whom subsection [(1)(b)](#DLM64970) or subsection [(1)(c)](#DLM64970) applies may not be required to serve a sentence in New Zealand or to undergo trial for an offence under New Zealand law, as the case may be, that relates to an act or omission that occurred before the designation referred to in section [140(1)(c)](#DLM64958), without the prior agreement of the ICC.
+- (a) a person to whom subsection (1)(a) applies may not be extradited to another country without the prior agreement of the ICC:
+- (b) a person to whom subsection (1)(b) or subsection (1)(c) applies may not be required to serve a sentence in New Zealand or to undergo trial for an offence under New Zealand law, as the case may be, that relates to an act or omission that occurred before the designation referred to in [section 140(1)(c)](#DLM64958), without the prior agreement of the ICC.
 
-(3) Subsection [(2)](#DLM64970) does not apply to a person who—
+(3) Subsection (2) does not apply to a person who—
 
 - (a) remains voluntarily in New Zealand for more than 30 days after the date of completion of, or release from, the sentence imposed by the ICC; or
 - (b) voluntarily returns to New Zealand after having left it.
 
-Statute, articles [107(3)](#DLM66071), [108](#DLM66072)
+Statute, [articles 107(3)](#DLM66071), [108](#DLM66072)
 
 <a id="DLM64971"></a>
 
 #### 149 Extradition of escaped ICC prisoner
 
-(1) Subsection [(2)](#DLM64971) applies if—
+(1) Subsection (2) applies if—
 
 - (a) an ICC prisoner serving a sentence in another State escapes from custody and is located in New Zealand; and
-- (b) the State designated by the ICC as the State of enforcement of the sentence makes a request to New Zealand for extradition in accordance with article [111](#DLM66075) of the Statute.
+- (b) the State designated by the ICC as the State of enforcement of the sentence makes a request to New Zealand for extradition in accordance with [article 111](#DLM66075) of the Statute.
 
 (2) If this subsection applies, the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) applies to a request for extradition—
 
 - (a) with any necessary modifications; and
 - (b) as if the request related to a person who had been convicted of an **extradition offence**, within the meaning of section 2 of that Act.
 
-(3) Subsection [(4)](#DLM64971) applies if—
+(3) Subsection (4) applies if—
 
 - (a) an ICC prisoner serving a sentence in New Zealand escapes from custody and is located in another State; and
-- (b) the Minister wishes to make a request to that State for the person's extradition in accordance with article [111](#DLM66075).
+- (b) the Minister wishes to make a request to that State for the person's extradition in accordance with [article 111](#DLM66075).
 
-(4) If this subsection applies, the Minister may make a request for the prisoner's extradition under Part [6](../1999/55-extradition-act-1999.md#DLM26731) of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) and that Part applies—
+(4) If this subsection applies, the Minister may make a request for the prisoner's extradition under [Part 6](../1999/55-extradition-act-1999.md#DLM26731) of the Extradition Act 1999 and that Part applies—
 
 - (a) with any necessary modifications; and
 - (b) as if the request related to a person who had been convicted of an **extradition offence**, within the meaning of section 2 of that Act.
 
-Statute, article [111](#DLM66075)
+Statute, [article 111](#DLM66075)
 
 ### Certificates and removal orders
 
@@ -2943,41 +2931,41 @@ Statute, article [111](#DLM66075)
 
 (2) The certificate is, while it remains in force, sufficient authority for the person named in the certificate to remain in New Zealand.
 
-(3) If the Minister issues a certificate, the Minister may refer the person's case to the Minister of Immigration for consideration under section [35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) and, in that case, that section applies for the purposes of this section as if the person were a person required to hold a permit under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to be in New Zealand.
+(3) If the Minister issues a certificate, the Minister may refer the person's case to the Minister of Immigration for consideration under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 and, in that case, that section applies for the purposes of this section as if the person were a person required to hold a permit under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to be in New Zealand.
 
-(4) Except as provided in subsection [(3)](#DLM64975), nothing in the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) applies to the person named in the certificate while the certificate is in force.
+(4) Except as provided in subsection (3), nothing in the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) applies to the person named in the certificate while the certificate is in force.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [94(1)-(4)](../1999/55-extradition-act-1999.md#DLM26783)
+1999 No 55 [s 94(1)-(4)](../1999/55-extradition-act-1999.md#DLM26783)
 
 <a id="DLM64976"></a>
 
 #### 151 Cancellation of certificate
 
-The Minister must cancel the certificate issued under section [150](#DLM64975) and make a removal order under section [153](#DLM64978) in respect of a person if,—
+The Minister must cancel the certificate issued under [section 150](#DLM64975) and make a removal order under [section 153](#DLM64978) in respect of a person if,—
 
-- (a) where the Minister referred the person's case to the Minister of Immigration under section [150(3)](#DLM64975),—
+- (a) where the Minister referred the person's case to the Minister of Immigration under [section 150(3)](#DLM64975),—
   - (i) the Minister of Immigration declines to grant a permit under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md); and
   - (ii) there do not appear to the Minister to be any other grounds on which the person should be permitted to remain in New Zealand:
 - (b) in any other case, there do not appear to the Minister to be any other grounds on which the person should be permitted to remain in New Zealand.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [94(5)](../1999/55-extradition-act-1999.md#DLM26783)
+1999 No 55 [s 94(5)](../1999/55-extradition-act-1999.md#DLM26783)
 
 <a id="DLM64977"></a>
 
 #### 152 Further provisions relating to certificate
 
-(1) If a certificate issued under section [150](#DLM64975) orders that a person be taken into custody, the certificate is sufficient authority for a member of the police to arrest the person and take him or her into custody.
+(1) If a certificate issued under [section 150](#DLM64975) orders that a person be taken into custody, the certificate is sufficient authority for a member of the police to arrest the person and take him or her into custody.
 
-(2) A person who is taken into custody under this section must, unless sooner released, be brought before a District Court Judge as soon as possible and, after that, every 21 days while the certificate is in force to determine, in accordance with subsection [(3)](#DLM64977), if the person should be detained in custody or released pending the decisions referred to in section [151](#DLM64976).
+(2) A person who is taken into custody under this section must, unless sooner released, be brought before a District Court Judge as soon as possible and, after that, every 21 days while the certificate is in force to determine, in accordance with subsection (3), if the person should be detained in custody or released pending the decisions referred to in [section 151](#DLM64976).
 
-(3) If a person is brought before a District Court Judge under subsection [(2)](#DLM64977), the Judge may, if the Judge is satisfied that the person is the person named in the certificate,—
+(3) If a person is brought before a District Court Judge under subsection (2), the Judge may, if the Judge is satisfied that the person is the person named in the certificate,—
 
 - (a) issue a warrant for the detention of the person in custody if the Judge is satisfied that, if not detained, the person is likely to abscond; or
 - (b) order the release of the person subject to such conditions, if any, that the Judge thinks fit.
 
-(4) A warrant for the detention of the person issued under subsection [(3)(a)](#DLM64977) may authorise the detention of the person in a prison or any other place in which a person could be detained under section [42](#DLM64413).
+(4) A warrant for the detention of the person issued under subsection (3)(a) may authorise the detention of the person in a prison or any other place in which a person could be detained under [section 42](#DLM64413).
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [95](../1999/55-extradition-act-1999.md#DLM26784)
+1999 No 55 [s 95](../1999/55-extradition-act-1999.md#DLM26784)
 
 <a id="DLM64978"></a>
 
@@ -2995,14 +2983,14 @@ The Minister must cancel the certificate issued under section [150](#DLM64975) a
 
 (3) If the removal order authorises the detention of the person in custody, the person may be detained—
 
-- (a) in a prison, or any other place in which a person could be detained under section [42](#DLM64413); or
+- (a) in a prison, or any other place in which a person could be detained under [section 42](#DLM64413); or
 - (b) at a seaport or airport.
 
 (4) A removal order made under this section continues in force until it is executed or cancelled.
 
 (5) In this section, **personal service**, in relation to a removal order, means personal delivery of the order to the person to whom it relates or, if the person refuses to accept the order, bringing the order to the person's attention.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [96](../1999/55-extradition-act-1999.md#DLM26786)
+1999 No 55 [s 96](../1999/55-extradition-act-1999.md#DLM26786)
 
 <details><summary>Amendment history</summary>
 
@@ -3016,14 +3004,14 @@ The Minister must cancel the certificate issued under section [150](#DLM64975) a
 
 #### 154 Delay in removal
 
-(1) If a person is not able to be conveyed out of New Zealand within 48 hours after service of a removal order issued under section [153](#DLM64978), the person must be brought before a District Court Judge to determine, in accordance with subsection [(2)](#DLM64980), whether the person should be detained in custody or released pending removal from New Zealand.
+(1) If a person is not able to be conveyed out of New Zealand within 48 hours after service of a removal order issued under [section 153](#DLM64978), the person must be brought before a District Court Judge to determine, in accordance with subsection (2), whether the person should be detained in custody or released pending removal from New Zealand.
 
-(2) If a person is brought before a District Court Judge under subsection [(1)](#DLM64980), the Judge may, if the Judge is satisfied that the person is the person named in the order,—
+(2) If a person is brought before a District Court Judge under subsection (1), the Judge may, if the Judge is satisfied that the person is the person named in the order,—
 
 - (a) issue a warrant for the detention of the person in custody if the Judge is satisfied that, if not detained, the person is likely to abscond; or
 - (b) order the release of the person subject to such conditions, if any, that the Judge thinks fit.
 
-(3) A warrant for the detention of the person issued under subsection [(2)(a)](#DLM64980) may authorise the detention of the person in any place specified in section [153(3)](#DLM64978).
+(3) A warrant for the detention of the person issued under subsection (2)(a) may authorise the detention of the person in any place specified in [section 153(3)](#DLM64978).
 
 <a id="DLM64981"></a>
 
@@ -3035,9 +3023,9 @@ A person to whom this Part applies is not required to hold a permit under the [I
 
 #### 156 New Zealand citizens
 
-Nothing in this Part authorises the making of a removal order under section [153](#DLM64978) in respect of a New Zealand citizen.
+Nothing in this Part authorises the making of a removal order under [section 153](#DLM64978) in respect of a New Zealand citizen.
 
-[1999 No 55](../1999/55-extradition-act-1999.md#DLM25627) s [97](../1999/55-extradition-act-1999.md#DLM26788)
+1999 No 55 [s 97](../1999/55-extradition-act-1999.md#DLM26788)
 
 <a id="DLM64983"></a>
 
@@ -3049,19 +3037,19 @@ Nothing in this Part authorises the making of a removal order under section [153
 
 #### 157 National security issues to be dealt with under article 72
 
-If an issue relating to New Zealand's national security interests arises at any stage of any proceedings before the ICC, the issue must be dealt with in the manner provided in article [72](#DLM66032) of the Statute and this Part.
+If an issue relating to New Zealand's national security interests arises at any stage of any proceedings before the ICC, the issue must be dealt with in the manner provided in [article 72](#DLM66032) of the Statute and this Part.
 
-Statute, article [72(1)](#DLM66032) and [(4)](#DLM66032)
+Statute, [article 72(1)](#DLM66032) and (4)
 
 <a id="DLM64986"></a>
 
 #### 158 Part 9 request involving national security
 
-(1) If a request for assistance made under Part [9](#DLM66048) of the Statute appears to concern the production of any documents or disclosure of evidence that would, in the opinion of the Attorney-General, prejudice New Zealand's national security interests, that request must be dealt with in accordance with the process specified in sections [161](#DLM64989) and [162](#DLM64990).
+(1) If a request for assistance made under [Part 9](#DLM66048) of the Statute appears to concern the production of any documents or disclosure of evidence that would, in the opinion of the Attorney-General, prejudice New Zealand's national security interests, that request must be dealt with in accordance with the process specified in [sections 161](#DLM64989) and [162](#DLM64990).
 
 (2) If, having followed the specified process the matter is not able to be resolved, the Attorney-General may refuse the request or decline to authorise the production of the documents or giving of the evidence, as the case may be.
 
-Statute, articles [72(1)](#DLM66032), [93(4)](#DLM66056), [99(5)](#DLM66062)
+Statute, [articles 72(1)](#DLM66032), [93(4)](#DLM66056), [99(5)](#DLM66062)
 
 <a id="DLM64987"></a>
 
@@ -3074,59 +3062,59 @@ Statute, articles [72(1)](#DLM66032), [93(4)](#DLM66056), [99(5)](#DLM66062)
 
 (2) If this section applies, the Attorney-General must determine whether or not he or she is of the opinion that the giving of information or evidence would prejudice New Zealand's national security interests.
 
-(3) If the Attorney-General confirms that he or she is of the opinion that disclosure would prejudice New Zealand's national security interests, the matter must be dealt with in accordance with the process specified in sections [161](#DLM64989) and [162](#DLM64990).
+(3) If the Attorney-General confirms that he or she is of the opinion that disclosure would prejudice New Zealand's national security interests, the matter must be dealt with in accordance with the process specified in [sections 161](#DLM64989) and [162](#DLM64990).
 
 (4) If, having following the specified process, the matter has not been resolved, the Attorney-General may refuse the request or decline to authorise the provision of the information or giving of the evidence, as the case may be.
 
-Statute, articles [72(2)](#DLM66032), [93(4)](#DLM66056)
+Statute, [articles 72(2)](#DLM66032), [93(4)](#DLM66056)
 
 <a id="DLM64988"></a>
 
 #### 160 Other situations involving national security
 
-(1) If, in any circumstances other than those specified in sections [158](#DLM64986) and [159](#DLM64987), the Attorney-General is of the opinion that the disclosure of information or documents to the ICC would prejudice New Zealand's national security interests, the matter must be dealt with in accordance with the process specified in sections [161](#DLM64989) and [162](#DLM64990).
+(1) If, in any circumstances other than those specified in [sections 158](#DLM64986) and [159](#DLM64987), the Attorney-General is of the opinion that the disclosure of information or documents to the ICC would prejudice New Zealand's national security interests, the matter must be dealt with in accordance with the process specified in [sections 161](#DLM64989) and [162](#DLM64990).
 
-(2) Without limiting subsection [(1)](#DLM64988), this section applies if the Attorney-General learns that information or documents are being, or are likely to be, disclosed at any stage of the proceedings, and intervenes in accordance with article [72(4)](#DLM66032) of the Statute.
+(2) Without limiting subsection (1), this section applies if the Attorney-General learns that information or documents are being, or are likely to be, disclosed at any stage of the proceedings, and intervenes in accordance with [article 72(4)](#DLM66032) of the Statute.
 
-(3) If, having followed the specified process, the matter has not been resolved and the ICC has not made an order for disclosure under article [72(7)(b)(i)](#DLM66032) of the Statute, the Attorney-General may refuse the request or decline to authorise the provision of the information or giving of the evidence, as the case may be.
+(3) If, having followed the specified process, the matter has not been resolved and the ICC has not made an order for disclosure under [article 72(7)(b)(i)](#DLM66032) of the Statute, the Attorney-General may refuse the request or decline to authorise the provision of the information or giving of the evidence, as the case may be.
 
-Statute, articles [72(4)](#DLM66032) and [72(7)(b)(i)](#DLM66032), [93(4)](#DLM66056)
+Statute, [articles 72(4)](#DLM66032) and (7)(b)(i), [93(4)](#DLM66056)
 
 <a id="DLM64989"></a>
 
 #### 161 Consultation with ICC required
 
-The Attorney-General must consult with the ICC and, if appropriate, the defence, in accordance with article [72(5)](#DLM66032) of the Statute.
+The Attorney-General must consult with the ICC and, if appropriate, the defence, in accordance with [article 72(5)](#DLM66032) of the Statute.
 
-Statute, article [72(5)](#DLM66032)
+Statute, [article 72(5)](#DLM66032)
 
 <a id="DLM64990"></a>
 
 #### 162 Procedure where no resolution
 
-(1) If, after consultation, the Attorney-General considers that there are no means or conditions under which the information or documents or evidence could be provided or disclosed or given without prejudice to New Zealand's national security interests, the Attorney-General must notify the ICC, in accordance with article [72(6)](#DLM66032) of the Statute, of the specific reasons for his or her decision, unless a specific description of the reasons would result itself in prejudice to New Zealand's national security interests.
+(1) If, after consultation, the Attorney-General considers that there are no means or conditions under which the information or documents or evidence could be provided or disclosed or given without prejudice to New Zealand's national security interests, the Attorney-General must notify the ICC, in accordance with [article 72(6)](#DLM66032) of the Statute, of the specific reasons for his or her decision, unless a specific description of the reasons would result itself in prejudice to New Zealand's national security interests.
 
 (2) The Attorney-General must use his or her best endeavours with a view to reaching a mutually satisfactory outcome if—
 
 - (a) the ICC determines that the evidence is relevant and necessary for the establishment of the guilt or innocence of the accused; and
-- (b) the issue of disclosure arises in the circumstances specified in section [158](#DLM64986) or section [159](#DLM64987) and the Attorney-General is of the opinion that New Zealand's national security interests would be prejudiced by disclosure; and
+- (b) the issue of disclosure arises in the circumstances specified in [section 158](#DLM64986) or [section 159](#DLM64987) and the Attorney-General is of the opinion that New Zealand's national security interests would be prejudiced by disclosure; and
 - (c) the ICC requests further consultations for the purpose of considering the representations, which may include hearings *in camera* and *ex parte*.
 
 (3) The Attorney-General must comply with an ICC disclosure order if—
 
 - (a) the ICC determines that the evidence is relevant and necessary for the establishment of the guilt or innocence of the defendant; and
-- (b) the issue of disclosure arises in the circumstances specified in section [160(1)](#DLM64988); and
-- (c) the ICC orders disclosure in accordance with article [72(7)(b)(i)](#DLM66032) of the Statute.
+- (b) the issue of disclosure arises in the circumstances specified in [section 160(1)](#DLM64988); and
+- (c) the ICC orders disclosure in accordance with [article 72(7)(b)(i)](#DLM66032) of the Statute.
 
-Statute, articles [72(6)](#DLM66032) and [(7)](#DLM66032), [93(4)](#DLM66056)
+Statute, [articles 72(6)](#DLM66032) and (7), [93(4)](#DLM66056)
 
 <a id="DLM64991"></a>
 
 #### 163 Attorney-General must take into account ICC's ability to refer matter to Security Council
 
-In determining what action to take in relation to a matter to which this Part applies, the Attorney-General must take into account the power of the ICC to refer a matter to the Assembly of States Parties or to the Security Council in accordance with article [87(7)](#DLM66050) of the Statute if the ICC considers that a requested State is not acting in accordance with its obligations under the Statute.
+In determining what action to take in relation to a matter to which this Part applies, the Attorney-General must take into account the power of the ICC to refer a matter to the Assembly of States Parties or to the Security Council in accordance with [article 87(7)](#DLM66050) of the Statute if the ICC considers that a requested State is not acting in accordance with its obligations under the Statute.
 
-Statute, articles [72(7)(a)(ii)](#DLM66032), [87(7)](#DLM66050)
+Statute, [articles 72(7)(a)(ii)](#DLM66032), [87(7)](#DLM66050)
 
 ### Information provided by third party
 
@@ -3136,13 +3124,13 @@ Statute, articles [72(7)(a)(ii)](#DLM66032), [87(7)](#DLM66050)
 
 (1) If the ICC requests the provision of a document or information that was provided or disclosed to New Zealand in confidence by another State, intergovernmental organisation, or international organisation, the Attorney-General must seek the consent of the originator before providing that document or information to the ICC.
 
-(2) If the originator is a State Party that consents to disclosure of the information or document, the Attorney-General must, subject to article [72](#DLM66032) of the Statute, provide that information or document to the ICC.
+(2) If the originator is a State Party that consents to disclosure of the information or document, the Attorney-General must, subject to [article 72](#DLM66032) of the Statute, provide that information or document to the ICC.
 
-(3) If the originator is a State Party that undertakes to resolve the issue of disclosure with the ICC under article [73](#DLM66033), the Attorney-General must inform the ICC of that undertaking.
+(3) If the originator is a State Party that undertakes to resolve the issue of disclosure with the ICC under [article 73](#DLM66033), the Attorney-General must inform the ICC of that undertaking.
 
 (4) If the originator is not a State Party and refuses to consent to disclosure, the Attorney-General must inform the ICC that he or she is unable to provide the document or information because of an existing obligation of confidentiality to the originator.
 
-Statute, articles [72](#DLM66032), [73](#DLM66033)
+Statute, [articles 72](#DLM66032), [73](#DLM66033)
 
 <a id="DLM64994"></a>
 
@@ -3153,9 +3141,9 @@ Statute, articles [72](#DLM66032), [73](#DLM66033)
 - (a) consent to the disclosure; or
 - (b) undertake to resolve the matter with the ICC.
 
-(2) The provision of an undertaking under subsection [(1)(b)](#DLM64994) does not prevent the Attorney-General from refusing the assistance sought in accordance with section [164(4)](#DLM64993).
+(2) The provision of an undertaking under subsection (1)(b) does not prevent the Attorney-General from refusing the assistance sought in accordance with [section 164(4)](#DLM64993).
 
-Statute, article [73](#DLM66033)
+Statute, [article 73](#DLM66033)
 
 <a id="DLM64995"></a>
 
@@ -3167,10 +3155,10 @@ Statute, article [73](#DLM66033)
 
 The Prosecutor may conduct investigations in New Zealand territory—
 
-- (a) in accordance with the provisions of Part [9](#DLM66048) of the Statute and as specified in section [27](#DLM64184); or
-- (b) as authorised by the Pre-Trial Chamber under article [57(3)(d)](#DLM66016) of the Statute.
+- (a) in accordance with the provisions of [Part 9](#DLM66048) of the Statute and as specified in [section 27](#DLM64184); or
+- (b) as authorised by the Pre-Trial Chamber under [article 57(3)(d)](#DLM66016) of the Statute.
 
-Statute, articles [54(3)](#DLM66013), [57(3)(d)](#DLM66016), [99(1)](#DLM66062) and [(4)](#DLM66062)
+Statute, [articles 54(3)](#DLM66013), [57(3)(d)](#DLM66016), [99(1)](#DLM66062) and (4)
 
 <a id="DLM64997"></a>
 
@@ -3183,7 +3171,7 @@ The ICC may sit in New Zealand for the purpose of performing its functions under
 - (c) giving judgment in a proceeding; or
 - (d) reviewing a sentence.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [36](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365914); Statute, articles [3(3)](#DLM65558), [62](#DLM66022)
+1995 No 27 [s 36](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365914); Statute, [articles 3(3)](#DLM65558), [62](#DLM66022)
 
 <a id="DLM64998"></a>
 
@@ -3191,7 +3179,7 @@ The ICC may sit in New Zealand for the purpose of performing its functions under
 
 While the ICC is sitting in New Zealand, it may exercise its functions and powers as provided under the Statute and under the Rules.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [37](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365915); Statute, articles [4(2)](#DLM65559), [64](#DLM66024)
+1995 No 27 [s 37](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365915); Statute, [articles 4(2)](#DLM65559), [64](#DLM66024)
 
 <a id="DLM64999"></a>
 
@@ -3199,15 +3187,15 @@ While the ICC is sitting in New Zealand, it may exercise its functions and power
 
 The ICC may, at any sitting of the ICC in New Zealand, administer an oath or affirmation giving an undertaking as to truthfulness in accordance with the practice and procedure of the ICC.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [38(1)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365916); Statute, article [69(1)](#DLM66029)
+1995 No 27 [s 38(1)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365916); Statute, [article 69(1)](#DLM66029)
 
 <a id="DLM65500"></a>
 
 #### 170 Orders made by ICC not subject to review
 
-No application for review under Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) and no application for an order of mandamus or prohibition or certiorari or for a declaration or injunction may be brought in respect of any judgment or order or determination of the ICC that is made or given at a sitting of the ICC in New Zealand.
+No application for review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 and no application for an order of mandamus or prohibition or certiorari or for a declaration or injunction may be brought in respect of any judgment or order or determination of the ICC that is made or given at a sitting of the ICC in New Zealand.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [39](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365917)
+1995 No 27 [s 39](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365917)
 
 <a id="DLM65501"></a>
 
@@ -3218,17 +3206,17 @@ No application for review under Part [1](https://github.com/joshmcarthur/nz-legi
 - (a) the ICC holds any sitting in New Zealand; and
 - (b) the ICC requests that the person whose presence is required at the proceedings be held in custody as an ICC prisoner while the sitting continues in New Zealand.
 
-(2) A direction given under subsection [(1)](#DLM65501) in respect of an ICC prisoner is sufficient authority for the detention of that prisoner in accordance with the terms of the direction.
+(2) A direction given under subsection (1) in respect of an ICC prisoner is sufficient authority for the detention of that prisoner in accordance with the terms of the direction.
 
-(3) If an ICC prisoner is directed to be detained in a prison under subsection [(1)](#DLM65501), the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848), so far as applicable and with all necessary modifications, applies with respect to that prisoner as if the prisoner had been remanded in custody or sentenced to imprisonment for an offence against the law of New Zealand, as the case may require, and is liable to be detained in a prison under such an order or sentence.
+(3) If an ICC prisoner is directed to be detained in a prison under subsection (1), the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848), so far as applicable and with all necessary modifications, applies with respect to that prisoner as if the prisoner had been remanded in custody or sentenced to imprisonment for an offence against the law of New Zealand, as the case may require, and is liable to be detained in a prison under such an order or sentence.
 
-(4) For the purposes of section [120](../1961/43-crimes-act-1961.md#DLM329014) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (which relates to escape from lawful custody) and section [121](../1961/43-crimes-act-1961.md#DLM329019) (which relates to assisting escape), an ICC prisoner who is in custody in a New Zealand prison or other detention facility is deemed to be in lawful custody while in New Zealand.
+(4) For the purposes of [section 120](../1961/43-crimes-act-1961.md#DLM329014) of the Crimes Act 1961 (which relates to escape from lawful custody) and [section 121](../1961/43-crimes-act-1961.md#DLM329019) (which relates to assisting escape), an ICC prisoner who is in custody in a New Zealand prison or other detention facility is deemed to be in lawful custody while in New Zealand.
 
-[1992 No 86](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) s [15(1)-(3)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274059); [1957 No 87](../1957/87-summary-proceedings-act-1957.md#DLM310742) s [20(4)](../1957/87-summary-proceedings-act-1957.md#DLM311316); Statute, article [63](#DLM66023)
+1992 No 86 [s 15(1)-(3)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274059); 1957 No 87 [s 20(4)](../1957/87-summary-proceedings-act-1957.md#DLM311316); Statute, [article 63](#DLM66023)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the words “Corrections Act 2004” for the words “Penal Institutions Act 1954”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+- Section 171(3): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -3236,7 +3224,7 @@ No application for review under Part [1](https://github.com/joshmcarthur/nz-legi
 
 #### 172 Removal of ICC prisoner
 
-If the Minister is satisfied that the presence of an ICC prisoner who was the subject of a direction under section [171(1)](#DLM65501) is no longer necessary, sections [150 to 156](#DLM64975) apply with any necessary modifications to that person.
+If the Minister is satisfied that the presence of an ICC prisoner who was the subject of a direction under [section 171(1)](#DLM65501) is no longer necessary, [sections 150 to 156](#DLM64975) apply with any necessary modifications to that person.
 
 <a id="DLM65504"></a>
 
@@ -3248,15 +3236,15 @@ If the Minister is satisfied that the presence of an ICC prisoner who was the su
 
 The Attorney-General or the Minister, as the case may be, may make a request to the ICC for assistance in accordance with this Part in an investigation into, or trial in respect of, conduct that may constitute a crime within the jurisdiction of the ICC or that constitutes a crime for which the maximum penalty under New Zealand law is a term of imprisonment of not less than 5 years.
 
-[1992 No 86](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) ss [7](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274048), [8](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274049); Statute, article [93(10)](#DLM66056)
+1992 No 86 [ss 7](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274048), [8](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274049); Statute, [article 93(10)](#DLM66056)
 
 <a id="DLM65506"></a>
 
 #### 174 Making of request
 
-An urgent request for assistance may be made or transmitted to the ICC in the manner specified in section [26(1)](#DLM64183).
+An urgent request for assistance may be made or transmitted to the ICC in the manner specified in [section 26(1)](#DLM64183).
 
-Statute, article [96(4)](#DLM66059)
+Statute, [article 96(4)](#DLM66059)
 
 <a id="DLM65507"></a>
 
@@ -3267,19 +3255,19 @@ A request may be made under this Part for any assistance that the ICC may lawful
 - (a) the transmission of statements, documents, or other types of evidence obtained in the course of an investigation or a trial conducted by the ICC; and
 - (b) the questioning of any person detained by order of the ICC.
 
-Statute, article [93(10)(b)(i)](#DLM66056)
+Statute, [article 93(10)(b)(i)](#DLM66056)
 
 <a id="DLM65508"></a>
 
 #### 176 Mutual Assistance in Criminal Matters Act 1992 applies to requests
 
-Part [2](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274046) of the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) applies, with any necessary modifications, in relation to the request for assistance of the kind specified in that Act, and any assistance provided as a result, as if the ICC were a foreign country within the meaning of that Act, subject to any contrary provision in the Statute or the Rules.
+[Part 2](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274046) of the Mutual Assistance in Criminal Matters Act 1992 applies, with any necessary modifications, in relation to the request for assistance of the kind specified in that Act, and any assistance provided as a result, as if the ICC were a foreign country within the meaning of that Act, subject to any contrary provision in the Statute or the Rules.
 
 <a id="DLM65509"></a>
 
 #### 177 Extradition Act 1999 applies to requests for surrender
 
-Part [6](../1999/55-extradition-act-1999.md#DLM26731) of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) applies, with any necessary modifications, in relation to the surrender or temporary surrender of a person by the ICC to New Zealand, as if the ICC were an extradition country within the meaning of that Act, subject to any contrary provision in the Statute or the Rules.
+[Part 6](../1999/55-extradition-act-1999.md#DLM26731) of the Extradition Act 1999 applies, with any necessary modifications, in relation to the surrender or temporary surrender of a person by the ICC to New Zealand, as if the ICC were an extradition country within the meaning of that Act, subject to any contrary provision in the Statute or the Rules.
 
 <a id="DLM65510"></a>
 
@@ -3291,15 +3279,15 @@ Part [6](../1999/55-extradition-act-1999.md#DLM26731) of the [Extradition Act 19
 
 #### 178 Certificates given by Attorney-General
 
-(1) If the Attorney-General receives a request for assistance from the ICC to which Part [5](#DLM64464) relates, the Attorney-General may give a certificate certifying all or any of the following facts:
+(1) If the Attorney-General receives a request for assistance from the ICC to which [Part 5](#DLM64464) relates, the Attorney-General may give a certificate certifying all or any of the following facts:
 
 - (a) that a request for assistance has been made by the ICC:
 - (b) that the request meets the requirements of this Act:
 - (c) that the acceptance of the request has been duly made under and in accordance with this Act.
 
-(2) In any proceeding under this Act, a certificate purporting to have been given under subsection [(1)](#DLM65512) is, in the absence of proof to the contrary, sufficient evidence of the matters certified by the certificate.
+(2) In any proceeding under this Act, a certificate purporting to have been given under subsection (1) is, in the absence of proof to the contrary, sufficient evidence of the matters certified by the certificate.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [58](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365946)
+1995 No 27 [s 58](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365946)
 
 <a id="DLM65513"></a>
 
@@ -3314,13 +3302,13 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (e) prescribing the forms of applications, notices, certificates, warrants, and other documents for the purposes of this Act, and requiring the use of such forms:
 - (f) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-[1995 No 27](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) s [60](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365948)
+1995 No 27 [s 60](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365948)
 
 <a id="DLM65514"></a>
 
 #### 180 Regulations to implement Rules of Evidence and Procedure
 
-Without limiting section [179](#DLM65513), the Governor-General may, by Order in Council, make regulations to implement any obligation that is placed on State Parties by the Rules of Evidence and Procedure if that obligation is not inconsistent with the provisions of this Act.
+Without limiting [section 179](#DLM65513), the Governor-General may, by Order in Council, make regulations to implement any obligation that is placed on State Parties by the Rules of Evidence and Procedure if that obligation is not inconsistent with the provisions of this Act.
 
 ### Consequential amendments to Crimes Act 1961
 
@@ -3328,11 +3316,11 @@ Without limiting section [179](#DLM65513), the Governor-General may, by Order in
 
 #### 181 Amendments to Crimes Act 1961
 
-(1) Section [68](../1961/43-crimes-act-1961.md#DLM328509) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) is amended by adding the following subsection:
+(1) [Section 68](../1961/43-crimes-act-1961.md#DLM328509) of the Crimes Act 1961 is amended by adding the following subsection:
 
 > (4) Nothing in this section limits or affects sections 9 to 11 of the International Crimes and International Criminal Court Act 2000.
 
-(2) Section [69](../1961/43-crimes-act-1961.md#DLM328511) of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) is amended by adding the following subsection:
+(2) [Section 69](../1961/43-crimes-act-1961.md#DLM328511) of the Crimes Act 1961 is amended by adding the following subsection:
 
 > (5) Nothing in this section limits or affects sections 9 to 11 of the International Crimes and International Criminal Court Act 2000.
 
@@ -3344,7 +3332,7 @@ Without limiting section [179](#DLM65513), the Governor-General may, by Order in
 
 <details><summary>Amendment history</summary>
 
-- Section 182 was repealed, as from 30 June 2002, by section [125](../2002/10-parole-act-2002.md#DLM140118) Parole Act 2002 (2002 No 10). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131767) [Parole Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131762) (2002/177).
+- Section 182: repealed, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
 
 </details>
 
@@ -3356,13 +3344,13 @@ Without limiting section [179](#DLM65513), the Governor-General may, by Order in
 
 #### 183 Amendment to Diplomatic Privileges and Immunities Act 1968
 
-The [Diplomatic Privileges and Immunities Act 1968](../1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM387495) is amended by inserting, after section [10C](../1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM388058), the following section:
+The [Diplomatic Privileges and Immunities Act 1968](../1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM387495) is amended by inserting, after [section 10C](../1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM388058), the following section:
 
 > #### 10D Privileges and immunities of Judges, Prosecutor, and staff of International Criminal Court
 >
 > (1) For the purposes of this section, the **ICC** means the International Criminal Court established under the Rome Statute of the International Criminal Court dated 17 July 1998; and includes any of the organs of the International Criminal Court referred to in the Statute.
 >
-> (2) The Governor-General may, by Order in Council, confer on the Judges, Prosecutor, and staff of the ICC such privileges and immunities as may be required by article 48 of the Rome Statute.
+> (2) The Governor-General may, by Order in Council, confer on the Judges, Prosecutor, and staff of the ICC such privileges and immunities as may be required by [article 48](#DLM64422) of the Rome Statute.
 
 ### Consequential amendment to Extradition Act 1999
 
@@ -3370,7 +3358,7 @@ The [Diplomatic Privileges and Immunities Act 1968](../1968/36-diplomatic-privil
 
 #### 184 Amendment to Extradition Act 1999
 
-Section [99](../1999/55-extradition-act-1999.md#DLM26795) of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) is amended by adding the following subsection:
+[Section 99](../1999/55-extradition-act-1999.md#DLM26795) of the Extradition Act 1999 is amended by adding the following subsection:
 
 > (3) Despite subsection (1), if a request for the surrender of a person is received from the International Criminal Court and from 1 or more countries, the priority of the requests must be determined by the Minister in accordance with sections 61 to 64 of the International Crimes and International Criminal Court Act 2000.
 
@@ -3380,7 +3368,7 @@ Section [99](../1999/55-extradition-act-1999.md#DLM26795) of the [Extradition Ac
 
 #### 185 Amendment to Geneva Conventions Act 1958
 
-Section [3(4)](../1958/19-geneva-conventions-act-1958.md#DLM318045) of the [Geneva Conventions Act 1958](../1958/19-geneva-conventions-act-1958.md#DLM318001) is amended by repealing paragraph [(b)](../1958/19-geneva-conventions-act-1958.md#DLM318045), and substituting the following paragraph:
+[Section 3(4)](../1958/19-geneva-conventions-act-1958.md#DLM318045) of the Geneva Conventions Act 1958 is amended by repealing paragraph (b), and substituting the following paragraph:
 
 > - (b) in any other case, imprisonment for life or a lesser term.
 
@@ -3388,7 +3376,7 @@ Section [3(4)](../1958/19-geneva-conventions-act-1958.md#DLM318045) of the [Gene
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 1 June 2005, by section [208(1)](../2004/50-corrections-act-2004.md#DLM297138) Corrections Act 2004 (2004 No 50). *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+- Heading: repealed, on 1 June 2005, by [section 208(1)](../2004/50-corrections-act-2004.md#DLM297138) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -3398,7 +3386,7 @@ Section [3(4)](../1958/19-geneva-conventions-act-1958.md#DLM318045) of the [Gene
 
 <details><summary>Amendment history</summary>
 
-- Section 186 was repealed, as from 1 June 2005, by section [208(1)](../2004/50-corrections-act-2004.md#DLM297138) Corrections Act 2004 (2004 No 50). *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+- Section 186: repealed, on 1 June 2005, by [section 208(1)](../2004/50-corrections-act-2004.md#DLM297138) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -3410,25 +3398,25 @@ Section [3(4)](../1958/19-geneva-conventions-act-1958.md#DLM318045) of the [Gene
 
 #### 187 Amendments to Proceeds of Crime Act 1991
 
-(1) Section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) is amended by inserting, after the definition of **interest**, the following definition:
+(1) [Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991 is amended by inserting, after the definition of **interest**, the following definition:
 
 > **international crime** has the same meaning as in section 4(1) of the International Crimes and International Criminal Court Act 2000.
 
-(2) Section [38A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) is amended by adding the following subsection:
+(2) [Section 38A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991 is amended by adding the following subsection:
 
 > (3) This section applies with any necessary modifications if a person or body is authorised, under section 112 of the International Crimes and International Criminal Court Act 2000, to apply for a search warrant under this Act in relation to tainted property in respect of an international crime or an offence involving the administration of justice.
 
-(3) Section [66A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) is amended by adding the following subsection:
+(3) [Section 66A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991 is amended by adding the following subsection:
 
 > (6) This section applies with any necessary modifications if a person or body is authorised, under section 112 of the International Crimes and International Criminal Court Act 2000, to apply for a restraining order under this Act in relation to tainted property in respect of an international crime or an offence involving the administration of justice.
 
-(4) Section [66B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) is amended by inserting, after the words “section 56 of the Mutual Assistance Act,”, the words “or a restraining order is registered in accordance with section 112(2) of the International Crimes and International Criminal Court Act 2000,”.
+(4) [Section 66B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991 is amended by inserting, after the words “section 56 of the Mutual Assistance Act,”, the words “or a restraining order is registered in accordance with section 112(2) of the International Crimes and International Criminal Court Act 2000,”.
 
-(5) Section [76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) is amended by adding the following subsection:
+(5) [Section 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991 is amended by adding the following subsection:
 
 > (3) This section applies with any necessary modifications if a person or body is authorised, under section 112 of the International Crimes and International Criminal Court Act 2000, to apply for a production order under this Act in relation to tainted property in respect of an international crime or an offence involving the administration of justice.
 
-(6) Section [81A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) is amended by adding the following subsection:
+(6) [Section 81A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991 is amended by adding the following subsection:
 
 > (3) This section applies with any necessary modifications if a member of the police is authorised, under section 112 of the International Crimes and International Criminal Court Act 2000, to apply for a monitoring order under this Act in relation to tainted property in respect of an international crime or an offence involving the administration of justice.
 
@@ -3436,7 +3424,7 @@ Section [3(4)](../1958/19-geneva-conventions-act-1958.md#DLM318045) of the [Gene
 
 ## Schedule
 
-s [2](#DLM63095)
+[s 2](#DLM63095)
 
 <a id="DLM65537"></a>
 
@@ -3668,7 +3656,7 @@ The Court shall be brought into relationship with the United Nations through an 
 - (c) War crimes;
 - (d) The crime of aggression.
 
-(2.) The Court shall exercise jurisdiction over the crime of aggression once a provision is adopted in accordance with articles [121](#DLM66088) and [123](#DLM66090) defining the crime and setting out the conditions under which the Court shall exercise jurisdiction with respect to this crime. Such a provision shall be consistent with the relevant provisions of the Charter of the United Nations.
+(2.) The Court shall exercise jurisdiction over the crime of aggression once a provision is adopted in accordance with [articles 121](#DLM66088) and [123](#DLM66090) defining the crime and setting out the conditions under which the Court shall exercise jurisdiction with respect to this crime. Such a provision shall be consistent with the relevant provisions of the Charter of the United Nations.
 
 <a id="DLM65562"></a>
 
@@ -3695,21 +3683,21 @@ For the purpose of this Statute, “genocide” means any of the following acts 
 - (e) Imprisonment or other severe deprivation of physical liberty in violation of fundamental rules of international law;
 - (f) Torture;
 - (g) Rape, sexual slavery, enforced prostitution, forced pregnancy, enforced sterilization, or any other form of sexual violence of comparable gravity;
-- (h) Persecution against any identifiable group or collectivity on political, racial, national, ethnic, cultural, religious, gender as defined in paragraph [3](#DLM65563), or other grounds that are universally recognized as impermissible under international law, in connection with any act referred to in this paragraph or any crime within the jurisdiction of the Court;
+- (h) Persecution against any identifiable group or collectivity on political, racial, national, ethnic, cultural, religious, gender as defined in paragraph 3, or other grounds that are universally recognized as impermissible under international law, in connection with any act referred to in this paragraph or any crime within the jurisdiction of the Court;
 - (i) Enforced disappearance of persons;
 - (j) The crime of apartheid;
 - (k) Other inhumane acts of a similar character intentionally causing great suffering, or serious injury to body or to mental or physical health.
 
-(2.) For the purpose of paragraph [1](#DLM65563):
+(2.) For the purpose of paragraph 1:
 
-- (a) “Attack directed against any civilian population” means a course of conduct involving the multiple commission of acts referred to in paragraph [1](#DLM65563) against any civilian population, pursuant to or in furtherance of a State or organizational policy to commit such attack;
+- (a) “Attack directed against any civilian population” means a course of conduct involving the multiple commission of acts referred to in paragraph 1 against any civilian population, pursuant to or in furtherance of a State or organizational policy to commit such attack;
 - (b) “Extermination” includes the intentional infliction of conditions of life, inter alia the deprivation of access to food and medicine, calculated to bring about the destruction of part of a population;
 - (c) “Enslavement” means the exercise of any or all of the powers attaching to the right of ownership over a person and includes the exercise of such power in the course of trafficking in persons, in particular women and children;
 - (d) “Deportation or forcible transfer of population” means forced displacement of the persons concerned by expulsion or other coercive acts from the area in which they are lawfully present, without grounds permitted under international law;
 - (e) “Torture” means the intentional infliction of severe pain or suffering, whether physical or mental, upon a person in the custody or under the control of the accused; except that torture shall not include pain or suffering arising only from, inherent in or incidental to, lawful sanctions;
 - (f) “Forced pregnancy” means the unlawful confinement of a woman forcibly made pregnant, with the intent of affecting the ethnic composition of any population or carrying out other grave violations of international law. This definition shall not in any way be interpreted as affecting national laws relating to pregnancy;
 - (g) “Persecution” means the intentional and severe deprivation of fundamental rights contrary to international law by reason of the identity of the group or collectivity;
-- (h) “The crime of apartheid” means inhumane acts of a character similar to those referred to in paragraph [1](#DLM65563), committed in the context of an institutionalized regime of systematic oppression and domination by one racial group over any other racial group or groups and committed with the intention of maintaining that regime;
+- (h) “The crime of apartheid” means inhumane acts of a character similar to those referred to in paragraph 1, committed in the context of an institutionalized regime of systematic oppression and domination by one racial group over any other racial group or groups and committed with the intention of maintaining that regime;
 - (i) “Enforced disappearance of persons” means the arrest, detention or abduction of persons by, or with the authorization, support or acquiescence of, a State or a political organization, followed by a refusal to acknowledge that deprivation of freedom or to give information on the fate or whereabouts of those persons, with the intention of removing them from the protection of the law for a prolonged period of time.
 
 (3.) For the purpose of this Statute, it is understood that the term “gender” refers to the two sexes, male and female, within the context of society. The term “gender” does not indicate any meaning different from the above.
@@ -3751,41 +3739,41 @@ For the purpose of this Statute, “genocide” means any of the following acts 
   - (xvii) Employing poison or poisoned weapons;
   - (xviii) Employing asphyxiating, poisonous or other gases, and all analogous liquids, materials or devices;
   - (xix) Employing bullets which expand or flatten easily in the human body, such as bullets with a hard envelope which does not entirely cover the core or is pierced with incisions;
-  - (xx) Employing weapons, projectiles and material and methods of warfare which are of a nature to cause superfluous injury or unnecessary suffering or which are inherently indiscriminate in violation of the international law of armed conflict, provided that such weapons, projectiles and material and methods of warfare are the subject of a comprehensive prohibition and are included in an annex to this Statute, by an amendment in accordance with the relevant provisions set forth in articles [121](#DLM66088) and [123](#DLM66090);
+  - (xx) Employing weapons, projectiles and material and methods of warfare which are of a nature to cause superfluous injury or unnecessary suffering or which are inherently indiscriminate in violation of the international law of armed conflict, provided that such weapons, projectiles and material and methods of warfare are the subject of a comprehensive prohibition and are included in an annex to this Statute, by an amendment in accordance with the relevant provisions set forth in [articles 121](#DLM66088) and [123](#DLM66090);
   - (xxi) Committing outrages upon personal dignity, in particular humiliating and degrading treatment;
-  - (xxii) Committing rape, sexual slavery, enforced prostitution, forced pregnancy, as defined in article 7, paragraph [2(f)](#DLM65564), enforced sterilization, or any other form of sexual violence also constituting a grave breach of the Geneva Conventions;
+  - (xxii) Committing rape, sexual slavery, enforced prostitution, forced pregnancy, as defined in [article 7](#DLM65563), paragraph 2(f), enforced sterilization, or any other form of sexual violence also constituting a grave breach of the Geneva Conventions;
   - (xxiii) Utilizing the presence of a civilian or other protected person to render certain points, areas or military forces immune from military operations;
   - (xxiv) Intentionally directing attacks against buildings, material, medical units and transport, and personnel using the distinctive emblems of the Geneva Conventions in conformity with international law;
   - (xxv) Intentionally using starvation of civilians as a method of warfare by depriving them of objects indispensable to their survival, including wilfully impeding relief supplies as provided for under the Geneva Conventions;
   - (xxvi) Conscripting or enlisting children under the age of fifteen years into the national armed forces or using them to participate actively in hostilities.
-- (c) In the case of an armed conflict not of an international character, serious violations of article [3](#DLM65558) common to the four Geneva Conventions of 12 August 1949, namely, any of the following acts committed against persons taking no active part in the hostilities, including members of armed forces who have laid down their arms and those placed hors de combat by sickness, wounds, detention or any other cause:
+- (c) In the case of an armed conflict not of an international character, serious violations of [article 3](#DLM65558) common to the four Geneva Conventions of 12 August 1949, namely, any of the following acts committed against persons taking no active part in the hostilities, including members of armed forces who have laid down their arms and those placed hors de combat by sickness, wounds, detention or any other cause:
   - (i) Violence to life and person, in particular murder of all kinds, mutilation, cruel treatment and torture;
   - (ii) Committing outrages upon personal dignity, in particular humiliating and degrading treatment;
   - (iii) Taking of hostages;
   - (iv) The passing of sentences and the carrying out of executions without previous judgement pronounced by a regularly constituted court, affording all judicial guarantees which are generally recognized as indispensable.
-- (d) Paragraph [2(c)](#DLM65564) applies to armed conflicts not of an international character and thus does not apply to situations of internal disturbances and tensions, such as riots, isolated and sporadic acts of violence or other acts of a similar nature.
+- (d) Paragraph 2(c) applies to armed conflicts not of an international character and thus does not apply to situations of internal disturbances and tensions, such as riots, isolated and sporadic acts of violence or other acts of a similar nature.
 - (e) Other serious violations of the laws and customs applicable in armed conflicts not of an international character, within the established framework of international law, namely, any of the following acts:
   - (i) Intentionally directing attacks against the civilian population as such or against individual civilians not taking direct part in hostilities;
   - (ii) Intentionally directing attacks against buildings, material, medical units and transport, and personnel using the distinctive emblems of the Geneva Conventions in conformity with international law;
   - (iii) Intentionally directing attacks against personnel, installations, material, units or vehicles involved in a humanitarian assistance or peacekeeping mission in accordance with the Charter of the United Nations, as long as they are entitled to the protection given to civilians or civilian objects under the international law of armed conflict;
   - (iv) Intentionally directing attacks against buildings dedicated to religion, education, art, science or charitable purposes, historic monuments, hospitals and places where the sick and wounded are collected, provided they are not military objectives;
   - (v) Pillaging a town or place, even when taken by assault;
-  - (vi) Committing rape, sexual slavery, enforced prostitution, forced pregnancy, as defined in article 7, paragraph [2(f)](#DLM65564), enforced sterilization, and any other form of sexual violence also constituting a serious violation of article [3](#DLM65558) common to the four Geneva Conventions;
+  - (vi) Committing rape, sexual slavery, enforced prostitution, forced pregnancy, as defined in [article 7](#DLM65563), paragraph 2(f), enforced sterilization, and any other form of sexual violence also constituting a serious violation of [article 3](#DLM65558) common to the four Geneva Conventions;
   - (vii) Conscripting or enlisting children under the age of fifteen years into armed forces or groups or using them to participate actively in hostilities;
   - (viii) Ordering the displacement of the civilian population for reasons related to the conflict, unless the security of the civilians involved or imperative military reasons so demand;
   - (ix) Killing or wounding treacherously a combatant adversary;
   - (x) Declaring that no quarter will be given;
   - (xi) Subjecting persons who are in the power of another party to the conflict to physical mutilation or to medical or scientific experiments of any kind which are neither justified by the medical, dental or hospital treatment of the person concerned nor carried out in his or her interest, and which cause death to or seriously endanger the health of such person or persons;
   - (xii) Destroying or seizing the property of an adversary unless such destruction or seizure be imperatively demanded by the necessities of the conflict;
-- (f) Paragraph [2(e)](#DLM65564) applies to armed conflicts not of an international character and thus does not apply to situations of internal disturbances and tensions, such as riots, isolated and sporadic acts of violence or other acts of a similar nature. It applies to armed conflicts that take place in the territory of a State when there is protracted armed conflict between governmental authorities and organized armed groups or between such groups.
+- (f) Paragraph 2(e) applies to armed conflicts not of an international character and thus does not apply to situations of internal disturbances and tensions, such as riots, isolated and sporadic acts of violence or other acts of a similar nature. It applies to armed conflicts that take place in the territory of a State when there is protracted armed conflict between governmental authorities and organized armed groups or between such groups.
 
-(3.) Nothing in paragraph [2(c)](#DLM65564) and [(e)](#DLM65564) shall affect the responsibility of a Government to maintain or re-establish law and order in the State or to defend the unity and territorial integrity of the State, by all legitimate means.
+(3.) Nothing in paragraph 2(c) and (e) shall affect the responsibility of a Government to maintain or re-establish law and order in the State or to defend the unity and territorial integrity of the State, by all legitimate means.
 
 <a id="DLM65565"></a>
 
 #### Article 9 Elements of Crimes
 
-(1.) Elements of Crimes shall assist the Court in the interpretation and application of articles [6](#DLM65562), [7](#DLM65563) and [8](#DLM65564). They shall be adopted by a two-thirds majority of the members of the Assembly of States Parties.
+(1.) Elements of Crimes shall assist the Court in the interpretation and application of [articles 6](#DLM65562), [7](#DLM65563) and [8](#DLM65564). They shall be adopted by a two-thirds majority of the members of the Assembly of States Parties.
 
 (2.) Amendments to the Elements of Crimes may be proposed by:
 
@@ -3809,30 +3797,30 @@ Nothing in this Part shall be interpreted as limiting or prejudicing in any way 
 
 (1.) The Court has jurisdiction only with respect to crimes committed after the entry into force of this Statute.
 
-(2.) If a State becomes a Party to this Statute after its entry into force, the Court may exercise its jurisdiction only with respect to crimes committed after the entry into force of this Statute for that State, unless that State has made a declaration under article 12, paragraph [3](#DLM65568).
+(2.) If a State becomes a Party to this Statute after its entry into force, the Court may exercise its jurisdiction only with respect to crimes committed after the entry into force of this Statute for that State, unless that State has made a declaration under [article 12](#DLM65568), paragraph 3.
 
 <a id="DLM65568"></a>
 
 #### Article 12 Preconditions to the exercise of jurisdiction
 
-(1.) A State which becomes a Party to this Statute thereby accepts the jurisdiction of the Court with respect to the crimes referred to in article [5](#DLM65561).
+(1.) A State which becomes a Party to this Statute thereby accepts the jurisdiction of the Court with respect to the crimes referred to in [article 5](#DLM65561).
 
-(2.) In the case of article 13, paragraph [(a)](#DLM65569) or [(c)](#DLM65569), the Court may exercise its jurisdiction if one or more of the following States are Parties to this Statute or have accepted the jurisdiction of the Court in accordance with paragraph [3](#DLM65568):
+(2.) In the case of [article 13](#DLM65569), paragraph (a) or (c), the Court may exercise its jurisdiction if one or more of the following States are Parties to this Statute or have accepted the jurisdiction of the Court in accordance with paragraph 3:
 
 - (a) The State on the territory of which the conduct in question occurred or, if the crime was committed on board a vessel or aircraft, the State of registration of that vessel or aircraft;
 - (b) The State of which the person accused of the crime is a national.
 
-(3.) If the acceptance of a State which is not a Party to this Statute is required under paragraph [2](#DLM65568), that State may, by declaration lodged with the Registrar, accept the exercise of jurisdiction by the Court with respect to the crime in question. The accepting State shall cooperate with the Court without any delay or exception in accordance with Part [9](#DLM66048).
+(3.) If the acceptance of a State which is not a Party to this Statute is required under paragraph 2, that State may, by declaration lodged with the Registrar, accept the exercise of jurisdiction by the Court with respect to the crime in question. The accepting State shall cooperate with the Court without any delay or exception in accordance with [Part 9](#DLM66048).
 
 <a id="DLM65569"></a>
 
 #### Article 13 Exercise of jurisdiction
 
-The Court may exercise its jurisdiction with respect to a crime referred to in article [5](#DLM65561) in accordance with the provisions of this Statute if:
+The Court may exercise its jurisdiction with respect to a crime referred to in [article 5](#DLM65561) in accordance with the provisions of this Statute if:
 
-- (a) A situation in which one or more of such crimes appears to have been committed is referred to the Prosecutor by a State Party in accordance with article [14](#DLM65570);
+- (a) A situation in which one or more of such crimes appears to have been committed is referred to the Prosecutor by a State Party in accordance with [article 14](#DLM65570);
 - (b) A situation in which one or more of such crimes appears to have been committed is referred to the Prosecutor by the Security Council acting under Chapter VII of the Charter of the United Nations; or
-- (c) The Prosecutor has initiated an investigation in respect of such a crime in accordance with article [15](#DLM65571).
+- (c) The Prosecutor has initiated an investigation in respect of such a crime in accordance with [article 15](#DLM65571).
 
 <a id="DLM65570"></a>
 
@@ -3856,7 +3844,7 @@ The Court may exercise its jurisdiction with respect to a crime referred to in a
 
 (5.) The refusal of the Pre-Trial Chamber to authorize the investigation shall not preclude the presentation of a subsequent request by the Prosecutor based on new facts or evidence regarding the same situation.
 
-(6.) If, after the preliminary examination referred to in paragraphs [1](#DLM65571) and [2](#DLM65571), the Prosecutor concludes that the information provided does not constitute a reasonable basis for an investigation, he or she shall inform those who provided the information. This shall not preclude the Prosecutor from considering further information submitted to him or her regarding the same situation in the light of new facts or evidence.
+(6.) If, after the preliminary examination referred to in paragraphs 1 and 2, the Prosecutor concludes that the information provided does not constitute a reasonable basis for an investigation, he or she shall inform those who provided the information. This shall not preclude the Prosecutor from considering further information submitted to him or her regarding the same situation in the light of new facts or evidence.
 
 <a id="DLM65572"></a>
 
@@ -3868,16 +3856,16 @@ No investigation or prosecution may be commenced or proceeded with under this St
 
 #### Article 17 Issues of admissibility
 
-(1.) Having regard to paragraph 10 of the Preamble and article [1](#DLM65556), the Court shall determine that a case is inadmissible where:
+(1.) Having regard to paragraph 10 of the Preamble and [article 1](#DLM65556), the Court shall determine that a case is inadmissible where:
 
 - (a) The case is being investigated or prosecuted by a State which has jurisdiction over it, unless the State is unwilling or unable genuinely to carry out the investigation or prosecution;
 - (b) The case has been investigated by a State which has jurisdiction over it and the State has decided not to prosecute the person concerned, unless the decision resulted from the unwillingness or inability of the State genuinely to prosecute;
-- (c) The person concerned has already been tried for conduct which is the subject of the complaint, and a trial by the Court is not permitted under article 20, paragraph [3](#DLM65576);
+- (c) The person concerned has already been tried for conduct which is the subject of the complaint, and a trial by the Court is not permitted under [article 20](#DLM65576), paragraph 3;
 - (d) The case is not of sufficient gravity to justify further action by the Court.
 
 (2.) In order to determine unwillingness in a particular case, the Court shall consider, having regard to the principles of due process recognized by international law, whether one or more of the following exist, as applicable:
 
-- (a) The proceedings were or are being undertaken or the national decision was made for the purpose of shielding the person concerned from criminal responsibility for crimes within the jurisdiction of the Court referred to in article [5](#DLM65561);
+- (a) The proceedings were or are being undertaken or the national decision was made for the purpose of shielding the person concerned from criminal responsibility for crimes within the jurisdiction of the Court referred to in [article 5](#DLM65561);
 - (b) There has been an unjustified delay in the proceedings which in the circumstances is inconsistent with an intent to bring the person concerned to justice;
 - (c) The proceedings were not or are not being conducted independently or impartially, and they were or are being conducted in a manner which, in the circumstances, is inconsistent with an intent to bring the person concerned to justice.
 
@@ -3887,53 +3875,53 @@ No investigation or prosecution may be commenced or proceeded with under this St
 
 #### Article 18 Preliminary rulings regarding admissibility
 
-(1.) When a situation has been referred to the Court pursuant to article [13(a)](#DLM65569) and the Prosecutor has determined that there would be a reasonable basis to commence an investigation, or the Prosecutor initiates an investigation pursuant to articles [13(c)](#DLM65569) and [15](#DLM65571), the Prosecutor shall notify all States Parties and those States which, taking into account the information available, would normally exercise jurisdiction over the crimes concerned. The Prosecutor may notify such States on a confidential basis and, where the Prosecutor believes it necessary to protect persons, prevent destruction of evidence or prevent the absconding of persons, may limit the scope of the information provided to States.
+(1.) When a situation has been referred to the Court pursuant to [article 13(a)](#DLM65569) and the Prosecutor has determined that there would be a reasonable basis to commence an investigation, or the Prosecutor initiates an investigation pursuant to [articles 13(c)](#DLM65569) and [15](#DLM65571), the Prosecutor shall notify all States Parties and those States which, taking into account the information available, would normally exercise jurisdiction over the crimes concerned. The Prosecutor may notify such States on a confidential basis and, where the Prosecutor believes it necessary to protect persons, prevent destruction of evidence or prevent the absconding of persons, may limit the scope of the information provided to States.
 
-(2.) Within one month of receipt of that notification, a State may inform the Court that it is investigating or has investigated its nationals or others within its jurisdiction with respect to criminal acts which may constitute crimes referred to in article [5](#DLM65561) and which relate to the information provided in the notification to States. At the request of that State, the Prosecutor shall defer to the State's investigation of those persons unless the Pre-Trial Chamber, on the application of the Prosecutor, decides to authorize the investigation.
+(2.) Within one month of receipt of that notification, a State may inform the Court that it is investigating or has investigated its nationals or others within its jurisdiction with respect to criminal acts which may constitute crimes referred to in [article 5](#DLM65561) and which relate to the information provided in the notification to States. At the request of that State, the Prosecutor shall defer to the State's investigation of those persons unless the Pre-Trial Chamber, on the application of the Prosecutor, decides to authorize the investigation.
 
 (3.) The Prosecutor's deferral to a State's investigation shall be open to review by the Prosecutor six months after the date of deferral or at any time when there has been a significant change of circumstances based on the State's unwillingness or inability genuinely to carry out the investigation.
 
-(4.) The State concerned or the Prosecutor may appeal to the Appeals Chamber against a ruling of the Pre-Trial Chamber, in accordance with article [82](#DLM66044). The appeal may be heard on an expedited basis.
+(4.) The State concerned or the Prosecutor may appeal to the Appeals Chamber against a ruling of the Pre-Trial Chamber, in accordance with [article 82](#DLM66044). The appeal may be heard on an expedited basis.
 
-(5.) When the Prosecutor has deferred an investigation in accordance with paragraph [2](#DLM65574), the Prosecutor may request that the State concerned periodically inform the Prosecutor of the progress of its investigations and any subsequent prosecutions. States Parties shall respond to such requests without undue delay.
+(5.) When the Prosecutor has deferred an investigation in accordance with paragraph 2, the Prosecutor may request that the State concerned periodically inform the Prosecutor of the progress of its investigations and any subsequent prosecutions. States Parties shall respond to such requests without undue delay.
 
 (6.) Pending a ruling by the Pre-Trial Chamber, or at any time when the Prosecutor has deferred an investigation under this article, the Prosecutor may, on an exceptional basis, seek authority from the Pre-Trial Chamber to pursue necessary investigative steps for the purpose of preserving evidence where there is a unique opportunity to obtain important evidence or there is a significant risk that such evidence may not be subsequently available.
 
-(7.) A State which has challenged a ruling of the Pre-Trial Chamber under this article may challenge the admissibility of a case under article [19](#DLM65575) on the grounds of additional significant facts or significant change of circumstances.
+(7.) A State which has challenged a ruling of the Pre-Trial Chamber under this article may challenge the admissibility of a case under [article 19](#DLM65575) on the grounds of additional significant facts or significant change of circumstances.
 
 <a id="DLM65575"></a>
 
 #### Article 19 Challenges to the jurisdiction of the Court or the admissibility of a case
 
-(1.) The Court shall satisfy itself that it has jurisdiction in any case brought before it. The Court may, on its own motion, determine the admissibility of a case in accordance with article [17](#DLM65573).
+(1.) The Court shall satisfy itself that it has jurisdiction in any case brought before it. The Court may, on its own motion, determine the admissibility of a case in accordance with [article 17](#DLM65573).
 
-(2.) Challenges to the admissibility of a case on the grounds referred to in article [17](#DLM65573) or challenges to the jurisdiction of the Court may be made by:
+(2.) Challenges to the admissibility of a case on the grounds referred to in [article 17](#DLM65573) or challenges to the jurisdiction of the Court may be made by:
 
-- (a) An accused or a person for whom a warrant of arrest or a summons to appear has been issued under article [58](#DLM66017);
+- (a) An accused or a person for whom a warrant of arrest or a summons to appear has been issued under [article 58](#DLM66017);
 - (b) A State which has jurisdiction over a case, on the ground that it is investigating or prosecuting the case or has investigated or prosecuted; or
-- (c) A State from which acceptance of jurisdiction is required under article [12](#DLM65568).
+- (c) A State from which acceptance of jurisdiction is required under [article 12](#DLM65568).
 
-(3.) The Prosecutor may seek a ruling from the Court regarding a question of jurisdiction or admissibility. In proceedings with respect to jurisdiction or admissibility, those who have referred the situation under article [13](#DLM65569), as well as victims, may also submit observations to the Court.
+(3.) The Prosecutor may seek a ruling from the Court regarding a question of jurisdiction or admissibility. In proceedings with respect to jurisdiction or admissibility, those who have referred the situation under [article 13](#DLM65569), as well as victims, may also submit observations to the Court.
 
-(4.) The admissibility of a case or the jurisdiction of the Court may be challenged only once by any person or State referred to in paragraph [2](#DLM65575). The challenge shall take place prior to or at the commencement of the trial. In exceptional circumstances, the Court may grant leave for a challenge to be brought more than once or at a time later than the commencement of the trial. Challenges to the admissibility of a case, at the commencement of a trial, or subsequently with the leave of the Court, may be based only on article 17, paragraph [1(c)](#DLM65573).
+(4.) The admissibility of a case or the jurisdiction of the Court may be challenged only once by any person or State referred to in paragraph 2. The challenge shall take place prior to or at the commencement of the trial. In exceptional circumstances, the Court may grant leave for a challenge to be brought more than once or at a time later than the commencement of the trial. Challenges to the admissibility of a case, at the commencement of a trial, or subsequently with the leave of the Court, may be based only on [article 17](#DLM65573), paragraph 1(c).
 
-(5.) A State referred to in paragraph [2(b)](#DLM65575) and [(c)](#DLM65575) shall make a challenge at the earliest opportunity.
+(5.) A State referred to in paragraph 2(b) and (c) shall make a challenge at the earliest opportunity.
 
-(6.) Prior to the confirmation of the charges, challenges to the admissibility of a case or challenges to the jurisdiction of the Court shall be referred to the Pre-Trial Chamber. After confirmation of the charges, they shall be referred to the Trial Chamber. Decisions with respect to jurisdiction or admissibility may be appealed to the Appeals Chamber in accordance with article [82](#DLM66044).
+(6.) Prior to the confirmation of the charges, challenges to the admissibility of a case or challenges to the jurisdiction of the Court shall be referred to the Pre-Trial Chamber. After confirmation of the charges, they shall be referred to the Trial Chamber. Decisions with respect to jurisdiction or admissibility may be appealed to the Appeals Chamber in accordance with [article 82](#DLM66044).
 
-(7.) If a challenge is made by a State referred to in paragraph [2(b)](#DLM65575) or [(c)](#DLM65575), the Prosecutor shall suspend the investigation until such time as the Court makes a determination in accordance with article [17](#DLM65573).
+(7.) If a challenge is made by a State referred to in paragraph 2(b) or (c), the Prosecutor shall suspend the investigation until such time as the Court makes a determination in accordance with [article 17](#DLM65573).
 
 (8.) Pending a ruling by the Court, the Prosecutor may seek authority from the Court:
 
-- (a) To pursue necessary investigative steps of the kind referred to in article 18, paragraph [6](#DLM65574);
+- (a) To pursue necessary investigative steps of the kind referred to in [article 18](#DLM65574), paragraph 6;
 - (b) To take a statement or testimony from a witness or complete the collection and examination of evidence which had begun prior to the making of the challenge; and
-- (c) In cooperation with the relevant States, to prevent the absconding of persons in respect of whom the Prosecutor has already requested a warrant of arrest under article [58](#DLM66017).
+- (c) In cooperation with the relevant States, to prevent the absconding of persons in respect of whom the Prosecutor has already requested a warrant of arrest under [article 58](#DLM66017).
 
 (9.) The making of a challenge shall not affect the validity of any act performed by the Prosecutor or any order or warrant issued by the Court prior to the making of the challenge.
 
-(10.) If the Court has decided that a case is inadmissible under article [17](#DLM65573), the Prosecutor may submit a request for a review of the decision when he or she is fully satisfied that new facts have arisen which negate the basis on which the case had previously been found inadmissible under article [17](#DLM65573).
+(10.) If the Court has decided that a case is inadmissible under [article 17](#DLM65573), the Prosecutor may submit a request for a review of the decision when he or she is fully satisfied that new facts have arisen which negate the basis on which the case had previously been found inadmissible under article 17.
 
-(11.) If the Prosecutor, having regard to the matters referred to in article [17](#DLM65573), defers an investigation, the Prosecutor may request that the relevant State make available to the Prosecutor information on the proceedings. That information shall, at the request of the State concerned, be confidential. If the Prosecutor thereafter decides to proceed with an investigation, he or she shall notify the State to which deferral of the proceedings has taken place.
+(11.) If the Prosecutor, having regard to the matters referred to in [article 17](#DLM65573), defers an investigation, the Prosecutor may request that the relevant State make available to the Prosecutor information on the proceedings. That information shall, at the request of the State concerned, be confidential. If the Prosecutor thereafter decides to proceed with an investigation, he or she shall notify the State to which deferral of the proceedings has taken place.
 
 <a id="DLM65576"></a>
 
@@ -3941,9 +3929,9 @@ No investigation or prosecution may be commenced or proceeded with under this St
 
 (1.) Except as provided in this Statute, no person shall be tried before the Court with respect to conduct which formed the basis of crimes for which the person has been convicted or acquitted by the Court.
 
-(2.) No person shall be tried by another court for a crime referred to in article [5](#DLM65561) for which that person has already been convicted or acquitted by the Court.
+(2.) No person shall be tried by another court for a crime referred to in [article 5](#DLM65561) for which that person has already been convicted or acquitted by the Court.
 
-(3.) No person who has been tried by another court for conduct also proscribed under article [6](#DLM65562), [7](#DLM65563) or [8](#DLM65564) shall be tried by the Court with respect to the same conduct unless the proceedings in the other court:
+(3.) No person who has been tried by another court for conduct also proscribed under [article 6](#DLM65562), [7](#DLM65563) or [8](#DLM65564) shall be tried by the Court with respect to the same conduct unless the proceedings in the other court:
 
 - (a) Were for the purpose of shielding the person concerned from criminal responsibility for crimes within the jurisdiction of the Court; or
 - (b) Otherwise were not conducted independently or impartially in accordance with the norms of due process recognized by international law and were conducted in a manner which, in the circumstances, was inconsistent with an intent to bring the person concerned to justice.
@@ -3960,7 +3948,7 @@ No investigation or prosecution may be commenced or proceeded with under this St
 
 (2.) The Court may apply principles and rules of law as interpreted in its previous decisions.
 
-(3.) The application and interpretation of law pursuant to this article must be consistent with internationally recognized human rights, and be without any adverse distinction founded on grounds such as gender as defined in article 7, paragraph [3](#DLM65563), age, race, colour, language, religion or belief, political or other opinion, national, ethnic or social origin, wealth, birth or other status.
+(3.) The application and interpretation of law pursuant to this article must be consistent with internationally recognized human rights, and be without any adverse distinction founded on grounds such as gender as defined in [article 7](#DLM65563), paragraph 3, age, race, colour, language, religion or belief, political or other opinion, national, ethnic or social origin, wealth, birth or other status.
 
 <a id="DLM65578"></a>
 
@@ -4034,7 +4022,7 @@ In addition to other grounds of criminal responsibility under this Statute for c
 - (a) A military commander or person effectively acting as a military commander shall be criminally responsible for crimes within the jurisdiction of the Court committed by forces under his or her effective command and control, or effective authority and control as the case may be, as a result of his or her failure to exercise control properly over such forces, where:
   - (i) That military commander or person either knew or, owing to the circumstances at the time, should have known that the forces were committing or about to commit such crimes; and
   - (ii) That military commander or person failed to take all necessary and reasonable measures within his or her power to prevent or repress their commission or to submit the matter to the competent authorities for investigation and prosecution.
-- (b) With respect to superior and subordinate relationships not described in paragraph [(a)](#DLM65585), a superior shall be criminally responsible for crimes within the jurisdiction of the Court committed by subordinates under his or her effective authority and control, as a result of his or her failure to exercise control properly over such subordinates, where:
+- (b) With respect to superior and subordinate relationships not described in paragraph (a), a superior shall be criminally responsible for crimes within the jurisdiction of the Court committed by subordinates under his or her effective authority and control, as a result of his or her failure to exercise control properly over such subordinates, where:
   - (i) The superior either knew, or consciously disregarded information which clearly indicated, that the subordinates were committing or about to commit such crimes;
   - (ii) The crimes concerned activities that were within the effective responsibility and control of the superior; and
   - (iii) The superior failed to take all necessary and reasonable measures within his or her power to prevent or repress their commission or to submit the matter to the competent authorities for investigation and prosecution.
@@ -4073,7 +4061,7 @@ The crimes within the jurisdiction of the Court shall not be subject to any stat
 
 (2.) The Court shall determine the applicability of the grounds for excluding criminal responsibility provided for in this Statute to the case before it.
 
-(3.) At trial, the Court may consider a ground for excluding criminal responsibility other than those referred to in paragraph [1](#DLM65588) where such a ground is derived from applicable law as set forth in article [21](#DLM65577). The procedures relating to the consideration of such a ground shall be provided for in the Rules of Procedure and Evidence.
+(3.) At trial, the Court may consider a ground for excluding criminal responsibility other than those referred to in paragraph 1 where such a ground is derived from applicable law as set forth in [article 21](#DLM65577). The procedures relating to the consideration of such a ground shall be provided for in the Rules of Procedure and Evidence.
 
 <a id="DLM65589"></a>
 
@@ -4081,7 +4069,7 @@ The crimes within the jurisdiction of the Court shall not be subject to any stat
 
 (1.) A mistake of fact shall be a ground for excluding criminal responsibility only if it negates the mental element required by the crime.
 
-(2.) A mistake of law as to whether a particular type of conduct is a crime within the jurisdiction of the Court shall not be a ground for excluding criminal responsibility. A mistake of law may, however, be a ground for excluding criminal responsibility if it negates the mental element required by such a crime, or as provided for in article [33](#DLM65590).
+(2.) A mistake of law as to whether a particular type of conduct is a crime within the jurisdiction of the Court shall not be a ground for excluding criminal responsibility. A mistake of law may, however, be a ground for excluding criminal responsibility if it negates the mental element required by such a crime, or as provided for in [article 33](#DLM65590).
 
 <a id="DLM65590"></a>
 
@@ -4118,23 +4106,23 @@ The Court shall be composed of the following organs:
 
 (2.) The judges composing the Presidency shall serve on a full-time basis as soon as they are elected.
 
-(3.) The Presidency may, on the basis of the workload of the Court and in consultation with its members, decide from time to time to what extent the remaining judges shall be required to serve on a full-time basis. Any such arrangement shall be without prejudice to the provisions of article [40](#DLM65598).
+(3.) The Presidency may, on the basis of the workload of the Court and in consultation with its members, decide from time to time to what extent the remaining judges shall be required to serve on a full-time basis. Any such arrangement shall be without prejudice to the provisions of [article 40](#DLM65598).
 
-(4.) The financial arrangements for judges not required to serve on a full-time basis shall be made in accordance with article [49](#DLM66007).
+(4.) The financial arrangements for judges not required to serve on a full-time basis shall be made in accordance with [article 49](#DLM66007).
 
 <a id="DLM65594"></a>
 
 #### Article 36 Qualifications, nomination and election of judges
 
-(1.) Subject to the provisions of paragraph [2](#DLM65594), there shall be 18 judges of the Court.
+(1.) Subject to the provisions of paragraph 2, there shall be 18 judges of the Court.
 
 (2.)
 
-- (a) The Presidency, acting on behalf of the Court, may propose an increase in the number of judges specified in paragraph [1](#DLM65594), indicating the reasons why this is considered necessary and appropriate. The Registrar shall promptly circulate any such proposal to all States Parties.
-- (b) Any such proposal shall then be considered at a meeting of the Assembly of States Parties to be convened in accordance with article [112](#DLM66077). The proposal shall be considered adopted if approved at the meeting by a vote of two thirds of the members of the Assembly of States Parties and shall enter into force at such time as decided by the Assembly of States Parties.
+- (a) The Presidency, acting on behalf of the Court, may propose an increase in the number of judges specified in paragraph 1, indicating the reasons why this is considered necessary and appropriate. The Registrar shall promptly circulate any such proposal to all States Parties.
+- (b) Any such proposal shall then be considered at a meeting of the Assembly of States Parties to be convened in accordance with [article 112](#DLM66077). The proposal shall be considered adopted if approved at the meeting by a vote of two thirds of the members of the Assembly of States Parties and shall enter into force at such time as decided by the Assembly of States Parties.
 - (c)
-  - (i) Once a proposal for an increase in the number of judges has been adopted under subparagraph [(b)](#DLM65594), the election of the additional judges shall take place at the next session of the Assembly of States Parties in accordance with paragraphs [3 to 8](#DLM65594), and article 37, paragraph [2](#DLM65595);
-  - (ii) Once a proposal for an increase in the number of judges has been adopted and brought into effect under subparagraphs [(b)](#DLM65594) and [(c)(i)](#DLM65594), it shall be open to the Presidency at any time thereafter, if the workload of the Court justifies it, to propose a reduction in the number of judges, provided that the number of judges shall not be reduced below that specified in paragraph [1](#DLM65594). The proposal shall be dealt with in accordance with the procedure laid down in subparagraphs [(a)](#DLM65594) and [(b)](#DLM65594). In the event that the proposal is adopted, the number of judges shall be progressively decreased as the terms of office of serving judges expire, until the necessary number has been reached.
+  - (i) Once a proposal for an increase in the number of judges has been adopted under subparagraph (b), the election of the additional judges shall take place at the next session of the Assembly of States Parties in accordance with paragraphs 3 to 8, and [article 37](#DLM65595), paragraph 2;
+  - (ii) Once a proposal for an increase in the number of judges has been adopted and brought into effect under subparagraphs (b) and (c)(i), it shall be open to the Presidency at any time thereafter, if the workload of the Court justifies it, to propose a reduction in the number of judges, provided that the number of judges shall not be reduced below that specified in paragraph 1. The proposal shall be dealt with in accordance with the procedure laid down in subparagraphs (a) and (b). In the event that the proposal is adopted, the number of judges shall be progressively decreased as the terms of office of serving judges expire, until the necessary number has been reached.
 
 (3.)
 
@@ -4150,22 +4138,22 @@ The Court shall be composed of the following organs:
   - (i) By the procedure for the nomination of candidates for appointment to the highest judicial offices in the State in question; or
   - (ii) By the procedure provided for the nomination of candidates for the International Court of Justice in the Statute of that Court.
 
-Nominations shall be accompanied by a statement in the necessary detail specifying how the candidate fulfils the requirements of paragraph [3](#DLM65594).
+Nominations shall be accompanied by a statement in the necessary detail specifying how the candidate fulfils the requirements of paragraph 3.
 
 - (b) Each State Party may put forward one candidate for any given election who need not necessarily be a national of that State Party but shall in any case be a national of a State Party.
 - (c) The Assembly of States Parties may decide to establish, if appropriate, an Advisory Committee on nominations. In that event, the Committee's composition and mandate shall be established by the Assembly of States Parties.
 
 (5.) For the purposes of the election, there shall be two lists of candidates:
 
-- List A containing the names of candidates with the qualifications specified in paragraph [3(b)(i)](#DLM65594); and
-- List B containing the names of candidates with the qualifications specified in paragraph [3(b)(ii)](#DLM65594).
+- List A containing the names of candidates with the qualifications specified in paragraph 3(b)(i); and
+- List B containing the names of candidates with the qualifications specified in paragraph 3(b)(ii).
 
 A candidate with sufficient qualifications for both lists may choose on which list to appear. At the first election to the Court, at least nine judges shall be elected from list A and at least five judges from list B. Subsequent elections shall be so organized as to maintain the equivalent proportion on the Court of judges qualified on the two lists.
 
 (6.)
 
-- (a) The judges shall be elected by secret ballot at a meeting of the Assembly of States Parties convened for that purpose under article [112](#DLM66077). Subject to paragraph [7](#DLM65594), the persons elected to the Court shall be the 18 candidates who obtain the highest number of votes and a two-thirds majority of the States Parties present and voting.
-- (b) In the event that a sufficient number of judges is not elected on the first ballot, successive ballots shall be held in accordance with the procedures laid down in subparagraph [(a)](#DLM65594) until the remaining places have been filled.
+- (a) The judges shall be elected by secret ballot at a meeting of the Assembly of States Parties convened for that purpose under [article 112](#DLM66077). Subject to paragraph 7, the persons elected to the Court shall be the 18 candidates who obtain the highest number of votes and a two-thirds majority of the States Parties present and voting.
+- (b) In the event that a sufficient number of judges is not elected on the first ballot, successive ballots shall be held in accordance with the procedures laid down in subparagraph (a) until the remaining places have been filled.
 
 (7.) No two judges may be nationals of the same State. A person who, for the purposes of membership of the Court, could be regarded as a national of more than one State shall be deemed to be a national of the State in which that person ordinarily exercises civil and political rights.
 
@@ -4179,19 +4167,19 @@ A candidate with sufficient qualifications for both lists may choose on which li
 
 (9.)
 
-- (a) Subject to subparagraph [(b)](#DLM65594), judges shall hold office for a term of nine years and, subject to subparagraph [(c)](#DLM65594) and to article 37, paragraph [2](#DLM65595), shall not be eligible for re-election.
+- (a) Subject to subparagraph (b), judges shall hold office for a term of nine years and, subject to subparagraph (c) and to [article 37](#DLM65595), paragraph 2, shall not be eligible for re-election.
 - (b) At the first election, one third of the judges elected shall be selected by lot to serve for a term of three years; one third of the judges elected shall be selected by lot to serve for a term of six years; and the remainder shall serve for a term of nine years.
-- (c) A judge who is selected to serve for a term of three years under subparagraph [(b)](#DLM65594) shall be eligible for re-election for a full term.
+- (c) A judge who is selected to serve for a term of three years under subparagraph (b) shall be eligible for re-election for a full term.
 
-(10.) Notwithstanding paragraph [9](#DLM65594), a judge assigned to a Trial or Appeals Chamber in accordance with article [39](#DLM65597) shall continue in office to complete any trial or appeal the hearing of which has already commenced before that Chamber.
+(10.) Notwithstanding paragraph 9, a judge assigned to a Trial or Appeals Chamber in accordance with [article 39](#DLM65597) shall continue in office to complete any trial or appeal the hearing of which has already commenced before that Chamber.
 
 <a id="DLM65595"></a>
 
 #### Article 37 Judicial vacancies
 
-(1.) In the event of a vacancy, an election shall be held in accordance with article [36](#DLM65594) to fill the vacancy.
+(1.) In the event of a vacancy, an election shall be held in accordance with [article 36](#DLM65594) to fill the vacancy.
 
-(2.) A judge elected to fill a vacancy shall serve for the remainder of the predecessor's term and, if that period is three years or less, shall be eligible for re-election for a full term under article [36](#DLM65594).
+(2.) A judge elected to fill a vacancy shall serve for the remainder of the predecessor's term and, if that period is three years or less, shall be eligible for re-election for a full term under [article 36](#DLM65594).
 
 <a id="DLM65596"></a>
 
@@ -4206,13 +4194,13 @@ A candidate with sufficient qualifications for both lists may choose on which li
 - (a) The proper administration of the Court, with the exception of the Office of the Prosecutor; and
 - (b) The other functions conferred upon it in accordance with this Statute.
 
-(4.) In discharging its responsibility under paragraph [3(a)](#DLM65596), the Presidency shall coordinate with and seek the concurrence of the Prosecutor on all matters of mutual concern.
+(4.) In discharging its responsibility under paragraph 3(a), the Presidency shall coordinate with and seek the concurrence of the Prosecutor on all matters of mutual concern.
 
 <a id="DLM65597"></a>
 
 #### Article 39 Chambers
 
-(1.) As soon as possible after the election of the judges, the Court shall organize itself into the divisions specified in article 34, paragraph [(b)](#DLM65592). The Appeals Division shall be composed of the President and four other judges, the Trial Division of not less than six judges and the Pre-Trial Division of not less than six judges. The assignment of judges to divisions shall be based on the nature of the functions to be performed by each division and the qualifications and experience of the judges elected to the Court, in such a way that each division shall contain an appropriate combination of expertise in criminal law and procedure and in international law. The Trial and Pre-Trial Divisions shall be composed predominantly of judges with criminal trial experience.
+(1.) As soon as possible after the election of the judges, the Court shall organize itself into the divisions specified in [article 34](#DLM65592), paragraph (b). The Appeals Division shall be composed of the President and four other judges, the Trial Division of not less than six judges and the Pre-Trial Division of not less than six judges. The assignment of judges to divisions shall be based on the nature of the functions to be performed by each division and the qualifications and experience of the judges elected to the Court, in such a way that each division shall contain an appropriate combination of expertise in criminal law and procedure and in international law. The Trial and Pre-Trial Divisions shall be composed predominantly of judges with criminal trial experience.
 
 (2.)
 
@@ -4240,7 +4228,7 @@ A candidate with sufficient qualifications for both lists may choose on which li
 
 (3.) Judges required to serve on a full-time basis at the seat of the Court shall not engage in any other occupation of a professional nature.
 
-(4.) Any question regarding the application of paragraphs [2](#DLM65598) and [3](#DLM65598) shall be decided by an absolute majority of the judges. Where any such question concerns an individual judge, that judge shall not take part in the decision.
+(4.) Any question regarding the application of paragraphs 2 and 3 shall be decided by an absolute majority of the judges. Where any such question concerns an individual judge, that judge shall not take part in the decision.
 
 <a id="DLM65599"></a>
 
@@ -4283,7 +4271,7 @@ A candidate with sufficient qualifications for both lists may choose on which li
 
 #### Article 43 The Registry
 
-(1.) The Registry shall be responsible for the non-judicial aspects of the administration and servicing of the Court, without prejudice to the functions and powers of the Prosecutor in accordance with article [42](#DLM66000).
+(1.) The Registry shall be responsible for the non-judicial aspects of the administration and servicing of the Court, without prejudice to the functions and powers of the Prosecutor in accordance with [article 42](#DLM66000).
 
 (2.) The Registry shall be headed by the Registrar, who shall be the principal administrative officer of the Court. The Registrar shall exercise his or her functions under the authority of the President of the Court.
 
@@ -4301,7 +4289,7 @@ A candidate with sufficient qualifications for both lists may choose on which li
 
 (1.) The Prosecutor and the Registrar shall appoint such qualified staff as may be required to their respective offices. In the case of the Prosecutor, this shall include the appointment of investigators.
 
-(2.) In the employment of staff, the Prosecutor and the Registrar shall ensure the highest standards of efficiency, competency and integrity, and shall have regard, mutatis mutandis, to the criteria set forth in article 36, paragraph [8](#DLM65594).
+(2.) In the employment of staff, the Prosecutor and the Registrar shall ensure the highest standards of efficiency, competency and integrity, and shall have regard, mutatis mutandis, to the criteria set forth in [article 36](#DLM65594), paragraph 8.
 
 (3.) The Registrar, with the agreement of the Presidency and the Prosecutor, shall propose Staff Regulations which include the terms and conditions upon which the staff of the Court shall be appointed, remunerated and dismissed. The Staff Regulations shall be approved by the Assembly of States Parties.
 
@@ -4317,12 +4305,12 @@ Before taking up their respective duties under this Statute, the judges, the Pro
 
 #### Article 46 Removal from office
 
-(1.) A judge, the Prosecutor, a Deputy Prosecutor, the Registrar or the Deputy Registrar shall be removed from office if a decision to this effect is made in accordance with paragraph [2](#DLM66004), in cases where that person:
+(1.) A judge, the Prosecutor, a Deputy Prosecutor, the Registrar or the Deputy Registrar shall be removed from office if a decision to this effect is made in accordance with paragraph 2, in cases where that person:
 
 - (a) Is found to have committed serious misconduct or a serious breach of his or her duties under this Statute, as provided for in the Rules of Procedure and Evidence; or
 - (b) Is unable to exercise the functions required by this Statute.
 
-(2.) A decision as to the removal from office of a judge, the Prosecutor or a Deputy Prosecutor under paragraph [1](#DLM66004) shall be made by the Assembly of States Parties, by secret ballot:
+(2.) A decision as to the removal from office of a judge, the Prosecutor or a Deputy Prosecutor under paragraph 1 shall be made by the Assembly of States Parties, by secret ballot:
 
 - (a) In the case of a judge, by a two-thirds majority of the States Parties upon a recommendation adopted by a two-thirds majority of the other judges;
 - (b) In the case of the Prosecutor, by an absolute majority of the States Parties;
@@ -4336,7 +4324,7 @@ Before taking up their respective duties under this Statute, the judges, the Pro
 
 #### Article 47 Disciplinary measures
 
-A judge, Prosecutor, Deputy Prosecutor, Registrar or Deputy Registrar who has committed misconduct of a less serious nature than that set out in article 46, paragraph [1](#DLM66004), shall be subject to disciplinary measures, in accordance with the Rules of Procedure and Evidence.
+A judge, Prosecutor, Deputy Prosecutor, Registrar or Deputy Registrar who has committed misconduct of a less serious nature than that set out in [article 46](#DLM66004), paragraph 1, shall be subject to disciplinary measures, in accordance with the Rules of Procedure and Evidence.
 
 <a id="DLM66006"></a>
 
@@ -4414,23 +4402,23 @@ Such amendments shall enter into force upon adoption by a two-thirds majority of
 (1.) The Prosecutor shall, having evaluated the information made available to him or her, initiate an investigation unless he or she determines that there is no reasonable basis to proceed under this Statute. In deciding whether to initiate an investigation, the Prosecutor shall consider whether:
 
 - (a) The information available to the Prosecutor provides a reasonable basis to believe that a crime within the jurisdiction of the Court has been or is being committed;
-- (b) The case is or would be admissible under article [17](#DLM65573); and
+- (b) The case is or would be admissible under [article 17](#DLM65573); and
 - (c) Taking into account the gravity of the crime and the interests of victims, there are nonetheless substantial reasons to believe that an investigation would not serve the interests of justice.
 
-If the Prosecutor determines that there is no reasonable basis to proceed and his or her determination is based solely on subparagraph [(c)](#DLM66012) above, he or she shall inform the Pre-Trial Chamber.
+If the Prosecutor determines that there is no reasonable basis to proceed and his or her determination is based solely on subparagraph (c) above, he or she shall inform the Pre-Trial Chamber.
 
 (2.) If, upon investigation, the Prosecutor concludes that there is not a sufficient basis for a prosecution because:
 
-- (a) There is not a sufficient legal or factual basis to seek a warrant or summons under article [58](#DLM66017);
-- (b) The case is inadmissible under article [17](#DLM65573); or
+- (a) There is not a sufficient legal or factual basis to seek a warrant or summons under [article 58](#DLM66017);
+- (b) The case is inadmissible under [article 17](#DLM65573); or
 - (c) A prosecution is not in the interests of justice, taking into account all the circumstances, including the gravity of the crime, the interests of victims and the age or infirmity of the alleged perpetrator, and his or her role in the alleged crime;
 
-the Prosecutor shall inform the Pre-Trial Chamber and the State making a referral under article [14](#DLM65570) or the Security Council in a case under article 13, paragraph [(b)](#DLM65569), of his or her conclusion and the reasons for the conclusion.
+the Prosecutor shall inform the Pre-Trial Chamber and the State making a referral under [article 14](#DLM65570) or the Security Council in a case under [article 13](#DLM65569), paragraph (b), of his or her conclusion and the reasons for the conclusion.
 
 (3.)
 
-- (a) At the request of the State making a referral under article [14](#DLM65570) or the Security Council under article 13, paragraph [(b)](#DLM65569), the Pre-Trial Chamber may review a decision of the Prosecutor under paragraph [1](#DLM66012) or [2](#DLM66012) not to proceed and may request the Prosecutor to reconsider that decision.
-- (b) In addition, the Pre-Trial Chamber may, on its own initiative, review a decision of the Prosecutor not to proceed if it is based solely on paragraph [1(c)](#DLM66012) or [2(c)](#DLM66012). In such a case, the decision of the Prosecutor shall be effective only if confirmed by the Pre-Trial Chamber.
+- (a) At the request of the State making a referral under [article 14](#DLM65570) or the Security Council under [article 13](#DLM65569), paragraph (b), the Pre-Trial Chamber may review a decision of the Prosecutor under paragraph 1 or 2 not to proceed and may request the Prosecutor to reconsider that decision.
+- (b) In addition, the Pre-Trial Chamber may, on its own initiative, review a decision of the Prosecutor not to proceed if it is based solely on paragraph 1(c) or 2(c). In such a case, the decision of the Prosecutor shall be effective only if confirmed by the Pre-Trial Chamber.
 
 (4.) The Prosecutor may, at any time, reconsider a decision whether to initiate an investigation or prosecution based on new facts or information.
 
@@ -4441,13 +4429,13 @@ the Prosecutor shall inform the Pre-Trial Chamber and the State making a referra
 (1.) The Prosecutor shall:
 
 - (a) In order to establish the truth, extend the investigation to cover all facts and evidence relevant to an assessment of whether there is criminal responsibility under this Statute, and, in doing so, investigate incriminating and exonerating circumstances equally;
-- (b) Take appropriate measures to ensure the effective investigation and prosecution of crimes within the jurisdiction of the Court, and in doing so, respect the interests and personal circumstances of victims and witnesses, including age, gender as defined in article 7, paragraph [3](#DLM65563), and health, and take into account the nature of the crime, in particular where it involves sexual violence, gender violence or violence against children; and
+- (b) Take appropriate measures to ensure the effective investigation and prosecution of crimes within the jurisdiction of the Court, and in doing so, respect the interests and personal circumstances of victims and witnesses, including age, gender as defined in [article 7](#DLM65563), paragraph 3, and health, and take into account the nature of the crime, in particular where it involves sexual violence, gender violence or violence against children; and
 - (c) Fully respect the rights of persons arising under this Statute.
 
 (2.) The Prosecutor may conduct investigations on the territory of a State:
 
-- (a) In accordance with the provisions of Part [9](#DLM66048); or
-- (b) As authorized by the Pre-Trial Chamber under article 57, paragraph [3(d)](#DLM66016).
+- (a) In accordance with the provisions of [Part 9](#DLM66048); or
+- (b) As authorized by the Pre-Trial Chamber under [article 57](#DLM66016), paragraph 3(d).
 
 (3.) The Prosecutor may:
 
@@ -4469,7 +4457,7 @@ the Prosecutor shall inform the Pre-Trial Chamber and the State making a referra
 - (c) Shall, if questioned in a language other than a language the person fully understands and speaks, have, free of any cost, the assistance of a competent interpreter and such translations as are necessary to meet the requirements of fairness; and
 - (d) Shall not be subjected to arbitrary arrest or detention, and shall not be deprived of his or her liberty except on such grounds and in accordance with such procedures as are established in this Statute.
 
-(2.) Where there are grounds to believe that a person has committed a crime within the jurisdiction of the Court and that person is about to be questioned either by the Prosecutor, or by national authorities pursuant to a request made under Part [9](#DLM66048), that person shall also have the following rights of which he or she shall be informed prior to being questioned:
+(2.) Where there are grounds to believe that a person has committed a crime within the jurisdiction of the Court and that person is about to be questioned either by the Prosecutor, or by national authorities pursuant to a request made under [Part 9](#DLM66048), that person shall also have the following rights of which he or she shall be informed prior to being questioned:
 
 - (a) To be informed, prior to being questioned, that there are grounds to believe that he or she has committed a crime within the jurisdiction of the Court;
 - (b) To remain silent, without such silence being a consideration in the determination of guilt or innocence;
@@ -4484,9 +4472,9 @@ the Prosecutor shall inform the Pre-Trial Chamber and the State making a referra
 
 - (a) Where the Prosecutor considers an investigation to present a unique opportunity to take testimony or a statement from a witness or to examine, collect or test evidence, which may not be available subsequently for the purposes of a trial, the Prosecutor shall so inform the Pre-Trial Chamber.
 - (b) In that case, the Pre-Trial Chamber may, upon request of the Prosecutor, take such measures as may be necessary to ensure the efficiency and integrity of the proceedings and, in particular, to protect the rights of the defence.
-- (c) Unless the Pre-Trial Chamber orders otherwise, the Prosecutor shall provide the relevant information to the person who has been arrested or appeared in response to a summons in connection with the investigation referred to in subparagraph [(a)](#DLM66015), in order that he or she may be heard on the matter.
+- (c) Unless the Pre-Trial Chamber orders otherwise, the Prosecutor shall provide the relevant information to the person who has been arrested or appeared in response to a summons in connection with the investigation referred to in subparagraph (a), in order that he or she may be heard on the matter.
 
-(2.) The measures referred to in paragraph [1(b)](#DLM66015) may include:
+(2.) The measures referred to in paragraph 1(b) may include:
 
 - (a) Making recommendations or orders regarding procedures to be followed;
 - (b) Directing that a record be made of the proceedings;
@@ -4500,7 +4488,7 @@ the Prosecutor shall inform the Pre-Trial Chamber and the State making a referra
 - (a) Where the Prosecutor has not sought measures pursuant to this article but the Pre-Trial Chamber considers that such measures are required to preserve evidence that it deems would be essential for the defence at trial, it shall consult with the Prosecutor as to whether there is good reason for the Prosecutor's failure to request the measures. If upon consultation, the Pre-Trial Chamber concludes that the Prosecutor's failure to request such measures is unjustified, the Pre-Trial Chamber may take such measures on its own initiative.
 - (b) A decision of the Pre-Trial Chamber to act on its own initiative under this paragraph may be appealed by the Prosecutor. The appeal shall be heard on an expedited basis.
 
-(4.) The admissibility of evidence preserved or collected for trial pursuant to this article, or the record thereof, shall be governed at trial by article [69](#DLM66029), and given such weight as determined by the Trial Chamber.
+(4.) The admissibility of evidence preserved or collected for trial pursuant to this article, or the record thereof, shall be governed at trial by [article 69](#DLM66029), and given such weight as determined by the Trial Chamber.
 
 <a id="DLM66016"></a>
 
@@ -4510,16 +4498,16 @@ the Prosecutor shall inform the Pre-Trial Chamber and the State making a referra
 
 (2.)
 
-- (a) Orders or rulings of the Pre-Trial Chamber issued under articles [15](#DLM65571), [18](#DLM65574), [19](#DLM65575), 54, paragraph [2](#DLM66013), 61, paragraph [7](#DLM66020), and [72](#DLM66032) must be concurred in by a majority of its judges.
+- (a) Orders or rulings of the Pre-Trial Chamber issued under [articles 15](#DLM65571), [18](#DLM65574), [19](#DLM65575), [54](#DLM66013), paragraph 2, [61](#DLM66020), paragraph 7, and [72](#DLM66032) must be concurred in by a majority of its judges.
 - (b) In all other cases, a single judge of the Pre-Trial Chamber may exercise the functions provided for in this Statute, unless otherwise provided for in the Rules of Procedure and Evidence or by a majority of the Pre-Trial Chamber.
 
 (3.) In addition to its other functions under this Statute, the Pre-Trial Chamber may:
 
 - (a) At the request of the Prosecutor, issue such orders and warrants as may be required for the purposes of an investigation;
-- (b) Upon the request of a person who has been arrested or has appeared pursuant to a summons under article [58](#DLM66017), issue such orders, including measures such as those described in article [56](#DLM66015), or seek such cooperation pursuant to Part [9](#DLM66048) as may be necessary to assist the person in the preparation of his or her defence;
+- (b) Upon the request of a person who has been arrested or has appeared pursuant to a summons under [article 58](#DLM66017), issue such orders, including measures such as those described in [article 56](#DLM66015), or seek such cooperation pursuant to [Part 9](#DLM66048) as may be necessary to assist the person in the preparation of his or her defence;
 - (c) Where necessary, provide for the protection and privacy of victims and witnesses, the preservation of evidence, the protection of persons who have been arrested or appeared in response to a summons, and the protection of national security information;
-- (d) Authorize the Prosecutor to take specific investigative steps within the territory of a State Party without having secured the cooperation of that State under Part [9](#DLM66048) if, whenever possible having regard to the views of the State concerned, the Pre-Trial Chamber has determined in that case that the State is clearly unable to execute a request for cooperation due to the unavailability of any authority or any component of its judicial system competent to execute the request for cooperation under Part [9](#DLM66048).
-- (e) Where a warrant of arrest or a summons has been issued under article [58](#DLM66017), and having due regard to the strength of the evidence and the rights of the parties concerned, as provided for in this Statute and the Rules of Procedure and Evidence, seek the cooperation of States pursuant to article 93, paragraph [1(k)](#DLM66056), to take protective measures for the purpose of forfeiture, in particular for the ultimate benefit of victims.
+- (d) Authorize the Prosecutor to take specific investigative steps within the territory of a State Party without having secured the cooperation of that State under [Part 9](#DLM66048) if, whenever possible having regard to the views of the State concerned, the Pre-Trial Chamber has determined in that case that the State is clearly unable to execute a request for cooperation due to the unavailability of any authority or any component of its judicial system competent to execute the request for cooperation under [Part9](#DLM66048).
+- (e) Where a warrant of arrest or a summons has been issued under [article 58](#DLM66017), and having due regard to the strength of the evidence and the rights of the parties concerned, as provided for in this Statute and the Rules of Procedure and Evidence, seek the cooperation of States pursuant to [article 93](#DLM66056), paragraph 1(k), to take protective measures for the purpose of forfeiture, in particular for the ultimate benefit of victims.
 
 <a id="DLM66017"></a>
 
@@ -4549,7 +4537,7 @@ the Prosecutor shall inform the Pre-Trial Chamber and the State making a referra
 
 (4.) The warrant of arrest shall remain in effect until otherwise ordered by the Court.
 
-(5.) On the basis of the warrant of arrest, the Court may request the provisional arrest or the arrest and surrender of the person under Part [9](#DLM66048).
+(5.) On the basis of the warrant of arrest, the Court may request the provisional arrest or the arrest and surrender of the person under [Part 9](#DLM66048).
 
 (6.) The Prosecutor may request the Pre-Trial Chamber to amend the warrant of arrest by modifying or adding to the crimes specified therein. The Pre-Trial Chamber shall so amend the warrant if it is satisfied that there are reasonable grounds to believe that the person committed the modified or additional crimes.
 
@@ -4566,7 +4554,7 @@ The summons shall be served on the person.
 
 #### Article 59 Arrest proceedings in the custodial State
 
-(1.) A State Party which has received a request for provisional arrest or for arrest and surrender shall immediately take steps to arrest the person in question in accordance with its laws and the provisions of Part [9](#DLM66048).
+(1.) A State Party which has received a request for provisional arrest or for arrest and surrender shall immediately take steps to arrest the person in question in accordance with its laws and the provisions of [Part 9](#DLM66048).
 
 (2.) A person arrested shall be brought promptly before the competent judicial authority in the custodial State which shall determine, in accordance with the law of that State, that:
 
@@ -4576,7 +4564,7 @@ The summons shall be served on the person.
 
 (3.) The person arrested shall have the right to apply to the competent authority in the custodial State for interim release pending surrender.
 
-(4.) In reaching a decision on any such application, the competent authority in the custodial State shall consider whether, given the gravity of the alleged crimes, there are urgent and exceptional circumstances to justify interim release and whether necessary safeguards exist to ensure that the custodial State can fulfil its duty to surrender the person to the Court. It shall not be open to the competent authority of the custodial State to consider whether the warrant of arrest was properly issued in accordance with article 58, paragraph [1(a)](#DLM66017) and [(b)](#DLM66017).
+(4.) In reaching a decision on any such application, the competent authority in the custodial State shall consider whether, given the gravity of the alleged crimes, there are urgent and exceptional circumstances to justify interim release and whether necessary safeguards exist to ensure that the custodial State can fulfil its duty to surrender the person to the Court. It shall not be open to the competent authority of the custodial State to consider whether the warrant of arrest was properly issued in accordance with [article 58](#DLM66017), paragraph 1(a) and (b).
 
 (5.) The Pre-Trial Chamber shall be notified of any request for interim release and shall make recommendations to the competent authority in the custodial State. The competent authority in the custodial State shall give full consideration to such recommendations, including any recommendations on measures to prevent the escape of the person, before rendering its decision.
 
@@ -4590,7 +4578,7 @@ The summons shall be served on the person.
 
 (1.) Upon the surrender of the person to the Court, or the person's appearance before the Court voluntarily or pursuant to a summons, the Pre-Trial Chamber shall satisfy itself that the person has been informed of the crimes which he or she is alleged to have committed, and of his or her rights under this Statute, including the right to apply for interim release pending trial.
 
-(2.) A person subject to a warrant of arrest may apply for interim release pending trial. If the Pre-Trial Chamber is satisfied that the conditions set forth in article 58, paragraph [1](#DLM66017), are met, the person shall continue to be detained. If it is not so satisfied, the Pre-Trial Chamber shall release the person, with or without conditions.
+(2.) A person subject to a warrant of arrest may apply for interim release pending trial. If the Pre-Trial Chamber is satisfied that the conditions set forth in [article 58](#DLM66017), paragraph 1, are met, the person shall continue to be detained. If it is not so satisfied, the Pre-Trial Chamber shall release the person, with or without conditions.
 
 (3.) The Pre-Trial Chamber shall periodically review its ruling on the release or detention of the person, and may do so at any time on the request of the Prosecutor or the person. Upon such review, it may modify its ruling as to detention, release or conditions of release, if it is satisfied that changed circumstances so require.
 
@@ -4602,7 +4590,7 @@ The summons shall be served on the person.
 
 #### Article 61 Confirmation of the charges before trial
 
-(1.) Subject to the provisions of paragraph [2](#DLM66020), within a reasonable time after the person's surrender or voluntary appearance before the Court, the Pre-Trial Chamber shall hold a hearing to confirm the charges on which the Prosecutor intends to seek trial. The hearing shall be held in the presence of the Prosecutor and the person charged, as well as his or her counsel.
+(1.) Subject to the provisions of paragraph 2, within a reasonable time after the person's surrender or voluntary appearance before the Court, the Pre-Trial Chamber shall hold a hearing to confirm the charges on which the Prosecutor intends to seek trial. The hearing shall be held in the presence of the Prosecutor and the person charged, as well as his or her counsel.
 
 (2.) The Pre-Trial Chamber may, upon request of the Prosecutor or on its own motion, hold a hearing in the absence of the person charged to confirm the charges on which the Prosecutor intends to seek trial when the person has:
 
@@ -4642,7 +4630,7 @@ The Pre-Trial Chamber may issue orders regarding the disclosure of information f
 
 (10.) Any warrant previously issued shall cease to have effect with respect to any charges which have not been confirmed by the Pre-Trial Chamber or which have been withdrawn by the Prosecutor.
 
-(11.) Once the charges have been confirmed in accordance with this article, the Presidency shall constitute a Trial Chamber which, subject to paragraph [9](#DLM66020) and to article 64, paragraph [4](#DLM66024), shall be responsible for the conduct of subsequent proceedings and may exercise any function of the Pre-Trial Chamber that is relevant and capable of application in those proceedings.
+(11.) Once the charges have been confirmed in accordance with this article, the Presidency shall constitute a Trial Chamber which, subject to paragraph 9 and to [article 64](#DLM66024), paragraph 4, shall be responsible for the conduct of subsequent proceedings and may exercise any function of the Pre-Trial Chamber that is relevant and capable of application in those proceedings.
 
 <a id="DLM66021"></a>
 
@@ -4682,18 +4670,18 @@ Unless otherwise decided, the place of the trial shall be the seat of the Court.
 
 (6.) In performing its functions prior to trial or during the course of a trial, the Trial Chamber may, as necessary:
 
-- (a) Exercise any functions of the Pre-Trial Chamber referred to in article 61, paragraph [11](#DLM66020);
+- (a) Exercise any functions of the Pre-Trial Chamber referred to in [article 61](#DLM66020), paragraph 11;
 - (b) Require the attendance and testimony of witnesses and production of documents and other evidence by obtaining, if necessary, the assistance of States as provided in this Statute;
 - (c) Provide for the protection of confidential information;
 - (d) Order the production of evidence in addition to that already collected prior to the trial or presented during the trial by the parties;
 - (e) Provide for the protection of the accused, witnesses and victims; and
 - (f) Rule on any other relevant matters.
 
-(7.) The trial shall be held in public. The Trial Chamber may, however, determine that special circumstances require that certain proceedings be in closed session for the purposes set forth in article [68](#DLM66028), or to protect confidential or sensitive information to be given in evidence.
+(7.) The trial shall be held in public. The Trial Chamber may, however, determine that special circumstances require that certain proceedings be in closed session for the purposes set forth in [article 68](#DLM66028), or to protect confidential or sensitive information to be given in evidence.
 
 (8.)
 
-- (a) At the commencement of the trial, the Trial Chamber shall have read to the accused the charges previously confirmed by the Pre-Trial Chamber. The Trial Chamber shall satisfy itself that the accused understands the nature of the charges. It shall afford him or her the opportunity to make an admission of guilt in accordance with article [65](#DLM66025) or to plead not guilty.
+- (a) At the commencement of the trial, the Trial Chamber shall have read to the accused the charges previously confirmed by the Pre-Trial Chamber. The Trial Chamber shall satisfy itself that the accused understands the nature of the charges. It shall afford him or her the opportunity to make an admission of guilt in accordance with [article 65](#DLM66025) or to plead not guilty.
 - (b) At the trial, the presiding judge may give directions for the conduct of proceedings, including to ensure that they are conducted in a fair and impartial manner. Subject to any directions of the presiding judge, the parties may submit evidence in accordance with the provisions of this Statute.
 
 (9.) The Trial Chamber shall have, inter alia, the power on application of a party or on its own motion to:
@@ -4707,7 +4695,7 @@ Unless otherwise decided, the place of the trial shall be the seat of the Court.
 
 #### Article 65 Proceedings on an admission of guilt
 
-(1.) Where the accused makes an admission of guilt pursuant to article 64, paragraph [8(a)](#DLM66024), the Trial Chamber shall determine whether:
+(1.) Where the accused makes an admission of guilt pursuant to [article 64](#DLM66024), paragraph 8(a), the Trial Chamber shall determine whether:
 
 - (a) The accused understands the nature and consequences of the admission of guilt;
 - (b) The admission is voluntarily made by the accused after sufficient consultation with defence counsel; and
@@ -4716,9 +4704,9 @@ Unless otherwise decided, the place of the trial shall be the seat of the Court.
   - (ii) Any materials presented by the Prosecutor which supplement the charges and which the accused accepts; and
   - (iii) Any other evidence, such as the testimony of witnesses, presented by the Prosecutor or the accused.
 
-(2.) Where the Trial Chamber is satisfied that the matters referred to in paragraph [1](#DLM66025) are established, it shall consider the admission of guilt, together with any additional evidence presented, as establishing all the essential facts that are required to prove the crime to which the admission of guilt relates, and may convict the accused of that crime.
+(2.) Where the Trial Chamber is satisfied that the matters referred to in paragraph 1 are established, it shall consider the admission of guilt, together with any additional evidence presented, as establishing all the essential facts that are required to prove the crime to which the admission of guilt relates, and may convict the accused of that crime.
 
-(3.) Where the Trial Chamber is not satisfied that the matters referred to in paragraph [1](#DLM66025) are established, it shall consider the admission of guilt as not having been made, in which case it shall order that the trial be continued under the ordinary trial procedures provided by this Statute and may remit the case to another Trial Chamber.
+(3.) Where the Trial Chamber is not satisfied that the matters referred to in paragraph 1 are established, it shall consider the admission of guilt as not having been made, in which case it shall order that the trial be continued under the ordinary trial procedures provided by this Statute and may remit the case to another Trial Chamber.
 
 (4.) Where the Trial Chamber is of the opinion that a more complete presentation of the facts of the case is required in the interests of justice, in particular the interests of the victims, the Trial Chamber may:
 
@@ -4746,7 +4734,7 @@ Unless otherwise decided, the place of the trial shall be the seat of the Court.
 - (a) To be informed promptly and in detail of the nature, cause and content of the charge, in a language which the accused fully understands and speaks;
 - (b) To have adequate time and facilities for the preparation of the defence and to communicate freely with counsel of the accused's choosing in confidence;
 - (c) To be tried without undue delay;
-- (d) Subject to article 63, paragraph [2](#DLM66023), to be present at the trial, to conduct the defence in person or through legal assistance of the accused's choosing, to be informed, if the accused does not have legal assistance, of this right and to have legal assistance assigned by the Court in any case where the interests of justice so require, and without payment if the accused lacks sufficient means to pay for it;
+- (d) Subject to [article 63](#DLM66023), paragraph 2, to be present at the trial, to conduct the defence in person or through legal assistance of the accused's choosing, to be informed, if the accused does not have legal assistance, of this right and to have legal assistance assigned by the Court in any case where the interests of justice so require, and without payment if the accused lacks sufficient means to pay for it;
 - (e) To examine, or have examined, the witnesses against him or her and to obtain the attendance and examination of witnesses on his or her behalf under the same conditions as witnesses against him or her. The accused shall also be entitled to raise defences and to present other evidence admissible under this Statute;
 - (f) To have, free of any cost, the assistance of a competent interpreter and such translations as are necessary to meet the requirements of fairness, if any of the proceedings of or documents presented to the Court are not in a language which the accused fully understands and speaks;
 - (g) Not to be compelled to testify or to confess guilt and to remain silent, without such silence being a consideration in the determination of guilt or innocence;
@@ -4759,13 +4747,13 @@ Unless otherwise decided, the place of the trial shall be the seat of the Court.
 
 #### Article 68 Protection of the victims and witnesses and their participation in the proceedings
 
-(1.) The Court shall take appropriate measures to protect the safety, physical and psychological well-being, dignity and privacy of victims and witnesses. In so doing, the Court shall have regard to all relevant factors, including age, gender as defined in article 7, paragraph [3](#DLM65563), and health, and the nature of the crime, in particular, but not limited to, where the crime involves sexual or gender violence or violence against children. The Prosecutor shall take such measures particularly during the investigation and prosecution of such crimes. These measures shall not be prejudicial to or inconsistent with the rights of the accused and a fair and impartial trial.
+(1.) The Court shall take appropriate measures to protect the safety, physical and psychological well-being, dignity and privacy of victims and witnesses. In so doing, the Court shall have regard to all relevant factors, including age, gender as defined in [article 7](#DLM65563), paragraph 3, and health, and the nature of the crime, in particular, but not limited to, where the crime involves sexual or gender violence or violence against children. The Prosecutor shall take such measures particularly during the investigation and prosecution of such crimes. These measures shall not be prejudicial to or inconsistent with the rights of the accused and a fair and impartial trial.
 
-(2.) As an exception to the principle of public hearings provided for in article [67](#DLM66027), the Chambers of the Court may, to protect victims and witnesses or an accused, conduct any part of the proceedings in camera or allow the presentation of evidence by electronic or other special means. In particular, such measures shall be implemented in the case of a victim of sexual violence or a child who is a victim or a witness, unless otherwise ordered by the Court, having regard to all the circumstances, particularly the views of the victim or witness.
+(2.) As an exception to the principle of public hearings provided for in [article 67](#DLM66027), the Chambers of the Court may, to protect victims and witnesses or an accused, conduct any part of the proceedings in camera or allow the presentation of evidence by electronic or other special means. In particular, such measures shall be implemented in the case of a victim of sexual violence or a child who is a victim or a witness, unless otherwise ordered by the Court, having regard to all the circumstances, particularly the views of the victim or witness.
 
 (3.) Where the personal interests of the victims are affected, the Court shall permit their views and concerns to be presented and considered at stages of the proceedings determined to be appropriate by the Court and in a manner which is not prejudicial to or inconsistent with the rights of the accused and a fair and impartial trial. Such views and concerns may be presented by the legal representatives of the victims where the Court considers it appropriate, in accordance with the Rules of Procedure and Evidence.
 
-(4.) The Victims and Witnesses Unit may advise the Prosecutor and the Court on appropriate protective measures, security arrangements, counselling and assistance as referred to in article 43, paragraph [6](#DLM66001).
+(4.) The Victims and Witnesses Unit may advise the Prosecutor and the Court on appropriate protective measures, security arrangements, counselling and assistance as referred to in [article 43](#DLM66001), paragraph 6.
 
 (5.) Where the disclosure of evidence or information pursuant to this Statute may lead to the grave endangerment of the security of a witness or his or her family, the Prosecutor may, for the purposes of any proceedings conducted prior to the commencement of the trial, withhold such evidence or information and instead submit a summary thereof. Such measures shall be exercised in a manner which is not prejudicial to or inconsistent with the rights of the accused and a fair and impartial trial.
 
@@ -4777,9 +4765,9 @@ Unless otherwise decided, the place of the trial shall be the seat of the Court.
 
 (1.) Before testifying, each witness shall, in accordance with the Rules of Procedure and Evidence, give an undertaking as to the truthfulness of the evidence to be given by that witness.
 
-(2.) The testimony of a witness at trial shall be given in person, except to the extent provided by the measures set forth in article [68](#DLM66028) or in the Rules of Procedure and Evidence. The Court may also permit the giving of viva voce (oral) or recorded testimony of a witness by means of video or audio technology, as well as the introduction of documents or written transcripts, subject to this Statute and in accordance with the Rules of Procedure and Evidence. These measures shall not be prejudicial to or inconsistent with the rights of the accused.
+(2.) The testimony of a witness at trial shall be given in person, except to the extent provided by the measures set forth in [article 68](#DLM66028) or in the Rules of Procedure and Evidence. The Court may also permit the giving of viva voce (oral) or recorded testimony of a witness by means of video or audio technology, as well as the introduction of documents or written transcripts, subject to this Statute and in accordance with the Rules of Procedure and Evidence. These measures shall not be prejudicial to or inconsistent with the rights of the accused.
 
-(3.) The parties may submit evidence relevant to the case, in accordance with article [64](#DLM66024). The Court shall have the authority to request the submission of all evidence that it considers necessary for the determination of the truth.
+(3.) The parties may submit evidence relevant to the case, in accordance with [article 64](#DLM66024). The Court shall have the authority to request the submission of all evidence that it considers necessary for the determination of the truth.
 
 (4.) The Court may rule on the relevance or admissibility of any evidence, taking into account, inter alia, the probative value of the evidence and any prejudice that such evidence may cause to a fair trial or to a fair evaluation of the testimony of a witness, in accordance with the Rules of Procedure and Evidence.
 
@@ -4800,7 +4788,7 @@ Unless otherwise decided, the place of the trial shall be the seat of the Court.
 
 (1.) The Court shall have jurisdiction over the following offences against its administration of justice when committed intentionally:
 
-- (a) Giving false testimony when under an obligation pursuant to article 69, paragraph [1](#DLM66029), to tell the truth;
+- (a) Giving false testimony when under an obligation pursuant to [article 69](#DLM66029), paragraph 1, to tell the truth;
 - (b) Presenting evidence that the party knows is false or forged;
 - (c) Corruptly influencing a witness, obstructing or interfering with the attendance or testimony of a witness, retaliating against a witness for giving testimony or destroying, tampering with or interfering with the collection of evidence;
 - (d) Impeding, intimidating or corruptly influencing an official of the Court for the purpose of forcing or persuading the official not to perform, or to perform improperly, his or her duties;
@@ -4822,17 +4810,17 @@ Unless otherwise decided, the place of the trial shall be the seat of the Court.
 
 (1.) The Court may sanction persons present before it who commit misconduct, including disruption of its proceedings or deliberate refusal to comply with its directions, by administrative measures other than imprisonment, such as temporary or permanent removal from the courtroom, a fine or other similar measures provided for in the Rules of Procedure and Evidence.
 
-(2.) The procedures governing the imposition of the measures set forth in paragraph [1](#DLM66031) shall be those provided for in the Rules of Procedure and Evidence.
+(2.) The procedures governing the imposition of the measures set forth in paragraph 1 shall be those provided for in the Rules of Procedure and Evidence.
 
 <a id="DLM66032"></a>
 
 #### Article 72 Protection of national security information
 
-(1.) This article applies in any case where the disclosure of the information or documents of a State would, in the opinion of that State, prejudice its national security interests. Such cases include those falling within the scope of article 56, paragraphs [2](#DLM66015) and [3](#DLM66015), article 61, paragraph [3](#DLM66020), article 64, paragraph [3](#DLM66024), article 67, paragraph [2](#DLM66027), article 68, paragraph [6](#DLM66028), article 87, paragraph [6](#DLM66050) and article [93](#DLM66056), as well as cases arising at any other stage of the proceedings where such disclosure may be at issue.
+(1.) This article applies in any case where the disclosure of the information or documents of a State would, in the opinion of that State, prejudice its national security interests. Such cases include those falling within the scope of [article 56](#DLM66015), paragraphs 2 and 3, [article 61](#DLM66020), paragraph 3, [article 64](#DLM66024), paragraph 3, [article 67](#DLM66027), paragraph 2, [article 68](#DLM66028), paragraph 6, [article 87](#DLM66050), paragraph 6 and [article 93](#DLM66056), as well as cases arising at any other stage of the proceedings where such disclosure may be at issue.
 
 (2.) This article shall also apply when a person who has been requested to give information or evidence has refused to do so or has referred the matter to the State on the ground that disclosure would prejudice the national security interests of a State and the State concerned confirms that it is of the opinion that disclosure would prejudice its national security interests.
 
-(3.) Nothing in this article shall prejudice the requirements of confidentiality applicable under article 54, paragraph [3(e)](#DLM66013) and [(f)](#DLM66013), or the application of article [73](#DLM66033).
+(3.) Nothing in this article shall prejudice the requirements of confidentiality applicable under [article 54](#DLM66013), paragraph 3(e) and (f), or the application of [article 73](#DLM66033).
 
 (4.) If a State learns that information or documents of the State are being, or are likely to be, disclosed at any stage of the proceedings, and it is of the opinion that disclosure would prejudice its national security interests, that State shall have the right to intervene in order to obtain resolution of the issue in accordance with this article.
 
@@ -4847,9 +4835,9 @@ Unless otherwise decided, the place of the trial shall be the seat of the Court.
 
 (7.) Thereafter, if the Court determines that the evidence is relevant and necessary for the establishment of the guilt or innocence of the accused, the Court may undertake the following actions:
 
-- (a) Where disclosure of the information or document is sought pursuant to a request for cooperation under Part [9](#DLM66048) or the circumstances described in paragraph [2](#DLM66032), and the State has invoked the ground for refusal referred to in article 93, paragraph [4](#DLM66056):
-  - (i) The Court may, before making any conclusion referred to in subparagraph [7(a)(ii)](#DLM66032), request further consultations for the purpose of considering the State's representations, which may include, as appropriate, hearings in camera and ex parte;
-  - (ii) If the Court concludes that, by invoking the ground for refusal under article 93, paragraph [4](#DLM66056), in the circumstances of the case, the requested State is not acting in accordance with its obligations under this Statute, the Court may refer the matter in accordance with article 87, paragraph [7](#DLM66050), specifying the reasons for its conclusion; and
+- (a) Where disclosure of the information or document is sought pursuant to a request for cooperation under [Part 9](#DLM66048) or the circumstances described in paragraph 2, and the State has invoked the ground for refusal referred to in [article 93](#DLM66056), paragraph 4:
+  - (i) The Court may, before making any conclusion referred to in subparagraph 7(a)(ii), request further consultations for the purpose of considering the State's representations, which may include, as appropriate, hearings in camera and ex parte;
+  - (ii) If the Court concludes that, by invoking the ground for refusal under [article 93](#DLM66056), paragraph 4, in the circumstances of the case, the requested State is not acting in accordance with its obligations under this Statute, the Court may refer the matter in accordance with [article 87](#DLM66050), paragraph 7, specifying the reasons for its conclusion; and
   - (iii) The Court may make such inference in the trial of the accused as to the existence or non-existence of a fact, as may be appropriate in the circumstances; or
 - (b) In all other circumstances:
   - (i) Order disclosure; or
@@ -4859,7 +4847,7 @@ Unless otherwise decided, the place of the trial shall be the seat of the Court.
 
 #### Article 73 Third-party information or documents
 
-If a State Party is requested by the Court to provide a document or information in its custody, possession or control, which was disclosed to it in confidence by a State, intergovernmental organization or international organization, it shall seek the consent of the originator to disclose that document or information. If the originator is a State Party, it shall either consent to disclosure of the information or document or undertake to resolve the issue of disclosure with the Court, subject to the provisions of article [72](#DLM66032). If the originator is not a State Party and refuses to consent to disclosure, the requested State shall inform the Court that it is unable to provide the document or information because of a pre-existing obligation of confidentiality to the originator.
+If a State Party is requested by the Court to provide a document or information in its custody, possession or control, which was disclosed to it in confidence by a State, intergovernmental organization or international organization, it shall seek the consent of the originator to disclose that document or information. If the originator is a State Party, it shall either consent to disclosure of the information or document or undertake to resolve the issue of disclosure with the Court, subject to the provisions of [article 72](#DLM66032). If the originator is not a State Party and refuses to consent to disclosure, the requested State shall inform the Court that it is unable to provide the document or information because of a pre-existing obligation of confidentiality to the originator.
 
 <a id="DLM66034"></a>
 
@@ -4883,13 +4871,13 @@ If a State Party is requested by the Court to provide a document or information 
 
 (2.) The Court may make an order directly against a convicted person specifying appropriate reparations to, or in respect of, victims, including restitution, compensation and rehabilitation.
 
-Where appropriate, the Court may order that the award for reparations be made through the Trust Fund provided for in article [79](#DLM66040).
+Where appropriate, the Court may order that the award for reparations be made through the Trust Fund provided for in [article 79](#DLM66040).
 
 (3.) Before making an order under this article, the Court may invite and shall take account of representations from or on behalf of the convicted person, victims, other interested persons or interested States.
 
-(4.) In exercising its power under this article, the Court may, after a person is convicted of a crime within the jurisdiction of the Court, determine whether, in order to give effect to an order which it may make under this article, it is necessary to seek measures under article 93, paragraph [1](#DLM66056).
+(4.) In exercising its power under this article, the Court may, after a person is convicted of a crime within the jurisdiction of the Court, determine whether, in order to give effect to an order which it may make under this article, it is necessary to seek measures under [article 93](#DLM66056), paragraph 1.
 
-(5.) A State Party shall give effect to a decision under this article as if the provisions of article [109](#DLM66073) were applicable to this article.
+(5.) A State Party shall give effect to a decision under this article as if the provisions of [article 109](#DLM66073) were applicable to this article.
 
 (6.) Nothing in this article shall be interpreted as prejudicing the rights of victims under national or international law.
 
@@ -4899,9 +4887,9 @@ Where appropriate, the Court may order that the award for reparations be made th
 
 (1.) In the event of a conviction, the Trial Chamber shall consider the appropriate sentence to be imposed and shall take into account the evidence presented and submissions made during the trial that are relevant to the sentence.
 
-(2.) Except where article [65](#DLM66025) applies and before the completion of the trial, the Trial Chamber may on its own motion and shall, at the request of the Prosecutor or the accused, hold a further hearing to hear any additional evidence or submissions relevant to the sentence, in accordance with the Rules of Procedure and Evidence.
+(2.) Except where [article 65](#DLM66025) applies and before the completion of the trial, the Trial Chamber may on its own motion and shall, at the request of the Prosecutor or the accused, hold a further hearing to hear any additional evidence or submissions relevant to the sentence, in accordance with the Rules of Procedure and Evidence.
 
-(3.) Where paragraph [2](#DLM66036) applies, any representations under article [75](#DLM66035) shall be heard during the further hearing referred to in paragraph [2](#DLM66036) and, if necessary, during any additional hearing.
+(3.) Where paragraph 2 applies, any representations under [article 75](#DLM66035) shall be heard during the further hearing referred to in paragraph 2 and, if necessary, during any additional hearing.
 
 (4.) The sentence shall be pronounced in public and, wherever possible, in the presence of the accused.
 
@@ -4913,7 +4901,7 @@ Where appropriate, the Court may order that the award for reparations be made th
 
 #### Article 77 Applicable penalties
 
-(1.) Subject to article [110](#DLM66074), the Court may impose one of the following penalties on a person convicted of a crime referred to in article [5](#DLM65561) of this Statute:
+(1.) Subject to [article 110](#DLM66074), the Court may impose one of the following penalties on a person convicted of a crime referred to in [article 5](#DLM65561) of this Statute:
 
 - (a) Imprisonment for a specified number of years, which may not exceed a maximum of 30 years; or
 - (b) A term of life imprisonment when justified by the extreme gravity of the crime and the individual circumstances of the convicted person.
@@ -4931,7 +4919,7 @@ Where appropriate, the Court may order that the award for reparations be made th
 
 (2.) In imposing a sentence of imprisonment, the Court shall deduct the time, if any, previously spent in detention in accordance with an order of the Court. The Court may deduct any time otherwise spent in detention in connection with conduct underlying the crime.
 
-(3.) When a person has been convicted of more than one crime, the Court shall pronounce a sentence for each crime and a joint sentence specifying the total period of imprisonment. This period shall be no less than the highest individual sentence pronounced and shall not exceed 30 years imprisonment or a sentence of life imprisonment in conformity with article 77, paragraph [1(b)](#DLM66038).
+(3.) When a person has been convicted of more than one crime, the Court shall pronounce a sentence for each crime and a joint sentence specifying the total period of imprisonment. This period shall be no less than the highest individual sentence pronounced and shall not exceed 30 years imprisonment or a sentence of life imprisonment in conformity with [article 77](#DLM66038), paragraph 1(b).
 
 <a id="DLM66040"></a>
 
@@ -4957,7 +4945,7 @@ Nothing in this Part affects the application by States of penalties prescribed b
 
 #### Article 81 Appeal against decision of acquittal or conviction or against sentence
 
-(1.) A decision under article [74](#DLM66034) may be appealed in accordance with the Rules of Procedure and Evidence as follows:
+(1.) A decision under [article 74](#DLM66034) may be appealed in accordance with the Rules of Procedure and Evidence as follows:
 
 - (a) The Prosecutor may make an appeal on any of the following grounds:
   - (i) Procedural error,
@@ -4972,18 +4960,18 @@ Nothing in this Part affects the application by States of penalties prescribed b
 (2.)
 
 - (a) A sentence may be appealed, in accordance with the Rules of Procedure and Evidence, by the Prosecutor or the convicted person on the ground of disproportion between the crime and the sentence;
-- (b) If on an appeal against sentence the Court considers that there are grounds on which the conviction might be set aside, wholly or in part, it may invite the Prosecutor and the convicted person to submit grounds under article 81, paragraph [1(a)](#DLM66043) or [(b)](#DLM66043), and may render a decision on conviction in accordance with article [83](#DLM66045);
-- (c) The same procedure applies when the Court, on an appeal against conviction only, considers that there are grounds to reduce the sentence under paragraph [2(a)](#DLM66043).
+- (b) If on an appeal against sentence the Court considers that there are grounds on which the conviction might be set aside, wholly or in part, it may invite the Prosecutor and the convicted person to submit grounds under [article 81](#DLM66043), paragraph 1(a) or (b), and may render a decision on conviction in accordance with [article 83](#DLM66045);
+- (c) The same procedure applies when the Court, on an appeal against conviction only, considers that there are grounds to reduce the sentence under paragraph 2(a).
 
 (3.)
 
 - (a) Unless the Trial Chamber orders otherwise, a convicted person shall remain in custody pending an appeal;
-- (b) When a convicted person's time in custody exceeds the sentence of imprisonment imposed, that person shall be released, except that if the Prosecutor is also appealing, the release may be subject to the conditions under subparagraph [(c)](#DLM66043) below;
+- (b) When a convicted person's time in custody exceeds the sentence of imprisonment imposed, that person shall be released, except that if the Prosecutor is also appealing, the release may be subject to the conditions under subparagraph (c) below;
 - (c) In case of an acquittal, the accused shall be released immediately, subject to the following:
   - (i) Under exceptional circumstances, and having regard, inter alia, to the concrete risk of flight, the seriousness of the offence charged and the probability of success on appeal, the Trial Chamber, at the request of the Prosecutor, may maintain the detention of the person pending appeal;
-  - (ii) A decision by the Trial Chamber under subparagraph [(c)(i)](#DLM66043) may be appealed in accordance with the Rules of Procedure and Evidence.
+  - (ii) A decision by the Trial Chamber under subparagraph (c)(i) may be appealed in accordance with the Rules of Procedure and Evidence.
 
-(4.) Subject to the provisions of paragraph [3(a)](#DLM66043) and [(b)](#DLM66043), execution of the decision or sentence shall be suspended during the period allowed for appeal and for the duration of the appeal proceedings.
+(4.) Subject to the provisions of paragraph 3(a) and (b), execution of the decision or sentence shall be suspended during the period allowed for appeal and for the duration of the appeal proceedings.
 
 <a id="DLM66044"></a>
 
@@ -4993,20 +4981,20 @@ Nothing in this Part affects the application by States of penalties prescribed b
 
 - (a) A decision with respect to jurisdiction or admissibility;
 - (b) A decision granting or denying release of the person being investigated or prosecuted;
-- (c) A decision of the Pre-Trial Chamber to act on its own initiative under article 56, paragraph [3](#DLM66015);
+- (c) A decision of the Pre-Trial Chamber to act on its own initiative under [article 56](#DLM66015), paragraph 3;
 - (d) A decision that involves an issue that would significantly affect the fair and expeditious conduct of the proceedings or the outcome of the trial, and for which, in the opinion of the Pre-Trial or Trial Chamber, an immediate resolution by the Appeals Chamber may materially advance the proceedings.
 
-(2.) A decision of the Pre-Trial Chamber under article 57, paragraph [3(d)](#DLM66016), may be appealed against by the State concerned or by the Prosecutor, with the leave of the Pre-Trial Chamber. The appeal shall be heard on an expedited basis.
+(2.) A decision of the Pre-Trial Chamber under [article 57](#DLM66016), paragraph 3(d), may be appealed against by the State concerned or by the Prosecutor, with the leave of the Pre-Trial Chamber. The appeal shall be heard on an expedited basis.
 
 (3.) An appeal shall not of itself have suspensive effect unless the Appeals Chamber so orders, upon request, in accordance with the Rules of Procedure and Evidence.
 
-(4.) A legal representative of the victims, the convicted person or a bona fide owner of property adversely affected by an order under article [75](#DLM66035) may appeal against the order for reparations, as provided in the Rules of Procedure and Evidence.
+(4.) A legal representative of the victims, the convicted person or a bona fide owner of property adversely affected by an order under [article 75](#DLM66035) may appeal against the order for reparations, as provided in the Rules of Procedure and Evidence.
 
 <a id="DLM66045"></a>
 
 #### Article 83 Proceedings on appeal
 
-(1.) For the purposes of proceedings under article [81](#DLM66043) and this article, the Appeals Chamber shall have all the powers of the Trial Chamber.
+(1.) For the purposes of proceedings under [article 81](#DLM66043) and this article, the Appeals Chamber shall have all the powers of the Trial Chamber.
 
 (2.) If the Appeals Chamber finds that the proceedings appealed from were unfair in a way that affected the reliability of the decision or sentence, or that the decision or sentence appealed from was materially affected by error of fact or law or procedural error, it may:
 
@@ -5015,7 +5003,7 @@ Nothing in this Part affects the application by States of penalties prescribed b
 
 For these purposes, the Appeals Chamber may remand a factual issue to the original Trial Chamber for it to determine the issue and to report back accordingly, or may itself call evidence to determine the issue. When the decision or sentence has been appealed only by the person convicted, or the Prosecutor on that person's behalf, it cannot be amended to his or her detriment.
 
-(3.) If in an appeal against sentence the Appeals Chamber finds that the sentence is disproportionate to the crime, it may vary the sentence in accordance with Part [7](#DLM66037).
+(3.) If in an appeal against sentence the Appeals Chamber finds that the sentence is disproportionate to the crime, it may vary the sentence in accordance with [Part 7](#DLM66037).
 
 (4.) The judgement of the Appeals Chamber shall be taken by a majority of the judges and shall be delivered in open court. The judgement shall state the reasons on which it is based. When there is no unanimity, the judgement of the Appeals Chamber shall contain the views of the majority and the minority, but a judge may deliver a separate or dissenting opinion on a question of law.
 
@@ -5031,7 +5019,7 @@ For these purposes, the Appeals Chamber may remand a factual issue to the origin
   - (i) Was not available at the time of trial, and such unavailability was not wholly or partially attributable to the party making application; and
   - (ii) Is sufficiently important that had it been proved at trial it would have been likely to have resulted in a different verdict;
 - (b) It has been newly discovered that decisive evidence, taken into account at trial and upon which the conviction depends, was false, forged or falsified;
-- (c) One or more of the judges who participated in conviction or confirmation of the charges has committed, in that case, an act of serious misconduct or serious breach of duty of sufficient gravity to justify the removal of that judge or those judges from office under article [46](#DLM66004).
+- (c) One or more of the judges who participated in conviction or confirmation of the charges has committed, in that case, an act of serious misconduct or serious breach of duty of sufficient gravity to justify the removal of that judge or those judges from office under [article 46](#DLM66004).
 
 (2.) The Appeals Chamber shall reject the application if it considers it to be unfounded. If it determines that the application is meritorious, it may, as appropriate:
 
@@ -5071,7 +5059,7 @@ States Parties shall, in accordance with the provisions of this Statute, coopera
 
 Subsequent changes to the designation shall be made by each State Party in accordance with the Rules of Procedure and Evidence.
 
-- (b) When appropriate, without prejudice to the provisions of subparagraph [(a)](#DLM66050), requests may also be transmitted through the International Criminal Police Organization or any appropriate regional organization.
+- (b) When appropriate, without prejudice to the provisions of subparagraph (a), requests may also be transmitted through the International Criminal Police Organization or any appropriate regional organization.
 
 (2.) Requests for cooperation and any documents supporting the request shall either be in or be accompanied by a translation into an official language of the requested State or one of the working languages of the Court, in accordance with the choice made by that State upon ratification, acceptance, approval or accession.
 
@@ -5100,20 +5088,20 @@ States Parties shall ensure that there are procedures available under their nati
 
 #### Article 89 Surrender of persons to the Court
 
-(1.) The Court may transmit a request for the arrest and surrender of a person, together with the material supporting the request outlined in article [91](#DLM66054), to any State on the territory of which that person may be found and shall request the cooperation of that State in the arrest and surrender of such a person. States Parties shall, in accordance with the provisions of this Part and the procedure under their national law, comply with requests for arrest and surrender.
+(1.) The Court may transmit a request for the arrest and surrender of a person, together with the material supporting the request outlined in [article 91](#DLM66054), to any State on the territory of which that person may be found and shall request the cooperation of that State in the arrest and surrender of such a person. States Parties shall, in accordance with the provisions of this Part and the procedure under their national law, comply with requests for arrest and surrender.
 
-(2.) Where the person sought for surrender brings a challenge before a national court on the basis of the principle of ne bis in idem as provided in article [20](#DLM65576), the requested State shall immediately consult with the Court to determine if there has been a relevant ruling on admissibility. If the case is admissible, the requested State shall proceed with the execution of the request. If an admissibility ruling is pending, the requested State may postpone the execution of the request for surrender of the person until the Court makes a determination on admissibility.
+(2.) Where the person sought for surrender brings a challenge before a national court on the basis of the principle of ne bis in idem as provided in [article 20](#DLM65576), the requested State shall immediately consult with the Court to determine if there has been a relevant ruling on admissibility. If the case is admissible, the requested State shall proceed with the execution of the request. If an admissibility ruling is pending, the requested State may postpone the execution of the request for surrender of the person until the Court makes a determination on admissibility.
 
 (3.)
 
 - (a) A State Party shall authorize, in accordance with its national procedural law, transportation through its territory of a person being surrendered to the Court by another State, except where transit through that State would impede or delay the surrender.
-- (b) A request by the Court for transit shall be transmitted in accordance with article [87](#DLM66050). The request for transit shall contain:
+- (b) A request by the Court for transit shall be transmitted in accordance with [article 87](#DLM66050). The request for transit shall contain:
   - (i) A description of the person being transported;
   - (ii) A brief statement of the facts of the case and their legal characterization; and
   - (iii) The warrant for arrest and surrender;
 - (c) A person being transported shall be detained in custody during the period of transit;
 - (d) No authorization is required if the person is transported by air and no landing is scheduled on the territory of the transit State;
-- (e) If an unscheduled landing occurs on the territory of the transit State, that State may require a request for transit from the Court as provided for in subparagraph [(b)](#DLM66052). The transit State shall detain the person being transported until the request for transit is received and the transit is effected, provided that detention for purposes of this subparagraph may not be extended beyond 96 hours from the unscheduled landing unless the request is received within that time.
+- (e) If an unscheduled landing occurs on the territory of the transit State, that State may require a request for transit from the Court as provided for in subparagraph (b). The transit State shall detain the person being transported until the request for transit is received and the transit is effected, provided that detention for purposes of this subparagraph may not be extended beyond 96 hours from the unscheduled landing unless the request is received within that time.
 
 (4.) If the person sought is being proceeded against or is serving a sentence in the requested State for a crime different from that for which surrender to the Court is sought, the requested State, after making its decision to grant the request, shall consult with the Court.
 
@@ -5121,20 +5109,20 @@ States Parties shall ensure that there are procedures available under their nati
 
 #### Article 90 Competing requests
 
-(1.) A State Party which receives a request from the Court for the surrender of a person under article [89](#DLM66052) shall, if it also receives a request from any other State for the extradition of the same person for the same conduct which forms the basis of the crime for which the Court seeks the person's surrender, notify the Court and the requesting State of that fact.
+(1.) A State Party which receives a request from the Court for the surrender of a person under [article 89](#DLM66052) shall, if it also receives a request from any other State for the extradition of the same person for the same conduct which forms the basis of the crime for which the Court seeks the person's surrender, notify the Court and the requesting State of that fact.
 
 (2.) Where the requesting State is a State Party, the requested State shall give priority to the request from the Court if:
 
-- (a) The Court has, pursuant to article [18](#DLM65574) or [19](#DLM65575), made a determination that the case in respect of which surrender is sought is admissible and that determination takes into account the investigation or prosecution conducted by the requesting State in respect of its request for extradition; or
-- (b) The Court makes the determination described in subparagraph [(a)](#DLM66053) pursuant to the requested State's notification under paragraph [1](#DLM66053).
+- (a) The Court has, pursuant to [article 18](#DLM65574) or [19](#DLM65575), made a determination that the case in respect of which surrender is sought is admissible and that determination takes into account the investigation or prosecution conducted by the requesting State in respect of its request for extradition; or
+- (b) The Court makes the determination described in subparagraph (a) pursuant to the requested State's notification under paragraph 1.
 
-(3.) Where a determination under paragraph [2(a)](#DLM66053) has not been made, the requested State may, at its discretion, pending the determination of the Court under paragraph [2(b)](#DLM66053), proceed to deal with the request for extradition from the requesting State but shall not extradite the person until the Court has determined that the case is inadmissible. The Court's determination shall be made on an expedited basis.
+(3.) Where a determination under paragraph 2(a) has not been made, the requested State may, at its discretion, pending the determination of the Court under paragraph 2(b), proceed to deal with the request for extradition from the requesting State but shall not extradite the person until the Court has determined that the case is inadmissible. The Court's determination shall be made on an expedited basis.
 
 (4.) If the requesting State is a State not Party to this Statute the requested State, if it is not under an international obligation to extradite the person to the requesting State, shall give priority to the request for surrender from the Court, if the Court has determined that the case is admissible.
 
-(5.) Where a case under paragraph [4](#DLM66053) has not been determined to be admissible by the Court, the requested State may, at its discretion, proceed to deal with the request for extradition from the requesting State.
+(5.) Where a case under paragraph 4 has not been determined to be admissible by the Court, the requested State may, at its discretion, proceed to deal with the request for extradition from the requesting State.
 
-(6.) In cases where paragraph [4](#DLM66053) applies except that the requested State is under an existing international obligation to extradite the person to the requesting State not Party to this Statute, the requested State shall determine whether to surrender the person to the Court or extradite the person to the requesting State. In making its decision, the requested State shall consider all the relevant factors, including but not limited to:
+(6.) In cases where paragraph 4 applies except that the requested State is under an existing international obligation to extradite the person to the requesting State not Party to this Statute, the requested State shall determine whether to surrender the person to the Court or extradite the person to the requesting State. In making its decision, the requested State shall consider all the relevant factors, including but not limited to:
 
 - (a) The respective dates of the requests;
 - (b) The interests of the requesting State including, where relevant, whether the crime was committed in its territory and the nationality of the victims and of the person sought; and
@@ -5143,7 +5131,7 @@ States Parties shall ensure that there are procedures available under their nati
 (7.) Where a State Party which receives a request from the Court for the surrender of a person also receives a request from any State for the extradition of the same person for conduct other than that which constitutes the crime for which the Court seeks the person's surrender:
 
 - (a) The requested State shall, if it is not under an existing international obligation to extradite the person to the requesting State, give priority to the request from the Court;
-- (b) The requested State shall, if it is under an existing international obligation to extradite the person to the requesting State, determine whether to surrender the person to the Court or to extradite the person to the requesting State. In making its decision, the requested State shall consider all the relevant factors, including but not limited to those set out in paragraph [6](#DLM66053), but shall give special consideration to the relative nature and gravity of the conduct in question.
+- (b) The requested State shall, if it is under an existing international obligation to extradite the person to the requesting State, determine whether to surrender the person to the Court or to extradite the person to the requesting State. In making its decision, the requested State shall consider all the relevant factors, including but not limited to those set out in paragraph 6, but shall give special consideration to the relative nature and gravity of the conduct in question.
 
 (8.) Where pursuant to a notification under this article, the Court has determined a case to be inadmissible, and subsequently extradition to the requesting State is refused, the requested State shall notify the Court of this decision.
 
@@ -5151,9 +5139,9 @@ States Parties shall ensure that there are procedures available under their nati
 
 #### Article 91 Contents of request for arrest and surrender
 
-(1.) A request for arrest and surrender shall be made in writing. In urgent cases, a request may be made by any medium capable of delivering a written record, provided that the request shall be confirmed through the channel provided for in article 87, paragraph [1(a)](#DLM66050).
+(1.) A request for arrest and surrender shall be made in writing. In urgent cases, a request may be made by any medium capable of delivering a written record, provided that the request shall be confirmed through the channel provided for in [article 87](#DLM66050), paragraph 1(a).
 
-(2.) In the case of a request for the arrest and surrender of a person for whom a warrant of arrest has been issued by the Pre-Trial Chamber under article [58](#DLM66017), the request shall contain or be supported by:
+(2.) In the case of a request for the arrest and surrender of a person for whom a warrant of arrest has been issued by the Pre-Trial Chamber under [article 58](#DLM66017), the request shall contain or be supported by:
 
 - (a) Information describing the person sought, sufficient to identify the person, and information as to that person's probable location;
 - (b) A copy of the warrant of arrest; and
@@ -5166,13 +5154,13 @@ States Parties shall ensure that there are procedures available under their nati
 - (c) Information to demonstrate that the person sought is the one referred to in the judgement of conviction; and
 - (d) If the person sought has been sentenced, a copy of the sentence imposed and, in the case of a sentence for imprisonment, a statement of any time already served and the time remaining to be served.
 
-(4.) Upon the request of the Court, a State Party shall consult with the Court, either generally or with respect to a specific matter, regarding any requirements under its national law that may apply under paragraph [2(c)](#DLM66054). During the consultations, the State Party shall advise the Court of the specific requirements of its national law.
+(4.) Upon the request of the Court, a State Party shall consult with the Court, either generally or with respect to a specific matter, regarding any requirements under its national law that may apply under paragraph 2(c). During the consultations, the State Party shall advise the Court of the specific requirements of its national law.
 
 <a id="DLM66055"></a>
 
 #### Article 92 Provisional arrest
 
-(1.) In urgent cases, the Court may request the provisional arrest of the person sought, pending presentation of the request for surrender and the documents supporting the request as specified in article [91](#DLM66054).
+(1.) In urgent cases, the Court may request the provisional arrest of the person sought, pending presentation of the request for surrender and the documents supporting the request as specified in [article 91](#DLM66054).
 
 (2.) The request for provisional arrest shall be made by any medium capable of delivering a written record and shall contain:
 
@@ -5181,9 +5169,9 @@ States Parties shall ensure that there are procedures available under their nati
 - (c) A statement of the existence of a warrant of arrest or a judgement of conviction against the person sought; and
 - (d) A statement that a request for surrender of the person sought will follow.
 
-(3.) A person who is provisionally arrested may be released from custody if the requested State has not received the request for surrender and the documents supporting the request as specified in article [91](#DLM66054) within the time limits specified in the Rules of Procedure and Evidence. However, the person may consent to surrender before the expiration of this period if permitted by the law of the requested State. In such a case, the requested State shall proceed to surrender the person to the Court as soon as possible.
+(3.) A person who is provisionally arrested may be released from custody if the requested State has not received the request for surrender and the documents supporting the request as specified in [article 91](#DLM66054) within the time limits specified in the Rules of Procedure and Evidence. However, the person may consent to surrender before the expiration of this period if permitted by the law of the requested State. In such a case, the requested State shall proceed to surrender the person to the Court as soon as possible.
 
-(4.) The fact that the person sought has been released from custody pursuant to paragraph [3](#DLM66055) shall not prejudice the subsequent arrest and surrender of that person if the request for surrender and the documents supporting the request are delivered at a later date.
+(4.) The fact that the person sought has been released from custody pursuant to paragraph 3 shall not prejudice the subsequent arrest and surrender of that person if the request for surrender and the documents supporting the request are delivered at a later date.
 
 <a id="DLM66056"></a>
 
@@ -5196,7 +5184,7 @@ States Parties shall ensure that there are procedures available under their nati
 - (c) The questioning of any person being investigated or prosecuted;
 - (d) The service of documents, including judicial documents;
 - (e) Facilitating the voluntary appearance of persons as witnesses or experts before the Court;
-- (f) The temporary transfer of persons as provided in paragraph [7](#DLM66056);
+- (f) The temporary transfer of persons as provided in paragraph 7;
 - (g) The examination of places or sites, including the exhumation and examination of grave sites;
 - (h) The execution of searches and seizures;
 - (i) The provision of records and documents, including official records and documents;
@@ -5206,11 +5194,11 @@ States Parties shall ensure that there are procedures available under their nati
 
 (2.) The Court shall have the authority to provide an assurance to a witness or an expert appearing before the Court that he or she will not be prosecuted, detained or subjected to any restriction of personal freedom by the Court in respect of any act or omission that preceded the departure of that person from the requested State.
 
-(3.) Where execution of a particular measure of assistance detailed in a request presented under paragraph [1](#DLM66056), is prohibited in the requested State on the basis of an existing fundamental legal principle of general application, the requested State shall promptly consult with the Court to try to resolve the matter. In the consultations, consideration should be given to whether the assistance can be rendered in another manner or subject to conditions. If after consultations the matter cannot be resolved, the Court shall modify the request as necessary.
+(3.) Where execution of a particular measure of assistance detailed in a request presented under paragraph 1, is prohibited in the requested State on the basis of an existing fundamental legal principle of general application, the requested State shall promptly consult with the Court to try to resolve the matter. In the consultations, consideration should be given to whether the assistance can be rendered in another manner or subject to conditions. If after consultations the matter cannot be resolved, the Court shall modify the request as necessary.
 
-(4.) In accordance with article [72](#DLM66032), a State Party may deny a request for assistance, in whole or in part, only if the request concerns the production of any documents or disclosure of evidence which relates to its national security.
+(4.) In accordance with [article 72](#DLM66032), a State Party may deny a request for assistance, in whole or in part, only if the request concerns the production of any documents or disclosure of evidence which relates to its national security.
 
-(5.) Before denying a request for assistance under paragraph [1(l)](#DLM66056), the requested State shall consider whether the assistance can be provided subject to specified conditions, or whether the assistance can be provided at a later date or in an alternative manner, provided that if the Court or the Prosecutor accepts the assistance subject to conditions, the Court or the Prosecutor shall abide by them.
+(5.) Before denying a request for assistance under paragraph 1(1), the requested State shall consider whether the assistance can be provided subject to specified conditions, or whether the assistance can be provided at a later date or in an alternative manner, provided that if the Court or the Prosecutor accepts the assistance subject to conditions, the Court or the Prosecutor shall abide by them.
 
 (6.) If a request for assistance is denied, the requested State Party shall promptly inform the Court or the Prosecutor of the reasons for such denial.
 
@@ -5225,25 +5213,25 @@ States Parties shall ensure that there are procedures available under their nati
 
 - (a) The Court shall ensure the confidentiality of documents and information, except as required for the investigation and proceedings described in the request.
 - (b) The requested State may, when necessary, transmit documents or information to the Prosecutor on a confidential basis. The Prosecutor may then use them solely for the purpose of generating new evidence.
-- (c) The requested State may, on its own motion or at the request of the Prosecutor, subsequently consent to the disclosure of such documents or information. They may then be used as evidence pursuant to the provisions of Parts [5](#DLM66011) and [6](#DLM66021) and in accordance with the Rules of Procedure and Evidence.
+- (c) The requested State may, on its own motion or at the request of the Prosecutor, subsequently consent to the disclosure of such documents or information. They may then be used as evidence pursuant to the provisions of [Parts 5](#DLM66011) and [6](#DLM66021) and in accordance with the Rules of Procedure and Evidence.
 
 (9.)
 
 - (a)
   - (i) In the event that a State Party receives competing requests, other than for surrender or extradition, from the Court and from another State pursuant to an international obligation, the State Party shall endeavour, in consultation with the Court and the other State, to meet both requests, if necessary by postponing or attaching conditions to one or the other request.
-  - (ii) Failing that, competing requests shall be resolved in accordance with the principles established in article [90](#DLM66053).
+  - (ii) Failing that, competing requests shall be resolved in accordance with the principles established in [article 90](#DLM66053).
 - (b) Where, however, the request from the Court concerns information, property or persons which are subject to the control of a third State or an international organization by virtue of an international agreement, the requested States shall so inform the Court and the Court shall direct its request to the third State or international organization.
 
 (10.)
 
 - (a) The Court may, upon request, cooperate with and provide assistance to a State Party conducting an investigation into or trial in respect of conduct which constitutes a crime within the jurisdiction of the Court or which constitutes a serious crime under the national law of the requesting State.
 - (b)
-  - (i) The assistance provided under subparagraph [(a)](#DLM66056) shall include, inter alia:
+  - (i) The assistance provided under subparagraph (a) shall include, inter alia:
     - (a.) The transmission of statements, documents or other types of evidence obtained in the course of an investigation or a trial conducted by the Court; and
     - (b.) The questioning of any person detained by order of the Court;
-  - (ii) In the case of assistance under subparagraph [(b)(i)a](#DLM66056):
+  - (ii) In the case of assistance under subparagraph (b)(i):
     - (a.) If the documents or other types of evidence have been obtained with the assistance of a State, such transmission shall require the consent of that State;
-    - (b.) If the statements, documents or other types of evidence have been provided by a witness or expert, such transmission shall be subject to the provisions of article [68](#DLM66028).
+    - (b.) If the statements, documents or other types of evidence have been provided by a witness or expert, such transmission shall be subject to the provisions of [article 68](#DLM66028).
 - (c) The Court may, under the conditions set out in this paragraph, grant a request for assistance under this paragraph from a State which is not a Party to this Statute.
 
 <a id="DLM66057"></a>
@@ -5252,19 +5240,19 @@ States Parties shall ensure that there are procedures available under their nati
 
 (1.) If the immediate execution of a request would interfere with an ongoing investigation or prosecution of a case different from that to which the request relates, the requested State may postpone the execution of the request for a period of time agreed upon with the Court. However, the postponement shall be no longer than is necessary to complete the relevant investigation or prosecution in the requested State. Before making a decision to postpone, the requested State should consider whether the assistance may be immediately provided subject to certain conditions.
 
-(2.) If a decision to postpone is taken pursuant to paragraph [1](#DLM66057), the Prosecutor may, however, seek measures to preserve evidence, pursuant to article 93, paragraph [1(j)](#DLM66056).
+(2.) If a decision to postpone is taken pursuant to paragraph 1, the Prosecutor may, however, seek measures to preserve evidence, pursuant to [article 93](#DLM66056), paragraph 1(j).
 
 <a id="DLM66058"></a>
 
 #### Article 95 Postponement of execution of a request in respect of an admissibility challenge
 
-Where there is an admissibility challenge under consideration by the Court pursuant to article [18](#DLM65574) or [19](#DLM65575), the requested State may postpone the execution of a request under this Part pending a determination by the Court, unless the Court has specifically ordered that the Prosecutor may pursue the collection of such evidence pursuant to article [18](#DLM65574) or [19](#DLM65575).
+Where there is an admissibility challenge under consideration by the Court pursuant to [article 18](#DLM65574) or [19](#DLM65575), the requested State may postpone the execution of a request under this Part pending a determination by the Court, unless the Court has specifically ordered that the Prosecutor may pursue the collection of such evidence pursuant to article 18 or 19.
 
 <a id="DLM66059"></a>
 
 #### Article 96 Contents of request for other forms of assistance under article 93
 
-(1.) A request for other forms of assistance referred to in article [93](#DLM66056) shall be made in writing. In urgent cases, a request may be made by any medium capable of delivering a written record, provided that the request shall be confirmed through the channel provided for in article 87, paragraph [1(a)](#DLM66050).
+(1.) A request for other forms of assistance referred to in [article 93](#DLM66056) shall be made in writing. In urgent cases, a request may be made by any medium capable of delivering a written record, provided that the request shall be confirmed through the channel provided for in [article 87](#DLM66050), paragraph 1(a).
 
 (2.) The request shall, as applicable, contain or be supported by the following:
 
@@ -5275,7 +5263,7 @@ Where there is an admissibility challenge under consideration by the Court pursu
 - (e) Such information as may be required under the law of the requested State in order to execute the request; and
 - (f) Any other information relevant in order for the assistance sought to be provided.
 
-(3.) Upon the request of the Court, a State Party shall consult with the Court, either generally or with respect to a specific matter, regarding any requirements under its national law that may apply under paragraph [2(e)](#DLM66059). During the consultations, the State Party shall advise the Court of the specific requirements of its national law.
+(3.) Upon the request of the Court, a State Party shall consult with the Court, either generally or with respect to a specific matter, regarding any requirements under its national law that may apply under paragraph 2(e). During the consultations, the State Party shall advise the Court of the specific requirements of its national law.
 
 (4.) The provisions of this article shall, where applicable, also apply in respect of a request for assistance made to the Court.
 
@@ -5309,10 +5297,10 @@ Where a State Party receives a request under this Part in relation to which it i
 
 (4.) Without prejudice to other articles in this Part, where it is necessary for the successful execution of a request which can be executed without any compulsory measures, including specifically the interview of or taking evidence from a person on a voluntary basis, including doing so without the presence of the authorities of the requested State Party if it is essential for the request to be executed, and the examination without modification of a public site or other public place, the Prosecutor may execute such request directly on the territory of a State as follows:
 
-- (a) When the State Party requested is a State on the territory of which the crime is alleged to have been committed, and there has been a determination of admissibility pursuant to article [18](#DLM65574) or [19](#DLM65575), the Prosecutor may directly execute such request following all possible consultations with the requested State Party;
+- (a) When the State Party requested is a State on the territory of which the crime is alleged to have been committed, and there has been a determination of admissibility pursuant to [article 18](#DLM65574) or [19](#DLM65575), the Prosecutor may directly execute such request following all possible consultations with the requested State Party;
 - (b) In other cases, the Prosecutor may execute such request following consultations with the requested State Party and subject to any reasonable conditions or concerns raised by that State Party. Where the requested State Party identifies problems with the execution of a request pursuant to this subparagraph it shall, without delay, consult with the Court to resolve the matter.
 
-(5.) Provisions allowing a person heard or examined by the Court under article [72](#DLM66032) to invoke restrictions designed to prevent disclosure of confidential information connected with national security shall also apply to the execution of requests for assistance under this article.
+(5.) Provisions allowing a person heard or examined by the Court under [article 72](#DLM66032) to invoke restrictions designed to prevent disclosure of confidential information connected with national security shall also apply to the execution of requests for assistance under this article.
 
 <a id="DLM66063"></a>
 
@@ -5320,14 +5308,14 @@ Where a State Party receives a request under this Part in relation to which it i
 
 (1.) The ordinary costs for execution of requests in the territory of the requested State shall be borne by that State, except for the following, which shall be borne by the Court:
 
-- (a) Costs associated with the travel and security of witnesses and experts or the transfer under article [93](#DLM66056) of persons in custody;
+- (a) Costs associated with the travel and security of witnesses and experts or the transfer under [article 93](#DLM66056) of persons in custody;
 - (b) Costs of translation, interpretation and transcription;
 - (c) Travel and subsistence costs of the judges, the Prosecutor, the Deputy Prosecutors, the Registrar, the Deputy Registrar and staff of any organ of the Court;
 - (d) Costs of any expert opinion or report requested by the Court;
 - (e) Costs associated with the transport of a person being surrendered to the Court by a custodial State; and
 - (f) Following consultations, any extraordinary costs that may result from the execution of a request.
 
-(2.) The provisions of paragraph [1](#DLM66063) shall, as appropriate, apply to requests from States Parties to the Court. In that case, the Court shall bear the ordinary costs of execution.
+(2.) The provisions of paragraph 1 shall, as appropriate, apply to requests from States Parties to the Court. In that case, the Court shall bear the ordinary costs of execution.
 
 <a id="DLM66064"></a>
 
@@ -5335,7 +5323,7 @@ Where a State Party receives a request under this Part in relation to which it i
 
 (1.) A person surrendered to the Court under this Statute shall not be proceeded against, punished or detained for any conduct committed prior to surrender, other than the conduct or course of conduct which forms the basis of the crimes for which that person has been surrendered.
 
-(2.) The Court may request a waiver of the requirements of paragraph [1](#DLM66064) from the State which surrendered the person to the Court and, if necessary, the Court shall provide additional information in accordance with article [91](#DLM66054). States Parties shall have the authority to provide a waiver to the Court and should endeavour to do so.
+(2.) The Court may request a waiver of the requirements of paragraph 1 from the State which surrendered the person to the Court and, if necessary, the Court shall provide additional information in accordance with [article 91](#DLM66054). States Parties shall have the authority to provide a waiver to the Court and should endeavour to do so.
 
 <a id="DLM66065"></a>
 
@@ -5362,10 +5350,10 @@ For the purposes of this Statute:
 
 (2.)
 
-- (a) The State of enforcement shall notify the Court of any circumstances, including the exercise of any conditions agreed under paragraph [1](#DLM66067), which could materially affect the terms or extent of the imprisonment. The Court shall be given at least 45 days' notice of any such known or foreseeable circumstances. During this period, the State of enforcement shall take no action that might prejudice its obligations under article [110](#DLM66074).
-- (b) Where the Court cannot agree to the circumstances referred to in subparagraph [(a)](#DLM66067), it shall notify the State of enforcement and proceed in accordance with article 104, paragraph [1](#DLM66068).
+- (a) The State of enforcement shall notify the Court of any circumstances, including the exercise of any conditions agreed under paragraph 1, which could materially affect the terms or extent of the imprisonment. The Court shall be given at least 45 days' notice of any such known or foreseeable circumstances. During this period, the State of enforcement shall take no action that might prejudice its obligations under [article 110](#DLM66074).
+- (b) Where the Court cannot agree to the circumstances referred to in subparagraph (a), it shall notify the State of enforcement and proceed in accordance with [article 104](#DLM66068), paragraph 1.
 
-(3.) In exercising its discretion to make a designation under paragraph [1](#DLM66067), the Court shall take into account the following:
+(3.) In exercising its discretion to make a designation under paragraph (1), the Court shall take into account the following:
 
 - (a) The principle that States Parties should share the responsibility for enforcing sentences of imprisonment, in accordance with principles of equitable distribution, as provided in the Rules of Procedure and Evidence;
 - (b) The application of widely accepted international treaty standards governing the treatment of prisoners;
@@ -5373,7 +5361,7 @@ For the purposes of this Statute:
 - (d) The nationality of the sentenced person;
 - (e) Such other factors regarding the circumstances of the crime or the person sentenced, or the effective enforcement of the sentence, as may be appropriate in designating the State of enforcement.
 
-(4.) If no State is designated under paragraph [1](#DLM66067), the sentence of imprisonment shall be served in a prison facility made available by the host State, in accordance with the conditions set out in the headquarters agreement referred to in article 3, paragraph [2](#DLM65558). In such a case, the costs arising out of the enforcement of a sentence of imprisonment shall be borne by the Court.
+(4.) If no State is designated under paragraph 1, the sentence of imprisonment shall be served in a prison facility made available by the host State, in accordance with the conditions set out in the headquarters agreement referred to in [article 3](#DLM65558), paragraph 2. In such a case, the costs arising out of the enforcement of a sentence of imprisonment shall be borne by the Court.
 
 <a id="DLM66068"></a>
 
@@ -5387,7 +5375,7 @@ For the purposes of this Statute:
 
 #### Article 105 Enforcement of the sentence
 
-(1.) Subject to conditions which a State may have specified in accordance with article 103, paragraph [1(b)](#DLM66067), the sentence of imprisonment shall be binding on the States Parties, which shall in no case modify it.
+(1.) Subject to conditions which a State may have specified in accordance with [article 103](#DLM66067), paragraph 1(b), the sentence of imprisonment shall be binding on the States Parties, which shall in no case modify it.
 
 (2.) The Court alone shall have the right to decide any application for appeal and revision. The State of enforcement shall not impede the making of any such application by a sentenced person.
 
@@ -5407,9 +5395,9 @@ For the purposes of this Statute:
 
 (1.) Following completion of the sentence, a person who is not a national of the State of enforcement may, in accordance with the law of the State of enforcement, be transferred to a State which is obliged to receive him or her, or to another State which agrees to receive him or her, taking into account any wishes of the person to be transferred to that State, unless the State of enforcement authorizes the person to remain in its territory.
 
-(2.) If no State bears the costs arising out of transferring the person to another State pursuant to paragraph [1](#DLM66071), such costs shall be borne by the Court.
+(2.) If no State bears the costs arising out of transferring the person to another State pursuant to paragraph 1, such costs shall be borne by the Court.
 
-(3.) Subject to the provisions of article [108](#DLM66072) the State of enforcement may also, in accordance with its national law, extradite or otherwise surrender the person to a State which has requested the extradition or surrender of the person for purposes of trial or enforcement of a sentence.
+(3.) Subject to the provisions of [article 108](#DLM66072) the State of enforcement may also, in accordance with its national law, extradite or otherwise surrender the person to a State which has requested the extradition or surrender of the person for purposes of trial or enforcement of a sentence.
 
 <a id="DLM66072"></a>
 
@@ -5419,13 +5407,13 @@ For the purposes of this Statute:
 
 (2.) The Court shall decide the matter after having heard the views of the sentenced person.
 
-(3.) Paragraph [1](#DLM66072) shall cease to apply if the sentenced person remains voluntarily for more than 30 days in the territory of the State of enforcement after having served the full sentence imposed by the Court, or returns to the territory of that State after having left it.
+(3.) Paragraph 1 shall cease to apply if the sentenced person remains voluntarily for more than 30 days in the territory of the State of enforcement after having served the full sentence imposed by the Court, or returns to the territory of that State after having left it.
 
 <a id="DLM66073"></a>
 
 #### Article 109 Enforcement of fines and forfeiture measures
 
-(1.) States Parties shall give effect to fines or forfeitures ordered by the Court under Part [7](#DLM66037), without prejudice to the rights of bona fide third parties, and in accordance with the procedure of their national law.
+(1.) States Parties shall give effect to fines or forfeitures ordered by the Court under [Part 7](#DLM66037), without prejudice to the rights of bona fide third parties, and in accordance with the procedure of their national law.
 
 (2.) If a State Party is unable to give effect to an order for forfeiture, it shall take measures to recover the value of the proceeds, property or assets ordered by the Court to be forfeited, without prejudice to the rights of bona fide third parties.
 
@@ -5441,19 +5429,19 @@ For the purposes of this Statute:
 
 (3.) When the person has served two thirds of the sentence, or 25 years in the case of life imprisonment, the Court shall review the sentence to determine whether it should be reduced. Such a review shall not be conducted before that time.
 
-(4.) In its review under paragraph [3](#DLM66074), the Court may reduce the sentence if it finds that one or more of the following factors are present:
+(4.) In its review under paragraph 3, the Court may reduce the sentence if it finds that one or more of the following factors are present:
 
 - (a) The early and continuing willingness of the person to cooperate with the Court in its investigations and prosecutions;
 - (b) The voluntary assistance of the person in enabling the enforcement of the judgements and orders of the Court in other cases, and in particular providing assistance in locating assets subject to orders of fine, forfeiture or reparation which may be used for the benefit of victims; or
 - (c) Other factors establishing a clear and significant change of circumstances sufficient to justify the reduction of sentence, as provided in the Rules of Procedure and Evidence.
 
-(5.) If the Court determines in its initial review under paragraph [3](#DLM66074) that it is not appropriate to reduce the sentence, it shall thereafter review the question of reduction of sentence at such intervals and applying such criteria as provided for in the Rules of Procedure and Evidence.
+(5.) If the Court determines in its initial review under paragraph 3 that it is not appropriate to reduce the sentence, it shall thereafter review the question of reduction of sentence at such intervals and applying such criteria as provided for in the Rules of Procedure and Evidence.
 
 <a id="DLM66075"></a>
 
 #### Article 111 Escape
 
-If a convicted person escapes from custody and flees the State of enforcement, that State may, after consultation with the Court, request the person's surrender from the State in which the person is located pursuant to existing bilateral or multilateral arrangements, or may request that the Court seek the person's surrender, in accordance with Part [9](#DLM66048). It may direct that the person be delivered to the State in which he or she was serving the sentence or to another State designated by the Court.
+If a convicted person escapes from custody and flees the State of enforcement, that State may, after consultation with the Court, request the person's surrender from the State in which the person is located pursuant to existing bilateral or multilateral arrangements, or may request that the Court seek the person's surrender, in accordance with [Part 9](#DLM66048). It may direct that the person be delivered to the State in which he or she was serving the sentence or to another State designated by the Court.
 
 <a id="DLM66076"></a>
 
@@ -5469,10 +5457,10 @@ If a convicted person escapes from custody and flees the State of enforcement, t
 
 - (a) Consider and adopt, as appropriate, recommendations of the Preparatory Commission;
 - (b) Provide management oversight to the Presidency, the Prosecutor and the Registrar regarding the administration of the Court;
-- (c) Consider the reports and activities of the Bureau established under paragraph [3](#DLM66077) and take appropriate action in regard thereto;
+- (c) Consider the reports and activities of the Bureau established under paragraph 3 and take appropriate action in regard thereto;
 - (d) Consider and decide the budget for the Court;
-- (e) Decide whether to alter, in accordance with article [36](#DLM65594), the number of judges;
-- (f) Consider pursuant to article 87, paragraphs [5](#DLM66050) and [7](#DLM66050), any question relating to non-cooperation;
+- (e) Decide whether to alter, in accordance with [article 36](#DLM65594), the number of judges;
+- (f) Consider pursuant to [article 87](#DLM66050), paragraphs 5 and 7, any question relating to non-cooperation;
 - (g) Perform any other function consistent with this Statute or the Rules of Procedure and Evidence.
 
 (3.)
@@ -5527,7 +5515,7 @@ The expenses of the Court and the Assembly of States Parties, including its Bure
 
 #### Article 116 Voluntary contributions
 
-Without prejudice to article [115](#DLM66081), the Court may receive and utilize, as additional funds, voluntary contributions from Governments, international organizations, individuals, corporations and other entities, in accordance with relevant criteria adopted by the Assembly of States Parties.
+Without prejudice to [article 115](#DLM66081), the Court may receive and utilize, as additional funds, voluntary contributions from Governments, international organizations, individuals, corporations and other entities, in accordance with relevant criteria adopted by the Assembly of States Parties.
 
 <a id="DLM66083"></a>
 
@@ -5569,11 +5557,11 @@ No reservations may be made to this Statute.
 
 (3.) The adoption of an amendment at a meeting of the Assembly of States Parties or at a Review Conference on which consensus cannot be reached shall require a two-thirds majority of States Parties.
 
-(4.) Except as provided in paragraph [5](#DLM66088), an amendment shall enter into force for all States Parties one year after instruments of ratification or acceptance have been deposited with the Secretary-General of the United Nations by seven-eighths of them.
+(4.) Except as provided in paragraph 5, an amendment shall enter into force for all States Parties one year after instruments of ratification or acceptance have been deposited with the Secretary-General of the United Nations by seven-eighths of them.
 
-(5.) Any amendment to articles [5](#DLM65561), [6](#DLM65562), [7](#DLM65563) and [8](#DLM65564) of this Statute shall enter into force for those States Parties which have accepted the amendment one year after the deposit of their instruments of ratification or acceptance. In respect of a State Party which has not accepted the amendment, the Court shall not exercise its jurisdiction regarding a crime covered by the amendment when committed by that State Party's nationals or on its territory.
+(5.) Any amendment to [articles 5](#DLM65561), [6](#DLM65562), [7](#DLM65563) and [8](#DLM65564) of this Statute shall enter into force for those States Parties which have accepted the amendment one year after the deposit of their instruments of ratification or acceptance. In respect of a State Party which has not accepted the amendment, the Court shall not exercise its jurisdiction regarding a crime covered by the amendment when committed by that State Party's nationals or on its territory.
 
-(6.) If an amendment has been accepted by seven-eighths of States Parties in accordance with paragraph [4](#DLM66088), any State Party which has not accepted the amendment may withdraw from this Statute with immediate effect, notwithstanding article 127, paragraph [1](#DLM66094), but subject to article 127, paragraph [2](#DLM66094), by giving notice no later than one year after the entry into force of such amendment.
+(6.) If an amendment has been accepted by seven-eighths of States Parties in accordance with paragraph 4, any State Party which has not accepted the amendment may withdraw from this Statute with immediate effect, notwithstanding [article 127](#DLM66094), paragraph 1, but subject to article 127, paragraph 2, by giving notice no later than one year after the entry into force of such amendment.
 
 (7.) The Secretary-General of the United Nations shall circulate to all States Parties any amendment adopted at a meeting of the Assembly of States Parties or at a Review Conference.
 
@@ -5581,7 +5569,7 @@ No reservations may be made to this Statute.
 
 #### Article 122 Amendments to provisions of an institutional nature
 
-(1.) Amendments to provisions of this Statute which are of an exclusively institutional nature, namely, article [35](#DLM65593), article 36, paragraphs [8](#DLM65594) and [9](#DLM65594), article [37](#DLM65595), article [38](#DLM65596), article 39, paragraphs [1](#DLM65597) (first two sentences), [2](#DLM65597) and [4](#DLM65597), article 42, paragraphs [4 to 9](#DLM66000), article 43, paragraphs [2](#DLM66001) and [3](#DLM66001), and articles [44](#DLM66002), [46](#DLM66004), [47](#DLM66005) and [49](#DLM66007), may be proposed at any time, notwithstanding article 121, paragraph [1](#DLM66088), by any State Party. The text of any proposed amendment shall be submitted to the Secretary-General of the United Nations or such other person designated by the Assembly of States Parties who shall promptly circulate it to all States Parties and to others participating in the Assembly.
+(1.) Amendments to provisions of this Statute which are of an exclusively institutional nature, namely, [article 35](#DLM65593), [article 36](#DLM65594), paragraphs 8 and 9, [article 37](#DLM65595), [article 38](#DLM65596), [article 39](#DLM65597), paragraphs 1 (first two sentences), 2 and 4, [article 42](#DLM66000), paragraphs 4 to 9, [article 43](#DLM66001), paragraphs 2 and 3, and [articles 44](#DLM66002), [46](#DLM66004), [47](#DLM66005) and [49](#DLM66007), may be proposed at any time, notwithstanding [article 121](#DLM66088), paragraph 1, by any State Party. The text of any proposed amendment shall be submitted to the Secretary-General of the United Nations or such other person designated by the Assembly of States Parties who shall promptly circulate it to all States Parties and to others participating in the Assembly.
 
 (2.) Amendments under this article on which consensus cannot be reached shall be adopted by the Assembly of States Parties or by a Review Conference, by a two-thirds majority of States Parties. Such amendments shall enter into force for all States Parties six months after their adoption by the Assembly or, as the case may be, by the Conference.
 
@@ -5589,17 +5577,17 @@ No reservations may be made to this Statute.
 
 #### Article 123 Review of the Statute
 
-(1.) Seven years after the entry into force of this Statute the Secretary-General of the United Nations shall convene a Review Conference to consider any amendments to this Statute. Such review may include, but is not limited to, the list of crimes contained in article [5](#DLM65561). The Conference shall be open to those participating in the Assembly of States Parties and on the same conditions.
+(1.) Seven years after the entry into force of this Statute the Secretary-General of the United Nations shall convene a Review Conference to consider any amendments to this Statute. Such review may include, but is not limited to, the list of crimes contained in [article 5](#DLM65561). The Conference shall be open to those participating in the Assembly of States Parties and on the same conditions.
 
-(2.) At any time thereafter, at the request of a State Party and for the purposes set out in paragraph [1](#DLM66090), the Secretary-General of the United Nations shall, upon approval by a majority of States Parties, convene a Review Conference.
+(2.) At any time thereafter, at the request of a State Party and for the purposes set out in paragraph 1, the Secretary-General of the United Nations shall, upon approval by a majority of States Parties, convene a Review Conference.
 
-(3.) The provisions of article 121, paragraphs [3 to 7](#DLM66088), shall apply to the adoption and entry into force of any amendment to the Statute considered at a Review Conference.
+(3.) The provisions of [article 121](#DLM66088), paragraphs 3 to 7, shall apply to the adoption and entry into force of any amendment to the Statute considered at a Review Conference.
 
 <a id="DLM66091"></a>
 
 #### Article 124 Transitional Provision
 
-Notwithstanding article 12, paragraphs [1](#DLM65568) and [2](#DLM65568), a State, on becoming a party to this Statute, may declare that, for a period of seven years after the entry into force of this Statute for the State concerned, it does not accept the jurisdiction of the Court with respect to the category of crimes referred to in article [8](#DLM65564) when a crime is alleged to have been committed by its nationals or on its territory. A declaration under this article may be withdrawn at any time. The provisions of this article shall be reviewed at the Review Conference convened in accordance with article 123, paragraph [1](#DLM66090).
+Notwithstanding [article 12](#DLM65568), paragraphs 1 and 2, a State, on becoming a party to this Statute, may declare that, for a period of seven years after the entry into force of this Statute for the State concerned, it does not accept the jurisdiction of the Court with respect to the category of crimes referred to in [article 8](#DLM65564) when a crime is alleged to have been committed by its nationals or on its territory. A declaration under this article may be withdrawn at any time. The provisions of this article shall be reviewed at the Review Conference convened in accordance with [article 123](#DLM66090), paragraph 1.
 
 <a id="DLM66092"></a>
 
@@ -5641,7 +5629,7 @@ DONE at Rome, this 17th day of July 1998.
 
 ### 1 General
 
-This is an eprint of the International Crimes and International Criminal Court Act 2000. It incorporates all the amendments to the Act as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the International Crimes and International Criminal Court Act 2000. It incorporates all the amendments to the Act as at 29 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -5650,5 +5638,7 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+
+Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
