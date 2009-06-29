@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2009
+**Version as at:** 29 June 2009
 
 **Assent:** 17 May 1993
 
@@ -897,6 +897,9 @@ The provisions of Schedule [1](#DLM298445) to this Act shall have effect in rela
   - (ii) The disclosure of the information would be likely to prejudice the supply of similar information, or information from the same source; or
 - (h) The disclosure of the information, being information contained in material placed in any library or museum or archive, would breach a condition subject to which that material was so placed; or
 - (i) The disclosure of the information would constitute contempt of Court or of the House of Representatives; or
+- (ia) the request is made by a defendant or a defendant's agent and is—
+  - (i) for information that could be sought by the defendant under the [Criminal Disclosure Act 2008](../2008/38-criminal-disclosure-act-2008.md#DLM1378802); or
+  - (ii) for information that could be sought by the defendant under that Act and that has been disclosed to, or withheld from, the defendant under that Act; or
 - (j) The request is frivolous or vexatious, or the information requested is trivial.
 
 (2) An agency may refuse a request made pursuant to principle [6](#DLM297038) if—
@@ -925,6 +928,7 @@ The provisions of Schedule [1](#DLM298445) to this Act shall have effect in rela
 
 - Subsection (1)(g) was amended, as from 1 December 1995, by section [20](../1995/52-radio-new-zealand-act-1995.md#DLM368655) Radio New Zealand Act 1995 (1995 No 52) by substituting the words “Radio New Zealand Limited, The Radio Company Limited, or” for the words “Radio New Zealand Limited or”. *See* regulation [2](../../../secondary-legislation/pco-drafted/1995/226-radio-new-zealand-act-commencement-order-1995.md#DLM207109) [Radio New Zealand Act Commencement Order 1995](../../../secondary-legislation/pco-drafted/1995/226-radio-new-zealand-act-commencement-order-1995.md#DLM207104) (SR 1995/226).
 - Subsection (1)(g) was further amended, as from 5 July 1996, by section [2](../1995/53-radio-new-zealand-act-no-2-1995.md#DLM368674) Radio New Zealand Act (No 2) 1995 (1995 No 53) by substituting the words “Radio New Zealand Limited or” for the words “Radio New Zealand Limited, The Radio Company Limited, or”. *See* clause [2](../../../secondary-legislation/pco-drafted/1996/182-radio-new-zealand-act-no-2-commencement-order-1996.md#DLM216623) [Radio New Zealand Act (No 2) Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/182-radio-new-zealand-act-no-2-commencement-order-1996.md#DLM216618) (SR 1996/182).
+- Section 29(1)(ia): inserted, on 29 June 2009, by [section 39(1)](../2008/38-criminal-disclosure-act-2008.md#DLM1378899) of the Criminal Disclosure Act 2008 (2008 No 38).
 - Subsection (4) was inserted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
 
 </details>
@@ -941,11 +945,13 @@ Subject to sections [7](#DLM297046), [31](#DLM297090), and [32](#DLM297091) of t
 
 #### 31 Restriction where person sentenced to imprisonment
 
-(1) Nothing in principle [6](#DLM297038) gives any individual who, after the commencement of this section, is sentenced to imprisonment for an offence the right to be given access to any personal information about that individual that is held by the Police and that relates to the offence for which that individual was sentenced, or to the conviction or sentencing of that individual for that offence.
+<details><summary>Amendment history</summary>
 
-(2) This section shall come into force on a date to be appointed by the Governor-General by Order in Council.
+- Section 31: repealed, on 29 June 2009, by [section 39(2)](../2008/38-criminal-disclosure-act-2008.md#DLM1378899) of the Criminal Disclosure Act 2008 (2008 No 38).
 
-[1982 No 156](../1982/156-official-information-act-1982.md#DLM64784) s [24A](../1982/156-official-information-act-1982.md#DLM65642); [1987 No 8](../1987/8-official-information-amendment-act-1987.md#DLM101320) s [14](../1987/8-official-information-amendment-act-1987.md#DLM101340)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM297091"></a>
 
@@ -3714,7 +3720,7 @@ Section [129(3)](#DLM298439)
 
 ### 1 General
 
-This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Act as at 24 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Privacy Act 1993. It incorporates all the amendments to the Act as at 29 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -3727,6 +3733,8 @@ Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
+
+Criminal Disclosure Act 2008 (2008 No 38): [section 39](../2008/38-criminal-disclosure-act-2008.md#DLM1378899)
 
 Corrections (Social Assistance) Amendment Act 2008 (2008 No 24): [section 7](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149914)
 
