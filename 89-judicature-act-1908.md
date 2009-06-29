@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2009-06-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 June 2009
+**Version as at:** 29 June 2009
 
 **Assent:** 4 August 1908
 
@@ -2048,15 +2048,13 @@ All fees received under this Act must be paid into a Crown Bank Account.
 
 #### 54A Verdict of three-fourths
 
-If three-fourths at least of any jury trying any civil case shall, after the jury has retired to consider its verdict for a period of at least 4 hours, intimate to the Judge presiding that the jury has considered its verdict, and that there is no probability of such jury being unanimous, the verdict of three-fourths shall have the same effect as the verdict of the whole number.
-
-1908 No 90 s 152
-
 <details><summary>Amendment history</summary>
 
-- Sections 54A and 54B were inserted, as from 1 May 1981, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/88-judicature-amendment-act-1980.md) Judicature Amendment Act 1980 (1980 No 88).
+- Section 54A: repealed, on 29 June 2009, by [section 19(3)](../2008/40-juries-amendment-act-2008.md#DLM1379248) of the Juries Amendment Act 2008 (2008 No 40).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM146640"></a>
 
@@ -27830,7 +27828,7 @@ Date of notification in *Gazette*: 14 May 2009.
 
 ### 1 General
 
-This is an eprint of the Judicature Act 1908. It incorporates all the amendments to the Act as at 12 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Judicature Act 1908. It incorporates all the amendments to the Act as at 29 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -27846,7 +27844,7 @@ This eprint has not been officialised. For more information about officialisatio
 
 [High Court (Lawyers and Conveyancers Act 2006) Amendment Rules 2008](../../../secondary-legislation/pco-drafted/2008/196-high-court-lawyers-and-conveyancers-act-2006-amendment-rules-2008.md#DLM1405500) (SR 2008/196)
 
-Juries Amendment Act 2008 (2008 No 40): [section 16(2)](../2008/40-juries-amendment-act-2008.md#DLM1379238)
+Juries Amendment Act 2008 (2008 No 40): [sections 16(2)](../2008/40-juries-amendment-act-2008.md#DLM1379238), [19(3)](../2008/40-juries-amendment-act-2008.md#DLM1379248)
 
 [High Court (Property Law Act 2007) Amendment Rules 2007](../../../secondary-legislation/pco-drafted/2007/386-high-court-property-law-act-2007-amendment-rules-2007.md#DLM1061639) (SR 2007/386)
 
