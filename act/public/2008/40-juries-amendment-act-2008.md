@@ -9,9 +9,9 @@ assent: "2008-06-25"
 
 # Juries Amendment Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/40-juries-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/40-juries-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/40-juries-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/40/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/40-juries-amendment-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/40-juries-amendment-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/40-juries-amendment-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/40/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2008
+**Version as at:** 29 June 2009
 
 **Assent:** 25 June 2008
 
@@ -38,6 +38,12 @@ This Act is the Juries Amendment Act 2008.
 (1) This Act (except [sections 4](#DLM1379214), [11](#DLM1379226), [12](#DLM1379229), and [19](#DLM1379248)) comes into force on the day that is 6 months after the date on which this Act receives the Royal assent.
 
 (2) [Sections 4](#DLM1379214), [11](#DLM1379226), [12](#DLM1379229), and [19](#DLM1379248) come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): section 19 brought into force, on 29 June 2009, by the [Juries Amendment Act 2008 Commencement Order 2009](../../../secondary-legislation/pco-drafted/2009/129-juries-amendment-act-2008-commencement-order-2009.md#DLM1986400) (SR 2009/129).
+
+</details>
 
 <a id="DLM1379206"></a>
 
@@ -649,7 +655,7 @@ OIC — SR 2009/129 2009-06-29
 
 ### 1 General
 
-This is a reprint of the Juries Amendment Act 2008. The reprint incorporates all the amendments to the Juries Amendment Act 2008 as at 10 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Juries Amendment Act 2008. The reprint incorporates all the amendments to the Act as at 29 June 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -689,5 +695,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Juries Amendment Act 2008 Commencement Order 2009](../../../secondary-legislation/pco-drafted/2009/129-juries-amendment-act-2008-commencement-order-2009.md#DLM1986400) (SR 2009/129)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 6](64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1581901)
