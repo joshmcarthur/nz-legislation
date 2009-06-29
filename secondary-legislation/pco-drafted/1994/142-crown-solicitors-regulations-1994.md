@@ -2,6 +2,7 @@
 title: "Crown Solicitors Regulations 1994"
 work: "secondary-legislation/pco-drafted/1994/142"
 number: "SR 1994/142"
+made: "1994-07-11"
 gazetted: "1994-07-14"
 ---
 
@@ -9,7 +10,13 @@ gazetted: "1994-07-14"
 
 # Crown Solicitors Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/142-crown-solicitors-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/142-crown-solicitors-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/142-crown-solicitors-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/142/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/142-crown-solicitors-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/142-crown-solicitors-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/142-crown-solicitors-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/142/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 June 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Crown Law Office.
 
@@ -290,7 +297,7 @@ The following travelling expenses shall be allowed to a Crown Solicitor required
 - (b) In the case of an intermediate counsel, 80 percent of the senior hourly rate of remuneration:
 - (c) In the case of a junior counsel, 65 percent of the senior hourly rate of remuneration.
 
-(2) For appearance in respect of interlocutory matters argued before trial or hearing, including applications for bail, and in respect of appearances on sentencing of prisoners in respect of each indictment or as the result of one preliminary hearing or committal for sentence, regardless of the number of prisoners or charges, there shall be paid remuneration at the following rate per hour:
+(2) For appearance in respect of interlocutory matters argued before trial or hearing, including applications for bail, and in respect of appearances on sentencing of prisoners in respect of each indictment or as the result of one committal hearing or committal for sentence, regardless of the number of prisoners or charges, there shall be paid remuneration at the following rate per hour:
 
 - (a) In the case of a Crown Solicitor or a senior counsel, the senior hourly rate of remuneration:
 - (b) In the case of an intermediate counsel, 80 percent of the senior hourly rate of remuneration:
@@ -299,6 +306,12 @@ The following travelling expenses shall be allowed to a Crown Solicitor required
 (3) If more than one matter is dealt with on any appearance to which subclause [(2)](#DLM192694) of this regulation applies, only one fee shall be charged for the appearance and that fee to be apportioned between the different matters.
 
 (4) Nothing in this regulation applies in respect of appeals against sentence from a District Court to the High Court.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(2): amended, on 29 June 2009, by [section 18](../../../act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
 
 <a id="DLM192695"></a>
 
@@ -438,3 +451,17 @@ The senior hourly rate of remuneration is the hourly fee payable to Crown Solici
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 14 July 1994.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Crown Solicitors Regulations 1994. It incorporates all the amendments to the regulations as at 29 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): [section 18](../../../act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050)
