@@ -10,9 +10,9 @@ gazetted: "1958-03-20"
 
 # Summary Proceedings Regulations 1958
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1958/38/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1958/38/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 29 June 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -44,7 +44,9 @@ In these regulations, unless the context otherwise requires,—
 
 **The Act** means the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
 
-**Court of hearing** means the Court in which proceedings under Part [2](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311185) or Part [5](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313128) of the Act have been taken
+**Court of hearing** means the Court in which proceedings under [Part 2,](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311185) [5](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313128), or [5A](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313732) of the Act have been taken
+
+**deposition** includes oral evidence taken under [section 182](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313715) of the Act, unless the context otherwise requires
 
 **Domestic violence** has the same meaning as in section [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
@@ -67,9 +69,9 @@ In these regulations, unless the context otherwise requires,—
 
 </details>
 
-**Examining Court** means the Court or District Court Judge before whom evidence is to be taken under section [31](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311612) or section [32](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311616) or section [174](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313579) of the Act, and includes an examining Registrar
+**Examining Court** means the Court or District Court Judge before whom evidence is to be taken under [section 31](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311612) or [section 32](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311616) or [section 182](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313715) of the Act, and includes an examining Registrar
 
-**Examining Registrar** means a Registrar before whom evidence is ordered to be taken under section [31](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311612) or section [32](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311616) or section [174](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313579) of the Act
+**Examining Registrar** means a Registrar before whom evidence is ordered to be taken under [section 31](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311612) or [section 32](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311616) or [section 182](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313715) of the Act
 
 **fine**, for the purposes of these regulations (including any prescribed form, has the meaning set out in section [79](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311866) of the Act and, for the avoidance of doubt, includes—
 
@@ -96,9 +98,7 @@ In these regulations, unless the context otherwise requires,—
 
 </details>
 
-**Hearing** includes preliminary hearing
-
-**Information**, for the purposes of regulations [6 to 14](#DLM11444) hereof, includes a complaint, and **informant** has a corresponding meaning
+**information**, for the purposes of [regulations 6 to 14B](#DLM11444) hereof, includes a complaint, and **informant** has a corresponding meaning
 
 **Protection order** has the same meaning as in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md); and includes any order that is deemed, by section [133(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of that Act, to be a protection order
 
@@ -129,6 +129,17 @@ In these regulations, unless the context otherwise requires,—
 </details>
 
 Expressions defined in the Act have the meanings so defined.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2 **Court of hearing**: amended, on 29 June 2009, by [regulation 4(1)](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986107) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
+- Regulation 2 **deposition**: inserted, on 29 June 2009, by [regulation 4(2)](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986107) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
+- Regulation 2 **examining Court**: amended, on 29 June 2009, by [regulation 4(3)](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986107) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
+- Regulation 2 **examining Registrar**: amended, on 29 June 2009, by [regulation 4(4)](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986107) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
+- Regulation 2 **hearing**: revoked, on 29 June 2009, by [regulation 4(5)](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986107) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
+- Regulation 2 **information**: amended, on 29 June 2009, by [regulation 4(6)](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986107) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
+
+</details>
 
 <a id="DLM11437"></a>
 
@@ -163,25 +174,35 @@ The forms in Schedule [1](#DLM11647), or forms to the like effect, may be used, 
 
 <a id="DLM11442"></a>
 
-#### 5
+#### 5 Application of regulations 6 to 14B
+
+(1) [Regulations 6 to 14](#DLM11444) apply to the taking of evidence under [section 31](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311612) or [32](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311616) of the Act.
+
+(2) [Regulation 14](#DLM11455) applies to the taking of evidence under [section 31](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311612), [32](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311616), or [182](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313715) of the Act.
+
+(3) [Regulations 14A](#DLM2189058) and [14B](#DLM2189059) apply to the taking of evidence under [section 182](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313715) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 5 was revoked by regulation 2(1) Summary Proceedings Regulations 1958, Amendment No 8 (SR 1977/93).
+- Regulation 5: substituted, on 29 June 2009, by [regulation 5](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986115) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
 
 </details>
-
-*\[Revoked\]*
 
 <a id="DLM11444"></a>
 
 #### 6 Application for taking evidence
 
-(1) Where under section [31](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311612) or section [32](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311616) or section [174](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313579) of the Act an application is made to a District Court Judge before the hearing for the taking of evidence otherwise than at the hearing, the application shall be in form 51 in Schedule [1](#DLM11992) hereto, and shall be filed in duplicate in the Court of hearing.
+(1) Where under section [31](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311612) or section [32](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311616) of the Act an application is made to a District Court Judge before the hearing for the taking of evidence otherwise than at the hearing, the application shall be in form 51 in Schedule [1](#DLM11992) hereto, and shall be filed in duplicate in the Court of hearing.
 
 (2) Where the defendant is the applicant, the Registrar of the Court of hearing shall send a copy of the application to the informant, or, where the informant has taken the proceedings in his capacity as an officer or employee of any Department of State, local authority, or public body, to the office of the Department, local authority, or public body, as the case may be, in or nearest to the place where the Court of hearing is situated; and, where the informant is the applicant, the Registrar shall send a copy of the application to the defendant:
 
 Provided that where the informant or the defendant, as the case may be, is represented in the proceedings by a solicitor, the copy may be sent by the Registrar to that solicitor.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1): amended, on 29 June 2009, by [regulation 6](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986117) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
+
+</details>
 
 <a id="DLM11445"></a>
 
@@ -275,11 +296,12 @@ For the purposes of the examination, summonses to witnesses may be issued by any
 
 (1) When the examination of a witness has been concluded, the deposition shall be read over to him and each page of it shall be signed by him and by the examining District Court Judge, Community Magistrates, Justices, or Registrar. If the witness refuses to sign his deposition, the examining District Court Judge, Community Magistrates, Justices, or Registrar shall make a note of the refusal on the deposition, and the deposition may be tendered in evidence notwithstanding that it is not signed by the witness.
 
-(2) Forms 54 and 55 in the Schedule [1](#DLM11647) hereto shall be attached to the depositions which, together with any exhibits suitably marked, shall be sent to the Court of hearing.
+(2) [Form 54](#DLM11998) in Schedule 1 hereto shall be attached to the depositions which, together with any exhibits suitably marked, shall be sent to the Court of hearing.
 
 <details><summary>Amendment history</summary>
 
 - Subclause (1) was amended, as from 1 November 1998, by regulation [3](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261534) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting the words “Community Magistrates,”.
+- Regulation 13(2): amended, on 29 June 2009, by [regulation 7](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986118) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
 
 </details>
 
@@ -287,7 +309,85 @@ For the purposes of the examination, summonses to witnesses may be issued by any
 
 #### 14 Non-appearance of person on whose behalf examination held
 
-If at the time appointed or at any adjournment thereof the person on whose behalf the examination is being held fails to appear, in person or by counsel, or fails to proceed with the examination, the examining Court shall forthwith send to the Court of hearing a certificate in form 56 in Schedule [1](#DLM12103) hereto.
+(1) This regulation applies to a person on whose behalf an examination is being held under [section 31](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311612), [32](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311616), or [182](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313715) of the Act who—
+
+- (a) fails to appear at the appointed time or at any adjournment; or
+- (b) fails to proceed with the examination.
+
+(2) The examining Court must immediately send a certificate in [form 56](#DLM12103) of Schedule 1 to the Court of hearing.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: substituted, on 29 June 2009, by [regulation 8](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986119) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
+
+</details>
+
+<a id="DLM2189058"></a>
+
+#### 14A Procedural requirements if oral evidence to be taken other than at committal hearing
+
+(1) This regulation applies if an oral evidence order is made under [section 180](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313706) of the Act that, in accordance with [section 182](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313715) of the Act, permits or requires oral evidence to be taken other than at a committal hearing.
+
+(2) The Registrar of the Court of hearing must send the order and a certified copy of the relevant information to the Registrar of the examining Court.
+
+(3) On receiving the order, the Registrar of the examining Court must—
+
+- (a) appoint a time and place for the examination; and
+- (b) give notice of the time and place, in [form 53](#DLM11996) of Schedule 1, to the prosecutor and the defendant.
+
+(4) The notice must be served in the same manner as if it were a summons to a defendant on an information, provided that—
+
+- (a) the notice may be served on the prosecutor or the defendant by leaving it at or posting it to his or her address for service as stated in the order:
+- (b) if the prosecutor is an officer of any department of State, local authority, or public body, the notice may be served on the prosecutor by leaving it at or posting it to the office of the department, local authority, or public body, as the case may be, in or nearest to the place where the Court of hearing or the examining Court is situated:
+- (c) if the defendant is represented in the proceedings by a solicitor, the notice may be left with or posted to that solicitor.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14A: inserted, on 29 June 2009, by [regulation 9](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986121) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
+
+</details>
+
+<a id="DLM2189059"></a>
+
+#### 14B Conduct of examination if oral evidence taken other than at committal hearing
+
+(1) This regulation applies if oral evidence is taken, in accordance with [section 182](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313715) of the Act, other than at a committal hearing.
+
+(2) The examination may take place in the court, in an office of the court, or in any other place appointed by the examining Court.
+
+(3) The parties may attend the examination with or without counsel or solicitor.
+
+(4) The examining Court may—
+
+- (a) put down or cause to be put down any particular question or answer if there appears to be a special reason for doing so; and
+- (b) question the witness about the meaning of any answer or about any matter arising in the course of the examination.
+
+(5) If any evidence given before an examining Registrar is objected to,—
+
+- (a) the examining Registrar must—
+  - (i) take down the question and answer or admit the document, as the case may be; and
+  - (ii) make a note of the objection on the deposition; and
+- (b) the question of admissibility must be decided by the court at the hearing of the information.
+
+(6) If the witness objects to any question put to him or her before an examining Registrar, the question and the objection must be taken down in the deposition and the validity of the objection must be decided by the court at the hearing of the information.
+
+(7) Subclause (8) applies if the examination is before a Registrar and—
+
+- (a) a witness refuses or neglects to attend in answer to a witness summons issued under these regulations; or
+- (b) a witness, having attended, refuses to be sworn or to answer any lawful question or to produce any document that he or she is lawfully required to produce.
+
+(8) The examination must be adjourned and the adjourned examination must be held before a District Court at a time and place to be appointed by the examining Registrar.
+
+(9) Depositions sent to the Registrar of the Court of hearing must be accompanied by—
+
+- (a) a record of oral evidence in [form 54](#DLM11998) of Schedule 1; and
+- (b) any exhibits, suitably marked.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14B: inserted, on 29 June 2009, by [regulation 9](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986121) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
+
+</details>
 
 <a id="DLM11456"></a>
 
@@ -299,13 +399,14 @@ The Court may, in respect of the suspension pursuant to section [138](../../../a
 
 #### 15A Order for detention in psychiatric hospital pending trial
 
-(1) If, under the proviso to section [171(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313552) of the Act, the Court, instead of issuing a warrant, makes an order in form 43A in Schedule [1](#DLM11961) hereto for a person's detention in a psychiatric hospital pending his trial, a copy of the order shall be sent to the Manager of the prison nearest to the place where the trial is to be held.
+(1) If, under [section 184T(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM2185875) of the Act, the Court, instead of issuing a warrant, makes an order in form 43A in Schedule [1](#DLM11961) hereto for a person's detention in a psychiatric hospital pending his trial, a copy of the order shall be sent to the Manager of the prison nearest to the place where the trial is to be held.
 
 (2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 15A was inserted by regulation 2 Summary Proceedings Regulations 1958, Amendment No 6 (SR 1970/52).
+- Regulation 15A(1): amended, on 29 June 2009, by [regulation 10](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986124) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
 - Subclause (1) was amended, as from 1 June 2005, by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “Manager” for the word “Superintendent”. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
 - Subclause (2) was revoked by regulation 2 Summary Proceedings Regulations 1958, Amendment No 13 (SR 1985/231).
 
@@ -755,12 +856,13 @@ Reg [3](#DLM11437)
 
 ### 3 Summons to defendant
 
-###### Sections [19](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311300) and [147(1)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313135), [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
+[Sections 19](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311300) and [150](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313142), Summary Proceedings Act 1957
 
 ![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.3_parag.52_gph.53_v2.jpg) To \[Full name\], of \[Address, occupation\]. \[Full name\], of \[Address, occupation\], has stated on oath that (\*he (she) has just cause to suspect, and does suspect, that) you the said \[Full name\] (\*within the space of (6) months last past, namely,) on the day of 19 at \[Here set out the substance of the offence or matter of complaint\] (\*being an offence punishable summarily) (\*being an indictable offence) \[Here add section and statute applicable\] You are summoned to appear on day, the day of 19, at am (pm), at the District Court at , to answer to the information (or complaint). Dated at this day of 19 District Court Judge (or Justice of the Peace or Community Magistrate or Registrar (not being a constable)) \*Delete if inapplicable
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 3: amended, on 29 June 2009, by [regulation 11](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986125) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
 - Form 3 was amended, as from 1 November 1998, by regulation [13(a)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justice of the Peace”, the words “*or* Community Magistrate”.
 
 </details>
@@ -834,6 +936,44 @@ Reg [3](#DLM11437)
 <details><summary>Amendment history</summary>
 
 - Form 6 was amended, as from 1 November 1998, by regulation [13(a)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justice of the Peace”, the words “*or* Community Magistrate”.
+
+</details>
+
+<a id="DLM2189079"></a>
+
+### 6A Summons to non-party to appear and produce information
+
+[Section 20(1), (1A), and (2)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311316), Summary Proceedings Act 1957
+
+**To** \[*full name, address*\]
+
+You are summoned at the request of the prosecutor/defendant\* to appear and produce the information set out below at the District Court at \[*place, date, time*\] and on such other days as may be directed by the Court in respect of—
+
+- (†(a) a charge of \[*particulars of charge*\] laid by \[*name of informant*\] against \[*full name of defendant*\].
+- (†(b) a complaint made by \[*name of complainant*\] against \[*full name of defendant*\] that \[*particulars of complaint*\].
+
+|  |
+| --- |
+| \*Select one. |
+| †Select the paragraph that applies. |
+
+The information you are required to bring with you and produce is \[*specify information to be produced*\].
+
+Date:
+
+Place:
+
+Signature:
+
+(District Court Judge/Justice of the Peace/Community Magistrate/Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 6A: inserted, on 29 June 2009, by [regulation 12(a)](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986126) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
 
 </details>
 
@@ -951,13 +1091,65 @@ Reg [3](#DLM11437)
 
 <a id="DLM11713"></a>
 
-### 10A
+### 10A NOTICE OF HEARING IN RESPECT OF INFRINGEMENT OFFENCE
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.10a_gph.97_v4.jpg) CR No Notice of hearing in respect of infringement offence Section 21(6), (7), (8), Summary Proceedings Act 1957 INFORMANT: Name: Address: DEFENDANT: Name:Date of Birth: Address:Sex: Occupation: Driver's Licence No: An infringement notice \[Number of notice\] was inserted on \[Date of issue of notice\] by \[Name or number, if any, of officer who issued notice\] and served on the Defendant on \[Date of service of notice\] by \[Method of service\]. The infringment notice alleges that on the day of 19 at the Defendant committed an offence against \[Here set out enactment and provision applicable\] in that the Defendant \[Here set out details of the offence, including the registration number of any vehicle used in the offence\]. \*The Informant served a reminder notice \[Number of reminder notice\] in respect of the alleged offence on the Defendant on \[Date of service of reminder notice\] by \[Method of service\]. The Defendant by notice in writing signed by the Defendant and delivered to the Informant on \[Date on which notice received by Informant\] requested a hearing in respect of the alleged offence. \*The Defendant did not in that notice admit liability in respect of the alleged offence and accordingly the alleged offence will be heard by the District Court at on the day of 19 at am (pm). \*THE DEFENDANT SHOULD ATTEND THAT COURT AT THAT TIME. \*The Defendant did in that notice admit liability in respect of the alleged offence and accordingly the Defendant's notice is filed with this Notice of Hearing. \*Delete if inapplicable NOTES TO DEFENDANT 1. Failure to attend will result in the case being dealt with in your absence. 2. If the offence is proved, you will be ordered to pay costs in addition to any other penalty imposed. 3. If you are in doubt, you should consult a solicitor or the Registrar immediately. 4. If you change your address, please notify the Registrar immediately.
+CR No............
+
+[Section 21(6), (7), (8)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346), Summary Proceedings Act 1957
+
+###### INFORMANT:
+
+Name:
+
+Address:
+
+###### DEFENDANT:
+
+Name:
+
+Address:
+
+Date of Birth:
+
+Sex:
+
+Occupation:
+
+Driver's Licence No:
+
+An infringement notice \[*Number of notice*\] was issued on \[*Date of issue of notice*\] by \[*Name or number, if any, of officer who issued notice*\] and served on the Defendant on \[*Date of service of notice*\] by \[*Method of service*\].
+
+The infringement notice alleges that on the.................day of ............. 19.... at ................ the Defendant committed an offence against \[*Here set out enactment and provision applicable*\] in that the Defendant \[*Here set out details of the offence, including the registration number of any vehicle used in the offence*\].
+
+\*The Informant served a reminder notice \[*Number of reminder notice*\] in respect of the alleged offence on the Defendant on \[*Date of service of reminder notice*\] by \[*Method of service*\].
+
+The Defendant by notice in writing signed by the Defendant and delivered to the Informant on \[*Date on which notice received by Informant*\] requested a hearing in respect of the alleged offence.
+
+\*The Defendant did not in that notice admit liability in respect of the alleged offence and accordingly the alleged offence will be heard by the District Court at .............. on the ............. day of .............. 19.... at ....... am (pm).
+
+\*THE DEFENDANT SHOULD ATTEND THAT COURT AT THAT TIME.
+
+\*The Defendant did in that notice admit liability in respect of the alleged offence and accordingly the Defendant's notice is filed with this Notice of Hearing.
+
+\*Delete if inapplicable
+
+###### NOTES TO DEFENDANT
+
+- (1.) Failure to attend will result in the case being dealt with in your absence.
+- (2.) If the offence is proved, you will be ordered to pay costs in addition to any other penalty imposed.
+- (3.) If you are in doubt, you should consult a solicitor or the Registrar immediately.
+- (4.) If you change your address, please notify the Registrar immediately.
+
+<a id="DLM1986130"></a>
+
+###### Notice of alibi
+
+If you intend to give evidence of an alibi (by showing that you were not at the place where the offence was committed at the time it was committed), you must give notice to the prosecutor within 14 days after you plead not guilty to a summary offence.
 
 <details><summary>Amendment history</summary>
 
 - Form 10A was inserted by regulation 3 Summary Proceedings Regulations 1958, Amendment No 11 (SR 1981/228), and substituted by regulation 3(1) Summary Proceedings Regulations 1958, Amendment No 16 (SR 1987/311).
+- Schedule 1 form 10A: amended, on 29 June 2009, by [regulation 11](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986125) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
 
 </details>
 
@@ -1681,147 +1873,613 @@ To the Registrar of the District Court at  \_\_\_\_
 
 <a id="DLM11944"></a>
 
-### 39
+### 39 WARRANT TO ARREST DEFENDANT WHO IS TO BE PROCEEDED AGAINST BY INDICTMENT
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.39_gph.197_v1.jpg) No/19 Warrant to arrest defendant who is to be proceeded against by indictment Section 147, Summary Proceedings Act 1957 To every constable: (Or To \[Full name\], constable:) ON the day of 19 an information was laid that \[Full name\] of \[Address, occupation\] (hereinafter called the defendant), at on \[Here set out alleged offence\]. I DIRECT YOU to arrest the defendant and bring him before a District Court as soon as possible. Dated at this day of 19. District Court Judge (or Justice of the Peace or Community Magistrate or Registrar (not being a constable))
+No........../19....
+
+[Section 150](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313142), Summary Proceedings Act 1957
+
+To every constable:
+
+(*Or* To \[*Full name*\], constable:)
+
+ON the ........................ day of ........................ 19..... an information was laid that \[*Full name*\] of \[*Address, occupation*\] (hereinafter called the defendant), at ........................ on ........................ \[*Here set out alleged offence*\].
+
+I DIRECT YOU to arrest the defendant and bring him before a District Court as soon as possible.
+
+Dated at .......... this ........ day of ...... 19.....
+
+District Court Judge<br>(*or* Justice of the Peace *or* Community Magistrate *or* Registrar (not being a constable))
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 39: amended, on 29 June 2009, by [regulation 11](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986125) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
 - Form 39 was amended, as from 1 November 1998, by regulation [13(a)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justice of the Peace”, the words “*or* Community Magistrate”.
 
 </details>
 
 <a id="DLM11947"></a>
 
-### 40
+### 40 Warrant to arrest defendant who does not attend committal proceedings following summons
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.40_gph.200_v1.jpg) No. /19 Warrant to arrest defendant who does not attend preliminary hearing following summons Section 148, Summary Proceedings Act 1957 To every constable: (Or To \[Full name\], constable:) ON the day of 19 an information was laid that \[Full name\], of \[Address, occupation\] (hereinafter called the defendant), at on \[Here set out the alleged offence\]. The defendant, having been served with a summons issued against him pursuant to section 147 of the Summary Proceedings Act 1957, did not attend personally this day at o'clock at this Court, being the time and place mentioned in the summons (or being the time and place to which the preliminary hearing was adjourned). I (WE) DIRECT YOU to arrest the defendant and bring him before a District Court as soon as possible. Dated at this day of 19 District Court Judge (or Justices of the Peace or Community Magistrates) \[Not printed\]
+[Section 151](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313143), Summary Proceedings Act 1957
+
+**To** every constable/\[*full name*\], constable\*
+
+|  |
+| --- |
+| \*Select one. |
+
+On \[*date*\] an information was laid that \[*full name, address, occupation*\], the defendant, at \[*place, date*\], \[*set out the alleged offence*\].
+
+The defendant, having been served with a summons issued against him/her\* under [section 150](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313142)of the Summary Proceedings Act 1957, did not attend personally today at \[*time*\] at this Court, being the time and place mentioned in the summons/being the time and place to which the committal proceedings were adjourned\*.
+
+|  |
+| --- |
+| \*Select one. |
+
+I/We\* direct you to arrest the defendant and bring him/her\* before a District Court as soon as possible.
+
+|  |
+| --- |
+| \*Select one. |
+
+Date:
+
+Place:
+
+Signature(s):
+
+(District Court Judge/Justices of the Peace/Community Magistrate(s)\*)
+
+|  |
+| --- |
+| \*Select one. |
 
 <details><summary>Amendment history</summary>
 
-- Form 40 was amended, as from 1 November 1998, by regulation [13(c)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justices of the Peace”, the words “*or* Community Magistrates”.
+- Schedule 1 form 40: substituted, on 29 June 2009, by [regulation 12(b)](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986126) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
 
 </details>
 
 <a id="DLM11950"></a>
 
-### 41 Depositions of witnesses at preliminary hearing
+### 41 Depositions of witnesses for purposes of committal
 
-###### Sections [161](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313196) and [165](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313507), [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
+[Sections 162](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313502) and [184D](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM2185852), Summary Proceedings Act 1957
 
-THE evidence of \[*Full names of witnesses*\] taken this  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_  before the District Court at  \_\_\_\_  presided over by  \_\_\_\_  District Court Judge (*or* Justices of the Peace *or* Community Magistrates) in the presence of \[*Full name of defendant*\] who is charged with the offence(s) set out in the attached information(s) follows:
+In the matter of \[*full name*\] (defendant), who is charged with the offence(s) set out in the attached information(s)
+
+On \[*date*\] before the District Court at \[*place*\],—
+
+- (†(a) the formal written statement(s) of \[*full name(s) of witness(es)*\] was/were\* received in compliance with [section 162](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313502) of the Summary Proceedings Act 1957; and
+- (†(b) the oral evidence of \[*full name(s) of witness(es)*\] was recorded in writing in compliance with [section 184D](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM2185852) of the Summary Proceedings Act 1957.
 
 |  |
 | --- |
-| \_\_\_\_ |
-| District Court Judge |
-| (*or* Justices of the Peace *or* Community Magistrates) |
+| \*Select one. |
+| †Select the paragraph(s) that apply. |
+
+Date:
+
+Place:
+
+Signature(s):
+
+(District Court Judge/Justices of the Peace/Community Magistrate(s)/Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
 
 <details><summary>Amendment history</summary>
 
-- Form 41 was amended, as from 1 November 1998, by regulation [13(c)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justices of the Peace”, the words “*or* Community Magistrates”.
+- Schedule 1 form 41: substituted, on 29 June 2009, by [regulation 12(b)](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986126) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
 
 </details>
 
 <a id="DLM11952"></a>
 
-### 42 Committal of defendant to the High Court for trial or sentence
+### 42 Committal of defendant for trial or sentence
 
-###### Section [168](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313513), [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
+[Sections 160](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313192), [177](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313594), and [184G](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM2185856), Summary Proceedings Act 1957
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.42_parag.205_gph.206_v1.jpg) ON the day of 19, \[Full name\], of \[Address, occupation\] (hereinafter called the defendant), appeared before the District Court at charged with the offence(s) set out in the information(s) numbered to attached hereto. \* The defendant pleaded guilty under section 153A of the Summary Proceedings Act 1957 to the offence(s) set out in the information(s) numbered to attached hereto. \* The written statements numbered 1 to attached hereto were admitted in evidence under section 173A of the Summary Proceedings Act 1957. Pursuant to section 160A of the Summary Proceedings Act 1957 the Court did not consider the evidence. \* The written statements numbered 1 to attached hereto were admitted in evidence under section 173A of the Summary Proceedings Act 1957. After the charge(s) was (were) read to the defendant the \[number\] witnesses whose names are set out in their respective depositions gave on oath in my (our) presence and in the presence of the defendant the evidence set out in the depositions the pages of which are numbered 1 to attached hereto. The defendant (or his counsel, Mr ) was given full opportunity to cross-examine each witness, and any cross-examination is included in the depositions. The evidence of each witness was read over to the witness in the presence of the defendant and each page was then signed by the witness and by me (us). \* The information having been amended the amended charge was read to the defendant immediately after all the evidence for the informant had been given. \* After completion of the evidence the caution set out in section 163(2) of the Summary Proceedings Act 1957 was addressed to the defendant, who answered as follows: \* The statement contained in section 168(1)(a) of the Summary Proceedings Act 1957 was then addressed to the defendant, who answered as follows: The defendant was then committed to the High Court at for sentence\*/trial\* on the charge(s) set out in the information(s) numbered to attached hereto. District Court Judge (or Justices of the Peace or Community Magistrates) \*Delete if inapplicable
+- (1) On \[*date*\], \[*full name, address, occupation*\], the defendant, appeared before the District Court at \[*place*\] charged with the offence(s) set out in the attached information(s) numbered 1 to \[*last information number*\].
+- (2) *For this paragraph select the statement that applies.*
+
+  *Statement A (plea of guilty)*
+
+- The defendant pleaded guilty under [section 160](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313192) of the Summary Proceedings Act 1957 to the offence(s) set out in the information(s) numbered \[*information number(s)*\].
+
+**Statement B (standard committal)**
+
+- The attached written statements numbered 1 to \[*last statement number*\] were admitted in evidence under [section 162](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313502) of the Summary Proceedings Act 1957. Under [section 177(2)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313594) of the Summary Proceedings Act 1957, the Court did not consider the evidence.
+
+**Statement C (committal hearing)**
+
+- *For this statement select from paragraphs (a), (b), and (c) the paragraph(s) that apply.*
+  - (a) The attached written statements numbered 1 to \[*last statement number*\] were admitted in evidence under [section 162](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313502) of the Summary Proceedings Act 1957 after—
+    - (i) the charge(s) were read to the defendant; and
+    - (ii) the \[*number*\] witnesses whose names are set out in their respective records of evidence gave, on oath in my/our\* presence and in the presence of the defendant, the evidence set out in the attached record of evidence (the pages of which are numbered 1 to \[*last page number*\]); and
+    - (iii) the defendant/the defendant's counsel, \[*name*\],\* was given full opportunity to cross-examine each witness, and any cross-examination is included in the record of evidence; and
+    - (iv) the evidence of each witness was read over to the witness in the presence of the defendant and each page was then signed by the witness and by me/us\*.
+
+    |  |
+    | --- |
+    | \*Select one. |
+
+  - (b) The information(s) numbered \[*information number(s)*\] having been amended, the amended charge was/charges were\* read to the defendant immediately after all the evidence for the informant had been given.
+
+    |  |
+    | --- |
+    | \*Select one. |
+
+  - (c) The statements contained in [section 184I(a)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM2185860) and (b) of the Summary Proceedings Act 1957 were then addressed to the defendant, who answered as follows: \[*defendant's answer*\].
+- (3) *For this paragraph select the statement(s) that apply.*
+
+  *Statement A*
+
+- The defendant was then committed to the High Court/District Court\* at \[*place*\] for sentence on the charge(s) set out in the attached information(s) numbered \[*information number(s)*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+**Statement B**
+
+- The defendant was then committed to the High Court/District Court\* at \[*place*\] for trial on the charge(s) set out in the attached information(s) numbered \[*information number(s)*\].
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (4) *Include this paragraph if the defendant is committed for trial for any offence other than one referred to in [section 361B(5)](../../../act/public/1961/43-crimes-act-1961.md#DLM331722) of the Crimes Act 1961.*
+- Written notice was given to the defendant's counsel or solicitor, or to the defendant if he or she is not represented, of the defendant's right under [section 361B](../../../act/public/1961/43-crimes-act-1961.md#DLM331722) of the Crimes Act 1961 to apply for trial before a Judge without a jury.
+
+Date:
+
+Place:
+
+Signature(s):
+
+(District Court Judge/Justices of the Peace/Community Magistrate(s)/Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
 
 <details><summary>Amendment history</summary>
 
-- Form 42 was amended by regulation 4(1) Summary Proceedings Regulations 1958, Amendment No 3 (SR 1965/116) and substituted by regulation 4(1)(f) Summary Proceedings Regulations 1958, Amendment No 8 (SR 1977/93).
-- Form 42 was amended, as from 1 November 1998, by regulation [13(c)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justices of the Peace”, the words “*or* Community Magistrates”.
+- Schedule 1 form 42: substituted, on 29 June 2009, by [regulation 12(b)](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986126) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
+
+</details>
+
+<a id="DLM2190401"></a>
+
+### 42A Notice of right to be tried by Judge without jury
+
+[Section 184S](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM2185873), Summary Proceedings Act 1957 and [section 361B](../../../act/public/1961/43-crimes-act-1961.md#DLM331722), Crimes Act 1961
+
+###### (Front page)
+
+Case number:
+
+###### To \[*full name, address, occupation*\] (defendant)
+
+If you wish to be tried before a Judge of the High Court/District Court\* without a jury, then under [section 361B](../../../act/public/1961/43-crimes-act-1961.md#DLM331722) of the Crimes Act 1961 you may, within 28 days, give written notice to the Registrar of the High Court/District Court\* at \[*place*\] to which you are committed.
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Notes
+
+- (1) If you do not give notice within 28 days after you are committed for trial and you wish to be tried before a Judge without a jury, you may still apply for such a trial at any time before the charges are put to a jury at the beginning of a jury trial.
+- (2) The Judge will only grant your application for such a trial if—
+  - (a) you were not given notice of your right to be tried before a Judge without a jury; or
+  - (b) there were good reasons why you did not exercise your right at the proper time; or
+  - (c) it is in the interests of justice.
+- (3) If you are in doubt about your obligations or rights, consult your solicitor or the Registrar immediately.
+
+###### (Back page)
+
+###### Statement of service
+
+This notice was served by delivering a copy of it to the defendant personally at the address shown above/\[*address if different from that shown above*\]\* on \[*date*\].
+
+|  |
+| --- |
+| \*Select one. |
+
+Date:
+
+Signature:
+
+(officer of the court)
+
+###### Statement of receipt
+
+I acknowledge receipt of a copy of this notice.
+
+Date:
+
+Signature:
+
+(defendant)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 42A: inserted, on 29 June 2009, by [regulation 12(b)](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986126) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
 
 </details>
 
 <a id="DLM11956"></a>
 
-### 43
+### 43 Warrant of commitment of defendant committed for trial or for sentence
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.43_gph.209_v2.jpg) No/19 Warrant of commitment of defendant committed for trial or for sentence Section 171, Summary Proceedings Act 1957 To every constable (or To \[Full name\], constable), and to the Superintendent of the prison at AT the preliminary hearing of a charge (charges) against \[Full name\] (hereinafter called the defendant), of , \[Here set out the substance of the charge(s)\] the defendant was, pursuant to the provisions of the Summary Proceedings Act 1957, this day committed by me (us) to the High Court for trial (sentence). I (WE) DIRECT YOU, the said constable(s), to deliver the defendant to the prison at , and you, the said Superintendent, to receive the defendant into your custody and to detain him pending his trial (or his being brought up for sentence). Dated at this day of 19 District Court Judge (or Justice of the Peace) \[Back\] CERTIFICATE OF CONSENT TO BAIL BY COMMITTING DISTRICT COURT JUDGE OR JUSTICES I (WE) hereby certify that I (we) consent to the defendant's being bailed in the sum of with surety (sureties) in the sum of (each) subject to the following condition(s): : District Court Judge (or Justices of the Peace or Community Magistrates) Memorandum for the Superintendent, The within-named is to stand his trial at the High Court at Registrar, District Court //19
+[Section 184T(2)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM2185875), Summary Proceedings Act 1957 and [sections 28](../../../act/public/2000/38-bail-act-2000.md#DLM68942), [29](../../../act/public/2000/38-bail-act-2000.md#DLM68943), and [30(3)](../../../act/public/2000/38-bail-act-2000.md#DLM68944), Bail Act 2000
+
+###### (Front page)
+
+###### To every constable/\[*full name*\], constable\*
+
+and
+
+**To** the Manager of the prison at \[*place*\]
+
+|  |
+| --- |
+| \*Select one. |
+
+\[*Full name, address*\], the defendant, was today committed to the High Court/District Court\* at \[*place*\] for trial/sentence\* under [section 177](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313594)/[section 184G](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM2185856)\* of the Summary Proceedings Act 1957 in relation to a charge/charges\* of \[*substance of charge(s)*\].
+
+I/We\* direct you, the constable(s), to deliver the defendant to the prison at \[*place*\] and you, the Manager, to receive the defendant into your custody and detain him/her\*—
+
+- (†(a) pending his/her\* trial.
+- (†(b) pending him/her\* being brought up for sentence.
+
+|  |
+| --- |
+| \*Select one. |
+| †Select the paragraph that applies. |
+
+Date:
+
+Place:
+
+Signature(s):
+
+(District Court Judge/Justices of the Peace/Community Magistrate(s)\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+###### (Back page)
+
+###### Certificate of grant of bail
+
+I/We\* certify that I/we\* have granted bail to \[*full name*\], the defendant, subject to the following conditions:
+
+|  |
+| --- |
+| \*Select one. |
+
+Date:
+
+Place:
+
+Signature(s):
+
+(District Court Judge/Justices of the Peace/Community Magistrate(s)/Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Memorandum for Manager
+
+\[*Full name*\], the defendant, is to stand his/her\* trial at the High Court/District Court\* at \[*place*\] and is required to next attend that court on \[*date, time*\].
+
+|  |
+| --- |
+| \*Select one. |
+
+Date:
+
+Signature:
+
+(Registrar, \[*place*\] District Court)
 
 <details><summary>Amendment history</summary>
 
-- Form 43 was amended by regulation 4(2) Summary Proceedings Regulations 1958, Amendment No 3 (SR 1965/116) by substituting the memorandum for the Superintendent.
-- Form 43 was amended, as from 1 November 1998, by regulation [13(c)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justices of the Peace”, the words “*or* Community Magistrates”.
-- Form 43 was amended, as from 1 June 2005 by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “Manager” for the word “Superintendent” wherever it appears. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+- Schedule 1 form 43: substituted, on 29 June 2009, by [regulation 12(b)](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986126) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
 
 </details>
 
 <a id="DLM11961"></a>
 
-### 43A
+### 43A Order for defendant's detention in psychiatric hospital pending trial
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.43a_gph.212_v1.jpg) No/19 Order for person's detention in psychiatric hospital pending trial Section 171, Summary Proceedings Act 1957 To every constable (or To \[Full name\], constable), and to the Superintendent of the hospital: AT the preliminary hearing of a charge (or charges) against \[Full name\] (hereinafter called the defendant), of \[Here set out the substance of the charge(s)\] the defendant was, pursuant to the provisions of the Summary Proceedings Act 1957, this day committed by me (us) to the High Court for trial. I am (or WE are) satisfied, on the production of a certificate (or certificates) by 2 medical practitioners, that the defendant is mentally disordered within the meaning of the Mental Health Act 1969 and that his mental condition requires that in his own interest he should be detained in a psychiatric hospital within the meaning of that Act instead of in a prison, and have made an order for his detention pending his trial. I (or WE) direct you, the said constable(s), to deliver the defendant the hospital, and you, the said Superintendent, to receive the defendant into your custody and to detain him pending his trial. Dated at this day of 19 District Court Judge (or Justices of the Peace or Community Magistrates) MEMORANDUM: The defendant is to stand his trial at the High Court at Registrar, District Court //19 \[Not printed\]
+[Section 184T(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM2185875), Summary Proceedings Act 1957
+
+###### (Front page)
+
+###### To every constable/\[*full name*\], constable\*
+
+and
+
+**To** the Superintendent of the \[*name*\] hospital
+
+|  |
+| --- |
+| \*Select one. |
+
+\[*Full name, address*\], the defendant, was today committed to the High Court/District Court\* at \[*place*\] for trial under [section 177](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313594)/section 184G\* of the Summary Proceedings Act 1957 in relation to a charge(s) of \[*substance of charges*\].
+
+I am/We are\* satisfied, on the production of a certificate or certificates by 2 medical practitioners, that—
+
+- (a) the defendant is mentally disordered within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); and
+- (b) the defendant's mental condition requires that, in the defendant's own interest, the defendant should be detained in a hospital within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992, instead of in a prison.
+
+I/We\* have accordingly made an order for the defendant's detention in a psychiatric hospital pending his/her\* trial.
+
+I/We\* direct you, the constable(s), to deliver the defendant to the \[*name*\] hospital, and you, the Superintendent, to receive the defendant into your custody and to detain him/her\* pending his/her\* trial.
+
+|  |
+| --- |
+| \*Select one. |
+
+Date:
+
+Place:
+
+Signature(s):
+
+(District Court Judge/Justices of the Peace/Community Magistrate(s)\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+###### (Back page)
+
+###### Memorandum for Superintendent
+
+\[*Full name*\] is to stand his/her\* trial at the High Court/District Court\* at \[*place*\] and is required to next attend that court on \[*date, time*\].
+
+|  |
+| --- |
+| \*Select one. |
+
+Date:
+
+Signature:
+
+(Registrar, \[*place*\] District Court)
 
 <details><summary>Amendment history</summary>
 
-- Form 43A was inserted, as from 1 April 1970, by regulation 3 Summary Proceedings Regulations 1958, Amendment No 6 (SR 1970/52).
-- Form 43 was amended, as from 1 November 1998, by regulation [13(c)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justices of the Peace”, the words “*or* Community Magistrates”.
+- Schedule 1 form 43A: substituted, on 29 June 2009, by [regulation 12(b)](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986126) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
 
 </details>
 
 <a id="DLM11965"></a>
 
-### 44
+### 44 Notice to other party of intention to take oral evidence of witness after defendant's committal for trial
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.44_gph.215_v1.jpg) No/19 Notice of intention to take deposition of witness after defendant's committal for trial Section 178, Summary Proceedings Act 1957 To \[Full name\], of \[Address, occupation\]. In the matter of the prosecution of \[State name of defendant and nature of charge\]. TAKE NOTICE that an order has been made by a District Court Judge, on my application, that the evidence of \[Full name\], of \[Address, occupation\], is to be taken at on day, the day of 19, at am (pm). (\*You are required to attend, and you or your counsel or solicitor may cross-examine the witness.) Dated at this day of 19 Signature of party giving notice \*Delete if notice given by defendant. \[Not printed\]
+[Section 184U(5)(b)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM2185876), Summary Proceedings Act 1957
 
-<a id="DLM11967"></a>
+In the matter of the prosecution of \[*defendant's name*\] for \[*nature of charge(s)*\]
 
-### 45
+###### To \[*full name, address, occupation*\]
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.45_gph.217_v1.jpg) CR No: Notice to witness to attend High Court Section 181, Summary Proceedings Act 1957 To \[Full name\], of \[Address, occupation\]. TAKE NOTICE that in the event of \[Full name of defendant\] (hereinafter called the defendant) being committed for trial on a charge of you will be required, as a witness, to attend at the High Court at at such time and on such day or days as are notified to you in writing by a constable. Once the case has begun you will be required to attend from day to day until the hearing of the case is completed or you are sooner released by the Court. If you change your address in the meantime you should notify the Police or the Registrar of the High Court of your new address. If at the conclusion of the preliminary hearing the defendant is discharged this notice will be cancelled and a notice of cancellation will be given to you either by personal delivery or by registered letter addressed to your last-known place of residence. Dated at this day of 19 District Court Judge (or Justices of the Peace or Community Magistrates or Registrar) NOTE—This notice has the same effect as if it were a summons issued out of the High Court. A person who disobeys a witness summons is punishable for contempt of Court.
+**This document notifies you that** an order has been made by a District Court Judge, on my application, that the oral evidence of \[*full name, address, occupation*\] is to be taken at \[*place, date, time*\].
+
+\*You are required to attend, and you or your counsel or solicitor may cross-examine the witness.
+
+|  |
+| --- |
+| \*Include this paragraph if this notice given by defendant. |
+
+Date:
+
+Place:
+
+Signature:
+
+(party giving notice)
 
 <details><summary>Amendment history</summary>
 
-- Form 45 (as substituted by regulation 5 Summary Proceedings Regulations 1958, Amendment No 3 (SR 1965/116)) was substituted, and Form 45A was inserted, by regulation 3(1)(g) Summary Proceedings Regulations 1958, Amendment No 7 (SR 1974/136).
-- Form 45 was amended, as from 1 November 1998, by regulation [13(c)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justices of the Peace”, the words “*or* Community Magistrates”.
+- Schedule 1 form 44: substituted, on 29 June 2009, by [regulation 12(b)](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986126) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
+
+</details>
+
+<a id="DLM11967"></a>
+
+### 45 Notice to witness to attend court
+
+[Section 184V(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM2185877), Summary Proceedings Act 1957
+
+CR number:
+
+###### To \[*full name, address, occupation*\] (witness)
+
+**This document notifies you that**—
+
+- (1) In the event of \[*full name of defendant*\], the defendant, being committed for trial on a charge/charges\* of \[*charge(s)*\], you will be required, as a witness, to attend the High Court/District Court\* at \[*place*\] at the time and on the day or days that are notified to you in writing by a constable.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (2) Once the case has begun, you are required to attend from day to day until the hearing of the case is completed or you are released earlier by the court.
+- (3) If you change your address in the meantime, you must notify the Police or the Registrar of the High Court/District Court\* of your new address.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (4) If the defendant is discharged at the conclusion of the committal hearing, this notice will be cancelled and a notice of cancellation will be given to you either by personal delivery or by registered letter addressed to your last-known place of residence.
+
+Date:
+
+Place:
+
+Signature(s):
+
+(District Court Judge/Justices of the Peace/Community Magistrate(s)/Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Note
+
+This notice has the same effect as if it were a summons to a witness issued out of the High Court or District Court, as the case may be. A person who disobeys a witness summons is punishable for contempt of court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 45: substituted, on 29 June 2009, by [regulation 12(b)](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986126) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
 
 </details>
 
 <a id="DLM11971"></a>
 
-### 45A
+### 45A Notice to witness of cancellation of notice to attend court
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.45a_gph.220_v1.jpg) CR No Notice of cancellation of notice to witness to attend High Court Section 181(6), Summary Proceedings Act 1957 To \[Full name\], of \[Address, occupation\]. TAKE NOTICE— (a) That at the conclusion of the preliminary hearing of a charge of , the defendant, \[Full name of defendant\] was discharged; and (b) That the notice requiring you to attend at the High Court is deemed to be cancelled. YOU are no longer required to attend at the High Court at to give evidence on the charge set out above. Dated at this day of 19 Registrar
+[Section 184V(6)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM2185877), Summary Proceedings Act 1957
+
+CR number:
+
+###### To \[*full name, address, occupation*\] (witness)
+
+**This document notifies you that**—
+
+- (1) At the conclusion of the committal hearing of a charge/charges\* of \[*charge(s)*\], \[*full name of defendant*\], the defendant, was discharged.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (2) The notice requiring you to attend the High Court/District Court\* at \[*place*\] is cancelled.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (3) You are no longer required to attend the High Court/District Court\* at \[*place*\] to give evidence on the charge(s) set out above.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+Date:
+
+Place:
+
+Signature:
+
+(Registrar)
 
 <details><summary>Amendment history</summary>
 
-- Form 45 (as substituted by regulation 5 Summary Proceedings Regulations 1958, Amendment No 3 (SR 1965/116)) was substituted and form 45A was inserted by regulation 3(1)(g) Summary Proceedings Regulations 1958, Amendment No 7 (SR 1974/136).
-- Form 45A was amended by regulation 4(1)(g) Summary Proceedings Regulations 1958, Amendment No 8 (SR 1977/93) by omitting the words “(which was handed to you at the completion of your evidence)”.
+- Schedule 1 form 45A: substituted, on 29 June 2009, by [regulation 12(b)](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986126) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
 
 </details>
 
 <a id="DLM11975"></a>
 
-### 46 Warrant for arrest of High Court witness about to leave New Zealand
+### 46 Warrant for arrest of witness about to leave New Zealand
 
-###### Section [185(1)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313728), [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
+[Section 185(1)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313728), Summary Proceedings Act 1957
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.46_parag.222_gph.223_v1.jpg) To every constable: (Or To \[Full name\], constable:) \[Full name\], of \[Address, occupation\] (hereinafter called the witness), has been summoned (or has been served with a notice to attend at the High Court) to give evidence in the case of \[Full name\] who was committed to the sittings of the High Court at commencing on for trial on a charge of . I am satisfied on oath that the witness is about to leave New Zealand. I DIRECT YOU to arrest the witness and bring him before a District Court Judge as soon as possible. Dated at this day of 19 District Court Judge (or Justice of the Peace) or Community Magistrate \[Not printed\]
+**To** every constable/\[*full name*\], constable\*
+
+|  |
+| --- |
+| \*Select one. |
+
+\[*Full name, address, occupation*\], the witness, has been summoned to give evidence in the case of \[*full name of defendant*\], the defendant, or has been served with a notice to attend the High Court/District Court\*.
+
+|  |
+| --- |
+| \*Select one. |
+
+The defendant was committed to the sittings of the High Court/District Court\* at \[*place*\] starting on \[*date*\] for trial on a charge/charges\* of \[*charge(s)*\].
+
+|  |
+| --- |
+| \*Select one. |
+
+I am satisfied on oath that the witness is about to leave New Zealand.
+
+I direct you to arrest the witness and bring him/her\* before a District Court Judge as soon as possible.
+
+|  |
+| --- |
+| \*Select one. |
+
+Date:
+
+Place:
+
+Signature:
+
+(District Court Judge/Justice of the Peace/Community Magistrate\*)
+
+|  |
+| --- |
+| \*Select one. |
 
 <details><summary>Amendment history</summary>
 
-- Form 46 was amended, as from 1 November 1998, by regulation [13(a)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the words “Justice of the Peace”, the words “*or* Community Magistrate”.
+- Schedule 1 form 46: substituted, on 29 June 2009, by [regulation 12(b)](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986126) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
 
 </details>
 
 <a id="DLM11978"></a>
 
-### 47 Warrant of commitment of High Court witness about to leave New Zealand
+### 47 Warrant of commitment of witness about to leave New Zealand
 
-###### Section [185(2)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313728), [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
+[Sections 20(4A)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311316) and [185(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313728), Summary Proceedings Act 1957
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.47_parag.225_gph.226_v2.jpg) To every constable (or To \[Full name\], constable), and to the Superintendent of the prison at \[Full name\], of \[Address, occupation\] (hereinafter called the witness), was summoned (or was served with a notice to attend at the High Court) to give evidence at the trial of \[Full name\] who was committed to the sittings of the High Court at commencing on for trial on a charge of I am satisfied that the witness is about to leave New Zealand and that the ends of justice would thereby be defeated. I DIRECT YOU, the said constable(s), to deliver the witness to the prison at , and you, the said Superintendent, to receive the witness into your custody and to detain him until the trial of the said unless he enters into a bond in the sum of with sureties in the sum of each to secure his attendance at the trial. Dated at this day of 19 District Court Judge \[Not printed\]
+**To** every constable/\[*full name*\], constable\*
+
+and
+
+**To** the Manager of the prison at \[*place*\]
+
+|  |
+| --- |
+| \*Select one. |
+
+\[*Full name, address, occupation*\], the witness, was served with a notice to attend the High Court/District Court\* or was summoned to give evidence at the trial of \[*full name of defendant*\] who was committed to the sittings of the High Court/District Court\* at \[*place*\] starting on \[*date*\] for trial on a charge/charges\* of \[*charge(s)*\].
+
+|  |
+| --- |
+| \*Select one. |
+
+I am satisfied that the witness is about to leave New Zealand and that the ends of justice would therefore be defeated.
+
+I direct you, the constable(s), to deliver the witness to the prison at \[*place*\] and you, the Manager, to receive the witness into your custody and to detain him/her\* until the trial of \[*full name of defendant*\] unless he/she\* enters into a bond in the sum of $\[*amount*\] with sureties in the sum of $\[*amount*\] each to secure his/her\* attendance at the trial.
+
+|  |
+| --- |
+| \*Select one. |
+
+Date:
+
+Place:
+
+Signature:
+
+(District Court Judge)
 
 <details><summary>Amendment history</summary>
 
-- Form 47 was amended, as from 1 June 2005 by section [207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) Corrections Act 2004 (2004 No 50) by substituting the word “Manager” for the word “Superintendent” in both places where it appears. *See* clause [2](../2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+- Schedule 1 form 47: substituted, on 29 June 2009, by [regulation 12(b)](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986126) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
 
 </details>
 
@@ -1866,39 +2524,144 @@ THE evidence of \[*Full names of witnesses*\] taken this  \_\_\_\_  day of  \_\_
 
 <a id="DLM11992"></a>
 
-### 51
+### 51 APPLICATION TO TAKE EVIDENCE
 
 reg [6(1)](#DLM11444)
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.51_gph.237_v1.jpg) No/19 Application to take evidence Sections 31, 32, and 174, Summary Proceedings Act 1957 \[Full name\], Informant (or Complainant) \[Full name\], Defendant. I, THE above-named defendant (or informant or complainant) hereby apply to the District Court at for an order for the taking of the evidence of (myself and) \[State full name, address, and occupation of any person whose evidence is desired to be taken\] at the District Court at The grounds of my application are: Dated at this day of 19. (Solicitor for) defendant (or informant or complainant) To the Registrar of the District Court at and To the above-named informant (or complainant or defendant). This application is filed by , whose address for service is at
+[Sections 31](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311612) and [32](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311616), Summary Proceedings Act 1957
 
-<a id="DLM11994"></a>
+\[*Full name*\], Informant (*or* Complainant)
 
-### 52
+\[*Full name*\], Defendant.
 
-reg [8](#DLM11447)
+I, THE above-named defendant (*or* informant *or* complainant) hereby apply to the District Court at ........................ for an order for the taking of the evidence of (myself and) \[*State full name, address, and occupation of any person whose evidence is desired to be taken*\] at the District Court at ........................
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.52_gph.239_v1.jpg) No/19 Order for taking evidence Sections 31, 32, and 174, Summary Proceedings Act 1957 (Title as in Form 51) IT is ordered that the evidence of (the defendant and) , of , on behalf of the defendant (or informant or complainant), whose address for service is at , be taken before the District Court (or the Registrar of the District Court), at (or before , District Court Judge) (and it is further ordered that the hearing of these proceedings be adjourned to the day of 19 at am (pm)). Dated at this day of 19. Registrar To the Registrar of the District Court at
+The grounds of my application are: ........................
 
-<a id="DLM11996"></a>
+Dated at .......... this ........ day of ...... 19.....
 
-### 53
+(Solicitor for) defendant (*or* informant *or* complainant)
 
-reg [10(1)](#DLM11449)
+To the Registrar of the District Court at ........................
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.53_gph.241_v1.jpg) No/19 Notice of time and place for examination Sections 31, 32, and 174, Summary Proceedings Act 1957 (Title as in Form 51) TAKE NOTICE that day, the day of 19, at am (pm), has been appointed as the time and the District Court at as the place for the taking of the evidence of (the defendant and) of Dated at this day of 19 Registrar To the above-named informant (or complainant) and To the above-named defendant and To the Registrar of the District Court at
+and
 
-<a id="DLM11998"></a>
+To the above-named informant (*or* complainant *or* defendant).
 
-### 54
-
-reg [13(2)](#DLM11453)
-
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.54_gph.243_v1.jpg) No/19 Evidence of witnesses examined otherwise than at hearing Sections 31, 32, and 174, Summary Proceedings Act 1957 (Title as in Form 51) EVIDENCE of witnesses taken at the District Court at (being the examining Court) on day, the day of 19, before the undersigned. Examining District Court Judge (or Justice(s) or Registrar appears for the informant (or complainant). appears for the defendant. NOTE—The depositions should be typewritten on separate sheets, which should be attached securely to this form. Commence the evidence of each witness with the words This deponent on his oath says:. Each page must be signed by the witness, and by the examining District Court Judge or Justice(s) or Community Magistrate(s) or Registrar.
+This application is filed by ........................, whose address for service is at ........................
 
 <details><summary>Amendment history</summary>
 
-- Form 54 was amended, as from 1 November 1998, by regulation [13(b)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the word “Justice(s)”, the words “*or* Community Magistrate(s)”.
+- Schedule 1 form 51: amended, on 29 June 2009, by [regulation 11](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986125) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
+
+</details>
+
+<a id="DLM11994"></a>
+
+### 52 ORDER FOR TAKING EVIDENCE
+
+reg [8](#DLM11447)
+
+[Sections 31](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311612) and [32](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311616), Summary Proceedings Act 1957
+
+###### (Title as in Form 51)
+
+IT is ordered that the evidence of (the defendant and) ........................, of ........................, on behalf of the defendant (*or* informant *or* complainant), whose address for service is at ............, be taken before the District Court (*or* the Registrar of the District Court), at ........................ (or before ............, District Court Judge) (and it is further ordered that the hearing of these proceedings be adjourned to the ........................ day of ........................ 19..... at ............ am (pm)).
+
+Dated at .......... this ........ day of ...... 19.....
+
+Registrar
+
+To the Registrar of the District Court at ........................
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 52: amended, on 29 June 2009, by [regulation 11](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986125) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
+
+</details>
+
+<a id="DLM11996"></a>
+
+### 53 NOTICE OF TIME AND PLACE FOR EXAMINATION
+
+reg [10(1)](#DLM11449)
+
+Sections 31, 32, and [182](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313715), Summary Proceedings Act 1957
+
+###### (Title as in Form 51)
+
+TAKE NOTICE that ........................ day, the ........................ day of ........................ 19....., at ............ am (pm), has been appointed as the time and the District Court at ........................ as the place for the taking of the evidence of (the defendant and) of ............
+
+Dated at .......... this ........ day of ...... 19.....
+
+Registrar
+
+To the above-named informant (or complainant)
+
+and
+
+To the above-named defendant
+
+and
+
+To the Registrar of the District Court at ........................
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 53: amended, on 29 June 2009, by [regulation 11](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986125) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
+
+</details>
+
+<a id="DLM11998"></a>
+
+### 54 Record of oral evidence of witnesses examined other than at hearing
+
+[Sections 31](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311612), [32](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311616), and [182](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313715), Summary Proceedings Act 1957
+
+In the matter of \[*full name*\] (informant/complainant\*), represented by \[*name of counsel*\]
+
+And
+
+\[*Full name*\] (defendant), represented by \[*name of counsel*\], who is charged with the offence(s) set out in the attached information(s)
+
+|  |
+| --- |
+| \*Select one. |
+
+The oral evidence of \[*full name of witness(es)*\]—
+
+- (a) was taken on \[*date*\] before the examining Court, being the District Court at \[*place*\] presided over by \[*full name(s)*\] District Court Judge/Justices of the Peace/Community Magistrate(s)/Registrar\*; and
+- (b) is written on \[*number*\] separate sheets of paper numbered consecutively 1 to \[*last number*\]; and
+- (c) was taken in accordance with the [Summary Proceedings Regulations 1958](#DLM11295) and the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742).
+
+|  |
+| --- |
+| \*Select one. |
+
+Date:
+
+Place:
+
+Signature(s):
+
+(Examining District Court Judge/Justices of the Peace/Community Magistrate(s)/Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+###### Note
+
+Each deposition must—
+
+- (a) start with the words “This deponent on his/her oath says”; and
+- (b) be typewritten on separate sheets; and
+- (c) be signed on each page by the witness and by the Examining District Court Judge, Justices of the Peace, Community Magistrate(s), or Registrar; and
+- (d) be attached securely to this form.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 54: substituted, on 29 June 2009, by [regulation 12(c)](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986126) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
 
 </details>
 
@@ -1908,33 +2671,31 @@ reg [13(2)](#DLM11453)
 
 reg 13(2)
 
-###### Sections [31](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311612), [32](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311616), and [174](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313579), [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
-
-THE foregoing depositions of  \_\_\_\_ , written on  \_\_\_\_  sheets of paper numbered consecutively 1 to  \_\_\_\_  and now fixed together and signed by me (us), were taken and sworn before me (us) in accordance with the Summary Proceedings Regulations 1958 at  \_\_\_\_  on this  \_\_\_\_  day of  \_\_\_\_  \_\_\_\_  19 \_\_\_\_
-
-|  |
-| --- |
-| \_\_\_\_ |
-| Examining District Court |
-| Judge |
-| (*or* Justice(s) *or* Community Magistrate(s) *or* Registrar) |
-
 <details><summary>Amendment history</summary>
 
-- Form 55 was amended, as from 1 November 1998, by regulation [13(b)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the word “Justice(s)”, the words “*or* Community Magistrate(s)”.
+- Schedule 1 form 55: revoked, on 29 June 2009, by [regulation 12(c)](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986126) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
 
 </details>
 
 <a id="DLM12103"></a>
 
-### 56
+### 56 CERTIFICATE OF NON-APPEARANCE
 
 reg [14](#DLM11455)
 
-![Image](38-summary-proceedings-regulations-1958/reg_nzl_pub.1958_038_end_sch.first_frm.56_gph.249_v1.jpg) No/19 Certificate of non-appearance Sections 31, 32, and 174, Summary Proceedings Act 1957 (Title as in Form 51) IT is hereby certified that the order to take the evidence of (the defendant) and was called in Court this day, but the defendant (or informant or complainant) failed to appear (or to proceed with the examination). Dated at this day of 19 Examining District Court Judge (or Justice(s) or Community Magistrate(s) or Registrar)
+Sections 31, 32, and [182](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM313715), Summary Proceedings Act 1957
+
+###### (Title as in Form 51)
+
+IT is hereby certified that the order to take the evidence of (the defendant) and ............ was called in Court this day, but the defendant (or informant or complainant) failed to appear (or to proceed with the examination).
+
+Dated at .......... this ........ day of ...... 19.....
+
+Examining District Court Judge<br>(or Justice(s) or Community Magistrate(s) or Registrar)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 56: amended, on 29 June 2009, by [regulation 11](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986125) of the Summary Proceedings Amendment Regulations 2009 (SR 2009/131).
 - Form 56 was amended, as from 1 November 1998, by regulation [13(b)](../1998/292-summary-proceedings-amendment-regulations-no-4-1998.md#DLM261548) Summary Proceedings Amendment Regulations (No 4) 1998 (SR 1998/292) by inserting, after the word “Justice(s)”, the words “*or* Community Magistrate(s)”.
 
 </details>
@@ -2100,13 +2861,15 @@ Date of notification of principal regulations in *Gazette*: 20 March 1958.
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Regulations 1958. It incorporates all the amendments to the regulations as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Summary Proceedings Regulations 1958. It incorporates all the amendments to the regulations as at 29 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Summary Proceedings Amendment Regulations 2009](../2009/131-summary-proceedings-amendment-regulations-2009.md#DLM1986100) (SR 2009/131)
 
 Policing Act 2008 (2008 No 72): [section 130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383)
 
