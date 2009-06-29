@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2009
+**Version as at:** 29 June 2009
 
 **Assent:** 8 December 1998
 
@@ -40,7 +40,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (3) The repeals specified in clauses [1 to 14](#DLM435686) of Part 4 of Schedule 2 come into force on a date to be appointed by the Governor-General by Order in Council; and different dates may be appointed by 1 or more Orders in Council for different provisions in that schedule.
 
-(4) Section [214(3)](#DLM435654) comes into force on 1 July 2005.
+(4) *\[Repealed\]*
 
 (5) The rest of this Act comes into force on 1 March 1999.
 
@@ -50,6 +50,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 - Section 1(3): Schedule 2 Part 4 clause 9 brought into force, on 1 March 1999, by the [Land Transport (Commencement of Repeals) Order 1999](../../../secondary-legislation/pco-drafted/1999/28-land-transport-commencement-of-repeals-order-1999.md#DLM275440) (SR 1999/28).
 - Section 1(3): Schedule 2 Part 4 clauses 3, 5 and 13 brought into force, on 3 May 1999, by the [Land Transport (Commencement of Repeals) Order (No 2) 1999](../../../secondary-legislation/pco-drafted/1999/97-land-transport-commencement-of-repeals-order-no-2-1999.md#DLM279592) (SR 1999/97).
 - Section 1(3): Schedule 2 Part 4 clause 1 brought into force, on 27 February 2005, by the [Land Transport (Commencement of Repeals) Order 2004](../../../secondary-legislation/pco-drafted/2004/452-land-transport-commencement-of-repeals-order-2004.md#DLM306183) (SR 2004/452).
+- Section 1(4): repealed, on 29 June 2009, by [section 4](../2009/17-land-transport-amendment-act-2009.md#DLM2014908) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 </details>
 
@@ -3648,7 +3649,7 @@ whether or not the person has consented to the taking of the specimen and whethe
 
 - (a) Be made in writing to the Commissioner not later than 28 days after—
   - (i) The date on which a summons in respect of an offence against this Act (which offence is an offence arising out of the circumstances in respect of which the blood specimen was taken) is served on the defendant; or
-  - (ii) If the defendant is arrested under a warrant under section [19](../1957/87-summary-proceedings-act-1957.md#DLM311300) or section [147](../1957/87-summary-proceedings-act-1957.md#DLM313135) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) in respect of any such offence, the date on which the defendant is so arrested; or
+  - (ii) If the defendant is arrested under a warrant under section [19](../1957/87-summary-proceedings-act-1957.md#DLM311300) or [section 150](../1957/87-summary-proceedings-act-1957.md#DLM313142) of the Summary Proceedings Act 1957 in respect of any such offence, the date on which the defendant is so arrested; or
   - (iii) In any case to which subparagraph [(i)](#DLM434841) or subparagraph [(ii)](#DLM434841) does not apply, the date on which the defendant is first charged in court with any such offence; and
 - (b) State the full name and address and the occupation of the person and the date of the alleged offence; and
 - (c) Identify the private analyst to whom the part of the blood specimen is to be sent and the address of the private analyst.
@@ -3660,6 +3661,7 @@ whether or not the person has consented to the taking of the specimen and whethe
 <details><summary>Amendment history</summary>
 
 - Subsection (4) was amended, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word “registered” in both places it occurred. *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
+- Section 74(7)(a)(ii): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
 </details>
 
@@ -6243,13 +6245,14 @@ whether or not (in the case of a person referred to in paragraph [(b)](#DLM43514
 
 (4) In proceedings for an offence against section [42](#DLM434667), the court must, in determining whether or not the operator of a vehicle has been at fault, have regard to any of the following provisions if the court considers the operator was or should have been aware of them:
 
-- (a) Until the close of 30 June 2009, unless the provisions are sooner revoked, the provisions of any code of practice issued by the Agency (or any amendment or addition to any such code):
+- (a) the provisions of any code of practice issued by the Agency (or any amendment or addition to any such code):
 - (b) The provisions of the rules.
 
 [1962 No 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) s [70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 134(4)(a): amended, on 29 June 2009, by [section 24](../2009/17-land-transport-amendment-act-2009.md#DLM2014948) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 134(4)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (4)(a) was amended, as from 22 June 2005, by section [70](../2005/77-land-transport-amendment-act-2005.md#DLM352961) Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression “2009” for the expression “2005”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
 
@@ -8150,14 +8153,15 @@ OIC
 
 [section 52A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) by clause 2 [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) by clause 2 [section 70AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) by clause 4 [section 74A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) by clause 6 [section 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) by clause 7 [section 78A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) by clause 8 [section 199B(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) by clause 10 [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) by clause 11 [Schedule 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) by clause 12 [Land Transport Amendment Act 1997](../1997/4-land-transport-amendment-act-1997.md#DLM407931) by clause 14
 
-(3) The enactments specified in Part [5](#DLM435690) of Schedule 2 are repealed on 1 July 2009.
+(3) The enactments specified in Part [5](#DLM435690) of Schedule 2 are repealed on a date to be appointed by the Governor-General by Order in Council.
 
-2009-07-01
+OIC
 
 [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) [Transport Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/135-transport-amendment-act-1990.md) [Transport Amendment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/48-transport-amendment-act-1992.md) [Transport Amendment Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/44-transport-amendment-act-1995.md) [Transport Amendment Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/3-transport-amendment-act-1997.md) [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998
 
 <details><summary>Amendment history</summary>
 
+- Section 214(3): amended, on 29 June 2009, by [section 27](../2009/17-land-transport-amendment-act-2009.md#DLM2014952) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Subsection (3) was amended, as from 22 June 2005, by section [87](../2005/77-land-transport-amendment-act-2005.md#DLM352987) Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression “2009” for the expression “2005”.
 
 </details>
@@ -8177,7 +8181,7 @@ OIC
 Without limiting the powers conferred by section [167](#DLM435407), the Governor-General may from time to time, by Order in Council, make regulations—
 
 - (a) Prescribing transitional and savings provisions concerning the coming into force of this Act, which may be in addition to or in place of the transitional and savings provisions of this Part:
-- (b) To facilitate the bringing into force of any rules under this Act; and to remove any inconsistency between regulations or orders made under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md):
+- (b) To facilitate the bringing into force of any rules under this Act; and to remove any inconsistency between regulations or orders made under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md):
 - (c) Providing that subject to such conditions as may be specified in the regulations, during a specified transitional period,—
   - (i) Specified provisions of this Act (including definitions) do not apply:
   - (ii) Specified terms have the meanings given to them by the regulations:
@@ -8186,6 +8190,7 @@ Without limiting the powers conferred by section [167](#DLM435407), the Governor
 
 <details><summary>Amendment history</summary>
 
+- Section 216(b): amended, on 29 June 2009, by [section 28](../2009/17-land-transport-amendment-act-2009.md#DLM2014953) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Paragraph (d) was inserted, as from 22 June 2005, by section [88](../2005/77-land-transport-amendment-act-2005.md#DLM352988) Land Transport Amendment Act 2005 (2005 No 77). *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
 
 </details>
@@ -8194,17 +8199,13 @@ Without limiting the powers conferred by section [167](#DLM435407), the Governor
 
 #### 217 Expiry of section 216
 
-Section [216](#DLM435657) expires on the close of 1 July 2009 and on the close of that date is repealed.
-
-2009-07-02
-
-[section 216](#DLM435657)
-
 <details><summary>Amendment history</summary>
 
-- Section 217 was amended, as from 22 June 2005, by section [89](../2005/77-land-transport-amendment-act-2005.md#DLM352989) Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression “2009” for the expression “2005”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Section 217: repealed, on 29 June 2009, by [section 29](../2009/17-land-transport-amendment-act-2009.md#DLM2014954) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM435661"></a>
 
@@ -8215,22 +8216,22 @@ Section [216](#DLM435657) expires on the close of 1 July 2009 and on the close o
 - (a) The [Goods Service Vehicle (Constructional) Regulations 1936](../../../secondary-legislation/pco-drafted/1936/80-goods-service-vehicle-constructional-regulations-1936.md#DLM1987) (Reprinted SR 1961/94):
 - (b) The [Transport (Vehicular Traffic Road Closure) Regulations 1965](../../../secondary-legislation/pco-drafted/1965/63-transport-vehicular-traffic-road-closure-regulations-1965.md#DLM21321) (SR 1965/63):
 - (c) The [Heavy Motor Vehicle Regulations 1974](../../../secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md#DLM43788) (SR 1974/218):
-- (d) The [Traffic Regulations 1976](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md#DLM50037) (SR 1976/227):
-- (e) The Passenger Service Vehicle Construction Regulations 1978 (SR 1978/15):
-- (f) The Transport (Drivers Licensing) Regulations 1987 (SR 1987/205):
-- (g) The Transport (Vehicle Standards) Regulations 1990 (SR 1990/247):
-- (h) The Transport (Infringement Notices) Regulations 1990 (SR 1990/246):
-- (i) The Transport (Demerit Points) Regulations 1993 (SR 1993/6)
-- (j) The Land Transport (Offences) Regulations 1996 (SR 1996/339).
+- (d) The [Traffic Regulations 1976](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md#DLM50037) (SR 1976/227).
+- (e) *\[Repealed\]*
+- (f) *\[Repealed\]*
+- (g) *\[Repealed\]*
+- (h) *\[Repealed\]*
+- (i) *\[Repealed\]*
+- (j) *\[Repealed\]*
 
 (2) The following notices are to be treated as notices under section [2](#DLM433619) or section [115](#DLM435107) (as the case may be):
 
-- (a) The Transport (Child Restraints and Seat Belts Approval) Notice 1984 (SR 1984/171):
+- (a) *\[Repealed\]*
 - (b) The [Transport (Breath Tests) Notice (No 2) 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/389-transport-breath-tests-notice-no-2-1989.md) (SR 1989/389):
-- (c) The Transport (Blood Test Fee) Notice 1993 (SR 1993/341):
-- (d) The Transport (Approved Laboratory and Analyst in Charge) Notice 1993 (SR 1993/375):
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
 - (e) The [Transport (Approved Vehicle Surveillance Equipment) Notice 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/202-transport-approved-vehicle-surveillance-equipment-notice-1994.md) (SR 1994/202):
-- (f) The Transport (Ordering a Vehicle off the Road) Notice 1995 (SR 1995/156):
+- (f) *\[Repealed\]*
 - (g) The [Transport (Measurement of Weight) Notice 1997](../../../secondary-legislation/pco-drafted/1997/375-transport-measurement-of-weight-notice-1997.md#DLM244863) (SR 1997/375).
 
 (3) The enactments specified in subsection [(1)](#DLM435661) or subsection [(2)](#DLM435661), which were made under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), may be amended from time to time under the corresponding empowering provision (if any) in this Act or (if there is no corresponding empowering provision in this Act) as if this section contained the relevant empowering provision (as it read immediately before the commencement of section [214](#DLM435654)).
@@ -8239,7 +8240,17 @@ Section [216](#DLM435657) expires on the close of 1 July 2009 and on the close o
 
 <details><summary>Amendment history</summary>
 
+- Section 218(1)(e): repealed, on 29 June 2009, by [section 30(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014955) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 218(1)(f): repealed, on 29 June 2009, by [section 30(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014955) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 218(1)(g): repealed, on 29 June 2009, by [section 30(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014955) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 218(1)(h): repealed, on 29 June 2009, by [section 30(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014955) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 218(1)(i): repealed, on 29 June 2009, by [section 30(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014955) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 218(1)(j): repealed, on 29 June 2009, by [section 30(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014955) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 218(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 218(2)(a): repealed, on 29 June 2009, by [section 30(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014955) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 218(2)(c): repealed, on 29 June 2009, by [section 30(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014955) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 218(2)(d): repealed, on 29 June 2009, by [section 30(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014955) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 218(2)(f): repealed, on 29 June 2009, by [section 30(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014955) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 </details>
 
@@ -8247,17 +8258,13 @@ Section [216](#DLM435657) expires on the close of 1 July 2009 and on the close o
 
 #### 219 Expiry of section 218
 
-Section [218](#DLM435661) expires with close of 1 July 2009 and on the close of that date is repealed.
-
-2009-07-02
-
-[s 218](#DLM435661)
-
 <details><summary>Amendment history</summary>
 
-- Section 219 was amended, as from 22 June 2005, by section [90](../2005/77-land-transport-amendment-act-2005.md#DLM352990) Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression “2009” for the expression “2005”. *See* sections [96](#DLM353503) to [100](../2005/77-land-transport-amendment-act-2005.md#DLM353507) of that Act as to the transitional and savings provisions.
+- Section 219: repealed, on 29 June 2009, by [section 31](../2009/17-land-transport-amendment-act-2009.md#DLM2014956) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM435664"></a>
 
@@ -8442,6 +8449,367 @@ An application pending under any provision of the [Transport Act 1962](https://g
 - (b) That approved analyst is deemed to be the approved analyst notified under section [74(4)(b)](#DLM434841); and
 - (c) Any certificate of the kind referred to in section [75(4)](#DLM434844) that certifies that the blood specimen was sent or caused to be sent by registered post to a Ministry analyst (within the meaning of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)) is deemed to certify that the specimen was sent or caused to be sent to a specified approved analyst in accordance with section [74](#DLM434841).
 
+<a id="DLM2214226"></a>
+
+## Part 17 Motor vehicle registration and licensing
+
+<details><summary>Amendment history</summary>
+
+- Part 17: added, on 29 June 2009, by [section 32(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+### Preliminary provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: added, on 29 June 2009, by [section 32(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM2214228"></a>
+
+#### 233 Interpretation matters applying to this Part
+
+(1) In this Part, unless the context otherwise requires,—
+
+**accident insurance levy** means the appropriate levy payable under [section 214](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102821) of the Injury Prevention, Rehabilitation, and Compensation Act 2001
+
+**enforcement authority**, in relation to an infringement offence under this Part, means—
+
+- (a) the New Zealand Police:
+- (b) the Agency, if an infringement notice is issued by an employee of the Agency or by a person acting on behalf of the Agency:
+- (c) a local authority, if an infringement notice is issued by an employee of the local authority or by a person acting on behalf of the local authority:
+- (d) the Registrar
+
+**moped**—
+
+- (a) means a motor vehicle (other than a power-assisted pedal cycle) that has—
+  - (i) 2 wheels; and
+  - (ii) a maximum speed not exceeding 50 kilometres per hour; and
+  - (iii) either—
+    - (A) an engine cylinder capacity not exceeding 50 cc; or
+    - (B) a power source other than a piston engine; and
+- (b) includes a motor vehicle running on 3 wheels if the vehicle—
+  - (i) was registered before paragraph (a) came into force; and
+  - (ii) falls within the definition of moped in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
+
+**motorcycle**—
+
+- (a) means a motor vehicle running on 2 wheels, or not more than 3 wheels when fitted with a sidecar; and
+- (b) includes a vehicle with motorcycle controls that is approved as a motorcycle by the Agency; but
+- (c) does not include a moped
+
+**ordinary plate** means a registration plate that must be displayed on a motor vehicle unless a personalised plate or a trade plate is issued for display on the motor vehicle
+
+**personal information** means the name and address (and, in the case of an individual, the date of birth and driver licence number) and any other information about a person registered or previously registered in respect of a motor vehicle
+
+**personalised plate** means a registration plate with a single letter or number or combination of letters, numbers, or letters and numbers allocated under section 259
+
+**prescribed fees** means the applicable fees and charges prescribed by regulations made under this Part and, in relation to a particular application or notification under this Part, **prescribed fee** means the fee or charge, if any, prescribed for that application or notification (subject to [section 270(5)](#DLM2214276))
+
+**registered person** means a person registered under this Part in respect of a motor vehicle and, in relation to a particular motor vehicle, means the person registered in respect of that vehicle
+
+**Registrar** means the person appointed by the Minister to be the Registrar of Motor Vehicles, and includes, where appropriate,—
+
+- (a) any person to whom the Registrar has delegated any of the powers, duties, or functions of the Registrar under this Part:
+- (b) any person for the time being authorised by the Registrar to perform any specified function of the Registrar under this Part
+
+**registration plate**—
+
+- (a) means a plate issued under—
+  - (i) this Part; or
+  - (ii) the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md); or
+  - (iii) the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md); and
+- (b) includes ordinary plates, supplementary plates, personalised plates, and trade plates
+
+**sale**, in relation to a motor vehicle, means the disposition or change of ownership of the motor vehicle, whether or not for consideration, and includes disposition by way of hire purchase; and **sell, seller, acquirer**, and **purchaser** have corresponding meanings
+
+**supplementary plate** means a registration plate that matches an ordinary plate or a personalised plate issued for a motor vehicle
+
+**tractor** means a motor vehicle (other than a traction engine) designed principally for traction at speeds not exceeding 50 kilometres per hour
+
+**trade plate** means a registration plate issued to a person or class of persons for the purposes specified by the Minister by notice in the *Gazette*
+
+**trailer** means a vehicle without its own power source that is capable of being drawn or propelled by a motor vehicle from which it is readily detachable, but does not include—
+
+- (a) a sidecar attached to a motorcycle; or
+- (b) a vehicle normally propelled by mechanical power while it is being temporarily towed without the use of its own power.
+
+(2) Except in proceedings for an offence against this Part or regulations made under this Part, a question as to whether a motor vehicle is of a particular design or type for the purposes of this Part or of regulations made under this Part must be determined by the Registrar.
+
+1986 No 6 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 233: added, on 29 June 2009, by [section 32(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM2214272"></a>
+
+#### 241 Authorised access to name and address only
+
+(1) After consulting with the Privacy Commissioner, the Chief Ombudsman, and the Commissioner of Police, the Secretary may, by notice in the *Gazette*, authorise specified persons or classes of persons to have access to the names and addresses of persons registered in respect of motor vehicles and information on those vehicles—
+
+- (a) for specified purposes (in addition to the purposes recognised by section 235); and
+- (b) on conditions that the Secretary thinks fit; and
+- (c) for a specified event or specified period of time not exceeding 5 years.
+
+(2) The Secretary may, as he or she thinks fit, cancel or amend by notice in the *Gazette* a notice published under subsection (1).
+
+(3) An application for authorisation under subsection (1) must be—
+
+- (a) made to the Secretary in accordance with any regulations made under this Part; and
+- (b) accompanied by the prescribed fee.
+
+(4) The Secretary must decide whether to approve the application, and must inform the applicant of his or her decision, within a reasonable time after receiving the information reasonably required by him or her to make the decision.
+
+(5) The Secretary may refuse to consider the application if the Secretary believes that it is vexatious or frivolous.
+
+(6) The Registrar may withhold the names and addresses of registered persons from a person authorised by a notice published under subsection (1) until the Registrar is satisfied that—
+
+- (a) the names and addresses will be—
+  - (i) kept secure by that person and his or her agents, if any; and
+  - (ii) used only for the purpose specified in the notice published under subsection (1); and
+- (b) provision of the names and addresses will not compromise the purpose of any confidential status granted under section 239; and
+- (c) any conditions specified in that notice will be complied with.
+
+(7) An authorisation under subsection (1) does not authorise any person or class of person to have access to the names and addresses of persons—
+
+- (a) who were previously registered in respect of motor vehicles; or
+- (b) who have notified the Registrar, in accordance with any regulations made under this Part, that they do not wish to have their names and addresses made available under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 241: added, on 29 June 2009, by [section 32(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+### Regulations
+
+<details><summary>Amendment history</summary>
+
+- Heading: added, on 29 June 2009, by [section 32(16)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM2214275"></a>
+
+#### 269 Regulations
+
+(1) The Governor-General may, by Order in Council, make regulations—
+
+- (a) providing for—
+  - (i) the licensing and registration of motor vehicles, including (but not limited to)—
+    - (A) the requirements for eligibility:
+    - (B) cancellation:
+    - (C) correction of errors or inaccuracies:
+    - (D) cases where particulars need not be recorded on the register:
+  - (ii) the provision (at the request of the Registrar or otherwise) of relevant information, documents, or evidence, including (but not limited to)—
+    - (A) a statutory declaration by the person to be registered in respect of a motor vehicle that the person is the owner of the motor vehicle:
+    - (B) evidence of a person's identity (such as a driver licence):
+    - (C) the certificate of registration for a motor vehicle:
+    - (D) a statutory declaration by an appropriate person explaining the circumstances in which a certificate, licence, or plate was lost, stolen, damaged, or destroyed:
+    - (E) a statutory declaration by the person applying for supplementary plates that states the intended use of the supplementary plates:
+    - (F) evidence, from a person authorised by the Registrar, that a vehicle subject to a registration application belongs to a particular class of vehicle and that it complies with the standards applicable to that class:
+  - (iii) the manufacture, issuing, cancellation, refusal to issue, or surrender of licences and registration plates:
+  - (iv) the refusal to allocate numbers, letters, or combinations of numbers or letters for use on personalised plates:
+- (b) exempting, or authorising the Registrar to exempt, a motor vehicle or person, or a specified category or class of motor vehicles or persons, from—
+  - (i) any specified requirements of this Part or of regulations made under this Part:
+  - (ii) any prescribed fees:
+- (c) imposing, or authorising the Registrar to impose, conditions in respect of—
+  - (i) the use of licences or registration plates:
+  - (ii) the operation of a registered motor vehicle on a road:
+  - (iii) any matter provided for in regulations made under this Part:
+- (d) making provision, or authorising the Registrar to make provision, for applications or notifications permitted or required by this Part (for example, about their form and content or the manner of their delivery):
+- (e) prescribing the registration requirements and particulars that the seller and acquirer of a motor vehicle must meet and supply, and the functions of the Registrar if there is a change in the ownership of a registered motor vehicle:
+- (f) permitting, or authorising the Registrar to permit, a change of registered person in a case where more than 1 person owns a motor vehicle and the joint owners wish to change which of them is the registered person:
+- (g) prescribing, or authorising the Registrar to prescribe, the form of certificates of registration or other forms required for the purposes of this Part:
+- (h) prescribing, or authorising the Registrar to prescribe,—
+  - (i) the form, colour, and material of licences and registration plates; and
+  - (ii) the size, shape, and character of the numbers, letters, messages, symbols, distinguishing marks, or slogans to be shown on licences and registration plates; and
+  - (iii) the means to make licences and registration plates easily visible; and
+  - (iv) the number of licences and registration plates to be displayed and the position and manner in which they are to be displayed; and
+  - (v) the eligibility requirements for licences, licence labels, and registration plates; and
+  - (vi) the duration of licences and registration plates:
+- (i) specifying the circumstances and conditions in which personalised plates may be sold or otherwise transferred:
+- (j) authorising the Registrar to enter the particulars of a change of ownership of a motor vehicle under section 247 or of personalised plates or of trade plates on the register, even if a party has failed to comply with the requirements of section 247 or any regulations made under this Part, and prescribing the circumstances in which such particulars may be entered:
+- (k) specifying offences for the purposes of this Part:
+- (l) specifying infringement offences for the purposes of this Part:
+- (m) setting out defences to any offences specified under paragraph (k) or (l):
+- (n) setting out the maximum penalty for each offence specified under paragraph (k), which,—
+  - (i) in the case of an individual, may be a fine not exceeding $10,000; and
+  - (ii) in the case of a body corporate, may be a fine not exceeding $50,000:
+- (o) setting the infringement fee for each offence specified under paragraph (l), which,—
+  - (i) in the case of an individual, may not exceed $2,000; and
+  - (ii) in the case of a body corporate, may not exceed $10,000:
+- (p) prescribing fees or charges payable in respect of—
+  - (i) any application made, or other matter undertaken, under this Part:
+  - (ii) any transfer of personalised plates:
+- (q) prescribing fees or charges to cover the costs of—
+  - (i) providing information from, or administrative services related to, the register:
+  - (ii) producing and issuing licences and registration plates:
+  - (iii) replacement certificates, licences, or registration plates:
+- (r) identifying those fees and charges that are land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229):
+- (s) providing for unpaid fees and charges to be recoverable as a debt due to the Crown:
+- (t) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Part and for its due administration.
+
+(2) Without limiting the generality of subsection (1), regulations may—
+
+- (a) define a class of motor vehicles by reference to—
+  - (i) the actual or intended motor vehicle usage:
+  - (ii) ownership by a specified class of owner or by persons or classes of persons approved for the purpose by the Registrar:
+  - (iii) loss of possession or control, whether because of theft or another specified reason:
+- (b) provide that if a registered person applies for an exemption from the requirement in section 242(2) later than 60 days after the expiry of the latest licence issued for the relevant motor vehicle, the person is liable to pay the proportion of the annual licence fee for that motor vehicle for the period—
+  - (i) commencing on the day after the date of expiry of the former licence; and
+  - (ii) ending on the close of the day immediately before the date when the application for an exemption is lodged:
+- (c) authorise the Registrar to grant an exemption from any requirements or prescribed fees referred to in subsection (1)(b) if the Registrar is satisfied that for any reason the motor vehicle to which the application relates will not be operated on a road while the exemption has effect:
+- (d) provide that exemptions referred to in subsection (1)(b) have effect, in each case, for the period that the Registrar thinks fit, unless any limitations are imposed by the regulations made under this Part:
+- (e) provide that exemptions from the requirements in section 242(1) or (2) have no effect while a motor vehicle is being operated on a road, even if the exemption is conferred by or under the regulations made under this Part:
+- (f) provide for the renewal or revocation of exemptions referred to in subsection (1)(b) that are granted by the Registrar:
+- (g) prescribe specific types of numbers, letters, or distinguishing marks for specified classes of motor vehicles, or for motor vehicles operated by persons holding specified office or by persons, governments, or organisations with a specified status, immunity, or privilege:
+- (h) prescribe higher fees, if the costs warrant, for the production and issuing of any kind of licence or registration plate.
+
+(3) [Section 168](#DLM435411) applies to regulations made under subsection (1)(p) or (q) of this section as it applies to regulations made under [section 167(1)(j)](#DLM435407).
+
+(4) Without limiting the generality of subsection (3), the following are exempt from any fee or charge payable under this Part for the supply of information from the register of motor vehicles:
+
+- (a) the New Zealand Police:
+- (b) a statutory entity (within the meaning of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630)):
+- (c) a department specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+
+1986 No 6 [s 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 269: added, on 29 June 2009, by [section 32(16)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM2214276"></a>
+
+#### 270 Fees and charges identified as land transport revenue
+
+(1) This section applies to regulations made by Order in Council under [section 269](#DLM2214275) that prescribe fees or charges that are identified as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) (**relevant regulations**).
+
+(2) If relevant regulations are made on or before 30 June in any year, they expire on the close of 31 December of that year except so far as they are expressly confirmed by Act of Parliament passed during that year.
+
+(3) If relevant regulations are made on or after 1 July in any year, they expire on the close of 31 December in the following year except so far as they are expressly confirmed by Act of Parliament passed before the end of that following year.
+
+(4) If relevant regulations expire by virtue of subsection (2) or (3), the fees or charges replaced or altered by those regulations are, from the expiry of those regulations and until the fees or charges are again replaced or altered, the same as they were immediately before those regulations came into force.
+
+(5) The reference in subsection (4) to fees or charges replaced or altered by relevant regulations includes fees or charges—
+
+- (a) prescribed (or having effect as if prescribed) under [section 167](#DLM435407) or [168B](#DLM1481681) in respect of the same or substantially the same matter; and
+- (b) in force immediately before the commencement of this section.
+
+(6) If relevant regulations expire by virtue of subsection (2) or (3), any fees and charges collected by virtue of those regulations in excess of the fees and charges otherwise payable must, except in so far as any other provision is made by an Act of Parliament, be refunded.
+
+(7) Relevant regulations that the House of Representatives resolves should be revoked or varied are revoked or varied in accordance with the terms of the resolution, and any fees and charges collected under the relevant regulations in excess of the fees and charges otherwise payable are, so far as that resolution provides, to be refunded.
+
+(8) The repeal of any Act of Parliament passed for the purpose of expressly validating or confirming relevant regulations under subsection (2) or (3) does not, unless there is any express provision to the contrary, affect the validity or confirmation of the relevant regulations in question.
+
+<details><summary>Amendment history</summary>
+
+- Section 270: added, on 29 June 2009, by [section 32(16)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+### Appointment
+
+<details><summary>Amendment history</summary>
+
+- Heading: added, on 29 June 2009, by [section 32(17)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM2214289"></a>
+
+#### 271 Appointment of Registrar
+
+Nothing in this Part prevents the Minister from appointing the Agency to be the Registrar of Motor Vehicles if the Minister thinks it appropriate to do so.
+
+<details><summary>Amendment history</summary>
+
+- Section 271: added, on 29 June 2009, by [section 32(17)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+### Delegations and authorisations
+
+<details><summary>Amendment history</summary>
+
+- Heading: added, on 29 June 2009, by [section 32(17)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM2214291"></a>
+
+#### 272 Delegations
+
+(1) The Registrar may, either generally or particularly, delegate to specified persons any of the Registrar's functions or powers under this Part.
+
+(2) However, subsection (1) does not permit the Registrar to delegate a function or power to a person or a class of persons not employed in the State services (within the meaning of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)), except with the written consent of the Minister.
+
+(3) If the Registrar delegates functions or powers to a person under this section, that person—
+
+- (a) may, with the prior approval of the Minister, delegate to another person approved functions or powers; and
+- (b) is, in the case of a person not employed in the State services, subject to—
+  - (i) the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); and
+  - (ii) the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983).
+
+(4) A person to whom functions or powers are delegated under this section may perform those functions and exercise those powers in the same manner and with the same effect as if they had been conferred or imposed upon the person directly and not by delegation.
+
+(5) The Registrar may—
+
+- (a) delegate a function or power under this section to a specified person or class of persons or to the holder or holders of a specified office or class of office for the time being; and
+- (b) impose general or special directions or conditions.
+
+(6) A delegation may be given for a specific or indefinite period, but in either case is revocable at will.
+
+(7) A delegation of a function or power does not prevent the performance of that function or the exercise of that power by the Registrar.
+
+(8) A delegation given under this section—
+
+- (a) continues in force according to its tenor until it is revoked, even if the Registrar who gave the delegation ceases to be Registrar; and
+- (b) continues to have effect as if it were made by the person appointed as Registrar.
+
+(9) A person acting or purporting to act under a delegation under this section must, when reasonably requested, produce evidence of the person's authority to do so.
+
+(10) In this section, **person** includes a body corporate, but does not include an unincorporated body of persons.
+
+1986 No 6 [s 51A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 272: added, on 29 June 2009, by [section 32(17)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
+<a id="DLM2214293"></a>
+
+#### 273 Authorisations by Registrar
+
+(1) The Registrar may—
+
+- (a) authorise any persons, or their agents or employees, to issue licences, certificates of registration, and registration plates for motor vehicles under this Part (including replacements as appropriate); and
+- (b) specify how the authority must be exercised; and
+- (c) appoint, and specify the functions and duties of, agents for notifying a change of ownership of a motor vehicle.
+
+(2) A person who is authorised under subsection (1) and is not employed in the State services is subject to—
+
+- (a) the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); and
+- (b) the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983).
+
+1986 No 6 [ss 8(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [13(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 273: added, on 29 June 2009, by [section 32(17)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
+
 <a id="DLM435679"></a>
 
 ## Schedule 1 Provisions concerning Land Transport Safety Authority of New Zealand
@@ -8463,7 +8831,7 @@ Section [214](#DLM435654)
 
 <a id="DLM435683"></a>
 
-### 1 Provisions of Transport Act 1962 repealed on 1 March 1999
+### Part 1 Provisions of Transport Act 1962 repealed on 1 March 1999
 
 Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (which relates to transport inquiries).
 
@@ -8572,11 +8940,11 @@ Amends notes under section 214(2).
 
 <a id="DLM435690"></a>
 
-### 5 Enactments repealed on 1 July 2009
+### Part 5 Enactments repealed on date or dates appointed by Order in Council
 
 <details><summary>Amendment history</summary>
 
-- The heading to Part 5 was amended, as from 22 June 2005, pursuant to section [87](../2005/77-land-transport-amendment-act-2005.md#DLM352987) Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression “2009” for the expression “2005”.
+- Schedule 2 Part 5 heading: amended, on 29 June 2009, by [section 35(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 </details>
 
@@ -8849,7 +9217,7 @@ Section [215(2)](#DLM435656)
 
 see section 2
 
-<a id="DLM351791"></a>
+<a id="DLM351791_BUG_651273"></a>
 
 #### 1 Title
 
@@ -8857,7 +9225,7 @@ see section 2
 
 (2) In this Act, the Land Transport Act 1998 is called “the principal Act”.
 
-<a id="DLM351792"></a>
+<a id="DLM351792_BUG_651273"></a>
 
 #### 2 Commencement
 
@@ -8882,7 +9250,7 @@ see section 2
 
 ### Mitigation of penalties and rights of appeal
 
-<a id="DLM352946"></a>
+<a id="DLM352946_BUG_651273"></a>
 
 #### 61 New sections [111A](#DLM435093) and [111B](#DLM435094) inserted
 
@@ -8896,7 +9264,7 @@ see section 2
 
 ### Transitional and savings provisions
 
-<a id="DLM353503"></a>
+<a id="DLM353503_BUG_651273"></a>
 
 #### 96 Rights of existing transport service licence holders
 
@@ -8908,7 +9276,7 @@ see section 2
 
 1989 No 74 s [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
-<a id="DLM353504"></a>
+<a id="DLM353504_BUG_651273"></a>
 
 #### 97 Rights of existing approved taxi organisations
 
@@ -8919,7 +9287,7 @@ see section 2
 
 (2) Any application to be an approved taxi organisation that was lodged before the commencement of [Part 4A](#DLM434587) of the principal Act is to be treated as being lodged under [Part 4A](#DLM434587) of the principal Act.
 
-<a id="DLM353505"></a>
+<a id="DLM353505_BUG_651273"></a>
 
 #### 98 Rights of existing operators of traction engines
 
@@ -8927,7 +9295,7 @@ see section 2
 
 (2) Any qualification deemed by subsection (1) to have been granted under this Act may at any time on or after the commencement of [sections 22B](#DLM434546) and [22C](#DLM434549) of the principal Act be revoked or suspended or otherwise dealt with in accordance with the rules.
 
-<a id="DLM353506"></a>
+<a id="DLM353506_BUG_651273"></a>
 
 #### 99 Transitional provision for notices given under section 96 of the principal Act
 
@@ -9633,13 +10001,15 @@ A notification received under the [Transport Services Licensing Act 1989](https:
 
 ### 1 General
 
-This is an eprint of the Land Transport Act 1998. It incorporates all the amendments to the Act as at 24 January 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Transport Act 1998. It incorporates all the amendments to the Act as at 29 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Land Transport Amendment Act 2009](../2009/17-land-transport-amendment-act-2009.md#DLM2014900) (2009 No 17)
 
 Public Transport Management Act 2008 (2008 No 87): [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md)
 
@@ -9648,6 +10018,8 @@ Policing Act 2008 (2008 No 72): [sections 124](../2008/72-policing-act-2008.md#D
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
+
+Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050)
 
 [Land Transport Amendment Act 2007](../2007/66-land-transport-amendment-act-2007.md#DLM968368) (2007 No 66)
 
