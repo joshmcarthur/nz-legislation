@@ -9,19 +9,27 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2009-04-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 April 2009
+**Version as at:** 29 June 2009
 
 **Assent:** 1 November 1961
+
+**Commencement:** see section 1(2)
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-This Act is administered in the Ministry of Justice.
+This Act is administered by the Ministry of Justice.
 
 An Act to consolidate and amend the Crimes Act 1908 and certain other enactments of the Parliament of New Zealand relating to crimes and other offences
+
+<details><summary>Amendment history</summary>
+
+- Title: amended, on 1 January 1987, pursuant to [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263) of the Constitution Act 1986 (1986 No 114).
+
+</details>
 
 <a id="DLM327386"></a>
 
@@ -29,39 +37,41 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 (1) This Act may be cited as the Crimes Act 1961.
 
-(2) This Act shall come into force on the 1st day of January 1962.
+(2) This Act shall come into force on 1 January 1962.
 
 (3) This Act is divided into Parts, as follows:
 
-|  |  |
-| --- | --- |
-| [Part 1](#DLM328021)— | Jurisdiction. ([Sections 5 to 12](#DLM328022).) |
-| [Part 2](#DLM328056)— | Punishments. ([Sections 13 to 19F](#DLM328057).) |
-| [Part 3](#DLM328213)— | Matters of Justification or Excuse. ([Sections 20 to 65](#DLM328214).) |
-| [Part 4](#DLM328505)— | Parties to the Commission of Offences. ([Sections 66 to 72](#DLM328506).) |
-| [Part 5](#DLM328518)— | Crimes Against Public Order. ([Sections 73 to 98A](#DLM328520).) |
-| [Part 6](#DLM328728)— | Crimes Affecting the Administration of Law and Justice. ([Sections 99 to 122](#DLM328730).) |
-| [Part 7](#DLM329034)— | Crimes Against Religion, Morality, and Public Welfare. ([Sections 123 to 150](#DLM329036).) |
-| [Part 8](#DLM329288)— | Crimes Against the Person. ([Sections 150A to 210](#DLM329290).) |
-| [Part 9](#DLM329788)— | Crimes Against Reputation. ([Sections 211 to 216](#DLM329790).) |
-| [Part 9A](#DLM329802)— | Crimes Against Personal Privacy. ([Sections 216A to 216E](#DLM329804)). |
-| [Part 10](#DLM329883)— | Crimes against rights of property. ([Sections 217 to 272](#DLM329886).) |
-| [Part 11](#DLM330784)— | Threatening, Conspiring, and Attempting to Commit Offences. ([Sections 306 to 312](#DLM330785).) |
-| [Part 11A](#DLM330797)— | Obtaining Evidence by Listening Devices. ([Sections 312A to 312Q](#DLM330902).) |
-| [Part 12](#DLM331214)— | Procedure. ([Sections 313 to 378](#DLM331215).) |
-| [Part 13](#DLM331790)— | Appeals. ([Sections 379 to 399](#DLM331791).) |
-| [Part 14](#DLM332164)— | Miscellaneous Provisions. ([Sections 400 to 412](#DLM332165).) |
+[Part 1](#DLM328021)—Jurisdiction ([sections 5 to 12](#DLM328022))
 
-<details><summary>Amendment history</summary>
+[Part 2](#DLM328056)—Punishments ([sections 13 to 19F](#DLM328057))
 
-- Section 1(3) table Part 5: amended, on 1 January 1998, by [section 2](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418008) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 1(3) table Part 5: amended, on 1 January 1998, by [section 2](../1997/88-crimes-amendment-act-1997.md#DLM415481) of the Crimes Amendment Act 1997 (1997 No 88).
-- Section 1(3) table Part 8: amended, on 1 January 1998, by [section 2](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418008) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 1(3) table Part 9A: inserted, on 6 August 1979, by section 5 of the Crimes Amendment Act 1979 (1979 No 5).
-- Section 1(3) table Part 10: substituted, on 1 October 2003, by [section 3](../2003/39-crimes-amendment-act-2003.md#DLM199773) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 1(3) table Part 11A: inserted, on 1 August 1987, by section 4 of the Crimes Amendment Act (No 2) 1987 (1987 No 167).
+[Part 3](#DLM328213)—Matters of justification or excuse ([sections 20 to 65](#DLM328214))
 
-</details>
+[Part 4](#DLM328505)—Parties to the commission of offences ([sections 66 to 72](#DLM328506))
+
+[Part 5](#DLM328518)—Crimes against public order ([sections 73 to 98F](#DLM328520))
+
+[Part 6](#DLM328728)—Crimes affecting the administration of law and justice ([sections 99 to 122](#DLM328730))
+
+[Part 7](#DLM329034)—Crimes against religion, morality, and public welfare ([sections 123 to 150](#DLM329036))
+
+[Part 8](#DLM329288)—Crimes against the person ([sections 150A to 210A](#DLM329290))
+
+[Part 9](#DLM329788)—Crimes against reputation ([sections 211 to 216](#DLM329790))
+
+[Part 9A](#DLM329802)—Crimes against personal privacy ([sections 216A to 216N](#DLM329804))
+
+[Part 10](#DLM329883)—Crimes against rights of property ([sections 217 to 305](#DLM329886))
+
+[Part 11](#DLM330784)—Threatening, conspiring, and attempting to commit offences ([sections 306 to 312](#DLM330785))
+
+[Part 11A](#DLM330797)—Obtaining evidence by listening devices ([sections 312A to 312Q](#DLM330902))
+
+[Part 12](#DLM331214)—Procedure ([sections 313 to 378F](#DLM331215))
+
+[Part 13](#DLM331790)—Appeals ([sections 379 to 399](#DLM331791))
+
+[Part 14](#DLM332164)—Miscellaneous provisions ([sections 400 to 415](#DLM332165))
 
 <a id="DLM327394"></a>
 
@@ -75,9 +85,9 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 **assault** means the act of intentionally applying or attempting to apply force to the person of another, directly or indirectly, or threatening by any act or gesture to apply such force to the person of another, if the person making the threat has, or causes the other to believe on reasonable grounds that he has, present ability to effect his purpose; and **to assault** has a corresponding meaning
 
-**claim of right**, in relation to any act, means a belief that the act is lawful, although that belief may be based on ignorance or mistake of fact or of any matter of law other than the enactment against which the offence is alleged to have been committed.
+**claim of right**, in relation to any act, means a belief that the act is lawful, although that belief may be based on ignorance or mistake of fact or of any matter of law other than the enactment against which the offence is alleged to have been committed
 
-**Commonwealth country** means a country that is a member of the Commonwealth of Nations; and includes every territory for whose international relations the Government of any such country is responsible
+**Commonwealth country** means a country that is a member of the Commonwealth of Nations; and includes every territory for whose international relations the government of any such country is responsible
 
 **Commonwealth ship** means a ship registered or required to be registered in any Commonwealth country, or recognised by the law of any Commonwealth country as a ship belonging to that country; and includes any ship for the time being used as a ship of any of the armed forces of any Commonwealth country
 
@@ -85,13 +95,13 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 **crime** means an offence for which the offender may be proceeded against by indictment
 
-**crime involving dishonesty** means any crime described in [Part 10](#DLM329883) except the crimes described in [sections 267 to 272](#DLM330497).
+**crime involving dishonesty** means any crime described in [Part 10](#DLM329883) except the crimes described in [sections 267 to 272](#DLM330497)
 
 **criminally responsible** means liable to punishment for an offence
 
 **day**, or **daytime**, means the interval between 6 o'clock in the morning of any day and 9 o'clock at night of the same day
 
-**depositions** includes written statements admitted in evidence at the preliminary hearing pursuant to [section 173A](../1957/87-summary-proceedings-act-1957.md#DLM313577) of the Summary Proceedings Act 1957, and statements made under [section 175](../1957/87-summary-proceedings-act-1957.md#DLM313584) of that Act and read in evidence at the preliminary hearing
+**depositions** includes written statements admitted in evidence at the standard committal or the committal hearing under [section 162](../1957/87-summary-proceedings-act-1957.md#DLM313502) of the Summary Proceedings Act 1957, and statements made under [section 164](../1957/87-summary-proceedings-act-1957.md#DLM313506) of that Act and admitted in evidence at the standard committal or read in evidence at the committal hearing
 
 **firearm** has the same meaning as in the [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md)
 
@@ -104,17 +114,15 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 **genitalia** includes a surgically constructed or reconstructed organ analogous to naturally occurring male or female genitalia (whether the person concerned is male, female, or of indeterminate sex)
 
-**to injure** means to cause actual bodily harm
-
 **is liable** means is liable on conviction on indictment
 
 **Judge**, in relation to a District Court, or **District Court Judge** means a Judge who holds a warrant under [section 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to conduct trials on indictment; and in [section 399](#DLM332144) of this Act includes any other District Court Judge
 
 **justified**, in relation to any person, means not guilty of an offence and not liable to any civil proceeding
 
-**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
-**New Zealand** includes all waters within the outer limits of the territorial sea of New Zealand (as defined by [section 3](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977))
+**New Zealand** includes all waters within the outer limits of the territorial sea of New Zealand (as defined by [section 3](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977)
 
 **New Zealand aircraft** means any aircraft that is registered or required to be registered in New Zealand under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); and includes any aircraft for the time being used as an aircraft of the New Zealand forces
 
@@ -140,14 +148,14 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 - (a) a Crown Solicitor:
 - (b) in relation to a Crown prosecution, the Attorney-General:
-- (c) in relation to a private prosecution, the private prosecutor:
+- (c) in relation to a private prosecution, the private prosecutor
 
 **protected from criminal responsibility** means not liable to any proceedings except a civil proceeding
 
 **Registrar**—
 
-- (a) for the purposes of [Part 12](#DLM331214) of this Act, means any Registrar of the trial Court; and includes any Deputy Registrar of that Court:
-- (b) for any other purpose, means any Registrar of the High Court or of a District Court, as the case may require; and includes any Deputy Registrar:
+- (a) for the purposes of [Part 12](#DLM331214), means any Registrar of the trial court; and includes any Deputy Registrar of that court:
+- (b) for any other purpose, means any Registrar of the High Court or of a District Court, as the case may require; and includes any Deputy Registrar
 
 **sexual connection** means—
 
@@ -163,10 +171,12 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 **territorial waters**, in relation to any country other than New Zealand, means such part of the sea adjacent to the coast of that country as is within the territorial sovereignty of that country; and includes ports, harbours, rivers, and other places in which at the commencement of this Act the Admiralty of England has jurisdiction (whether exclusive or not) in respect of offences of any kind committed on board Commonwealth ships
 
+**to injure** means to cause actual bodily harm
+
 **Trial Judge** means,—
 
-- (a) if the accused has been committed to the High Court for trial and the case has not been transferred to the District Court for trial pursuant to [section 168AA](../1957/87-summary-proceedings-act-1957.md#DLM313538) of the Summary Proceedings Act 1957, a High Court Judge:
-- (b) if the accused has been committed to the District Court for trial or the case has been transferred to that Court for trial pursuant to [section 168AA](../1957/87-summary-proceedings-act-1957.md#DLM313538) of the Summary Proceedings Act 1957, and the Court has jurisdiction in the matter under [section 28A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, a District Court Judge:
+- (a) if the accused has been committed to the High Court for trial and the case has not been transferred to the District Court for trial under section 184Q of the Summary Proceedings Act 1957, a High Court Judge:
+- (b) if the accused has been committed to the District Court for trial or the case has been transferred to that court for trial under section 184Q of the Summary Proceedings Act 1957, and the court has jurisdiction in the matter under [section 28A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, a District Court Judge.
 
 (1A) For the purposes of paragraph (a) of the definition in subsection (1) of **sexual connection**, introduction to the slightest degree is enough to effect a connection.
 
@@ -187,15 +197,15 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 - Section 2(1) **colour of right**: repealed, on 1 October 2003, by [section 4(1)](../2003/39-crimes-amendment-act-2003.md#DLM199774) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) **constable**: substituted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **crime involving dishonesty**: substituted, on 1 October 2003, by [section 4(2)](../2003/39-crimes-amendment-act-2003.md#DLM199774) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 2(1) **depositions**: inserted, on 1 May 1977, by [section 20(2)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442162) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
+- Section 2(1) **depositions**: substituted, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 2(1) **firearm**: inserted, on 28 October 1986, by section 2 of the Crimes Amendment Act (No 2) 1986 (1986 No 71).
 - Section 2(1) **for a material benefit**: inserted, on 20 May 2005, by [section 3(1)](../2005/41-crimes-amendment-act-2005.md#DLM346161) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 2(1) **genitalia**: inserted, on 20 May 2005, by [section 3(1)](../2005/41-crimes-amendment-act-2005.md#DLM346161) of the Crimes Amendment Act 2005 (2005 No 41).
-- Section 2(1) **judge**: inserted, on 1 May 1981, by section 2(1) of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
+- Section 2(1) **Judge**: inserted, on 1 May 1981, by section 2(1) of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
 - Section 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **New Zealand**: substituted, on 1 January 1966, by section 11 of the Territorial Sea and Fishing Zone Act 1965 (1965 No 11).
 - Section 2(1) **New Zealand**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
-- Section 2(1) **New Zealand**: amended, on 1 October 1977, by [section 33(1)](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442752) of the Territorial Sea and Exclusive Economic Zone Act 1977 (1977 No 28).
+- Section 2(1) **New Zealand**: amended, on 1 October 1977, by [section 33(1)](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442752) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
 - Section 2(1) **New Zealand aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 2(1) **obtain a material benefit**: inserted, on 18 June 2002, by [section 3](../2002/20-crimes-amendment-act-2002.md#DLM145425) of the Crimes Amendment Act 2002 (2002 No 20).
 - Section 2(1) **penis**: inserted, on 20 May 2005, by [section 3(1)](../2005/41-crimes-amendment-act-2005.md#DLM346161) of the Crimes Amendment Act 2005 (2005 No 41).
@@ -204,10 +214,12 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 - Section 2(1) **prosecutor**: inserted, on 1 March 1996, by [section 2(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371232) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
 - Section 2(1) **Registrar**: substituted, on 1 March 1996, by [section 2(2)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371232) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
 - Section 2(1) **sexual connection**: inserted, on 20 May 2005, by [section 3(1)](../2005/41-crimes-amendment-act-2005.md#DLM346161) of the Crimes Amendment Act 2005 (2005 No 41).
-- Section 2(1) **superintendent**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 2(1) **Superintendent**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 2(1) **Supreme Court**: inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 2(1) **territorial waters**: amended, on 1 January 1966, by section 11 of the Territorial Sea and Fishing Zone Act 1965 (1965 No 11).
 - Section 2(1) **Trial Judge**: inserted, on 1 March 1996, by [section 2(3)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371232) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
+- Section 2(1) **Trial Judge** paragraph (a): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 2(1) **Trial Judge** paragraph (b): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 2(1) **Trial Judge** paragraph (b): amended, on 22 November 1997, by [section 3](../1997/88-crimes-amendment-act-1997.md#DLM415482) of the Crimes Amendment Act 1997 (1997 No 88).
 - Section 2(1) **valuable security**: repealed, on 1 October 2003, by [section 4(4)](../2003/39-crimes-amendment-act-2003.md#DLM199774) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1A): inserted, on 20 May 2005, by [section 3(2)](../2005/41-crimes-amendment-act-2005.md#DLM346161) of the Crimes Amendment Act 2005 (2005 No 41).
@@ -217,30 +229,31 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 <a id="DLM328016"></a>
 
-#### 3 Meaning of **convicted on indictment**
+#### 3 Meaning of convicted on indictment
 
-For the purposes of this Act, a person shall be deemed to be convicted on indictment if—
+For the purposes of this Act, a person shall be deemed to be **convicted on indictment** if—
 
 - (a) he pleads guilty on indictment; or
 - (b) he is found guilty on indictment; or
-- (c) he is committed to the High Court for sentence under [section 44](../1957/87-summary-proceedings-act-1957.md#DLM311650) or [section 153A](../1957/87-summary-proceedings-act-1957.md#DLM313162) or  [section 168](../1957/87-summary-proceedings-act-1957.md#DLM313513) of the Summary Proceedings Act 1957; or
-- (d) after having been committed for trial, he pleads guilty under [section 321](#DLM331286) of this Act.
+- (c) he is committed to the High Court for sentence under [section 44](../1957/87-summary-proceedings-act-1957.md#DLM311650) or [section 160](../1957/87-summary-proceedings-act-1957.md#DLM313192) or 184J of the Summary Proceedings Act 1957; or
+- (d) after having been committed for trial, he pleads guilty under [section 321](#DLM331286).
 
 1945 No 23 s 2(2)
 
 <details><summary>Amendment history</summary>
 
+- Section 3(c): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 3(c): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 3(c): amended, on 1 May 1977, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md) of the Judicature Amendment Act 1977 (1977 No 32).
 - Section 3(d): amended, on 1 May 1981, by section 3 of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
-- Section 3(d): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
 <a id="DLM328020"></a>
 
-#### 4 Meaning of **ordinarily resident in New Zealand**
+#### 4 Meaning of ordinarily resident in New Zealand
 
-For the purposes of this Act, a person shall be deemed to be ordinarily resident in New Zealand if—
+For the purposes of this Act, a person shall be deemed to be **ordinarily resident in New Zealand** if—
 
 - (a) his home is in New Zealand; or
 - (b) he is residing in New Zealand with the intention of residing therein indefinitely; or
@@ -264,7 +277,7 @@ For the purposes of this Act, a person shall be deemed to be ordinarily resident
 
 #### 6 Persons not to be tried in respect of things done outside New Zealand
 
-Subject to the provisions of [section 7](#DLM328024) of this Act, no act done or omitted outside New Zealand is an offence, unless it is an offence by virtue of any provision of this Act or of any other enactment.
+Subject to the provisions of [section 7](#DLM328024), no act done or omitted outside New Zealand is an offence, unless it is an offence by virtue of any provision of this Act or of any other enactment.
 
 <a id="DLM328024"></a>
 
@@ -293,7 +306,7 @@ For the purpose of jurisdiction, where any act or omission forming part of any o
 - (c) if a person in respect of whom the offence is alleged to have been committed—
   - (i) is a New Zealand citizen; or
   - (ii) is ordinarily resident in New Zealand; or
-- (d) in the case of an offence against [section 98A](#DLM328596), if the group of people in which the person to be charged is alleged to have participated are alleged to have as their objective or one of their objectives the obtaining of material benefits by the commission in New Zealand of offences or conduct referred to in paragraph (a) or paragraph (b) of [section 98A(2)](#DLM328596).
+- (d) in the case of an offence against [section 98A](#DLM328596), if the group of people in which the person to be charged is alleged to have participated are alleged to have as their objective or one of their objectives the obtaining of material benefits by the commission in New Zealand of offences or conduct referred to in paragraph (a) or paragraph (b) of section 98A(2).
 
 (2) Even if the acts or omissions alleged to constitute the offence occurred wholly outside New Zealand, proceedings may be brought for an offence against [section 98C](#DLM328720) or [section 98D](#DLM328722),—
 
@@ -327,10 +340,10 @@ For the purpose of jurisdiction, where any act or omission forming part of any o
 <details><summary>Amendment history</summary>
 
 - Section 7A: inserted, on 18 June 2002, by [section 4](../2002/20-crimes-amendment-act-2002.md#DLM145428) of the Crimes Amendment Act 2002 (2002 No 20).
-- Section 7A(1): amended, on 17 November 2003, by [section 3(a)](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219416) of the Crimes Amendment Act (No 2) 2003 (2003 No 105).
-- Section 7A(1): amended, on 17 November 2003, by [section 3(b)](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219416) of the Crimes Amendment Act (No 2) 2003 (2003 No 105).
 - Section 7A(1): amended, on 20 May 2005, by [section 4(1)(a)](../2005/41-crimes-amendment-act-2005.md#DLM346170) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 7A(1): amended, on 20 May 2005, by [section 4(1)(b)](../2005/41-crimes-amendment-act-2005.md#DLM346170) of the Crimes Amendment Act 2005 (2005 No 41).
+- Section 7A(1): amended, on 17 November 2003, by [section 3(a)](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219416) of the Crimes Amendment Act (No 2) 2003 (2003 No 105).
+- Section 7A(1): amended, on 17 November 2003, by [section 3(b)](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219416) of the Crimes Amendment Act (No 2) 2003 (2003 No 105).
 - Section 7A(2A): inserted, on 20 May 2005, by [section 4(2)](../2005/41-crimes-amendment-act-2005.md#DLM346170) of the Crimes Amendment Act 2005 (2005 No 41).
 
 </details>
@@ -348,11 +361,11 @@ For the purpose of jurisdiction, where any act or omission forming part of any o
 <details><summary>Amendment history</summary>
 
 - Section 7B: inserted, on 18 June 2002, by [section 4](../2002/20-crimes-amendment-act-2002.md#DLM145428) of the Crimes Amendment Act 2002 (2002 No 20).
+- Section 7B(1): amended, on 20 May 2005, by [section 5(a)](../2005/41-crimes-amendment-act-2005.md#DLM346171) of the Crimes Amendment Act 2005 (2005 No 41).
+- Section 7B(1): amended, on 20 May 2005, by [section 5(b)](../2005/41-crimes-amendment-act-2005.md#DLM346171) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 7B(1): amended, on 17 November 2003, by [section 4(1)](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219417) of the Crimes Amendment Act (No 2) 2003 (2003 No 105).
-- Section 7B(1): amended, on 20 May 2005, by [section 4(1)(a)](../2005/41-crimes-amendment-act-2005.md#DLM346170) of the Crimes Amendment Act 2005 (2005 No 41).
-- Section 7B(1): amended, on 20 May 2005, by [section 4(1)(b)](../2005/41-crimes-amendment-act-2005.md#DLM346170) of the Crimes Amendment Act 2005 (2005 No 41).
-- Section 7B(2): amended, on 20 May 2005, by [section 4(1)(a)](../2005/41-crimes-amendment-act-2005.md#DLM346170) of the Crimes Amendment Act 2005 (2005 No 41).
-- Section 7B(2): amended, on 20 May 2005, by [section 4(1)(b)](../2005/41-crimes-amendment-act-2005.md#DLM346170) of the Crimes Amendment Act 2005 (2005 No 41).
+- Section 7B(2): amended, on 20 May 2005, by [section 5(a)](../2005/41-crimes-amendment-act-2005.md#DLM346171) of the Crimes Amendment Act 2005 (2005 No 41).
+- Section 7B(2): amended, on 20 May 2005, by [section 5(b)](../2005/41-crimes-amendment-act-2005.md#DLM346171) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 7B(3): added, on 17 November 2003, by [section 4(2)](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219417) of the Crimes Amendment Act (No 2) 2003 (2003 No 105).
 
 </details>
@@ -369,23 +382,23 @@ For the purpose of jurisdiction, where any act or omission forming part of any o
 - (d) being a British subject, on board any foreign ship (not being a ship to which he belongs) on the high seas, or on board any such ship within the territorial waters of any Commonwealth country; or
 - (e) being a New Zealand citizen or a person ordinarily resident in New Zealand, on board any aircraft:
 
-  Provided that paragraph (c) of this subsection shall not apply where the act was done or omitted by a person, not being a British subject, on any ship or aircraft for the time being used as a ship or aircraft of any of the armed forces of a country that is not a Commonwealth country.
+provided that paragraph (c) shall not apply where the act was done or omitted by a person, not being a British subject, on any ship or aircraft for the time being used as a ship or aircraft of any of the armed forces of a country that is not a Commonwealth country.
 
 (2) Where any person does or omits any act to which this section applies, and that act or omission would, if it occurred within New Zealand, be a crime under this Act or under any other enactment (whether that enactment was passed before or after the commencement of this Act), then, subject to the provisions of this Act and of that other enactment, he shall be liable on conviction on indictment or, in the case of a crime to which [Part 1](../1957/87-summary-proceedings-act-1957.md#DLM311139) of the Summary Proceedings Act 1957 applies, either on conviction on indictment or on summary conviction under that Part, as if the act or omission had occurred in New Zealand:
 
-Provided that where any proceedings are taken by virtue of the jurisdiction conferred by this section it shall be a defence to prove that the act or omission would not have been an offence under the law of the country of which the person charged was a national or citizen at the time of the act or omission, if it had occurred in that country.
+provided that where any proceedings are taken by virtue of the jurisdiction conferred by this section it shall be a defence to prove that the act or omission would not have been an offence under the law of the country of which the person charged was a national or citizen at the time of the act or omission, if it had occurred in that country.
 
-(3) Where at any place beyond New Zealand any person who belongs, or within 3 months previously has belonged, to any Commonwealth ship does or omits any act, whether on shore or afloat, not being an act or omission to which subsection (1) of this section applies, and that act or omission would, if it occurred within New Zealand, be a crime, then this section shall apply in respect of that act or omission in the same manner in all respects as if it had occurred on board a Commonwealth ship.
+(3) Where at any place beyond New Zealand any person who belongs, or within 3 months previously has belonged, to any Commonwealth ship does or omits any act, whether on shore or afloat, not being an act or omission to which subsection (1) applies, and that act or omission would, if it occurred within New Zealand, be a crime, then this section shall apply in respect of that act or omission in the same manner in all respects as if it had occurred on board a Commonwealth ship.
 
 (4) The provisions of this section shall have the same operation in relation to the Republic of Ireland and to the citizens thereof, and to ships registered therein or belonging thereto, and to persons who belong or have belonged to those ships, and to all other persons on board those ships, as if the Republic of Ireland were a Commonwealth country and as if the citizens thereof were British subjects.
 
-(5) This section shall be read subject to the provisions of [section 400](#DLM332165) of this Act.
+(5) This section shall be read subject to the provisions of [section 400](#DLM332165).
 
 (6) In this section, the expression **British subject** includes a British protected person within the meaning of the British Nationality and Citizenship Act 1948.
 
 (7) Nothing in this section shall apply with respect to any crime against the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) or [Part 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990.
 
-1908 No 32 s 4A(2); 1948 No 77 [s 8](../1948/77-statutes-amendment-act-1948.md#DLM255056); 1953 No 120 ss 2, 3, 4, 6; Criminal Code (1954, as amended 1959), s 5A (Canada)
+1908 No 32 s 4A(2); 1948 No 77 [s 8](../1948/77-statutes-amendment-act-1948.md#DLM255056); 1953 No 120 ss 2, 3, 4, 6; Criminal Code (1954, as amended 1959) s 5A (Canada)
 
 <details><summary>Amendment history</summary>
 
@@ -403,21 +416,21 @@ Provided that where any proceedings are taken by virtue of the jurisdiction conf
 - (a) a head of mission or head of post within the meaning of the [Foreign Affairs Act 1988](../1988/159-external-relations-act-1988.md#DLM138397); or
 - (b) a person who is on overseas service pursuant to [section 6](../1988/159-external-relations-act-1988.md#DLM138727) of the Foreign Affairs Act 1988; or
 - (c) a New Zealand citizen ordinarily resident in New Zealand and who is—
-  - (i) a member of the family of a person described in paragraph (a) or paragraph (b) of this subsection; or
+  - (i) a member of the family of a person described in paragraph (a) or paragraph (b); or
   - (ii) a member of the staff of a New Zealand overseas post or a New Zealand overseas mission, whether or not an officer or employee of the Ministry of Foreign Affairs and Trade or a person employed under [section 10](../1988/159-external-relations-act-1988.md#DLM138735) of the Foreign Affairs Act 1988; or
-  - (iii) an officer or employee of the State services (as defined in section 2(1) of the State Sector Act 1988), or of the New Zealand Trade Development Board (as established by New Zealand Trade and Enterprise (as established by the [New Zealand Trade and Enterprise Act 2003](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197075)), who is serving in a New Zealand overseas post or a New Zealand overseas mission.
+  - (iii) an officer or employee of the State services (as defined in section 2(1) of the State Sector Act 1988), or of New Zealand Trade and Enterprise (as established by the [New Zealand Trade and Enterprise Act 2003](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197075)), who is serving in a New Zealand overseas post or a New Zealand overseas mission.
 
 (2) Where—
 
-- (a) any person to whom this section applies does, or omits to do, any act outside New Zealand (whether or not the act or omission concerned constitutes an offence under the laws in force in the place where it took place) that, if done or omitted within New Zealand would constitute an offence punishable by imprisonment for one year or more; and
+- (a) any person to whom this section applies does, or omits to do, any act outside New Zealand (whether or not the act or omission concerned constitutes an offence under the laws in force in the place where it took place) that, if done or omitted within New Zealand would constitute an offence punishable by imprisonment for 1 year or more; and
 - (b) that person has immunity from criminal jurisdiction in the place where that act or omission took place; and
 - (c) that immunity has not been waived (otherwise than to any extent necessary to enable the extradition of that person),—
 
 that act or omission shall be deemed to have taken place within New Zealand.
 
-(3) No information shall be laid against any person over whom jurisdiction is claimed by virtue of subsection (2) of this section without the leave of the Attorney-General.
+(3) No information shall be laid against any person over whom jurisdiction is claimed by virtue of subsection (2) without the leave of the Attorney-General.
 
-(4) Subsection (5) of this section applies to any offence to the laying of an information in respect of which the consent of the Attorney-General is required by subsection (3) of this section.
+(4) Subsection (5) applies to any offence to the laying of an information in respect of which the consent of the Attorney-General is required by subsection (3).
 
 (5) Where any person is alleged to have committed an offence to which this subsection applies,—
 
@@ -428,10 +441,11 @@ and he may be remanded in custody or on bail, notwithstanding that the consent o
 
 <details><summary>Amendment history</summary>
 
-- Section 8A: inserted, on 16 December 1983, by section 30 of the Foreign Affairs and Overseas Service Act 1983 (1983 No 128).
-- Section 8A(1): substituted, on 1 December 1988, by [section 14(1)](../1988/159-external-relations-act-1988.md#DLM138741) of the External Relations Act 1988 (1988 No 159).
+- Section 8A: inserted, on 16 December 1983, by section 30 of the Foreign Affairs Act 1983 (1983 No 128).
+- Section 8A(1): substituted, on 1 December 1988, by [section 14(1)](../1988/159-external-relations-act-1988.md#DLM138741) of the Foreign Affairs Act 1988 (1988 No 159).
 - Section 8A(1)(a): amended, on 1 July 1993, pursuant to [section 2(3)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302521) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 8A(1)(b): amended, on 1 July 1993, pursuant to [section 2(3)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302521) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
+- Section 8A(1)(c)(ii): amended, on 1 July 1993, pursuant to [section 2(3)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302521) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 8A(1)(c)(ii): amended, on 1 July 1993, by [section 6(1)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302525) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 8A(1)(c)(iii): amended, on 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 
@@ -443,20 +457,20 @@ and he may be remanded in custody or on bail, notwithstanding that the consent o
 
 No one shall be convicted of any offence at common law, or of any offence against any Act of the Parliament of England or the Parliament of Great Britain or the Parliament of the United Kingdom:
 
-Provided that—
+provided that—
 
-- (a) nothing in this section shall limit or affect the power or authority of the House of Representatives or of any Court to punish for contempt:
+- (a) nothing in this section shall limit or affect the power or authority of the House of Representatives or of any court to punish for contempt:
 - (b) nothing in this section shall limit or affect the jurisdiction or powers of any Court Martial, or of any officer in any of the New Zealand forces.
 
-1908 No 32 s 5; Criminal Code (1954), s 8 (Canada)
+1908 No 32 s 5; Criminal Code (1954) s 8 (Canada)
 
 <a id="DLM328049"></a>
 
-#### 10 Offence under more than one enactment
+#### 10 Offence under more than 1 enactment
 
 (1) Where an act or omission constitutes an offence under this Act and under any other Act, the offender may be prosecuted and punished either under this Act or under that other Act.
 
-(2) Where an Act or omission constitutes an offence under 2 or more Acts other than this Act, the offender may be prosecuted and punished under any one of those Acts.
+(2) Where an act or omission constitutes an offence under 2 or more Acts other than this Act, the offender may be prosecuted and punished under any one of those Acts.
 
 (3) Where an act or omission constitutes an offence under 2 or more provisions of this Act or of any other Act, the offender may be prosecuted and punished under any one of those provisions.
 
@@ -489,7 +503,7 @@ Notwithstanding any other enactment or rule of law to the contrary, no person sh
 - (a) an offence punishable by a fine only, where the maximum fine that may be imposed in respect of that offence is less than $2,000:
 - (b) an offence punishable by imprisonment, where the maximum term of imprisonment that may be imposed in respect of that offence is less than 3 years.
 
-(3) This section shall apply with respect to offences committed before or after the commencement of this section and, in the case of an offence committed before the commencement of this section, whether or not proceedings in respect of the offence have been commenced before the commencement of this section or are in progress at the commencement of this section.
+(3) This section shall apply with respect to offences committed before or after the commencement of this section, and, in the case of an offence committed before the commencement of this section, whether or not proceedings in respect of the offence have been commenced before the commencement of this section or are in progress at the commencement of this section.
 
 (4) Nothing in this section shall derogate from the provisions of any other Act fixing a period of limitation of less than 10 years for the commencement of proceedings in respect of an offence.
 
@@ -525,9 +539,9 @@ Nothing in this Act shall be construed to limit or affect in any way any provisi
 
 <a id="DLM328057"></a>
 
-#### 13 Powers of Courts under other Acts not affected
+#### 13 Powers of courts under other Acts not affected
 
-Nothing in this Act shall be construed to limit or affect in any way any provision of any other Act conferring on any Court any power to pass a sentence or impose a punishment or make an order in addition to or instead of a sentence or punishment prescribed by this Act, or otherwise to deal with any offender.
+Nothing in this Act shall be construed to limit or affect in any way any provision of any other Act conferring on any court any power to pass a sentence or impose a punishment or make an order in addition to or instead of a sentence or punishment prescribed by this Act, or otherwise to deal with any offender.
 
 ### Death
 
@@ -537,7 +551,7 @@ Nothing in this Act shall be construed to limit or affect in any way any provisi
 
 <details><summary>Amendment history</summary>
 
-- Section 14: repealed, on 26 December 1989, by [section 3(1)(a)](../1989/119-abolition-of-the-death-penalty-act-1989.md#DLM193579) of the  (1989 No 119).
+- Section 14: repealed, on 26 December 1989, by [section 3(1)(a)](../1989/119-abolition-of-the-death-penalty-act-1989.md#DLM193579) of the Abolition of the Death Penalty Act 1989 (1989 No 119).
 
 </details>
 
@@ -549,7 +563,7 @@ Nothing in this Act shall be construed to limit or affect in any way any provisi
 
 <details><summary>Amendment history</summary>
 
-- Section 15: repealed, on 26 December 1989, by [section 3(1)(a)](../1989/119-abolition-of-the-death-penalty-act-1989.md#DLM193579) of the  (1989 No 119).
+- Section 15: repealed, on 26 December 1989, by [section 3(1)(a)](../1989/119-abolition-of-the-death-penalty-act-1989.md#DLM193579) of the Abolition of the Death Penalty Act 1989 (1989 No 119).
 
 </details>
 
@@ -561,7 +575,7 @@ Nothing in this Act shall be construed to limit or affect in any way any provisi
 
 <details><summary>Amendment history</summary>
 
-- Section 16: repealed, on 26 December 1989, by [section 3(1)(a)](../1989/119-abolition-of-the-death-penalty-act-1989.md#DLM193579) of the  (1989 No 119).
+- Section 16: repealed, on 26 December 1989, by [section 3(1)(a)](../1989/119-abolition-of-the-death-penalty-act-1989.md#DLM193579) of the Abolition of the Death Penalty Act 1989 (1989 No 119).
 
 </details>
 
@@ -655,13 +669,21 @@ Nothing in this Act shall be construed to limit or affect in any way any provisi
 
 *\[Repealed\]*
 
+### Putting under bond
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 October 1985, by section 3 of the Crimes Amendment Act (No 2) 1985 (1985 No 121).
+
+</details>
+
 <a id="DLM328085"></a>
 
 #### 18 Putting under bond
 
 <details><summary>Amendment history</summary>
 
-- Section 18 and the preceding heading: repealed, on 1 October 1985, by section 3 of the Crimes Amendment Act (No 2) 1985 (1985 No 121).
+- Section 18: repealed, on 1 October 1985, by section 3 of the Crimes Amendment Act (No 2) 1985 (1985 No 121).
 
 </details>
 
@@ -673,13 +695,13 @@ Nothing in this Act shall be construed to limit or affect in any way any provisi
 
 #### 19 Payment of fine, etc
 
-(1) Where the Court sentences an offender on conviction on indictment to pay a fine, or orders him to pay any other sum of money, it may do all or any of the following things—
+(1) Where the court sentences an offender on conviction on indictment to pay a fine, or orders him to pay any other sum of money, it may do all or any of the following things—
 
 - (a) allow time for payment:
 - (b) direct payment to be made by instalments:
-- (c) direct payment to be made to such person or persons and in such place or places as the Court may specify.
+- (c) direct payment to be made to such person or persons and in such place or places as the court may specify.
 
-(2) Where a sum is directed to be paid by instalments and default is made in the payment of any one instalment, the same proceedings may be taken as if default had been made in the payment of all instalments then remaining unpaid.
+(2) Where a sum is directed to be paid by instalments and default is made in the payment of any 1 instalment, the same proceedings may be taken as if default had been made in the payment of all instalments then remaining unpaid.
 
 <details><summary>Amendment history</summary>
 
@@ -703,13 +725,13 @@ Nothing in this Act shall be construed to limit or affect in any way any provisi
 
 #### 19B Immediate execution
 
-If the Court which sentences an offender to pay a fine or which orders an offender to pay any other sum of money is of opinion—
+If the court which sentences an offender to pay a fine or which orders an offender to pay any other sum of money is of opinion—
 
 - (a) that the offender has sufficient means to pay the fine or other sum of money forthwith; or
 - (b) that the offender has no fixed place of residence; or
 - (c) that for any other reason, having reference to the gravity of the offence, the character of the offender, or other special circumstances, execution should issue without delay—
 
-the Court may direct that a writ of sale be issued against the personal property of an offender, without waiting for the expiration of the period mentioned in the rules of Court made under this Act, or it may impose on the offender a period of imprisonment in default of payment of the fine or other sum of money (not exceeding the appropriate maximum period prescribed in [section 19E](#DLM328208) of this Act).
+the court may direct that a writ of sale be issued against the personal property of an offender, without waiting for the expiration of the period mentioned in the rules of court made under this Act, or it may impose on the offender a period of imprisonment in default of payment of the fine or other sum of money (not exceeding the appropriate maximum period prescribed in [section 19E](#DLM328208)).
 
 <details><summary>Amendment history</summary>
 
@@ -721,7 +743,7 @@ the Court may direct that a writ of sale be issued against the personal property
 
 #### 19C Warrant to collect fine or other sum of money ordered to be paid
 
-(1) Where any fine imposed on conviction on indictment or any other sum of money which an offender has been ordered to pay is not paid within 14 days thereafter, or within such further time as may be allowed or fixed for the payment thereof, any Registrar may issue a warrant in the form prescribed in the rules of Court made under this Act to collect the sum or so much of it as remains unpaid.
+(1) Where any fine imposed on conviction on indictment or any other sum of money which an offender has been ordered to pay is not paid within 14 days thereafter, or within such further time as may be allowed or fixed for the payment thereof, any Registrar may issue a warrant in the form prescribed in the rules of court made under this Act to collect the sum or so much of it as remains unpaid.
 
 (2) Where a warrant has been issued under this section, the constable or bailiff executing it shall demand payment from the offender if he can be found and shall, unless the fine or other sum of money, or so much of it as remains unpaid, and the fee for the issue of the warrant are sooner paid, make a report as to the means of the offender so far as he has been able to ascertain them, or, as the case may be, a report that after reasonable inquiry the offender could not be found.
 
@@ -739,7 +761,7 @@ the Court may direct that a writ of sale be issued against the personal property
 
 #### 19D Execution
 
-Where a constable or bailiff makes a report as mentioned in [section 19C](#DLM328095) of this Act, the Judge who sentenced the offender to pay the fine or who ordered the offender to pay the other sum of money or, if that Judge is not available, any other Judge, shall consider the report and may make such order as he thinks fit including an order for the remission of either the whole or part of the fine or other sum of money, an order for the issue of a writ of sale or an order for the immediate imprisonment of the offender, or an order allowing time for payment or allowing payment by instalments.
+Where a constable or bailiff makes a report as mentioned in [section 19C](#DLM328095), the Judge who sentenced the offender to pay the fine or who ordered the offender to pay the other sum of money or, if that Judge is not available, any other Judge, shall consider the report and may make such order as he thinks fit including an order for the remission of either the whole or part of the fine or other sum of money, an order for the issue of a writ of sale or an order for the immediate imprisonment of the offender, or an order allowing time for payment or allowing payment by instalments.
 
 <details><summary>Amendment history</summary>
 
@@ -752,15 +774,15 @@ Where a constable or bailiff makes a report as mentioned in [section 19C](#DLM32
 
 #### 19DA Community work, community detention, and home detention for non-payment of fine
 
-(1) In any case where, under [section 19D](#DLM328200) of this Act, an order may be made for the imprisonment of any person in respect of the non-payment of any fine or other sum of money, the Judge may issue a summons to that person, or, whether or not a summons has been issued or served, may issue a warrant to arrest that person and bring him before the High Court.
+(1) In any case where, under [section 19D](#DLM328200), an order may be made for the imprisonment of any person in respect of the non-payment of any fine or other sum of money, the Judge may issue a summons to that person, or, whether or not a summons has been issued or served, may issue a warrant to arrest that person and bring him before the High Court.
 
-(2) On the appearance of that person before the Court, the Court may, in its discretion, after considering the report referred to in [section 19D](#DLM328200), and after taking into account any other fines and any amount of reparation owing by that person, sentence that person to community work, community detention, or home detention in accordance with the relevant provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002.
+(2) On the appearance of that person before the court, the court may, in its discretion, after considering the report referred to in [section 19D](#DLM328200), and after taking into account any other fines and any amount of reparation owing by that person, sentence that person to community work, community detention, or home detention in accordance with the relevant provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002.
 
 (3) A sentence of community work, community detention, or home detention may be imposed under this section, even though none of the offences in respect of which the fines were imposed was punishable by imprisonment.
 
 (4) If any person is sentenced to community work, community detention, or home detention under this section for the non-payment of the whole or any part of a fine or other sum of money, that fine or part of a fine or other sum of money is deemed to be remitted.
 
-(5) If the Court sentences any person to community work, community detention, or home detention under this section, that person has the same right of appeal to the Court of Appeal against the sentence as the person would have had if the sentence had been imposed by the High Court after his or her conviction in the High Court.
+(5) If the court sentences any person to community work, community detention, or home detention under this section, that person has the same right of appeal to the Court of Appeal against the sentence as the person would have had if the sentence had been imposed by the High Court after his or her conviction in the High Court.
 
 (6) If the Court of Appeal quashes the sentence of community work, community detention, or home detention on appeal, it must, at the same time, direct that the case be remitted to the High Court to be dealt with under [section 19D](#DLM328200).
 
@@ -808,7 +830,7 @@ Where a constable or bailiff makes a report as mentioned in [section 19C](#DLM32
 
 #### 19F Stay of execution on appeal
 
-The Court may at any time, in the case of any appeal or application for leave to appeal, or in any case if it thinks fit, suspend any order made under [sections 19](#DLM328088), [19A](#DLM328090), [19B](#DLM328093), or [19D](#DLM328200) of this Act or any warrant issued under [section 19C](#DLM328095) of this Act.
+The court may at any time, in the case of any appeal or application for leave to appeal, or in any case if it thinks fit, suspend any order made under [sections 19](#DLM328088), [19A](#DLM328090), [19B](#DLM328093), or [19D](#DLM328200) or any warrant issued under [section 19C](#DLM328095).
 
 <details><summary>Amendment history</summary>
 
@@ -826,7 +848,7 @@ The Court may at any time, in the case of any appeal or application for leave to
 
 (1) All rules and principles of the common law which render any circumstances a justification or excuse for any act or omission, or a defence to any charge, shall remain in force and apply in respect of a charge of any offence, whether under this Act or under any other enactment, except so far as they are altered by or are inconsistent with this Act or any other enactment.
 
-(2) The matters provided for in this Part of this Act are hereby declared to be justifications or excuses in the case of all charges to which they are applicable.
+(2) The matters provided for in this Part are hereby declared to be justifications or excuses in the case of all charges to which they are applicable.
 
 1908 No 32 s 40
 
@@ -879,7 +901,7 @@ The Court may at any time, in the case of any appeal or application for leave to
 
 (1) Subject to the provisions of this section, a person who commits an offence under compulsion by threats of immediate death or grievous bodily harm from a person who is present when the offence is committed is protected from criminal responsibility if he believes that the threats will be carried out and if he is not a party to any association or conspiracy whereby he is subject to compulsion.
 
-(2) Nothing in subsection (1) of this section shall apply where the offence committed is an offence specified in any of the following provisions of this Act, namely:
+(2) Nothing in subsection (1) shall apply where the offence committed is an offence specified in any of the following provisions of this Act, namely:
 
 - (a) [section 73](#DLM328520) (treason) or [section 78](#DLM328526) (communicating secrets):
 - (b) [section 79](#DLM328546) (sabotage):
@@ -906,8 +928,8 @@ The Court may at any time, in the case of any appeal or application for leave to
 - Section 24(2)(k): substituted, on 1 October 2003, by [section 5](../2003/39-crimes-amendment-act-2003.md#DLM199779) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 24(2)(ka): repealed, on 1 October 2003, by [section 5](../2003/39-crimes-amendment-act-2003.md#DLM199779) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 24(2)(l): substituted, on 1 October 2003, by [section 5](../2003/39-crimes-amendment-act-2003.md#DLM199779) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 24(2)(m): inserted, on 1 October 2003, by [section 5](../2003/39-crimes-amendment-act-2003.md#DLM199779) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 24(3):substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 24(2)(m): added, on 1 October 2003, by [section 5](../2003/39-crimes-amendment-act-2003.md#DLM199779) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 24(3): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -927,11 +949,11 @@ The fact that an offender is ignorant of the law is not an excuse for any offenc
 
 #### 26 Execution of sentence, process, or warrant
 
-(1) Every ministerial officer of any Court authorised to execute a lawful sentence, and every prison manager of any prison, and every person lawfully assisting any such ministerial officer or prison manager, is justified in executing the sentence.
+(1) Every ministerial officer of any court authorised to execute a lawful sentence, and every prison manager of any prison, and every person lawfully assisting any such ministerial officer or prison manager, is justified in executing the sentence.
 
-(2) Every ministerial officer of any Court duly authorised to execute any lawful process of the Court, whether of a civil or a criminal nature, and every person lawfully assisting him, is justified in executing it; and every prison manager required under the process to receive and detain any person is justified in receiving and detaining him.
+(2) Every ministerial officer of any court duly authorised to execute any lawful process of the court, whether of a civil or a criminal nature, and every person lawfully assisting him, is justified in executing it; and every prison manager required under the process to receive and detain any person is justified in receiving and detaining him.
 
-(3) Every one duly authorised to execute a lawful warrant issued by any Court or Justice or Community Magistrate or other person having jurisdiction to issue the warrant, and every person lawfully assisting him, is justified in executing the warrant; and every prison manager required under the warrant to receive and detain any person is justified in receiving and detaining him.
+(3) Every one duly authorised to execute a lawful warrant issued by any court or Justice or Community Magistrate or other person having jurisdiction to issue the warrant, and every person lawfully assisting him, is justified in executing the warrant; and every prison manager required under the warrant to receive and detain any person is justified in receiving and detaining him.
 
 1908 No 32 s 46
 
@@ -940,7 +962,7 @@ The fact that an offender is ignorant of the law is not an excuse for any offenc
 - Section 26(1): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 26(2): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 26(3): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 26 (3): amended, on 30 June 1998, by [section 2](../1998/79-crimes-amendment-act-no-2-1998.md#DLM428120) of the Crimes Amendment Act (No 2) 1998 (1998 No 79).
+- Section 26(3): amended, on 30 June 1998, by [section 2](../1998/79-crimes-amendment-act-no-2-1998.md#DLM428120) of the Crimes Amendment Act (No 2) 1998 (1998 No 79).
 
 </details>
 
@@ -948,10 +970,10 @@ The fact that an offender is ignorant of the law is not an excuse for any offenc
 
 #### 27 Execution of erroneous sentence or process
 
-If a sentence is passed or a process is issued by a Court having jurisdiction under any circumstances to pass such a sentence or issue such a process, or if a warrant is issued by a Court or person having jurisdiction under any circumstances to issue such a warrant, the sentence passed or process or warrant issued shall be sufficient to justify the execution of it by every officer, prison manager, or other person authorised to execute it, and by every person lawfully assisting him, notwithstanding that—
+If a sentence is passed or a process is issued by a court having jurisdiction under any circumstances to pass such a sentence or issue such a process, or if a warrant is issued by a court or person having jurisdiction under any circumstances to issue such a warrant, the sentence passed or process or warrant issued shall be sufficient to justify the execution of it by every officer, prison manager, or other person authorised to execute it, and by every person lawfully assisting him, notwithstanding that—
 
-- (a) the Court passing the sentence or issuing the process had no authority to pass that sentence or issue that process in the particular case; or
-- (b) the Court or other person issuing the warrant had no jurisdiction to issue it, or exceeded its or his jurisdiction in issuing it, in the particular case.
+- (a) the court passing the sentence or issuing the process had no authority to pass that sentence or issue that process in the particular case; or
+- (b) the court or other person issuing the warrant had no jurisdiction to issue it, or exceeded its or his jurisdiction in issuing it, in the particular case.
 
 1908 No 32 s 47
 
@@ -967,13 +989,13 @@ If a sentence is passed or a process is issued by a Court having jurisdiction un
 
 (1) Every officer, prison manager, or person executing any sentence, process, or warrant, and every person lawfully assisting him, shall be protected from criminal responsibility if—
 
-- (a) he acts in good faith under the belief that the sentence or process was that of a Court having jurisdiction, or, as the case may be, that the warrant was that of a Court, Justice, Community Magistrate, or other person having authority to issue warrants; and
-- (b) it is proved that the person passing the sentence or issuing the process acted as such a Court under colour of having some appointment or commission lawfully authorising him to act as such a Court, or, as the case may require, that the person issuing the warrant acted as a Justice, Community Magistrate, or other person having authority to do so.
+- (a) he acts in good faith under the belief that the sentence or process was that of a court having jurisdiction, or, as the case may be, that the warrant was that of a court, Justice, Community Magistrate, or other person having authority to issue warrants; and
+- (b) it is proved that the person passing the sentence or issuing the process acted as such a court under colour of having some appointment or commission lawfully authorising him to act as such a court, or, as the case may require, that the person issuing the warrant acted as a Justice, Community Magistrate, or other person having authority to do so.
 
 (2) This section shall apply notwithstanding that, in fact,—
 
 - (a) any such appointment or commission as aforesaid did not exist or had expired; or
-- (b) the Court or the person passing the sentence or issuing the process was not the Court or the person authorised by the appointment or commission to act; or
+- (b) the court or the person passing the sentence or issuing the process was not the court or the person authorised by the appointment or commission to act; or
 - (c) the person issuing the warrant was not duly authorised to issue it.
 
 1908 No 32 s 48
@@ -981,8 +1003,8 @@ If a sentence is passed or a process is issued by a Court having jurisdiction un
 <details><summary>Amendment history</summary>
 
 - Section 28(1): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 28(1)(a): amended, on 30 June 1998, by [section 2](../1998/79-crimes-amendment-act-no-2-1998.md#DLM428120) of the Crimes Amendment Act (No 2) 1998 (1998 No 79).
-- Section 28(1)(b): amended, on 30 June 1998, by [section 2](../1998/79-crimes-amendment-act-no-2-1998.md#DLM428120) of the Crimes Amendment Act (No 2) 1998 (1998 No 79).
+- Section 28(1)(a): amended, on 30 June 1998, by [section 3(a)](../1998/79-crimes-amendment-act-no-2-1998.md#DLM428121) of the Crimes Amendment Act (No 2) 1998 (1998 No 79).
+- Section 28(1)(b): amended, on 30 June 1998, by [section 3(b)](../1998/79-crimes-amendment-act-no-2-1998.md#DLM428121) of the Crimes Amendment Act (No 2) 1998 (1998 No 79).
 
 </details>
 
@@ -1018,7 +1040,7 @@ If a sentence is passed or a process is issued by a Court having jurisdiction un
 
 #### 31 Arrest by constable pursuant to statutory powers
 
-Every constable is justified in arresting any person without warrant in accordance with the provisions of [section 315](#DLM331230) of this Act or in accordance with any other enactment conferring on him a power so to arrest.
+Every constable is justified in arresting any person without warrant in accordance with the provisions of [section 315](#DLM331230) or in accordance with any other enactment conferring on him a power so to arrest.
 
 1908 No 32 ss 56, 57(2)
 
@@ -1097,7 +1119,7 @@ Where any offence against this Act has been committed, every one who believes, o
 
 Where any person is justified, or protected from criminal responsibility, in executing or assisting to execute any sentence, warrant, or process, or in making or assisting to make any arrest, that justification or protection shall extend and apply to the use by him of such force as may be necessary to overcome any force used in resisting such execution or arrest, unless the sentence, warrant, or process can be executed or the arrest made by reasonable means in a less violent manner:
 
-Provided that, except in the case of a constable or a person called upon by a constable to assist him, this section shall not apply where the force used is intended or likely to cause death or grievous bodily harm.
+provided that, except in the case of a constable or a person called upon by a constable to assist him, this section shall not apply where the force used is intended or likely to cause death or grievous bodily harm.
 
 1908 No 32 s 60
 
@@ -1112,9 +1134,9 @@ Provided that, except in the case of a constable or a person called upon by a co
 
 unless in any such case the escape or rescue can be prevented by reasonable means in a less violent manner:
 
-Provided that, except in the case of a constable or a person called upon by a constable to assist him, this subsection shall not apply where the force used is intended or likely to cause death or grievous bodily harm.
+provided that, except in the case of a constable or a person called upon by a constable to assist him, this subsection shall not apply where the force used is intended or likely to cause death or grievous bodily harm.
 
-(2) Where any prisoner of a prison is attempting to escape from lawful custody, or is fleeing after having escaped therefrom, every constable, and every person called upon by a constable to assist him, is justified in using such force as may be necessary to prevent the escape of or to recapture the prisoner, unless in any case the escape can be prevented or the recapture effected by reasonable means in a less violent manner.
+(2) Where any prisoner of a prison is attempting to escape from lawful custody, or is fleeing after having escaped therefrom, every constable, and every person called upon by a constable to assist him, is justified in using such force as may be necessary to prevent the escape of or to recapture the prisoner, unless in any such case the escape can be prevented or the recapture effected by reasonable means in a less violent manner.
 
 1908 No 32 ss 62, 63, 64, 65
 
@@ -1140,7 +1162,7 @@ Every one is justified in using such force as may be reasonably necessary in ord
 
 (1) Every one who witnesses a breach of the peace is justified in interfering to prevent its continuance or renewal, and may detain any person committing it, in order to give him into the custody of a constable:
 
-Provided that the person interfering shall use no more force than is reasonably necessary for preventing the continuance or renewal of the breach of the peace, or than is reasonably proportionate to the danger to be apprehended from its continuance or renewal.
+provided that the person interfering shall use no more force than is reasonably necessary for preventing the continuance or renewal of the breach of the peace, or than is reasonably proportionate to the danger to be apprehended from its continuance or renewal.
 
 (2) Every constable who witnesses a breach of the peace, and every person lawfully assisting him, is justified in arresting any one whom he finds committing it.
 
@@ -1160,19 +1182,31 @@ Every one is justified in using such force as is necessary to suppress a riot, i
 
 #### 44 Suppression of riot by Police
 
-The senior member of the Police for the time being acting at the place of any riot is justified in using and ordering to be used, and every constable is justified in using, such force as he believes, in good faith and on reasonable and probable grounds, to be necessary to suppress the riot, not being disproportionate to the danger which he believes, on reasonable and probable grounds, is to be apprehended from the continuance of the riot.
+The senior constable for the time being acting at the place of any riot is justified in using and ordering to be used, and every constable is justified in using, such force as he believes, in good faith and on reasonable and probable grounds, to be necessary to suppress the riot, not being disproportionate to the danger which he believes, on reasonable and probable grounds, is to be apprehended from the continuance of the riot.
 
 1908 No 32 s 68
+
+<details><summary>Amendment history</summary>
+
+- Section 44: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM328264"></a>
 
 #### 45 Suppression of riot by persons acting under lawful orders
 
-(1) Every one, whether a member of the New Zealand forces or not, acting in good faith in obedience to orders for the suppression of any riot given by the senior member of the Police for the time being acting at the place of the riot is justified in obeying the orders so given, unless those orders are manifestly unlawful; and is protected from criminal responsibility for using such force as he believes, on reasonable and probable grounds, to be necessary for carrying those orders into effect.
+(1) Every one, whether a member of the New Zealand forces or not, acting in good faith in obedience to orders for the suppression of any riot given by the senior constable for the time being acting at the place of the riot is justified in obeying the orders so given, unless those orders are manifestly unlawful; and is protected from criminal responsibility for using such force as he believes, on reasonable and probable grounds, to be necessary for carrying those orders into effect.
 
 (2) It is a question of law whether any particular order is manifestly unlawful or not.
 
 1908 No 32 s 69
+
+<details><summary>Amendment history</summary>
+
+- Section 45(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM328265"></a>
 
@@ -1298,7 +1332,7 @@ Every one is justified in using, in the defence of himself or another, such forc
 
 Every one in peaceable possession of a dwellinghouse, and every one lawfully assisting him or acting by his authority, is justified in using such force as is necessary to prevent the forcible breaking and entering of the dwellinghouse by any person if he believes, on reasonable and probable grounds, that there is no lawful justification for the breaking and entering.
 
-1908 No 32 ss 80, 81; Criminal Code (1954), s 40 (Canada)
+1908 No 32 ss 80, 81; Criminal Code (1954) s 40 (Canada)
 
 <a id="DLM328284"></a>
 
@@ -1343,7 +1377,7 @@ Every one in peaceable possession of a dwellinghouse, and every one lawfully ass
 
 Every one lawfully entitled to enter on any land for the exercise of any right of way or other easement or profit is justified in peaceably entering on the land for the purpose of exercising that right of way, easement, or profit:
 
-Provided that if any one so entering has notice that his right to use that way or easement, or to take that profit, is disputed by the person in possession of the land, an assault committed by that person, or by any person acting under his authority, for the purpose of making the person entering desist from entry, shall be deemed to be provoked by the person entering.
+provided that if any one so entering has notice that his right to use that way or easement, or to take that profit, is disputed by the person in possession of the land, an assault committed by that person, or by any person acting under his authority, for the purpose of making the person entering desist from entry, shall be deemed to be provoked by the person entering.
 
 1908 No 32 s 84
 
@@ -1400,7 +1434,7 @@ Every one is protected from criminal responsibility for performing with reasonab
 
 (1) Every one is protected from criminal responsibility for performing with reasonable care and skill any surgical operation upon any person if the operation is performed with the consent of that person, or of any person lawfully entitled to consent on his behalf to the operation, and for a lawful purpose.
 
-(2) Without limiting the term **lawful purpose** in subsection (1) of this section, a surgical operation that is performed for the purpose of rendering the patient sterile is performed for a lawful purpose.
+(2) Without limiting the term **lawful purpose** in subsection (1), a surgical operation that is performed for the purpose of rendering the patient sterile is performed for a lawful purpose.
 
 <details><summary>Amendment history</summary>
 
@@ -1497,13 +1531,13 @@ A person is capable of conspiring with his or her spouse or civil union partner 
 
 #### 69 Party to any other crime outside New Zealand
 
-(1) Every one is liable to imprisonment for a term not exceeding 14 years who, in New Zealand, aids, incites, counsels, or procures the doing or omission outside New Zealand, by any person not owing allegiance to Her Majesty the Queen in right of New Zealand, of any act which, if done or omitted outside New Zealand by a person owing such allegiance, would be any of the crimes of treason, inciting to mutiny, or espionage, as specified in [sections 73](#DLM328520), [77](#DLM328525), and [78](#DLM328526) of this Act.
+(1) Every one is liable to imprisonment for a term not exceeding 14 years who, in New Zealand, aids, incites, counsels, or procures the doing or omission outside New Zealand, by any person not owing allegiance to Her Majesty the Queen in right of New Zealand, of any act which, if done or omitted outside New Zealand by a person owing such allegiance, would be any of the crimes of treason, inciting to mutiny, or espionage, as specified in [sections 73](#DLM328520), [77](#DLM328525), and [78](#DLM328526).
 
 (2) Every one is liable to imprisonment for a term not exceeding 10 years who, in New Zealand, incites, counsels, or attempts to procure the doing or omission outside New Zealand of any act which, if done or omitted in New Zealand, would be any such crime as aforesaid, when that act is not in fact done or omitted.
 
 (3) Every one who, in New Zealand, aids, incites, counsels, or procures the doing or omission outside New Zealand of any act (not being an act to which the foregoing provisions of this section apply) which, if done or omitted in New Zealand, would be a crime other than murder, is liable to imprisonment for a term not exceeding that prescribed for the crime, or 7 years, whichever is the less:
 
-Provided that it shall be a defence to a charge under this subsection to prove that the doing or omission of the act to which the charge relates was not an offence under the law of the place where it was, or was to be, done or omitted.
+provided that it shall be a defence to a charge under this subsection to prove that the doing or omission of the act to which the charge relates was not an offence under the law of the place where it was, or was to be, done or omitted.
 
 (4) Except as otherwise provided in this Act, no one shall be convicted of inciting, counselling, or attempting to procure in New Zealand the doing or omission of an act outside New Zealand when that act is not in fact done or omitted.
 
@@ -1534,7 +1568,7 @@ Provided that it shall be a defence to a charge under this subsection to prove t
 
 (2) No person whose spouse or civil union partner has been a party to an offence becomes an accessory after the fact to that offence by doing any act to which this section applies in order to enable the spouse or civil union partner, or the spouse, civil union partner, and any other person who has been a party to the offence, to escape after arrest or to avoid arrest or conviction.
 
-1908 No 32 s 92; Criminal Code (1954), s 23 (Canada)
+1908 No 32 s 92; Criminal Code (1954) s 23 (Canada)
 
 <details><summary>Amendment history</summary>
 
@@ -1573,13 +1607,13 @@ Every one owing allegiance to Her Majesty the Queen in right of New Zealand comm
 - (e) uses force for the purpose of overthrowing the Government of New Zealand; or
 - (f) conspires with any person to do anything mentioned in this section.
 
-1908 No 32 s 94; Criminal Code (1954), s 46 (Canada)
+1908 No 32 s 94; Criminal Code (1954) s 46 (Canada)
 
 <a id="DLM328521"></a>
 
 #### 74 Punishment for treason or attempted treason
 
-(1) Except as otherwise provided in this Act, every one who commits treason within the meaning of any of the provisions of paragraphs (a) to (e) of [section 73](#DLM328520) of this Act shall upon conviction be sentenced to imprisonment for life.
+(1) Except as otherwise provided in this Act, every one who commits treason within the meaning of any of the provisions of paragraphs (a) to (e) of [section 73](#DLM328520) shall upon conviction be sentenced to imprisonment for life.
 
 (2) Every one is liable to imprisonment for a term not exceeding 14 years who commits treason within the meaning of paragraph (f) of the said [section 73](#DLM328520).
 
@@ -1597,11 +1631,11 @@ Every one owing allegiance to Her Majesty the Queen in right of New Zealand comm
 
 #### 75 Evidence of treason
 
-(1) No one shall be convicted of treason on the evidence of one witness only, unless the evidence of that witness is corroborated in some material particular by evidence implicating the accused.
+(1) No one shall be convicted of treason on the evidence of 1 witness only, unless the evidence of that witness is corroborated in some material particular by evidence implicating the accused.
 
-(2) Nothing in subsection (1) of this section shall apply to treason within the meaning of paragraph (a) of [section 73](#DLM328520) of this Act.
+(2) Nothing in subsection (1) shall apply to treason within the meaning of paragraph (a) of [section 73](#DLM328520).
 
-1908 No 32 s 96(1); Criminal Code (1954), s 47(2) (Canada)
+1908 No 32 s 96(1); Criminal Code (1954) s 47(2) (Canada)
 
 <a id="DLM328524"></a>
 
@@ -1641,7 +1675,7 @@ Every one is liable to imprisonment for a term not exceeding 14 years who, being
   - (vi) records any sound or image; or
   - (vii) delivers any object to any person,—
 
-if the communication or delivery or intended communication or intended delivery under paragraph (a) or paragraph (b) of this section is likely to prejudice the security or defence of New Zealand.
+if the communication or delivery or intended communication or intended delivery under paragraph (a) or paragraph (b) is likely to prejudice the security or defence of New Zealand.
 
 <details><summary>Amendment history</summary>
 
@@ -1667,41 +1701,41 @@ if the communication or delivery or intended communication or intended delivery 
 
 (2) In this section,—
 
-**Department** means a Government Department named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 to the Ombudsmen Act 1975
+**department** means a government department named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 to the Ombudsmen Act 1975
 
 **object** means any object which—
 
-- (a) a Department; or
+- (a) a department; or
 - (b) a Minister of the Crown in his official capacity; or
 - (c) an organisation; or
-- (d) an officer or employee of any Department or organisation in his capacity as such an officer or employee or in his capacity as a statutory officer; or
-- (e) an independent contractor engaged by any Department or Minister of the Crown or organisation in his capacity as such contractor; or
-- (f) a branch or post, outside New Zealand, of a Department or organisation; or
+- (d) an officer or employee of any department or organisation in his capacity as such an officer or employee or in his capacity as a statutory officer; or
+- (e) an independent contractor engaged by any department or Minister of the Crown or organisation in his capacity as such contractor; or
+- (f) a branch or post, outside New Zealand, of a department or organisation; or
 - (g) an unincorporated body (being a board, council, committee, subcommittee, or other body)—
-  - (i) which is established for the purpose of assisting or advising, or performing functions connected with, any Department or Minister of the Crown or organisation; and
-  - (ii) which is so established in accordance with the provisions of any enactment or by any Department or Minister of the Crown or organisation,—
+  - (i) which is established for the purpose of assisting or advising, or performing functions connected with, any department or Minister of the Crown or organisation; and
+  - (ii) which is so established in accordance with the provisions of any enactment or by any department or Minister of the Crown or organisation,—
 
-  is entitled to have in its or his possession by virtue of its or his rights as the owner, hirer, lessee, bailee, or custodian of that object:
+is entitled to have in its or his possession by virtue of its or his rights as the owner, hirer, lessee, bailee, or custodian of that object
 
 **official information**—
 
 - (a) means any information held by—
-  - (i) a Department; or
+  - (i) a department; or
   - (ii) a Minister of the Crown in his official capacity; or
   - (iii) an organisation; or
-  - (iv) an officer or employee of any Department or organisation in his capacity as such an officer or employee or in his capacity as a statutory officer; or
-  - (v) an independent contractor engaged by any Department or Minister of the Crown or organisation in his capacity as such contractor; and
+  - (iv) an officer or employee of any department or organisation in his capacity as such an officer or employee or in his capacity as a statutory officer; or
+  - (v) an independent contractor engaged by any department or Minister of the Crown or organisation in his capacity as such contractor; and
 - (b) includes any information held outside New Zealand by any branch or post of—
-  - (i) a Department; or
+  - (i) a department; or
   - (ii) an organisation; and
 - (c) includes any information held by an unincorporated body (being a board, council, committee, subcommittee, or other body)—
-  - (i) which is established for the purpose of assisting or advising, or performing functions connected with, any Department or Minister of the Crown or organisation; and
-  - (ii) which is so established in accordance with the provisions of any enactment or by any Department or Minister of the Crown or organisation:
+  - (i) which is established for the purpose of assisting or advising, or performing functions connected with, any department or Minister of the Crown or organisation; and
+  - (ii) which is so established in accordance with the provisions of any enactment or by any department or Minister of the Crown or organisation
 
 **organisation** means—
 
-- (a) an organisation named in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 to the Ombudsmen Act 1975:
-- (b) an organisation named in [Schedule 1](../1982/156-official-information-act-1982.md#DLM65921) to the Official Information Act 1982:
+- (a) an organisation named in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the Ombudsmen Act 1975:
+- (b) an organisation named in [Schedule 1](../1982/156-official-information-act-1982.md#DLM65921) of the Official Information Act 1982
 
 **statutory officer** means a person—
 
@@ -1720,15 +1754,15 @@ if the communication or delivery or intended communication or intended delivery 
 
 (1) No information shall be laid against any person for—
 
-- (a) an offence against [section 78](#DLM328526) or [78A(1)](#DLM328528) of this Act; or
-- (b) the offence of conspiring to commit an offence against [section 78](#DLM328526) or [section 78A(1)](#DLM328528) of this Act; or
-- (c) the offence of attempting to commit an offence against [section 78](#DLM328526) or [section 78A(1)](#DLM328528) of this Act,—
+- (a) an offence against [section 78](#DLM328526) or [section 78A(1)](#DLM328528); or
+- (b) the offence of conspiring to commit an offence against [section 78](#DLM328526) or [section 78A(1)](#DLM328528); or
+- (c) the offence of attempting to commit an offence against [section 78](#DLM328526) or [section 78A(1)](#DLM328528),—
 
 except with the consent of the Attorney-General:
 
-Provided that a person alleged to have committed any offence mentioned in this subsection may be arrested, or a warrant for his arrest may be issued and executed, and any such person may be remanded in custody or on bail, notwithstanding that the consent of the Attorney-General to the laying of an information for the offence has not been obtained, but no further or other proceedings shall be taken until that consent has been obtained.
+provided that a person alleged to have committed any offence mentioned in this subsection may be arrested, or a warrant for his arrest may be issued and executed, and any such person may be remanded in custody or on bail, notwithstanding that the consent of the Attorney-General to the laying of an information for the offence has not been obtained, but no further or other proceedings shall be taken until that consent has been obtained.
 
-(2) The Attorney-General may, before deciding whether or not to give his consent under subsection (1) of this section, make such inquiries as he thinks fit.
+(2) The Attorney-General may, before deciding whether or not to give his consent under subsection (1), make such inquiries as he thinks fit.
 
 <details><summary>Amendment history</summary>
 
@@ -1742,17 +1776,17 @@ Provided that a person alleged to have committed any offence mentioned in this s
 
 (1) It is a question of law, in the case of—
 
-- (a) an offence against [section 78](#DLM328526) or [section 78A(1)(a)](#DLM328528) of this Act; or
-- (b) the offence of conspiring to commit an offence against [section 78](#DLM328526) or [section 78A(1)(a)](#DLM328528) of this Act; or
-- (c) the offence of attempting to commit an offence against [section 78](#DLM328526) or [section 78A(1)(a)](#DLM328528) of this Act,—
+- (a) an offence against [section 78](#DLM328526) or [section 78A(1)(a)](#DLM328528); or
+- (b) the offence of conspiring to commit an offence against [section 78](#DLM328526) or [section 78A(1)(a)](#DLM328528); or
+- (c) the offence of attempting to commit an offence against [section 78](#DLM328526) or [section 78A(1)(a)](#DLM328528),—
 
 whether the communication or delivery or intended communication or intended delivery was or would have been, at the time of the alleged offence, likely to have prejudiced the security or defence of New Zealand.
 
 (2) It is a question of law, in the case of,—
 
-- (a) an offence against [section 78A(1)(b)](#DLM328528) or (c) of this Act; or
-- (b) the offence of conspiring to commit an offence against [section 78A(1)(b)](#DLM328528) or (c) of this Act; or
-- (c) the offence of attempting to commit an offence against [section 78A(1)(b)](#DLM328528) or (c) of this Act,—
+- (a) an offence against [section 78A(1)(b) or (c)](#DLM328528); or
+- (b) the offence of conspiring to commit an offence against [section 78A(1)(b) or (c)](#DLM328528); or
+- (c) the offence of attempting to commit an offence against [section 78A(1)(b) or (c)](#DLM328528),—
 
 whether the document would, by its unauthorised disclosure at the time of the alleged offence, have been likely to have prejudiced or to have prejudiced seriously, as the case may require, the security or defence of New Zealand.
 
@@ -1768,23 +1802,27 @@ whether the document would, by its unauthorised disclosure at the time of the al
 
 #### 78D Search without warrant
 
-(1) Where a commissioned officer of the Police is satisfied that there is reasonable ground for believing—
+(1) Where a constable who is of or above the level of position of inspector is satisfied that there is reasonable ground for believing—
 
 - (a) that there is in any building, aircraft, ship, hovercraft, carriage, vehicle, box, receptacle, premises, or place—
-  - (i) any thing upon or in respect of which an offence against [section 78](#DLM328526) of this Act has been or is suspected of having been committed; or
+  - (i) any thing upon or in respect of which an offence against [section 78](#DLM328526) has been or is suspected of having been committed; or
   - (ii) any thing which there is reasonable ground to believe will be evidence as to the commission of any such offence; or
   - (iii) any thing which there is reasonable ground to believe is intended to be used for the purpose of committing any such offence; and
 - (b) that the case is one of great emergency and that immediate action is necessary,—
 
-he may by a written order signed by him give to any member of the Police the like authority that may be given by a search warrant issued under [section 198](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the Summary Proceedings Act 1957, and the provisions of that section shall apply accordingly with all necessary modifications.
+he may by a written order signed by him give to any constable the like authority that may be given by a search warrant issued under [section 198](../1957/87-summary-proceedings-act-1957.md#DLM314010) of the Summary Proceedings Act 1957, and the provisions of that section shall apply accordingly with all necessary modifications.
 
-(2) Every member of the Police exercising the authority conferred by an order made under subsection (1) of this section shall identify himself to any person in or on the building, aircraft, ship, hovercraft, carriage, vehicle, premises, or place who questions his right to enter and search it, and shall also tell such person that the search is being made pursuant to that subsection. He shall also, if not in uniform and if so required, produce evidence that he is a member of the Police.
+(2) Every constable exercising the authority conferred by an order made under subsection (1) shall identify himself to any person in or on the building, aircraft, ship, hovercraft, carriage, vehicle, premises, or place who questions his right to enter and search it, and shall also tell such person that the search is being made pursuant to that subsection. He shall also, if not in uniform and if so required, produce evidence that he is a constable.
 
-(3) Any commissioned officer of Police who exercises the power conferred by subsection (1) of this section shall, within 3 days after the day on which he exercises the power, furnish to the Commissioner of Police a written report on the exercise of the power and the circumstances in which it came to be exercised.
+(3) Any constable who is of or above the level of position of inspector who exercises the power conferred by subsection (1) shall, within 3 days after the day on which he exercises the power, furnish to the Commissioner of Police a written report on the exercise of the power and the circumstances in which it came to be exercised.
 
 <details><summary>Amendment history</summary>
 
 - Section 78D: inserted, on 1 July 1983, by section 2(1) of the Crimes Amendment Act (No 2) 1982 (1982 No 157).
+- Section 78D(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 78D(1): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 78D(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 78D(3): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -1799,7 +1837,7 @@ he may by a written order signed by him give to any member of the Police the lik
 
 (2) No person shall be convicted of an offence against this section by reason only of the fact that he takes part in any strike or lockout.
 
-Criminal Code (1954), s 52 (Canada)
+Criminal Code (1954) s 52 (Canada)
 
 ### Offence of oath to commit offence
 
@@ -1894,13 +1932,13 @@ Criminal Code (1954), s 52 (Canada)
 - (a) will use violence against persons or property in that neighbourhood or elsewhere; or
 - (b) will, by that assembly, needlessly and without reasonable cause provoke other persons to use violence against persons or property in that neighbourhood:
 
-  Provided that no one shall be deemed to provoke other persons needlessly and without reasonable cause by doing or saying anything that he is lawfully entitled to do or say.
+provided that no one shall be deemed to provoke other persons needlessly and without reasonable cause by doing or saying anything that he is lawfully entitled to do or say.
 
 (2) Persons lawfully assembled may become an unlawful assembly if, with a common purpose, they conduct themselves in such a manner that their assembling would have been unlawful if they had assembled in that manner for that purpose.
 
-(3) An assembly of 3 or more persons for the purpose of protecting the house of any one of their number against persons threatening to break and enter that house in order to commit a crime therein is not unlawful.
+(3) An assembly of 3 or more persons for the purpose of protecting the house of any 1 of their number against persons threatening to break and enter that house in order to commit a crime therein is not unlawful.
 
-(4) Every member of an unlawful assembly is liable to imprisonment for a term not exceeding one year.
+(4) Every member of an unlawful assembly is liable to imprisonment for a term not exceeding 1 year.
 
 1908 No 32 s 101
 
@@ -1956,8 +1994,6 @@ Criminal Code (1954), s 52 (Canada)
 
 Every one is liable to imprisonment for a term not exceeding 7 years who, being a member of a riot, unlawfully damages any property.
 
-1908 No 32 ss 106, 107(1)
-
 <details><summary>Amendment history</summary>
 
 - Section 90: substituted, on 12 March 1987, by section 4 of the Crimes Amendment Act 1987 (1987 No 1).
@@ -1974,7 +2010,7 @@ Every one is liable to imprisonment for a term not exceeding 7 years who, being 
 
 (3) Whether there was actual possession, or claim of right, is a question of fact.
 
-(4) Every one who commits forcible entry or forcible detainer is liable to imprisonment for a term not exceeding one year.
+(4) Every one who commits forcible entry or forcible detainer is liable to imprisonment for a term not exceeding 1 year.
 
 1908 No 32 s 111
 
@@ -2016,7 +2052,7 @@ Every one is liable to imprisonment for a term not exceeding 7 years who, being 
   - (v) imprisons or restrains the master or commander of any ship; or
   - (vi) makes or endeavours to make a revolt in the ship.
 
-(2) Subsection (1) of this section shall extend and apply to aircraft as it applies to ships; and for the purposes of this subsection any reference in subsection (1) of this section to the master or commander of any ship shall be read as a reference to the pilot in command of an aircraft.
+(2) Subsection (1) shall extend and apply to aircraft as it applies to ships; and for the purposes of this subsection any reference in subsection (1) to the master or commander of any ship shall be read as a reference to the pilot in command of an aircraft.
 
 1908 No 32 s 122
 
@@ -2072,11 +2108,11 @@ Every one is liable to imprisonment for a term not exceeding 7 years who, within
 
 **debt-bondage** means the status or condition arising from a pledge by a debtor of his personal services, or of the personal services of any person under his control, as security for a debt, if the value of those services, as reasonably assessed, is not applied towards the liquidation of the debt or if the length and nature of those services are not limited and defined
 
-**serfdom** means the status or condition of a tenant who is by any law, custom, or agreement bound to live and labour on land belonging to another person and to render some determinate service to that other person, whether for reward or not, and who is not free to change that status or condition.
+**serfdom** means the status or condition of a tenant who is by any law, custom, or agreement bound to live and labour on land belonging to another person and to render some determinate service to that other person, whether for reward or not, and who is not free to change that status or condition
 
 **slave** includes, without limitation, a person subject to debt-bondage or serfdom.
 
-Slave Trade Act 1824, ss 2, 3, 10 (UK); Slave Trade Act 1843, s 1 (UK)
+Slave Trade Act 1824 ss 2, 3, 10 (UK); Slave Trade Act 1843 s 1 (UK)
 
 <details><summary>Amendment history</summary>
 
@@ -2209,17 +2245,17 @@ In [sections 98C to 98F](#DLM328720), unless the context otherwise requires,—
 
 **act of deception** includes fraudulent action
 
-**arranges for an unauthorised migrant to be brought to a state** includes—
+**arranges for an unauthorised migrant to be brought to a State** includes—
 
-- (a) organises or procures the bringing to a state:
-- (b) recruits for bringing to a state:
-- (c) carries to a state
+- (a) organises or procures the bringing to a State:
+- (b) recruits for bringing to a State:
+- (c) carries to a State
 
-**arranges for an unauthorised migrant to enter a state** includes—
+**arranges for an unauthorised migrant to enter a State** includes—
 
-- (a) organises or procures the entry into a state:
-- (b) recruits for entry into a state:
-- (c) carries into a state
+- (a) organises or procures the entry into a State:
+- (b) recruits for entry into a State:
+- (c) carries into a State
 
 **document** includes a thing that is or is intended to be—
 
@@ -2232,7 +2268,7 @@ In [sections 98C to 98F](#DLM328720), unless the context otherwise requires,—
 - (b) sexually mistreating the person:
 - (c) causing harm to the person's reputation, status, or prospects
 
-**unauthorised migrant**, in relation to a state, means a person who is neither a citizen of the state nor in possession of all the documents required by or under the law of the state for the person's lawful entry into the state.
+**unauthorised migrant**, in relation to a State, means a person who is neither a citizen of the State nor in possession of all the documents required by or under the law of the State for the person's lawful entry into the State.
 
 <details><summary>Amendment history</summary>
 
@@ -2245,24 +2281,24 @@ In [sections 98C to 98F](#DLM328720), unless the context otherwise requires,—
 
 #### 98C Smuggling migrants
 
-(1) Every one is liable to the penalty stated in subsection (3) who arranges for an unauthorised migrant to enter New Zealand or any other state, if he or she—
+(1) Every one is liable to the penalty stated in subsection (3) who arranges for an unauthorised migrant to enter New Zealand or any other State, if he or she—
 
 - (a) does so for a material benefit; and
 - (b) either knows that the person is, or is reckless as to whether the person is, an unauthorised migrant.
 
-(2) Every one is liable to the penalty stated in subsection (3) who arranges for an unauthorised migrant to be brought to New Zealand or any other state, if he or she—
+(2) Every one is liable to the penalty stated in subsection (3) who arranges for an unauthorised migrant to be brought to New Zealand or any other State, if he or she—
 
 - (a) does so for a material benefit; and
 - (b) either knows that the person is, or is reckless as to whether the person is, an unauthorised migrant; and
 - (c) either—
-  - (i) knows that the person intends to try to enter the state; or
-  - (ii) is reckless as to whether the person intends to try to enter the state.
+  - (i) knows that the person intends to try to enter the State; or
+  - (ii) is reckless as to whether the person intends to try to enter the State.
 
 (3) The penalty is imprisonment for a term not exceeding 20 years, a fine not exceeding $500,000, or both.
 
-(4) Proceedings may be brought under subsection (1) even if the unauthorised migrant did not in fact enter the state concerned.
+(4) Proceedings may be brought under subsection (1) even if the unauthorised migrant did not in fact enter the State concerned.
 
-(5) Proceedings may be brought under subsection (2) even if the unauthorised migrant was not in fact brought to the state concerned.
+(5) Proceedings may be brought under subsection (2) even if the unauthorised migrant was not in fact brought to the State concerned.
 
 <details><summary>Amendment history</summary>
 
@@ -2276,17 +2312,17 @@ In [sections 98C to 98F](#DLM328720), unless the context otherwise requires,—
 
 (1) Every one is liable to the penalty stated in subsection (2) who—
 
-- (a) arranges the entry of a person into New Zealand or any other state by one or more acts of coercion against the person, one or more acts of deception of the person, or both; or
-- (b) arranges, organises, or procures the reception, concealment, or harbouring in New Zealand or any other state of a person, knowing that the person's entry into New Zealand or that state was arranged by one or more acts of coercion against the person, one or more acts of deception of the person, or both.
+- (a) arranges the entry of a person into New Zealand or any other State by 1 or more acts of coercion against the person, 1 or more acts of deception of the person, or both; or
+- (b) arranges, organises, or procures the reception, concealment, or harbouring in New Zealand or any other State of a person, knowing that the person's entry into New Zealand or that State was arranged by 1 or more acts of coercion against the person, 1 or more acts of deception of the person, or both.
 
 (2) The penalty is imprisonment for a term not exceeding 20 years, a fine not exceeding $500,000, or both.
 
 (3) Proceedings may be brought under this section even if the person coerced or deceived—
 
-- (a) did not in fact enter the state concerned; or (as the case may be)
-- (b) was not in fact received, concealed, or harboured in the state concerned.
+- (a) did not in fact enter the State concerned; or (as the case may be)
+- (b) was not in fact received, concealed, or harboured in the State concerned.
 
-(4) Proceedings may be brought under this section even if parts of the process by which the person coerced or deceived was brought or came to or towards the state concerned were accomplished without an act of coercion or deception.
+(4) Proceedings may be brought under this section even if parts of the process by which the person coerced or deceived was brought or came to or towards the State concerned were accomplished without an act of coercion or deception.
 
 <details><summary>Amendment history</summary>
 
@@ -2345,26 +2381,25 @@ In [sections 98C to 98F](#DLM328720), unless the context otherwise requires,—
 
 #### 99 Interpretation
 
-In this part of this Act, unless the context otherwise requires,—
+In this Part, unless the context otherwise requires,—
 
 **bribe** means any money, valuable consideration, office, or employment, or any benefit, whether direct or indirect
 
-**judicial officer** means a Judge of any Court, or a District Court Judge, Coroner, Justice of the Peace, or Community Magistrate, or any other person holding any judicial office, or any person who is a member of any tribunal authorised by law to take evidence on oath
+**judicial officer** means a Judge of any court, or a District Court Judge, Coroner, Justice of the Peace, or Community Magistrate, or any other person holding any judicial office, or any person who is a member of any tribunal authorised by law to take evidence on oath
 
 **law enforcement officer** means any constable, or any person employed in the detection or prosecution or punishment of offenders
 
-**Official** means any person in the service of Her Majesty in right of New Zealand (whether that service is honorary or not, and whether it is within or outside New Zealand), or any member or employee of any local authority or public body, or any person employed in the Education service within the meaning of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+**official** means any person in the service of Her Majesty in right of New Zealand (whether that service is honorary or not, and whether it is within or outside New Zealand), or any member or employee of any local authority or public body, or any person employed in the education service within the meaning of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+
+1908 No 32 ss 126, 127
 
 <details><summary>Amendment history</summary>
 
-- Section 99 **judicial officer**amended, on 30 June 1998, by [section 4](../1998/79-crimes-amendment-act-no-2-1998.md#DLM428122) of the Crimes Amendment Act (No 2) 1998 (1998 No 79).
+- Section 99 **judicial officer**: amended, on 30 June 1998, by [section 4](../1998/79-crimes-amendment-act-no-2-1998.md#DLM428122) of the Crimes Amendment Act (No 2) 1998 (1998 No 79).
 - Section 99 **judicial officer**: amended, on 1 April 1980, pursuant to [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 99 **Official**: amended, on 3 May 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/8-state-sector-amendment-act-1997.md) of the State Sector Amendment Act 1997 (1997 No 8).
-- Section 99 **Official**: amended, on 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) of the Government Superannuation Fund Amendment Act 1976.
+- Section 99 **official**: amended, on 3 May 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/8-state-sector-amendment-act-1997.md) of the State Sector Amendment Act 1997 (1997 No 8).
 
 </details>
-
-1908 No 32 ss 126, 127
 
 <a id="DLM328743"></a>
 
@@ -2372,7 +2407,7 @@ In this part of this Act, unless the context otherwise requires,—
 
 (1) Every judicial officer is liable to imprisonment for a term not exceeding 14 years who corruptly accepts or obtains, or agrees or offers to accept or attempts to obtain, any bribe for himself or any other person in respect of any act done or omitted, or to be done or omitted, by him in his judicial capacity.
 
-(2) Every judicial officer, and every Registrar or Deputy Registrar of any Court, is liable to imprisonment for a term not exceeding 7 years who corruptly accepts or obtains, or agrees or offers to accept or attempts to obtain, any bribe for himself or any other person in respect of any act done or omitted, or to be done or omitted, by him in his official capacity, not being an act or omission to which subsection (1) of this section applies.
+(2) Every judicial officer, and every Registrar or Deputy Registrar of any court, is liable to imprisonment for a term not exceeding 7 years who corruptly accepts or obtains, or agrees or offers to accept or attempts to obtain, any bribe for himself or any other person in respect of any act done or omitted, or to be done or omitted, by him in his official capacity, not being an act or omission to which subsection (1) applies.
 
 1908 No 32 ss 126(a), 127(a)
 
@@ -2382,7 +2417,7 @@ In this part of this Act, unless the context otherwise requires,—
 
 (1) Every one is liable to imprisonment for a term not exceeding 7 years who corruptly gives or offers or agrees to give any bribe to any person with intent to influence any judicial officer in respect of any act or omission by him in his judicial capacity.
 
-(2) Every one is liable to imprisonment for a term not exceeding 7 years who corruptly gives or offers or agrees to give any bribe to any person with intent to influence any judicial officer or any Registrar or Deputy Registrar of any Court in respect of any act or omission by him in his official capacity, not being an act or omission to which subsection (1) of this section applies.
+(2) Every one is liable to imprisonment for a term not exceeding 7 years who corruptly gives or offers or agrees to give any bribe to any person with intent to influence any judicial officer or any Registrar or Deputy Registrar of any court in respect of any act or omission by him in his official capacity, not being an act or omission to which subsection (1) applies.
 
 1908 No 32 ss 126(b), 127(b)
 
@@ -2402,7 +2437,7 @@ In this part of this Act, unless the context otherwise requires,—
 
 (3) No one shall be prosecuted for an offence against this section without the leave of a Judge of the High Court. Notice of the intention to apply for such leave shall be given to the person whom it is intended to prosecute, and he shall have an opportunity of being heard against the application.
 
-1908 No 32 ss 128, 362; Criminal Code (1954), s 100 (Canada)
+1908 No 32 ss 128, 362; Criminal Code (1954) s 100 (Canada)
 
 <details><summary>Amendment history</summary>
 
@@ -2420,7 +2455,7 @@ In this part of this Act, unless the context otherwise requires,—
 
 (3) No one shall be prosecuted for an offence against this section without the leave of a Judge of the High Court. Notice of the intention to apply for such leave shall be given to the person whom it is intended to prosecute, and he shall have an opportunity of being heard against the application.
 
-1908 No 32 ss 128, 362; Criminal Code (1954), s 100 (Canada)
+1908 No 32 ss 128, 362; Criminal Code (1954) s 100 (Canada)
 
 <details><summary>Amendment history</summary>
 
@@ -2453,7 +2488,7 @@ In this part of this Act, unless the context otherwise requires,—
 
 (2) Every one is liable to imprisonment for a term not exceeding 7 years who corruptly gives or offers or agrees to give any bribe to any person with intent to influence any official in respect of any act or omission by him in his official capacity.
 
-Criminal Code (1954), s 102 (Canada)
+Criminal Code (1954) s 102 (Canada)
 
 <details><summary>Amendment history</summary>
 
@@ -2480,7 +2515,7 @@ Every official is liable to imprisonment for a term not exceeding 7 years who, w
 
 (1) Every person is liable to imprisonment for a term not exceeding 7 years who,—
 
-- (a) having received personal information (being information that comes into that person's possession as a result of the commission of an offence against [section 105A](#DLM328755) of this Act); and
+- (a) having received personal information (being information that comes into that person's possession as a result of the commission of an offence against [section 105A](#DLM328755)); and
 - (b) knowing that the information has been disclosed in contravention of that section,—
 
 uses or discloses that information to obtain, directly or indirectly, an advantage or pecuniary gain for that person or any other person.
@@ -2521,13 +2556,13 @@ uses or discloses that information to obtain, directly or indirectly, an advanta
   - (i) a foreign government is able to control or dominate (whether by reason of its ability to appoint the person or 1 or more members of the body, or by reason that the person or members of the body are accustomed or under an obligation to act in accordance with the directions of that government, or otherwise); and
   - (ii) enjoys subsidies or other privileges that are enjoyed only by companies, persons, or bodies to which subparagraph (i) or paragraph (a)(i) apply
 
-**foreign public official** includes any of the following
+**foreign public official** includes any of the following:
 
 - (a) a member or officer of the executive, judiciary, or legislature of a foreign country:
 - (b) a person who is employed by a foreign government, foreign public agency, foreign public enterprise, or public international organisation:
 - (c) a person, while acting in the service of or purporting to act in the service of a foreign government, foreign public agency, foreign public enterprise, or public international organisation
 
-**public international organisation** means any of the following organisations, wherever situated
+**public international organisation** means any of the following organisations, wherever situated:
 
 - (a) an organisation of which 2 or more countries or 2 or more governments are members, or represented on the organisation:
 - (b) an organisation constituted by an organisation to which paragraph (a) applies or by persons representing 2 or more such organisations:
@@ -2604,7 +2639,7 @@ uses or discloses that information to obtain, directly or indirectly, an advanta
 
 #### 106 Restrictions on prosecution
 
-(1) No one shall be prosecuted for an offence against any of the provisions of [sections 100](#DLM328743), [101](#DLM328744), [104](#DLM328751), [105](#DLM328753)[105A](#DLM328755), [105B](#DLM328758), [105C](#DLM328761), and [105D](#DLM328779),, without the leave of the Attorney-General, who before giving leave may make such inquiries as he thinks fit.
+(1) No one shall be prosecuted for an offence against any of the provisions of [sections 100](#DLM328743), [101](#DLM328744), [104](#DLM328751), [105](#DLM328753), [105A](#DLM328755), [105B](#DLM328758), [105C](#DLM328761), and [105D](#DLM328779) without the leave of the Attorney-General, who before giving leave may make such inquiries as he thinks fit.
 
 (2) No Judge who holds his office subject to a power of removal by Her Majesty on an address of the House of Representatives shall be prosecuted for any such offence except by the Attorney-General in pursuance of a resolution of that House.
 
@@ -2624,14 +2659,14 @@ uses or discloses that information to obtain, directly or indirectly, an advanta
 
 #### 107 Contravention of statute
 
-(1) Every one is liable to imprisonment for a term not exceeding one year who, without lawful excuse, contravenes any enactment by wilfully doing any act which it forbids, or by wilfully omitting to do any act which it requires to be done, unless—
+(1) Every one is liable to imprisonment for a term not exceeding 1 year who, without lawful excuse, contravenes any enactment by wilfully doing any act which it forbids, or by wilfully omitting to do any act which it requires to be done, unless—
 
 - (a) some penalty or punishment is expressly provided by law in respect of such contravention as aforesaid; or
 - (b) in the case of any such contravention in respect of which no penalty or punishment is so provided, the act forbidden or required to be done is solely of an administrative or a ministerial or procedural nature, or it is otherwise inconsistent with the intent and object of the enactment, or with its context, that the contravention should be regarded as an offence.
 
-(2) Nothing in subsection (1) of this section applies to any contravention of any Imperial enactment or Imperial subordinate legislation that is part of the laws of New Zealand, or to any omission to do any act which any such Imperial enactment or Imperial subordinate legislation requires to be done.
+(2) Nothing in subsection (1) applies to any contravention of any Imperial enactment or Imperial subordinate legislation that is part of the laws of New Zealand, or to any omission to do any act which any such Imperial enactment or Imperial subordinate legislation requires to be done.
 
-(3) In subsection (2) of this section, the terms **Imperial enactment** and **Imperial subordinate legislation** have the meanings given to them by [section 2](../1988/112-imperial-laws-application-act-1988.md#DLM135079) of the Imperial Laws Application Act 1988.
+(3) In subsection (2), the terms **Imperial enactment** and **Imperial subordinate legislation** have the meanings given to them by [section 2](../1988/112-imperial-laws-application-act-1988.md#DLM135079) of the Imperial Laws Application Act 1988.
 
 1908 No 32 s 129
 
@@ -2648,7 +2683,7 @@ uses or discloses that information to obtain, directly or indirectly, an advanta
 
 #### 108 Perjury defined
 
-(1) Perjury is an assertion as to a matter of fact, opinion, belief, or knowledge made by a witness in a judicial proceeding as part of his evidence on oath, whether the evidence is given in open Court or by affidavit or otherwise, that assertion being known to the witness to be false and being intended by him to mislead the tribunal holding the proceeding.
+(1) Perjury is an assertion as to a matter of fact, opinion, belief, or knowledge made by a witness in a judicial proceeding as part of his evidence on oath, whether the evidence is given in open court or by affidavit or otherwise, that assertion being known to the witness to be false and being intended by him to mislead the tribunal holding the proceeding.
 
 (2) In this section the term **oath** includes an affirmation, and also includes a declaration made under [section 13](../1957/88-oaths-and-declarations-act-1957.md#DLM316124) of the Oaths and Declarations Act 1957.
 
@@ -2656,11 +2691,11 @@ uses or discloses that information to obtain, directly or indirectly, an advanta
 
 (4) Every proceeding is judicial within the meaning of this section if it is held before any of the following tribunals, namely:
 
-- (a) any Court of justice:
+- (a) any court of justice:
 - (b) the House of Representatives or any Committee of that House:
 - (c) any arbitrator or umpire, or any person or body of persons authorised by law to make an inquiry and take evidence therein upon oath:
 - (d) any legal tribunal by which any legal right or liability can be established:
-- (e) any person acting as a Court or tribunal having power to hold a judicial proceeding:
+- (e) any person acting as a court or tribunal having power to hold a judicial proceeding:
 - (f) any court-martial held under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062).
 
 (5) Every such proceeding is judicial within the meaning of this section whether the tribunal was duly constituted or appointed or not, and whether the proceeding was duly instituted or not, and whether the proceeding was invalid or not.
@@ -2677,7 +2712,7 @@ uses or discloses that information to obtain, directly or indirectly, an advanta
 
 #### 109 Punishment of perjury
 
-(1) Except as provided in subsection (2) of this section, every one is liable to imprisonment for a term not exceeding 7 years who commits perjury.
+(1) Except as provided in subsection (2), every one is liable to imprisonment for a term not exceeding 7 years who commits perjury.
 
 (2) If perjury is committed in order to procure the conviction of a person for any offence for which the maximum punishment is not less than 3 years' imprisonment, the punishment may be imprisonment for a term not exceeding 14 years.
 
@@ -2709,9 +2744,9 @@ Every one is liable to imprisonment for a term not exceeding 3 years who, on any
 
 #### 112 Evidence of perjury, false oath, or false statement
 
-No one shall be convicted of perjury, or of any offence against [section 110](#DLM328798) or [section 111](#DLM328799) of this Act, on the evidence of one witness only, unless the evidence of that witness is corroborated in some material particular by evidence implicating the accused.
+No one shall be convicted of perjury, or of any offence against [section 110](#DLM328798) or [section 111](#DLM328799), on the evidence of 1 witness only, unless the evidence of that witness is corroborated in some material particular by evidence implicating the accused.
 
-1908 No 32 s 134; Criminal Code (1954), s 115 (Canada)
+1908 No 32 s 134; Criminal Code (1954) s 115 (Canada)
 
 <a id="DLM329001"></a>
 
@@ -2730,7 +2765,7 @@ Every one is liable to imprisonment for a term not exceeding 3 years who—
 - (a) signs a writing that purports to be an affidavit sworn before him or a statutory declaration taken by him, when the writing was not so sworn or taken, or when he knows that he has no authority to administer that oath or take that declaration; or
 - (b) uses or offers for use any writing purporting to be an affidavit or statutory declaration that he knows was not sworn or made, as the case may be, by the deponent or before a person authorised to administer that oath or take that declaration.
 
-Criminal Code (1954), s 118 (Canada)
+Criminal Code (1954) s 118 (Canada)
 
 <a id="DLM329003"></a>
 
@@ -2800,7 +2835,7 @@ Every one is liable to imprisonment for a term not exceeding 7 years who knowing
 
 Every one is liable to imprisonment for a term not exceeding 7 years who by force or violence breaks any prison, with intent to set at liberty himself or any other person detained therein.
 
-1908 No 32 s 141; 1954 No 51 part Schedule 1
+1908 No 32 s 141; 1954 No 51 Schedule 1
 
 <details><summary>Amendment history</summary>
 
@@ -2817,17 +2852,18 @@ Every one is liable to imprisonment for a term not exceeding 7 years who by forc
 
 - (a) having been convicted of an offence, escapes from any lawful custody in which he may be under the conviction; or
 - (b) whether convicted or not, escapes from any prison in which he is lawfully detained; or
-- (ba) being subject to an order or direction made under any of [sections 38](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224509), [42](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224519), and [44](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224521) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 or [section 171(2)](../1957/87-summary-proceedings-act-1957.md#DLM313552) of the Summary Proceedings Act 1957, escapes from the place in which he or she is required to stay under the order; or
+- (ba) being subject to an order or direction made under any of [sections 38](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224509), [42](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224519), and [44](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224521) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 or section 184T(3) of the Summary Proceedings Act 1957, escapes from the place in which he or she is required to stay under the order; or
 - (c) being in lawful custody otherwise than aforesaid, escapes from such custody.
 
 (2) For the purposes of this section, custody under an illegal warrant or other irregular process shall be deemed to be lawful.
 
-1908 No 32 ss 142, 143, 147(2); 1954 No 51 part Schedule 1
+1908 No 32 ss 142, 143, 147(2); 1954 No 51 Schedule 1
 
 <details><summary>Amendment history</summary>
 
 - Section 120(1)(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 120(1)(ba): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 120(1)(ba): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
 </details>
 
@@ -2847,18 +2883,18 @@ Every one is liable to imprisonment for a term not exceeding 7 years who by forc
 - (aa) being a security officer (within the meaning of [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004) in whose custody any person is lawfully detained, voluntarily and intentionally permits that person to escape from such custody:
 - (b) being an officer of a prison in which any person is lawfully detained, voluntarily and intentionally permits that person to escape from the prison.
 
-(3) Every one is liable to imprisonment for a term not exceeding one year who, by failing to perform any legal duty, permits any person in his lawful custody to escape.
+(3) Every one is liable to imprisonment for a term not exceeding 1 year who, by failing to perform any legal duty, permits any person in his lawful custody to escape.
 
 (4) For the purposes of this section, custody under an irregular warrant or other irregular process shall be deemed to be lawful.
 
-1908 No 32 ss 144, 145, 146, 147, 149; 1954 No 51 part Schedule 1
+1908 No 32 ss 144, 145, 146, 147, 149; 1954 No 51 Schedule 1
 
 <details><summary>Amendment history</summary>
 
 - Section 121(1): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 121(2): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 121(2)(aa): inserted, on 1 March 1995, by section 27(1) of the Penal Institutions Amendment Act 1994 (1994 No 120).
 - Section 121(2)(aa): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 121(2)(aa): inserted, on 1 March 1995, by section 27(1) of the Penal Institutions Amendment Act 1994 (1994 No 120)..
+- Section 121(2)(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -2868,14 +2904,13 @@ Every one is liable to imprisonment for a term not exceeding 7 years who by forc
 
 Every one is liable to imprisonment for a term not exceeding 5 years who—
 
-- (a) rescues any person who is ordered to be detained as a special patient under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) or as a special care recipient under the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577) while that person is being taken to or from a hospital within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175), or a secure facility within the meaning of the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577), or any other place; or
-- (b) being a constable, an officer of a prison, a security officer within the meaning of [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004, or an officer of or employee in any hospital within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175), or a secure facility within the meaning of the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577), and who has in his or her custody any person lawfully detained as a special patient under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) or as a special care recipient under the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577), voluntarily and intentionally permits that person to escape from custody, whether while the person is being taken to or from any of the places specified in paragraph (a) or otherwise.
+- (a) rescues any person who is ordered to be detained as a special patient under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) or as a special care recipient under the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577) while that person is being taken to or from a hospital within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992, or a secure facility within the meaning of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003, or any other place; or
+- (b) being a constable, an officer of a prison, a security officer within the meaning of [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004, or an officer of or employee in any hospital within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175), or a secure facility within the meaning of the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577), and who has in his or her custody any person lawfully detained as a special patient under the Mental Health (Compulsory Assessment and Treatment) Act 1992 or as a special care recipient under the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003, voluntarily and intentionally permits that person to escape from custody, whether while the person is being taken to or from any of the places specified in paragraph (a) or otherwise.
 
 <details><summary>Amendment history</summary>
 
 - Section 122: substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 122(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 122(b): amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
@@ -2889,7 +2924,7 @@ Every one is liable to imprisonment for a term not exceeding 5 years who—
 
 #### 123 Blasphemous libel
 
-(1) Every one is liable to imprisonment for a term not exceeding one year who publishes any blasphemous libel.
+(1) Every one is liable to imprisonment for a term not exceeding 1 year who publishes any blasphemous libel.
 
 (2) Whether any particular published matter is or is not a blasphemous libel is a question of fact.
 
@@ -2915,7 +2950,7 @@ Every one is liable to imprisonment for a term not exceeding 5 years who—
 
 (3) It is a question of law whether the sale, exposure for sale, distribution, exhibition, or presentation might in the circumstances serve the public good, and whether there is evidence of excess beyond what the public good requires; but it is a question of fact whether or not the acts complained of did so serve the public good and whether or not there was such excess.
 
-(4) It is no defence that the person charged did not know that the model, object, show, or performance to which the charge relates was indecent, unless that person also satisfies the Court—
+(4) It is no defence that the person charged did not know that the model, object, show, or performance to which the charge relates was indecent, unless that person also satisfies the court—
 
 - (a) that he had no reasonable opportunity of knowing it; and
 - (b) that in the circumstances his ignorance was excusable.
@@ -3144,7 +3179,7 @@ There is no presumption of law that a person is incapable of sexual connection b
 
 #### 131A Dependent family member defined
 
-(1) For the purposes of [section 131](#DLM329085), one person is a dependent family member of another person—
+(1) For the purposes of [section 131](#DLM329085), one person is a **dependent family member** of another person—
 
 - (a) if the other person has power or authority over him or her, and is—
   - (i) his or her parent, step-parent, foster parent, guardian, uncle, or aunt; or
@@ -3195,7 +3230,7 @@ There is no presumption of law that a person is incapable of sexual connection b
 
 (2) It is a defence to a charge under subsection (1) if the person charged proves that,—
 
-- (a) before the time he or she took the action concerned, he or she had taken reasonable steps to find out whether the young person was of or over the age of 16 years: and
+- (a) before the time he or she took the action concerned, he or she had taken reasonable steps to find out whether the young person was of or over the age of 16 years; and
 - (b) at the time he or she took the action concerned, he or she believed on reasonable grounds that the young person was of or over the age of 16 years.
 
 <details><summary>Amendment history</summary>
@@ -3221,7 +3256,7 @@ There is no presumption of law that a person is incapable of sexual connection b
 (6) In this section,—
 
 - (a) **child** means a person under the age of 12 years; and
-- (b) doing an indecent act on a child includes indecently assaulting the child.
+- (b) **doing an indecent act on a child** includes indecently assaulting the child.
 
 <details><summary>Amendment history</summary>
 
@@ -3258,7 +3293,7 @@ There is no presumption of law that a person is incapable of sexual connection b
 (6) In this section,—
 
 - (a) **young person** means a person under the age of 16 years; and
-- (b) doing an indecent act on a young person includes indecently assaulting the young person.
+- (b) **doing an indecent act on a young person** includes indecently assaulting the young person.
 
 <details><summary>Amendment history</summary>
 
@@ -3343,7 +3378,7 @@ Every one is liable to imprisonment for a term not exceeding 7 years who indecen
 - (a) does an indecent act on the impaired person knowing that the impaired person is a person with a significant impairment; and
 - (b) has obtained the impaired person's acquiescence in, submission to, participation in, or undertaking of the doing of the act by taking advantage of the impairment.
 
-(6) For the purposes of this section, a significant impairment is an intellectual, mental, or physical condition or impairment (or a combination of 2 or more intellectual, mental, or physical conditions or impairments) that affects a person to such an extent that it significantly impairs the person's capacity—
+(6) For the purposes of this section, a **significant impairment** is an intellectual, mental, or physical condition or impairment (or a combination of 2 or more intellectual, mental, or physical conditions or impairments) that affects a person to such an extent that it significantly impairs the person's capacity—
 
 - (a) to understand the nature of sexual conduct; or
 - (b) to understand the nature of decisions about sexual conduct; or
@@ -3427,7 +3462,7 @@ Every one is liable to imprisonment for a term not exceeding 7 years who indecen
 <details><summary>Amendment history</summary>
 
 - Section 142A: inserted, on 1 February 1986, by [section 3](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87391) of the Crimes Amendment Act (No 3) 1985 (1985 No 160).
-- Section 142A(2): repealed, on30 June 2002, by [section 164(b)](../2002/9-sentencing-act-2002.md#DLM137219) of the Sentencing Act 2002 (2002 No 9).
+- Section 142A(2): repealed, on 30 June 2002, by [section 164(b)](../2002/9-sentencing-act-2002.md#DLM137219) of the Sentencing Act 2002 (2002 No 9).
 
 </details>
 
@@ -3439,7 +3474,7 @@ Every one is liable to imprisonment for a term not exceeding 7 years who indecen
 
 (2) This offence is complete upon penetration.
 
-1908 No 32 s 153; 1941 No 10 part Schedule
+1908 No 32 s 153; 1941 No 10 Schedule
 
 <a id="DLM329261"></a>
 
@@ -3473,9 +3508,9 @@ Every one is liable to imprisonment for a term not exceeding 3 years who commits
 
 (3) This subsection applies to an act that, if done in New Zealand, would be an offence against—
 
-- (a) [section 134(1)](#DLM329212) of this Act (sexual connection with a young person); or
-- (b) [section 134(2)](#DLM329212) of this Act (attempted sexual connection with a young person); or
-- (c) [section 134(3)](#DLM329212) of this Act (doing an indecent act on a young person).
+- (a) [section 134(1)](#DLM329212) (sexual connection with a young person); or
+- (b) [section 134(2)](#DLM329212) (attempted sexual connection with a young person); or
+- (c) [section 134(3)](#DLM329212) (doing an indecent act on a young person).
 
 (4) This subsection applies to an act that, if done in New Zealand, would be an offence against [section 23(1)](../2003/28-prostitution-reform-act-2003.md#DLM197876) of the Prostitution Reform Act 2003 (breach of prohibitions on use in prostitution of persons under 18 years).
 
@@ -3502,11 +3537,11 @@ Every one is liable to imprisonment for a term not exceeding 3 years who commits
 
 #### 144B Consent of Attorney-General required
 
-(1) No information shall be laid for an offence against [section 144A](#DLM329264) of this Act except with the consent of the Attorney-General.
+(1) No information shall be laid for an offence against [section 144A](#DLM329264) except with the consent of the Attorney-General.
 
 (2) A person who is alleged to have committed such an offence may be arrested, or a warrant for the arrest of the person may be issued and executed, and any such person may be remanded in custody or on bail, notwithstanding that the consent of the Attorney-General to the laying of an information for the offence has not been obtained, but no further or other proceedings shall be taken until that consent has been obtained.
 
-(3) The Attorney-General may, before deciding whether or not to give his or her consent under subsection (1) of this section, make such inquiries as he or she thinks fit.
+(3) The Attorney-General may, before deciding whether or not to give his or her consent under subsection (1), make such inquiries as he or she thinks fit.
 
 <details><summary>Amendment history</summary>
 
@@ -3520,16 +3555,16 @@ Every one is liable to imprisonment for a term not exceeding 3 years who commits
 
 (1) Every one is liable to imprisonment for a term not exceeding 7 years who—
 
-- (a) makes or organises any travel arrangements for or on behalf of any other person with the intention of facilitating the commission by that other person of an offence against [section 144A](#DLM329264) of this Act, whether or not such an offence is actually committed by that other person; or
-- (b) transports any other person to a place outside New Zealand with the intention of facilitating the commission by that other person of an offence against [section 144A](#DLM329264) of this Act, whether or not such an offence is actually committed by that other person; or
-- (c) prints or publishes any information that is intended to promote conduct that would constitute an offence against [section 144A](#DLM329264) of this Act, or to assist any other person to engage in such conduct.
+- (a) makes or organises any travel arrangements for or on behalf of any other person with the intention of facilitating the commission by that other person of an offence against [section 144A](#DLM329264), whether or not such an offence is actually committed by that other person; or
+- (b) transports any other person to a place outside New Zealand with the intention of facilitating the commission by that other person of an offence against [section 144A](#DLM329264), whether or not such an offence is actually committed by that other person; or
+- (c) prints or publishes any information that is intended to promote conduct that would constitute an offence against [section 144A](#DLM329264), or to assist any other person to engage in such conduct.
 
 (2) For the purposes of this section,—
 
-- (a) the making or organising of travel arrangements includes, but is not limited to,—
+- (a) the **making or organising of travel arrangements** includes, but is not limited to,—
   - (i) the purchase or reservation of tickets for travel to a country outside New Zealand:
   - (ii) the purchase or reservation of accommodation in a country outside New Zealand:
-- (b) the publication of information means publication of information by any means, whether by written, electronic, or other form of communication; and includes the distribution of information.
+- (b) the **publication of information** means publication of information by any means, whether by written, electronic, or other form of communication; and includes the distribution of information.
 
 <details><summary>Amendment history</summary>
 
@@ -3545,7 +3580,7 @@ Every one is liable to imprisonment for a term not exceeding 3 years who commits
 
 (1) Every one commits criminal nuisance who does any unlawful act or omits to discharge any legal duty, such act or omission being one which he knew would endanger the lives, safety, or health of the public, or the life, safety, or health of any individual.
 
-(2) Every one who commits criminal nuisance is liable to imprisonment for a term not exceeding one year.
+(2) Every one who commits criminal nuisance is liable to imprisonment for a term not exceeding 1 year.
 
 1908 No 32 ss 158, 159
 
@@ -3741,7 +3776,7 @@ Homicide is the killing of a human being by another, directly or indirectly, by 
 - (d) by causing that person by threats or fear of violence, or by deception, to do an act which causes his death; or
 - (e) by wilfully frightening a child under the age of 16 years or a sick person.
 
-(3) Except as provided in [section 178](#DLM329332) of this Act, culpable homicide is either murder or manslaughter.
+(3) Except as provided in [section 178](#DLM329332), culpable homicide is either murder or manslaughter.
 
 (4) Homicide that is not culpable is not an offence.
 
@@ -3826,11 +3861,11 @@ Culpable homicide is murder in each of the following cases:
 
 (1) Culpable homicide is also murder in each of the following cases, whether the offender means or does not mean death to ensue, or knows or does not know that death is likely to ensue:
 
-- (a) if he means to cause grievous bodily injury for the purpose of facilitating the commission of any of the offences mentioned in subsection (2) of this section, or facilitating the flight or avoiding the detection of the offender upon the commission or attempted commission thereof, or for the purpose of resisting lawful apprehension in respect of any offence whatsoever, and death ensues from such injury:
+- (a) if he means to cause grievous bodily injury for the purpose of facilitating the commission of any of the offences mentioned in subsection (2), or facilitating the flight or avoiding the detection of the offender upon the commission or attempted commission thereof, or for the purpose of resisting lawful apprehension in respect of any offence whatsoever, and death ensues from such injury:
 - (b) if he administers any stupefying or overpowering thing for any of the purposes aforesaid, and death ensues from the effects thereof:
 - (c) if he by any means wilfully stops the breath of any person for any of the purposes aforesaid, and death ensues from such stopping of breath.
 
-(2) The offences referred to in subsection (1) of this section are those specified in the following provisions of this Act, namely:
+(2) The offences referred to in subsection (1) are those specified in the following provisions of this Act, namely:
 
 - (a) [section 73](#DLM328520) (treason) or [section 78](#DLM328526) (communicating secrets):
 - (b) [section 79](#DLM328546) (sabotage):
@@ -3843,7 +3878,7 @@ Culpable homicide is murder in each of the following cases:
 - (i) [section 209](#DLM329775) (kidnapping):
 - (j) [section 231](#DLM330242) (burglary):
 - (k) [section 234](#DLM330250) (robbery):
-- (l) [section 267](#DLM330497) (arson)
+- (l) [section 267](#DLM330497) (arson).
 
 1908 No 32 s 183
 
@@ -3892,7 +3927,7 @@ An illegal arrest shall not necessarily reduce the offence from murder to mansla
 
 #### 171 Manslaughter
 
-Except as provided in [section 178](#DLM329332) of this Act, culpable homicide not amounting to murder is manslaughter.
+Except as provided in [section 178](#DLM329332), culpable homicide not amounting to murder is manslaughter.
 
 1908 No 32 s 186
 
@@ -3940,7 +3975,7 @@ Every one is liable to imprisonment for a term not exceeding 10 years who incite
 
 (1) Every one is liable to imprisonment for a term not exceeding 10 years who conspires or agrees with any person to murder any other person, whether the murder is to take place in New Zealand or elsewhere.
 
-(2) For the purposes of this section, the expression **To murder** includes to cause the death of another person out of New Zealand in circumstances that would amount to murder if the act were committed in New Zealand.
+(2) For the purposes of this section, the expression **to murder** includes to cause the death of another person out of New Zealand in circumstances that would amount to murder if the act were committed in New Zealand.
 
 1908 No 32 s 189(a)
 
@@ -3969,6 +4004,8 @@ Every one is liable to imprisonment for a term not exceeding 7 years who is an a
 <details><summary>Amendment history</summary>
 
 - Section 177(2): repealed, on 30 June 2002, by [section 164(b)](../2002/9-sentencing-act-2002.md#DLM137219) of the Sentencing Act 2002 (2002 No 9).
+- Section 177(3): repealed, on 30 June 2002, by [section 164(b)](../2002/9-sentencing-act-2002.md#DLM137219) of the Sentencing Act 2002 (2002 No 9).
+- Section 177(4): repealed, on 30 June 2002, by [section 164(b)](../2002/9-sentencing-act-2002.md#DLM137219) of the Sentencing Act 2002 (2002 No 9).
 
 </details>
 
@@ -3978,18 +4015,18 @@ Every one is liable to imprisonment for a term not exceeding 7 years who is an a
 
 (1) Where a woman causes the death of any child of hers under the age of 10 years in a manner that amounts to culpable homicide, and where at the time of the offence the balance of her mind was disturbed, by reason of her not having fully recovered from the effect of giving birth to that or any other child, or by reason of the effect of lactation, or by reason of any disorder consequent upon childbirth or lactation, to such an extent that she should not be held fully responsible, she is guilty of infanticide, and not of murder or manslaughter, and is liable to imprisonment for a term not exceeding 3 years.
 
-(2) Where upon the trial of a woman for the murder or manslaughter of any child of hers under the age of 10 years there is evidence that would support a verdict of infanticide, the jury may return such a verdict instead of a verdict of murder or manslaughter, and the accused shall be liable accordingly. Subsection (2) of [section 339](#DLM331425) of this Act shall be read subject to the provisions of this subsection, but nothing in this subsection shall affect the power of the jury under that section to return a verdict of manslaughter.
+(2) Where upon the trial of a woman for the murder or manslaughter of any child of hers under the age of 10 years there is evidence that would support a verdict of infanticide, the jury may return such a verdict instead of a verdict of murder or manslaughter, and the accused shall be liable accordingly. Subsection (2) of [section 339](#DLM331425) shall be read subject to the provisions of this subsection, but nothing in this subsection shall affect the power of the jury under that section to return a verdict of manslaughter.
 
 (3) Where upon the trial of a woman for infanticide, or for the murder or manslaughter of any child of hers under the age of 10 years, the jury are of opinion that at the time of the alleged offence the balance of her mind was disturbed, by reason of her not having fully recovered from the effect of giving birth to that or any other child, or by reason of the effect of lactation, or by reason of any disorder consequent upon childbirth or lactation, to such an extent that she was insane, the jury shall return a special verdict of acquittal on account of insanity caused by childbirth.
 
 (4) If the jury returns a special verdict under subsection (3), the Judge must order that the woman be examined by 2 medical practitioners and the following provisions apply:
 
-- (a) pending the receipt by the Judge of certificates from the medical practitioners, the woman must be detained in a place that the Judge thinks appropriate, and that place must be 1 of the following:
+- (a) pending the receipt by the Judge of certificates from the medical practitioners, the woman must be detained in a place that the Judge thinks appropriate, and that place must be one of the following:
   - (i) a hospital within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175):
   - (ii) a facility within the meaning of the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577):
   - (iii) a prison:
 - (b) if each of the medical practitioners certifies that the woman is no longer insane and that she is in no need of care and treatment in a hospital within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) or in a facility within the meaning of the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577), the Judge must order that the woman be discharged from custody immediately:
-- (c) unless each of the medical practitioners certifies in accordance with paragraph (b), [sections 23 to 29](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223888) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 apply, so far as they are applicable, as if the references in those sections to the Court were references to the Judge.
+- (c) unless each of the medical practitioners certifies in accordance with paragraph (b), [sections 23 to 29](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223888) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 apply, so far as they are applicable, as if the references in those sections to the court were references to the Judge.
 
 (5) If, under subsection (4)(c), the Judge makes an order that the woman be detained in a hospital as a special patient under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) or as a special care recipient under the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577), [section 33](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224501) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 applies.
 
@@ -3999,7 +4036,7 @@ Every one is liable to imprisonment for a term not exceeding 7 years who is an a
 
 (8) The fact that by virtue of this section any woman has not been or is not liable to be convicted of murder or manslaughter, whether or not she has been or is liable to be convicted of infanticide, shall not affect the question whether the homicide amounted to murder or manslaughter in the case of any other party to it.
 
-Infanticide Act 1938, s 1 (UK)
+Infanticide Act 1938 s 1 (UK)
 
 <details><summary>Amendment history</summary>
 
@@ -4008,8 +4045,6 @@ Infanticide Act 1938, s 1 (UK)
 - Section 178(5): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 178(6): repealed, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 178(7): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 178(7): amended, on 1 October 1985, by section 8(3) of the Crimes Amendment Act (No 2) 1985 (1985 No 121).
-- Section 178(7): amended, on 1 April 1970, by section 5(1) of the Criminal Justice Amendment Act 1969 (1969 No 17).
 
 </details>
 
@@ -4030,15 +4065,15 @@ Every one is liable to imprisonment for a term not exceeding 14 years who—
 
 (1) Every one who in pursuance of a suicide pact kills any other person is guilty of manslaughter and not of murder, and is liable accordingly.
 
-(2) Where 2 or more persons enter into a suicide pact, and in pursuance of it one or more of them kills himself, any survivor is guilty of being a party to a death under a suicide pact contrary to this subsection and is liable to imprisonment for a term not exceeding 5 years; but he shall not be convicted of an offence against [section 179](#DLM329347) of this Act.
+(2) Where 2 or more persons enter into a suicide pact, and in pursuance of it 1 or more of them kills himself, any survivor is guilty of being a party to a death under a suicide pact contrary to this subsection and is liable to imprisonment for a term not exceeding 5 years; but he shall not be convicted of an offence against [section 179](#DLM329347).
 
 (3) For the purposes of this section the term **suicide pact** means a common agreement between 2 or more persons having for its object the death of all of them, whether or not each is to take his own life; but nothing done by a person who enters into a suicide pact shall be treated as done by him in pursuance of the pact unless it is done while he has the settled intention of dying in pursuance of the pact.
 
-(4) It shall be for the person charged to prove that by virtue of subsection (1) of this section he is not liable to be convicted of murder, or that by virtue of subsection (2) of this section he is not liable to be convicted of an offence against [section 179](#DLM329347) of this Act.
+(4) It shall be for the person charged to prove that by virtue of subsection (1) he is not liable to be convicted of murder, or that by virtue of subsection (2) he is not liable to be convicted of an offence against [section 179](#DLM329347).
 
 (5) The fact that by virtue of this section any person who in pursuance of a suicide pact has killed another person has not been or is not liable to be convicted of murder shall not affect the question whether the homicide amounted to murder in the case of a third person who is a party to the homicide and is not a party to the suicide pact.
 
-Homicide Act 1957, s 4 (UK)
+Homicide Act 1957 s 4 (UK)
 
 <a id="DLM329350"></a>
 
@@ -4064,7 +4099,7 @@ Every one is liable to imprisonment for a term not exceeding 2 years who dispose
 
 #### 182A Miscarriage defined
 
-For the purposes of [sections 183 to 187](#DLM329356) of this Act the term **miscarriage** means—
+For the purposes of [sections 183 to 187](#DLM329356) the term **miscarriage** means—
 
 - (a) the destruction or death of an embryo or fetus after implantation; or
 - (b) the premature expulsion or removal of an embryo or fetus after implantation, otherwise than for the purpose of inducing the birth of a fetus believed to be viable or removing a fetus that has died.
@@ -4083,7 +4118,7 @@ For the purposes of [sections 183 to 187](#DLM329356) of this Act the term **mis
 
 - (a) unlawfully administers to or causes to be taken by her any poison or any drug or any noxious thing; or
 - (b) unlawfully uses on her any instrument; or
-- (c) unlawfully uses on her any means other than any means referred to in paragraph (a) or paragraph (b) of this subsection.
+- (c) unlawfully uses on her any means other than any means referred to in paragraph (a) or paragraph (b).
 
 (2) The woman or girl shall not be charged as a party to an offence against this section.
 
@@ -4129,13 +4164,13 @@ Every one is liable to imprisonment for a term not exceeding 7 years who unlawfu
 
 #### 187 Effectiveness of means used immaterial
 
-The provisions of [section 183 to 186](#DLM329356) of this Act shall apply whether or not the poison, drug, thing, instrument, or means administered, taken, used, supplied, or procured was in fact capable of procuring miscarriage.
+The provisions of [section 183 to 186](#DLM329356) shall apply whether or not the poison, drug, thing, instrument, or means administered, taken, used, supplied, or procured was in fact capable of procuring miscarriage.
 
 <a id="DLM329364"></a>
 
-#### 187A Meaning of **unlawfully**
+#### 187A Meaning of unlawfully
 
-(1) For the purposes of [sections 183](#DLM329356) and [186](#DLM329362) of this Act, any act specified in either of those sections is done unlawfully unless, in the case of a pregnancy of not more than 20 weeks' gestation, the person doing the act believes—
+(1) For the purposes of [sections 183](#DLM329356) and [186](#DLM329362), any act specified in either of those sections is done unlawfully unless, in the case of a pregnancy of not more than 20 weeks' gestation, the person doing the act believes—
 
 - (a) that the continuance of the pregnancy would result in serious danger (not being danger normally attendant upon childbirth) to the life, or to the physical or mental health, of the woman or girl; or
 - (aa) that there is a substantial risk that the child, if born, would be so physically or mentally abnormal as to be seriously handicapped; or
@@ -4143,17 +4178,17 @@ The provisions of [section 183 to 186](#DLM329356) of this Act shall apply wheth
   - (i) a parent and child; or
   - (ii) a brother and sister, whether of the whole blood or of the half blood; or
   - (iii) a grandparent and grandchild; or
-- (c) that the pregnancy is the result of sexual intercourse that constitutes an offence against [section 131(1)](#DLM329085) of this Act; or
-- (d) that the woman or girl is severely subnormal within the meaning of [section 138(2)](#DLM329227) of this Act.
+- (c) that the pregnancy is the result of sexual intercourse that constitutes an offence against [section 131(1)](#DLM329085); or
+- (d) that the woman or girl is severely subnormal within the meaning of [section 138(2)](#DLM329227).
 
-(2) The following matters, while not in themselves grounds for any act specified in [section 183](#DLM329356) or [section 186](#DLM329362) of this Act, may be taken into account in determining for the purposes of subsection (1)(a) of this section, whether the continuance of the pregnancy would result in serious danger to her life or to her physical or mental health:
+(2) The following matters, while not in themselves grounds for any act specified in [section 183](#DLM329356) or [section 186](#DLM329362), may be taken into account in determining for the purposes of subsection (1)(a), whether the continuance of the pregnancy would result in serious danger to her life or to her physical or mental health:
 
 - (a) the age of the woman or girl concerned is near the beginning or the end of the usual child-bearing years:
 - (b) the fact (where such is the case) that there are reasonable grounds for believing that the pregnancy is the result of sexual violation.
 
-(3) For the purposes of [sections 183](#DLM329356) and [186](#DLM329362) of this Act, any act specified in either of those sections is done unlawfully unless, in the case of a pregnancy of more than 20 weeks' gestation, the person doing the act believes that the miscarriage is necessary to save the life of the woman or girl or to prevent serious permanent injury to her physical or mental health.
+(3) For the purposes of [sections 183](#DLM329356) and [186](#DLM329362), any act specified in either of those sections is done unlawfully unless, in the case of a pregnancy of more than 20 weeks' gestation, the person doing the act believes that the miscarriage is necessary to save the life of the woman or girl or to prevent serious permanent injury to her physical or mental health.
 
-(4) Where a medical practitioner, in pursuance of a certificate issued by 2 certifying consultants under [section 33](../1977/112-contraception-sterilisation-and-abortion-act-1977.md#DLM18516) of the Contraception, Sterilisation, and Abortion Act 1977, does any act specified in [section 183](#DLM329356) or [section 186](#DLM329362) of this Act, the doing of that act shall not be unlawful for the purposes of the section applicable unless it is proved that, at the time when he did that act, he did not believe it to be lawful in terms of subsection (1) or subsection (3) of this section, as the case may require.
+(4) Where a medical practitioner, in pursuance of a certificate issued by 2 certifying consultants under [section 33](../1977/112-contraception-sterilisation-and-abortion-act-1977.md#DLM18516) of the Contraception, Sterilisation, and Abortion Act 1977, does any act specified in [section 183](#DLM329356) or [section 186](#DLM329362) of this Act, the doing of that act shall not be unlawful for the purposes of the section applicable unless it is proved that, at the time when he did that act, he did not believe it to be lawful in terms of subsection (1) or subsection (3), as the case may require.
 
 <details><summary>Amendment history</summary>
 
@@ -4177,7 +4212,7 @@ The provisions of [section 183 to 186](#DLM329356) of this Act shall apply wheth
 
 (3) *\[Repealed\]*
 
-1908 No 32 s 197(a); 1941 No 10 part Schedule
+1908 No 32 s 197(a); 1941 No 10 Schedule
 
 <details><summary>Amendment history</summary>
 
@@ -4227,7 +4262,7 @@ wounds, maims, disfigures, or causes grievous bodily harm to any person, or stup
 
 (3) *\[Repealed\]*
 
-1908 No 32 ss 195, 196; 1941 No 10 part Schedule
+1908 No 32 ss 195, 196; 1941 No 10 Schedule
 
 <details><summary>Amendment history</summary>
 
@@ -4272,13 +4307,13 @@ Every one is liable to imprisonment for a term not exceeding 2 years who—
 
 Every one is liable to imprisonment for a term not exceeding 5 years who, having the custody, control, or charge of any child under the age of 16 years, wilfully ill-treats or neglects the child, or wilfully causes or permits the child to be ill-treated, in a manner likely to cause him unnecessary suffering, actual bodily harm, injury to health, or any mental disorder or disability.
 
-Children and Young Persons Act 1933, s 1 (UK)
+Children and Young Persons Act 1933 s 1 (UK)
 
 <a id="DLM329385"></a>
 
 #### 196 Common assault
 
-Every one is liable to imprisonment for a term not exceeding one year who assaults any other person.
+Every one is liable to imprisonment for a term not exceeding 1 year who assaults any other person.
 
 1908 No 32 s 210
 
@@ -4306,15 +4341,15 @@ Every one is liable to imprisonment for a term not exceeding one year who assaul
 - (b) sends or delivers to any person, or puts in any place, any explosive or injurious substance or device; or
 - (c) sets fire to any property.
 
-(2) Every one is liable to imprisonment for a term not exceeding 7 years who, with intent to injure, or with reckless disregard for the safety of others, does any of the acts referred to in subsection (1) of this section.
+(2) Every one is liable to imprisonment for a term not exceeding 7 years who, with intent to injure, or with reckless disregard for the safety of others, does any of the acts referred to in subsection (1).
 
 (3) *\[Repealed\]*
 
-1908 No 32 ss 197(b), (c), (d), 198; 1941 No 10 part Schedule
+1908 No 32 ss 197(b), (c), (d), 198; 1941 No 10 Schedule
 
 <details><summary>Amendment history</summary>
 
-- Section 198(2): repealed, on 30 June 2002, by [section 164(b)](../2002/9-sentencing-act-2002.md#DLM137219) of the Sentencing Act 2002 (2002 No 9).
+- Section 198(3): repealed, on 30 June 2002, by [section 164(b)](../2002/9-sentencing-act-2002.md#DLM137219) of the Sentencing Act 2002 (2002 No 9).
 
 </details>
 
@@ -4322,13 +4357,14 @@ Every one is liable to imprisonment for a term not exceeding one year who assaul
 
 #### 198A Using any firearm against law enforcement officer, etc
 
-(1) Every one is liable to imprisonment for a term not exceeding 14 years who uses any firearm in any manner whatever against any member of the Police, or any traffic officer, or any prison officer, acting in the course of his or her duty knowing that, or being reckless whether or not, that person is a member of the Police or a traffic officer or a prison officer so acting.
+(1) Every one is liable to imprisonment for a term not exceeding 14 years who uses any firearm in any manner whatever against any constable, or any traffic officer, or any prison officer, acting in the course of his or her duty knowing that, or being reckless whether or not, that person is a constable or a traffic officer or a prison officer so acting.
 
 (2) Every one is liable to imprisonment for a term not exceeding 10 years who uses any firearm in any manner whatever with intent to resist the lawful arrest or detention of himself or herself or of any other person.
 
 <details><summary>Amendment history</summary>
 
 - Section 198A: inserted, on 28 October 1986, by section 3 of the Crimes Amendment Act (No 2) 1986 (1986 No 71).
+- Section 198A(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -4376,7 +4412,7 @@ Every one is liable to imprisonment for a term not exceeding one year who assaul
 
 (3) *\[Repealed\]*
 
-1908 No 32 s 203; Criminal Code (1954), s 217 (Canada)
+1908 No 32 s 203; Criminal Code (1954) s 217 (Canada)
 
 <details><summary>Amendment history</summary>
 
@@ -4420,9 +4456,9 @@ Every one is liable to imprisonment for a term not exceeding one year who assaul
 
 #### 202A Possession of offensive weapons or disabling substances
 
-(1) In subsection (4)(a) of this section **offensive weapon** means any article made or altered for use for causing bodily injury, or intended by the person having it with him for such use.
+(1) In subsection (4)(a) **offensive weapon** means any article made or altered for use for causing bodily injury, or intended by the person having it with him for such use.
 
-(2) In subsection (4)(b) of this section **offensive weapon** means any article capable of being used for causing bodily injury.
+(2) In subsection (4)(b) **offensive weapon** means any article capable of being used for causing bodily injury.
 
 (3) In this section **disabling substance** means any anaesthetising or other substance produced for use for disabling persons, or intended by any person having it with him for such use.
 
@@ -4431,11 +4467,13 @@ Every one is liable to imprisonment for a term not exceeding one year who assaul
 - (a) who, without lawful authority or reasonable excuse, has with him in any public place any knife or offensive weapon or disabling substance; or
 - (b) who has in his possession in any place any offensive weapon or disabling substance in circumstances that prima facie show an intention to use it to commit an offence involving bodily injury or the threat or fear of violence.
 
-(5) It is a defence to a charge under subsection (4)(b) of this section if the person charged proves that he did not intend to use the offensive weapon or disabling substance to commit an offence involving bodily injury or the threat or fear of violence.
+(5) It is a defence to a charge under subsection (4)(b) if the person charged proves that he did not intend to use the offensive weapon or disabling substance to commit an offence involving bodily injury or the threat or fear of violence.
+
+1927 No 35 s 53A(1), (2), (8)–(10); 1976 No 157 s4(1)
 
 <details><summary>Amendment history</summary>
 
-- Section 202A: inserted, on 1 February 1982, by [section 48(1)](../1981/113-summary-offences-act-1981.md#DLM53746) of the Crimes Amendment Act 1981 (1981 No 113).
+- Section 202A: inserted, on 1 February 1982, by [section 48(1)](../1981/113-summary-offences-act-1981.md#DLM53746) of the Summary Offences Act 1981 (1981 No 113).
 - Section 202A(4): amended, on 28 October 1986, by section 4 of the Crimes Amendment Act (No 2) 1986 (1986 No 71).
 - Section 202A(4)(a): amended, on 1 August 1987, by section 2(1) of the Crimes Amendment Act (No 2) 1987 (1987 No 167).
 
@@ -4445,28 +4483,31 @@ Every one is liable to imprisonment for a term not exceeding one year who assaul
 
 #### 202B Powers in respect of crime against section 202A
 
-(1) Where any constable has reasonable grounds for believing that any person is committing an offence against [section 202A(4)(a)](#DLM329710) of this Act he may—
+(1) Where any constable has reasonable grounds for believing that any person is committing an offence against [section 202A(4)(a)](#DLM329710) he may—
 
 - (a) stop and search that person and any package or receptacle he has with him that the constable has reasonable grounds for believing contains any knife, offensive weapon, or disabling substance, and may detain that person for as long as is reasonably necessary to conduct that search:
 - (b) stop and search any vehicle in which that person is travelling or from which he has alighted if the constable has reasonable grounds for believing that the vehicle contains any knife, offensive weapon, or disabling substance, and may detain that vehicle for as long as is reasonably necessary to conduct that search;—
 
 and in any such case the constable may take possession of any knife, offensive weapon, or disabling substance found.
 
-(2) Every constable exercising the powers conferred by subsection (1) of this section shall identify himself to every person searched, tell him that the search is being made under this section, and, if not in uniform and if so required, produce evidence that he is a member of the Police.
+(2) Every constable exercising the powers conferred by subsection (1) shall identify himself to every person searched, tell him that the search is being made under this section, and, if not in uniform and if so required, produce evidence that he is a constable.
 
 (2A) If it is necessary for any constable to stop a vehicle for the purpose of exercising the power conferred by subsection (1)(a) to search a person who is in the vehicle, [sections 314B to 314D](#DLM331223) apply with any necessary modifications as if references in those sections to a statutory search power are references to subsection (1)(a).
 
 (2B) Despite [section 314A](#DLM331219), [sections 314B to 314D](#DLM331223) apply to the exercise of the power to stop a vehicle conferred by subsection (1)(b).
 
-(3) Where any person is convicted of a crime against [section 202A](#DLM329710) of this Act, the Court may make an order for the forfeiture or disposal of any knife, offensive weapon, or substance in respect of which the crime was committed.
+(3) Where any person is convicted of a crime against [section 202A](#DLM329710), the court may make an order for the forfeiture or disposal of any knife, offensive weapon, or substance in respect of which the crime was committed.
+
+1927 No 35 s 53A(3)–(6); 1976 No 157 s 4(1); 1979 No 133 s 2
 
 <details><summary>Amendment history</summary>
 
-- Section 202B: inserted, on 1 February 1982, by [section 48(1)](../1981/113-summary-offences-act-1981.md#DLM53746) of the Crimes Amendment Act 1981 (1981 No 113).
+- Section 202B: inserted, on 1 February 1982, by [section 48(1)](../1981/113-summary-offences-act-1981.md#DLM53746) of the Summary Offences Act 1981 (1981 No 113).
 - Section 202B(1): amended, on 1 August 1987, by section 2(2) of the Crimes Amendment Act (No 2) 1987 (1987 No 167).
+- Section 202B(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 202B(2A): inserted, on 1 January 1998, by [section 3](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418009) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
 - Section 202B(2B): inserted, on 1 January 1998, by [section 3](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418009) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section (3): amended, on 1 August 1987, by section 2(2) of the Crimes Amendment Act (No 2) 1987 (1987 No 167).
+- Section 202B(3): amended, on 1 August 1987, by section 2(2)(d) of the Crimes Amendment Act (No 2) 1987 (1987 No 167).
 
 </details>
 
@@ -4476,10 +4517,10 @@ and in any such case the constable may take possession of any knife, offensive w
 
 Where—
 
-- (a) any person is convicted of a crime against paragraph (a) or paragraph (b) of [section 202A(4)](#DLM329710) of this Act; and
+- (a) any person is convicted of a crime against paragraph (a) or paragraph (b) of [section 202A(4)](#DLM329710); and
 - (b) that person has previously been convicted on at least 1 occasion within the preceding 2 years of a crime against either of those paragraphs,—
 
-the Court shall impose a sentence of imprisonment (within the meaning of [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002) on the offender unless the Court is satisfied that, because of the special circumstances of the offence or of the offender, the offender should not be so sentenced.
+the court shall impose a sentence of imprisonment (within the meaning of [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002) on the offender unless the court is satisfied that, because of the special circumstances of the offence or of the offender, the offender should not be so sentenced.
 
 <details><summary>Amendment history</summary>
 
@@ -4526,7 +4567,7 @@ the Court shall impose a sentence of imprisonment (within the meaning of [sectio
 
 (2) No one is guilty of an offence against this section who does any such act as aforesaid in the course of saving his own life or the life of any other person.
 
-1908 No 32 s 201; Criminal Code (1954), s 227 (Canada)
+1908 No 32 s 201; Criminal Code (1954) s 227 (Canada)
 
 ### Female genital mutilation
 
@@ -4544,7 +4585,7 @@ the Court shall impose a sentence of imprisonment (within the meaning of [sectio
 
 **female genital mutilation** means the excision, infibulation, or mutilation of the whole or part of the labia majora, labia minora, or clitoris of any person
 
-**midwife** means a health practitioner who is, or is deemed to be, registered with the Midwifery Council established by [section 114(3)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of midwifery.
+**midwife** means a health practitioner who is, or is deemed to be, registered with the Midwifery Council established by [section 114(3)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of midwifery
 
 **sexual reassignment procedure** means any surgical procedure that is performed for the purposes of altering (whether wholly or partly) the genital appearance of a person to the genital appearance of a person of the opposite sex
 
@@ -4553,9 +4594,9 @@ the Court shall impose a sentence of imprisonment (within the meaning of [sectio
 - (a) a medical practitioner for the purpose of gaining registration as a medical practitioner; or
 - (b) a midwife for the purpose of gaining registration as a midwife.
 
-(2) Subject to subsection (3) of this section, every one is liable to imprisonment for a term not exceeding 7 years who performs, or causes to be performed, on any other person, any act involving female genital mutilation.
+(2) Subject to subsection (3), every one is liable to imprisonment for a term not exceeding 7 years who performs, or causes to be performed, on any other person, any act involving female genital mutilation.
 
-(3) Nothing in subsection (2) of this section applies in respect of—
+(3) Nothing in subsection (2) applies in respect of—
 
 - (a) any medical or surgical procedure (including a sexual reassignment procedure) that is performed on any person—
   - (i) for the benefit of that person's physical or mental health; and
@@ -4565,9 +4606,9 @@ the Court shall impose a sentence of imprisonment (within the meaning of [sectio
   - (ii) for the benefit of that person's health or the health of the child; and
   - (iii) by a medical practitioner or a midwife or a trainee health professional, or by any other person in any case where the case is urgent and no medical practitioner or midwife or trainee health professional is available.
 
-(4) In determining, for the purposes of subsection (3) of this section, whether or not any medical or surgical procedure is performed on any person for the benefit of that person's physical or mental health, no account shall be taken of the effect on that person of any belief on the part of that person or any other person that the procedure is necessary or desirable as, or as part of, a cultural, religious, or other custom or practice.
+(4) In determining, for the purposes of subsection (3), whether or not any medical or surgical procedure is performed on any person for the benefit of that person's physical or mental health, no account shall be taken of the effect on that person of any belief on the part of that person or any other person that the procedure is necessary or desirable as, or as part of, a cultural, religious, or other custom or practice.
 
-(5) Nothing in subsection (3) of this section limits or affects any enactment or rule of law relating to consent to any medical or surgical procedure or treatment.
+(5) Nothing in subsection (3) limits or affects any enactment or rule of law relating to consent to any medical or surgical procedure or treatment.
 
 (6) It is no defence to a charge under this section that the person on whom the act involving female genital mutilation was performed consented to that act, or that the person charged believed that such consent had been given.
 
@@ -4577,7 +4618,7 @@ the Court shall impose a sentence of imprisonment (within the meaning of [sectio
 
 - Section 204A: inserted, on 1 January 1996, by section 3 of the Crimes Amendment Act 1995 (1995 No 49).
 - Section 204A(1) **midwife**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 204A(1) **Registered midwife**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 204A(1) **registered midwife**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 204A(1) **trainee health professional** paragraph (b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 204A(3)(b)(iii): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
@@ -4587,24 +4628,24 @@ the Court shall impose a sentence of imprisonment (within the meaning of [sectio
 
 #### 204B Further offences relating to female genital mutilation
 
-(1) Every one is liable to imprisonment for a term not exceeding 7 years who, with intent that there be done, outside New Zealand, to or in relation to any child under the age of 17 years (being a child who is a New Zealand citizen or is ordinarily resident in New Zealand), any act which, if done in New Zealand, would be an offence against [section 204A](#DLM329734) of this Act,—
+(1) Every one is liable to imprisonment for a term not exceeding 7 years who, with intent that there be done, outside New Zealand, to or in relation to any child under the age of 17 years (being a child who is a New Zealand citizen or is ordinarily resident in New Zealand), any act which, if done in New Zealand, would be an offence against [section 204A](#DLM329734),—
 
 - (a) causes that child to be sent or taken out of New Zealand; or
 - (b) makes any arrangements for the purposes of causing that child to be sent or taken out of New Zealand.
 
-(2) Every one is liable to imprisonment for a term not exceeding 7 years who, in New Zealand, aids, incites, counsels, or procures the doing, outside New Zealand, in relation to any person who is a New Zealand citizen or is ordinarily resident in New Zealand, of any act which, if done in New Zealand, would be an offence against [section 204A](#DLM329734) of this Act, whether or not the act is in fact done.
+(2) Every one is liable to imprisonment for a term not exceeding 7 years who, in New Zealand, aids, incites, counsels, or procures the doing, outside New Zealand, in relation to any person who is a New Zealand citizen or is ordinarily resident in New Zealand, of any act which, if done in New Zealand, would be an offence against [section 204A](#DLM329734), whether or not the act is in fact done.
 
 (3) Every one is liable to imprisonment for a term not exceeding 7 years who, in New Zealand, incites, counsels, procures, or induces any person who is a New Zealand citizen or is ordinarily resident in New Zealand—
 
-- (a) to submit, outside New Zealand, to any act which, if done in New Zealand, would be an offence against [section 204A](#DLM329734) of this Act; or
+- (a) to submit, outside New Zealand, to any act which, if done in New Zealand, would be an offence against [section 204A](#DLM329734); or
 - (b) to acquiesce in the doing, outside New Zealand, on that person, of any such act; or
 - (c) to permit any such act to be done, outside New Zealand, on that person,—
 
 whether or not, in any case, the act is in fact done.
 
-(4) It is no defence to a charge under subsection (2) or subsection (3) of this section that the person on whom the act was done consented to that act, or that the person charged believed that such consent had been given.
+(4) It is no defence to a charge under subsection (2) or subsection (3) that the person on whom the act was done consented to that act, or that the person charged believed that such consent had been given.
 
-(5) No person shall be charged as a party to an offence committed in relation to her against subsection (2) or subsection (3) of this section.
+(5) No person shall be charged as a party to an offence committed in relation to her against subsection (2) or subsection (3).
 
 <details><summary>Amendment history</summary>
 
@@ -4620,7 +4661,7 @@ whether or not, in any case, the act is in fact done.
 
 (1) Bigamy is—
 
-- (a) the act of a person who, being married, goes through a form of marriage or civil union in New Zealand with a third person; or
+- (a) the act of a person who, being married, goes through form of marriage or civil union in New Zealand with a third person; or
 - (b) the act of a person who goes through a form of marriage in New Zealand with any other person whom he or she knows to be married or in a civil union; or
 - (c) the act of a New Zealand citizen, or a person ordinarily resident in New Zealand, who, being married or in a civil union, goes through a form of marriage with a third person anywhere outside New Zealand; or
 - (d) the act of a New Zealand citizen, or a person ordinarily resident in New Zealand, who goes through a form of marriage anywhere outside New Zealand with any other person whom he or she knows to be married or in a civil union; or
@@ -4633,7 +4674,7 @@ whether or not, in any case, the act is in fact done.
 - (b) a form of civil union is any form of civil union recognised under the [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384) as a valid form of civil union under that Act:
 - (c) no form of marriage or civil union may be held to be an invalid form of marriage or civil union by reason of any act or omission of the person charged with bigamy, if it is otherwise a valid form.
 
-(3) It shall not be a defence to a charge of bigamy to prove that if the parties were unmarried or not in a civil union they would have been incompetent to contract marriage or enter into a civil union
+(3) It shall not be a defence to a charge of bigamy to prove that if the parties were unmarried or not in a civil union they would have been incompetent to contract marriage or enter into a civil union.
 
 (4) No person commits bigamy by going through a form of marriage or entering into a civil union if that person—
 
@@ -4665,7 +4706,7 @@ whether or not, in any case, the act is in fact done.
 
 Every one who commits bigamy is liable to imprisonment for a term not exceeding 7 years:
 
-Provided that if the Judge is satisfied that the person with whom the offender went through the form of marriage or with whom the offender entered into a civil union, knew, at the time when the offence was committed, that the marriage or civil union would be void, the offender is liable to imprisonment for a term not exceeding 2 years.
+provided that if the Judge is satisfied that the person with whom the offender went through the form of marriage or with whom the offender entered into a civil union, knew, at the time when the offence was committed, that the marriage or civil union would be void, the offender is liable to imprisonment for a term not exceeding 2 years.
 
 1908 No 32 s 225
 
@@ -4702,7 +4743,7 @@ Every one is liable to imprisonment for a term not exceeding 14 years who unlawf
 - (b) with intent to have sexual connection with him or her; or
 - (c) with intent to cause him or her to be married to or to have sexual connection with some other person.
 
-1908 No 32, s 226
+1908 No 32 s 226
 
 <details><summary>Amendment history</summary>
 
@@ -4720,7 +4761,7 @@ Every one is liable to imprisonment for a term not exceeding 14 years who unlawf
 - (b) with intent to cause him or her to be confined or imprisoned; or
 - (c) with intent to cause him or her to be sent or taken out of New Zealand.
 
-Criminal Code (1954), s 233 (Canada)
+Criminal Code (1954) s 233 (Canada)
 
 <details><summary>Amendment history</summary>
 
@@ -4755,7 +4796,7 @@ For the purposes of [sections 208](#DLM329771) and [209](#DLM329775), a person u
 
 (4) In this section **young person** means a person under the age of 16 years.
 
-1908 No 32, ss 229, 230; 1941 No 10, part Schedule; 1952 No 42, s 3
+1908 No 32 ss 229, 230; 1941 No 10 part Schedule; 1952 No 42 s 3
 
 <details><summary>Amendment history</summary>
 
@@ -4892,7 +4933,7 @@ A person who claims in good faith a right to the possession of a young person un
 
 (2) Any Order in Council exempting a device from the provisions of this Part expires 2 years after it is made.
 
-(2) A reference in this Part of this Act to a party to a private communication is a reference to—
+(2) A reference in this Part to a party to a private communication is a reference to—
 
 - (a) any originator of the communication and any person intended by the originator to receive it; and
 - (b) a person who, with the express or implied consent of any originator of the communication or any person intended by the originator to receive it, intercepts the communication.
@@ -4915,21 +4956,21 @@ A person who claims in good faith a right to the possession of a young person un
 
 - (a) is a party to that private communication; or
 - (b) does so pursuant to, and in accordance with the terms of, any authority conferred on him or her by or under—
-  - (i) [Part 11A](#DLM330797) of this Act; or
+  - (i) [Part 11A](#DLM330797); or
   - (ii) *\[Repealed\]*
   - (iii) the [New Zealand Security Intelligence Service Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md); or
   - (iiia) the [Government Communications Security Bureau Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md); or
   - (iv) the [Misuse of Drugs Amendment Act 1978](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23069); or
   - (v) the [International Terrorism (Emergency Powers) Act 1987](../1987/179-international-terrorism-emergency-powers-act-1987.md#DLM124822).
 
-(3) Subsection (1) of this section does not apply to the interception by any member of the Police of a private communication by means of an interception device where—
+(3) Subsection (1) does not apply to the interception by any constable of a private communication by means of an interception device where—
 
 - (a) an emergency has arisen in which there are reasonable grounds for believing that any person (in this section referred to as the suspect) is threatening the life of, or serious injury to, any other person in his presence or in the immediate vicinity; and
-- (b) the use of the interception device by that member of the Police is authorised by a commissioned officer of the Police who believes on reasonable grounds that the use of the interception device to intercept any private communication to which the suspect is a party during the emergency will facilitate the protection of any person who is threatened by the suspect.
+- (b) the use of the interception device by that constable is authorised by a constable who is of or above the level of position of inspector who believes on reasonable grounds that the use of the interception device to intercept any private communication to which the suspect is a party during the emergency will facilitate the protection of any person who is threatened by the suspect.
 
 (4) Subsection (1) does not apply to any monitoring of a prisoner call under [section 113](../2004/50-corrections-act-2004.md#DLM296084) of the Corrections Act 2004 or any interception of a private communication if the interception is authorised under [section 189B](../2004/50-corrections-act-2004.md#DLM1955998) of that Act.
 
-(5) Subsection (1) does not apply to the interception of private communications by any interception device operated by a person engaged in providing an Internet or other communication service to the public if-
+(5) Subsection (1) does not apply to the interception of private communications by any interception device operated by a person engaged in providing an Internet or other communication service to the public if—
 
 - (a) the interception is carried out by an employee of the person providing that Internet or other communication service to the public in the course of that person's duties; and
 - (b) the interception is carried out for the purpose of maintaining that Internet or other communication service; and
@@ -4953,11 +4994,14 @@ A person who claims in good faith a right to the possession of a young person un
 - Section 216B(2): substituted, on 1 February 1998, by [section 4(1)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418010) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
 - Section 216B(2)(b)(ii): repealed, on 1 October 2003, by [section 10(4)](../2003/39-crimes-amendment-act-2003.md#DLM199793) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 216B(2)(b)(iiia): inserted, on 2 April 2003, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
+- Section 216B(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 216B(3): amended, on 1 October 2003, by [section 10(3)](../2003/39-crimes-amendment-act-2003.md#DLM199793) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 216B(3): amended, on 1 February 1998, by [section 4(2)(a)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418010) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 216B(3)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 216B(3)(b): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 216B(3)(b): amended, on 1 October 2003, by [section 10(5)](../2003/39-crimes-amendment-act-2003.md#DLM199793) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 216B(3)(b): amended, on 1 February 1998, by [section 4(2)(b)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418010) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 216B(4): inserted, on 14 October 1999, by section 10(2) of the Penal Institutions Amendment Act 1999 (1999 No 114).
+- Section 216B(4): added, on 14 October 1999, by section 10(2) of the Penal Institutions Amendment Act 1999 (1999 No 114).
 - Section 216B(4): amended, on 3 April 2009, by [section 35(2)(a)](../2009/3-corrections-amendment-act-2009.md#DLM1098397) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 216B(4): amended, on 3 April 2009, by [section 35(2)(b)](../2009/3-corrections-amendment-act-2009.md#DLM1098397) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 216B(4): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
@@ -4971,18 +5015,18 @@ A person who claims in good faith a right to the possession of a young person un
 
 #### 216C Prohibition on disclosure of private communications unlawfully intercepted
 
-(1) Subject to subsection (2) of this section, where a private communication has been intercepted in contravention of [section 216B](#DLM329814) of this Act, every one is liable to imprisonment for a term not exceeding 2 years who intentionally—
+(1) Subject to subsection (2), where a private communication has been intercepted in contravention of [section 216B](#DLM329814), every one is liable to imprisonment for a term not exceeding 2 years who intentionally—
 
 - (a) discloses the private communication, or the substance, meaning, or purport of the communication, or any part of it; or
 - (b) discloses the existence of the private communication,—
 
-if he knows that it has come to his knowledge as a direct or indirect result of a contravention of [section 216B](#DLM329814) of this Act.
+if he knows that it has come to his knowledge as a direct or indirect result of a contravention of [section 216B](#DLM329814).
 
-(2) Subsection (1) of this section does not apply where the disclosure is made—
+(2) Subsection (1) does not apply where the disclosure is made—
 
 - (a) to a party to the communication or with the express or implied consent of such a party; or
 - (b) in the course, or for the purpose, of—
-  - (i) an investigation by the Police into an alleged offence against this section or [section 216B](#DLM329814) of this Act; or
+  - (i) an investigation by the Police into an alleged offence against this section or [section 216B](#DLM329814); or
   - (ii) giving evidence in any civil or criminal proceedings relating to the unlawful interception of a private communication by means of an interception device or the unlawful disclosure of a private communication unlawfully intercepted by that means; or
   - (iii) giving evidence in any other civil or criminal proceeding where that evidence is not rendered inadmissible by the [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462) or [section 25](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23666) of the Misuse of Drugs Amendment Act 1978 or any other enactment or rule of law; or
   - (iv) determining whether the disclosure is admissible in any civil or criminal proceedings.
@@ -5008,24 +5052,28 @@ if he knows that it has come to his knowledge as a direct or indirect result of 
 
 any interception device—
 
-- (i) the sole or principal purpose of which he knows to be the surreptitious interception of private communications; or
-- (ii) that he holds out as being useful for the surreptitious interception of private communications (whether or not he also holds it out as being useful for any other purpose).
+|  |  |
+| --- | --- |
+| (i) | the sole or principal purpose of which he knows to be the surreptitious interception of private communications; or |
+| (ii) | that he holds out as being useful for the surreptitious interception of private communications (whether or not he also holds it out as being useful for any other purpose). |
 
 (2) It is a defence to a charge under this section if the person charged proves either—
 
-- (a) that at the time he did any act referred to in any of paragraphs (a) to (d) of subsection (1) of this section he believed that the other person referred to in the relevant paragraph was a member of the Police, or an officer of the New Zealand Security Intelligence Service or the Government Communications Security Bureau, acting in the course of his official duties; or
+- (a) that at the time he did any act referred to in any of paragraphs (a) to (d) of subsection (1) he believed that the other person referred to in the relevant paragraph was a constable, or an officer of the New Zealand Security Intelligence Service or the Government Communications Security Bureau, acting in the course of his official duties; or
 - (b) where the charge relates to the supply of an interception device otherwise than for valuable consideration, that—
-  - (i) he supplied the interception device to the other person referred to in paragraph (c) or paragraph (d) of subsection (1) of this section for the purpose of any proceeding or of any investigation or examination preliminary or incidental to any proceeding; or
-  - (ii) being a member of the Police or an officer of the New Zealand Security Intelligence Service or the Government Communications Security Bureau, he supplied the interception device in the course of his official duties to the other person referred to in the said paragraph (c) or the said paragraph (d) for any lawful purpose.
+  - (i) he supplied the interception device to the other person referred to in paragraph (c) or paragraph (d) of subsection (1) for the purpose of any proceeding or of any investigation or examination preliminary or incidental to any proceeding; or
+  - (ii) being a constable or an officer of the New Zealand Security Intelligence Service or the Government Communications Security Bureau, he supplied the interception device in the course of his official duties to the other person referred to in the said paragraph (c) or the said paragraph (d) for any lawful purpose.
 
 <details><summary>Amendment history</summary>
 
 - Section 216D: inserted, on 6 August 1979, by section 2 of the Crimes Amendment Act 1979 (1979 No 5).
 - Section 216D heading: amended, on 1 October 2003, by [section 12(a)](../2003/39-crimes-amendment-act-2003.md#DLM199795) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 216D(1)(d): amended, on 1 October 2003, by [section 12(b)](../2003/39-crimes-amendment-act-2003.md#DLM199795) of the Crimes Amendment Act 2003 (2003 No 39.
+- Section 216D(1): amended, on 1 October 2003, by [section 12(b)](../2003/39-crimes-amendment-act-2003.md#DLM199795) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 216D(2)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 216D(2)(a): amended, on 2 April 2003, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
 - Section 216D(2)(b): amended, on 1 October 2003, by [section 12(c)](../2003/39-crimes-amendment-act-2003.md#DLM199795) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 216D(2)(b)(i): amended, on 1 October 2003, by [section 12(d)](../2003/39-crimes-amendment-act-2003.md#DLM199795) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 216B(2)(b)(ii): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 216D(2)(b)(ii): amended, on 1 October 2003, by [section 12(d)](../2003/39-crimes-amendment-act-2003.md#DLM199795) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 216D(2)(b)(ii): amended, on 2 April 2003, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) of the Government Communications Security Bureau Act 2003 (2003 No 9).
 
@@ -5035,7 +5083,7 @@ any interception device—
 
 #### 216E Forfeiture
 
-Where any person is convicted of a crime against [section 216B](#DLM329814) or [section 216D](#DLM329838) of this Act in respect of any interception devices the sole or principal purpose of which is the surreptitious interception of private communications, the Court may, as part of the sentence, order that the interception devices shall be forfeited; and, in such a case, the interception devices shall thereupon become forfeited to the Crown accordingly, and may be disposed of in such manner as the Commissioner of Police directs.
+Where any person is convicted of a crime against [section 216B](#DLM329814) or [section 216D](#DLM329838) in respect of any interception devices the sole or principal purpose of which is the surreptitious interception of private communications, the court may, as part of the sentence, order that the interception devices shall be forfeited; and, in such a case, the interception devices shall thereupon become forfeited to the Crown accordingly, and may be disposed of in such manner as the Commissioner of Police directs.
 
 <details><summary>Amendment history</summary>
 
@@ -5050,18 +5098,20 @@ Where any person is convicted of a crime against [section 216B](#DLM329814) or [
 
 (1) An unlawful disclosure is—
 
-- (a) the intentional and unauthorised disclosure of the existence of an interception warrant to be exercised by a member of the police if the disclosure would, or is likely to, prejudice an investigation; or
+- (a) the intentional and unauthorised disclosure of the existence of an interception warrant to be exercised by a constable if the disclosure would, or is likely to, prejudice an investigation; or
 - (b) the intentional and unauthorised disclosure of—
   - (i) any information gained when undertaking maintenance of a communication service; or
   - (ii) any information gained when assisting with the execution of an interception warrant other than to the agency executing the warrant.
 
-(2) Despite anything in subsection (1)(b)(i), a person may disclose information to any member of the police if the information appears to relate to the commission of a crime that has caused or could cause serious harm to any person.
+(2) Despite anything in subsection (1)(b)(i), a person may disclose information to any constable if the information appears to relate to the commission of a crime that has caused or could cause serious harm to any person.
 
 (3) Every person who makes an unlawful disclosure is liable to imprisonment for a term not exceeding 2 years.
 
 <details><summary>Amendment history</summary>
 
 - Section 216F: inserted, on 1 October 2003, by [section 14](../2003/39-crimes-amendment-act-2003.md#DLM199797) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 216F(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 216F(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -5140,7 +5190,7 @@ Everyone is liable to imprisonment for a term not exceeding 3 years who intentio
 
 (2) In this section, unless the context otherwise requires,—
 
-**publishes** means any of the following
+**publishes** means any of the following:
 
 - (a) displays by any means:
 - (b) sends to any person by any means:
@@ -5163,7 +5213,7 @@ Everyone is liable to imprisonment for a term not exceeding 3 years who intentio
 
 #### 216K Exceptions to prohibition in section 216J
 
-(1) Nothing in [section 216J(1)(a)](#DLM329859), (b), or (c) applies to anything done by any person in the course of, or in connection with, exercising or performing any powers, duties, or functions under any enactment.
+(1) Nothing in [section 216J(1)(a), (b), or (c)](#DLM329859) applies to anything done by any person in the course of, or in connection with, exercising or performing any powers, duties, or functions under any enactment.
 
 (2) Nothing in [section 216J(1)(a)](#DLM329859) applies to any person by reason only of that person publishing an intimate visual recording to a person referred to in [section 216N(1)](#DLM329881).
 
@@ -5183,7 +5233,7 @@ Everyone is liable to imprisonment for a term not exceeding 3 years who intentio
 
 **public data network** has the same meaning as in [section 5](../2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001
 
-**service provider** —
+**service provider**—
 
 - (a) means a person providing Internet access, email access, or both of those facilities, by means of a public data network; but
 - (b) does not include a network operator.
@@ -5198,16 +5248,16 @@ Everyone is liable to imprisonment for a term not exceeding 3 years who intentio
 
 #### 216L Disposal and forfeiture
 
-(1) Where any person is convicted of an offence against [section 216H](#DLM329855) or [section 216I](#DLM329857) or [section 216J](#DLM329859), the Court may, in addition to or instead of passing any other sentence or making any other order in respect of the offence, order that the intimate visual recording be destroyed within 10 working days from the making of the order, and that the recording in the meantime be impounded.
+(1) Where any person is convicted of an offence against [section 216H](#DLM329855) or [section 216I](#DLM329857) or [section 216J](#DLM329859), the court may, in addition to or instead of passing any other sentence or making any other order in respect of the offence, order that the intimate visual recording be destroyed within 10 working days from the making of the order, and that the recording in the meantime be impounded.
 
-(2) Where any person is convicted of an offence against [section 216H](#DLM329855) or [section 216I](#DLM329857) or [section 216J](#DLM329859), the Court may, in addition to or instead of passing any other sentence or making any other order in respect of the offence, order that any equipment, goods, or other thing used in respect of the commission of the offence be forfeited to the Crown; and anything so forfeited must be sold, destroyed, or otherwise disposed of as the Minister of Justice directs.
+(2) Where any person is convicted of an offence against [section 216H](#DLM329855) or [section 216I](#DLM329857) or [section 216J](#DLM329859), the court may, in addition to or instead of passing any other sentence or making any other order in respect of the offence, order that any equipment, goods, or other thing used in respect of the commission of the offence be forfeited to the Crown; and anything so forfeited must be sold, destroyed, or otherwise disposed of as the Minister of Justice directs.
 
-(3) Before making an order under subsection (1) or subsection (2), the Court must give the following persons an opportunity to be heard:
+(3) Before making an order under subsection (1) or subsection (2), the court must give the following persons an opportunity to be heard:
 
 - (a) the person convicted; and
-- (b) any other person who, in the opinion of the Court, would be directly affected by the making of the order.
+- (b) any other person who, in the opinion of the court, would be directly affected by the making of the order.
 
-(4) If the Court is satisfied that the intimate visual recording that was the subject of the prosecution, or any equipment, goods, or other thing used in respect of the commission of the offence, should be delivered to a person other than the person convicted, it may so order.
+(4) If the court is satisfied that the intimate visual recording that was the subject of the prosecution, or any equipment, goods, or other thing used in respect of the commission of the offence, should be delivered to a person other than the person convicted, it may so order.
 
 <details><summary>Amendment history</summary>
 
@@ -5225,7 +5275,7 @@ Everyone is liable to imprisonment for a term not exceeding 3 years who intentio
 - (b) if a notice of appeal is filed within the time so prescribed, until the determination of the appeal; and
 - (c) if the application for leave to appeal is filed within the time so prescribed, until the application is determined, and, if leave to appeal is granted, until the determination of the appeal.
 
-(2) If the operation of any order is suspended until the determination of the appeal, the Court determining the appeal may, by order, cancel or vary the order.
+(2) If the operation of any order is suspended until the determination of the appeal, the court determining the appeal may, by order, cancel or vary the order.
 
 <details><summary>Amendment history</summary>
 
@@ -5239,7 +5289,7 @@ Everyone is liable to imprisonment for a term not exceeding 3 years who intentio
 
 (1) This section applies to the following persons:
 
-- (a) any member of the police; and
+- (a) any constable; and
 - (b) any Customs officer; and
 - (c) any officer or employee of the New Zealand Security Intelligence Service; and
 - (d) any employee of the Department of Corrections and any other employee exercising powers or functions under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848); and
@@ -5251,7 +5301,7 @@ Everyone is liable to imprisonment for a term not exceeding 3 years who intentio
 
 (2) No person referred to in subsection (1)(g) commits an offence against [section 216I](#DLM329857) or [section 216J](#DLM329859) by possessing or publishing the intimate visual recording.
 
-(3) No other person to whom this section applies commits an offence against [section 216H](#DLM329855) or [section 216I](#DLM329857) or [section 216J(1)(a)](#DLM329859) or (b) or (c) by making, possessing, or publishing any intimate visual recording for the purpose of, or in the course of, carrying out the functions set out in subsection (5).
+(3) No other person to whom this section applies commits an offence against [section 216H](#DLM329855) or [section 216I](#DLM329857) or [section 216J(1)(a) or (b) or (c)](#DLM329859) by making, possessing, or publishing any intimate visual recording for the purpose of, or in the course of, carrying out the functions set out in subsection (5).
 
 (4) Subsection (3) does not apply in respect of anything done in bad faith or without reasonable cause.
 
@@ -5271,6 +5321,7 @@ Everyone is liable to imprisonment for a term not exceeding 3 years who intentio
 <details><summary>Amendment history</summary>
 
 - Section 216N: inserted, on 5 December 2006, by [section 4](../2006/75-crimes-intimate-covert-filming-amendment-act-2006.md#DLM398244) of the Crimes (Intimate Covert Filming) Amendment Act 2006 (2006 No 75).
+- Section 216N(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -5285,6 +5336,12 @@ Everyone is liable to imprisonment for a term not exceeding 3 years who intentio
 </details>
 
 ### Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+
+</details>
 
 <a id="DLM329886"></a>
 
@@ -5304,7 +5361,7 @@ In this Part, unless the context otherwise requires,—
 
 **obtain**, in relation to any person, means obtain or retain for himself or herself or for any other person.
 
-1961 No 43 ss [217](#DLM329886), [218](#DLM329895), [263](#DLM330476)
+1961 No 43 [ss 217](#DLM329886), [218](#DLM329895), [263](#DLM330476)
 
 <details><summary>Amendment history</summary>
 
@@ -5313,6 +5370,12 @@ In this Part, unless the context otherwise requires,—
 </details>
 
 ### Unlawful taking
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+
+</details>
 
 <a id="DLM329895"></a>
 
@@ -5334,7 +5397,7 @@ In this Part, unless the context otherwise requires,—
 
 (6) Shellfish of all types are capable of being stolen when in oyster beds, marine farms, layings, and fisheries that are the property of any person and that are sufficiently marked out or shown as such property.
 
-1961 No 43 ss [219](#DLM329897), [225](#DLM330213)
+1961 No 43 [ss 219](#DLM329897), [225](#DLM330213)
 
 <details><summary>Amendment history</summary>
 
@@ -5356,11 +5419,11 @@ In this Part, unless the context otherwise requires,—
 - (a) the property cannot be returned to any owner in the same condition; or
 - (b) any owner is likely to be permanently deprived of the property or of any interest in the property.
 
-(3) In this section, taking does not include obtaining ownership or possession of, or control over, any property with the consent of the person from whom it is obtained, whether or not consent is obtained by deception.
+(3) In this section, **taking** does not include obtaining ownership or possession of, or control over, any property with the consent of the person from whom it is obtained, whether or not consent is obtained by deception.
 
 (4) For tangible property, theft is committed by a taking when the offender moves the property or causes it to be moved.
 
-1961 No 43 s [220(1)](#DLM330201), [(2)](#DLM330201), [(5)](#DLM330201)
+1961 No 43 [s 220(1), (2), (5)](#DLM330201)
 
 <details><summary>Amendment history</summary>
 
@@ -5383,7 +5446,7 @@ In this Part, unless the context otherwise requires,—
 
 (4) For the purposes of subsection (1), it is a question of law whether the circumstances required any person to account or to act in accordance with any requirements.
 
-1961 No 43 ss [222](#DLM330205), [223](#DLM330209), [224](#DLM330211)
+1961 No 43 [ss 222](#DLM330205), [223](#DLM330209), [224](#DLM330211)
 
 <details><summary>Amendment history</summary>
 
@@ -5397,7 +5460,7 @@ In this Part, unless the context otherwise requires,—
 
 Every one commits theft if he or she kills any animal that is the property of any other person with intent to steal the carcass, skin, or plumage, or any other part, of the animal.
 
-1961 No 43 s [221](#DLM330203)
+1961 No 43 [s 221](#DLM330203)
 
 <details><summary>Amendment history</summary>
 
@@ -5411,7 +5474,7 @@ Every one commits theft if he or she kills any animal that is the property of an
 
 A person may be convicted of theft of another person's property even though those persons were married to, or in a civil union or a de facto relationship with, each other at the time of the theft.
 
-1961 No 43 s [226](#DLM330215)
+1961 No 43 [s 226](#DLM330215)
 
 <details><summary>Amendment history</summary>
 
@@ -5432,7 +5495,7 @@ Every one who commits theft is liable as follows:
 - (c) if the value of the property stolen exceeds $500 but does not exceed $1,000, to imprisonment for a term not exceeding 1 year; or
 - (d) if the value of the property stolen does not exceed $500, to imprisonment for a term not exceeding 3 months.
 
-1961 No 43 s [227](#DLM330218)
+1961 No 43 [s 227](#DLM330218)
 
 <details><summary>Amendment history</summary>
 
@@ -5446,7 +5509,7 @@ Every one who commits theft is liable as follows:
 
 (1) This section applies if—
 
-- (a) any member of the police has reasonable grounds for believing that any property that has been stolen or unlawfully obtained is—
+- (a) any constable has reasonable grounds for believing that any property that has been stolen or unlawfully obtained is—
   - (i) in the possession of any person; or
   - (ii) in any container, package, or receptacle; or
   - (iii) in or on any aircraft, hovercraft, or ship or ferry or other vessel, train, or vehicle; and
@@ -5455,22 +5518,26 @@ Every one who commits theft is liable as follows:
   - (ii) in or on any railway or railway line or railway station or in any depot, terminus, or yard; or
   - (iii) in or on any other place used between trips by vehicles engaged in the carriage of goods for reward.
 
-(2) In the circumstances specified in subsection (1), the member of the police may, without warrant, search and detain for the purpose of searching the person, container, package, receptacle, aircraft, hovercraft, or ship or ferry or other vessel, train, or vehicle, and may take possession of any property described in subsection (1)(a) found during the search.
+(2) In the circumstances specified in subsection (1), the constable may, without warrant, search and detain for the purpose of searching the person, container, package, receptacle, aircraft, hovercraft, or ship or ferry or other vessel, train, or vehicle, and may take possession of any property described in subsection (1)(a) found during the search.
 
-(3) If it is necessary for any member of the police to stop a vehicle for the purpose of exercising the power conferred by subsection (2) to search a person who is in the vehicle, [sections 314A to 314D](#DLM331219) apply with any necessary modifications as if references in those sections to a statutory search power were references to the power to search a person under subsection (2).
+(3) If it is necessary for any constable to stop a vehicle for the purpose of exercising the power conferred by subsection (2) to search a person who is in the vehicle, [sections 314A to 314D](#DLM331219) apply with any necessary modifications as if references in those sections to a statutory search power were references to the power to search a person under subsection (2).
 
 (4) Subsection (3) does not limit the application of [sections 314A to 314D](#DLM331219) in respect of the stopping of any vehicle for the purpose of exercising the power to search the vehicle under subsection (2).
 
-(5) Any member of the police conducting a search under subsection (2) may use reasonable force, if necessary,—
+(5) Any constable conducting a search under subsection (2) may use reasonable force, if necessary,—
 
 - (a) to break open any container, package, or receptacle:
 - (b) to effect entry to any aircraft, hovercraft, or ship or ferry or other vessel, train, or vehicle.
 
-1961 No 43 s [227A](#DLM330223)
+1961 No 43 [s 227A](#DLM330223)
 
 <details><summary>Amendment history</summary>
 
 - Section 224: substituted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 224(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 224(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 224(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 224(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -5478,26 +5545,31 @@ Every one who commits theft is liable as follows:
 
 #### 225 Power to search vehicles for goods stolen or obtained by crimes involving dishonesty
 
-(1) Any member of the police who has reasonable grounds for believing that any property that is stolen or obtained by a crime involving dishonesty is in or on any vehicle may, without warrant, search that vehicle for the purpose of locating that property.
+(1) Any constable who has reasonable grounds for believing that any property that is stolen or obtained by a crime involving dishonesty is in or on any vehicle may, without warrant, search that vehicle for the purpose of locating that property.
 
-(2) Any member of the police conducting a search under subsection (1) may use reasonable force, if necessary, to effect entry to the vehicle.
+(2) Any constable conducting a search under subsection (1) may use reasonable force, if necessary, to effect entry to the vehicle.
 
-(3) During a search under subsection (1), any member of the police may seize any property that is—
+(3) During a search under subsection (1), any constable may seize any property that is—
 
 - (a) stolen or obtained by a crime involving dishonesty; and
 - (b) found in or on the vehicle.
 
-(4) Every member of the police must, before conducting a search under subsection (1),—
+(4) Every constable must, before conducting a search under subsection (1),—
 
 - (a) identify himself or herself to any person in or on the vehicle; and
-- (b) if the member is not in uniform and if so required, produce evidence that the member is a member of the police; and
+- (b) if the constable is not in uniform and if so required, produce evidence that the constable is a constable; and
 - (c) tell any person in or on the vehicle that the search is being conducted under this section.
 
-1961 No 43 s [227B](#DLM330227)
+1961 No 43 [s 227B](#DLM330227)
 
 <details><summary>Amendment history</summary>
 
 - Section 225: substituted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 225(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 225(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 225(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 225(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 225(4)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -5513,7 +5585,7 @@ Every one who commits theft is liable as follows:
 
 (2) Every one is liable to imprisonment for a term not exceeding 2 years who attempts to commit the offence in subsection (1) or who, dishonestly and without claim of right, interferes with, or gets into or upon, any vehicle, ship, or aircraft.
 
-1961 No 43 s [228](#DLM330230)
+1961 No 43 [s 228](#DLM330230)
 
 <details><summary>Amendment history</summary>
 
@@ -5527,7 +5599,7 @@ Every one who commits theft is liable as follows:
 
 Every one is liable to imprisonment for a term not exceeding 1 year who, without lawful authority or excuse, has in his or her possession any instrument capable of being used for taking or converting any vehicle, ship, or aircraft with intent to use it for such a purpose.
 
-1961 No 43 s [229](#DLM330233)
+1961 No 43 [s 229](#DLM330233)
 
 <details><summary>Amendment history</summary>
 
@@ -5541,7 +5613,7 @@ Every one is liable to imprisonment for a term not exceeding 1 year who, without
 
 <details><summary>Amendment history</summary>
 
-- Section 227A: substituted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 227A: repealed, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
 
 </details>
 
@@ -5553,7 +5625,7 @@ Every one is liable to imprisonment for a term not exceeding 1 year who, without
 
 <details><summary>Amendment history</summary>
 
-- Section 227B: substituted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 227B: repealed, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
 
 </details>
 
@@ -5568,7 +5640,7 @@ Every one is liable to imprisonment for a term not exceeding 7 years who, with i
 - (a) dishonestly and without claim of right, takes or obtains any document; or
 - (b) dishonestly and without claim of right, uses or attempts to use any document.
 
-1961 No 43 s [229A](#DLM330235)
+1961 No 43 [s 229A](#DLM330235)
 
 <details><summary>Amendment history</summary>
 
@@ -5584,7 +5656,7 @@ Every one is liable to imprisonment for a term not exceeding 7 years who, with i
 
 (2) Every trustee who commits a criminal breach of trust is liable to imprisonment for a term not exceeding 7 years.
 
-1961 No 43 s [230](#DLM330238)
+1961 No 43 [s 230](#DLM330238)
 
 <details><summary>Amendment history</summary>
 
@@ -5598,7 +5670,7 @@ Every one is liable to imprisonment for a term not exceeding 7 years who, with i
 
 <details><summary>Amendment history</summary>
 
-- Section 229A: substituted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 229A: repealed, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
 
 </details>
 
@@ -5628,6 +5700,12 @@ Every one is liable to imprisonment for a term not exceeding 7 years who, with i
 
 ### Burglary
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+
+</details>
+
 <a id="DLM330242"></a>
 
 #### 231 Burglary
@@ -5644,7 +5722,7 @@ Every one is liable to imprisonment for a term not exceeding 7 years who, with i
 - (a) entrance into a building or ship is made as soon as any part of the body of the person making the entrance, or any part of any instrument used by that person, is within the building or ship; and
 - (b) every one who gains entrance to a building or ship by any threat or artifice used for that purpose is to be treated as having entered without authority.
 
-1961 No 43 ss [240](#DLM330275), [241](#DLM330283), [242](#DLM330285)
+1961 No 43 [ss 240](#DLM330275), [241](#DLM330283), [242](#DLM330285)
 
 <details><summary>Amendment history</summary>
 
@@ -5663,7 +5741,7 @@ Every one is liable to imprisonment for a term not exceeding 7 years who, with i
 
 (2) Every one is liable to imprisonment for a term not exceeding 5 years who is armed with a weapon with intent to commit burglary.
 
-1961 No 43, ss [240A](#DLM330278), [243](#DLM330289)
+1961 No 43 [ss 240A](#DLM330278), [243](#DLM330289)
 
 <details><summary>Amendment history</summary>
 
@@ -5680,9 +5758,9 @@ Every one is liable to imprisonment for a term not exceeding 7 years who, with i
 - (a) has in his or her possession any instrument capable of being used for burglary with intent to use it for such a purpose; or
 - (b) has his or her face covered or is otherwise disguised with intent to commit any crime.
 
-(2) If any person is convicted of being in possession of an instrument for burglary, the Court may, if it thinks fit, order the instrument to be forfeited to the Crown or disposed of as the Court directs at the expense of the convicted person, and may order the person to pay any reasonable cost incurred by the Commissioner of Police in retaining the instrument.
+(2) If any person is convicted of being in possession of an instrument for burglary, the court may, if it thinks fit, order the instrument to be forfeited to the Crown or disposed of as the court directs at the expense of the convicted person, and may order the person to pay any reasonable cost incurred by the Commissioner of Police in retaining the instrument.
 
-1961 No 43 s [244](#DLM330403); 1999 No 93 s [97(d)](../1999/93-animal-products-act-1999.md#DLM35242)
+1961 No 43 [s 244](#DLM330403); 1999 No 93 [s 97(d)](../1999/93-animal-products-act-1999.md#DLM35242)
 
 <details><summary>Amendment history</summary>
 
@@ -5692,6 +5770,12 @@ Every one is liable to imprisonment for a term not exceeding 7 years who, with i
 
 ### Robbery and blackmail
 
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+
+</details>
+
 <a id="DLM330250"></a>
 
 #### 234 Robbery
@@ -5700,7 +5784,7 @@ Every one is liable to imprisonment for a term not exceeding 7 years who, with i
 
 (2) Every one who commits robbery is liable to imprisonment for a term not exceeding 10 years.
 
-1961 No 43 s [234](#DLM330250)
+1961 No 43 [s 234](#DLM330250)
 
 <details><summary>Amendment history</summary>
 
@@ -5718,7 +5802,7 @@ Every one is liable to imprisonment for a term not exceeding 14 years who—
 - (b) being together with any other person or persons, robs any person; or
 - (c) being armed with any offensive weapon or instrument, or any thing appearing to be such a weapon or instrument, robs any other person.
 
-1961 No 43 s [235](#DLM330254)
+1961 No 43 [s 235](#DLM330254)
 
 <details><summary>Amendment history</summary>
 
@@ -5738,7 +5822,7 @@ Every one is liable to imprisonment for a term not exceeding 14 years who—
 
 (2) Every one who assaults any person with intent to rob that person or any other person is liable to imprisonment for a term not exceeding 7 years.
 
-1961 No 43 ss [235(1)](#DLM330254), [237](#DLM330263)
+1961 No 43 [ss 235(1)](#DLM330254), [237](#DLM330263)
 
 <details><summary>Amendment history</summary>
 
@@ -5759,7 +5843,7 @@ Every one is liable to imprisonment for a term not exceeding 14 years who—
 
 (3) In this section and in [section 239](#DLM330270), **benefit** means any benefit, pecuniary advantage, privilege, property, service, or valuable consideration.
 
-1961 No 43 s [238](#DLM330268)
+1961 No 43 [s 238](#DLM330268)
 
 <details><summary>Amendment history</summary>
 
@@ -5773,7 +5857,7 @@ Every one is liable to imprisonment for a term not exceeding 14 years who—
 
 Every one who commits blackmail is liable to imprisonment for a term not exceeding 14 years.
 
-1961 No 43 s [238(1)](#DLM330268)
+1961 No 43 [s 238(1)](#DLM330268)
 
 <details><summary>Amendment history</summary>
 
@@ -5789,7 +5873,7 @@ Every one who commits blackmail is liable to imprisonment for a term not exceedi
 
 (2) Every one is liable to imprisonment for a term not exceeding 7 years who, with menaces or by any threat, demands any property from any persons with intent to steal it.
 
-1961 No 43 ss [236](#DLM330259), [239](#DLM330270)
+1961 No 43 [ss 236](#DLM330259), [239](#DLM330270)
 
 <details><summary>Amendment history</summary>
 
@@ -5798,6 +5882,12 @@ Every one who commits blackmail is liable to imprisonment for a term not exceedi
 </details>
 
 ### Crimes involving deceit
+
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+
+</details>
 
 <a id="DLM330275"></a>
 
@@ -5818,7 +5908,7 @@ Every one who commits blackmail is liable to imprisonment for a term not exceedi
 - (b) an omission to disclose a material particular, with intent to deceive any person, in circumstances where there is a duty to disclose it; or
 - (c) a fraudulent device, trick, or stratagem used with intent to deceive any person.
 
-1961 No 43 ss [246](#DLM330408), [247](#DLM330413), [270](#DLM330704)
+1961 No 43 [ss 246](#DLM330408), [247](#DLM330413), [270](#DLM330704)
 
 <details><summary>Amendment history</summary>
 
@@ -5832,7 +5922,7 @@ Every one who commits blackmail is liable to imprisonment for a term not exceedi
 
 <details><summary>Amendment history</summary>
 
-- Section 240A: substituted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 240A: repealed, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
 
 </details>
 
@@ -5848,7 +5938,7 @@ Every one who is guilty of obtaining by deception or causing loss by deception i
 - (b) if the loss caused or the value of what is obtained or sought to be obtained exceeds $500 but does not exceed $1,000, to imprisonment for a term not exceeding 1 year:
 - (c) if the loss caused or the value of what is obtained or sought to be obtained does not exceed $500, to imprisonment for a term not exceeding 3 months.
 
-1961 No 43 s [246(2)](#DLM330408)
+1961 No 43 [s 246(2)](#DLM330408)
 
 <details><summary>Amendment history</summary>
 
@@ -5871,7 +5961,7 @@ Every one who is guilty of obtaining by deception or causing loss by deception i
 - (a) knows the statement is false in a material particular; or
 - (b) is reckless as to the whether the statement is false in a material particular.
 
-1961 No 43 s [250](#DLM330425)
+1961 No 43 [s 250](#DLM330425)
 
 <details><summary>Amendment history</summary>
 
@@ -5880,6 +5970,12 @@ Every one who is guilty of obtaining by deception or causing loss by deception i
 </details>
 
 ### Money laundering
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+
+</details>
 
 <a id="DLM330289"></a>
 
@@ -5929,7 +6025,7 @@ Every one who is guilty of obtaining by deception or causing loss by deception i
 
 (6) Nothing in this section or in [sections 244](#DLM330403) or [245](#DLM330405) limits or restricts the operation of any other provision of this Act or any other enactment.
 
-1961 No 43 ss [233](#DLM330247), [257A(1)-(5)](#DLM330448)
+1961 No 43 [ss 233](#DLM330247), [257A(1)–(5)](#DLM330448)
 
 <details><summary>Amendment history</summary>
 
@@ -5947,7 +6043,13 @@ It is a defence to a charge under [section 243](#DLM330289) if the person charge
 - (b) the enforcement or intended enforcement of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md); or
 - (c) the enforcement or intended enforcement of the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md).
 
-1961 No 43 s [257A(6)](#DLM330448)
+1961 No 43 [s 257A(6)](#DLM330448)
+
+<details><summary>Amendment history</summary>
+
+- Section 244: substituted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+
+</details>
 
 <a id="DLM330405"></a>
 
@@ -5961,7 +6063,7 @@ It is a defence to a charge under [section 243](#DLM330289) if the person charge
 
 (2) If a person is charged with an offence under this section and the act that is alleged to constitute the serious offence resulting in the proceeds was committed outside New Zealand, it is to be presumed, unless the person charged puts the matter at issue, that the act was an offence under the law of the place where the act was done.
 
-1961 No 43 s [257A(6A)](#DLM330448), (6B)
+1961 No 43 [s 257A(6A), (6B)](#DLM330448)
 
 <details><summary>Amendment history</summary>
 
@@ -5970,6 +6072,12 @@ It is a defence to a charge under [section 243](#DLM330289) if the person charge
 </details>
 
 ### Receiving
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+
+</details>
 
 <a id="DLM330408"></a>
 
@@ -5984,13 +6092,13 @@ It is a defence to a charge under [section 243](#DLM330289) if the person charge
 (4) If—
 
 - (a) any property stolen or obtained by any other crime has been returned to the owner; or
-- (b) legal title to any such property has been acquired by any person—
+- (b) legal title to any such property has been acquired by any person,—
 
 a subsequent receiving of it is not an offence, even though the receiver may know that the property had previously been stolen or obtained by any other crime.
 
 (5) If a person is charged with an offence under this section and the property was obtained by an act committed outside New Zealand, it is to be presumed, unless the person charged puts the matter at issue, that the doing of the act by which the property was obtained was an offence under the law of the place where the act was done.
 
-1961 No 43 ss [258(1)](#DLM330458), [260](#DLM330470), [261](#DLM330472)
+1961 No 43 [ss 258(1)](#DLM330458), [260](#DLM330470), [261](#DLM330472)
 
 <details><summary>Amendment history</summary>
 
@@ -6008,7 +6116,7 @@ Every person who is guilty of receiving is liable as follows:
 - (b) if the value of the property received exceeds $500 but does not exceed the sum of $1,000, to imprisonment for a term not exceeding 1 year:
 - (c) if the value of the property received does not exceed $500, to imprisonment for a term not exceeding 3 months.
 
-1961 No 43 s [258(1)](#DLM330458)
+1961 No 43 [s 258(1)](#DLM330458)
 
 <details><summary>Amendment history</summary>
 
@@ -6018,6 +6126,12 @@ Every person who is guilty of receiving is liable as follows:
 
 ### Crimes involving computers
 
+<details><summary>Amendment history</summary>
+
+- Heading: substituted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+
+</details>
+
 <a id="DLM330416"></a>
 
 #### 248 Interpretation
@@ -6026,7 +6140,7 @@ For the purposes of this section and [sections 249](#DLM330422) and [250](#DLM33
 
 **access**, in relation to any computer system, means instruct, communicate with, store data in, receive data from, or otherwise make use of any of the resources of the computer system
 
-**computer system** —
+**computer system**—
 
 - (a) means—
   - (i) a computer; or
@@ -6055,7 +6169,7 @@ For the purposes of this section and [sections 249](#DLM330422) and [250](#DLM33
 - (a) to obtain any property, privilege, service, pecuniary advantage, benefit, or valuable consideration; or
 - (b) to cause loss to any other person.
 
-(3) In this section, **deception** has the same meaning as in [section 240(2)](#DLM330275).
+(3) In this section, deception has the same meaning as in [section 240(2)](#DLM330275).
 
 <details><summary>Amendment history</summary>
 
@@ -6097,7 +6211,7 @@ For the purposes of this section and [sections 249](#DLM330422) and [250](#DLM33
 - (a) has in his or her possession any software or other information that would enable him or her to access a computer system without authorisation; and
 - (b) intends to use that software or other information to commit a crime.
 
-1961 No 43 ss [216D(1)](#DLM329838), [229](#DLM330233), [244](#DLM330403)
+1961 No 43 [ss 216D(1)](#DLM329838), [229](#DLM330233), [244](#DLM330403)
 
 <details><summary>Amendment history</summary>
 
@@ -6115,7 +6229,7 @@ For the purposes of this section and [sections 249](#DLM330422) and [250](#DLM33
 
 (3) To avoid doubt, subsection (1) does not apply if access to a computer system is gained by a law enforcement agency—
 
-- (a) under the execution of an interception warrantor search warrant; or
+- (a) under the execution of an interception warrant or search warrant; or
 - (b) under the authority of any Act or rule of the common law.
 
 <details><summary>Amendment history</summary>
@@ -6158,6 +6272,12 @@ For the purposes of this section and [sections 249](#DLM330422) and [250](#DLM33
 
 ### Forgery and counterfeiting
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+
+</details>
+
 <a id="DLM330438"></a>
 
 #### 255 Interpretation
@@ -6174,7 +6294,7 @@ For the purposes of this section and [sections 256](#DLM330444) and [263](#DLM33
 - (d) that is, in whole or in part, a reproduction of any other document, and that purports to have been made by or on behalf of a person who did not make it or authorise its making, or by or on behalf of a fictitious person; or
 - (e) that is made in the name of a person, either by that person or by that person's authority, with the intention that it should pass as being made by some other person who did not make it, or by a fictitious person.
 
-1961 No 43 s [263](#DLM330476)
+1961 No 43 [s 263](#DLM330476)
 
 <details><summary>Amendment history</summary>
 
@@ -6194,7 +6314,7 @@ For the purposes of this section and [sections 256](#DLM330444) and [263](#DLM33
 
 (4) Forgery is complete even though the false document may be incomplete, or may not purport to be such a document as would be binding or sufficient in law, if it is so made and is such as to indicate that it was intended to be acted upon as genuine.
 
-1961 No 43 ss [264](#DLM330479), [265](#DLM330481)
+1961 No 43 [ss 264](#DLM330479), [265](#DLM330481)
 
 <details><summary>Amendment history</summary>
 
@@ -6214,7 +6334,7 @@ For the purposes of this section and [sections 256](#DLM330444) and [263](#DLM33
 
 (2) For the purposes of this section, a document made or altered outside New Zealand in a manner that would have amounted to forgery if the making or alteration had been done in New Zealand is to be regarded as a forged document.
 
-1961 No 43 s [266](#DLM330484)
+1961 No 43 [s 266](#DLM330484)
 
 <details><summary>Amendment history</summary>
 
@@ -6261,7 +6381,7 @@ For the purposes of this section and [sections 256](#DLM330444) and [263](#DLM33
 - (b) act on the basis of the absence of the document concealed or destroyed; or
 - (c) be induced to do or refrain from doing anything.
 
-1961 No 43 ss [231](#DLM330242), [256](#DLM330444), [266A](#DLM330490)
+1961 No 43 [ss 231](#DLM330242), [256](#DLM330444), [266A](#DLM330490)
 
 <details><summary>Amendment history</summary>
 
@@ -6280,11 +6400,11 @@ For the purposes of this section and [sections 256](#DLM330444) and [263](#DLM33
 
 (2) For the purposes of this section, it does not matter that the document was altered or made outside New Zealand.
 
-1961 No 43 s [266B](#DLM330493)
+1961 No 43 [s 266B](#DLM330493)
 
 <details><summary>Amendment history</summary>
 
-- Section 259: inserted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 259: substituted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
 
 </details>
 
@@ -6295,10 +6415,10 @@ For the purposes of this section and [sections 256](#DLM330444) and [263](#DLM33
 Every one is liable to imprisonment for a term not exceeding 10 years who, with intent to obtain by deception any property, privilege, service, pecuniary advantage, benefit, or valuable consideration, or to deceive or cause loss to any other person,—
 
 - (a) makes or causes to be made, or concurs in the making of, any false entry in any book or account or other document required or used for accounting purposes; or
-- (b) omits or causes to be on-fitted, or concurs in the omission of, any material particular from any such book or account or other document; or
+- (b) omits or causes to be omitted, or concurs in the omission of, any material particular from any such book or account or other document; or
 - (c) makes any transfer of any interest in a stock, debenture, or debt in the name of any person other than the owner of that interest.
 
-1961 No 43 ss [251-254](#DLM330427)
+1961 No 43 [ss 251–254](#DLM330427)
 
 <details><summary>Amendment history</summary>
 
@@ -6318,7 +6438,7 @@ Every one is liable to imprisonment for a term not exceeding 10 years who—
   - (iii) the impression of any such seal or stamp; or
 - (b) uses any such seal, stamp, or impression, knowing it to be counterfeit.
 
-1961 No 43 s [267](#DLM330497)
+1961 No 43 [s 267](#DLM330497)
 
 <details><summary>Amendment history</summary>
 
@@ -6337,7 +6457,7 @@ Every one is liable to imprisonment for a term not exceeding 5 years who—
   - (ii) the impression of any such seal or stamp; or
 - (b) uses any such seal, stamp, or impression, knowing it to be counterfeit.
 
-1961 No 43 s [268](#DLM330700)
+1961 No 43 [s 268](#DLM330700)
 
 <details><summary>Amendment history</summary>
 
@@ -6351,7 +6471,7 @@ Every one is liable to imprisonment for a term not exceeding 5 years who—
 
 Every one is liable to imprisonment for a term not exceeding 7 years who, without lawful authority or excuse (the proof of the lawful authority or excuse lying on him or her), purchases or receives from any person, or has in his or her possession or under his or her control, any forged bank note, whether complete or not, knowing it to be forged.
 
-1961 No 43 s [271](#DLM330707)
+1961 No 43 [s 271](#DLM330707)
 
 <details><summary>Amendment history</summary>
 
@@ -6365,7 +6485,7 @@ Every one is liable to imprisonment for a term not exceeding 7 years who, withou
 
 Every one is liable to imprisonment for a term not exceeding 10 years who, without lawful authority or excuse, has in his or her possession or under his or her control anything capable of being used to forge any document with intent to use it for such a purpose.
 
-1961 No 43 s [274](#DLM330714)
+1961 No 43 [s 274](#DLM330714)
 
 <details><summary>Amendment history</summary>
 
@@ -6384,7 +6504,7 @@ Every one is liable to imprisonment for a term not exceeding 10 years who, witho
 
 (2) Subsection (1) applies whether the officer or other person referred to in subsection (1)(b) is or is not expressly authorised by law to so certify.
 
-1961 No 43 ss [280](#DLM330726), [281](#DLM330728)
+1961 No 43 [ss 280](#DLM330726), [281](#DLM330728)
 
 <details><summary>Amendment history</summary>
 
@@ -6393,6 +6513,12 @@ Every one is liable to imprisonment for a term not exceeding 10 years who, witho
 </details>
 
 ### Coinage
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+
+</details>
 
 <a id="DLM330484"></a>
 
@@ -6427,7 +6553,7 @@ Every one is liable to imprisonment for a term not exceeding 10 years who, witho
 
 (6) Every one is liable to imprisonment for a term not exceeding 1 year who has in his or her possession or under his or her control any counterfeit coin, knowing it to be counterfeit and intending to pass it as genuine.
 
-1961 No 43 ss [282-286](#DLM330731), [289-292](#DLM330745)
+1961 No 43 [ss 282–286](#DLM330731), [289–292](#DLM330745)
 
 <details><summary>Amendment history</summary>
 
@@ -6453,13 +6579,19 @@ Every one is liable to imprisonment for a term not exceeding 10 years who, witho
 
 <details><summary>Amendment history</summary>
 
-- Section 266A: repealed, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 266B: repealed, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
 
 </details>
 
 *\[Repealed\]*
 
 ### Arson, damage, and waste
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+
+</details>
 
 <a id="DLM330497"></a>
 
@@ -6480,7 +6612,7 @@ Every one is liable to imprisonment for a term not exceeding 10 years who, witho
 
 (4) In this section and in [section 269](#DLM330702), **benefit** means any benefit, pecuniary advantage, privilege, property, service, or valuable consideration.
 
-1961 No 43 ss [294](#DLM330756), [296](#DLM330760)
+1961 No 43 [ss 294](#DLM330756), [296](#DLM330760)
 
 <details><summary>Amendment history</summary>
 
@@ -6494,7 +6626,7 @@ Every one is liable to imprisonment for a term not exceeding 10 years who, witho
 
 Every one is liable to imprisonment for a term not exceeding 10 years who attempts to commit arson in respect of any immovable property or any vehicle, ship, or aircraft.
 
-1961 No 43 s [295](#DLM330758)
+1961 No 43 [s 295](#DLM330758)
 
 <details><summary>Amendment history</summary>
 
@@ -6515,7 +6647,7 @@ Every one is liable to imprisonment for a term not exceeding 10 years who attemp
 
 (3) Every one is liable to imprisonment for a term not exceeding 7 years who intentionally destroys or damages any property with reckless disregard for the safety of any other property.
 
-1961 No 43 s [298](#DLM330764)
+1961 No 43 [s 298](#DLM330764)
 
 <details><summary>Amendment history</summary>
 
@@ -6534,7 +6666,7 @@ Every one is liable to imprisonment for a term not exceeding 10 years who attemp
 
 (2) For the purposes of this section, **transport facility** means any vehicle, ship, or aircraft, and any property used in connection with the transportation of persons or goods; and includes equipment of any kind used in navigation or for the guidance of any vehicle, ship, or aircraft.
 
-1961 No 43 ss [203](#DLM329729), [300-303](#DLM330772)
+1961 No 43 [ss 203](#DLM329729), [300–303](#DLM330772)
 
 <details><summary>Amendment history</summary>
 
@@ -6548,7 +6680,7 @@ Every one is liable to imprisonment for a term not exceeding 10 years who attemp
 
 Every one is liable to imprisonment for a term not exceeding 5 years who, without claim of right and with intent to cause loss or harm to any person, wastes or diverts any electricity, gas, or water, or causes it to be wasted or diverted.
 
-1961 No 43 s [299](#DLM330770)
+1961 No 43 [s 299](#DLM330770)
 
 <details><summary>Amendment history</summary>
 
@@ -6562,7 +6694,7 @@ Every one is liable to imprisonment for a term not exceeding 5 years who, withou
 
 Every one is liable to imprisonment for a term not exceeding 2 years who knowingly has in his or her possession or makes any explosive substance, or any dangerous engine, instrument, or thing, with intent to use or enable another person to use the substance, dangerous engine, instrument, or thing, to commit a crime.
 
-1961 No 43 s [305](#DLM330782)
+1961 No 43 [s 305](#DLM330782)
 
 <details><summary>Amendment history</summary>
 
@@ -6677,8 +6809,6 @@ Every one is liable to imprisonment for a term not exceeding 2 years who knowing
 </details>
 
 *\[Repealed\]*
-
-### Coinage
 
 <a id="DLM330731"></a>
 
@@ -6811,8 +6941,6 @@ Every one is liable to imprisonment for a term not exceeding 2 years who knowing
 </details>
 
 *\[Repealed\]*
-
-### Criminal damage
 
 <a id="DLM330754"></a>
 
@@ -7021,7 +7149,7 @@ Every one is liable to imprisonment for a term not exceeding 10 years who contam
 
 (2) *\[Repealed\]*
 
-1908 No 32 s 342; 1941 No 10 part Schedule
+1908 No 32 s 342; 1941 No 10 Schedule
 
 <details><summary>Amendment history</summary>
 
@@ -7035,9 +7163,9 @@ Every one is liable to imprisonment for a term not exceeding 10 years who contam
 
 (1) Every one is liable to imprisonment for a term not exceeding 3 years who sends or causes to be received, knowing the contents thereof, any letter or writing threatening to destroy or damage any property, or to destroy or injure any animal.
 
-(2) Nothing shall be an offence against subsection (1) of this section unless it is done without lawful justification or excuse, and without claim of right.
+(2) Nothing shall be an offence against subsection (1) unless it is done without lawful justification or excuse, and without claim of right.
 
-1908 No 32 s 343; 1941 No 10 part Schedule
+1908 No 32 s 343; 1941 No 10 Schedule
 
 <details><summary>Amendment history</summary>
 
@@ -7049,14 +7177,14 @@ Every one is liable to imprisonment for a term not exceeding 10 years who contam
 
 #### 307A Threats of harm to people or property
 
-(1) Everyone is liable to imprisonment for a term not exceeding 7 years if, without lawful justification or reasonable excuse, and intending to achieve the effect stated in subsection (2), he or she—
+(1) Every one is liable to imprisonment for a term not exceeding 7 years if, without lawful justification or reasonable excuse, and intending to achieve the effect stated in subsection (2), he or she—
 
-- (a) threatens to do an act likely to have one or more of the results described in subsection (3); or
+- (a) threatens to do an act likely to have 1 or more of the results described in subsection (3); or
 - (b) communicates information—
-  - (i) that purports to be about an act likely to have one or more of the results described in subsection (3); and
+  - (i) that purports to be about an act likely to have 1 or more of the results described in subsection (3); and
   - (ii) that he or she believes to be false.
 
-(2) The effect is causing a significant disruption of one or more of the following things:
+(2) The effect is causing a significant disruption of 1 or more of the following things:
 
 - (a) the activities of the civilian population of New Zealand:
 - (b) something that is or forms part of an infrastructure facility in New Zealand:
@@ -7065,9 +7193,9 @@ Every one is liable to imprisonment for a term not exceeding 10 years who contam
 
 (3) The results are—
 
-- (a) creating a risk to the health of one or more people:
+- (a) creating a risk to the health of 1 or more people:
 - (b) causing major property damage:
-- (c) causing major economic loss to one or more persons:
+- (c) causing major economic loss to 1 or more persons:
 - (d) causing major damage to the national economy of New Zealand.
 
 (4) To avoid doubt, the fact that a person engages in any protest, advocacy, or dissent, or engages in any strike, lockout, or other industrial action, is not, by itself, a sufficient basis for inferring that a person has committed an offence against subsection (1).
@@ -7101,7 +7229,7 @@ Every one is liable to imprisonment for a term not exceeding 2 years who conspir
 
 #### 310 Conspiring to commit offence
 
-(1) Subject to the provisions of subsection (2) of this section, every one who conspires with any person to commit any offence, or to do or omit, in any part of the world, anything of which the doing or omission in New Zealand would be an offence, is liable to imprisonment for a term not exceeding 7 years if the maximum punishment for that offence exceeds 7 years' imprisonment, and in any other case is liable to the same punishment as if he had committed that offence.
+(1) Subject to the provisions of subsection (2), every one who conspires with any person to commit any offence, or to do or omit, in any part of the world, anything of which the doing or omission in New Zealand would be an offence, is liable to imprisonment for a term not exceeding 7 years if the maximum punishment for that offence exceeds 7 years' imprisonment, and in any other case is liable to the same punishment as if he had committed that offence.
 
 (2) This section shall not apply where a punishment for the conspiracy is otherwise expressly prescribed by this Act or by some other enactment.
 
@@ -7167,12 +7295,12 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
 - (a) means any electronic, mechanical, or electromagnetic instrument, apparatus, equipment, or other device that is used or is capable of being used to intercept a private communication; but
 - (b) does not include a hearing aid or similar device used to correct subnormal hearing of the user to no better than normal hearing
 
-**organised criminal enterprise** means a continuing association of 3 or more persons having as its object or as 1 of its objects the acquisition of substantial income or assets by means of a continuing course of criminal conduct
+**organised criminal enterprise** means a continuing association of 3 or more persons having as its object or as one of its objects the acquisition of substantial income or assets by means of a continuing course of criminal conduct
 
 **private communication**—
 
 - (a) means a communication (whether in oral or written form or otherwise) made under circumstances that may reasonably be taken to indicate that any party to the communication desires it to be confined to the parties to the communication; but
-- (b) does not include such a communication occurring in circumstances in which any party ought reasonably to expect that the communication may be intercepted by some other person not having the express or implied consent of any party to do so.
+- (b) does not include such a communication occurring in circumstances in which any party ought reasonably to expect that the communication may be intercepted by some other person not having the express or implied consent of any party to do so
 
 **serious violent offence** means any offence—
 
@@ -7183,16 +7311,16 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
   - (iii) serious damage to property in circumstances endangering the physical safety of any person; or
   - (iv) perverting the course of justice, where the purpose of the conduct is to prevent, seriously hinder, or seriously obstruct the detection, investigation, or prosecution of any offence—
     - (A) that is punishable by a period of imprisonment for a term of 7 years or more; and
-    - (B) that involved, involves, or would involve conduct of the kind referred to in any of subparagraphs (i) to (iii):
+    - (B) that involved, involves, or would involve conduct of the kind referred to in any of subparagraphs (i) to (iii)
 
-**specified offence** means any of the following offences
+**specified offence** means any of the following offences:
 
 - (a) an offence punishable by a period of imprisonment for a term of 10 years or more:
 - (b) an offence against [section 116](#DLM329005) (which relates to conspiring to defeat justice):
 - (c) an offence against [section 117](#DLM329007) (which relates to corrupting juries and witnesses):
 - (d) an offence punishable under [section 223(b)](#DLM330209) (theft of an object exceeding $1,000 in value):
 - (e) an offence against [section 243](#DLM330289) (which relates to money laundering):
-- (f) an offence punishable under [section 247](#DLM330413) (which relates to receiving property dishonestly obtained).
+- (f) an offence punishable under [section 247](#DLM330413) (which relates to receiving property dishonestly obtained)
 
 **terrorist offence** means an offence against any of [sections 6A to 13E](../2002/34-terrorism-suppression-act-2002.md#DLM1106564) of the Terrorism Suppression Act 2002.
 
@@ -7212,7 +7340,7 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
 - Section 312A(1) **specified offence** paragraph (d): substituted, on 1 October 2003, by [section 18(4)](../2003/39-crimes-amendment-act-2003.md#DLM200410) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 312A(1) **specified offence** paragraph (e): substituted, on 1 October 2003, by [section 18(4)](../2003/39-crimes-amendment-act-2003.md#DLM200410) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 312A(1) **specified offence** paragraph (f): substituted, on 1 October 2003, by [section 18(4)](../2003/39-crimes-amendment-act-2003.md#DLM200410) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 312A(1) **terrorist offence**: inserted, on 31 October 2003, by [section 7](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219423) of the Crimes Amendment Act (No 2) 2003 (2003 No 105).
+- Section 312A(1) **terrorist offence**: added, on 31 October 2003, by [section 7](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219423) of the Crimes Amendment Act (No 2) 2003 (2003 No 105).
 - Section 312A(1) **terrorist offence**: amended, on 20 November 2007, by [section 47](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034486) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
 </details>
@@ -7229,18 +7357,18 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
 
 #### 312B Application by Police for warrant to intercept private communications
 
-(1) An application may be made in accordance with this section to a Judge of the High Court for a warrant for any member of the Police to intercept a private communication by means of an interception device in any case where there are reasonable grounds for believing that—
+(1) An application may be made in accordance with this section to a Judge of the High Court for a warrant for any constable to intercept a private communication by means of an interception device in any case where there are reasonable grounds for believing that—
 
-- (a) any member of an organised criminal enterprise is planning, participating in, or committing, or has planned, participated in, or committed, criminal offences of which at least one is a specified offence, as part of a continuing course of criminal conduct planned, organised, or undertaken by members of that enterprise; and
+- (a) any member of an organised criminal enterprise is planning, participating in, or committing, or has planned, participated in, or committed, criminal offences of which at least 1 is a specified offence, as part of a continuing course of criminal conduct planned, organised, or undertaken by members of that enterprise; and
 - (b) it is unlikely that the Police investigation of the case could be brought to a successful conclusion without the grant of such a warrant.
 
-(2) Every application under subsection (1) of this section shall be made by a commissioned officer of Police, in writing, and on oath, and shall set out the following particulars:
+(2) Every application under subsection (1) shall be made by a constable who is of or above the level of position of inspector, in writing, and on oath, and shall set out the following particulars:
 
 - (a) the facts relied upon to show that there are reasonable grounds for believing that—
   - (i) there is an organised criminal enterprise; and
-  - (ii) any member of that enterprise is planning, participating in, or committing, or has planned, participated in, or committed, criminal offences of which at least one is a specified offence as part of a continuing course of criminal conduct planned, organised, or undertaken by members of that enterprise; and
+  - (ii) any member of that enterprise is planning, participating in, or committing, or has planned, participated in, or committed, criminal offences of which at least 1 is a specified offence as part of a continuing course of criminal conduct planned, organised, or undertaken by members of that enterprise; and
 - (b) a description of the manner in which it is proposed to intercept private communications; and
-- (c) the name and address, if known, of the suspect whose private communications there are reasonable grounds for believing will assist the police investigation of the case, or, if the name and address of the suspect are not known, a general description of the premises, place, thing, or type of facility in respect of which it is proposed to intercept private communications, being premises or a place, thing, or type of facility believed to be used for any purpose by any member of the organised criminal enterprise; and
+- (c) the name and address, if known, of the suspect whose private communications there are reasonable grounds for believing will assist the Police investigation of the case, or, if the name and address of the suspect are not known, a general description of the premises, place, thing, or type of facility in respect of which it is proposed to intercept private communications, being premises or a place, thing, or type of facility believed to be used for any purpose by any member of the organised criminal enterprise; and
 - (d) the period for which a warrant is requested; and
 - (e) whichever of the following is applicable:
   - (i) the other investigative procedures and techniques that have been tried but have failed to facilitate the successful conclusion of the Police investigation of the case, and the reasons why they have failed in that respect; or
@@ -7250,10 +7378,12 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
 <details><summary>Amendment history</summary>
 
 - Section 312B: inserted, on 1 August 1987, by section 4 of the Crimes Amendment Act (No 2) 1987 (1987 No 167).
+- Section 312B(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 312B(1): amended, on 1 October 2003, by [section 19(1)](../2003/39-crimes-amendment-act-2003.md#DLM200419) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 312B(1)(a): substituted, on 1 February 1998, by [section 9(1)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418017) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 312B(2): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 312B(2)(a)(ii): amended, on 1 February 1998, by [section 9(2)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418017) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 312B(2)(c): amended, on 1 October 2003, by [section 19(2)](../2003/39-crimes-amendment-act-2003.md#DLM200419) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 312B(2)(c): substituted, on 1 October 2003, by [section 19(2)](../2003/39-crimes-amendment-act-2003.md#DLM200419) of the Crimes Amendment Act 2003 (2003 No 39).
 
 </details>
 
@@ -7261,17 +7391,17 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
 
 #### 312C Matters on which Judge must be satisfied in respect of applications
 
-(1) On an application made in accordance with [section 312B](#DLM330932) of this Act, the Judge may grant an interception warrant if the Judge is satisfied that it would be in the best interests of the administration of justice to do so, and that—
+(1) On an application made in accordance with [section 312B](#DLM330932), the Judge may grant an interception warrant if the Judge is satisfied that it would be in the best interests of the administration of justice to do so, and that—
 
 - (a) there are reasonable grounds for believing that—
   - (i) there is an organised criminal enterprise; and
-  - (ii) any member of that organised criminal enterprise is planning, participating in, or committing, or has planned, participated in, or committed, criminal offences of which at least one is a specified offence, as part of the continuing course of criminal conduct planned, organised, or undertaken by members of that enterprise; and
+  - (ii) any member of that organised criminal enterprise is planning, participating in, or committing, or has planned, participated in, or committed, criminal offences of which at least 1 is a specified offence, as part of the continuing course of criminal conduct planned, organised, or undertaken by members of that enterprise; and
 - (b) there are reasonable grounds for believing that evidence relevant to the investigation of the case will be obtained through the use of an interception device to intercept private communications; and
 - (c) whichever of the following is applicable:
   - (i) other investigative procedures and techniques have been tried but have failed to facilitate the successful conclusion of the Police investigation of the case; or
   - (ii) other investigative procedures and techniques are unlikely to facilitate the successful conclusion of the Police investigation of the case, or are likely to be too dangerous to adopt in the particular case; or
   - (iii) the case is so urgent that it would be impractical to carry out the Police investigation using only investigative procedures and techniques other than the interception of private communications; and
-- (d) the private communications to be intercepted are not likely to be privileged in proceedings in a Court of law by virtue of any of the provisions of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) of the Evidence Amendment Act (No 2) 1980 or of any rule of law that confers privilege on communications of a professional character between a barrister or solicitor and a client.
+- (d) the private communications to be intercepted are not likely to be privileged in proceedings in a court of law by virtue of any of the provisions of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) of the Evidence Amendment Act (No 2) 1980 or of any rule of law that confers privilege on communications of a professional character between a barrister or solicitor and a client.
 
 (2) Without limiting subsection (1), in determining whether or not to issue an interception warrant under this section, the Judge must consider the extent to which the privacy of any person or persons would be likely to be interfered with by the interception, under the warrant, of private communications.
 
@@ -7296,13 +7426,13 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
 
 #### 312CA Application by Police for warrant to intercept private communications in relation to serious violent offences
 
-(1) An application may be made in accordance with this section to a Judge of the High Court for a warrant for any member of the Police to intercept a private communication by means of an interception device in any case where there are reasonable grounds for believing that,—
+(1) An application may be made in accordance with this section to a Judge of the High Court for a warrant for any constable to intercept a private communication by means of an interception device in any case where there are reasonable grounds for believing that,—
 
 - (a) a serious violent offence has been committed, or is being committed, or is about to be committed; and
 - (b) where that serious violent offence has yet to be committed, the use of an interception device to intercept private communications is likely to prevent the commission of the offence; and
 - (c) it is unlikely that the Police investigation of the case could be brought to a successful conclusion or, as the case may be, the commission of the serious violent offence prevented, without the granting of such a warrant.
 
-(2) Every application under subsection (1) must be made by a commissioned officer of Police, in writing, and on oath, and must set out the following particulars:
+(2) Every application under subsection (1) must be made by a constable who is of or above the level of position of inspector, in writing, and on oath, and must set out the following particulars:
 
 - (a) the facts relied on to show that there are reasonable grounds for believing that,—
   - (i) a serious violent offence has been committed, or is being committed, or is about to be committed; and
@@ -7312,7 +7442,7 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
   - (i) the name and address, if known, of the suspect the interception of whose private communications there are reasonable grounds for believing will assist the Police investigation of the case or, as the case may be, prevent the commission of a serious violent offence; or
   - (ii) if the name and address of the suspect are not known, a general description of the premises, place, thing, or type of facility in respect of which it is proposed to intercept private communications, being premises or a place, thing, or type of facility believed to be used for any purpose by any person—
     - (A) whom it is believed has committed or is committing or is about to commit a serious violent offence; or
-    - (B) whom it is believed was involved or is involved or will be involved in the commission of a serious violent offence; and.
+    - (B) whom it is believed was involved or is involved or will be involved in the commission of a serious violent offence; and
 - (d) the period for which a warrant is requested; and
 - (e) whichever of the following is applicable:
   - (i) the other investigative procedures and techniques that have been tried but have failed to facilitate the successful conclusion of the Police investigation of the case or, as the case may be, to provide assistance in preventing the commission of a serious violent offence, and the reasons why they have failed in that respect; or
@@ -7322,8 +7452,10 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
 <details><summary>Amendment history</summary>
 
 - Section 312CA: inserted, on 1 February 1998, by [section 11](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418019) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 312CA(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 312CA(1): amended, on 1 October 2003, by [section 21(1)](../2003/39-crimes-amendment-act-2003.md#DLM200421) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 312CA(1)(b): amended, on 1 October 2003, by [section 21(1)](../2003/39-crimes-amendment-act-2003.md#DLM200421) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 312CA(2): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 312CA(2)(a)(ii): amended, on 1 October 2003, by [section 21(1)](../2003/39-crimes-amendment-act-2003.md#DLM200421) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 312CA(2)(c)(ii): substituted, on 1 October 2003, by section [21(2)](../2003/39-crimes-amendment-act-2003.md#DLM200421) of the Crimes Amendment Act 2003 (2003 No 39).
 
@@ -7360,38 +7492,40 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
 
 <a id="DLM330952"></a>
 
-#### 312CC Application by police for warrant to intercept private communications relating to terrorist offences
+#### 312CC Application by Police for warrant to intercept private communications relating to terrorist offences
 
-(1) An application may be made to a Judge of the High Court for a warrant for any member of the police to intercept a private communication by means of an interception device if there are reasonable grounds for believing—
+(1) An application may be made to a Judge of the High Court for a warrant for any constable to intercept a private communication by means of an interception device if there are reasonable grounds for believing—
 
 - (a) that a terrorist offence has been committed, or is being committed, or is about to be committed; and
 - (b) if the offence has yet to be committed, that the use of an interception device to intercept private communications is likely to prevent its commission; and
-- (c) that it is unlikely that without the granting of such a warrant the police investigation of the case can be brought to a successful conclusion or, as the case may be, the commission of the offence can be prevented.
+- (c) that it is unlikely that without the granting of such a warrant the Police investigation of the case can be brought to a successful conclusion or, as the case may be, the commission of the offence can be prevented.
 
-(2) The application must be made by a commissioned officer of the police, in writing and on oath, and must set out the following particulars:
+(2) The application must be made by a constable who is of or above the level of position of inspector, in writing and on oath, and must set out the following particulars:
 
 - (a) a statement of the facts relied on to show that there are reasonable grounds for believing—
   - (i) that a terrorist offence has been committed, or is being committed, or is about to be committed; and
   - (ii) if the offence has yet to be committed, that the use of an interception device to intercept private communications is likely to prevent its commission; and
 - (b) a description of how it is proposed to intercept private communications; and
 - (c) either,—
-  - (i) if they are known, the name and address of the suspect the interception of whose private communications there are reasonable grounds for believing will assist the police investigation of the case or (as the case may be) prevent the commission of a terrorist offence; or
+  - (i) if they are known, the name and address of the suspect the interception of whose private communications there are reasonable grounds for believing will assist the Police investigation of the case or (as the case may be) prevent the commission of a terrorist offence; or
   - (ii) if the name and address of the suspect are not known, a general description of the premises or place in respect of which it is proposed to intercept private communications, being premises or a place believed to be used for any purpose by a person—
     - (A) who it is believed has committed, or is committing, or is about to commit, a terrorist offence; or
     - (B) who it is believed was involved, or is involved, or will be involved, in the commission of the offence; and
 - (d) a statement of the period for which the warrant is requested; and
 - (e) whichever of the following is applicable:
   - (i) both—
-    - (A) a general description of the investigative procedures and techniques that have been tried, but have failed to enable the police to conclude their investigation of the case successfully or (as the case may be) failed to help prevent the commission of the offence; and
+    - (A) a general description of the investigative procedures and techniques that have been tried, but have failed to enable the Police to conclude their investigation of the case successfully or (as the case may be) failed to help prevent the commission of the offence; and
     - (B) a statement of why those procedures and techniques have failed:
   - (ii) a statement of why it appears that investigative procedures and techniques other than the interception of private communications—
-    - (A) are unlikely to enable the police to conclude their investigation of the case successfully or (as the case may be) to help prevent the commission of the offence, or
+    - (A) are unlikely to enable the Police to conclude their investigation of the case successfully or (as the case may be) to help prevent the commission of the offence; or
     - (B) are likely to be too dangerous to adopt in the particular case:
-  - (iii) a statement of why the case is considered so urgent that it would be impracticable for the police to carry out their investigation using only investigative procedures and techniques other than the interception of private communications.
+  - (iii) a statement of why the case is considered so urgent that it would be impracticable for the Police to carry out their investigation using only investigative procedures and techniques other than the interception of private communications.
 
 <details><summary>Amendment history</summary>
 
 - Section 312CC: inserted, on 31 October 2003, by [section 8](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219426) of the Crimes Amendment Act (No 2) 2003 (2003 No 105).
+- Section 312CC(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 312CC(2): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -7408,11 +7542,11 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
   - (i) that evidence relevant to the investigation of the case will be obtained through the use of an interception device to intercept private communications; or
   - (ii) if the offence has yet to be committed, that evidence relevant to the prevention of the offence will be obtained through the use of an interception device to intercept private communications; and
 - (c) whichever of the following is applicable:
-  - (i) that investigative procedures and techniques other than the interception of private communications have been tried, but have failed to enable the police to conclude their investigation of the case successfully or (as the case may be) failed to help prevent the commission of the offence; and
+  - (i) that investigative procedures and techniques other than the interception of private communications have been tried, but have failed to enable the Police to conclude their investigation of the case successfully or (as the case may be) failed to help prevent the commission of the offence; and
   - (ii) that investigative procedures and techniques other than the interception of private communications—
-    - (A) are unlikely to enable the police to conclude their investigation of the case successfully or (as the case may be) to help prevent the commission of the offence, or
+    - (A) are unlikely to enable the Police to conclude their investigation of the case successfully or (as the case may be) to help prevent the commission of the offence, or
     - (B) are likely to be too dangerous to adopt in the particular case:
-  - (iii) that the case is so urgent that it would be impracticable for the police to carry out their investigation using only investigative procedures and techniques other than the interception of private communications; and
+  - (iii) that the case is so urgent that it would be impracticable for the Police to carry out their investigation using only investigative procedures and techniques other than the interception of private communications; and
 - (d) that the private communications proposed to be intercepted are not likely to be privileged in proceedings in a court of law by virtue of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) of the Evidence Amendment Act (No 2) 1980 or of any rule of law that confers privilege on communications of a professional character between a barrister or solicitor and a client.
 
 (2) In determining whether or not the granting of an interception warrant under subsection (1) is in the best interests of the administration of justice, the Judge must consider the extent to which the privacy of any person or persons would be likely to be interfered with by the interception of private communications under it.
@@ -7444,12 +7578,12 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
   - (i) in the case of a warrant granted under [section 312C](#DLM330938), the name and address of the suspect, if known, whose private communications may be intercepted or, if the suspect's name and address are not known, the premises, place, thing, or type of facility believed to be used for any purpose by any member of the organised criminal enterprise; or
   - (ii) in the case of a warrant granted under [section 312CB](#DLM330949), the name and address of the suspect, if known, whose private communications may be intercepted or, if the suspect's name and address are not known, the premises, place, thing, or type of facility in respect of which private communications may be intercepted, being premises or a place, thing, or type of facility believed to be used for any purpose by any person—
     - (A) whom it is believed has committed or is committing or is about to commit a serious violent offence; or
-    - (B) whom it is believed was involved or is involved or will be involved in the commission of a serious violent offence; and.
-- (c) specify the commissioned officer of Police who (with any other member of the Police for the time being assisting the commissioned officer) may intercept the private communications; and
+    - (B) whom it is believed was involved or is involved or will be involved in the commission of a serious violent offence; and
+- (c) specify the constable who is of or above the level of position of inspector who (with any other constable for the time being assisting the constable who is of or above the level of position of inspector) may intercept the private communications; and
 - (d) where the Judge considers it necessary, contain express authority to enter (with force, where necessary) any aircraft, ship, hovercraft, carriage, vehicle, or premises for the purpose of placing, servicing, or retrieving an interception device; and
 - (e) contain such additional terms and conditions as the Judge considers advisable in the public interest.
 
-(2) Without limiting subsection (1) of this section, where it is proposed to place an interception device in the residential or business premises of a person who is a barrister or solicitor, or a clergyman, or a medical practitioner, the Judge shall prescribe such conditions (if any) as the Judge considers desirable to avoid so far as practicable the interception of communications of a professional character to which the barrister or solicitor or clergyman or medical practitioner is a party.
+(2) Without limiting subsection (1), where it is proposed to place an interception device in the residential or business premises of a person who is a barrister or solicitor, or a clergyman, or a medical practitioner, the Judge shall prescribe such conditions (if any) as the Judge considers desirable to avoid so far as practicable the interception of communications of a professional character to which the barrister or solicitor or clergyman or medical practitioner is a party.
 
 (3) Every interception warrant shall be valid for such period, not exceeding 30 days, as the Judge shall specify in the warrant.
 
@@ -7458,6 +7592,8 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
 - Section 312D: inserted, on 1 August 1987, by section 4 of the Crimes Amendment Act (No 2) 1987 (1987 No 167).
 - Section 312D(1): amended, on 1 February 1998, by [section 13(1)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418021) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
 - Section 312D(1)(b): substituted, on 1 October 2003, by [section 23(2)](../2003/39-crimes-amendment-act-2003.md#DLM200423) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 312D(1)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 312D(1)(c): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 312D(1)(d): amended, on 1 October 2003, by [section 23(1)](../2003/39-crimes-amendment-act-2003.md#DLM200423) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 312D(2): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 312D(2): amended, on 1 October 2003, by [section 23(1)](../2003/39-crimes-amendment-act-2003.md#DLM200423) of the Crimes Amendment Act 2003 (2003 No 39).
@@ -7483,18 +7619,18 @@ Every interception warrant shall have effect, according to its terms, to authori
 
 (1) Any Judge of the High Court may from time to time grant a renewal of an interception warrant upon application made at any time before the warrant (or any current renewal of the warrant) has expired.
 
-(2) Every application for the renewal of an interception warrant shall be made in the manner provided by [section 312B](#DLM330932) or, as the case requires, [section 312CA](#DLM330945) of this Act, and shall give—
+(2) Every application for the renewal of an interception warrant shall be made in the manner provided by [section 312B](#DLM330932) or, as the case requires, [section 312CA](#DLM330945), and shall give—
 
 - (a) the reason and period for which the renewal is required; and
 - (b) full particulars, together with times and dates, of any interceptions made or attempted under the warrant, and an indication of the nature of the information that has been obtained by every such interception.
 
 (3) Every such application shall be supported by such other information as the Judge may require.
 
-(4) A renewal of an interception warrant may be granted under this section if the Judge is satisfied that the circumstances described in [section 312C](#DLM330938) or, as the case requires, [section 312CB](#DLM330949) of this Act still obtain.
+(4) A renewal of an interception warrant may be granted under this section if the Judge is satisfied that the circumstances described in [section 312C](#DLM330938) or, as the case requires, [section 312CB](#DLM330949) still obtain.
 
 (5) Every renewal of an interception warrant shall be valid for such period, not exceeding 30 days, as the Judge shall specify in the renewal.
 
-(6) A renewal of an interception warrant may be granted upon an application made within the time prescribed by subsection (1) of this section notwithstanding that the warrant (or any renewal of the warrant) has expired before the application is determined.
+(6) A renewal of an interception warrant may be granted upon an application made within the time prescribed by subsection (1) notwithstanding that the warrant (or any renewal of the warrant) has expired before the application is determined.
 
 (7) Nothing in this section shall prevent a Judge from granting a second or subsequent renewal of an interception warrant upon an application duly made.
 
@@ -7510,25 +7646,25 @@ Every interception warrant shall have effect, according to its terms, to authori
 
 #### 312G Emergency permits
 
-(1) In any case where a Judge is satisfied that circumstances exist that would justify the grant of an interception warrant under [section 312C](#DLM330938) or, as the case requires, [section 312CB](#DLM330949) of this Act, but the urgency of the situation requires that the interception should begin before a warrant could with all practicable diligence be obtained, the Judge may, orally or in writing, grant an emergency permit for the interception of private communications in respect of particular premises or a particular place or a particular thing or a particular type of facility and in a particular manner.
+(1) In any case where a Judge is satisfied that circumstances exist that would justify the grant of an interception warrant under [section 312C](#DLM330938) or, as the case requires, [section 312CB](#DLM330949), but the urgency of the situation requires that the interception should begin before a warrant could with all practicable diligence be obtained, the Judge may, orally or in writing, grant an emergency permit for the interception of private communications in respect of particular premises or a particular place or a particular thing or a particular type of facility and in a particular manner.
 
 (2) *\[Repealed\]*
 
-(3) Any application for an emergency permit may be made orally, but otherwise every such application shall comply with the requirements of [section 312B](#DLM330932) or, as the case requires, [section 312CA](#DLM330945) of this Act.
+(3) Any application for an emergency permit may be made orally, but otherwise every such application shall comply with the requirements of [section 312B](#DLM330932) or, as the case requires, [section 312CA](#DLM330945).
 
-(4) Where the Judge grants the application for an emergency permit, the Judge shall forthwith make a note in writing of the particulars of the application. The note shall be filed in the High Court Registry nearest to where the application is made, and shall, for the purposes of [section 312H(1)](#DLM330979) of this Act, be deemed to be a document relating to the application for the permit. The Judge shall also make a note of the terms of the permit.
+(4) Where the Judge grants the application for an emergency permit, the Judge shall forthwith make a note in writing of the particulars of the application. The note shall be filed in the High Court Registry nearest to where the application is made, and shall, for the purposes of [section 312H(1)](#DLM330979), be deemed to be a document relating to the application for the permit. The Judge shall also make a note of the terms of the permit.
 
-(5) The provisions of [section 312D](#DLM330958) of this Act, so far as they are applicable and with the necessary modifications, shall apply to emergency permits in the same manner as they apply to interception warrants.
+(5) The provisions of [section 312D](#DLM330958), so far as they are applicable and with the necessary modifications, shall apply to emergency permits in the same manner as they apply to interception warrants.
 
 (6) Every emergency permit shall remain valid for 48 hours from the time when it is given, and shall then expire.
 
-(7) On filing the report required by [section 312P](#DLM331206) of this Act, the member of the Police who applied for the emergency permit (or, if that member is not the member filing the report, then the member who is filing the report) may apply to the Judge who granted the permit (or, if that Judge is not the Judge receiving the report, then the Judge who is receiving the report) for a certificate confirming the permit pursuant to subsection (9) of this section.
+(7) On filing the report required by [section 312P](#DLM331206), the constable who applied for the emergency permit (or, if that constable is not the constable filing the report, then the constable who is filing the report) may apply to the Judge who granted the permit (or, if that Judge is not the Judge receiving the report, then the Judge who is receiving the report) for a certificate confirming the permit pursuant to subsection (9).
 
-(8) Where the Police, within the period of 48 hours during which the emergency permit is valid, apply for an interception warrant in place of the permit, the member of the Police applying for the warrant may also apply for a certificate confirming the permit pursuant to subsection (9) of this section.
+(8) Where the Police, within the period of 48 hours during which the emergency permit is valid, apply for an interception warrant in place of the permit, the constable applying for the warrant may also apply for a certificate confirming the permit pursuant to subsection (9).
 
-(9) The Judge to whom an application is made pursuant to subsection (7) or subsection (8) of this section shall issue a certificate confirming the permit if the Judge is satisfied, having regard to the requirements of [section 312C](#DLM330938) or, as the case requires, [section 312CB](#DLM330949) of this Act, that if the original application for the emergency permit had been an application for an interception warrant, the Judge would have granted a warrant.
+(9) The Judge to whom an application is made pursuant to subsection (7) or subsection (8) shall issue a certificate confirming the permit if the Judge is satisfied, having regard to the requirements of [section 312C](#DLM330938) or, as the case requires, [section 312CB](#DLM330949), that if the original application for the emergency permit had been an application for an interception warrant, the Judge would have granted a warrant.
 
-(10) For the purposes of [section 312M](#DLM330994) of this Act, an interception of a private communication pursuant to an emergency permit shall be deemed to have been made unlawfully unless the Judge to whom an application is made in accordance with subsection (7) or subsection (8) of this section issues a certificate confirming the permit pursuant to subsection (9) of this section.
+(10) For the purposes of [section 312M](#DLM330994), an interception of a private communication pursuant to an emergency permit shall be deemed to have been made unlawfully unless the Judge to whom an application is made in accordance with subsection (7) or subsection (8) issues a certificate confirming the permit pursuant to subsection (9).
 
 <details><summary>Amendment history</summary>
 
@@ -7537,6 +7673,8 @@ Every interception warrant shall have effect, according to its terms, to authori
 - Section 312G(1): amended, on 1 February 1998, by [section 15(a)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418023) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
 - Section 312G(2): repealed, on 1 February 1998, by [section 15(b)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418023) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
 - Section 312G(3): amended, on 1 February 1998, by [section 15(c)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418023) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 312G(7): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 312G(8): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 312G(9): amended, on 1 February 1998, by [section 15(d)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418023) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
 
 </details>
@@ -7547,29 +7685,34 @@ Every interception warrant shall have effect, according to its terms, to authori
 
 (1) As soon as an application for an interception warrant or for a renewal of an interception warrant or for an emergency permit or for a certificate confirming an emergency permit has been determined by the Judge, the Registrar shall place all documents relating to the application (except the warrant or renewal or permit or certificate itself) in a packet, seal the packet, and thereafter keep it in safe custody, subject to the succeeding provisions of this section.
 
-(2) Notwithstanding any enactment or rule of law or rules of Court entitling any party to any proceedings to demand the production of any documents, no such party shall be entitled to demand the production of any documents held in safe custody pursuant to subsection (1) of this section, except in accordance with the succeeding provisions of this section.
+(2) Notwithstanding any enactment or rule of law or rules of court entitling any party to any proceedings to demand the production of any documents, no such party shall be entitled to demand the production of any documents held in safe custody pursuant to subsection (1), except in accordance with the succeeding provisions of this section.
 
-(3) Every such party who requires the production of any document held in safe custody pursuant to subsection (1) of this section shall, except in a case to which subsection (9) or subsection (10) of this section applies, apply in writing to the Registrar, who shall forthwith notify the senior Police officer in the district.
+(3) Every such party who requires the production of any document held in safe custody pursuant to subsection (1) shall, except in a case to which subsection (9) or subsection (10) applies, apply in writing to the Registrar, who shall forthwith notify the senior constable in the district.
 
-(4) If, within 3 days after notice is given to the senior Police officer in the district under subsection (3) of this section, that officer gives written notice to the Registrar that that officer intends to oppose the production of the documents, the Registrar shall refer the matter to a Judge.
+(4) If, within 3 days after notice is given to the senior constable in the district under subsection (3), that constable gives written notice to the Registrar that that constable intends to oppose the production of the documents, the Registrar shall refer the matter to a Judge.
 
-(5) Where the senior Police officer in the district does not give such written notice to the Registrar, the Registrar shall produce the documents to the party applying for production.
+(5) Where the senior constable in the district does not give such written notice to the Registrar, the Registrar shall produce the documents to the party applying for production.
 
-(6) Where a matter is referred to a Judge pursuant to subsection (4) of this section, both the person requesting production of the documents and the member of the Police opposing production shall be given an opportunity to be heard.
+(6) Where a matter is referred to a Judge pursuant to subsection (4), both the person requesting production of the documents and the constable opposing production shall be given an opportunity to be heard.
 
-(7) If the Judge is satisfied that information in any document the production of which is in dispute identifies or is likely to lead to the identification of a person who gave information to the Police, or of any member of the Police whose identity was concealed for the purpose of any relevant investigation and has not been subsequently revealed, the Judge may, if the Judge believes it in the public interest to do so, order that the whole or any specified part of the document be not produced.
+(7) If the Judge is satisfied that information in any document the production of which is in dispute identifies or is likely to lead to the identification of a person who gave information to the Police, or of any constable whose identity was concealed for the purpose of any relevant investigation and has not been subsequently revealed, the Judge may, if the Judge believes it in the public interest to do so, order that the whole or any specified part of the document be not produced.
 
-(8) Subject to the provisions of subsection (7) of this section, the Judge shall order the production of the documents to the party requesting it.
+(8) Subject to the provisions of subsection (7), the Judge shall order the production of the documents to the party requesting it.
 
-(9) Where a request for the production of any document kept in safe custody pursuant to subsection (1) of this section is made in the course of any proceedings presided over by a Judge and the request is opposed, the Judge shall adjudicate upon the matter as if it had been referred to the Judge pursuant to subsection (4) of this section.
+(9) Where a request for the production of any document kept in safe custody pursuant to subsection (1) is made in the course of any proceedings presided over by a Judge and the request is opposed, the Judge shall adjudicate upon the matter as if it had been referred to the Judge pursuant to subsection (4).
 
 (10) Where such a request is made in the course of any other proceedings, the presiding judicial officer shall forthwith refer the matter to a Judge for adjudication.
 
-(11) Notwithstanding anything in this section, every Judge who is presiding over any proceedings in which the issue of an interception warrant or emergency permit is in issue shall be entitled to inspect any relevant document held under subsection (1) of this section.
+(11) Notwithstanding anything in this section, every Judge who is presiding over any proceedings in which the issue of an interception warrant or emergency permit is in issue shall be entitled to inspect any relevant document held under subsection (1).
 
 <details><summary>Amendment history</summary>
 
 - Section 312H: inserted, on 1 August 1987, by section 4 of the Crimes Amendment Act (No 2) 1987 (1987 No 167).
+- Section 312H(3): amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 312H(4): amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 312H(5): amended, on 1 October 2008, pursuant to [section 116(a)(iv)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 312H(6): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 312H(7): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -7583,7 +7726,7 @@ Every interception warrant shall have effect, according to its terms, to authori
 - (b) the commission of a serious violent offence or a conspiracy to commit such an offence; or
 - (c) a drug dealing offence or a prescribed cannabis offence (as those terms are defined in [section 10](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23089) of the Misuse of Drugs Amendment Act 1978).
 
-(2) Every person who fails to comply with subsection (1) of this section commits an offence and is liable on summary conviction to a fine not exceeding $500.
+(2) Every person who fails to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $500.
 
 <details><summary>Amendment history</summary>
 
@@ -7605,12 +7748,12 @@ Every interception warrant shall have effect, according to its terms, to authori
 
 is destroyed as soon as it appears that no proceedings, or no further proceedings, will be taken in which the information would be likely to be required to be produced in evidence.
 
-(2) Nothing in subsection (1) of this section shall apply to—
+(2) Nothing in subsection (1) shall apply to—
 
-- (a) any record of any information adduced in proceedings in any Court, or (in any case where the defendant pleads guilty) of any record of any information that, in the opinion of the Judge to whom the report referred to in subsection (3) of this section is made, would have been adduced had the matter come to trial:
-- (b) any record of any information contained in any transcript or written statement given to any person in accordance with [section 312L(a)](#DLM330991) of this Act.
+- (a) any record of any information adduced in proceedings in any court, or (in any case where the defendant pleads guilty) of any record of any information that, in the opinion of the Judge to whom the report referred to in subsection (3) is made, would have been adduced had the matter come to trial:
+- (b) any record of any information contained in any transcript or written statement given to any person in accordance with [section 312L(a)](#DLM330991).
 
-(3) Every report made to a Judge in accordance with [section 312P](#DLM331206) of this Act shall state whether or not subsection (1) of this section has yet been complied with, and, if it has not, the Judge shall give such directions relating to the eventual destruction of the record as the Judge thinks necessary to ensure compliance with that subsection, including a requirement that the Judge be advised when the record has been destroyed.
+(3) Every report made to a Judge in accordance with [section 312P](#DLM331206) shall state whether or not subsection (1) has yet been complied with, and, if it has not, the Judge shall give such directions relating to the eventual destruction of the record as the Judge thinks necessary to ensure compliance with that subsection, including a requirement that the Judge be advised when the record has been destroyed.
 
 <details><summary>Amendment history</summary>
 
@@ -7631,7 +7774,7 @@ is destroyed as soon as it appears that no proceedings, or no further proceeding
 
 shall knowingly disclose the substance, meaning, or purport of that communication, or any part of that communication, otherwise than in the performance of that person's duty.
 
-(2) Every person who acts in contravention of subsection (1) of this section commits an offence and is liable on summary conviction to a fine not exceeding $500.
+(2) Every person who acts in contravention of subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $500.
 
 <details><summary>Amendment history</summary>
 
@@ -7643,7 +7786,7 @@ shall knowingly disclose the substance, meaning, or purport of that communicatio
 
 #### 312L Notice to be given of intention to produce evidence of private communication
 
-Particulars of a private communication intercepted pursuant to an interception warrant or an emergency permit shall not be received in evidence by any Court against any person unless the party intending to adduce it has given to that person reasonable notice of that person's intention to do so, together with—
+Particulars of a private communication intercepted pursuant to an interception warrant or an emergency permit shall not be received in evidence by any court against any person unless the party intending to adduce it has given to that person reasonable notice of that person's intention to do so, together with—
 
 - (a) a transcript of the private communication where that person intends to adduce it in the form of a recording, or a written statement setting forth the full particulars of the private communication where that person intends to adduce oral evidence of it; and
 - (b) a statement of the time, place (if known), and date of the private communication, and of the names and addresses of the parties to the communication, if they are known.
@@ -7659,9 +7802,9 @@ Particulars of a private communication intercepted pursuant to an interception w
 
 #### 312M Inadmissibility of evidence of private communications unlawfully intercepted
 
-(1) Subject to subsections (2) to (4) of this section, where a private communication intercepted by means of an interception device otherwise than in pursuance of an interception warrant or emergency permit issued under this Part of this Act or of any authority conferred by or under any other enactment has come to the knowledge of a person as a direct or indirect result of that interception or its disclosure, no evidence so acquired of that communication, or of its substance, meaning, or purport, and no other evidence obtained as a direct or indirect result of the interception or disclosure of that communication, shall be given against any person, except in proceedings relating to the unlawful interception of a private communication by means of an interception device or the unlawful disclosure of a private communication unlawfully intercepted in that manner.
+(1) Subject to subsections (2) to (4), where a private communication intercepted by means of an interception device otherwise than in pursuance of an interception warrant or emergency permit issued under this Part or of any authority conferred by or under any other enactment has come to the knowledge of a person as a direct or indirect result of that interception or its disclosure, no evidence so acquired of that communication, or of its substance, meaning, or purport, and no other evidence obtained as a direct or indirect result of the interception or disclosure of that communication, shall be given against any person, except in proceedings relating to the unlawful interception of a private communication by means of an interception device or the unlawful disclosure of a private communication unlawfully intercepted in that manner.
 
-(2) Even though certain evidence is inadmissible in criminal proceedings by virtue of subsection (1), a Court may admit that evidence if the following conditions are satisfied:
+(2) Even though certain evidence is inadmissible in criminal proceedings by virtue of subsection (1), a court may admit that evidence if the following conditions are satisfied:
 
 - (a) the proceedings are for—
   - (i) a specified offence, or a conspiracy to commit a specified offence; or
@@ -7674,9 +7817,9 @@ Particulars of a private communication intercepted pursuant to an interception w
   - (i) was not substantive; and
   - (ii) was not the result of bad faith.
 
-(3) Subsection (1) of this section shall not render inadmissible against any party to a private communication evidence of that communication that has, in the manner referred to in that subsection, come to the knowledge of the person called to give evidence, if all the parties to the communication consent to that person giving the evidence.
+(3) Subsection (1) shall not render inadmissible against any party to a private communication evidence of that communication that has, in the manner referred to in that subsection, come to the knowledge of the person called to give evidence, if all the parties to the communication consent to that person giving the evidence.
 
-(4) Subsection (1) of this section shall not render inadmissible evidence of a private communication by any person who intercepted that communication by means of an interception device with the prior consent of any party to the communication.
+(4) Subsection (1) shall not render inadmissible evidence of a private communication by any person who intercepted that communication by means of an interception device with the prior consent of any party to the communication.
 
 <details><summary>Amendment history</summary>
 
@@ -7718,7 +7861,7 @@ Where evidence obtained by the interception of a private communication would, bu
 - (a) any of the provisions of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) of the Evidence Amendment Act (No 2) 1980; or
 - (b) any rule of law that confers privilege on communications of a professional character between a barrister or solicitor and a client,—
 
-such evidence shall remain privileged and shall not be given in any Court, except with the consent of the person entitled to waive that privilege.
+such evidence shall remain privileged and shall not be given in any court, except with the consent of the person entitled to waive that privilege.
 
 <details><summary>Amendment history</summary>
 
@@ -7730,24 +7873,26 @@ such evidence shall remain privileged and shall not be given in any Court, excep
 
 #### 312P Report to be made to Judge on use of warrant or permit
 
-(1) As soon as practicable after an interception warrant or an emergency permit has expired, the member of the Police who applied for it, or (if that member is unable to act) another commissioned officer of Police, shall make a written report to the Judge who granted the warrant or permit, or (if that Judge is unable to act) to another Judge, on the manner in which the power conferred by the warrant or permit has been exercised and the results obtained by the exercise of that power.
+(1) As soon as practicable after an interception warrant or an emergency permit has expired, the constable who applied for it, or (if that constable is unable to act) another constable who is of or above the level of position of inspector, shall make a written report to the Judge who granted the warrant or permit, or (if that Judge is unable to act) to another Judge, on the manner in which the power conferred by the warrant or permit has been exercised and the results obtained by the exercise of that power.
 
-(2) Notwithstanding anything in [section 312H](#DLM330979) of this Act, the Judge who receives a report under subsection (1) of this section shall be entitled to inspect any relevant document held under subsection (1) of that section.
+(2) Notwithstanding anything in [section 312H](#DLM330979), the Judge who receives a report under subsection (1) shall be entitled to inspect any relevant document held under subsection (1) of that section.
 
-(3) Without limiting the generality of subsection (1) of this section, every report made for the purposes of that subsection shall contain the following information:
+(3) Without limiting the generality of subsection (1), every report made for the purposes of that subsection shall contain the following information:
 
 - (a) where the interception device was placed:
 - (b) the number of interceptions made by means of the interception device:
 - (c) whether any relevant evidence was obtained by means of the interception device:
 - (d) whether any relevant evidence has been, or is intended to be, used in any criminal proceedings:
-- (e) whether any records of a private communication intercepted pursuant to the warrant or permit have been destroyed in accordance with [section 312I](#DLM330981) or [section 312J](#DLM330985) of this Act, and, if not, why they have not been destroyed:
+- (e) whether any records of a private communication intercepted pursuant to the warrant or permit have been destroyed in accordance with [section 312I](#DLM330981) or [section 312J](#DLM330985), and, if not, why they have not been destroyed:
 - (f) whether the interception device has been retrieved, and, if not, why it has not been retrieved.
 
-(4) On receiving a report under this section, the Judge may require such further information relating to the matter as the Judge thinks fit, and (in addition to any directions the Judge gives for the purposes of [section 312J(3)](#DLM330985) of this Act) the Judge may give such directions as the Judge thinks desirable, whether relating to the retrieval of the interception device, or otherwise.
+(4) On receiving a report under this section, the Judge may require such further information relating to the matter as the Judge thinks fit, and (in addition to any directions the Judge gives for the purposes of [section 312J(3)](#DLM330985)) the Judge may give such directions as the Judge thinks desirable, whether relating to the retrieval of the interception device, or otherwise.
 
 <details><summary>Amendment history</summary>
 
 - Section 312P: inserted, on 1 August 1987, by section 4 of the Crimes Amendment Act (No 2) 1987 (1987 No 167).
+- Section 319P(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 319P(1): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 312P(3)(a): amended, on 1 October 2003, by [section 30](../2003/39-crimes-amendment-act-2003.md#DLM200430) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 312P(3)(b): amended, on 1 October 2003, by [section 30](../2003/39-crimes-amendment-act-2003.md#DLM200430) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 312P(3)(c): amended, on 1 October 2003, by [section 30](../2003/39-crimes-amendment-act-2003.md#DLM200430) of the Crimes Amendment Act 2003 (2003 No 39).
@@ -7772,10 +7917,10 @@ The Commissioner of Police must include in every annual report prepared by the C
   - (ii) the number of warrants that authorised the use of an interception device to intercept private communications at specified premises or a specified place:
   - (iii) the number of warrants that authorised entry onto private premises; and
 - (g) the number of occasions on which telephonic communications were intercepted under an emergency permit granted under [section 312G](#DLM330972); and
-- (ga) the number of occasions on which the police used an interception device in reliance on [section 216B(3)(b)](#DLM329814):
+- (ga) the number of occasions on which the Police used an interception device in reliance on [section 216B(3)(b)](#DLM329814):
 - (h) the average duration of warrants (including renewals); and
 - (i) the number of prosecutions that have been instituted in which evidence obtained directly or indirectly from an interception carried out pursuant to a warrant or permit has been adduced, and the result of those prosecutions; and
-- (j) the number of prosecutions that have been instituted against members of the Police (including former members of the Police where the prosecution relates to behaviour occurring while they were members of the Police) for—
+- (j) the number of prosecutions that have been instituted against constables (including former constables where the prosecution relates to behaviour occurring while they were constables) for—
   - (i) offences against [section 216C](#DLM329834) (prohibition on disclosure of private communications unlawfully intercepted):
   - (ii) offences against [section 312K](#DLM330989) (prohibition on disclosure of private communications lawfully intercepted).
 - (k) in relation to the emergency powers granted under [section 216B(3)](#DLM329814),—
@@ -7793,8 +7938,10 @@ The Commissioner of Police must include in every annual report prepared by the C
 
 - Section 312Q: substituted, on 1 February 1998, by [section 20](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418028) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
 - Section 312Q: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 312Q(f): amended, on 1 October 2003, by [section 31(1)](../2003/39-crimes-amendment-act-2003.md#DLM200431) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 312Q(f)(i): amended, on 1 October 2003, by [section 31(1)](../2003/39-crimes-amendment-act-2003.md#DLM200431) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 312Q(f)(ii): amended, on 1 October 2003, by [section 31(1)](../2003/39-crimes-amendment-act-2003.md#DLM200431) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 312Q(ga): inserted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 312Q(j): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 312Q(k): added, on 1 October 2003, by [section 31(2)](../2003/39-crimes-amendment-act-2003.md#DLM200431) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 312Q(ka): inserted, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 312Q(l): added, on 1 October 2003, by [section 31(2)](../2003/39-crimes-amendment-act-2003.md#DLM200431) of the Crimes Amendment Act 2003 (2003 No 39).
@@ -7809,11 +7956,11 @@ The Commissioner of Police must include in every annual report prepared by the C
 
 #### 313 General provisions as to procedure
 
-(1) This Part of this Act shall be read subject to any special provisions of this Act or of any other enactment relating to the procedure in any particular case.
+(1) This Part shall be read subject to any special provisions of this Act or of any other enactment relating to the procedure in any particular case.
 
 (2) Subject as aforesaid, the procedure, from information to committal for trial or sentence, shall be as prescribed by the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
 
-(3) Except as otherwise provided in this Act, there shall be one uniform procedure in respect of all offences for which the offender is proceeded against by indictment.
+(3) Except as otherwise provided in this Act, there shall be 1 uniform procedure in respect of all offences for which the offender is proceeded against by indictment.
 
 1908 No 32 ss 356, 364
 
@@ -7821,7 +7968,9 @@ The Commissioner of Police must include in every annual report prepared by the C
 
 #### 314 Procedure where prior consent to prosecution required
 
-Where any one is charged with any offence in respect of which the leave or consent or certificate of a Judge or of the Attorney-General or of any other person to the laying of an information is required, the leave or consent or certificate may be endorsed on the information or set out in a memorandum, and the endorsement or memorandum shall be accepted by the Court as proof that the leave or consent or certificate has been given.
+Where any one is charged with any offence in respect of which the leave or consent or certificate of a Judge or of the Attorney-General or of any other person to the laying of an information is required, the leave or consent or certificate may be endorsed on the information or set out in a memorandum, and the endorsement or memorandum shall be accepted by the court as proof that the leave or consent or certificate has been given.
+
+1953 No 120 s 5(2)
 
 <details><summary>Amendment history</summary>
 
@@ -7841,7 +7990,7 @@ Where any one is charged with any offence in respect of which the leave or conse
 
 #### 314A Statutory search power
 
-(1) For the purposes of [sections 314B](#DLM331223) and [314C](#DLM331225), a **statutory search power** means any power conferred by statute that expressly authorises any member of the Police to search a vehicle, but does not include a power that itself authorises any member of the Police to stop a vehicle.
+(1) For the purposes of [sections 314B](#DLM331223) and [314C](#DLM331225), a **statutory search power** means any power conferred by statute that expressly authorises any constable to search a vehicle, but does not include a power that itself authorises any constable to stop a vehicle.
 
 (2) A power conferred by statute described in subsection (1) is a statutory search power for the purposes of [sections 314B](#DLM331223) and [314C](#DLM331225) whether or not the power conferred by statute—
 
@@ -7853,6 +8002,7 @@ Where any one is charged with any offence in respect of which the leave or conse
 <details><summary>Amendment history</summary>
 
 - Section 314A: inserted, on 1 January 1998, by [section 21](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418029) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 314A(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -7860,34 +8010,42 @@ Where any one is charged with any offence in respect of which the leave or conse
 
 #### 314B General power to stop vehicles
 
-(1) Any member of the Police may stop a vehicle for the purpose of conducting a search under a statutory search power if the member of the Police is satisfied that,—
+(1) Any constable may stop a vehicle for the purpose of conducting a search under a statutory search power if the constable is satisfied that,—
 
 - (a) in respect of a statutory search power to search without a warrant, the ground or grounds, as the case may be, for exercising that statutory search power, as set out in the applicable statute, exist; or
 - (b) in respect of a statutory search power to search with a warrant, the warrant has been issued and is in force.
 
-(2) Any member of the Police who stops a vehicle under subsection (1) must—
+(2) Any constable who stops a vehicle under subsection (1) must—
 
 - (a) be wearing a uniform or distinctive cap, hat, or helmet with a badge of authority affixed to that cap, hat, or helmet; or
 - (b) be following immediately behind the vehicle in a motor vehicle displaying flashing blue lights, or flashing blue and red lights, and sounding a siren.
 
-(3) A person driving a vehicle must stop the vehicle as soon as is practicable on being required to do so by a member of the Police exercising the stopping power conferred by subsection (1).
+(3) A person driving a vehicle must stop the vehicle as soon as is practicable on being required to do so by a constable exercising the stopping power conferred by subsection (1).
 
-(4) Every member of the Police exercising the stopping power conferred by subsection (1) must, immediately after the vehicle has stopped,—
+(4) Every constable exercising the stopping power conferred by subsection (1) must, immediately after the vehicle has stopped,—
 
 - (a) identify himself or herself to the driver of the vehicle; and
 - (b) tell the driver that the stopping power is being exercised under this section for the purpose of exercising a statutory search power; and
 - (c) tell the driver the statutory search power in respect of which the stopping power is being exercised; and
-- (d) if not in uniform and if so required, produce evidence that he or she is a member of the Police.
+- (d) if not in uniform and if so required, produce evidence that he or she is a constable.
 
-(5) Subsection (4) does not limit any other duties that a member of the Police must carry out when exercising the applicable statutory search power.
+(5) Subsection (4) does not limit any other duties that a constable must carry out when exercising the applicable statutory search power.
 
-(6) Despite subsection (5), a member of the Police need not carry out any duty that is contained in the applicable statutory search power if that duty is exactly the same as a duty contained in subsection (4).
+(6) Despite subsection (5), a constable need not carry out any duty that is contained in the applicable statutory search power if that duty is exactly the same as a duty contained in subsection (4).
 
-(7) This section does not limit or affect the powers of any person other than a member of the Police under any power of search conferred by statute.
+(7) This section does not limit or affect the powers of any person other than a constable under any power of search conferred by statute.
 
 <details><summary>Amendment history</summary>
 
 - Section 314B: inserted, on 1 January 1998, by [section 21](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418029) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 314B(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 314B(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 314B(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 314B(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 314B(4)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 314B(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 314B(6): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 314B(7): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -7897,9 +8055,9 @@ Where any one is charged with any offence in respect of which the leave or conse
 
 (1) This section applies whenever a vehicle is stopped under [section 314B](#DLM331223).
 
-(2) Any member of the Police may do either or both of the following:
+(2) Any constable may do either or both of the following:
 
-- (a) require any person in or on the vehicle to state his or her name, address, and date of birth, or such of those particulars as the member of the Police may specify:
+- (a) require any person in or on the vehicle to state his or her name, address, and date of birth, or such of those particulars as the constable may specify:
 - (b) require that the vehicle remain stopped for as long as is reasonably necessary to enable a statutory search power to be exercised.
 
 (3) This section does not limit or affect the exercise of any other power, whether express or implied, that is incidental to the applicable statutory search power.
@@ -7907,6 +8065,8 @@ Where any one is charged with any offence in respect of which the leave or conse
 <details><summary>Amendment history</summary>
 
 - Section 314C: inserted, on 1 January 1998, by [section 21](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418029) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 314C(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 314C(2)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -7916,14 +8076,17 @@ Where any one is charged with any offence in respect of which the leave or conse
 
 (1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, without reasonable excuse,—
 
-- (a) fails to stop as soon as is practicable when required to do so by a member of the Police exercising the power conferred by [section 314B(1)](#DLM331223); or
-- (b) fails to comply with a requirement made by a member of the Police under paragraph (a) or paragraph (b) of [section 314C(2)](#DLM331225).
+- (a) fails to stop as soon as is practicable when required to do so by a constable exercising the power conferred by [section 314B(1)](#DLM331223); or
+- (b) fails to comply with a requirement made by a constable under paragraph (a) or paragraph (b) of [section 314C(2)](#DLM331225).
 
-(2) Any member of the Police may arrest without warrant any person whom the member of the Police has good cause to suspect has committed an offence against subsection (1).
+(2) Any constable may arrest without warrant any person whom the constable has good cause to suspect has committed an offence against subsection (1).
 
 <details><summary>Amendment history</summary>
 
 - Section 314D: inserted, on 1 January 1998, by [section 21](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418029) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 314D(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 314D(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 314D(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -7950,7 +8113,7 @@ Where any one is charged with any offence in respect of which the leave or conse
 
 (4) Where under any enactment other than this Act any officer or person, not being a constable, has power to arrest any other person without warrant, any constable may exercise that power in the same cases and in the same manner as that officer or person.
 
-(5) Nothing in this section shall limit or affect any of the provisions of [Part 3](#DLM328213) of this Act (which relates to matters of justification or excuse).
+(5) Nothing in this section shall limit or affect any of the provisions of [Part 3](#DLM328213) (which relates to matters of justification or excuse).
 
 1908 No 32 ss 358, 359, 360; 1927 No 35 ss 3D(2), 73; 1952 No 42 s 11; 1958 No 87 s 2(2); 1960 No 119 s 2(1)
 
@@ -7982,7 +8145,7 @@ Where any one is charged with any offence in respect of which the leave or conse
 
 (4) A failure to fulfil any of the duties mentioned in the foregoing provisions of this section shall not of itself deprive the person arresting, or his assistants, of protection from criminal responsibility, but shall be relevant to the inquiry whether the arrest might not have been effected, or the process or warrant executed, by reasonable means in a less violent manner.
 
-(5) Every person who is arrested on a charge of any offence shall be brought before a Court, as soon as possible, to be dealt with according to law.
+(5) Every person who is arrested on a charge of any offence shall be brought before a court, as soon as possible, to be dealt with according to law.
 
 (6) Nothing in this section shall limit or affect the express provisions of any enactment whereby—
 
@@ -8016,7 +8179,7 @@ Where any one is charged with any offence in respect of which the leave or conse
 
 #### 317A Power to stop vehicles for purpose of arrest
 
-(1) Any member of the Police who—
+(1) Any constable who—
 
 - (a) has reasonable grounds to suspect that there is in or on any vehicle any person who either—
   - (i) is unlawfully at large; or
@@ -8027,23 +8190,28 @@ Where any one is charged with any offence in respect of which the leave or conse
 
   may stop the vehicle for the purpose of arresting that person.
 
-(2) A person driving a vehicle must stop the vehicle as soon as is practicable on being required to do so by a member of the Police exercising the power conferred by subsection (1).
+(2) A person driving a vehicle must stop the vehicle as soon as is practicable on being required to do so by a constable exercising the power conferred by subsection (1).
 
-(3) Every member of the Police exercising any power conferred by subsection (1) must, immediately after the vehicle has stopped,—
+(3) Every constable exercising any power conferred by subsection (1) must, immediately after the vehicle has stopped,—
 
 - (a) identify himself or herself to the driver of the vehicle; and
 - (b) tell the driver that the power is being exercised under this section; and
-- (c) if not in uniform and if so required, produce evidence that he or she is a member of the Police.
+- (c) if not in uniform and if so required, produce evidence that he or she is a constable.
 
-(4) Where a vehicle fails to stop at a road block established under [section 317B](#DLM331245), subsection (1) applies and any member of the Police may, in relation to that vehicle and any person in or on it, exercise all or any of the powers conferred by this section and [sections 317AA](#DLM331239) and [317AB](#DLM331242).
+(4) Where a vehicle fails to stop at a road block established under [section 317B](#DLM331245), subsection (1) applies and any constable may, in relation to that vehicle and any person in or on it, exercise all or any of the powers conferred by this section and [sections 317AA](#DLM331239) and [317AB](#DLM331242).
 
 (5) For the purposes of this section, the term **unlawfully at large**, in relation to any person, includes (but is not limited to) any case where a warrant for the arrest of that person is for the time being in force.
 
-1961 No 43 s [202B](#DLM329717); 1981 No 113 s [48(1)](../1981/113-summary-offences-act-1981.md#DLM53746); Road Traffic Act 1988 (UK) s 163
+1961 No 43 [s 202B](#DLM329717); 1981 No 113 [s 48(1)](../1981/113-summary-offences-act-1981.md#DLM53746); Road Traffic Act 1988 s 163 (UK)
 
 <details><summary>Amendment history</summary>
 
 - Section 317A: substituted, on 1 January 1998, by [section 22](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418030) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 317A(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 317A(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 317A(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 317A(3)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 317A(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -8051,26 +8219,30 @@ Where any one is charged with any offence in respect of which the leave or conse
 
 #### 317AA Powers incidental to stopping vehicles under section 317A
 
-(1) Subject to [section 317A(3)](#DLM331236), where any vehicle is stopped pursuant to [section 317A](#DLM331236), any member of the Police may do all or any of the following:
+(1) Subject to [section 317A(3)](#DLM331236), where any vehicle is stopped pursuant to section 317A, any constable may do all or any of the following:
 
-- (a) require any person in or on any such vehicle to state his or her name, address, and date of birth, or such of those particulars as the member of the Police may specify:
+- (a) require any person in or on any such vehicle to state his or her name, address, and date of birth, or such of those particulars as the constable may specify:
 - (b) search the vehicle for the purpose of—
   - (i) locating a person referred to in [section 317A(1)(a)](#DLM331236); or
   - (ii) locating property that is evidence of the commission of the offence in respect of which the vehicle is stopped pursuant to [section 317A(1)(a)(ii)](#DLM331236),—
 
-  if the member or any other member of the Police believes on reasonable grounds that such a person, or such property, is in or on the vehicle:
+  if the constable or any other constable believes on reasonable grounds that such a person, or such property, is in or on the vehicle:
 
 - (c) use reasonable force to enter a vehicle for the purpose of conducting a search pursuant to paragraph (b):
-- (d) require that the vehicle remain stopped for as long as is reasonably necessary to enable a member of the Police to exercise any powers conferred by this subsection, regardless of whether such powers are exercised in respect of—
+- (d) require that the vehicle remain stopped for as long as is reasonably necessary to enable a constable to exercise any powers conferred by this subsection, regardless of whether such powers are exercised in respect of—
   - (i) the vehicle; or
   - (ii) the occupants of the vehicle; or
   - (iii) the property in or on the vehicle.
 
-(2) Every member of the Police exercising any power conferred by subsection (1)(b) must, before conducting the search, tell the driver the object of the proposed search.
+(2) Every constable exercising any power conferred by subsection (1)(b) must, before conducting the search, tell the driver the object of the proposed search.
 
 <details><summary>Amendment history</summary>
 
 - Section 317AA: inserted, on 1 January 1998, by [section 22](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418030) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 317AA(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 317AA(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 317AA(1)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 317AA(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -8080,16 +8252,19 @@ Where any one is charged with any offence in respect of which the leave or conse
 
 (1) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, without reasonable excuse,—
 
-- (a) fails to stop as soon as is practicable when required to do so by a member of the Police exercising the power conferred by [section 317A(1)](#DLM331236); or
-- (b) fails to comply with a requirement made by a member of the Police under paragraph (a) or paragraph (d) of [section 317AA(1)](#DLM331239).
+- (a) fails to stop as soon as is practicable when required to do so by a constable exercising the power conferred by [section 317A(1)](#DLM331236); or
+- (b) fails to comply with a requirement made by a constable under paragraph (a) or paragraph (d) of [section 317AA(1)](#DLM331239).
 
-(2) Any member of the Police may arrest without warrant any person whom the member of the Police has good cause to suspect has committed an offence against subsection (1).
+(2) Any constable may arrest without warrant any person whom the constable has good cause to suspect has committed an offence against subsection (1).
 
-1962 No 135 s [66(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+1962 No 135 [s 66(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 317AB: inserted, on 1 January 1998, by [section 22](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418030) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 317AB(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 317AB(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 317AB(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -8097,12 +8272,12 @@ Where any one is charged with any offence in respect of which the leave or conse
 
 #### 317B Road blocks
 
-(1) Where any senior member of the Police (holding a level of position not lower than sergeant) has reasonable grounds to suspect that there is in or on any vehicle any person who—
+(1) Where any senior constable (holding a level of position not lower than sergeant) has reasonable grounds to suspect that there is in or on any vehicle any person who—
 
 - (a) has committed an offence punishable by a term of imprisonment of 7 years or more; or
 - (b) is unlawfully at large,—
 
-that senior member of the Police may authorise the establishment of a road block for the purpose of arresting that person if he or she—
+that senior constable may authorise the establishment of a road block for the purpose of arresting that person if he or she—
 
 - (c) has reasonable grounds to suspect that the vehicle may travel past the place where it is proposed that the road block be established; and
 - (d) is satisfied that as far as is reasonably practicable the safety of all road users will be ensured in the area in which the road block is established.
@@ -8118,41 +8293,53 @@ that senior member of the Police may authorise the establishment of a road block
 - (b) the period or periods for which the authorisation was granted or renewed:
 - (c) the grounds on which the authorisation was granted or renewed.
 
-(4) Subject to subsection (5) of this section, where a road block is authorised under this section, any member of the Police may do all or any of the following:
+(4) Subject to subsection (5), where a road block is authorised under this section, any constable may do all or any of the following:
 
 - (a) establish a road block at the place or places specified in the authorisation:
 - (b) stop vehicles at or in the vicinity of the road block:
-- (c) require any person in or on any such vehicle to state his or her name, address, and date of birth, or such of those particulars as the member of the Police may specify:
-- (d) search the vehicle for the purpose of locating a person referred to in paragraph (a) or paragraph (b) of subsection (1) of this section, if the member or any other member of the Police believes on reasonable grounds that the person is in or on the vehicle:
-- (e) use reasonable force to enter a vehicle for the purpose of locating a person referred to in paragraph (a) or paragraph (b) of subsection (1) of this section, if the member or any other member of the Police believes on reasonable grounds that such a person is in the vehicle:
-- (f) require that the vehicle remain stopped for as long as is reasonably necessary to enable a member of the Police to exercise any powers conferred by this subsection, regardless of whether such powers are exercised in respect of—
+- (c) require any person in or on any such vehicle to state his or her name, address, and date of birth, or such of those particulars as the constable may specify:
+- (d) search the vehicle for the purpose of locating a person referred to in paragraph (a) or paragraph (b) of subsection (1), if the constable or any other constable believes on reasonable grounds that the person is in or on the vehicle:
+- (e) use reasonable force to enter a vehicle for the purpose of locating a person referred to in paragraph (a) or paragraph (b) of subsection (1), if the constable or any other constable believes on reasonable grounds that such a person is in the vehicle:
+- (f) require that the vehicle remain stopped for as long as is reasonably necessary to enable a constable to exercise any powers conferred by this subsection, regardless of whether such powers are exercised in respect of—
   - (i) the vehicle; or
   - (ii) the occupants of the vehicle.
 
-(5) Every member of the Police exercising the power conferred by any of paragraphs (b) to (f) of subsection (4) of this section shall identify himself or herself to the driver of the vehicle, tell the driver that the power is being exercised under this section, and, if not in uniform and if so required, produce evidence that he or she is a member of the Police.
+(5) Every constable exercising the power conferred by any of paragraphs (b) to (f) of subsection (4) shall identify himself or herself to the driver of the vehicle, tell the driver that the power is being exercised under this section, and, if not in uniform and if so required, produce evidence that he or she is a constable.
 
 (6) *\[Repealed\]*
 
 (7) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, without reasonable excuse,—
 
-- (a) fails to stop, as soon as is practicable, when required to do so by a member of the Police exercising the power conferred by subsection (4)(b) of this section; or
-- (b) fails to comply with a requirement made by a member of the Police under paragraph (c) or paragraph (f) of subsection (4) of this section.
+- (a) fails to stop, as soon as is practicable, when required to do so by a constable exercising the power conferred by subsection (4)(b); or
+- (b) fails to comply with a requirement made by a constable under paragraph (c) or paragraph (f) of subsection (4).
 
-(7A) Any member of the Police may arrest without warrant any person whom the member of the Police has good cause to suspect has committed an offence against subsection (7).
+(7A) Any constable may arrest without warrant any person whom the constable has good cause to suspect has committed an offence against subsection (7).
 
 (8) For the purposes of this section, **road block** means any form of barrier or obstruction preventing or limiting the passage of vehicles.
 
 (9) For the purposes of this section, a person is not unlawfully at large by reason only of the fact that a warrant for the arrest of that person is for the time being in force.
 
+Police and Criminal Evidence Act 1984 s 4 (UK)
+
 <details><summary>Amendment history</summary>
 
 - Section 317B: inserted, on 1 September 1993, by section 3 of the Crimes Amendment Act (No 2) 1993 (1993 No 46).
 - Section 317B(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 317B(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 317B(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 317B(4): amended, on 1 January 1998, by [section 23(1)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418031) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 317B(4)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 317B(4)(c): substituted, on 1 January 1998, by [section 23(2)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418031) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 317B(4)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 317B(4)(e): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 317B(4)(f): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 317B(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 317B(6): repealed, on 1 January 1998, by [section 23(3)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418031) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
 - Section 317B(7): amended, on 1 January 1998, by [section 23(4)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418031) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 317B(7)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 317B(7)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 317B(7A): inserted, on 1 January 1998, by [section 23(5)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418031) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 317B(7A): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -8260,9 +8447,9 @@ that senior member of the Police may authorise the establishment of a road block
 
 #### 321 Person committed for trial may plead guilty before trial
 
-(1) Where any person charged with any crime has been committed for trial, and, at any time before the commencement of the sittings to which he is committed for trial, desires to plead guilty to the crime, he shall sign a request in that behalf in form 3 in [Schedule 2](#DLM332406) to this Act.
+(1) Where any person charged with any crime has been committed for trial, and, at any time before the commencement of the sittings to which he is committed for trial, desires to plead guilty to the crime, he shall sign a request in that behalf in [form 3](#DLM332411) in Schedule 2.
 
-(2) The request shall be sent to the Registrar of the Court in the place to which the accused was committed for trial, and he shall as soon as practicable be brought before a Judge sitting in open Court to be dealt with under this section.
+(2) The request shall be sent to the Registrar of the court in the place to which the accused was committed for trial, and he shall as soon as practicable be brought before a Judge sitting in open court to be dealt with under this section.
 
 (3) If the accused is not in custody, notice shall be given to him of the time and place for attendance before the Judge.
 
@@ -8270,16 +8457,17 @@ that senior member of the Police may authorise the establishment of a road block
 
 (5) Before the accused is called upon to plead, the charge to which he is required to plead shall be read over to him.
 
-(6) If the accused then pleads guilty, the Judge shall have the same powers of sentencing or otherwise dealing with him, and of finally disposing of the charge to which the accused has pleaded guilty and of all incidental matters, as the Judge would have had if the accused on arraignment at any criminal sittings of the Court had pleaded guilty to the charge on an indictment duly presented.
+(6) If the accused then pleads guilty, the Judge shall have the same powers of sentencing or otherwise dealing with him, and of finally disposing of the charge to which the accused has pleaded guilty and of all incidental matters, as the Judge would have had if the accused on arraignment at any criminal sittings of the court had pleaded guilty to the charge on an indictment duly presented.
 
-(7) If the accused does not plead guilty as aforesaid, or if he does not attend in accordance with the notice given under subsection (3) of this section, or if it is not practicable for him to be dealt with by a Judge under this section before the commencement of the sittings to which he was committed for trial, he shall be treated in all respects as if he had not made any request to plead guilty in accordance with this section, and no comment shall be made at his trial for the crime charged on the fact that such a request has been made, nor shall the request be admissible in evidence against him.
+(7) If the accused does not plead guilty as aforesaid, or if he does not attend in accordance with the notice given under subsection (3), or if it is not practicable for him to be dealt with by a Judge under this section before the commencement of the sittings to which he was committed for trial, he shall be treated in all respects as if he had not made any request to plead guilty in accordance with this section, and no comment shall be made at his trial for the crime charged on the fact that such a request has been made, nor shall the request be admissible in evidence against him.
 
 (8) Any bail bond entered into by any person in respect of the crime for which the accused was committed for trial shall cease to have effect when the accused, after pleading guilty, has been sentenced or otherwise dealt with under this section.
 
-1936 No 58 s [41](../1936/58-statutes-amendment-act-1936.md#DLM221390); 1954 No 50 s 56
+1936 No 58 [s 41](../1936/58-statutes-amendment-act-1936.md#DLM221390); 1954 No 50 s 56
 
 <details><summary>Amendment history</summary>
 
+- Section 321 heading: amended, on 1 May 1981, by section 5 of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
 - Section 321(1): amended, on 1 May 1981, by section 5(1) of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
 - Section 321(2): amended, on 1 May 1981, by section 5(2) of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
 - Section 321(4): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
@@ -8292,31 +8480,32 @@ that senior member of the Police may authorise the establishment of a road block
 
 #### 322 Changing venue or sitting
 
-(1) Where any person is committed for any crime to appear at any sitting of the High Court or of a District Court (hereinafter referred to as the Court of committal), and it appears to a Judge or a District Court Judge (as the case may require) that it is expedient for the ends of justice that the person should be tried for that crime—
+(1) Where any person is committed for any crime to appear at any sitting of the High Court or of a District Court (hereinafter referred to as the **court of committal**), and it appears to a Judge or a District Court Judge (as the case may require) that it is expedient for the ends of justice that the person should be tried for that crime—
 
-- (a) where the High Court is the Court of committal, at some place or at some sitting other than the place or sitting for trial to which he was committed, or at which he would in the ordinary course of law be tried; or
-- (b) where a District Court is the Court of committal, at some District Court or at some sitting of the Court of committal other than the Court or sitting to which he was committed, or at which he would in the ordinary course of law be tried,—
+- (a) where the High Court is the court of committal, at some place or at some sitting other than the place or sitting for trial to which he was committed, or at which he would in the ordinary course of law be tried; or
+- (b) where a District Court is the court of committal, at some District Court or at some sitting of the court of committal other than the court or sitting to which he was committed, or at which he would in the ordinary course of law be tried,—
 
-the Judge, either of his own motion, or on application made by or on behalf of the prosecutor or the person charged, may by order, either before or after an indictment is filed, direct that the person shall be tried at such place and sitting of the Court, or (as the case may require) by such Court and at such sitting of that Court (hereinafter referred to as the substituted Court), as he thinks fit.
+the Judge, either of his own motion, or on application made by or on behalf of the prosecutor or the person charged, may by order, either before or after an indictment is filed, direct that the person shall be tried at such place and sitting of the court, or (as the case may require) by such court and at such sitting of that court (hereinafter referred to as the **substituted court**), as he thinks fit.
 
-(2) Any application for an order as aforesaid may be made to a Judge when sitting in Court or in Chambers; and it shall not be necessary for the person charged to be brought or appear in person before the Judge, either upon the making or the determination of the application, or to plead to any such indictment in the Court of committal.
+(2) Any application for an order as aforesaid may be made to a Judge when sitting in court or in Chambers; and it shall not be necessary for the person charged to be brought or appear in person before the Judge, either upon the making or the determination of the application, or to plead to any such indictment in the court of committal.
 
 (3) The Judge may make any such order subject to such conditions concerning bail and the payment of the costs of the prosecutor and witnesses, and of the removal of the indictment, and of the removal of the person charged, and concerning the publication of any report or account of the proceedings in connection with the making of the order, and concerning any other matter or thing whatsoever, as the Judge in his discretion thinks fit.
 
-(4) After any such order has been made, no indictment shall be filed to or at the Court of committal against that person for the crime.
+(4) After any such order has been made, no indictment shall be filed to or at the court of committal against that person for the crime.
 
-(5) If the indictment has not been filed when the order is made, the indictment may be filed at the substituted Court.
+(5) If the indictment has not been filed when the order is made, the indictment may be filed at the substituted court.
 
-(6) If the indictment has been filed when the order is made, the Registrar of the Court of committal shall forthwith transmit to the Registrar of the substituted Court the indictment and any bail bond, depositions, examinations, informations, or other documents relating to the alleged crime.
+(6) If the indictment has been filed when the order is made, the Registrar of the court of committal shall forthwith transmit to the Registrar of the substituted court the indictment and any bail bond, depositions, examinations, informations, or other documents relating to the alleged crime.
 
-(7) On the making of an order under subsection (1) of this section, the Registrar shall forthwith give notice of the order to the prison manager of any prison in which the person charged is then held.
+(7) On the making of an order under subsection (1), the Registrar shall forthwith give notice of the order to the prison manager of any prison in which the person charged is then held.
 
-(8) Where any person is committed to the High Court for trial (otherwise than pursuant to an order for the transfer of the proceedings made under [section 28J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947), and before he is given in charge to the jury a Judge of that Court is satisfied that every charge that is contained or that might lawfully be contained in the indictment discloses an offence within the jurisdiction of a District Court presided over by a Judge, he may make an order under this section directing that the person be tried at such sitting of a District Court (hereinafter referred to as the substituted Court) as he thinks fit; and the provisions of this section and of [sections 323 to 327](#DLM331297) of this Act shall apply accordingly.
+(8) Where any person is committed to the High Court for trial (otherwise than pursuant to an order for the transfer of the proceedings made under [section 28J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947), and before he is given in charge to the jury a Judge of that court is satisfied that every charge that is contained or that might lawfully be contained in the indictment discloses an offence within the jurisdiction of a District Court presided over by a Judge, he may make an order under this section directing that the person be tried at such sitting of a District Court (hereinafter referred to as the **substituted court**) as he thinks fit; and the provisions of this section and of [sections 323 to 327](#DLM331297) shall apply accordingly.
 
 1908 No 32 s 370
 
 <details><summary>Amendment history</summary>
 
+- Section 322 heading: amended, on 1 May 1981, by section 6 of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
 - Section 322(1): substituted, on 1 May 1981, by section 6(1) of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
 - Section 322(1): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
 - Section 322(4): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
@@ -8329,7 +8518,7 @@ the Judge, either of his own motion, or on application made by or on behalf of t
 
 <a id="DLM331297"></a>
 
-#### 323 Powers of Court of committal as to custody or bail of accused
+#### 323 Powers of court of committal as to custody or bail of accused
 
 <details><summary>Amendment history</summary>
 
@@ -8341,19 +8530,25 @@ the Judge, either of his own motion, or on application made by or on behalf of t
 
 <a id="DLM331400"></a>
 
-#### 324 Attendance of witnesses at substituted Court
+#### 324 Attendance of witnesses at substituted court
 
-Where any witness has been summoned to give evidence at the trial, or has been served with a notice to attend under [section 181](../1957/87-summary-proceedings-act-1957.md#DLM313708) of the Summary Proceedings Act 1957, the Registrar of the Court of committal may give notice in writing to that witness of the change in the place of trial; and service of that notice on the witness shall have the same effect as if it were a summons to give evidence at the substituted Court.
+Where any witness has been summoned to give evidence at the trial, or has been served with a notice to attend under section 184V of the Summary Proceedings Act 1957, the Registrar of the court of committal may give notice in writing to that witness of the change in the place of trial; and service of that notice on the witness shall have the same effect as if it were a summons to give evidence at the substituted court.
 
 1908 No 32 s 372
 
+<details><summary>Amendment history</summary>
+
+- Section 324: amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
+
 <a id="DLM331401"></a>
 
-#### 325 Powers of substituted Court to compel attendance
+#### 325 Powers of substituted court to compel attendance
 
-(1) For the purposes of the trial before the substituted Court, the Judge of that Court may issue any process for apprehending the person to be tried, and may compel the attendance of witnesses, or of the person to be tried, in the same manner as if the indictment were originally filed at the substituted Court.
+(1) For the purposes of the trial before the substituted court, the Judge of that court may issue any process for apprehending the person to be tried, and may compel the attendance of witnesses, or of the person to be tried, in the same manner as if the indictment were originally filed at the substituted court.
 
-(2) The Judge of the substituted Court shall also have in respect of the person charged the same powers as the Judge of the Court of committal has under [section 323](#DLM331297) of this Act, and the provisions of that section shall apply accordingly, with all necessary modifications.
+(2) The Judge of the substituted court shall also have in respect of the person charged the same powers as the Judge of the court of committal has under [section 323](#DLM331297), and the provisions of that section shall apply accordingly, with all necessary modifications.
 
 1908 No 32 ss 373, 375
 
@@ -8365,21 +8560,21 @@ Where any witness has been summoned to give evidence at the trial, or has been s
 
 <a id="DLM331403"></a>
 
-#### 326 Trial in substituted Court
+#### 326 Trial in substituted court
 
-(1) Where an indictment is transmitted or removed to, or filed at, a substituted Court, the charge may be dealt with, tried, and determined, and a verdict and judgment given, by and before that Court in all respects as if the person charged had been originally committed for trial or the indictment had been filed at that Court.
+(1) Where an indictment is transmitted or removed to, or filed at, a substituted court, the charge may be dealt with, tried, and determined, and a verdict and judgment given, by and before that court in all respects as if the person charged had been originally committed for trial or the indictment had been filed at that court.
 
-(2) Except as provided in [section 379A](#DLM331903) of this Act, it shall not be lawful for any person, by himself or by his counsel, to take any objection either in the Court of committal or in the substituted Court, or in the Court of Appeal, to any order of a Judge, or to any other proceeding under which an indictment is transmitted or removed to, or a trial ordered to be had at, the substituted Court, or to any matter or thing set out or appearing on the face of the record, except to the indictment alone.
+(2) Except as provided in [section 379A](#DLM331903), it shall not be lawful for any person, by himself or by his counsel, to take any objection either in the court of committal or in the substituted court, or in the Court of Appeal, to any order of a Judge, or to any other proceeding under which an indictment is transmitted or removed to, or a trial ordered to be had at, the substituted court, or to any matter or thing set out or appearing on the face of the record, except to the indictment alone.
 
-(3) It shall not be necessary for any purpose to prove that an indictment has been duly transmitted or removed to the substituted Court, but every such indictment shall be presumed to have been duly removed and transmitted upon production of it in the substituted Court by the Registrar, and no evidence or proof to the contrary shall be admitted.
+(3) It shall not be necessary for any purpose to prove that an indictment has been duly transmitted or removed to the substituted court, but every such indictment shall be presumed to have been duly removed and transmitted upon production of it in the substituted court by the Registrar, and no evidence or proof to the contrary shall be admitted.
 
 1908 No 32 ss 370(5), (6), 380, 381, 382
 
 <details><summary>Amendment history</summary>
 
 - Section 326(1): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
-- Section 326(2): amended, on 1 January 1967, by section 8(2) of the Crimes Amendment Act 1966 (1966 No 98).
 - Section 326(2): amended, on 1 May 1981, by section 7 of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
+- Section 326(2): amended, on 1 January 1967, by section 8(2) of the Crimes Amendment Act 1966 (1966 No 98).
 
 </details>
 
@@ -8387,13 +8582,14 @@ Where any witness has been summoned to give evidence at the trial, or has been s
 
 #### 327 Witnesses' expenses where indictment removed at instance of the Crown
 
-Where on the application of the prosecutor an order is made for the trial of any person at a substituted Court, any Judge may issue a certificate, upon the production of which there may be paid, out of money appropriated by Parliament for the payment of witnesses, such sum as the Minister of the Crown who is responsible for the Department for Courts may approve to enable that person to defray the expenses of the attendance of his witnesses.
+Where on the application of the prosecutor an order is made for the trial of any person at a substituted court, any Judge may issue a certificate, upon the production of which there may be paid, out of money appropriated by Parliament for the payment of witnesses, such sum as the Minister of the Crown who is responsible for the Ministry of Justice may approve to enable that person to defray the expenses of the attendance of his witnesses.
 
 1908 No 32 s 383
 
 <details><summary>Amendment history</summary>
 
 - Section 327: amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 327: amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
 
 </details>
 
@@ -8403,7 +8599,7 @@ Where on the application of the prosecutor an order is made for the trial of any
 
 #### 328 Form of indictment
 
-(1) Every indictment shall be in form 4 in [Schedule 2](#DLM332406) to this Act, or to the like effect.
+(1) Every indictment shall be in [form 4](#DLM332418) in Schedule 2, or to the like effect.
 
 (2) Any mistake in the heading shall upon being discovered be forthwith amended, and whether amended or not shall be immaterial.
 
@@ -8413,7 +8609,7 @@ Where on the application of the prosecutor an order is made for the trial of any
 
 #### 329 Contents of counts
 
-(1) Every count of an indictment shall contain and shall be sufficient if it contains in substance a statement that the accused has committed either some crime therein specified or, except where the indictment contains a count specifying a crime for which an offender may be proceeded against only by indictment, some offence therein specified that is punishable by imprisonment for a term exceeding 3 months; and for the purposes of this section and of [sections 330 to 344](#DLM331413) of this Act the term **crime** shall be deemed to include any such offence as aforesaid.
+(1) Every count of an indictment shall contain and shall be sufficient if it contains in substance a statement that the accused has committed either some crime therein specified or, except where the indictment contains a count specifying a crime for which an offender may be proceeded against only by indictment, some offence therein specified that is punishable by imprisonment for a term exceeding 3 months; and for the purposes of this section and of [sections 330 to 344](#DLM331413) the term **crime** shall be deemed to include any such offence as aforesaid.
 
 (2) The statement may be made in popular language, without any technical averments or any allegations of matter not essential to be proved.
 
@@ -8421,7 +8617,7 @@ Where on the application of the prosecutor an order is made for the trial of any
 
 (4) Every count shall contain so much detail of the circumstances of the alleged crime as is sufficient to give the accused reasonable information concerning the act or omission to be proved against him, and to identify the transaction referred to; but the absence or insufficiency of such details shall not vitiate the count.
 
-(5) A count may refer to any section or subsection of any enactment creating the crime charged therein, and in estimating the sufficiency of any such count the Court shall have regard to such reference.
+(5) A count may refer to any section or subsection of any enactment creating the crime charged therein, and in estimating the sufficiency of any such count the court shall have regard to such reference.
 
 (6) Every count shall in general apply only to a single transaction.
 
@@ -8439,9 +8635,9 @@ Where on the application of the prosecutor an order is made for the trial of any
 
 (1) A count shall not be deemed objectionable on the ground that it charges in the alternative several different matters, acts, or omissions which are stated in the alternative in the enactment describing any crime, or declaring the matters, acts, or omissions charged to be a crime, or on the ground that it is double or multiple.
 
-(2) The accused may at any stage of the trial apply to the Court to amend or divide any such count on the ground that it is so framed as to embarrass him in his defence.
+(2) The accused may at any stage of the trial apply to the court to amend or divide any such count on the ground that it is so framed as to embarrass him in his defence.
 
-(3) The Court, if satisfied that the ends of justice require it, may order any count to be amended, or divided into 2 or more counts; and on the order being made that count shall be so divided or amended, and thereupon a formal commencement may be inserted before each of the counts into which it is divided.
+(3) The court, if satisfied that the ends of justice require it, may order any count to be amended, or divided into 2 or more counts; and on the order being made that count shall be so divided or amended, and thereupon a formal commencement may be inserted before each of the counts into which it is divided.
 
 1908 No 32 s 388
 
@@ -8459,7 +8655,7 @@ No count shall be deemed objectionable or insufficient on the ground—
 - (f) that it does not specify the means by which the crime was committed; or
 - (g) that it does not name or describe with precision any person or thing:
 
-Provided that the Court may, if satisfied that it is necessary for a fair trial, order that further particulars in writing of any such document, words, means, person, or thing be furnished by the prosecutor.
+provided that the court may, if satisfied that it is necessary for a fair trial, order that further particulars in writing of any such document, words, means, person, or thing be furnished by the prosecutor.
 
 1908 No 32 s 389
 
@@ -8467,9 +8663,9 @@ Provided that the Court may, if satisfied that it is necessary for a fair trial,
 
 #### 332 Indictment for perjury or fraud
 
-(1) No count charging perjury, the making of a false oath or of a false statement, or the fabrication of evidence, or procuring the commission of any of those crimes, shall be deemed insufficient on the ground that it does not state the nature or the authority of the tribunal before which the oath or statement was taken or made, or the subject of the inquiry, or the words used, or the evidence fabricated, or that it does not expressly negative the truth of the words used; but the Court may order that the prosecutor shall furnish further particulars in writing of what is relied on in support of the charge.
+(1) No count charging perjury, the making of a false oath or of a false statement, or the fabrication of evidence, or procuring the commission of any of those crimes, shall be deemed insufficient on the ground that it does not state the nature or the authority of the tribunal before which the oath or statement was taken or made, or the subject of the inquiry, or the words used, or the evidence fabricated, or that it does not expressly negative the truth of the words used; but the court may order that the prosecutor shall furnish further particulars in writing of what is relied on in support of the charge.
 
-(2) No count charging any false pretence, or any fraud, or any attempt or conspiracy by fraudulent means, shall be deemed insufficient because it does not set out in detail in what the false pretence, or the fraud, or the fraudulent means consisted; but the Court may order that the prosecutor shall furnish further particulars in writing of those matters, or any of them.
+(2) No count charging any false pretence, or any fraud, or any attempt or conspiracy by fraudulent means, shall be deemed insufficient because it does not set out in detail in what the false pretence, or the fraud, or the fraudulent means consisted; but the court may order that the prosecutor shall furnish further particulars in writing of those matters, or any of them.
 
 1908 No 32 s 390(1), (2)
 
@@ -8477,7 +8673,7 @@ Provided that the Court may, if satisfied that it is necessary for a fair trial,
 
 #### 333 General provisions as to counts not affected
 
-None of the foregoing provisions of this Act as to matters that are not to render any count objectionable or insufficient shall be construed as restricting or limiting in any way the general provisions of this Part of this Act relating to the form and contents of counts.
+None of the foregoing provisions of this Act as to matters that are not to render any count objectionable or insufficient shall be construed as restricting or limiting in any way the general provisions of this Part relating to the form and contents of counts.
 
 1908 No 32 s 390(3)
 
@@ -8489,7 +8685,7 @@ None of the foregoing provisions of this Act as to matters that are not to rende
 
 (2) The further particulars shall be entered in or attached to the Crown Book; and the trial shall proceed in all respects as if the indictment had originally contained the further particulars.
 
-(3) In determining whether further particulars are required or not, and whether a defect in the indictment is material to the substantial justice of the case or not, the Court may have regard to the depositions.
+(3) In determining whether further particulars are required or not, and whether a defect in the indictment is material to the substantial justice of the case or not, the court may have regard to the depositions.
 
 1908 No 32 s 391
 
@@ -8497,28 +8693,28 @@ None of the foregoing provisions of this Act as to matters that are not to rende
 
 #### 335 Variance and amendment
 
-(1) If on the trial of an indictment there appears to be a variance between the proof and the charge in any count of the indictment either as filed or as amended, or as it would have been if amended in conformity with any such further particulars, the Court before which the case is tried, or the Court of Appeal, may amend the indictment, or any count in it, so as to make it conformable with the proof.
+(1) If on the trial of an indictment there appears to be a variance between the proof and the charge in any count of the indictment either as filed or as amended, or as it would have been if amended in conformity with any such further particulars, the court before which the case is tried, or the Court of Appeal, may amend the indictment, or any count in it, so as to make it conformable with the proof.
 
-(2) If the Court is of opinion that the accused has not been misled or prejudiced in his defence by such variance it shall make the amendment.
+(2) If the court is of opinion that the accused has not been misled or prejudiced in his defence by such variance it shall make the amendment.
 
-(3) If it appears that the indictment has been filed under some other enactment instead of under this Act, or under this Act instead of under some other enactment, or that there is in the indictment or in any count in it an omission to state or a defective statement of anything requisite to constitute the crime, or an omission to negative any exception that ought to be negatived, but that the matter omitted is proved by the evidence, the Court before which the trial takes place, or the Court of Appeal, if of opinion that the accused has not been misled or prejudiced in his defence by the error or omission, shall amend the indictment or count as may be necessary.
+(3) If it appears that the indictment has been filed under some other enactment instead of under this Act, or under this Act instead of under some other enactment, or that there is in the indictment or in any count in it an omission to state or a defective statement of anything requisite to constitute the crime, or an omission to negative any exception that ought to be negatived, but that the matter omitted is proved by the evidence, the court before which the trial takes place, or the Court of Appeal, if of opinion that the accused has not been misled or prejudiced in his defence by the error or omission, shall amend the indictment or count as may be necessary.
 
 (4) In any such case the trial or the appeal may then proceed in all respects as if the indictment or count had been originally framed as amended.
 
-(5) If the Court is of opinion that the accused has been misled or prejudiced in his defence by any such variance, error, omission, or defective statement as aforesaid, but that the effect of his being misled or prejudiced might be removed by adjourning or postponing the trial, the Court may in its discretion make the amendment and adjourn the trial to a future day in the same sittings, or discharge the jury and postpone the trial to the next sittings of the Court, on such terms as it thinks just.
+(5) If the court is of opinion that the accused has been misled or prejudiced in his defence by any such variance, error, omission, or defective statement as aforesaid, but that the effect of his being misled or prejudiced might be removed by adjourning or postponing the trial, the court may in its discretion make the amendment and adjourn the trial to a future day in the same sittings, or discharge the jury and postpone the trial to the next sittings of the court, on such terms as it thinks just.
 
-(6) Where an amendment of any indictment or count is made under this section by the Court of Appeal, that Court may in its discretion, in making the amendment, either affirm the sentence or direct a new trial.
+(6) Where an amendment of any indictment or count is made under this section by the Court of Appeal, that court may in its discretion, in making the amendment, either affirm the sentence or direct a new trial.
 
-(7) In determining whether the accused has been misled or prejudiced in his defence, the Court that has to determine the question shall consider the contents of the depositions, as well as the other circumstances of the case.
+(7) In determining whether the accused has been misled or prejudiced in his defence, the court that has to determine the question shall consider the contents of the depositions, as well as the other circumstances of the case.
 
-(8) The propriety of making or refusing to make any such amendment shall be deemed a question for the Court, and the decision of the Court upon it may be reserved for the Court of Appeal, or may be brought on appeal before the Court of Appeal, in the same manner as any other decision on a point of law.
+(8) The propriety of making or refusing to make any such amendment shall be deemed a question for the court, and the decision of the court upon it may be reserved for the Court of Appeal, or may be brought on appeal before the Court of Appeal, in the same manner as any other decision on a point of law.
 
 1908 No 32 s 392
 
 <details><summary>Amendment history</summary>
 
-- Section 335(1): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of theCrimes Amendment Act (No 2) 1995 (1995 No 68).
-- Section 335(2): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of theCrimes Amendment Act (No 2) 1995 (1995 No 68).
+- Section 335(1): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
+- Section 335(3): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
 
 </details>
 
@@ -8528,9 +8724,9 @@ None of the foregoing provisions of this Act as to matters that are not to rende
 
 (1) Every indictment for treason must state overt acts, and no evidence shall be admitted of any overt act not stated unless it is otherwise relevant as tending to prove some overt act stated.
 
-(2) The power of the Court to amend an indictment under [section 335](#DLM331418) of this Act shall not extend to authorise the Court to add to the overt acts stated in the indictment.
+(2) The power of the court to amend an indictment under [section 335](#DLM331418) shall not extend to authorise the court to add to the overt acts stated in the indictment.
 
-(3) Nothing in subsection (2) of this section limits anything in [section 345C](#DLM331471) of this Act.
+(3) Nothing in subsection (2) limits anything in [section 345C](#DLM331471).
 
 1908 No 32 s 393
 
@@ -8567,10 +8763,10 @@ Where the commission of the crime charged is not proved, but the evidence establ
 
 (2) On a count charging murder, the jury may—
 
-- (a) in accordance with [section 337](#DLM331423) of this Act, find the accused guilty of an attempt to commit murder; or
+- (a) in accordance with [section 337](#DLM331423), find the accused guilty of an attempt to commit murder; or
 - (b) if the evidence proves manslaughter but does not prove murder, find the accused guilty of manslaughter—
 
-but shall not on that count, except in accordance with subsection (2) of [section 178](#DLM329332) of this Act (which relates to infanticide) find the accused guilty of any other offence.
+but shall not on that count, except in accordance with subsection (2) of [section 178](#DLM329332) (which relates to infanticide) find the accused guilty of any other offence.
 
 (3) *\[Repealed\]*
 
@@ -8587,11 +8783,11 @@ but shall not on that count, except in accordance with subsection (2) of [sectio
 
 #### 340 Joinder of counts
 
-(1) Any number of counts for any crimes whatever may be joined in the same indictment, and shall be distinguished in the manner shown in form 4 in [Schedule2](#DLM332406) to this Act, or to the like effect.
+(1) Any number of counts for any crimes whatever may be joined in the same indictment, and shall be distinguished in the manner shown in [form 4](#DLM332418) in Schedule 2, or to the like effect.
 
-(2) Where there are more counts than one in an indictment each count may be treated as a separate indictment.
+(2) Where there are more counts than 1 in an indictment each count may be treated as a separate indictment.
 
-(3) If the Court thinks it conducive to the ends of justice to do so it may order that the accused shall be tried upon any one or more of such counts separately.
+(3) If the court thinks it conducive to the ends of justice to do so it may order that the accused shall be tried upon any 1 or more of such counts separately.
 
 (4) Any such order may be made either before or in the course of the trial, and if it is made in the course of the trial the jury shall be discharged from giving a verdict on the counts on which the trial is not to proceed.
 
@@ -8599,7 +8795,7 @@ but shall not on that count, except in accordance with subsection (2) of [sectio
 
 (6) Unless there are special reasons, no order shall be made preventing the trial at the same time of any number of crimes involving dishonesty not exceeding 5, alleged to have been committed within 6 months from the first to the last of such crimes, whether committed against the same person or not.
 
-(7) If one sentence is passed upon any verdict of guilty on more counts than one the sentence shall be good if any of those counts would have justified the sentence.
+(7) If 1 sentence is passed upon any verdict of guilty on more counts than 1 the sentence shall be good if any of those counts would have justified the sentence.
 
 1908 No 32 s 397
 
@@ -8620,7 +8816,7 @@ but shall not on that count, except in accordance with subsection (2) of [sectio
 - (b) if he pleads not guilty to the rest of that count, or to any other count in the indictment, the allegation shall not be mentioned to the jury when he is given in charge to them:
 - (c) if he pleads guilty to or is convicted on any count, then, before he is called upon to say why sentence should not be passed upon him, he shall be asked whether or not he has been previously convicted as alleged, and if he says that he has not, or does not say that he has been so convicted, the jury shall be charged to inquire into the matter, as in other cases.
 
-(2) Notwithstanding anything in subsection (1) of this section, where at the trial of the accused evidence of his good character is given on the part of the accused, the prosecutor, in answer to that evidence, may prove the previous conviction.
+(2) Notwithstanding anything in subsection (1), where at the trial of the accused evidence of his good character is given on the part of the accused, the prosecutor, in answer to that evidence, may prove the previous conviction.
 
 1908 No 32 s 398
 
@@ -8628,11 +8824,11 @@ but shall not on that count, except in accordance with subsection (2) of [sectio
 
 #### 342 Objections to indictment
 
-(1) No objection to an indictment shall be taken by way of demurrer, but if an indictment does not state in substance a crime the prosecutor or the accused may move the Court to amend it, or the accused may move the Court to quash it or in arrest of judgment, as provided in this section.
+(1) No objection to an indictment shall be taken by way of demurrer, but if an indictment does not state in substance a crime the prosecutor or the accused may move the court to amend it, or the accused may move the court to quash it or in arrest of judgment, as provided in this section.
 
-(2) If the motion is made before the accused pleads, the Court shall in its discretion either quash the indictment or amend it.
+(2) If the motion is made before the accused pleads, the court shall in its discretion either quash the indictment or amend it.
 
-(3) If the defect in the indictment appears to the Court during the trial the Court may if it thinks fit amend it, or may in its discretion quash the indictment or leave the objection to be taken in arrest of judgment.
+(3) If the defect in the indictment appears to the court during the trial the court may if it thinks fit amend it, or may in its discretion quash the indictment or leave the objection to be taken in arrest of judgment.
 
 1908 No 32 s 399
 
@@ -8658,16 +8854,16 @@ Every one who is a party to any crime may be convicted either upon a count charg
 
 #### 344AA Money launderers
 
-(1) Every one charged with an offence (in this section referred to as a **money laundering offence**) against subsection (2) or subsection (3) of [section 243](#DLM330289) of this Act or subsection (2) or subsection (3) of [section 12B](../1975/116-misuse-of-drugs-act-1975.md#DLM436285) of the Misuse of Drugs Act 1975 (which sections relate to money laundering and laundering the proceeds of offences) in respect of any property that is the proceeds of a serious offence—
+(1) Every one charged with an offence (in this section referred to as a **money laundering offence**) against subsection (2) or subsection (3) of [section 243](#DLM330289) or subsection (2) or subsection (3) of [section 12B](../1975/116-misuse-of-drugs-act-1975.md#DLM436285) of the Misuse of Drugs Act 1975 (which sections relate to money laundering and laundering the proceeds of offences) in respect of any property that is the proceeds of a serious offence—
 
 - (a) may be indicted whether or not the person who committed that serious offence has been indicted or convicted or is amenable to justice; and
 - (b) either—
   - (i) may be indicted alone in respect of that money laundering offence; or
-  - (ii) may be charged jointly with that other person in one indictment in which each is charged in a separate count with the respective offence alleged to have been committed by that person, in which case those persons may be tried together.
+  - (ii) may be charged jointly with that other person in 1 indictment in which each is charged in a separate count with the respective offence alleged to have been committed by that person, in which case those persons may be tried together.
 
 (2) Where any property is the proceeds of a serious offence, any number of persons who are alleged to have committed, at different times, a money laundering offence in respect of that property, or any part or parts of that property,—
 
-- (a) may be charged jointly in one indictment in which each is charged in a separate count with the respective offence alleged to have been committed by that person; and
+- (a) may be charged jointly in 1 indictment in which each is charged in a separate count with the respective offence alleged to have been committed by that person; and
 - (b) may be tried together.
 
 (3) For the purposes of this section, the terms **proceeds**, **property**, and **serious offence** have the same meanings as they have in [section 243](#DLM330289) of this Act and in [section 12B](../1975/116-misuse-of-drugs-act-1975.md#DLM436285) of the Misuse of Drugs Act 1975, respectively.
@@ -8675,10 +8871,10 @@ Every one who is a party to any crime may be convicted either upon a count charg
 <details><summary>Amendment history</summary>
 
 - Section 344AA: inserted, on 1 September 1995, by section 6 of the Crimes Amendment Act 1995 (1995 No 49).
-- Section 344AA(1): amended, on 11 May 1998, by [section 13](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425330) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 - Section 344AA(1): amended, on 1 October 2003, by [section 32](../2003/39-crimes-amendment-act-2003.md#DLM200432) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 344AA(3): amended, on 11 May 1998, by [section 13](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425330) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
+- Section 344AA(1): amended, on 12 May 1998, by [section 13](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425330) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 - Section 344AA(3): amended, on 1 October 2003, by [section 32](../2003/39-crimes-amendment-act-2003.md#DLM200432) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 344AA(3): amended, on 12 May 1998, by [section 13](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425330) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 
 </details>
 
@@ -8699,13 +8895,13 @@ Every one who is a party to any crime may be convicted either upon a count charg
 - (a) the prosecutor or the accused wishes to adduce any particular evidence at the trial; and
 - (b) he believes that the admissibility of that evidence may be challenged,—
 
-he may at any time before the trial apply to a Judge of the Court by or before which the indictment is to be tried for an order to the effect that the evidence is admissible.
+he may at any time before the trial apply to a Judge of the court by or before which the indictment is to be tried for an order to the effect that the evidence is admissible.
 
 (2) The Judge shall give each party an opportunity to be heard in respect of the application before deciding whether or not to make the order.
 
 (3) The Judge may make an order under this section on such terms and subject to such conditions as he thinks fit.
 
-(4) Nothing in this section nor in any order made under this section shall affect the right of the prosecutor or the accused to seek to adduce evidence that he claims is admissible during the trial, nor the discretion of the trial Judge to allow or exclude any evidence in accordance with any rule of law.
+(4) Nothing in this section nor in any order made under this section shall affect the right of the prosecutor or the accused to seek to adduce evidence that he claims is admissible during the trial, nor the discretion of the Trial Judge to allow or exclude any evidence in accordance with any rule of law.
 
 <details><summary>Amendment history</summary>
 
@@ -8743,13 +8939,13 @@ he may at any time before the trial apply to a Judge of the Court by or before w
 
 (1) In this section **identification witness**, in relation to the trial of a person accused of any offence, means a person who claims to have seen the offender in the circumstances of the offence.
 
-(2) Subject to subsection (3) of this section, at any time after a person has been charged with an offence, the prosecutor shall, on request by or on behalf of that person, supply to that person—
+(2) Subject to subsection (3), at any time after a person has been charged with an offence, the prosecutor shall, on request by or on behalf of that person, supply to that person—
 
 - (a) the name and address of each identification witness known to the prosecutor, whether or not the prosecutor intends to call that witness to give evidence at the trial; and
 - (b) a statement of any description of the offender given by each such witness to the Police or the prosecutor; and
 - (c) a copy of any identikit picture or other drawing made by any such witness or from information supplied by him.
 
-(3) A Judge may, on the application of the prosecutor, make an order excusing the prosecutor from disclosing to the defendant any information referred to in subsection (2)(a) of this section if he is satisfied that such an order is necessary to protect the identification witness or any other person.
+(3) A Judge may, on the application of the prosecutor, make an order excusing the prosecutor from disclosing to the defendant any information referred to in subsection (2)(a) if he is satisfied that such an order is necessary to protect the identification witness or any other person.
 
 <details><summary>Amendment history</summary>
 
@@ -8773,7 +8969,7 @@ he may at any time before the trial apply to a Judge of the Court by or before w
 
 <details><summary>Amendment history</summary>
 
-- Heading: amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
+- Heading: amended, on 1 March 1996, by [section 4(3)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
 
 </details>
 
@@ -8783,15 +8979,15 @@ he may at any time before the trial apply to a Judge of the Court by or before w
 
 (1) Where any person is committed for trial, or any 2 or more persons are so committed, whether jointly or severally, an indictment may be filed in the High Court or in a District Court (as the case may require) for any charge or charges founded on the evidence disclosed in any depositions taken against such person or persons.
 
-(2) An indictment under subsection (1) of this section may be filed by the Attorney-General or a Crown Solicitor in any case, or by the informant in the case of a private prosecution.
+(2) An indictment under subsection (1) may be filed by the Attorney-General or a Crown Solicitor in any case, or by the informant in the case of a private prosecution.
 
-(3) Notwithstanding anything in subsection (1) of this section, the Attorney-General, or any one with the written consent of a Judge of the High Court or of the Attorney-General, may file an indictment for any offence.
+(3) Notwithstanding anything in subsection (1), the Attorney-General, or any one with the written consent of a Judge of the High Court or of the Attorney-General, may file an indictment for any offence.
 
 (4) It shall not be necessary to specify any such consent as aforesaid in the indictment; and any objection to an indictment for want of such consent shall be taken by motion to quash the indictment before the accused is given in charge to the jury.
 
-(5) Except where an indictment is filed under subsection (3) of this section, the accused may, at any time before he is given in charge to the jury, apply to the Court to quash any count in the indictment, on the ground that it is not founded on the evidence disclosed in the depositions; and the Court shall quash that count if satisfied that it is not so founded.
+(5) Except where an indictment is filed under subsection (3), the accused may, at any time before he is given in charge to the jury, apply to the court to quash any count in the indictment, on the ground that it is not founded on the evidence disclosed in the depositions; and the court shall quash that count if satisfied that it is not so founded.
 
-(6) If at any time during the trial it appears to the Court that any count is not so founded, and that injustice has been or is likely to be done to the accused in consequence of that count remaining in the indictment, the Court may quash that count and discharge the jury from finding any verdict on it; but the Court shall not do so unless it is satisfied that justice requires it.
+(6) If at any time during the trial it appears to the court that any count is not so founded, and that injustice has been or is likely to be done to the accused in consequence of that count remaining in the indictment, the court may quash that count and discharge the jury from finding any verdict on it; but the court shall not do so unless it is satisfied that justice requires it.
 
 (7) No indictment shall be filed except as hereinbefore provided.
 
@@ -8801,7 +8997,7 @@ he may at any time before the trial apply to a Judge of the Court by or before w
 
 - Section 345(1): substituted, on 23 October 1963, by section 3 of the Crimes Amendment Act 1963 (1963 No 120).
 - Section 345(1): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
-- Section 345(1): amended, on 1 May 1981, by section 8 of the Crimes Amendment Act (No 2) (1980 No 85).
+- Section 345(1): amended, on 1 May 1981, by section 8 of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
 - Section 345(2): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
 - Section 345(3): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
 - Section 345(3): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
@@ -8814,11 +9010,11 @@ he may at any time before the trial apply to a Judge of the Court by or before w
 
 #### 345A Time for filing indictment
 
-(1) Unless an extension is obtained under [section 345B](#DLM331469) of this Act, an indictment shall be filed not later than 42 days after the date on which the accused is committed for trial.
+(1) Unless an extension is obtained under [section 345B](#DLM331469), an indictment shall be filed not later than 42 days after the date on which the accused is committed for trial.
 
-(2) In reckoning the period referred to in subsection (1) of this section, the period commencing on the 24th day of December and ending with the close of the 15th day of January shall be disregarded.
+(2) In reckoning the period referred to in subsection (1), the period commencing on 24 December and ending with the close of 15 January shall be disregarded.
 
-(3) If the time for filing an indictment expires on any day on which the office of the Court is closed and it is not possible for the indictment to be filed on that day by reason of that closure, the indictment shall be filed on the next day on which that office is open if it has not already been filed.
+(3) If the time for filing an indictment expires on any day on which the office of the court is closed and it is not possible for the indictment to be filed on that day by reason of that closure, the indictment shall be filed on the next day on which that office is open if it has not already been filed.
 
 (4) If an indictment is filed, the prosecutor shall forthwith forward a copy of the indictment,—
 
@@ -8837,9 +9033,9 @@ he may at any time before the trial apply to a Judge of the Court by or before w
 
 #### 345B Extension of time for filing indictment
 
-(1) If, upon application, it appears to a Trial Judge that it is in the interests of justice to extend the 42-day period referred to in [section 345A](#DLM331467) of this Act for filing an indictment, he or she may order that the time be extended for such further period or periods as he or she thinks fit.
+(1) If, upon application, it appears to a Trial Judge that it is in the interests of justice to extend the 42-day period referred to in [section 345A](#DLM331467) for filing an indictment, he or she may order that the time be extended for such further period or periods as he or she thinks fit.
 
-(2) Without limiting the generality of subsection (1) of this section, in considering an application under this section, the Trial Judge may have regard to the following matters:
+(2) Without limiting the generality of subsection (1), in considering an application under this section, the Trial Judge may have regard to the following matters:
 
 - (a) the number of offences which will or may be counts in the indictment:
 - (b) the nature of the offence or offences which will or may be counts in the indictment:
@@ -8854,16 +9050,16 @@ he may at any time before the trial apply to a Judge of the Court by or before w
 - (a) be in writing; and
 - (b) include a statement of the reasons for seeking an extension; and
 - (c) specify the period for which the extension is sought; and
-- (d) give notice of intention (if any) to apply for an order under [section 345C(1)](#DLM331471) of this Act.
+- (d) give notice of intention (if any) to apply for an order under [section 345C(1)](#DLM331471).
 
 (5) An application under this section shall, unless a Trial Judge otherwise directs, be served by the prosecutor on the accused at least 4 working days before the date fixed for the hearing of the application,—
 
-- (a) if the accused was represented by counsel at the preliminary hearing of the charge or charges, or is known by the prosecutor to be represented by counsel or a solicitor, by leaving a copy of the application at the office of the counsel or solicitor or sending a registered letter addressed to the counsel or solicitor at his or her office:
+- (a) if the accused was represented by counsel at the committal proceedings for of the charge or charges, or is known by the prosecutor to be represented by counsel or a solicitor, by leaving a copy of the application at the office of the counsel or solicitor or sending a registered letter addressed to the counsel or solicitor at his or her office:
 - (b) in any other case, by delivering a copy of the application personally to the accused or in such other manner as a Trial Judge may direct.
 
-(6) Any application under this section may be made to a Trial Judge when sitting in Court or in Chambers, and if the accused is represented by counsel, it is not necessary for the accused to be brought or appear before the Trial Judge on the hearing of the application.
+(6) Any application under this section may be made to a Trial Judge when sitting in court or in Chambers, and if the accused is represented by counsel, it is not necessary for the accused to be brought or appear before the Trial Judge on the hearing of the application.
 
-(7) A Registrar may exercise the power conferred by subsection (1) of this section if—
+(7) A Registrar may exercise the power conferred by subsection (1) if—
 
 - (a) the period of extension sought does not exceed 1 month; and
 - (b) the accused has consented to the extension, whether personally or by his or her counsel or solicitor.
@@ -8871,6 +9067,7 @@ he may at any time before the trial apply to a Judge of the Court by or before w
 <details><summary>Amendment history</summary>
 
 - Section 345B: inserted, on 1 March 1996, by [section 3](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371233) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
+- Section 345B(5)(a): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
 </details>
 
@@ -8882,16 +9079,16 @@ he may at any time before the trial apply to a Judge of the Court by or before w
 
 (2) An order shall not be made under this section in any case unless—
 
-- (a) an application has been made under [section 345B](#DLM331469) of this Act in relation to the same case; and
+- (a) an application has been made under [section 345B](#DLM331469) in relation to the same case; and
 - (b) the reason for that application is that further or continuing investigations in respect of the subject-matter of the trial in that case or any other matter that may affect the trial are being or are to be made by or for the prosecutor; and
 - (c) the disclosure of the information will or may prejudice the investigations referred to in the application under this section; and
 - (d) it is not contrary to the interests of justice to withhold the information.
 
 (3) At the hearing of an application under this section, any evidence to be adduced by the prosecutor shall be tendered to the Trial Judge in affidavit form and shall not be disclosed to the accused or to his or her counsel or solicitor unless the Trial Judge otherwise directs after considering the evidence and hearing from the prosecutor.
 
-(4) If an order is made under subsection (1) of this section, the Registrar shall, at the conclusion of the hearing, hold all evidence adduced by the prosecutor secure against search until the order is discharged by the Court.
+(4) If an order is made under subsection (1), the Registrar shall, at the conclusion of the hearing, hold all evidence adduced by the prosecutor secure against search until the order is discharged by the court.
 
-(5) A Trial Judge may, at any time after an order under subsection (1) of this section has been made, either of his or her own motion or upon application by the accused or the prosecutor, discharge the order if the Trial Judge is satisfied, after hearing from the prosecutor, that—
+(5) A Trial Judge may, at any time after an order under subsection (1) has been made, either of his or her own motion or upon application by the accused or the prosecutor, discharge the order if the Trial Judge is satisfied, after hearing from the prosecutor, that—
 
 - (a) the investigations which were the subject of the order have been completed; or
 - (b) disclosure of the information referred to in the order is necessary in the interests of justice.
@@ -8908,7 +9105,7 @@ he may at any time before the trial apply to a Judge of the Court by or before w
 
 (1) A Trial Judge may, at any time before the commencement of the trial, upon application by the prosecutor, grant leave to allow the prosecutor to file an amended indictment if it appears to the Trial Judge that the filing of an amended indictment would be conducive to the ends of justice.
 
-(2) Without limiting the generality of subsection (1) of this section, leave may be granted under that subsection to allow the filed indictment to be amended by—
+(2) Without limiting the generality of subsection (1), leave may be granted under that subsection to allow the filed indictment to be amended by—
 
 - (a) amending any particulars; or
 - (b) removing or adding or substituting charges; or
@@ -8921,16 +9118,17 @@ he may at any time before the trial apply to a Judge of the Court by or before w
 
 (4) An application under this section shall, unless a Trial Judge otherwise directs, be served by the prosecutor on the accused at least 4 working days before the date fixed for the hearing of the application,—
 
-- (a) if the accused was represented by counsel at the preliminary hearing of the charge or charges, or is known by the prosecutor to be represented by counsel or a solicitor, by leaving a copy of the application at the office of the counsel or solicitor or sending a registered letter addressed to the counsel or solicitor at his or her office:
+- (a) if the accused was represented by counsel at the committal proceedings for the charge or charges, or is known by the prosecutor to be represented by counsel or a solicitor, by leaving a copy of the application at the office of the counsel or solicitor or sending a registered letter addressed to the counsel or solicitor at his or her office:
 - (b) in any other case, by delivering a copy of the application personally to the accused or in such other manner as a Trial Judge may direct.
 
-(5) Any application under this section may be made to a Trial Judge when sitting in Court or in Chambers, and if the accused is represented by counsel, it is not necessary for the accused to be brought or appear before the Trial Judge on the hearing of the application.
+(5) Any application under this section may be made to a Trial Judge when sitting in court or in Chambers, and if the accused is represented by counsel, it is not necessary for the accused to be brought or appear before the Trial Judge on the hearing of the application.
 
-(6) A Registrar may exercise the power conferred by subsection (1) of this section if the accused has consented to the filing of an amended indictment, whether personally or by his or her counsel or solicitor.
+(6) A Registrar may exercise the power conferred by subsection (1) if the accused has consented to the filing of an amended indictment, whether personally or by his or her counsel or solicitor.
 
 <details><summary>Amendment history</summary>
 
 - Section 345D: inserted, on 1 March 1996, by [section 3](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371233) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
+- Section 345D(4)(a): amended, on29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
 </details>
 
@@ -8938,11 +9136,11 @@ he may at any time before the trial apply to a Judge of the Court by or before w
 
 #### 346 Failure of prosecutor to file indictment
 
-(1) If the prosecutor does not file an indictment within the 42-day period referred to in [section 345A](#DLM331467) of this Act or within such further time as may be allowed under [section 345B](#DLM331469) of this Act, the Court may direct that the accused be discharged.
+(1) If the prosecutor does not file an indictment within the 42-day period referred to in [section 345A](#DLM331467) or within such further time as may be allowed under [section 345B](#DLM331469), the court may direct that the accused be discharged.
 
 (2) A discharge under this section shall be deemed to be an acquittal.
 
-(3) In such a case involving a private prosecution, the Court may order the prosecution to pay the costs of the accused.
+(3) In such a case involving a private prosecution, the court may order the prosecution to pay the costs of the accused.
 
 <details><summary>Amendment history</summary>
 
@@ -8962,28 +9160,27 @@ he may at any time before the trial apply to a Judge of the Court by or before w
 
 direct that no indictment shall be filed, or, if an indictment has been filed, direct that the accused shall not be arraigned thereon; and in either case direct that the accused be discharged.
 
-(2) Where an indictment is filed by the Attorney-General, or by any one with the consent of the Attorney-General, under subsection (3) of [section 345](#DLM331460) of this Act, the Judge may in his discretion, after perusal of the statements of the witnesses for the prosecution, or after hearing those witnesses, direct that the accused shall not be arraigned on the indictment, and direct that he be discharged.
+(2) Where an indictment is filed by the Attorney-General, or by any one with the consent of the Attorney-General, under subsection (3) of [section 345](#DLM331460), the Judge may in his discretion, after perusal of the statements of the witnesses for the prosecution, or after hearing those witnesses, direct that the accused shall not be arraigned on the indictment, and direct that he be discharged.
 
 (3) The Judge may in his discretion, at any stage of any trial, whether before or after verdict, direct that the accused be discharged.
 
-(3A) Every direction under this section shall be given in open Court.
+(3A) Every direction under this section shall be given in open court.
 
 (4) A discharge under this section shall be deemed to be an acquittal.
 
 (5) The provisions of [section 106(3)](../2002/9-sentencing-act-2002.md#DLM136807) of the Sentencing Act 2002 shall extend and apply to a discharge under this section.
 
-(6) Nothing in this section shall affect the power of the Court to convict and discharge any person.
+(6) Nothing in this section shall affect the power of the court to convict and discharge any person.
 
 1954 No 50 s 42(3), (4), (6); 1960 No 116 s 10
 
 <details><summary>Amendment history</summary>
 
-- Section 347(1): substituted, on 1 May 1977, by [section 19(1)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442161) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
+- Section 347(1): substituted, on 17 December 1976, by [section 19(1)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442161) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
 - Section 347(1): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
 - Section 347(2): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
-- Section 347(3A): inserted, on 1 May 1977, by [section 19(2)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442161) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
+- Section 347(3A): inserted, on 19 December ay 1976, by [section 19(2)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442161) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
 - Section 347(5): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
-- Section 347(5): amended, on 1 October 1985, by section 10 of the Crimes Amendment Act (No 2) 1985 (1985 No 121).
 
 </details>
 
@@ -9031,12 +9228,13 @@ After the indictment is filed, every one charged therein shall be entitled to ha
 
 #### 351 Failure of witness to attend
 
-(1) If any witness who has been summoned to give evidence at any trial, or who has been served with a notice to attend under [section 181](../1957/87-summary-proceedings-act-1957.md#DLM313708) of the Summary Proceedings Act 1957, fails to attend at the time and place appointed, the Court may issue a warrant to arrest him and bring him before the Court, and may adjourn the trial.
+(1) If any witness who has been summoned to give evidence at any trial, or who has been served with a notice to attend under section 184V of the Summary Proceedings Act 1957, fails to attend at the time and place appointed, the court may issue a warrant to arrest him and bring him before the court, and may adjourn the trial.
 
-(2) The Court may impose on any such witness who fails to attend as aforesaid a fine not exceeding $500.
+(2) The court may impose on any such witness who fails to attend as aforesaid a fine not exceeding $500.
 
 <details><summary>Amendment history</summary>
 
+- Section 351(1): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 351(2): amended, on 1 May 1981, by section 10 of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
 
 </details>
@@ -9045,11 +9243,11 @@ After the indictment is filed, every one charged therein shall be entitled to ha
 
 #### 352 Refusal of witness to give evidence
 
-(1) If any witness, without offering any just excuse, refuses to give evidence when required, or refuses to be sworn, or having been sworn refuses to answer such questions concerning the charge as are put to him, the Court may order that, unless he sooner consents to give evidence or to be sworn or to answer the questions put to him, as the case may be, he be detained in custody for any period not exceeding 7 days, and may issue a warrant for his arrest and detention in accordance with the order.
+(1) If any witness, without offering any just excuse, refuses to give evidence when required, or refuses to be sworn, or having been sworn refuses to answer such questions concerning the charge as are put to him, the court may order that, unless he sooner consents to give evidence or to be sworn or to answer the questions put to him, as the case may be, he be detained in custody for any period not exceeding 7 days, and may issue a warrant for his arrest and detention in accordance with the order.
 
-(2) If the person so detained, on being brought up again at the trial, again refuses to give evidence or to be sworn or, having been sworn, to answer the questions put to him, the Court, if it thinks fit, may again direct that the witness be detained in custody for the like period, and so again from time to time until he consents to give evidence or to be sworn or to answer as aforesaid.
+(2) If the person so detained, on being brought up again at the trial, again refuses to give evidence or to be sworn or, having been sworn, to answer the questions put to him, the court, if it thinks fit, may again direct that the witness be detained in custody for the like period, and so again from time to time until he consents to give evidence or to be sworn or to answer as aforesaid.
 
-(3) Nothing in this section limits or affects any power or authority of the Court to punish any witness for contempt of Court.
+(3) Nothing in this section limits or affects any power or authority of the court to punish any witness for contempt of court.
 
 <details><summary>Amendment history</summary>
 
@@ -9061,16 +9259,16 @@ After the indictment is filed, every one charged therein shall be entitled to ha
 
 #### 353 Record of proceedings
 
-(1) It shall not in any case be necessary to draw up any formal record of the proceedings on a trial for crime; but the Registrar of the Court before which the trial takes place shall cause to be preserved all indictments and all depositions transmitted to him. He shall keep a book to be called the Crown Book, which shall be the property of the Court and shall be deemed a record thereof, and its contents shall be provable by a certified copy or extract without production of the original.
+(1) It shall not in any case be necessary to draw up any formal record of the proceedings on a trial for a crime; but the Registrar of the court before which the trial takes place shall cause to be preserved all indictments and all depositions transmitted to him. He shall keep a book to be called the Crown Book, which shall be the property of the court and shall be deemed a record thereof, and its contents shall be provable by a certified copy or extract without production of the original.
 
 (2) The Registrar shall cause to be entered in the Crown Book a statement of the following particulars:
 
 - (a) the name or names of the committing District Court Judge or Justices or Community Magistrate or Community Magistrates, and the charge on which the accused was committed, or, if the accused was not committed, the name of the prosecutor:
-- (b) if the indictment is filed by leave, the name of the Court or other authority granting such leave:
+- (b) if the indictment is filed by leave, the name of the court or other authority granting such leave:
 
-Provided that the absence of such a statement, or any mistake therein, shall not be a ground of objection to the proceedings; but the Court to which the Crown Book belongs may, and shall on the application at any time of either the prosecutor or the accused, order a statement of those particulars to be entered, or amend the statement where it is erroneous or defective.
+provided that the absence of such a statement, or any mistake therein, shall not be a ground of objection to the proceedings; but the court to which the Crown Book belongs may, and shall on the application at any time of either the prosecutor or the accused, order a statement of those particulars to be entered, or amend the statement where it is erroneous or defective.
 
-(3) In the Crown Book there shall also be entered the name of the Judge of the Court, and a memorandum of the substance of all proceedings at every trial and of the result of every trial.
+(3) In the Crown Book there shall also be entered the name of the Judge of the court, and a memorandum of the substance of all proceedings at every trial and of the result of every trial.
 
 (4) Such entries, or a certified copy thereof or of so much thereof as is material, may be referred to in any proceeding by way of appeal.
 
@@ -9078,7 +9276,7 @@ Provided that the absence of such a statement, or any mistake therein, shall not
 
 (6) Any erroneous or defective entry in the Crown Book may at any time be amended by the Judge who presided at the trial or, if that Judge is not available, by any Judge.
 
-(7) If the trial takes place before any Court other than that to which the accused was committed for trial, or before which the indictment was filed, a statement shall be made in the Crown Book of the order under which the trial is held, and by whom or where it was made.
+(7) If the trial takes place before any court other than that to which the accused was committed for trial, or before which the indictment was filed, a statement shall be made in the Crown Book of the order under which the trial is held, and by whom or where it was made.
 
 (8) Nothing in this section shall dispense with the taking of notes by the Judge presiding at the trial.
 
@@ -9115,11 +9313,11 @@ Every accused person shall, upon being called upon to plead, be entitled to have
 
 (1) When the accused is called upon to plead he may plead either guilty or not guilty, or such special pleas as are hereinafter provided for.
 
-(2) If the accused wilfully refuses to plead, or will not answer directly, the Court may, if it thinks fit, order the Registrar to enter a plea of not guilty.
+(2) If the accused wilfully refuses to plead, or will not answer directly, the court may, if it thinks fit, order the Registrar to enter a plea of not guilty.
 
-(3) If the accused pleads not guilty, or specially pleads, or if the Court has ordered the entry of a plea of not guilty, the accused may, if he expressly declares his desire to do so, alter his plea to one of guilty, notwithstanding that he may have been given in charge to the jury; and if he does so the Court shall discharge the jury from giving a verdict.
+(3) If the accused pleads not guilty, or specially pleads, or if the court has ordered the entry of a plea of not guilty, the accused may, if he expressly declares his desire to do so, alter his plea to one of guilty, notwithstanding that he may have been given in charge to the jury; and if he does so the court shall discharge the jury from giving a verdict.
 
-(4) If pursuant to subsection (3) of this section the accused pleads guilty, the Judge shall have the same powers of sentencing or otherwise dealing with him, and of finally disposing of the charge to which the accused has pleaded guilty and of all incidental matters, as the Judge would have had if on arraignment the accused had pleaded guilty to the charge.
+(4) If pursuant to subsection (3) the accused pleads guilty, the Judge shall have the same powers of sentencing or otherwise dealing with him, and of finally disposing of the charge to which the accused has pleaded guilty and of all incidental matters, as the Judge would have had if on arraignment the accused had pleaded guilty to the charge.
 
 1908 No 32 s 419
 
@@ -9144,7 +9342,7 @@ Every accused person shall, upon being called upon to plead, be entitled to have
 
 (5) *\[Repealed\]*
 
-1908 No 32 s 402; Criminal Code (1954), s 516(3) (Canada)
+1908 No 32 s 402; Criminal Code (1954) s 516(3) (Canada)
 
 <details><summary>Amendment history</summary>
 
@@ -9156,9 +9354,9 @@ Every accused person shall, upon being called upon to plead, be entitled to have
 
 #### 358 Pleas of previous acquittal and conviction
 
-(1) On the trial of an issue on a plea of previous acquittal or conviction to any count, if it appears that the matter on which the accused was formerly charged is the same in whole or in part as that on which it is proposed to give him in charge, and that he might on the former trial, if all proper amendments had been made that might then have been made, have been convicted of all the offences of which he may be convicted on any count to which that plea is pleaded, the Court shall give judgment that he be discharged from that count.
+(1) On the trial of an issue on a plea of previous acquittal or conviction to any count, if it appears that the matter on which the accused was formerly charged is the same in whole or in part as that on which it is proposed to give him in charge, and that he might on the former trial, if all proper amendments had been made that might then have been made, have been convicted of all the offences of which he may be convicted on any count to which that plea is pleaded, the court shall give judgment that he be discharged from that count.
 
-(2) If it appears that the accused might on the former trial have been convicted of any offence of which he might be convicted on the count to which that plea is pleaded, but that he may be convicted on that count of some offence of which he could not have been convicted on the former trial, the Court shall direct that he shall not be convicted on that count of any offence of which he might have been convicted on the former trial, but that he shall plead over as to any other offence charged.
+(2) If it appears that the accused might on the former trial have been convicted of any offence of which he might be convicted on the count to which that plea is pleaded, but that he may be convicted on that count of some offence of which he could not have been convicted on the former trial, the court shall direct that he shall not be convicted on that count of any offence of which he might have been convicted on the former trial, but that he shall plead over as to any other offence charged.
 
 1908 No 32 s 403
 
@@ -9170,7 +9368,7 @@ Every accused person shall, upon being called upon to plead, be entitled to have
 
 (2) A previous conviction or acquittal on an indictment for murder or manslaughter or infanticide shall be a bar to a second indictment for the same homicide charging it as any one of those crimes.
 
-(3) If on the trial of an issue on a plea of previous acquittal or conviction to an indictment for murder or manslaughter or infanticide it appears that the former trial was for an offence against the person alleged to have been now killed, and that the death of that person is now alleged to have been caused by the offence previously charged, but that the death happened after the trial on which the accused was acquitted or convicted, as the case may be, then, if it appears that on the former trial the accused might if convicted have been sentenced to imprisonment for 3 years or upwards, the Court shall direct that the accused be discharged from the indictment before it. If it does not so appear the Court shall direct that he plead over.
+(3) If on the trial of an issue on a plea of previous acquittal or conviction to an indictment for murder or manslaughter or infanticide it appears that the former trial was for an offence against the person alleged to have been now killed, and that the death of that person is now alleged to have been caused by the offence previously charged, but that the death happened after the trial on which the accused was acquitted or convicted, as the case may be, then, if it appears that on the former trial the accused might if convicted have been sentenced to imprisonment for 3 years or upwards, the court shall direct that the accused be discharged from the indictment before it. If it does not so appear the court shall direct that he plead over.
 
 1908 No 32 s 404
 
@@ -9178,16 +9376,18 @@ Every accused person shall, upon being called upon to plead, be entitled to have
 
 #### 360 Evidence of former trial
 
-(1) On the trial of an issue on a plea of previous acquittal or conviction on indictment in the High Court or in a District Court, the depositions transmitted to the Court on the former trial, together with a copy of the Judge's notes, if available, certified by the Registrar, and the depositions transmitted to the Court on the subsequent charge, shall be admissible in evidence to prove or disprove the identity of the charges.
+(1) On the trial of an issue on a plea of previous acquittal or conviction on indictment in the High Court or in a District Court, the depositions transmitted to the court on the former trial, together with a copy of the Judge's notes, if available, certified by the Registrar, and the depositions transmitted to the court on the subsequent charge, shall be admissible in evidence to prove or disprove the identity of the charges.
 
 (2) On the trial of an issue on a plea of previous acquittal or conviction following a summary hearing in a District Court, a copy of the entry in the Criminal Record Book, and a copy of the information or charge sheet, and a copy of any notes made by the District Court Judge or Justices or Community Magistrate or Community Magistrates, if available, certified by the Registrar of the District Court, shall be admissible in evidence to prove or disprove the identity of the charges.
+
+1908 No 32 s 405
 
 <details><summary>Amendment history</summary>
 
 - Section 360(1): amended, on 1 May 1981, by section 11(1) of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
 - Section 360(2): amended, on 30 June 1998, by [section 7](../1998/79-crimes-amendment-act-no-2-1998.md#DLM428126) of the Crimes Amendment Act (No 2) 1998 (1998 No 79).
 - Section 360(2): amended, on 1 May 1981, by section 11(2) of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
-- Section 360(2): amended, on 1 April 1980, pursuant to [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 360(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the Crimes Amendment Act (No 2) 1979 (1979 No 125).
 
 </details>
 
@@ -9197,13 +9397,13 @@ Every accused person shall, upon being called upon to plead, be entitled to have
 
 (1) Where an indictment is filed against a corporation in respect of any indictable offence the corporation may, on arraignment, enter a plea in writing by its representative.
 
-(2) If the corporation either does not appear by a representative or, though it does so appear, fails to enter any plea as aforesaid, the Court shall order a plea of not guilty to be entered, and the trial shall proceed as if the corporation had duly entered a plea of not guilty.
+(2) If the corporation either does not appear by a representative or, though it does so appear, fails to enter any plea as aforesaid, the court shall order a plea of not guilty to be entered, and the trial shall proceed as if the corporation had duly entered a plea of not guilty.
 
-(3) In this section, the term **representative** means a person duly appointed by the corporation to represent it for the purposes of this section; but a person so appointed shall not, by virtue only of being so appointed, be qualified to act on behalf of the corporation before the Court for any other purpose.
+(3) In this section, the term **representative** means a person duly appointed by the corporation to represent it for the purposes of this section; but a person so appointed shall not, by virtue only of being so appointed, be qualified to act on behalf of the corporation before the court for any other purpose.
 
 (4) A representative for the purposes of this section need not be appointed under the seal of the corporation; and a statement in writing purporting to be signed by a managing director of the corporation, or by any person (by whatever name he is called) having, or being one of the persons having, the management of the affairs of the corporation, to the effect that the person named in the statement has been appointed as the representative of the corporation for the purposes of this section shall be admissible without further proof as prima facie evidence that that person has been so appointed.
 
-1936 No 58 s [42(3)](../1936/58-statutes-amendment-act-1936.md#DLM221391), (6), (7)
+1936 No 58 [s 42(3), (6), (7)](../1936/58-statutes-amendment-act-1936.md#DLM221391)
 
 <details><summary>Amendment history</summary>
 
@@ -9231,13 +9431,13 @@ Every accused person shall, upon being called upon to plead, be entitled to have
 
 #### 361B Accused may apply for trial before a Judge without a jury
 
-(1) Subject to the succeeding provisions of this section, where any accused person is committed to the High Court or to a District Court Judge exercising jurisdiction under [section 28A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 for trial for any offence other than one referred to in subsection (5) of this section, he may, within 28 days after the date on which he is so committed, give written notice to the Registrar of the High Court or of the District Court, as the case may require at the place to which he is so committed of his wish to be tried before a Judge of that Court without a jury.
+(1) Subject to the succeeding provisions of this section, where any accused person is committed to the High Court or to a District Court Judge exercising jurisdiction under [section 28A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 for trial for any offence other than one referred to in subsection (5), he may, within 28 days after the date on which he is so committed, give written notice to the Registrar of the High Court or of the District Court, as the case may require, at the place to which he is so committed of his wish to be tried before a Judge of that court without a jury.
 
-(2) Where a Registrar receives such a notice under subsection (1) of this section, he shall forthwith give a copy of the notice to the prosecutor.
+(2) Where a Registrar receives such a notice under subsection (1), he shall forthwith give a copy of the notice to the prosecutor.
 
-(3) Where the accused, within the period prescribed by subsection (1) of this section, gives notice in accordance with that subsection of his desire to be tried before a Judge without a jury, the Registrar shall refer the matter to a Judge of the Court (who may or may not be the Judge before whom the trial is to be held).
+(3) Where the accused, within the period prescribed by subsection (1), gives notice in accordance with that subsection of his desire to be tried before a Judge without a jury, the Registrar shall refer the matter to a Judge of the court (who may or may not be the Judge before whom the trial is to be held).
 
-(4) The Judge to whom any matter is referred under subsection (3) of this section shall order that the accused be tried before a Judge without a jury unless, having regard to the interests of justice, the Judge considers that the accused should be tried before a Judge with a jury, in which case he shall order accordingly.
+(4) The Judge to whom any matter is referred under subsection (3) shall order that the accused be tried before a Judge without a jury unless, having regard to the interests of justice, the Judge considers that the accused should be tried before a Judge with a jury, in which case he shall order accordingly.
 
 (5) No one shall be entitled to apply to be tried by a Judge without a jury if he is charged with an offence for which the maximum penalty is imprisonment for life or imprisonment for a term of 14 years or more.
 
@@ -9245,7 +9445,7 @@ Every accused person shall, upon being called upon to plead, be entitled to have
 
 (7) Any notice purporting to be given under this section on behalf of the accused by his counsel or solicitor shall, unless the contrary is proved, be deemed to be given with the authority of the accused.
 
-(8) Notwithstanding anything in subsection (1) of this section, an accused person may give notice under that subsection during or at the end of the preliminary hearing before the District Court.
+(8) Notwithstanding anything in subsection (1), an accused person may give notice under that subsection before or immediately after the person is committed for trial.
 
 <details><summary>Amendment history</summary>
 
@@ -9253,7 +9453,7 @@ Every accused person shall, upon being called upon to plead, be entitled to have
 - Section 361B(1): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
 - Section 361B(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 361B(5): amended, on 26 December 1989, by [section 3(7)](../1989/119-abolition-of-the-death-penalty-act-1989.md#DLM193579) of the Abolition of the Death Penalty Act 1989 (1989 No 119).
-- Section 361B(8): amended, on 1 April 1980, pursuant to [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 361B(8): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
 </details>
 
@@ -9261,24 +9461,24 @@ Every accused person shall, upon being called upon to plead, be entitled to have
 
 #### 361C Judge may order trial without a jury in certain cases
 
-(1) Without limiting anything in [section 361B](#DLM331722) of this Act but subject to the succeeding provisions of this section, where any person is committed for trial for any offence other than one referred to in [section 361B(5)](#DLM331722) of this Act, he may, at any time before he is given in charge to the jury, with leave of the Judge apply to the Judge for an order that he be tried before the Judge without a jury.
+(1) Without limiting anything in [section 361B](#DLM331722) but subject to the succeeding provisions of this section, where any person is committed for trial for any offence other than one referred to in section 361B(5), he may, at any time before he is given in charge to the jury, with leave of the Judge apply to the Judge for an order that he be tried before the Judge without a jury.
 
-(2) The Judge shall not grant leave under subsection (1) of this section unless he is satisfied—
+(2) The Judge shall not grant leave under subsection (1) unless he is satisfied—
 
-- (a) that the accused was not given notice, in accordance with [section 168C](../1957/87-summary-proceedings-act-1957.md#DLM313546) of the Summary Proceedings Act 1957, of his right to apply under [section 361B](#DLM331722) of this Act to be tried before a Judge without a jury; or
+- (a) that the accused was not given notice, in accordance with section 184S of the Summary Proceedings Act 1957, of his right to apply under [section 361B](#DLM331722) of this Act to be tried before a Judge without a jury; or
 - (b) that there were good and sufficient reasons why the accused did not exercise that right in accordance with the said [section 361B](#DLM331722); or
 - (c) that it is in the interests of justice that leave be granted.
 
-(3) No such leave shall be granted in any case where a Judge has, pursuant to [section 361B(4)](#DLM331722) of this Act, ordered that the accused shall be tried before a Judge with a jury.
+(3) No such leave shall be granted in any case where a Judge has, pursuant to [section 361B(4)](#DLM331722), ordered that the accused shall be tried before a Judge with a jury.
 
-(4) Where 2 or more persons are to be tried together, no leave shall be granted under subsection (1) of this section unless each of them seeks such leave.
+(4) Where 2 or more persons are to be tried together, no leave shall be granted under subsection (1) unless each of them seeks such leave.
 
 (5) Where the Judge grants leave, he shall order that the accused be tried before the Judge without a jury unless, having regard to the interests of justice, the Judge considers that the accused should be tried before the Judge with a jury, in which case he shall order accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Section 361C: inserted, on 14 December 1979, by [section 2(1)](../1979/127-crimes-amendment-act-no-2-1979.md#DLM35094) of the Crimes Amendment Act (No 2) 1979 (1979 No 127).
-- Section 361C(2)(a): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
+- Section 361C(2)(a): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
 </details>
 
@@ -9365,9 +9565,9 @@ Every accused person shall, upon being called upon to plead, be entitled to have
 
 #### 364 Caution to accused when undefended
 
-Where on arraignment any accused person who is not defended by counsel pleads not guilty, the Court shall cause to be handed to him, before the evidence for the prosecution is heard, a written statement in the following words, or in words to the like effect, that is to say:
+Where on arraignment any accused person who is not defended by counsel pleads not guilty, the court shall cause to be handed to him, before the evidence for the prosecution is heard, a written statement in the following words, or in words to the like effect, that is to say:
 
-When the evidence against you has been heard, you will be asked whether you wish to give evidence yourself or to call witnesses. You are not obliged to give or call evidence but, if you do, that evidence may be used against you. You should consider in particular whether evidence which you can give is relevant and will assist you in your defence. If you do not give evidence no person other than the Judge and yourself may comment on that fact.
+“When the evidence against you has been heard, you will be asked whether you wish to give evidence yourself or to call witnesses. You are not obliged to give or call evidence but, if you do, that evidence may be used against you. You should consider in particular whether evidence which you can give is relevant and will assist you in your defence. If you do not give evidence no person other than the Judge and yourself may comment on that fact.”
 
 1908 No 32 s 422
 
@@ -9381,7 +9581,9 @@ When the evidence against you has been heard, you will be asked whether you wish
 
 #### 365 Question to accused when undefended
 
-Where any accused person is not defended by counsel, then, on the completion of the examination of the witnesses on the part of the prosecution, the following question, or words to the like effect, shall be addressed to him by or under the direction of the Court, that is to say: “Do you wish to give or call evidence?”
+Where any accused person is not defended by counsel, then, on the completion of the examination of the witnesses on the part of the prosecution, the following question, or words to the like effect, shall be addressed to him by or under the direction of the court, that is to say:
+
+“Do you wish to give or call evidence?”
 
 1908 No 32 s 422
 
@@ -9406,7 +9608,7 @@ Where any accused person is not defended by counsel, then, on the completion of 
 
 (1) No accused person shall be entitled to make an unsworn statement of fact at his trial.
 
-(2) Nothing in this section shall limit the provisions of [section 369](#DLM331752) of this Act.
+(2) Nothing in this section shall limit the provisions of [section 369](#DLM331752).
 
 <details><summary>Amendment history</summary>
 
@@ -9420,11 +9622,11 @@ Where any accused person is not defended by counsel, then, on the completion of 
 
 (1) Upon the trial of any accused person, counsel for the prosecution may open his case and after such opening (if any) shall be entitled to call such witnesses as he thinks fit; and the accused person, whether he is defended by counsel or not, shall be allowed at the end of the case for the prosecution, if he thinks fit, to open his case, and after such opening (if any) shall be entitled to call such witnesses as he thinks fit.
 
-(1A) Without limiting subsection (1), the Court may give an accused person leave to make an opening statement, after any opening by the prosecution and before any evidence is adduced, for the purposes only of identifying the issue or issues at the trial.
+(1A) Without limiting subsection (1), the court may give an accused person leave to make an opening statement, after any opening by the prosecution and before any evidence is adduced, for the purposes only of identifying the issue or issues at the trial.
 
 (1B) Nothing in an opening statement made under subsection (1A) limits the rights of an accused person to raise any other issue or issues at the trial.
 
-(1C) The Court may give an accused person (whether defended by counsel or not) leave to call 1 or more expert witnesses immediately after counsel for the prosecution has called 1 or more expert witnesses.
+(1C) The court may give an accused person (whether defended by counsel or not) leave to call 1 or more expert witnesses immediately after counsel for the prosecution has called 1 or more expert witnesses.
 
 (1D) Leave under subsection (1C) overrides subsection (1), but does not affect the calling of expert or other witnesses who are not the subject of the leave, or prevent cross-examination or re-examination of any expert witness.
 
@@ -9436,8 +9638,8 @@ Where any accused person is not defended by counsel, then, on the completion of 
 
 - Section 367: substituted, on 1 January 1967, by section 6 of the Crimes Amendment Act 1966 (1966 No 98).
 - Section 367(1): amended, on 26 June 2008, by [section 5(1)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378605) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
-- Section 367(1A): inserted, on 14 November 2000, by [section 3](../2000/57-crimes-amendment-act-2000.md#DLM75792) of the Crimes Amendment Act 2000 (2000 No 57).
-- Section 367(1B): inserted, on 14 November 2000, by [section 3](../2000/57-crimes-amendment-act-2000.md#DLM75792) of the Crimes Amendment Act 2000 (2000 No 57).
+- Section 367(1A): inserted, on 15 November 2000, by [section 3](../2000/57-crimes-amendment-act-2000.md#DLM75792) of the Crimes Amendment Act 2000 (2000 No 57).
+- Section 367(1B): inserted, on 15 November 2000, by [section 3](../2000/57-crimes-amendment-act-2000.md#DLM75792) of the Crimes Amendment Act 2000 (2000 No 57).
 - Section 367(1C): inserted, on 26 June 2008, by [section 5(2)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378605) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 - Section 367(1D): inserted, on 26 June 2008, by [section 5(2)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378605) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 
@@ -9447,37 +9649,33 @@ Where any accused person is not defended by counsel, then, on the completion of 
 
 #### 367A Notice of alibi
 
-(1) On the trial of any accused person who has been committed for trial, he shall not without the leave of the Court adduce evidence in support of an alibi unless, before the expiry of 14 days after the date on which he is so committed, he has given notice of particulars of the alibi.
+(1) *\[Repealed\]*
 
-(2) Without prejudice to subsection (1) of this section, the accused shall not without the leave of the Court call any other person to give evidence in support of an alibi unless—
+(2) *\[Repealed\]*
 
-- (a) the notice under that subsection includes the name and address of the witness or, if the name or address is not known to the accused when he gives the notice, any information in his possession that might be of material assistance in finding the witness:
-- (b) if the name or the address is not included in the notice, the Court is satisfied that before giving the notice the accused took all reasonable steps to ensure that the name or address would be ascertained, and that after giving the notice he continued to take all such steps:
-- (c) if the name or the address is not included in the notice, but the accused subsequently discovers the name or address or receives other information that might be of material assistance in finding the witness, he forthwith gives notice of the name, address, or other information, as the case may require:
-- (d) if the accused is notified by or on behalf of the prosecutor that the witness has not been traced by the name or at the address given, he forthwith gives notice of any such information which is in his possession or, on subsequently receiving any such information, forthwith gives notice of it.
+(3) *\[Repealed\]*
 
-(3) The Court shall not refuse leave under this section if it appears to the Court that the accused was not given notice, in accordance with [section 168A](../1957/87-summary-proceedings-act-1957.md#DLM313533) of the Summary Proceedings Act 1957, of the requirements of this section.
+(4) Any evidence tendered to disprove an alibi may, subject to any directions by the court as to the time when it is to be given, be given before or after evidence is given in support of the alibi.
 
-(4) Any evidence tendered to disprove an alibi may, subject to any directions by the Court as to the time when it is to be given, be given before or after evidence is given in support of the alibi.
+(5) *\[Repealed\]*
 
-(5) Any notice purporting to be given under this section on behalf of the accused by his counsel or solicitor shall, unless the contrary is proved, be deemed to be given with the authority of the accused.
+(6) *\[Repealed\]*
 
-(6) A notice under subsection (1) of this section shall either be given in Court during or at the end of the preliminary hearing before the District Court or be given in writing to the prosecutor; and a notice under paragraph (c) or paragraph (d) of subsection (2) of this section shall be given in writing to the prosecutor.
-
-(7) A notice to the prosecutor under this section shall be given—
-
-- (a) in the case of a prosecution on behalf of the Crown, by delivering it to a Crown solicitor, or by leaving it at his office, or by sending it by registered letter addressed to him at his office:
-- (b) in the case of a private prosecutor represented by counsel, by delivering it to such counsel, or by leaving it at his office, or by sending it by registered letter addressed to him at his office:
-- (c) in the case of a private prosecutor not represented by counsel, by delivering it to him, or by leaving it for him at his place of residence with a member of his family living with him and appearing to be of or over the age of 18 years, or by sending it by registered letter addressed to him at his last known or usual place of residence or at his place of business.
+(7) *\[Repealed\]*
 
 (8) In this section, the expression **evidence in support of an alibi** means evidence tending to show that by reason of the presence of the accused at a particular place or in a particular area at a particular time he was not, or was unlikely to have been, at the place where the offence is alleged to have been committed at the time of its alleged commission.
 
-Criminal Justice Act 1967, s 11 (UK)
+Criminal Justice Act 1967 s 11 (UK)
 
 <details><summary>Amendment history</summary>
 
 - Section 367A: inserted, on 1 January 1974, by section 11(1) of the Crimes Amendment Act 1973 (1973 No 118).
-- Section 367A(6): amended, on 1 April 1980, pursuant to [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 367A(1): repealed, on 29 June 2009, by [section 40(1)](../2008/38-criminal-disclosure-act-2008.md#DLM1379000) of the Criminal Disclosure Act 2008 (2008 No 38).
+- Section 367A(2): repealed, on 29 June 2009, by [section 40(1)](../2008/38-criminal-disclosure-act-2008.md#DLM1379000) of the Criminal Disclosure Act 2008 (2008 No 38).
+- Section 367A(3): repealed, on 29 June 2009, by [section 40(1)](../2008/38-criminal-disclosure-act-2008.md#DLM1379000) of the Criminal Disclosure Act 2008 (2008 No 38).
+- Section 367A(5): repealed, on 29 June 2009, by [section 40(1)](../2008/38-criminal-disclosure-act-2008.md#DLM1379000) of the Criminal Disclosure Act 2008 (2008 No 38).
+- Section 367A(6): repealed, on 29 June 2009, by [section 40(1)](../2008/38-criminal-disclosure-act-2008.md#DLM1379000) of the Criminal Disclosure Act 2008 (2008 No 38).
+- Section 367A(7): repealed, on 29 June 2009, by [section 40(1)](../2008/38-criminal-disclosure-act-2008.md#DLM1379000) of the Criminal Disclosure Act 2008 (2008 No 38).
 
 </details>
 
@@ -9485,11 +9683,11 @@ Criminal Justice Act 1967, s 11 (UK)
 
 #### 368 Adjourning trial for witnesses
 
-(1) If the Court is of opinion that the accused is taken by surprise, in a manner likely to be prejudicial to his defence, by the production on behalf of the prosecutor of a witness who has not made any deposition, and of the intention to produce whom the accused has not had sufficient notice, the Court may, on the application of the accused, either adjourn the further hearing of the case or discharge the jury from giving a verdict, and postpone the trial.
+(1) If the court is of opinion that the accused is taken by surprise, in a manner likely to be prejudicial to his defence, by the production on behalf of the prosecutor of a witness who has not made any deposition, and of the intention to produce whom the accused has not had sufficient notice, the court may, on the application of the accused, either adjourn the further hearing of the case or discharge the jury from giving a verdict, and postpone the trial.
 
-(2) If the Court is of opinion that any witness who is not called for the prosecution ought to be so called, it may require the prosecutor to call him, and, if the witness is not in attendance, make an order that his attendance shall be procured; and the Court may, if it thinks proper, adjourn the further hearing of the case to some other time during the sittings until that witness attends.
+(2) If the court is of opinion that any witness who is not called for the prosecution ought to be so called, it may require the prosecutor to call him, and, if the witness is not in attendance, make an order that his attendance shall be procured; and the court may, if it thinks proper, adjourn the further hearing of the case to some other time during the sittings until that witness attends.
 
-(3) If in such case the Court is of opinion that it would be conducive to the ends of justice to do so, it may, on the application of the accused, discharge the jury and postpone the trial.
+(3) If in such case the court is of opinion that it would be conducive to the ends of justice to do so, it may, on the application of the accused, discharge the jury and postpone the trial.
 
 1908 No 32 s 425
 
@@ -9511,7 +9709,7 @@ Criminal Justice Act 1967, s 11 (UK)
 
 (1) Where, on an application under [section 109(1)(d)](../2006/69-evidence-act-2006.md#DLM393945) of the Evidence Act 2006, leave is granted to the accused to put any question relating to the identity of a witness called by the prosecutor, the prosecutor may forthwith inform the Judge that the prosecution does not intend to proceed with the indictment, or with any particular count in the indictment.
 
-(2) In such a case the Court shall give judgment that the accused be discharged from the indictment or from that count, and every such judgment shall be deemed to be an acquittal.
+(2) In such a case the court shall give judgment that the accused be discharged from the indictment or from that count, and every such judgment shall be deemed to be an acquittal.
 
 <details><summary>Amendment history</summary>
 
@@ -9524,17 +9722,13 @@ Criminal Justice Act 1967, s 11 (UK)
 
 #### 370 Jury retiring to consider verdict
 
-(1) If the jury retire to consider their verdict they shall be kept under the charge of an officer of the Court in some private place provided with sufficient heating and lighting, and shall be allowed to have reasonable refreshment:
+<details><summary>Amendment history</summary>
 
-Provided that for the purpose of having refreshment the jury may with the consent of the Court be taken under the charge of an officer of the Court or a constable to a place of public refreshment instead of remaining in a private place.
+- Section 370: repealed, on 29 June 2009, by [section 19(2)](../2008/40-juries-amendment-act-2008.md#DLM1379248) of the Juries Amendment Act 2008 (2008 No 40).
 
-(2) No person other than the officer of the Court who has charge of them shall be permitted to speak or communicate in any way with any of the jury without the leave of the Court.
+</details>
 
-(3) Disobedience to the provisions of this section shall not affect the validity of the proceedings:
-
-Provided that, if such disobedience is discovered before the verdict of the jury is returned, the Court, if of opinion that such disobedience has produced substantial mischief, may discharge the jury and direct a new jury to be sworn or empanelled during the sitting of the Court, or postpone the trial on such terms as justice requires.
-
-1908 No 32 s 427; 1950 No 83 s 3
+*\[Repealed\]*
 
 <a id="DLM331758"></a>
 
@@ -9542,23 +9736,24 @@ Provided that, if such disobedience is discovered before the verdict of the jury
 
 (1) If the jury find the accused guilty, or if the accused pleads guilty, it shall be the duty of the Registrar to ask him whether he has anything to say why sentence should not be passed upon him according to law; but the omission so to ask shall have no effect on the validity of the proceedings.
 
-(2) The accused may, at any time before sentence, move in arrest of judgment on the ground that the indictment does not (after any amendment has been made therein that the Court is willing and has power to make) state any crime.
+(2) The accused may, at any time before sentence, move in arrest of judgment on the ground that the indictment does not (after any amendment has been made therein that the court is willing and has power to make) state any crime.
 
-(3) The Court may in its discretion either hear and determine the matter during the same sitting, or reserve the matter for the Court of Appeal.
+(3) The court may in its discretion either hear and determine the matter during the same sitting, or reserve the matter for the Court of Appeal.
 
-(4) If the Court decides in favour of the accused he shall be discharged from that indictment.
+(4) If the court decides in favour of the accused he shall be discharged from that indictment.
 
-(5) If no such motion is made, or if the Court decides against the accused on any such motion, the Court may, during the sitting of the Court, sentence the accused or deal with him in any other manner authorised by law.
+(5) If no such motion is made, or if the court decides against the accused on any such motion, the court may, during the sitting of the court, sentence the accused or deal with him in any other manner authorised by law.
 
 (6) If the accused is not sentenced or dealt with during the sitting, [section 65](../2000/38-bail-act-2000.md#DLM69614) of the Bail Act 2000 applies.
 
-(7) In any such case, any Judge of the Court may, at a subsequent sitting, sentence the accused or deal with the accused in any other manner authorised by law.
+(7) In any such case, any Judge of the court may, at a subsequent sitting, sentence the accused or deal with the accused in any other manner authorised by law.
 
 1908 No 32 s 428; 1954 No 50 s 54(2)
 
 <details><summary>Amendment history</summary>
 
-- Section 371(6): substituted, and subsection (7) was inserted, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 371(6): substituted, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 371(7): added, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 
 </details>
 
@@ -9572,11 +9767,11 @@ Provided that, if such disobedience is discovered before the verdict of the jury
 
 (3) If the Judge considers that the sentence is one that could not by law be passed, or that a sentence required by law to be passed has not been passed, he may pass such sentence as ought to have been passed.
 
-(4) Any Judge to whom an application is made under this section may by order remove the application into the Court of Appeal, which may deal with it as if it were an appeal on a question of law reserved under [section 380](#DLM331944) of this Act.
+(4) Any Judge to whom an application is made under this section may by order remove the application into the Court of Appeal, which may deal with it as if it were an appeal on a question of law reserved under [section 380](#DLM331944).
 
 (5) If the Judge to whom an application is made under this section passes a new sentence, the time for appeal against conviction or sentence or both shall run from the date of the new sentence.
 
-(6) In this section, the term **sentence** includes an order, and references to the passing of a sentence include references to the making of an order.
+(6) In this section, the term **sentence** includes an order, and references to the **passing of a sentence** include references to the making of an order.
 
 1908 No 32 s 443(6); 1920 No 15 s 3
 
@@ -9588,11 +9783,11 @@ Provided that, if such disobedience is discovered before the verdict of the jury
 
 <a id="DLM331764"></a>
 
-#### 373 Adjournment
+#### 373 Discretion to keep jury together
 
-(1) From the time when the accused is given in charge to the jury the trial shall proceed continuously, subject to the power of the Court to adjourn it.
+(1) From the time when the accused is given in charge to the jury the trial shall proceed continuously, subject to the power of the court to adjourn it.
 
-(2) Upon every such adjournment the Court may, if it thinks fit, direct that during the adjournment the jury shall be kept together, and that proper provision be made for preventing the jury from holding communication with any one on the subject of the trial, but, if no such direction is given, the jury shall be permitted to separate.
+(2) Upon every such adjournment the court may, if it thinks fit, direct that during the adjournment the jury shall be kept together, and that proper provision be made for preventing the jury from holding communication with any one on the subject of the trial, but, if no such direction is given, the jury shall be permitted to separate.
 
 (3) *\[Repealed\]*
 
@@ -9602,6 +9797,7 @@ Provided that, if such disobedience is discovered before the verdict of the jury
 
 <details><summary>Amendment history</summary>
 
+- Section 373 heading: substituted, on 1 January 1967, by section 7 of the Crimes Amendment Act 1966 (1966 No 98).
 - Section 373(2): amended, on 1 January 1967, by section 7(2) of the Crimes Amendment Act 1966 (1966 No 98).
 - Section 373(3): repealed, on 1 January 1967, by section 7(1) of the Crimes Amendment Act 1966 (1966 No 98).
 - Section 373(4): repealed, on 1 January 1967, by section 7(1) of the Crimes Amendment Act 1966 (1966 No 98).
@@ -9612,7 +9808,7 @@ Provided that, if such disobedience is discovered before the verdict of the jury
 
 #### 374 Discharge of juror or jury
 
-Nothing in this Act affects the powers of a Court or Judge or Registrar to discharge a juror or jury for a criminal case under [section 22](../1981/23-juries-act-1981.md#DLM44822) or [22C](../1981/23-juries-act-1981.md#DLM1782628) of the Juries Act 1981.
+Nothing in this Act affects the powers of a court or Judge or Registrar to discharge a juror or jury for a criminal case under [section 22](../1981/23-juries-act-1981.md#DLM44822) or [22C](../1981/23-juries-act-1981.md#DLM1782628) of the Juries Act 1981.
 
 <details><summary>Amendment history</summary>
 
@@ -9622,7 +9818,7 @@ Nothing in this Act affects the powers of a Court or Judge or Registrar to disch
 
 <a id="DLM331774"></a>
 
-#### 375 Power to clear Court and forbid report of proceedings
+#### 375 Power to clear court and forbid report of proceedings
 
 <details><summary>Amendment history</summary>
 
@@ -9638,10 +9834,10 @@ Nothing in this Act affects the powers of a Court or Judge or Registrar to disch
 
 (1) For the purposes of this section, **case of a sexual nature** means proceedings in which a person is charged with, or is to be sentenced for, any of the following offences:
 
-- (a) any offence against any of the provisions of [sections 128 to 142A](#DLM329051) of this Act:
-- (aa) any offence against [section 144A](#DLM329264) of this Act:
+- (a) any offence against any of the provisions of [sections 128 to 142A](#DLM329051):
+- (aa) any offence against [section 144A](#DLM329264):
 - (b) any other offence against the person of a sexual nature:
-- (c) being a party to the commission of any offence referred to in paragraph (a) or paragraph (aa) or paragraph (b) of this subsection:
+- (c) being a party to the commission of any offence referred to in paragraph (a) or paragraph (aa) or paragraph (b):
 - (d) conspiring with any person to commit any such offence.
 
 (2) While the complainant in a case of a sexual nature is giving oral evidence (whether in chief or under cross-examination or on re-examination), no person shall be present in the courtroom except the following:
@@ -9649,33 +9845,35 @@ Nothing in this Act affects the powers of a Court or Judge or Registrar to disch
 - (a) the Judge and jury:
 - (b) the accused and any person who is for the time being acting as custodian of the accused:
 - (c) any barrister or solicitor engaged in the proceedings:
-- (d) any officer of the Court:
+- (d) any officer of the court:
 - (e) any person who is for the time being responsible for recording the proceedings:
-- (f) the member of the Police in charge of the case:
+- (f) the constable in charge of the case:
 - (g) any accredited news media reporter:
 - (h) any person whose presence is requested by the complainant:
 - (i) any person expressly permitted by the Judge to be present.
 
 (3) Before the complainant in a case of a sexual nature commences to give evidence, the Judge shall—
 
-- (a) ensure that no person other than one referred to in subsection (2) of this section is present in the courtroom; and
+- (a) ensure that no person other than one referred to in subsection (2) is present in the courtroom; and
 - (b) advise the complainant of the complainant's right to request the presence of any person under paragraph (h) of that subsection.
 
-(4) Where in a case of a sexual nature the Court is of the opinion that the interests of the complainant so require, it may make an order forbidding publication of any report or account giving details of the criminal acts alleged to have been performed on the complainant or of any acts that the complainant is alleged to have been compelled or induced to perform or to consent to or acquiesce in.
+(4) Where in a case of a sexual nature the court is of the opinion that the interests of the complainant so require, it may make an order forbidding publication of any report or account giving details of the criminal acts alleged to have been performed on the complainant or of any acts that the complainant is alleged to have been compelled or induced to perform or to consent to or acquiesce in.
 
-(5) The breach of any order made under subsection (4) of this section, or any evasion or attempted evasion of it, may be dealt with as contempt of Court.
+(5) The breach of any order made under subsection (4), or any evasion or attempted evasion of it, may be dealt with as contempt of court.
 
-(6) Nothing in this section shall limit or affect the powers of the Court to exclude any person or forbid any report or account of any evidence under [section 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 or [section 401](#DLM332173) of this Act or any other enactment.
+(6) Nothing in this section shall limit or affect the powers of the court to exclude any person or forbid any report or account of any evidence under [section 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 or [section 401](#DLM332173) or any other enactment.
 
 <details><summary>Amendment history</summary>
 
 - Section 375A: inserted, on 1 February 1986, by [section 5](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87393) of the Crimes Amendment Act (No 3) 1985 (1985 No 160).
+- Section 375A heading: substituted, on 1 January 1990, by [section 2](../1989/103-crimes-amendment-act-no-2-1989.md#DLM192803) of the Crimes Amendment Act (No 2) 1989 (1989 No 103).
 - Section 375A(1): substituted, on 1 January 1990, by [section 2(1)](../1989/103-crimes-amendment-act-no-2-1989.md#DLM192803) of the Crimes Amendment Act (No 2) 1989 (1989 No 103).
 - Section 375A(1)(aa): inserted, on 1 September 1995, by section 7(1) of the Crimes Amendment Act 1995 (1995 No 49).
 - Section 375A(1)(c): amended, on 1 September 1995, by section 7(2) of the Crimes Amendment Act 1995 (1995 No 49).
-- Section 375(2): amended, on 1 January 1990, by [section 2(2)](../1989/103-crimes-amendment-act-no-2-1989.md#DLM192803) of the Crimes Amendment Act (No 2) 1989 (1989 No 103).
-- Section 375(3): amended, on 1 January 1990, by [section 2(2)](../1989/103-crimes-amendment-act-no-2-1989.md#DLM192803) of the Crimes Amendment Act (No 2) 1989 (1989 No 103).
-- Section 375(4): amended, on 1 January 1990, by [section 2(2)](../1989/103-crimes-amendment-act-no-2-1989.md#DLM192803) of the Crimes Amendment Act (No 2) 1989 (1989 No 103).
+- Section 375A(2): amended, on 1 January 1990, by [section 2(2)](../1989/103-crimes-amendment-act-no-2-1989.md#DLM192803) of the Crimes Amendment Act (No 2) 1989 (1989 No 103).
+- Section 375A(2)(f): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 375A(3): amended, on 1 January 1990, by [section 2(2)](../1989/103-crimes-amendment-act-no-2-1989.md#DLM192803) of the Crimes Amendment Act (No 2) 1989 (1989 No 103).
+- Section 375A(4): amended, on 1 January 1990, by [section 2(2)](../1989/103-crimes-amendment-act-no-2-1989.md#DLM192803) of the Crimes Amendment Act (No 2) 1989 (1989 No 103).
 
 </details>
 
@@ -9683,9 +9881,9 @@ Nothing in this Act affects the powers of a Court or Judge or Registrar to disch
 
 #### 376 Presence of the accused
 
-(1) Every accused person shall be entitled to be present in Court during the whole of his trial, unless he misconducts himself by so interrupting the proceedings as to render their continuance in his presence impracticable.
+(1) Every accused person shall be entitled to be present in court during the whole of his trial, unless he misconducts himself by so interrupting the proceedings as to render their continuance in his presence impracticable.
 
-(2) The Court may permit the accused to be out of Court during the whole or any part of any trial on such terms as it thinks proper.
+(2) The court may permit the accused to be out of court during the whole or any part of any trial on such terms as it thinks proper.
 
 1908 No 32 s 433
 
@@ -9693,7 +9891,7 @@ Nothing in this Act affects the powers of a Court or Judge or Registrar to disch
 
 #### 377 Proceedings on Sunday
 
-The taking of the verdict of the jury or other proceeding of the Court shall not be invalid by reason of its happening on Sunday.
+The taking of the verdict of the jury or other proceeding of the court shall not be invalid by reason of its happening on Sunday.
 
 1908 No 32 s 434
 
@@ -9703,10 +9901,12 @@ The taking of the verdict of the jury or other proceeding of the Court shall not
 
 The Attorney-General may at any time after any person has been committed for trial or for sentence, or after an indictment has been filed against any person for any crime, and before judgment is given, direct that an entry be made in the Crown Book that the proceedings are stayed by his direction, and on that entry being made the proceedings shall be stayed accordingly.
 
+1908 No 32 s 435; 1946 No 40 s 20
+
 <details><summary>Amendment history</summary>
 
-- Section 378: amended, on 1 May 1981, by section 14 of the Crimes Amendment (No 2) Act 1980 (1980 No 85).
 - Section 378: amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
+- Section 378: amended, on 1 May 1981, by section 14 of the Crimes Amendment (No 2) Act 1980 (1980 No 85).
 
 </details>
 
@@ -9730,7 +9930,7 @@ The Attorney-General may at any time after any person has been committed for tri
   - (i) the dismissal of an information on the merits; and
   - (ii) a discharge under [section 347](#DLM331477) or [369A](#DLM331754); and
   - (iii) the setting aside of a conviction on appeal, without an order for a retrial; and
-  - (iv) the quashing of a count under [section 345(4)](#DLM331460) or (5); but
+  - (iv) the quashing of a count under [section 345(4) or (5)](#DLM331460); but
 - (b) does not include a discharge without conviction
 
 **acquitted person** means a person who has previously been acquitted of a specified offence, and who has, since that acquittal, been convicted of an administration of justice offence
@@ -9749,7 +9949,7 @@ The Attorney-General may at any time after any person has been committed for tri
 - (a) means an offence that is punishable by a term of imprisonment and for which the person has previously been acquitted; and
 - (b) includes any offence for which the person may not be tried because of that acquittal.
 
-(2) The High Court may, on the application of the prosecution made in accordance with rules of Court, order that an acquitted person be retried for a specified offence, if the High Court is satisfied that—
+(2) The High Court may, on the application of the prosecution made in accordance with rules of court, order that an acquitted person be retried for a specified offence, if the High Court is satisfied that—
 
 - (a) it is more likely than not that the commission of the administration of justice offence was a significant contributing factor in the person's acquittal for the specified offence; and
 - (b) no appeal or application in relation to the administration of justice offence is pending before any court; and
@@ -9764,8 +9964,8 @@ The Attorney-General may at any time after any person has been committed for tri
 
 (4) If the prosecution makes an application under this section,—
 
-- (a) the prosecution must take all reasonable steps to serve a copy of the application on the acquitted person, and must file in the office of the Court notice that the copy has been served or that a copy has not been served but all reasonable steps to do so have been taken:
-- (b) the defendant is entitled to be heard at the hearing of the application, which must not be held less than 14 days after notice is filed in the office of the Court under paragraph (a):
+- (a) the prosecution must take all reasonable steps to serve a copy of the application on the acquitted person, and must file in the office of the court notice that the copy has been served or that a copy has not been served but all reasonable steps to do so have been taken:
+- (b) the defendant is entitled to be heard at the hearing of the application, which must not be held less than 14 days after notice is filed in the office of the court under paragraph (a):
 - (c) if the application is granted, and the acquitted person is again acquitted at the retrial, the prosecution may not make any further application for an order for the retrial of the acquitted person for the specified offence that was the subject of the application.
 
 (5) This section does not apply if the acquitted person was acquitted of the specified offence before the commencement of this section.
@@ -9787,7 +9987,7 @@ The Attorney-General may at any time after any person has been committed for tri
 - (a) includes—
   - (i) a discharge under [section 347](#DLM331477) or [369A](#DLM331754); and
   - (ii) the setting aside of a conviction on appeal, without an order for retrial; and
-  - (iii) the quashing of a count under [section 345(4)](#DLM331460) or (5); but
+  - (iii) the quashing of a count under [section 345(4) or (5)](#DLM331460); but
 - (b) does not include a discharge without conviction
 
 **acquitted person** means a person who has previously been acquitted of a specified serious offence
@@ -9817,9 +10017,9 @@ The Attorney-General may at any time after any person has been committed for tri
 
 #### 378C Consent of Solicitor-General required in certain circumstances for exercise of powers in relation to acquitted person
 
-(1) Subsection (2) applies if a member of the police has good cause to suspect that information obtained, or likely to be obtained as a result of an investigation, will tend to implicate an acquitted person in the commission of a specified serious offence.
+(1) Subsection (2) applies if a constable has good cause to suspect that information obtained, or likely to be obtained as a result of an investigation, will tend to implicate an acquitted person in the commission of a specified serious offence.
 
-(2) If this subsection applies, a member of the police may exercise any of the powers referred to in subsection (3) in the course of a further investigation of whether the acquitted person has committed a specified serious offence only if a member of the police first obtains the consent of the Solicitor-General.
+(2) If this subsection applies, a constable may exercise any of the powers referred to in subsection (3) in the course of a further investigation of whether the acquitted person has committed a specified serious offence only if a constable first obtains the consent of the Solicitor-General.
 
 (3) The powers in respect of which subsection (2) applies are the following:
 
@@ -9834,7 +10034,7 @@ The Attorney-General may at any time after any person has been committed for tri
 
 (5) The Solicitor-General may consent under subsection (2) only if he or she has reasonable grounds to believe that there is, or that a further investigation is likely to reveal, or confirm the existence of, new and compelling evidence to implicate the acquitted person in the commission of the specified serious offence.
 
-(6) This section does not prevent a member of the police from taking any action if—
+(6) This section does not prevent a constable from taking any action if—
 
 - (a) the action is necessary as a matter of urgency to prevent substantial prejudice to an investigation or to the administration of justice; and
 - (b) it is not reasonably practicable to obtain the consent of the Solicitor-General; and
@@ -9843,6 +10043,9 @@ The Attorney-General may at any time after any person has been committed for tri
 <details><summary>Amendment history</summary>
 
 - Section 378C: inserted, on 26 June 2008, by [section 6](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378606) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
+- Section 378C(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 378C(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 378C(6): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -9850,7 +10053,7 @@ The Attorney-General may at any time after any person has been committed for tri
 
 #### 378D Order for retrial may be granted by Court of Appeal if new and compelling evidence discovered
 
-(1) The Court of Appeal may, on the application of the Solicitor-General made in accordance with rules of Court, order that an acquitted person be retried for a specified serious offence, if the Court of Appeal is satisfied that—
+(1) The Court of Appeal may, on the application of the Solicitor-General made in accordance with rules of court, order that an acquitted person be retried for a specified serious offence, if the Court of Appeal is satisfied that—
 
 - (a) there is new and compelling evidence to implicate the acquitted person in the commission of the specified serious offence; and
 - (b) a further trial of the acquitted person is in the interests of justice.
@@ -9859,7 +10062,7 @@ The Attorney-General may at any time after any person has been committed for tri
 
 - (a) whether before or during the proceedings that led to the acquittal of the acquitted person for the specified serious offence all reasonable efforts were made to obtain and present all relevant evidence then available:
 - (b) the length of time since the acquitted person is alleged to have committed the specified serious offence:
-- (c) whether the police and the Solicitor-General acted with reasonable speed in making the application after obtaining new evidence against the acquitted person:
+- (c) whether the Police and the Solicitor-General acted with reasonable speed in making the application after obtaining new evidence against the acquitted person:
 - (d) the interests of any victim of the specified serious offence alleged to have been committed:
 - (e) whether the retrial for which leave is sought can be conducted fairly.
 
@@ -9869,8 +10072,8 @@ The Attorney-General may at any time after any person has been committed for tri
 
 (5) If the Solicitor-General makes an application under this section,—
 
-- (a) the Solicitor-General must take all reasonable steps to serve a copy of the application on the acquitted person, and must file in the office of the Court notice that the copy has been served or that a copy has not been served but all reasonable steps to do so have been taken:
-- (b) the defendant is entitled to be heard at the hearing of the application, which must not be held less than 14 days after notice is filed in the office of the Court under paragraph (a):
+- (a) the Solicitor-General must take all reasonable steps to serve a copy of the application on the acquitted person, and must file in the office of the court notice that the copy has been served or that a copy has not been served but all reasonable steps to do so have been taken:
+- (b) the defendant is entitled to be heard at the hearing of the application, which must not be held less than 14 days after notice is filed in the office of the court under paragraph (a):
 - (c) if the application is granted, and the acquitted person is again acquitted, the Solicitor-General may not make any further application for an order for the retrial of the person for the specified serious offence that was the subject of the application.
 
 (6) This section does not apply if the acquitted person was acquitted of the specified serious offence before the commencement of this section.
@@ -9906,7 +10109,7 @@ The Attorney-General may at any time after any person has been committed for tri
 
 (1) If an order for a retrial is granted under [section 378A](#DLM1399224) or [378D](#DLM1399247),—
 
-- (a) the order of the Court must be certified by the Judge or, as the case requires, the presiding Judge to the Registrar of the Court before which the person was tried, and the order must be carried into effect:
+- (a) the order of the court must be certified by the Judge or, as the case requires, the presiding Judge to the Registrar of the court before which the person was tried, and the order must be carried into effect:
 - (b) the acquitted person may be arrested or summoned to appear before a court:
 - (c) the retrial must be conducted in the same manner as a retrial ordered following a successful appeal by a defendant against conviction:
 - (d) the provisions of any enactment that enable a defendant who successfully appeals against conviction but in respect of whom a retrial is ordered, to be arrested, summoned to appear, remanded in custody, or released on bail, pending his or her retrial, apply with any necessary modifications to the acquitted person.
@@ -9929,21 +10132,21 @@ The Attorney-General may at any time after any person has been committed for tri
 
 #### 379 Interpretation
 
-In this Part of this Act, unless the context otherwise requires,—
+In this Part, unless the context otherwise requires,—
 
-**appellant** includes a person who has been convicted and desires to appeal under this Part of this Act
+**appellant** includes a person who has been convicted and desires to appeal under this Part
 
 **Court of Appeal** means the Court of Appeal of New Zealand constituted under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908
 
-**Rules of Court** means rules made under [section 409](#DLM332190) of this Act and [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908
+**rules of court** means rules made under [section 409](#DLM332190) of this Act and [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908
 
-**sentence** includes any order of the Court made on conviction; and the power of the Court of Appeal to pass a sentence includes a power to make any such order of the Court.
+**sentence** includes any order of the court made on conviction; and the power of the Court of Appeal to pass a sentence includes a power to make any such order of the court.
 
 1945 No 23 s 2(1)
 
 <details><summary>Amendment history</summary>
 
-- Section 379 **Rules of Court**: amended, on 10 December 2001, by [section 3](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119954) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
+- Section 379 **rules of court**: amended, on 10 December 2001, by [section 3](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119954) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
 
 </details>
 
@@ -9961,41 +10164,41 @@ In this Part of this Act, unless the context otherwise requires,—
 
 (1) At any time before the trial, or as the case may require a later retrial, either the prosecutor or the accused person, with the leave of the court appealed to, may appeal to the Court of Appeal or the Supreme Court against any of the following orders (whether made in relation to the trial or a later retrial of charges), namely,—
 
-- (a) against a refusal to make an order under subsection (1) of [section 322](#DLM331291) of this Act:
-- (aa) against the making of an order under [section 344A](#DLM331446) of this Act, or against the refusal of a Judge to make such an order:
-- (b) against the making of an order under subsection (3) of [section 330](#DLM331413) of this Act or under subsection (3) of [section 340](#DLM331428) of this Act, or against a refusal to make any such order:
-- (ba) against the making of an order under paragraph (a) or paragraph (b) of [section 138(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 or [section 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), or the refusal to make any such order:
-- (c) against the quashing or amendment of the indictment under subsection (2) of [section 342](#DLM331432) of this Act, or against a refusal to quash or amend the indictment under that subsection:
-- (ca) against an order under [section 345B](#DLM331469) of this Act extending the period allowed for filing an indictment or refusing to do so:
-- (cb) against an order under [section 345C](#DLM331471) of this Act excusing the prosecution from the obligation to disclose certain information:
-- (cc) against an order under [section 345D](#DLM331473) of this Act granting or refusing leave to file an amended indictment:
-- (cd) against an order under [section 346](#DLM331475) of this Act discharging or refusing to discharge an accused:
+- (a) against a refusal to make an order under subsection (1) of [section 322](#DLM331291):
+- (aa) against the making of an order under [section 344A](#DLM331446), or against the refusal of a Judge to make such an order:
+- (b) against the making of an order under subsection (3) of [section 330](#DLM331413) or under subsection (3) of [section 340](#DLM331428), or against a refusal to make any such order:
+- (ba) against the making of an order under paragraph (a) or paragraph (b) of [section 138(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) or [section 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, or the refusal to make any such order:
+- (c) against the quashing or amendment of the indictment under subsection (2) of [section 342](#DLM331432), or against a refusal to quash or amend the indictment under that subsection:
+- (ca) against an order under [section 345B](#DLM331469) extending the period allowed for filing an indictment or refusing to do so:
+- (cb) against an order under [section 345C](#DLM331471) excusing the prosecution from the obligation to disclose certain information:
+- (cc) against an order under [section 345D](#DLM331473) granting or refusing leave to file an amended indictment:
+- (cd) against an order under [section 346](#DLM331475) discharging or refusing to discharge an accused:
 - (d) against the making of an order directing separate trials of persons jointly charged, or against a refusal to make such an order:
 - (da) against the making of an order under [section 361D(2)](#DLM1782100) (Judge may order trial without a jury in certain cases that are likely to be long and complex), or against a refusal to make such an order:
 - (db) against the making of an order under [section 361E(1)](#DLM1782101) (Judge may order trial without a jury in cases involving intimidation of jurors), or against a refusal to make such an order:
 - (e) against the granting of leave on an application under [section 109(1)(d)](../2006/69-evidence-act-2006.md#DLM393945) of the Evidence Act 2006 relating to the identity of a witness, or against the refusal of a Judge to grant such leave:
-- (f) against the making of an anonymity order under [sections 112](../2006/69-evidence-act-2006.md#DLM393949) and [113](../2006/69-evidence-act-2006.md#DLM393950) of the Evidence Act 2006, or against the refusal of a Judge to make an anonymity order under that section.
-- (g) against the making of an order under [section 44](../2006/69-evidence-act-2006.md#DLM393635) of the Evidence Act 2006 relating to the cross examination of a complainant, or against the refusal to make such an order.
-- (ga) against the making of an order under [section 378A](#DLM1399224) for a person to be retried or against the refusal to make such an order:
+- (f) against the making of an anonymity order under [sections 112](../2006/69-evidence-act-2006.md#DLM393949) and [113](../2006/69-evidence-act-2006.md#DLM393950) of the Evidence Act 2006, or against the refusal of a Judge to make an anonymity order under that section:
+- (g) against the making of an order under [section 44](../2006/69-evidence-act-2006.md#DLM393635) of the Evidence Act 2006 relating to the cross examination of a complainant, or against the refusal to make such an order:
+- (ga) against the making of an order under [section 378A](#DLM1399224) for a person to be retried or against the refusal to make such an order.
 
 (2) At any time before the trial, the accused person, with the leave of the court appealed to, may appeal to the Court of Appeal or the Supreme Court—
 
-- (a) against the making of an order under subsection (1) of [section 322](#DLM331291) of this Act, or against the imposition by a Judge of any condition under subsection (3) of that section:
-- (b) against a refusal to make an order under the proviso to [section 331](#DLM331414) of this Act.
+- (a) against the making of an order under subsection (1) of [section 322](#DLM331291), or against the imposition by a Judge of any condition under subsection (3) of that section:
+- (b) against a refusal to make an order under the proviso to [section 331](#DLM331414).
 
-(3) On an appeal under this section the Court of Appeal or Supreme Court may confirm or vary the decision of the Court or Judge (as the case may be), or set the decision aside and make any other order (being an order that could have been made in the first place) that the Court of Appeal or Supreme Court thinks appropriate.
+(3) On an appeal under this section the Court of Appeal or Supreme Court may confirm or vary the decision of the court or Judge (as the case may be), or set the decision aside and make any other order (being an order that could have been made in the first place) that the Court of Appeal or Supreme Court thinks appropriate.
 
-(4) Where a person desires to obtain the leave of the Court of Appeal to appeal to that Court under this section, he shall give notice of his application for leave to appeal in such manner as may be directed by rules of Court within 10 days after the decision of the Court or Judge is given, irrespective of whether reasons for the decision are given at a later date and irrespective of whether any formal steps to sign, enter, or otherwise perfect the decision are necessary or are afterwards taken.
+(4) Where a person desires to obtain the leave of the Court of Appeal to appeal to that court under this section, he shall give notice of his application for leave to appeal in such manner as may be directed by rules of court within 10 days after the decision of the court or Judge is given, irrespective of whether reasons for the decision are given at a later date and irrespective of whether any formal steps to sign, enter, or otherwise perfect the decision are necessary or are afterwards taken.
 
 (5) The time within which notice of an application for leave to appeal to the Court of Appeal under this section may be given may be extended at any time by the Court of Appeal.
 
-(6) Notwithstanding that an application for leave to appeal under subsection (1)(aa) of this section has been made, the Court may, if it is satisfied that it is in the interests of justice to do so, proceed with the trial without awaiting the determination of the application.
+(6) Notwithstanding that an application for leave to appeal under subsection (1)(aa) has been made, the court may, if it is satisfied that it is in the interests of justice to do so, proceed with the trial without awaiting the determination of the application.
 
 <details><summary>Amendment history</summary>
 
-- Section 379A: inserted, on 1 January 1967, by section 8 of the Crimes Amendment Act 1966 (1966 No 98).
+- Section 379A: inserted, on 1 January 1967, by section 8(1) of the Crimes Amendment Act 1966 (1966 No 98).
 - Section 379A(1): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
-- Section 379A(1): amended, on 14 November 2000, by [section 4(1)](../2000/57-crimes-amendment-act-2000.md#DLM75793) of the Crimes Amendment Act 2000 (2000 No 57).
+- Section 379A(1): amended, on 15 November 2000, by [section 4(1)](../2000/57-crimes-amendment-act-2000.md#DLM75793) of the Crimes Amendment Act 2000 (2000 No 57).
 - Section 379A(1)(a): amended, on 1 May 1981, by section 15(a) of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
 - Section 379A(1)(aa): inserted, on 1 January 1981, by section 3(2) of the Crimes Amendment Act 1980 (1980 No 63).
 - Section 379A(1)(b): amended, on 1 May 1981, by section 15(b) of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
@@ -10010,7 +10213,7 @@ In this Part of this Act, unless the context otherwise requires,—
 - Section 379A(1)(db): inserted, on 25 December 2008, by [section 4(4)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378602) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 - Section 379A(1)(e): added, on 30 September 1986, by section 3 of the Crimes Amendment Act (No 3) 1986 (1986 No 76).
 - Section 379A(1)(e): amended, on 1 August 2007, by [section 216](../2006/69-evidence-act-2006.md#DLM394552) of the Evidence Act 2006 (2006 No 69).
-- Section 379(1)(f): added, on 11 December 1997, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/103-evidence-witness-anonymity-amendment-act-1997.md) of the Evidence (Witness Anonymity) Amendment Act 1997 (1997 No 103).
+- Section 379A(1)(f): added, on 11 December 1997, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/103-evidence-witness-anonymity-amendment-act-1997.md) of the Evidence (Witness Anonymity) Amendment Act 1997 (1997 No 103).
 - Section 379A(1)(f): amended, on 1 August 2007, by [section 216](../2006/69-evidence-act-2006.md#DLM394552) of the Evidence Act 2006 (2006 No 69).
 - Section 379A(1)(g): added, on 14 November 2000, by [section 4(2)](../2000/57-crimes-amendment-act-2000.md#DLM75793) of the Crimes Amendment Act 2000 (2000 No 57).
 - Section 379A(1)(g): amended, on 1 August 2007, by [section 216](../2006/69-evidence-act-2006.md#DLM394552) of the Evidence Act 2006 (2006 No 69).
@@ -10028,7 +10231,7 @@ In this Part of this Act, unless the context otherwise requires,—
 
 #### 379AB Appeal against decision of Court of Appeal on appeal against certain orders
 
-(1) With the leave of the Supreme Court, an accused person may appeal to the Supreme Court against a decision of the Court of Appeal on appeal under [section 379A(1)](#DLM331903) or (2).
+(1) With the leave of the Supreme Court, an accused person may appeal to the Supreme Court against a decision of the Court of Appeal on appeal under [section 379A(1) or (2)](#DLM331903).
 
 (2) With the leave of the Supreme Court, the Solicitor-General may appeal to the Supreme Court against a decision of the Court of Appeal on appeal under [section 379A(1)](#DLM331903).
 
@@ -10074,7 +10277,7 @@ In this Part of this Act, unless the context otherwise requires,—
 
 #### 379CA Appeal against order in respect of costs
 
-(1) Where before, during, or after any trial the Court makes an order for the payment of costs or declines to make an order under the [Costs in Criminal Cases Act 1967](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385031), any person affected by that decision may appeal against it to the Court of Appeal or, with the leave of the Supreme Court, to the Supreme Court.
+(1) Where before, during, or after any trial the court makes an order for the payment of costs or declines to make an order under the [Costs in Criminal Cases Act 1967](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385031), any person affected by that decision may appeal against it to the Court of Appeal or, with the leave of the Supreme Court, to the Supreme Court.
 
 (2) The Court of Appeal or the Supreme Court may—
 
@@ -10083,7 +10286,7 @@ In this Part of this Act, unless the context otherwise requires,—
 - (c) set aside the decision; or
 - (d) make any other order it considers appropriate.
 
-(3) Subject to subsection (4), where a person seeks leave to appeal to the Court of Appeal under this section, that person's application must be filed as directed by the rules of Court within 10 days after the decision has been made, irrespective of whether the formalities associated with that decision have been completed or whether reasons for it have been given.
+(3) Subject to subsection (4), where a person seeks leave to appeal to the Court of Appeal under this section, that person's application must be filed as directed by the rules of court within 10 days after the decision has been made, irrespective of whether the formalities associated with that decision have been completed or whether reasons for it have been given.
 
 (4) The Court of Appeal may extend the period specified in subsection (3) within which notice of application for leave to appeal to it may be filed.
 
@@ -10112,17 +10315,17 @@ In this Part of this Act, unless the context otherwise requires,—
 
 <a id="DLM331944"></a>
 
-#### 380 Reserving question of the law
+#### 380 Reserving question of law
 
-(1) The Court before which any accused person is tried may, either during or after the trial, reserve for the opinion of the Court of Appeal, in manner hereinafter provided, any question of law arising either on the trial or on any of the proceedings preliminary, subsequent, or incidental thereto, or arising out of the direction of the Judge, other than a question arising on any of the proceedings preliminary to the trial and already determined by the Court of Appeal under [section 379A](#DLM331903) of this Act.
+(1) The court before which any accused person is tried may, either during or after the trial, reserve for the opinion of the Court of Appeal, in manner hereinafter provided, any question of law arising either on the trial or on any of the proceedings preliminary, subsequent, or incidental thereto, or arising out of the direction of the Judge other than a question arising on any of the proceedings preliminary to the trial and already determined by the Court of Appeal under [section 379A](#DLM331903).
 
-(2) If the decision of the question may in the opinion of the Court depend on any questions of fact, the Court may in its discretion ask the jury questions as to the facts separately, and the Court shall make a note of those questions and the findings thereon.
+(2) If the decision of the question may in the opinion of the court depend on any questions of fact, the court may in its discretion ask the jury questions as to the facts separately, and the court shall make a note of those questions and the findings thereon.
 
-(3) Either the prosecutor or the accused may during the trial apply to the Court to reserve any such question as aforesaid, and the Court, if it refuses so to reserve it, shall nevertheless take a note of the application, unless it considers the same to be frivolous.
+(3) Either the prosecutor or the accused may during the trial apply to the court to reserve any such question as aforesaid, and the court, if it refuses so to reserve it, shall nevertheless take a note of the application, unless it considers the same to be frivolous.
 
 (4) If the result of the trial is acquittal the accused shall be discharged, subject to being again arrested if the Court of Appeal orders a new trial.
 
-(5) If the result of the trial is conviction, the Court may in its discretion respite the execution of the sentence or postpone sentence until the question reserved has been decided by the Court of Appeal, and one of the following has happened:
+(5) If the result of the trial is conviction, the court may in its discretion respite the execution of the sentence or postpone sentence until the question reserved has been decided by the Court of Appeal, and one of the following has happened:
 
 - (a) no application for leave to appeal to the Supreme Court against the Court of Appeal's decision has been made within the time required:
 - (b) the Supreme Court has refused leave to appeal against the Court of Appeal's decision:
@@ -10146,7 +10349,7 @@ In this Part of this Act, unless the context otherwise requires,—
 
 #### 381 Appeal where no question reserved
 
-(1) If the Court refuses to reserve the question the party applying may move the Court of Appeal for leave to appeal against that refusal.
+(1) If the court refuses to reserve the question the party applying may move the Court of Appeal for leave to appeal against that refusal.
 
 (2) The Court of Appeal may upon the motion, and upon considering such evidence, if any, as it thinks fit to require, grant or refuse such leave.
 
@@ -10154,7 +10357,7 @@ In this Part of this Act, unless the context otherwise requires,—
 
 (3A) The decision of the Court of Appeal to refuse to grant leave is final.
 
-(4) If the Court has arrested judgment, and refused to pass any sentence, the prosecutor may without leave move the Court of Appeal to pass a proper sentence.
+(4) If the court has arrested judgment, and refused to pass any sentence, the prosecutor may without leave move the Court of Appeal to pass a proper sentence.
 
 1908 No 32 s 443; 1920 No 15 s 3
 
@@ -10192,31 +10395,30 @@ In this Part of this Act, unless the context otherwise requires,—
 
 #### 382 Powers of Court of Appeal where appeal is on question of law
 
-(1) The Court of Appeal may, in its discretion, send back any case to the Court by which it was stated to be amended or restated.
+(1) The Court of Appeal may, in its discretion, send back any case to the court by which it was stated to be amended or restated.
 
-(2) Upon the hearing of any appeal under the foregoing provisions of this Part of this Act, other than [section 379A](#DLM331903), the Court of Appeal may—
+(2) Upon the hearing of any appeal under the foregoing provisions of this Part, other than [section 379A](#DLM331903), the Court of Appeal may—
 
 - (a) confirm the ruling appealed from; or
 - (b) if of opinion that the ruling was erroneous, and that there has been a mistrial or that the accused has been wrongly discharged or that the prosecution has been wrongly stayed in consequence, direct a new trial; or
-- (c) if it considers the sentence erroneous or the arrest of judgment erroneous, pass such a sentence as ought to have been passed, or set aside any sentence passed by the Court below, and remit the case to the Court below with a direction to pass the proper sentence; or
+- (c) if it considers the sentence erroneous or the arrest of judgment erroneous, pass such a sentence as ought to have been passed, or set aside any sentence passed by the court below, and remit the case to the court below with a direction to pass the proper sentence; or
 - (d) if of opinion, where the accused has been convicted, that the ruling was erroneous, and that the accused ought to have been acquitted, order that the conviction be set aside, which order shall be deemed to be an acquittal; or
 - (e) in any case, whether the appeal is on behalf of the prosecutor or of the accused, direct a new trial; or
 - (f) make such other order as justice requires:
 
-Provided that no conviction or acquittal shall be set aside, nor any new trial directed, although it appears that some evidence was improperly admitted or rejected, or that something not according to law was done at the trial, or some misdirection given, unless in the opinion of the Court of Appeal some substantial wrong or miscarriage of justice was thereby occasioned on the trial:
+provided that no conviction or acquittal shall be set aside, nor any new trial directed, although it appears that some evidence was improperly admitted or rejected, or that something not according to law was done at the trial, or some misdirection given, unless in the opinion of the Court of Appeal some substantial wrong or miscarriage of justice was thereby occasioned on the trial:
 
-Provided also that if the Court of Appeal is of opinion that any challenge was improperly disallowed a new trial shall be granted.
+provided also that if the Court of Appeal is of opinion that any challenge was improperly disallowed a new trial shall be granted.
 
-(3) If it appears to the Court of Appeal that such wrong or miscarriage of justice affected some count only of the indictment the Court may give separate directions as to each count, and may pass sentence on any count that stands good and unaffected by such wrong or miscarriage of justice, or remit the case to the Court below with a direction to pass such sentence as justice requires.
+(3) If it appears to the Court of Appeal that such wrong or miscarriage of justice affected some count only of the indictment the court may give separate directions as to each count, and may pass sentence on any count that stands good and unaffected by such wrong or miscarriage of justice, or remit the case to the court below with a direction to pass such sentence as justice requires.
 
-(4) The order or direction of the Court of Appeal shall be certified under the hand of the presiding Judge to the Registrar of the Court before which the case was tried, and such order or direction shall be carried into effect.
+(4) The order or direction of the Court of Appeal shall be certified under the hand of the presiding Judge to the Registrar of the court before which the case was tried, and such order or direction shall be carried into effect.
 
 1908 No 32 ss 444(3), 445
 
 <details><summary>Amendment history</summary>
 
 - Section 382(2): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
-- Section 382(2): amended, on 1 December 1991, by section 11 of the Crimes Amendment Act (No 2) 1991 (1991 No 106).
 - Section 382(2): amended, on 1 January 1967, by section 8(4) of the Crimes Amendment Act 1966 (1966 No 98).
 - Section 382(2)(b): amended, on 26 June 2008, by [section 10](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378639) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 
@@ -10248,13 +10450,14 @@ Provided also that if the Court of Appeal is of opinion that any challenge was i
 
 <details><summary>Amendment history</summary>
 
+- Section 383 heading: substituted, on 15 August 1991, by section 2 of the Crimes Amendment Act 1991 (1991 No 63).
 - Section 383(1): substituted, on 15 August 1991, by section 2 of the Crimes Amendment Act 1991 (1991 No 63).
 - Section 383(1): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 383(1A): inserted, on 26 June 2008, by [section 11(1)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378640) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
-- Section 383(2): inserted, on 1 January 1967, by section 9(1) of the Crimes Amendment Act 1966 (1966 No 98).
+- Section 383(2): added, on 1 January 1967, by section 9(1) of the Crimes Amendment Act 1966 (1966 No 98).
 - Section 383(2): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 383(2A): inserted, on 26 June 2008, by [section 11(2)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378640) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
-- Section 383(3): inserted, on 1 January 1967, by section 9(1) of the Crimes Amendment Act 1966 (1966 No 98).
+- Section 383(3): added, on 1 January 1967, by section 9(1) of the Crimes Amendment Act 1966 (1966 No 98).
 - Section 383(3): amended, on 26 June 2008, by [section 11(3)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378640) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 - Section 383(3): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 383(4): added, on 1 January 1967, by section 9(1) of the Crimes Amendment Act 1966 (1966 No 98).
@@ -10272,7 +10475,7 @@ Provided also that if the Court of Appeal is of opinion that any challenge was i
 
 (3) If an appeal under subsection (1) or subsection (2) against a sentence of detention is not heard before the date on which the convicted person has completed serving the sentence, on that date the appeal lapses, and must be treated as having been dismissed by the Supreme Court for non-prosecution.
 
-(4) For the purposes of subsection (2), sentence includes any method of disposing of a case following conviction.
+(4) For the purposes of subsection (2), **sentence** includes any method of disposing of a case following conviction.
 
 <details><summary>Amendment history</summary>
 
@@ -10282,20 +10485,20 @@ Provided also that if the Court of Appeal is of opinion that any challenge was i
 
 <a id="DLM331967"></a>
 
-#### 384 Right of appeal against sentence or conviction for contempt of Court
+#### 384 Right of appeal against sentence or conviction for contempt of court
 
 (1) This subsection applies to a person—
 
 - (a) found guilty in the High Court of a criminal contempt of that court or any other court committed in the face of that court or the other court; or
 - (b) found guilty in a District Court of a criminal contempt of that court committed in the face of that court during a proceeding on indictment.
 
-(2) A person to whom subsection (1) applies may appeal to the Court of Appeal or, with the leave of the Supreme Court, to the Supreme Court against any sentence imposed (other than an order of the High Court or a Judge of the High Court, or a District Court or a District Court Judge, that he or she be detained in custody until the rising of the Court) as if he or she had been convicted on indictment.
+(2) A person to whom subsection (1) applies may appeal to the Court of Appeal or, with the leave of the Supreme Court, to the Supreme Court against any sentence imposed (other than an order of the High Court or a Judge of the High Court, or a District Court or a District Court Judge, that he or she be detained in custody until the rising of the court) as if he or she had been convicted on indictment.
 
 (3) This subsection applies to a person found guilty in the High Court of a criminal contempt (other than a contempt committed in the face of the court) of that court or any other court.
 
-(4) A person to whom subsection (3) applies may appeal to the Court of Appeal or, with the leave of the Supreme Court, to the Supreme Court against the finding, or any sentence imposed (other than an order of the High Court or a Judge of the High Court that he or she be detained in custody until the rising of the Court); and this Part applies as if the finding that he or she is guilty of a criminal contempt of court were a conviction.
+(4) A person to whom subsection (3) applies may appeal to the Court of Appeal or, with the leave of the Supreme Court, to the Supreme Court against the finding, or any sentence imposed (other than an order of the High Court or a Judge of the High Court that he or she be detained in custody until the rising of the court); and this Part applies as if the finding that he or she is guilty of a criminal contempt of court were a conviction.
 
-(5) With the leave of the Supreme Court, a person convicted of contempt of Court may appeal to the Supreme Court against a decision of the Court of Appeal on appeal under this section.
+(5) With the leave of the Supreme Court, a person convicted of contempt of court may appeal to the Supreme Court against a decision of the Court of Appeal on appeal under this section.
 
 (6) This section is subject to [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (which provides that the Supreme Court must not give leave to appeal directly to it against a decision made in a court other than the Court of Appeal unless it is satisfied that there are exceptional circumstances that justify taking the proposed appeal directly to the Supreme Court).
 
@@ -10307,20 +10510,20 @@ Provided also that if the Court of Appeal is of opinion that any challenge was i
 
 <a id="DLM1402138"></a>
 
-#### 384A Jurisdiction in certain cases where appeals lie to different Courts
+#### 384A Jurisdiction in certain cases where appeals lie to different courts
 
 (1) This section applies if—
 
-- (a) a person to whom [section 383(1)](#DLM331956) or (1A) applies also has a right of appeal (a **related right of appeal**) to the High Court against conviction or sentence in respect of—
-  - (i) an offence arising from the same incident or series of incidents as the conviction or sentence to which the right of appeal under [section 383(1)](#DLM331956) or (1A) relates; or
-  - (ii) an offence for which the person was sentenced on the same occasion as the imposition of the sentence to which the right of appeal under [section 383(1)](#DLM331956) or (1A) relates:
-- (b) the Solicitor-General has a right of appeal under [section 383(2)](#DLM331956) or (2A) against a sentence imposed on a person against whom the informant also has a right of appeal (a **related right of appeal**) to the High Court in respect of the sentence imposed on that person for—
-  - (i) an offence arising from the same incident or series of incidents as the sentence to which the right of appeal under [section 383(2)](#DLM331956) or (2A) relates; or
-  - (ii) an offence for which the person was sentenced on the same occasion as the imposition of the sentence to which the right of appeal under [section 383(2)](#DLM331956) or (2A) relates.
+- (a) a person to whom [section 383(1) or (1A)](#DLM331956) applies also has a right of appeal (a **related right of appeal**) to the High Court against conviction or sentence in respect of—
+  - (i) an offence arising from the same incident or series of incidents as the conviction or sentence to which the right of appeal under [section 383(1) or (1A)](#DLM331956) relates; or
+  - (ii) an offence for which the person was sentenced on the same occasion as the imposition of the sentence to which the right of appeal under [section 383(1) or (1A)](#DLM331956) relates:
+- (b) the Solicitor-General has a right of appeal under [section 383(2) or (2A)](#DLM331956) against a sentence imposed on a person against whom the informant also has a right of appeal (a **related right of appeal**) to the High Court in respect of the sentence imposed on that person for—
+  - (i) an offence arising from the same incident or series of incidents as the sentence to which the right of appeal under [section 383(2) or (2A)](#DLM331956) relates; or
+  - (ii) an offence for which the person was sentenced on the same occasion as the imposition of the sentence to which the right of appeal under [section 383(2) or (2A)](#DLM331956) relates.
 
 (2) If this section applies, and any person or, as the case may be, the Solicitor-General appeals to the Court of Appeal under [section 383](#DLM331956) or [384](#DLM331967),—
 
-- (a) all other appeals by the person or the Solicitor-General arising from the exercise of a related right of appeal must also be heard and determined in the Court of Appeal instead of the High Court, unless one or more of those appeals is to the Supreme Court; and
+- (a) all other appeals by the person or the Solicitor-General arising from the exercise of a related right of appeal must also be heard and determined in the Court of Appeal instead of the High Court, unless 1 or more of those appeals is to the Supreme Court; and
 - (b) the provisions of this Part apply to those appeals with any necessary modifications.
 
 <details><summary>Amendment history</summary>
@@ -10341,15 +10544,15 @@ Provided also that if the Court of Appeal is of opinion that any challenge was i
 (1) On any appeal to which subsection (1AA) applies, the Court of Appeal or the Supreme Court must allow the appeal if it is of opinion—
 
 - (a) that the verdict of the jury should be set aside on the ground that it is unreasonable or cannot be supported having regard to the evidence; or
-- (b) that the judgment of the Court before which the appellant was convicted should be set aside on the ground of a wrong decision on any question of law; or
+- (b) that the judgment of the court before which the appellant was convicted should be set aside on the ground of a wrong decision on any question of law; or
 - (c) that on any ground there was a miscarriage of justice; or
 - (d) that the trial was a nullity—
 
 and in any other case shall dismiss the appeal:
 
-Provided that the Court of Appeal or the Supreme Court may, notwithstanding that it is of opinion that the point raised in the appeal might be decided in favour of the appellant, dismiss the appeal if it considers that no substantial miscarriage of justice has actually occurred.
+provided that the Court of Appeal or the Supreme Court may, notwithstanding that it is of opinion that the point raised in the appeal might be decided in favour of the appellant, dismiss the appeal if it considers that no substantial miscarriage of justice has actually occurred.
 
-(2) Subject to the special provisions of this Part of this Act, the Court of Appeal or the Supreme Court must, if it allows an appeal to which subsection (1AA) applies, quash the conviction and in its discretion direct a judgment and verdict of acquittal to be entered, or direct a new trial, or make such other order as justice requires.
+(2) Subject to the special provisions of this Part, the Court of Appeal or the Supreme Court must, if it allows an appeal to which subsection (1AA) applies, quash the conviction and in its discretion direct a judgment and verdict of acquittal to be entered, or direct a new trial, or make such other order as justice requires.
 
 (2A) This subsection applies to—
 
@@ -10360,9 +10563,9 @@ Provided that the Court of Appeal or the Supreme Court may, notwithstanding that
 
 - (a) dismiss the appeal; or
 - (b) if it thinks that a different sentence should have been passed,—
-  - (i) quash the sentence and replace it with another sentence warranted in law (whether more or less severe) that the Court thinks ought to have been passed; or
+  - (i) quash the sentence and replace it with another sentence warranted in law (whether more or less severe) that the court thinks ought to have been passed; or
   - (ii) vary, within the limits warranted in law, the sentence or any part of it or any condition imposed in it; or
-- (c) remit the case to the Court that imposed the sentence with a direction that such Court take an action of the kind described in paragraph (b)(i) or (ii) in accordance with any directions given by the Court of Appeal or the Supreme Court as the case may be.
+- (c) remit the case to the court that imposed the sentence with a direction that such court take an action of the kind described in paragraph (b)(i) or (ii) in accordance with any directions given by the Court of Appeal or the Supreme Court as the case may be.
 
 1945 No 23 s 4
 
@@ -10381,13 +10584,13 @@ Provided that the Court of Appeal or the Supreme Court may, notwithstanding that
 
 #### 386 Powers of appellate courts in special cases
 
-(1) If on any appeal under [section 383](#DLM331956) of this Act it appears to the Court of Appeal or the Supreme Court that an appellant, though not properly convicted on some count or part of the indictment, has been properly convicted on some other count or part of the indictment, the Court may either affirm the sentence passed on the appellant or pass such sentence in substitution therefor as it thinks proper and as may be warranted in law by the verdict on the count or part of the indictment on which the Court considers that the appellant has been properly convicted.
+(1) If on any appeal under [section 383](#DLM331956) it appears to the Court of Appeal or the Supreme Court that an appellant, though not properly convicted on some count or part of the indictment, has been properly convicted on some other count or part of the indictment, the court may either affirm the sentence passed on the appellant or pass such sentence in substitution therefor as it thinks proper and as may be warranted in law by the verdict on the count or part of the indictment on which the court considers that the appellant has been properly convicted.
 
-(2) Where an appellant has been convicted of an offence and the jury could on the indictment have found him guilty of some other offence, and on the finding of the jury it appears to the Court of Appeal or the Supreme Court that the jury must have been satisfied of facts which proved him guilty of that other offence, the Court may, instead of allowing or dismissing the appeal, substitute for the verdict found by the jury a verdict of guilty of that other offence, and pass such sentence in substitution for the sentence passed as may be warranted in law for that other offence, not being a sentence of greater severity.
+(2) Where an appellant has been convicted of an offence and the jury could on the indictment have found him guilty of some other offence, and on the finding of the jury it appears to the Court of Appeal or the Supreme Court that the jury must have been satisfied of facts which proved him guilty of that other offence, the court may, instead of allowing or dismissing the appeal, substitute for the verdict found by the jury a verdict of guilty of that other offence, and pass such sentence in substitution for the sentence passed as may be warranted in law for that other offence, not being a sentence of greater severity.
 
-(3) Where on the conviction of the appellant the jury has found a special verdict, and the Court of Appeal or the Supreme Court considers that a wrong conclusion has been arrived at by the Court before which the appellant has been convicted on the effect of that verdict, the Court of Appeal or the Supreme Court may, instead of allowing the appeal, order such conclusion to be recorded as appears to the Court to be in law required by the verdict, and pass such sentence in substitution for the sentence passed as may be warranted in law.
+(3) Where on the conviction of the appellant the jury has found a special verdict, and the Court of Appeal or the Supreme Court considers that a wrong conclusion has been arrived at by the court before which the appellant has been convicted on the effect of that verdict, the Court of Appeal or the Supreme Court may, instead of allowing the appeal, order such conclusion to be recorded as appears to the court to be in law required by the verdict, and pass such sentence in substitution for the sentence passed as may be warranted in law.
 
-(4) If on any such appeal it appears to the Court of Appeal or the Supreme Court that the appellant was insane at the time of the commission of the offence and should have been acquitted on account of his insanity, the Court may quash the conviction; and thereupon [sections 23 to 26](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223888), [28](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223893), and [33](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224501) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 shall apply, so far as they are applicable, as if he had been so acquitted and as if references in any of those sections to the Court were references to the Court of Appeal or the Supreme Court (as the case requires).
+(4) If on any such appeal it appears to the Court of Appeal or the Supreme Court that the appellant was insane at the time of the commission of the offence and should have been acquitted on account of his insanity, the court may quash the conviction; and thereupon [sections 23 to 26](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223888), [28](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223893), and [33](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224501) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 shall apply, so far as they are applicable, as if he had been so acquitted and as if references in any of those sections to the court were references to the Court of Appeal or the Supreme Court (as the case requires).
 
 1945 No 23 s 5
 
@@ -10400,7 +10603,6 @@ Provided that the Court of Appeal or the Supreme Court may, notwithstanding that
 - Section 386(4): substituted, on 1 April 1970, by section 5(1) of the Criminal Justice Amendment Act 1969 (1969 No 17).
 - Section 386(4): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 386(4): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
-- Section 386(4): amended, on 1 October 1985, by section 12 of the Crimes Amendment Act (No 2) 1985 (1985 No 121).
 
 </details>
 
@@ -10408,12 +10610,12 @@ Provided that the Court of Appeal or the Supreme Court may, notwithstanding that
 
 #### 387 Revesting and restitution of property on conviction
 
-(1) The operation of any order for the restitution of any property to any person made on a conviction on indictment, and the operation, in case of any such conviction, of the provisions of subsection (1) of [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the Sale of Goods Act 1908 as to the revesting of the property in stolen goods on conviction, shall (unless the Court before which the conviction takes place directs to the contrary in any case in which, in its opinion, the title to the property is not in dispute) be suspended—
+(1) The operation of any order for the restitution of any property to any person made on a conviction on indictment, and the operation, in case of any such conviction, of the provisions of subsection (1) of [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the Sale of Goods Act 1908 as to the revesting of the property in stolen goods on conviction, shall (unless the court before which the conviction takes place directs to the contrary in any case in which, in its opinion, the title to the property is not in dispute) be suspended—
 
 - (a) in any case, until the expiration of any period within which an appeal against conviction or sentence may be lodged; and
-- (b) if an appeal against conviction or sentence is lodged, until the determination of the appeal, unless otherwise ordered by the Court,—
+- (b) if an appeal against conviction or sentence is lodged, until the determination of the appeal, unless otherwise ordered by the court,—
 
-and in cases where the operation of any such order or the operation of the said provisions is suspended until the determination of the appeal the order or provisions, as the case may be, shall not take effect as to the property in question if the conviction is quashed on appeal. Provision may be made by rules of Court for securing the safe custody of any property, pending the suspension of the operation of any such order or of the said provisions.
+and in cases where the operation of any such order or the operation of the said provisions is suspended until the determination of the appeal the order or provisions, as the case may be, shall not take effect as to the property in question if the conviction is quashed on appeal. Provision may be made by rules of court for securing the safe custody of any property, pending the suspension of the operation of any such order or of the said provisions.
 
 (2) The Court of Appeal may by order annul or vary any order made on a trial for the restitution of any property to any person, although the conviction is not quashed; and the order, if annulled, shall not take effect, and, if varied, shall take effect as so varied.
 
@@ -10430,9 +10632,9 @@ and in cases where the operation of any such order or the operation of the said 
 
 #### 388 Time for appealing
 
-(1) Where a person convicted desires to appeal to the Court of Appeal against his conviction or sentence, or to obtain the leave of that Court so to appeal, or where the Solicitor-General desires to obtain the leave of the Court of Appeal to appeal against the sentence passed on the conviction of any person on indictment, he shall give notice of appeal or notice of his application for leave to appeal in such manner as may be directed by rules of Court within 28 days after the date of conviction or (if the convicted person is not sentenced on the date of conviction) at any time after the conviction, but not later than 28 days after the date of sentence. The rules shall enable any convicted person to present his case and his argument in writing instead of by oral argument if he so desires. Any case or argument so presented shall be considered by the Court.
+(1) Where a person convicted desires to appeal to the Court of Appeal against his conviction or sentence, or to obtain the leave of that court so to appeal, or where the Solicitor-General desires to obtain the leave of the Court of Appeal to appeal against the sentence passed on the conviction of any person on indictment, he shall give notice of appeal or notice of his application for leave to appeal in such manner as may be directed by rules of court within 28 days after the date of conviction or (if the convicted person is not sentenced on the date of conviction) at any time after the conviction, but not later than 28 days after the date of sentence.
 
-(2) The time within which notice of appeal or notice of application for leave to appeal may be given may be extended at any time by the Court of Appeal.
+(2) The time within which notice of appeal or notice of an application for leave to appeal may be given may be extended at any time by the Court of Appeal.
 
 1945 No 23 s 7
 
@@ -10440,7 +10642,8 @@ and in cases where the operation of any such order or the operation of the said 
 
 - Section 388(1): amended, on 10 December 2001, by [section 5(1)](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119956) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
 - Section 388(1): amended, on 10 December 2001, by section [5(2)](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119956) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
-- Section 388(1): amended, on 1 January 1967, by section 9(2) of the Crimes Amendment Act 1966 (1966 No 98).
+- Section 388(1): amended, on 1 January 1967, by section 9(2)(a) of the Crimes Amendment Act 1966 (1966 No 98).
+- Section 388(1): amended, on 1 January 1967, by section 9(2)(b) of the Crimes Amendment Act 1966 (1966 No 98).
 
 </details>
 
@@ -10450,15 +10653,15 @@ and in cases where the operation of any such order or the operation of the said 
 
 For the purposes of any appeal or application for leave to appeal against conviction or sentence the Court of Appeal or the Supreme Court may, if it thinks it necessary or expedient in the interests of justice,—
 
-- (a) order the production of any document, exhibit, or other thing connected with the proceedings the production of which appears to the Court to be necessary for the determination of the case:
-- (b) if it thinks fit, order any witnesses who would have been compellable witnesses at the trial to attend and be examined before the Court, whether they were or were not called at the trial, or order the examination of any such witnesses to be conducted in manner provided by rules of Court before any Judge of the Court or before any officer of the Court or District Court Judge or other person appointed by the Court of Appeal or the Supreme Court for the purpose, and allow the admission of any depositions so taken as evidence before the Court:
+- (a) order the production of any document, exhibit, or other thing connected with the proceedings the production of which appears to the court to be necessary for the determination of the case:
+- (b) if it thinks fit, order any witnesses who would have been compellable witnesses at the trial to attend and be examined before the court, whether they were or were not called at the trial, or order the examination of any such witnesses to be conducted in manner provided by rules of court before any Judge of the court or before any officer of the court or District Court Judge or other person appointed by the Court of Appeal or the Supreme Court for the purpose, and allow the admission of any depositions so taken as evidence before the court:
 - (c) if it thinks fit, receive the evidence, if tendered, of any witness (including the appellant) who is a competent but not compellable witness, and, if the appellant makes an application for the purpose, of the husband or wife of the appellant, in cases where the evidence of the husband or wife could not have been given at the trial except on such application:
-- (d) where any question arising on the appeal involves prolonged examination of documents or accounts, or any scientific or local investigation, which cannot in the opinion of the Court conveniently be conducted before the Court, order the reference of the question in manner provided by rules of Court for inquiry and report to a special commissioner appointed by the Court, and act upon the report of any such commissioner so far as the Court thinks fit to adopt it:
-- (e) appoint any person with special expert knowledge to act as assessor to the Court in any case where it appears to the Court that such special knowledge is required for the proper determination of the case—
+- (d) where any question arising on the appeal involves prolonged examination of documents or accounts, or any scientific or local investigation, which cannot in the opinion of the court conveniently be conducted before the court, order the reference of the question in manner provided by rules of court for inquiry and report to a special commissioner appointed by the court, and act upon the report of any such commissioner so far as the court thinks fit to adopt it:
+- (e) appoint any person with special expert knowledge to act as assessor to the court in any case where it appears to the court that such special knowledge is required for the proper determination of the case—
 
-and exercise in relation to the proceedings of the Court any other powers which may for the time being be exercised by the Court of Appeal or the Supreme Court on appeals in civil matters, and issue any warrants necessary for enforcing the orders or sentences of the Court:
+and exercise in relation to the proceedings of the court any other powers which may for the time being be exercised by the Court of Appeal or the Supreme Court on appeals in civil matters, and issue any warrants necessary for enforcing the orders or sentences of the court:
 
-Provided that in no case shall any sentence be increased by reason of or in consideration of any evidence that was not given at the trial.
+provided that in no case shall any sentence be increased by reason of or in consideration of any evidence that was not given at the trial.
 
 1945 No 23 s 9
 
@@ -10466,7 +10669,8 @@ Provided that in no case shall any sentence be increased by reason of or in cons
 
 - Section 389 heading: amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 389: amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
-- Section 389(b): amended, on 1 April 1980, pursuant to [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 389(b): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 389(b): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -10506,36 +10710,36 @@ Provided that in no case shall any sentence be increased by reason of or in cons
 
 #### 392 Duties of Registrar with respect to notices of appeal, etc
 
-(1) The Registrar of the Court of Appeal or the Registrar of the Supreme Court shall take all necessary steps for obtaining a hearing of any appeal or application for leave to appeal of which notice is given to him, and shall obtain and lay before the Court in proper form all documents, exhibits, and other things connected with the proceedings in the Court whose decision is appealed against which appear necessary for the proper determination of the appeal or application.
+(1) The Registrar of the Court of Appeal or the Registrar of the Supreme Court shall take all necessary steps for obtaining a hearing of any appeal or application for leave to appeal of which notice is given to him, and shall obtain and lay before the court in proper form all documents, exhibits, and other things connected with the proceedings in the court whose decision is appealed against which appear necessary for the proper determination of the appeal or application.
 
 (1A) For every appeal against conviction or sentence, the Registrar must prepare a preliminary case on appeal comprising—
 
 - (a) the trial transcript; and
-- (b) the trial Judge's summing up to the jury, if the Registrar considers it relevant to the grounds of appeal; and
+- (b) the Trial Judge's summing up to the jury, if the Registrar considers it relevant to the grounds of appeal; and
 - (c) any other documents, exhibits, or other things connected with the proceedings that the Registrar considers are relevant to the grounds of appeal and appropriate for inclusion in the preliminary case on appeal.
 
 (1B) A preliminary case on appeal prepared under subsection (1A) must be given to—
 
-- (a) the Court or Judge deciding the mode of hearing; and
+- (a) the court or Judge deciding the mode of hearing; and
 - (b) the parties to the appeal; and
 - (c) the Legal Services Agency, on request by the Agency.
 
 (2) *\[Repealed\]*
 
-(3) Any documents, exhibits, or other things connected with the proceedings on the trial of any person on indictment who, if convicted, is entitled or may be authorised to appeal against conviction or sentence shall be kept in the custody of the Court, in accordance with rules of Court made for the purpose, for such time as may be provided by the rules, and subject to such power as may be given by the rules for the conditional release of any such documents, exhibits, or things from that custody.
+(3) Any documents, exhibits, or other things connected with the proceedings on the trial of any person on indictment who, if convicted, is entitled or may be authorised to appeal against conviction or sentence shall be kept in the custody of the court, in accordance with rules of court made for the purpose, for such time as may be provided by the rules, and subject to such power as may be given by the rules for the conditional release of any such documents, exhibits, or things from that custody.
 
-(4) The Registrar shall furnish the necessary forms and instructions in relation to notices of appeal or notices of application as aforesaid to any person who demands them, and to officers of Courts, prison managers of prisons, and such other officers or persons as he thinks fit, and the prison manager of every prison shall cause those forms and instructions to be placed at the disposal of prisoners desiring to appeal or to make any application under this Part of this Act, and shall cause any such notice given by a prisoner in his custody to be forwarded on behalf of the prisoner to the Registrar.
+(4) The Registrar shall furnish the necessary forms and instructions in relation to notices of appeal or notices of application as aforesaid to any person who demands them, and to officers of courts, prison managers of prisons, and such other officers or persons as he thinks fit, and the prison manager of every prison shall cause those forms and instructions to be placed at the disposal of prisoners desiring to appeal or to make any application under this Part, and shall cause any such notice given by a prisoner in his custody to be forwarded on behalf of the prisoner to the Registrar.
 
 (5) *\[Repealed\]*
 
-(6) When notifying parties about the decision on the mode of hearing, the Registrar must also advise parties of the procedure and time frames required by the rules of Court relating to—
+(6) When notifying parties about the decision on the mode of hearing, the Registrar must also advise parties of the procedure and time frames required by the rules of court relating to—
 
 - (a) making written submissions on the mode of hearing; and
 - (b) in the case of a hearing on the papers, making written submissions on the appeal or application, for consideration at the hearing; and
-- (c) in the case of an oral hearing, providing written material to the Court and the other party; and
+- (c) in the case of an oral hearing, providing written material to the court and the other party; and
 - (d) in all cases, exercising the right of reply.
 
-(7) After an appeal or application is determined by the Court, the Registrar must send a copy of the decision to the parties as soon as is reasonably practicable.
+(7) After an appeal or application is determined by the court, the Registrar must send a copy of the decision to the parties as soon as is reasonably practicable.
 
 1945 No 23 s 15
 
@@ -10546,11 +10750,10 @@ Provided that in no case shall any sentence be increased by reason of or in cons
 - Section 392(1B): inserted, on 10 December 2001, by [section 7(1)](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119959) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
 - Section 392(2): repealed, on 10 December 2001, by [section 7(2)](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119959) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
 - Section 392(3): amended, on 1 May 1981, by section 19 of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
-- Section 392(3): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 392(4): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 392(5): repealed, on 1 February 2001, by [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 (2000 No 42).
-- Section 392(6): inserted, on 10 December 2001, by [section 7(3)](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119959) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
-- Section 392(7): inserted, on 10 December 2001, by [section 7(3)](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119959) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
+- Section 392(6): added, on 10 December 2001, by [section 7(3)](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119959) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
+- Section 392(7): added, on 10 December 2001, by [section 7(3)](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119959) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
 
 </details>
 
@@ -10560,12 +10763,12 @@ Provided that in no case shall any sentence be increased by reason of or in cons
 
 #### 392A Decision about mode of hearing
 
-(1) An appeal or application for leave to appeal must be dealt with by way of a hearing involving oral submissions unless the Judge or Court making the decision on the mode of hearing determines, on the basis of the information contained in the notice of appeal, notice of application, or other written material provided by the parties, that the appeal or application—
+(1) An appeal or application for leave to appeal must be dealt with by way of a hearing involving oral submissions unless the Judge or court making the decision on the mode of hearing determines, on the basis of the information contained in the notice of appeal, notice of application, or other written material provided by the parties, that the appeal or application—
 
 - (a) can be fairly dealt with on the papers; and
 - (b) either has no realistic prospect of success or clearly should be allowed.
 
-(2) In determining whether an appeal or application can be fairly dealt with on the papers, the Judge or Court may consider any matters relevant to the decision on the mode of hearing, including such matters as—
+(2) In determining whether an appeal or application can be fairly dealt with on the papers, the Judge or court may consider any matters relevant to the decision on the mode of hearing, including such matters as—
 
 - (a) whether the appellant has been assisted by counsel in preparing the appeal or application:
 - (b) whether the appellant has been provided with copies of the relevant trial documentation:
@@ -10574,11 +10777,11 @@ Provided that in no case shall any sentence be increased by reason of or in cons
 - (e) whether evidence should be called:
 - (f) any relevant cultural or personal factors.
 
-(3) A Judge of the Court of Appeal, acting alone, may make a decision about the mode of hearing a particular appeal or application, but no Judge acting alone may reverse a decision on mode that has been made by the Court.
+(3) A Judge of the Court of Appeal, acting alone, may make a decision about the mode of hearing a particular appeal or application, but no Judge acting alone may reverse a decision on mode that has been made by the court.
 
 (4) The Court of Appeal may, at any time, either on its own initiative or on the application of any party, change the mode of hearing a particular appeal or application to an oral hearing, having regard to any written submissions made by the parties concerning the mode of hearing.
 
-(5) The Court or Judge making the decision on the mode of hearing must apply [section 392B(2) to (5)](#DLM332119) (with all necessary modifications) in the same way as the Court would apply them in determining an appeal or application for leave to appeal.
+(5) The court or Judge making the decision on the mode of hearing must apply [section 392B(2) to (5)](#DLM332119) (with all necessary modifications) in the same way as the court would apply them in determining an appeal or application for leave to appeal.
 
 (6) Every decision about the mode of hearing an appeal or application must be in writing, be accompanied by reasons (unless the decision is that the hearing will be an oral hearing), and be provided by the Registrar to the parties.
 
@@ -10597,16 +10800,16 @@ Provided that in no case shall any sentence be increased by reason of or in cons
 
 (1) This section applies to appeals and applications for leave to appeal that are disposed of by the Court of Appeal by way of a hearing on the papers.
 
-(2) The parties to the appeal or application may make written, but not oral, submissions to the Court, and may include in their submissions—
+(2) The parties to the appeal or application may make written, but not oral, submissions to the court, and may include in their submissions—
 
 - (a) additional relevant written material; and
 - (b) responses to any submissions made by the other party.
 
-(3) Neither the parties nor their representatives may appear before the Court.
+(3) Neither the parties nor their representatives may appear before the court.
 
-(4) The appeal or application must be determined by the Court on the basis of the written material before it.
+(4) The appeal or application must be determined by the court on the basis of the written material before it.
 
-(5) Consideration of the written material may be undertaken in whatever manner the Court thinks fit.
+(5) Consideration of the written material may be undertaken in whatever manner the court thinks fit.
 
 (6) Paragraphs (b), (c), (d), and (e) of [section 389](#DLM331995) do not apply.
 
@@ -10618,7 +10821,7 @@ Provided that in no case shall any sentence be increased by reason of or in cons
 
 <a id="DLM332121"></a>
 
-#### 393 Certain powers exercisable by one Judge
+#### 393 Certain powers exercisable by 1 Judge
 
 (1) A Judge of the Court of Appeal may exercise, in the same manner as it may be exercised by that court and subject to the same provisions, the power of that court to give leave to appeal against conviction or sentence.
 
@@ -10641,7 +10844,7 @@ Provided that in no case shall any sentence be increased by reason of or in cons
 
 #### 394 Evidence for appellate courts
 
-(1) On any appeal or application for leave to appeal under this Act the Court before which the appellant was convicted shall, if it thinks necessary or if the Court of Appeal or the Supreme Court so desires, send to the Court of Appeal or the Supreme Court a copy of the whole or of such part as is material of the notes taken by the Judge presiding at the trial.
+(1) On any appeal or application for leave to appeal under this Act the court before which the appellant was convicted shall, if it thinks necessary or if the Court of Appeal or the Supreme Court so desires, send to the Court of Appeal or the Supreme Court a copy of the whole or of such part as is material of the notes taken by the Judge presiding at the trial.
 
 (2) The Court of Appeal or the Supreme Court may, if it considers the notes defective, refer to such other evidence of what took place at the trial as it thinks fit.
 
@@ -10663,7 +10866,7 @@ Provided that in no case shall any sentence be increased by reason of or in cons
 
 (1A) If an appellant is in custody, he or she is not entitled to be present at a hearing involving oral submissions unless—
 
-- (a) the rules of Court provide that he or she has the right to be present; or
+- (a) the rules of court provide that he or she has the right to be present; or
 - (b) the Court of Appeal gives leave for him or her to be present.
 
 (2) The power of the Court of Appeal to pass any sentence under this Act may be exercised, notwithstanding that the appellant is for any reason not present.
@@ -10680,7 +10883,7 @@ Provided that in no case shall any sentence be increased by reason of or in cons
 - Section 395 heading: amended, on 10 December 2001, by [section 9(1)](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119963) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
 - Section 395(1): substituted, on 10 December 2001, by [section 9(2)](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119963) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
 - Section 395(1A): inserted, on 10 December 2001, by [section 9(2)](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119963) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
-- Section 395(3): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 395(3): added, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 395(3): amended, on 26 June 2008, by [section 14](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378646) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 
 </details>
@@ -10730,25 +10933,25 @@ Provided that in no case shall any sentence be increased by reason of or in cons
 
 #### 399 Intermediate effects of appeal
 
-(1) Except as otherwise provided in this Act or in rules of Court, no sentence shall be suspended by reason of any appeal under this Part of this Act, unless the Court expressly so directs.
+(1) Except as otherwise provided in this Act or in rules of court, no sentence shall be suspended by reason of any appeal under this Part, unless the court expressly so directs.
 
 (2) *\[Repealed\]*
 
-(3) Where on any conviction to which any appeal relates the Court has sentenced the accused to supervision, intensive supervision, community detention, or home detention, the term of the sentence shall cease to run on the day on which notice of appeal or of application for leave to appeal is given.
+(3) Where on any conviction to which any appeal relates the court has sentenced the accused to supervision, intensive supervision, community detention, or home detention, the term of the sentence shall cease to run on the day on which notice of appeal or of application for leave to appeal is given.
 
-(4) If in any case to which subsection (3) of this section applies—
+(4) If in any case to which subsection (3) applies—
 
-- (a) the appeal is dismissed or is deemed pursuant to rules of Court to be dismissed; or
+- (a) the appeal is dismissed or is deemed pursuant to rules of court to be dismissed; or
 - (b) leave to appeal is refused; or
 - (c) when the appeal is determined neither the sentence nor the conviction on which it was made is set aside—
 
 the term of the sentence as specified by the High Court or as varied by the Court of Appeal or the Supreme Court, as the case may be, shall be resumed from the date of such dismissal, refusal, or determination.
 
-(4A) If on any conviction to which any appeal relates the Court has sentenced the accused to community work, the period during which the community work is to be done ceases to run on the day on which notice of appeal or application for leave to appeal is given.
+(4A) If on any conviction to which any appeal relates the court has sentenced the accused to community work, the period during which the community work is to be done ceases to run on the day on which notice of appeal or application for leave to appeal is given.
 
 (4B) In any case to which subsection (4A) applies,—
 
-- (a) if the appeal is dismissed or is deemed under or in accordance with rules of Court to be dismissed, the period during which the work is to be performed resumes running from the date of the dismissal; or
+- (a) if the appeal is dismissed or is deemed under or in accordance with rules of court to be dismissed, the period during which the work is to be performed resumes running from the date of the dismissal; or
 - (b) if leave to appeal is refused, the period during which the work is to be performed resumes running from the date of the refusal; or
 - (c) if, when the appeal is determined neither the sentence of community work nor the conviction on which it was made is set aside, the period during which the work is to be performed resumes running from the date of the determination.
 
@@ -10760,23 +10963,23 @@ the term of the sentence as specified by the High Court or as varied by the Cour
 
 (4F) *\[Repealed\]*
 
-(4G) Where on any conviction to which any appeal relates the Court has made a non-association order in respect of the accused, the period of non-association shall cease to run on the day on which notice of appeal or of application for leave to appeal is given.
+(4G) Where on any conviction to which any appeal relates the court has made a non-association order in respect of the accused, the period of non-association shall cease to run on the day on which notice of appeal or of application for leave to appeal is given.
 
-(4H) If in any case to which subsection (4G) of this section applies—
+(4H) If in any case to which subsection (4G) applies—
 
-- (a) the appeal is dismissed or is deemed pursuant to rules of Court to be dismissed; or
+- (a) the appeal is dismissed or is deemed pursuant to rules of court to be dismissed; or
 - (b) leave to appeal is refused; or
 - (c) when the appeal is determined neither the non-association order nor the conviction on which it was passed is set aside—
 
 the period of non-association as specified by the High Court or as varied by the Court of Appeal or the Supreme Court, as the case may be, shall resume from the date of such dismissal, refusal, or determination.
 
-(5) Where any person is fined for contempt of Court and has a right of appeal under [section 384](#DLM331967) of this Act, nothing in [section 20](../1950/54-crown-proceedings-act-1950.md#DLM261958) of the Crown Proceedings Act 1950 shall apply until the time specified in this Act for giving notice of appeal or of an application for leave to appeal has expired, or, if any such notice is given, until the appeal has been determined or otherwise disposed of. If on the determination of the appeal the decision appealed against is not set aside and the amount of the fine imposed by the High Court is varied by the Court of Appeal or the Supreme Court, the amount for which final judgment may be signed under the said section 20 shall be varied accordingly.
+(5) Where any person is fined for contempt of court and has a right of appeal under [section 384](#DLM331967), nothing in [section 20](../1950/54-crown-proceedings-act-1950.md#DLM261958) of the Crown Proceedings Act 1950 shall apply until the time specified in this Act for giving notice of appeal or of an application for leave to appeal has expired, or, if any such notice is given, until the appeal has been determined or otherwise disposed of. If on the determination of the appeal the decision appealed against is not set aside and the amount of the fine imposed by the High Court is varied by the Court of Appeal or the Supreme Court, the amount for which final judgment may be signed under the said section 20 shall be varied accordingly.
 
 (6) *\[Repealed\]*
 
 (7) *\[Repealed\]*
 
-1908 No 32 s 448, 1920 No 15 s 4
+1908 No 32 s 448; 1920 No 15 s 4
 
 <details><summary>Amendment history</summary>
 
@@ -10790,10 +10993,10 @@ the period of non-association as specified by the High Court or as varied by the
 - Section 399(4)(c): amended, on 1 October 1985, by section 14(2)(a) of the Crimes Amendment Act (No 2) 1985 (1985 No 121).
 - Section 399(4A): substituted, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 399(4B): substituted, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
-- Section 399(4C): inserted, on 1 February 1981, by section 31(2) of the Criminal Justice Amendment Act 1980 (1980 No 21).
-- Section 399(4D): inserted, on 1 February 1981, by section 31(2) of the Criminal Justice Amendment Act 1980 (1980 No 21).
-- Section 399(4E): inserted, on 1 October 1985, by section 14(5) of the Crimes Amendment Act (No 2) 1985 (1985 No 121).
-- Section 399(4F): inserted, on 1 October 1985, by section 14(5) of the Crimes Amendment Act (No 2) 1985 (1985 No 121).
+- Section 399(4C): repealed, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 399(4D): repealed, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 399(4E): repealed, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 399(4F): repealed, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 399(4G): inserted, on 5 June 1989, by section 2 of the Crimes Amendment Act 1989 (1989 No 22).
 - Section 399(4H): inserted, on 5 June 1989, by section 2 of the Crimes Amendment Act 1989 (1989 No 22).
 - Section 399(4H): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
@@ -10810,16 +11013,16 @@ the period of non-association as specified by the High Court or as varied by the
 
 <a id="DLM332165"></a>
 
-#### 400 Consent of Attorney-General to proceedings in certain cases for offences on ships or aircraft
+#### 400 Consent of Attorney-General to certain prosecutions
 
 (1) No information shall, by virtue only of the provisions of this Act, be laid against any person who—
 
-- (a) whether or not he is a New Zealand citizen or a person ordinarily resident in New Zealand, is alleged to have committed beyond New Zealand an offence on board or by means of any ship or aircraft which is not a New Zealand ship or a New Zealand aircraft, or an offence to which subsection (3) of [section 8](#DLM328038) of this Act applies; or
-- (b) whether or not he is a New Zealand citizen or a person ordinarily resident in New Zealand, is alleged to have committed, anywhere within New Zealand or in the space above New Zealand, an offence on board or by means of any ship or aircraft which belongs to the Government of any country other than New Zealand or is held by any person on behalf or for the benefit of that Government, whether or not the ship or aircraft is for the time being used as a ship or aircraft of any of the armed forces of that country—
+- (a) whether or not he is a New Zealand citizen or a person ordinarily resident in New Zealand, is alleged to have committed beyond New Zealand an offence on board or by means of any ship or aircraft which is not a New Zealand ship or a New Zealand aircraft, or an offence to which subsection (3) of [section 8](#DLM328038) applies; or
+- (b) whether or not he is a New Zealand citizen or a person ordinarily resident in New Zealand, is alleged to have committed, anywhere within New Zealand or in the space above New Zealand, an offence on board or by means of any ship or aircraft which belongs to the government of any country other than New Zealand or is held by any person on behalf or for the benefit of that government, whether or not the ship or aircraft is for the time being used as a ship or aircraft of any of the armed forces of that country—
 
-except with the consent of the Attorney-General and on his certificate that it is expedient that the proceedings should be instituted; and where the proceedings would be instituted only by virtue of the jurisdiction conferred by paragraph (c) of subsection (1) of [section 8](#DLM328038) of this Act the Attorney-General shall not give his consent unless he is satisfied that the Government of the country to which the ship or aircraft belongs has consented to the institution of the proceedings:
+except with the consent of the Attorney-General and on his certificate that it is expedient that the proceedings should be instituted; and where the proceedings would be instituted only by virtue of the jurisdiction conferred by paragraph (c) of subsection (1) of [section 8](#DLM328038) the Attorney-General shall not give his consent unless he is satisfied that the government of the country to which the ship or aircraft belongs has consented to the institution of the proceedings:
 
-Provided that a person alleged to have committed any such offence may be arrested, or a warrant for his arrest may be issued and executed, and he may be remanded in custody or on bail, notwithstanding that the consent of the Attorney-General to the laying of an information for the offence has not been obtained; but no further or other proceedings shall be taken until that consent has been obtained.
+provided that a person alleged to have committed any such offence may be arrested, or a warrant for his arrest may be issued and executed, and he may be remanded in custody or on bail, notwithstanding that the consent of the Attorney-General to the laying of an information for the offence has not been obtained; but no further or other proceedings shall be taken until that consent has been obtained.
 
 (2) Nothing in this section shall apply with respect to any offence against the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) or [Part 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990.
 
@@ -10827,10 +11030,13 @@ Provided that a person alleged to have committed any such offence may be arreste
 
 <details><summary>Amendment history</summary>
 
+- Section 400 heading: substituted, on 1 January 1981, by section 4 of the Crimes Amendment Act 1980 (1980 No 63).
 - Section 400(1): amended, on 1 January 1981, by section 4(1)(a) of the Crimes Amendment Act 1980 (1980 No 63).
 - Section 400(1): amended, on 1 January 1981, by section 4(1)(c) of the Crimes Amendment Act 1980 (1980 No 63).
-- Section 400(1)(a): amended, on 1 January 1981, by section 4(1)(b) of the Crimes Amendment Act 1980 (1980 No 63).
 - Section 400(1) proviso: amended, on 1 January 1981, by section 4(1)(d) of the Crimes Amendment Act 1980 (1980 No 63).
+- Section 400(1) proviso: amended, on 1 January 1981, by section 4(1)(e) of the Crimes Amendment Act 1980 (1980 No 63).
+- Section 400(1)(a): amended, on 1 January 1981, by section 4(1)(b) of the Crimes Amendment Act 1980 (1980 No 63).
+- Section 400(1)(b): amended, on 1 January 1981, by section 4(1)(b) of the Crimes Amendment Act 1980 (1980 No 63).
 - Section 400(2): amended, on 1 June 2004, by [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 400(2): amended, on 1 February 1995, pursuant to [section 202(1)](../1994/104-maritime-transport-act-1994.md#DLM336918) of the Maritime Transport Act 1994 (1994 No 104).
 
@@ -10838,19 +11044,19 @@ Provided that a person alleged to have committed any such offence may be arreste
 
 <a id="DLM332173"></a>
 
-#### 401 Contempt of Court
+#### 401 Contempt of court
 
 (1) If any person—
 
-- (a) assaults, threatens, intimidates, or wilfully insults a Judge, or any Registrar, or any officer of the Court, or any juror, or any witness, during his sitting or attendance in Court, or in going to or returning from the Court; or
-- (b) wilfully interrupts or obstructs the proceedings of the Court or otherwise misbehaves in Court; or
-- (c) wilfully and without lawful excuse disobeys any order or direction of the Court in the course of the hearing of any proceedings—
+- (a) assaults, threatens, intimidates, or wilfully insults a Judge, or any Registrar, or any officer of the court, or any juror, or any witness, during his sitting or attendance in court, or in going to or returning from the court; or
+- (b) wilfully interrupts or obstructs the proceedings of the court or otherwise misbehaves in court; or
+- (c) wilfully and without lawful excuse disobeys any order or direction of the court in the course of the hearing of any proceedings—
 
-any constable or officer of the Court, with or without the assistance of any other person, may, by order of the Judge, take the offender into custody and detain him until the rising of the Court.
+any constable or officer of the court, with or without the assistance of any other person, may, by order of the Judge, take the offender into custody and detain him until the rising of the court.
 
 (2) In any such case as aforesaid, the Judge, if he thinks fit, may sentence the offender to imprisonment for any period not exceeding 3 months, or sentence him to pay a fine not exceeding $1,000 for every such offence; and in default of payment of any such fine may direct that the offender be imprisoned for any period not exceeding 3 months, unless the fine is sooner paid.
 
-(3) Nothing in this section shall limit or affect any power or authority of the Court to punish any person for contempt of Court in any case to which this section does not apply.
+(3) Nothing in this section shall limit or affect any power or authority of the court to punish any person for contempt of court in any case to which this section does not apply.
 
 <details><summary>Amendment history</summary>
 
@@ -10886,23 +11092,23 @@ any constable or officer of the Court, with or without the assistance of any oth
 
 #### 404 Restitution of property
 
-(1) Where any one is convicted of any offence, any property found in his possession, or in the possession of any other person for him, may be ordered by the Court to be delivered to the person who appears to the Court to be entitled thereto.
+(1) Where any one is convicted of any offence, any property found in his possession, or in the possession of any other person for him, may be ordered by the court to be delivered to the person who appears to the court to be entitled thereto.
 
-(2) Where an order is made under subsection (1) of this section, and it appears to the Court that a purchaser has bought the property in good faith and without knowledge that it was dishonestly obtained, the Court may order that on the restitution of the property the offender shall pay to the purchaser a sum not exceeding the amount paid by him.
+(2) Where an order is made under subsection (1), and it appears to the court that a purchaser has bought the property in good faith and without knowledge that it was dishonestly obtained, the court may order that on the restitution of the property the offender shall pay to the purchaser a sum not exceeding the amount paid by him.
 
-(2A) Where, on the arrest of the offender, any money was taken from him, the Court may in its discretion order the whole or any part of the money to be applied to any such payment.
+(2A) Where, on the arrest of the offender, any money was taken from him, the court may in its discretion order the whole or any part of the money to be applied to any such payment.
 
-(2B) An order for payment under subsection (2) of this section may be enforced in the same manner as a fine.
+(2B) An order for payment under subsection (2) may be enforced in the same manner as a fine.
 
-(2C) An order for payment under subsection (2) of this section shall not affect the right of any person to recover by civil proceedings any sum in excess of the amount recovered under the order.
+(2C) An order for payment under subsection (2) shall not affect the right of any person to recover by civil proceedings any sum in excess of the amount recovered under the order.
 
-(3) Where any one is convicted of having stolen or dishonestly obtained any property, and it appears to the Court that the property has been pawned to a pawnbroker, the Court may order the pawnbroker to deliver it to the person appearing to the Court to be entitled to it, either on payment or without payment to the pawnbroker of the amount of the loan or any part thereof, as the Court in all the circumstances of the case deems just:
+(3) Where any one is convicted of having stolen or dishonestly obtained any property, and it appears to the court that the property has been pawned to a pawnbroker, the court may order the pawnbroker to deliver it to the person appearing to the court to be entitled to it, either on payment or without payment to the pawnbroker of the amount of the loan or any part thereof, as the court in all the circumstances of the case deems just:
 
-Provided that before an order is made for the delivery of the property without payment to the pawnbroker, he shall be given an opportunity to be heard.
+provided that before an order is made for the delivery of the property without payment to the pawnbroker, he shall be given an opportunity to be heard.
 
-(4) If the person in whose favour any order under subsection (3) of this section is made thereby obtains the property, he shall not afterwards question the validity of the pawn.
+(4) If the person in whose favour any order under subsection (3) is made thereby obtains the property, he shall not afterwards question the validity of the pawn.
 
-(5) Except as provided in subsection (4) of this section, no order made under this section shall have any further effect than to change the possession, and no such order shall prejudice any right of property, or any right of action in respect of any property, existing or acquired in the goods either before or after the offence was committed.
+(5) Except as provided in subsection (4), no order made under this section shall have any further effect than to change the possession, and no such order shall prejudice any right of property, or any right of action in respect of any property, existing or acquired in the goods either before or after the offence was committed.
 
 1908 No 32 s 451; 1952 No 42 s 13
 
@@ -10927,10 +11133,10 @@ No civil remedy for any act or omission shall be suspended by reason that such a
 
 #### 406 Prerogative of mercy
 
-Nothing in this Act shall affect the prerogative of mercy, but the Governor-General in Council, on the consideration of any application for the exercise of the mercy of the Crown having reference to the conviction of any person by any Court or to the sentence (other than a sentence fixed by law) passed on any person, may at any time if he thinks fit, whether or not that person has appealed or had the right to appeal against the conviction or sentence, either—
+Nothing in this Act shall affect the prerogative of mercy, but the Governor-General in Council, on the consideration of any application for the exercise of the mercy of the Crown having reference to the conviction of any person by any court or to the sentence (other than a sentence fixed by law) passed on any person, may at any time if he thinks fit, whether or not that person has appealed or had the right to appeal against the conviction or sentence, either—
 
-- (a) refer the question of the conviction or sentence to the Court of Appeal or, where the person was convicted or sentenced by a District Court acting in its summary jurisdiction or under [section 28F(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, to the High Court, and the question so referred shall then be heard and determined by the Court to which it is referred as in the case of an appeal by that person against conviction or sentence or both, as the case may require; or
-- (b) if he desires the assistance of the Court of Appeal on any point arising in the case with a view to the determination of the application, refer that point to the Court of Appeal for its opinion thereon, and the Court shall consider the point so referred and furnish the Governor-General with its opinion thereon accordingly.
+- (a) refer the question of the conviction or sentence to the Court of Appeal or, where the person was convicted or sentenced by a District Court acting in its summary jurisdiction or under [section 28F(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, to the High Court, and the question so referred shall then be heard and determined by the court to which it is referred as in the case of an appeal by that person against conviction or sentence or both, as the case may require; or
+- (b) if he desires the assistance of the Court of Appeal on any point arising in the case with a view to the determination of the application, refer that point to the Court of Appeal for its opinion thereon, and the court shall consider the point so referred and furnish the Governor-General with its opinion thereon accordingly.
 
 1945 No 23 s 17
 
@@ -10966,9 +11172,9 @@ Nothing in this Act shall affect the prerogative of mercy, but the Governor-Gene
 
 Where any person convicted of any offence is granted a free pardon by Her Majesty, or by the Governor-General in the exercise of any powers vested in him in that behalf, that person shall be deemed never to have committed that offence:
 
-Provided that the granting of a free pardon shall not affect anything lawfully done or the consequences of anything unlawfully done before it is granted.
+provided that the granting of a free pardon shall not affect anything lawfully done or the consequences of anything unlawfully done before it is granted.
 
-1908 No 32 s 452; Criminal Code (1954), s 655(3) (Canada)
+1908 No 32 s 452; Criminal Code (1954) s 655(3) (Canada)
 
 <a id="DLM332189"></a>
 
@@ -10978,21 +11184,21 @@ This Act shall bind the Crown.
 
 <a id="DLM332190"></a>
 
-#### 409 Rules of Court
+#### 409 Rules of court
 
-(1) There may be made under the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) rules of Court regulating the practice and procedure in proceedings under this Act in the Supreme Court, the Court of Appeal, the High Court, and District Courts, or any of them.
+(1) There may be made under the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) rules of court regulating the practice and procedure in proceedings under this Act in the Supreme Court, the Court of Appeal, the High Court, and District Courts, or any of them.
 
-(2) Until such rules are made, and so far as they do not extend, the existing practice and procedure of the High Court and the Court of Appeal remain and are in force in those Courts as far as they are not altered by or inconsistent with the provisions of this Act.
+(2) Until such rules are made, and so far as they do not extend, the existing practice and procedure of the High Court and the Court of Appeal remain and are in force in those courts as far as they are not altered by or inconsistent with the provisions of this Act.
 
 (3) The practice and procedure of the High Court must be followed by all District Courts in proceedings on indictment.
 
-1908 No 32 s 354; 1936 No 58 s [42(4)](../1936/58-statutes-amendment-act-1936.md#DLM221391)
+1908 No 32 s 354; 1936 No 58 [s 42(4)](../1936/58-statutes-amendment-act-1936.md#DLM221391)
 
 <details><summary>Amendment history</summary>
 
 - Section 409(1): substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
-- Section 409(2): substituted, on 10 December 2001, by [section 11](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119965) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
-- Section 409(3): added, on 10 December 2001, by [section 11](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119965) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
+- Section 409(2): substituted, on 10 December 2001, by [section 11(2)](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119965) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
+- Section 409(3): added, on 10 December 2001, by [section 11(2)](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119965) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
 
 </details>
 
@@ -11024,21 +11230,22 @@ This Act shall bind the Crown.
 
 #### 411 Consequential amendments
 
-(1) The enactments specified in [Schedule 3](#DLM332427) to this Act are hereby amended in the manner indicated in that Schedule.
+(1) The enactments specified in [Schedule 3](#DLM332427) are hereby amended in the manner indicated in that schedule.
 
 (2) Every reference in any other enactment—
 
 - (a) to a crime involving dishonesty, or an offence involving dishonesty, within the meaning of Part 9 of the Crimes Act 1908, or within the meaning of section 237 of that Act; or
 - (b) to a conviction of any such crime or offence as aforesaid—
 
-shall, unless the context otherwise requires, be read as a reference to a crime involving dishonesty within the meaning of [section 2](#DLM327394) of this Act, and, in the case of a reference to a conviction as aforesaid, to a conviction of any such crime, whether on indictment or on summary prosecution.
+shall, unless the context otherwise requires, be read as a reference to a crime involving dishonesty within the meaning of [section 2](#DLM327394), and, in the case of a reference to a conviction as aforesaid, to a conviction of any such crime, whether on indictment or on summary prosecution.
 
 (3) Every reference in any enactment to a bill of indictment, or to the preferring or filing of a bill of indictment before the grand jury, or to the filing or finding of an indictment by the grand jury, or to an indictment found, or any other similar expression, shall be read as a reference to an indictment or, as the case may require, to the filing of an indictment in the High Court or in a District Court (as the case may require), or to an indictment filed.
 
 <details><summary>Amendment history</summary>
 
-- Section 411(3): amended, on 1 May 1985, by section 24 of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
 - Section 411(3): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
+- Section 411(3): amended, on 1 May 1985, by section 24 of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
+- Section 411(3): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -11046,9 +11253,9 @@ shall, unless the context otherwise requires, be read as a reference to a crime 
 
 #### 412 Repeals and savings
 
-(1) As from the commencement of this Act the enactments specified in [Schedule 4](#DLM332442) to this Act shall cease to have effect as part of the law of New Zealand.
+(1) As from the commencement of this Act the enactments specified in [Schedule 4](#DLM332442) shall cease to have effect as part of the law of New Zealand.
 
-(2) The enactments specified in [Schedule 5](#DLM332444) to this Act are hereby repealed.
+(2) The enactments specified in [Schedule 5](#DLM332444) are hereby repealed.
 
 <a id="DLM1402155"></a>
 
@@ -11103,9 +11310,9 @@ If [sections 413](#DLM1402155) and [414](#DLM1402156) are inconsistent with any 
 
 <a id="DLM332404"></a>
 
-## Schedule 1 Carrying out sentence of death
+## Schedule 1 Carrying out of sentence of death
 
-[Section 14(4)](#DLM328059)
+[s 14(4)](#DLM328059)
 
 <details><summary>Amendment history</summary>
 
@@ -11117,13 +11324,11 @@ If [sections 413](#DLM1402155) and [414](#DLM1402156) are inconsistent with any 
 
 ## Schedule 2 Forms
 
-[Section 321](#DLM331286)
-
 <a id="DLM332407"></a>
 
 ### 1 Certificate of execution of sentence of death
 
-Clause 4, [Schedule 1](#DLM332404)
+[Schedule 1 cl 4](#DLM332404)
 
 <details><summary>Amendment history</summary>
 
@@ -11135,7 +11340,7 @@ Clause 4, [Schedule 1](#DLM332404)
 
 ### 2 Declaration of execution of sentence of death
 
-Clause 5, [Schedule 1](#DLM332404)
+[Schedule 1 cl 5](#DLM332404)
 
 <details><summary>Amendment history</summary>
 
@@ -11145,19 +11350,31 @@ Clause 5, [Schedule 1](#DLM332404)
 
 <a id="DLM332411"></a>
 
-### 3 Request by accused person to be brought before the Court for sentence
+### 3 Request by accused person to be brought before the court for sentence
 
-s [321](#DLM331286)
+[s 321](#DLM331286)
 
-![Image](43-crimes-act-1961/act_nzl_pub.1961_043_end_sch.second_frm.3_gph.640_v1.jpg) I, AB, having been committed to the High Court \[or to a District Court at ..........\] for trial on a charge of.........., now desire, of my own free will, to plead guilty to that charge, and hereby request that I be brought before that Court as soon as practicable in order that I may plead guilty to that charge and be sentenced accordingly. My full address \[If not in custody\] is............................... A B The above written request was signed before me, after having been read over by me to the accused person this ............ day of ................... 19 ......., at......................... J S, Justice of the Peace, \[Community Magistrate,\] \[or Registrar of \[District Court Judge\]'s Court (not being a constable)\].
+I, AB, having been committed to the High Court \[*or* to a District Court at  \_\_\_\_ \] for trial on a charge of  \_\_\_\_ , now desire, of my own free will, to plead guilty to that charge, and hereby request that I be brought before that court as soon as practicable in order that I may plead guilty to that charge and be sentenced accordingly.
+
+My full address \[*if not in custody*\] is  \_\_\_\_
+
+|  |
+| --- |
+| AB |
+
+The above written request was signed before me, after having been read over by me to the accused person this  \_\_\_\_  day of  \_\_\_\_ , 19 \_\_\_\_  at  \_\_\_\_
+
+|  |
+| --- |
+| JS, Justice of the Peace, Community<br>Magistrate, \[*or* Registrar of District<br>Court (not being a constable)\]. |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 3 heading: amended, on 1 May 1981, by section 25(a) of the Crimes Amendment (No 2) Act 1980 (1980 No 85).
-- Schedule 2 form 3: amended, on 1 May 1981, by section 25(b) of the Crimes Amendment (No 2) Act 1980 (1980 No 85).
-- Schedule 2 form 3: amended, on 1 May 1981, by section 25(c) of the Crimes Amendment (No 2) Act 1980 (1980 No 85).
+- Schedule 2 form 3 heading: amended, on 1 May 1981, by section 25(1)(a) of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
 - Schedule 2 form 3: amended, on 30 June 1998, by [section 8](../1998/79-crimes-amendment-act-no-2-1998.md#DLM428127) of the Crimes Amendment Act (No 2) 1998 (1998 No 79).
-- Schedule 2 form 3: amended, on 1 April 1980, pursuant to [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Schedule 2 form 3: amended, on 1 May 1981, by section 25(1)(b) of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
+- Schedule 2 form 3: amended, on 1 May 1981, by section 25(1)(c) of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
+- Schedule 2 form 3: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -11165,14 +11382,40 @@ s [321](#DLM331286)
 
 ### 4 Indictment
 
-ss [328](#DLM331410), [340](#DLM331428)
+[ss 328](#DLM331410), [340](#DLM331428)
 
-![Image](43-crimes-act-1961/act_nzl_pub.1961_043_end_sch.second_frm.4_gph.642_v1.jpg) \[Heading\] In the High Court \[or District Court\] at \[Name of place where indictment is filed\]. THE Attorney-General \[or The Solicitor-General or The Crown Solicitor at ............. or The informant AB\] charges that.................... \[Where there are more counts than one, add at the beginning of each count: The said .................. further charges that ................ .\] Charge Examples of the Manner of Stating Offences (a) A murdered B at ............., on .............................. . (b) A stole a sack of flour from a ship called the .................., at ................ on ......................... . (c) A obtained by false pretences from B a motorcar a ............., on ............................... . (d) A committed perjury with intent to procure the conviction of B for an offence punishable with imprisonment for 3 years or upwards, namely, robbery, by swearing on the trial of B for the robbery of C at the sittings of the .................. Court held at................on the.....................day of................19......: First, that he, A, saw B at..............on the..........day of ...............; secondly, that B asked A to lend B money on a watch belonging to C; thirdly, etc. Or, (e) A committed perjury on the trial of B at a sitting of the ......... Court held at ................. on ..............., for an assault alleged to have been committed by B on C at............on the...............day of..................,by swearing to the effect that B could not have been at ............. at the time of the alleged assault, inasmuch as A had seen him at that time in ................ (f) A, with intent to cause grievous bodily harm to B, \[or with intent to avoid the arrest of A, or C\], injured \[or caused grievous bodily harm to\] B \[or D\]. (g) A, with intent to injure or endanger the safety of persons on a railway, did an unlawful act in respect of an engine, a tender, and certain carriages on the railway at ..............., on .............., by \[Describe with so much detail as is sufficient to give the accused reasonable information as to the acts or omissions relied on against him, and to identify the transaction\].
+\[*Heading*\]
+
+In the High Court \[*or* District Court\] at \[*name of place where indictment is filed*\].
+
+The Attorney-General \[*or* The Solicitor-General *or* The Crown Solicitor at  \_\_\_\_  *or* The informant AB\] charges that  \_\_\_\_
+
+\[*Where there are more counts than 1, add at the beginning of each count:*
+
+The said  \_\_\_\_  further charges that  \_\_\_\_ \]
+
+###### *Charge* *Examples of the manner of stating offences*
+
+- (a) A murdered B at  \_\_\_\_ , on  \_\_\_\_
+- (b) A stole a sack of flour from a ship called the “ \_\_\_\_ ”, at  \_\_\_\_  on  \_\_\_\_
+- (c) A obtained by false pretences from B a motorcar, at  \_\_\_\_ , on  \_\_\_\_
+- (d) A committed perjury with intent to procure the conviction of B for an offence punishable with imprisonment for 3 years or upwards, namely, robbery, by swearing on the trial of B for the robbery of C at the sittings of the  \_\_\_\_  Court held at  \_\_\_\_  on the  \_\_\_\_  day of  \_\_\_\_  19 \_\_\_\_ :
+
+  First, that he, A, saw B at  \_\_\_\_  on the  \_\_\_\_  day of  \_\_\_\_ ; secondly, that B asked A to lend B money on a watch belonging to C; thirdly, etc.
+
+|  |
+| --- |
+| *Or*, |
+
+- (e) A committed perjury on the trial of B at a sitting of the  \_\_\_\_  Court held at  \_\_\_\_  on  \_\_\_\_ , for an assault alleged to have been committed by B on C at  \_\_\_\_  on the  \_\_\_\_  day of  \_\_\_\_  by swearing to the effect that B could not have been at  \_\_\_\_  at the time of the alleged assault, inasmuch as A, had seen him at that time in  \_\_\_\_
+- (f) A, with intent to cause grievous bodily harm to B, \[*or* with intent to avoid the arrest of A, *or* C\], injured \[*or* caused grievous bodily harm to\] B \[*or* D\].
+- (g) A, with intent to injure or endanger the safety of persons on a railway, did an unlawful act in respect of an engine, a tender, and certain carriages on the railway at  \_\_\_\_ , on  \_\_\_\_ , by \[*describe with so much detail as is sufficient to give the accused reasonable information as to the acts or omissions relied on against him, and to identify the transaction*\].
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 4: amended, on 1 May 1981, by section 25(2) of the Crimes Amendment (No 2) Act 1980 (1980 No 85).
 - Schedule 2 form 4: amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
+- Schedule 2 form 4: amended, on 1 May 1981, by section 25(2) of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
+- Schedule 2 form 4: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -11180,7 +11423,7 @@ ss [328](#DLM331410), [340](#DLM331428)
 
 ### 5 Challenge to array
 
-[Section 362(2)](#DLM331732)
+[s 362(2)](#DLM331732)
 
 <details><summary>Amendment history</summary>
 
@@ -11192,7 +11435,7 @@ ss [328](#DLM331410), [340](#DLM331428)
 
 ### 6 Challenge for cause
 
-[Section 363(2)](#DLM331734)
+[s 363(3)](#DLM331734)
 
 <details><summary>Amendment history</summary>
 
@@ -11204,186 +11447,1073 @@ ss [328](#DLM331410), [340](#DLM331428)
 
 ## Schedule 3 Enactments amended
 
-s [411(1)](#DLM332400)
+[s 411(1)](#DLM332400)
 
-| Title of Act | Amendment |
-| --- | --- |
-| 1954, No 50—The Criminal Justice Act 1954 (1957 Reprint, Vol 3, p 455) | The amendment specified has been incorporated in the reprinted Criminal Justice Act 1954 (1979, RS Vol 1). |
-| 1908, No 90—The Juries Act 1908 (1957 Reprint, Vol 6, p 745). | The amendments specified have been incorporated in the reprinted Juries Act 1908 (1979, RS Vol 3). |
-| 1955, No 101—The Law Practitioners Act 1955 (1957 Reprint, Vol 7, p 768) | The amendment specified has been incorporated in the reprinted Law Practitioners Act 1955 (1968, Vol 2, p 1646). |
-| 1908, No 127—The Naval and Victualling Stores Act 1908 (1957 Reprint, Vol 10, p 892) | By omitting from section 4 the words “and with or without solitary confinement”. |
-| 1958, No 42—The New Zealand Society of Accountants Act 1958 | By omitting from paragraph (a) of subsection (1) of section 24 the words “section two hundred and thirty-seven of the Crimes Act 1908”, and substituting the words “section 2 of the Crimes Act 1961”. |
-| 1953, No 64—The [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) (1957 Reprint, Vol 11, p 596) | By omitting from paragraph (a) of subsection (1) of section 102 the words “as defined by section two hundred and thirty-seven of the Crimes Act 1908”, and substituting the words “within the meaning of section 2 of the Crimes Act 1961”. |
-| 1958, No 109—The [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) | The amendment specified has been incorporated in the reprinted [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) (1979, RS Vol 4). |
-| 1952, No 43—The Police Offences Amendment Act (No 2) 1952 (1957 Reprint, Vol 12, p 52) | The amendment specified has been incorporated in the reprinted Police Offences Act 1927 (1973,Vol 2, p 1627). |
-| 1952, No 49—The Shipping and Seamen Act 1952 (1957 Reprint, Vol 14, p 313) | The amendment specified has been incorporated in the reprinted Shipping and Seamen Act 1952 (1979, RS Vol 4). |
-| 1957, No 87—The [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (1957 Reprint, Vol 15, pp 375, 376) | The amendments specified have been incorporated in the reprinted [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (1975, Vol 4). |
+<a id="DLM2052745"></a>
 
-<details><summary>Amendment history</summary>
+#### Companies Act 1955 (1955 No 63) (1957 Reprint, Vol 2, p 394)
 
-- Schedule 3 Companies Act 1955: repealed, on 1 September 1983, by [section 71(14)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 (1978 No 103).
-- Schedule 3 Crimes Act 1961 section 21: repealed, on 18 October 1963, by section 2(5)(a) of the Criminal Justice Amendment Act 1963 (1963 No 35).
-- Schedule 3 Crimes Act 1961 section 24: repealed, on 1 January 1968, by section 5(4)(c) of the Criminal Justice Amendment Act 1967 (1967 No 48).
-- Schedule 3 Defamation Act 1954: repealed, on 1 February 1993, by [section 56(2)](../1992/105-defamation-act-1992.md#DLM281277) of the Defamation Act 1992 (1992 No 105).
-- Schedule 3 Divorce and Matrimonial Causes Act 1928: repealed, on 1 January 1965, by section 90(1) of the Matrimonial Proceedings Act 1963 (1963 No 71).
-- Schedule 3 Evidence Act 1908: repealed, on 5 December 1962, by section 2(4)(b) of the Evidence Amendment Act 1962 (1962 No 34).
-- Schedule 3 Married Women's Property Act 1952: repealed, on 23 October 1963, by section 9(2)(e) of the Matrimonial Property Act 1963 (1963 No 72).
-- Schedule 3 Master and Apprentice Act 1908: repealed, on 24 November 1967, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/159-finance-act-no-2-1967.md) of the Finance Act (No 2) 1967 (1967 No 159).
-- Schedule 3 Motor Vehicles Dealers Act 1958: repealed, on 6 February 1976, by section 149 of the Motor Vehicles Dealers Act 1975 (1975 No 127).
-- Schedule 3 New Zealand Army Act 1950: repealed, on 1 December 1983, by [section 208(2)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) of the Armed Forces Discipline Act 1971 (1971 No 53).
-- Schedule 3 Police Offences Act 1927 section 47: repealed, on 1 January 1968, by section 2(2) of the Police Offences Amendment Act 1967 (1967 No 154).
-- Schedule 3 Police Offences Act 1927: repealed, on 14 December 1976, by section 4(2)(c) of the Police Offences Amendment Act 1976 (1976 No 157).
-- Schedule 3 Royal New Zealand Air Force Act 1950: repealed, on 1 December 1983, by [section 208(2)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) of the Armed Forces Discipline Act 1971 (1971 No 53).
+*Amendment(s) incorporated in the Act(s).*
 
-</details>
+<a id="DLM2052746"></a>
+
+#### Criminal Justice Act 1954 (1954 No 50) (1957 Reprint, Vol 3, p 455)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052747"></a>
+
+#### Defamation Act 1954 (1954 No 46) (1957 Reprint, Vol 3, p 868)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052748"></a>
+
+#### Divorce and Matrimonial Causes Act 1928 (1928 No 16) (1957 Reprint, Vol 4, p 240)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052749"></a>
+
+#### Evidence Act 1908 (1908 No 56) (1957 Reprint, Vol 4, p 693)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md).*
+
+<a id="DLM2052750"></a>
+
+#### Juries Act 1908 (1908 No 90) (1957 Reprint, Vol 6, p 745)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052751"></a>
+
+#### Law Practitioners Act 1955 (1955 No 101) (1957 Reprint, Vol 7, p 768)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052752"></a>
+
+#### Married Women's Property Act 1952 (1952 No 53) (1957 Reprint, Vol 9, p 399)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052753"></a>
+
+#### Master and Apprentice Act 1908 (1908 No 115) (1957 Reprint, Vol 9, p 415)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052754"></a>
+
+#### Motor-Vehicle Dealers Act 1958 (1958 No 112)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052755"></a>
+
+#### Naval and Victualling Stores Act 1908 (1908 No 127) (1957 Reprint, Vol 10, p 892)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052756"></a>
+
+#### New Zealand Army Act 1950 (1950 No 39) (1957 Reprint, Vol 11, p 1)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052757"></a>
+
+#### New Zealand Society of Accountants Act 1958 (1958 No 42)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052758"></a>
+
+#### Patents Act 1953 (1953 No 64)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md).*
+
+<a id="DLM2052759"></a>
+
+#### Police Act 1958 (1958 No 109)
+
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md).*
+
+<a id="DLM2052760"></a>
+
+#### Police Offences Act 1927 (1927 No 35) (1957 Reprint, Vol 12, p 1)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052761"></a>
+
+#### Police Offences Amendment Act (No 2) 1952 (1952 No 43) (1957 Reprint, Vol 12, p 52)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052762"></a>
+
+#### Royal New Zealand Air Force Act 1950 (1950 No 40) (1957 Reprint, Vol 13, p 455)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052763"></a>
+
+#### Shipping and Seamen Act 1952 (1952 No 49) (1957 Reprint, Vol 14, p 313)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052764"></a>
+
+#### Summary Proceedings Act 1957 (1957 No 87)
+
+*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM313550).*
 
 <a id="DLM332442"></a>
 
 ## Schedule 4 United Kingdom enactments ceasing to have effect in New Zealand
 
-s [412(1)](#DLM332403)
+[s 412(1)](#DLM332403)
 
-|  |  |
-| --- | --- |
-| 3 Edw 1, ch 25 | Champerty by the King's officers. |
-| 3 Edw 1, ch 26 | Extortion by the King's officers. |
-| 3 Edw 1, ch 28 | Maintenance by officers of Courts. |
-| 3 Edw 1, ch 29 | Deceits by pleaders. |
-| 13 Edw 1, ch 34 | Elopement with adulterer. Taking away of a nun. |
-| 13 Edw 1, ch 35 | Punishment of him that taketh away a ward. |
-| 13 Edw 1, ch 49 | Purchasing title of lands in suit. |
-| 28 Edw 1, ch 11 | Champerty prohibited. |
-| 33 Edw 1 | An ordinance concerning conspirators (1305). |
-| Date uncertain | Statute concerning conspirators. |
-| Date uncertain | Of the chattels of felons. |
-| 2 Edw 3, ch 3 | Riding or going armed in affray of the peace. |
-| 25 Edw 3, stat 5, ch 2 | The Treason Act 1351. |
-| 27 Edw 3, stat 1, ch 2 | Pardon of felony. |
-| 34 Edw 3, ch 12 | Seizure of lands on surmise of treason in dead persons. |
-| 1 Rich 2, ch 4 | Penalties for maintenance. |
-| 5 Rich 2, stat 1, ch 7 | The Forcible Entry Act 1381. |
-| 7 Rich 2, ch 15 | Statutes against maintenance and embracery confirmed. |
-| 13 Rich 2, stat 2, ch 1 | No pardon for murder, etc, unless offence specified. |
-| 15 Rich 2, ch 2 | Statutes concerning forcible entries and riots confirmed. |
-| 16 Rich 2, ch 6 | Amendment of 13 Rich 2, stat 2, ch 1. |
-| 17 Rich 2, ch 8 | Riots prohibited and sheriffs required to suppress them. |
-| 13 Hen 4, ch 7 | Justices of Peace and sheriffs shall arrest all rioters, etc. |
-| 2 Hen 5, stat 1, ch 8 | Commissions to inquire of riot, etc. |
-| 8 Hen 6, ch 9 | The Forcible Entry Act 1429. |
-| 11 Hen 7, ch 1 | An Act that no person going with the King to the wars shall be attaint of treason. |
-| 26 Hen 8, ch 13 | An Act whereby offences be made high treason. |
-| 28 Hen 8, ch 7 | Succession to the Crown. |
-| 32 Hen 8, ch 9 | Against maintenance and embracery, etc. |
-| 33 Hen 8, ch 20 | An Act for due process to be had in high treason, etc. |
-| 35 Hen 8, ch 2 | An Act concerning the trial of treasons committed out of the King's Majesty's Dominions. |
-| 5 & 6 Edw 6, ch 16 | The Sale of Offices Act 1551. |
-| 1 Mar, Sess 1, ch 1 | An Act repealing certain treasons, felonies, and praemunire. |
-| 1 & 2 Phil & Mar, ch 10 | An Act whereby certain offences be made treasons; etc. |
-| 18 Eliz 1, ch 5 | An Act to redress disorders in common informers upon penal laws. |
-| 31 Eliz 1, ch 11 | The Forcible Entry Act 1588. |
-| 21 Jas 1, ch 4 | An Act for the ease of the subject concerning the information upon penal statutes. |
-| 21 Jas 1, ch 15 | The Forcible Entry Act 1623. |
-| 22 & 23 Chas 2, ch 22 | Fines and forfeitures to the Crown. |
-| 10 Will 3, ch 12 | An Act for the better apprehending, prosecuting, and punishing of felons that commit burglary, housebreaking, or robbery, etc. |
-| 10 Will 3, ch 23 | An Act for suppressing of lotteries. |
-| 11 Will 3, ch 7 | An Act for the more effectual suppression of piracy. |
-| 1 Anne, stat 2, ch 21 | The Treason Act 1702. |
-| 6 Anne, ch 41 | The Succession to the Crown Act 1707: Sections 1 and 3. |
-| 7 Anne, ch 12 | The Diplomatic Privileges Act 1708: Section 4. |
-| 7 Anne, ch 21 | The Treason Act 1708. |
-| 9 Anne, ch 6 | The Lotteries Act 1710. |
-| 8 Geo 1, ch 2 | The Lotteries Act 1721. |
-| 9 Geo 1, ch 19 | The Lotteries Act 1722. |
-| 6 Geo 2, ch 35 | The Lotteries Act 1732. |
-| 9 Geo 2, ch 5 | The Witchcraft Act 1735. |
-| 16 Geo 2, ch 31 | The Prison (Escape) Act 1742. |
-| 18 Geo 2, ch 30 | The Piracy Act 1744. |
-| 19 Geo 2, ch 21 | The Profane Oaths Act 1945. |
-| 5 Geo 3, ch 21 | An Act for the better regulating of trials in cases of high treason under the statute of 25 Edw 3. |
-| 6 Geo 3, ch 53 | The Treason Act 1766. |
-| 30 Geo 3, ch 48 | The Treason Act 1790. |
-| 32 Geo 3, ch 56 | The Servants' Characters Act 1792. |
-| 46 Geo 3, ch 148 | The Lotteries Act 1806. |
-| 49 Geo 3, ch 126 | The Sale of Offices Act 1809: Sections 3 to 8. |
-| 52 Geo 3, ch 156 | The Prisoners of War (Escape) Act 1812. |
-| 54 Geo 3, ch 145 | The Corruption of Blood Act 1814. |
-| 56 Geo 3, ch 138 | The Pillory Abolition Act 1816. |
-| 57 Geo 3, ch 53 | The Murders Abroad Act 1817. |
-| 60 Geo 3 & 1 Geo 4, ch 1 | The Unlawful Drilling Act 1819. |
-| 1 Geo 4, ch 57 | The Whipping Act 1820. |
-| 4 Geo 4, ch 48 | The Judgment of Death Act 1823. |
-| 4 Geo 4, ch 60 | The Lotteries Act 1823. |
-| 5 Geo 4, ch 113 | The Slave Trade Act 1824. |
-| 6 Geo 4, ch 50 | The Juries Act 1825: Section 21. |
-| 6 Geo 4, ch 69 | The Transportation Act 1825. |
-| 7 & 8 Geo 4, ch 28 | The Criminal Law Act 1827. |
-| 9 Geo 4, ch 32 | The Civil Rights of Convicts Act 1828. |
-| 6 & 7 Will 4, ch 66 | The Lotteries Act 1836. |
-| 6 & 7 Will 4, ch 111 | The Previous Convictions Act 1836. |
-| 6 & 7 Will 4, ch 114 | The Trials for Felony Act 1836. |
-| 7 Will 4 & 1 Vict, ch 91 | The Punishment of Offences Act 1837. |
-| 5 & 6 Vict, ch 51 | The Treason Act 1842. |
-| 6 & 7 Vict, ch 98 | The Slave Trade Act 1843. |
-| 11 & 12 Vict, ch 12 | The Treason Felony Act 1848. |
-| 13 & 14 Vict, ch 26 | The Piracy Act 1850: Section 6. |
-| 16 & 17 Vict, ch 48 | The Coinage (Colonial Offences) Act 1853. |
-| 33 & 34 Vict, ch 10 | The Coinage Act 1870: Section 5. |
-| 33 & 34 Vict, ch 90 | The Foreign Enlistment Act 1870. |
-| 35 & 36 Vict, ch 19 | The Pacific Islanders Protection Act 1872. |
-| 36 & 37 Vict, ch 88 | The Slave Trade Act 1873: Sections 22 and 26. |
-| 38 & 39 Vict, ch 51 | The Pacific Islanders Protection Amendment Act 1875. |
-| 47 & 48 Vict, ch 31 | The Colonial Prisoners Removal Act 1884: Subsection (2) of section 9. |
-| 53 & 54 Vict, ch 37 | The Foreign Jurisdiction Act 1890: Section 6. |
+<a id="DLM2052765"></a>
+
+#### Against maintenance and embracery, etc, 32 Hen 8, c 9
+
+<a id="DLM2052766"></a>
+
+#### Amendment of 13 Rich 2, stat 2, c 1, 16 Rich 2, c 6
+
+<a id="DLM2052767"></a>
+
+#### An Act concerning the trial of treasons committed out of the King's Majesty's Dominions, 35 Hen 8, c 2
+
+<a id="DLM2052768"></a>
+
+#### An Act for due process to be had in high treason, etc, 33 Hen 8, c 20
+
+<a id="DLM2052769"></a>
+
+#### An Act for suppressing of lotteries, 10 Will 3, c 23
+
+<a id="DLM2052770"></a>
+
+#### An Act for the better apprehending, prosecuting, and punishing of felons that commit burglary, housebreaking, or robbery, etc, 10 Will 3, c 12
+
+<a id="DLM2052771"></a>
+
+#### An Act for the better regulating of trials in cases of high treason under the statute of 25 Edw 3, 5 Geo 3, c 21
+
+<a id="DLM2052772"></a>
+
+#### An Act for the ease of the subject concerning the informations upon penal statutes, 21 Jas 1, c 4
+
+<a id="DLM2052773"></a>
+
+#### An Act for the more effectual suppression of piracy, 11 Will 3, c 7
+
+<a id="DLM2052774"></a>
+
+#### An Act repealing certain treasons, felonies, and praemunire, 1 Mar, Sess 1, c 1
+
+<a id="DLM2052775"></a>
+
+#### An Act that no person going with the King to the wars shall be attaint of treason, 11 Hen 7, c 1
+
+<a id="DLM2052776"></a>
+
+#### An Act to redress disorders in common informers upon penal laws, 18 Eliz 1, c 5
+
+<a id="DLM2052777"></a>
+
+#### An Act whereby certain offences be made treasons; etc, 1 & 2 Phil & Mar, c 10
+
+<a id="DLM2052778"></a>
+
+#### An Act whereby offences be made high treason, 26 Hen 8, c 13
+
+<a id="DLM2056600"></a>
+
+#### An ordinance concerning conspirators (1305), 33 Edw 1
+
+<a id="DLM2052779"></a>
+
+#### Champerty by the King's officers, 3 Edw 1, c 25
+
+<a id="DLM2052780"></a>
+
+#### Champerty prohibited, 28 Edw 1, c 11
+
+<a id="DLM2052781"></a>
+
+#### Civil Rights of Convicts Act 1828, 9 Geo 4, c 32
+
+<a id="DLM2052782"></a>
+
+#### Coinage Act 1870, 33 & 34 Vict, c 10
+
+Section 5.
+
+<a id="DLM2052783"></a>
+
+#### Coinage (Colonial Offences) Act 1853, 16 & 17 Vict, c 48
+
+<a id="DLM2052784"></a>
+
+#### Colonial Prisoners Removal Act 1884, 47 & 48 Vict, c 31
+
+Subsection (2) of section 9.
+
+<a id="DLM2052785"></a>
+
+#### Commissions to inquire of riot, etc, 2 Hen 5, stat 1, c 8
+
+<a id="DLM2052786"></a>
+
+#### Corruption of Blood Act 1814, 54 Geo 3, c 145
+
+<a id="DLM2052787"></a>
+
+#### Criminal Law Act 1827, 7 & 8 Geo 4, c 28
+
+<a id="DLM2052788"></a>
+
+#### Deceits by pleaders, 3 Edw 1, c 29
+
+<a id="DLM2052789"></a>
+
+#### Diplomatic Privileges Act 1708, 7 Anne, c 12
+
+Section 4.
+
+<a id="DLM2052790"></a>
+
+#### Elopement with adulterer. Taking away of a nun, 13 Edw 1, c 34
+
+<a id="DLM2052791"></a>
+
+#### Extortion by the King's officers, 3 Edw 1, c 26
+
+<a id="DLM2052792"></a>
+
+#### Fines and forfeitures to the Crown, 22 & 23 Chas 2, c 22
+
+<a id="DLM2052793"></a>
+
+#### Forcible Entry Act 1381, 5 Rich 2, stat 1, c 7
+
+<a id="DLM2052794"></a>
+
+#### Forcible Entry Act 1429, 8 Hen 6, c 9
+
+<a id="DLM2052795"></a>
+
+#### Forcible Entry Act 1588, 31 Eliz 1, c 11
+
+<a id="DLM2052796"></a>
+
+#### Forcible Entry Act 1623, 21 Jas 1, c 15
+
+<a id="DLM2052797"></a>
+
+#### Foreign Enlistment Act 1870, 33 & 34 Vict, c 90
+
+<a id="DLM2052798"></a>
+
+#### Foreign Jurisdiction Act 1890, 53 & 54 Vict, c 37
+
+Section 6.
+
+<a id="DLM2052799"></a>
+
+#### Judgment of Death Act 1823, 4 Geo 4, c 48
+
+<a id="DLM2052800"></a>
+
+#### Juries Act 1825, 6 Geo 4, c 50
+
+Section 21.
+
+<a id="DLM2052801"></a>
+
+#### Justices of Peace and sheriffs shall arrest all rioters, etc, 13 Hen 4, c 7
+
+<a id="DLM2052802"></a>
+
+#### Lotteries Act 1710, 9 Anne, c 6
+
+<a id="DLM2052803"></a>
+
+#### Lotteries Act 1721, 8 Geo 1, c 2
+
+<a id="DLM2052804"></a>
+
+#### Lotteries Act 1722, 9 Geo 1, c 19
+
+<a id="DLM2052805"></a>
+
+#### Lotteries Act 1732, 6 Geo 2, c 35
+
+<a id="DLM2052806"></a>
+
+#### Lotteries Act 1806, 46 Geo 3, c 148
+
+<a id="DLM2052807"></a>
+
+#### Lotteries Act 1823, 4 Geo 4, c 60
+
+<a id="DLM2052808"></a>
+
+#### Lotteries Act 1836, 6 & 7 Will 4, c 66
+
+<a id="DLM2052809"></a>
+
+#### Maintenance by officers of Courts, 3 Edw 1, c 28
+
+<a id="DLM2052810"></a>
+
+#### Murders Abroad Act 1817, 57 Geo 3, c 53
+
+<a id="DLM2052811"></a>
+
+#### No pardon for murder, etc, unless offence specified, 13 Rich 2, stat 2, c 1
+
+<a id="DLM2052812"></a>
+
+#### Of the chattels of felons, Date uncertain
+
+<a id="DLM2052813"></a>
+
+#### Pacific Islanders Protection Act 1872, 35 & 36 Vict, c 19
+
+<a id="DLM2052814"></a>
+
+#### Pacific Islanders Protection Amendment Act 1875, 38 & 39 Vict, c 51
+
+<a id="DLM2052815"></a>
+
+#### Pardon of felony, 27 Edw 3, stat 1, c 2
+
+<a id="DLM2052816"></a>
+
+#### Penalties for maintenance, 1 Rich 2, c 4
+
+<a id="DLM2052817"></a>
+
+#### Pillory Abolition Act 1816, 56 Geo 3, c 138
+
+<a id="DLM2052818"></a>
+
+#### Piracy Act 1744, 18 Geo 2, c 30
+
+<a id="DLM2052819"></a>
+
+#### Piracy Act 1850, 13 & 14 Vict, c 26
+
+Section 6.
+
+<a id="DLM2052820"></a>
+
+#### Previous Convictions Act 1836, 6 & 7 Will 4, c 111
+
+<a id="DLM2052821"></a>
+
+#### Prison (Escape) Act 1742, 16 Geo 2, c 31
+
+<a id="DLM2052822"></a>
+
+#### Prisoners of War (Escape) Act 1812, 52 Geo 3, c 156
+
+<a id="DLM2052823"></a>
+
+#### Profane Oaths Act 1745, 19 Geo 2, c 21
+
+<a id="DLM2052824"></a>
+
+#### Punishment of him that taketh away a ward, 13 Edw 1, c 35
+
+<a id="DLM2052825"></a>
+
+#### Punishment of Offences Act 1837, 7 Will 4 & 1 Vict, c 91
+
+<a id="DLM2052826"></a>
+
+#### Purchasing title of lands in suit, 13 Edw 1, c 49
+
+<a id="DLM2052827"></a>
+
+#### Riding or going armed in affray of the peace, 2 Edw 3, c 3
+
+<a id="DLM2052828"></a>
+
+#### Riots prohibited and sheriffs required to suppress them, 17 Rich 2, c 8
+
+<a id="DLM2052829"></a>
+
+#### Sale of Offices Act 1551, 5 & 6 Edw 6, c 16
+
+<a id="DLM2052830"></a>
+
+#### Sale of Offices Act 1809, 49 Geo 3, c 126
+
+Sections 3 to 8.
+
+<a id="DLM2052831"></a>
+
+#### Seizure of lands on surmise of treason in dead persons, 34 Edw 3, c 12
+
+<a id="DLM2052832"></a>
+
+#### Servants' Characters Act 1792, 32 Geo 3, c 56
+
+<a id="DLM2052833"></a>
+
+#### Slave Trade Act 1824, 5 Geo 4, c 113
+
+<a id="DLM2052834"></a>
+
+#### Slave Trade Act 1843, 6 & 7 Vict, c 98
+
+<a id="DLM2052835"></a>
+
+#### Slave Trade Act 1873, 36 & 37 Vict, c 88
+
+Sections 22 and 26.
+
+<a id="DLM2052836"></a>
+
+#### Statute concerning conspirators, Date uncertain
+
+<a id="DLM2052837"></a>
+
+#### Statutes against maintenance and embracery confirmed, 7 Rich 2, c 15
+
+<a id="DLM2052838"></a>
+
+#### Statutes concerning forcible entries and riots confirmed, 15 Rich 2, c 2
+
+<a id="DLM2052839"></a>
+
+#### Succession to the Crown, 28 Hen 8, c 7
+
+<a id="DLM2052840"></a>
+
+#### Succession to the Crown Act 1707, 6 Anne, c 41
+
+Sections 1 and 3.
+
+<a id="DLM2052841"></a>
+
+#### Transportation Act 1825, 6 Geo 4, c 69
+
+<a id="DLM2052842"></a>
+
+#### Treason Act 1351, 25 Edw 3, stat 5, c 2
+
+<a id="DLM2052843"></a>
+
+#### Treason Act 1702, 1 Anne, stat 2, c 21
+
+<a id="DLM2052844"></a>
+
+#### Treason Act 1708, 7 Anne, c 21
+
+<a id="DLM2052845"></a>
+
+#### Treason Act 1766, 6 Geo 3, c 53
+
+<a id="DLM2052846"></a>
+
+#### Treason Act 1790, 30 Geo 3, c 48
+
+<a id="DLM2052847"></a>
+
+#### Treason Act 1842, 5 & 6 Vict, c 51
+
+<a id="DLM2052848"></a>
+
+#### Treason Felony Act 1848, 11 & 12 Vict, c 12
+
+<a id="DLM2052849"></a>
+
+#### Trials for Felony Act 1836, 6 & 7 Will 4, c 114
+
+<a id="DLM2052850"></a>
+
+#### Unlawful Drilling Act 1819, 60 Geo 3 & 1 Geo 4, c 1
+
+<a id="DLM2052851"></a>
+
+#### Whipping Act 1820, 1 Geo 4, c 57
+
+<a id="DLM2052852"></a>
+
+#### Witchcraft Act 1735, 9 Geo 2, c 5
 
 <a id="DLM332444"></a>
 
 ## Schedule 5 New Zealand enactments repealed
 
-s [412(2)](#DLM332403)
+[s 412(2)](#DLM332403)
 
-- 1924, No 11—The Acts Interpretation Act 1924: Paragraph (i) of section 25. (1957 Reprint, Vol 1 p 18.)
-- 1950, No 81—The Capital Punishment Act 1950. (1957 Reprint, Vol 3, p 450.)
-- 1908, No 32—The Crimes Act 1908. (1957 Reprint, Vol 3, p 249.)
-- 1920, No 15—The Crimes Amendment Act 1920. (1957 Reprint, Vol 3, p 436.)
-- 1922, No 35—The Crimes Amendment Act 1922. (1957 Reprint, Vol 3, p 436.)
-- 1941, No 10—The Crimes Amendment Act 1941. (1957 Reprint, Vol 3, p 438.)
-- 1950, No 83—The Crimes Amendment Act 1950. (1957 Reprint, Vol 3, p 451.)
-- 1952, No 42—The Crimes Amendment Act 1952. (1957 Reprint, Vol 3, p 452.)
-- 1954, No 29—The Crimes Amendment Act 1954 (1957 Reprint, Vol 3, p 454.).
-- 1945, No 23—The Criminal Appeal Act 1945. (1957 Reprint, Vol 3, p 439.)
-- 1954, No 50—The Criminal Justice Act 1954: Subsection (3) of section 42, and subsection (1) and (2) of section 54. (1957 Reprint, Vol 3, pp 455.)
-- 1955, No 68—The Criminal Justice Amendment Act 1955: Section 3. (1957 Reprint, Vol 3, p 495.)
-- 1908, No 90—The Juries Act 1908: Sections 51 to 60, and section 97. (1957 Reprint, Vol 6, p 745.)
-- 1953, No 120—The Offences at Sea Act 1953. (1957 Reprint, Vol 3, p 453.)
-- 1954, No 51—The Penal Institutions Act 1954: So much of Schedule 1 as relates to the Crimes Act 1908. (1957 Reprint, Vol 11, p 690.)
-- 1927, No 35—The Police Offences Act 1927: Subsection (2) of section 3D, subsection (6) of section 6, and sections 32, 35, 38, 73, and 74, (1957 Reprint, Vol 12, p 1.)
-- 1952, No 43—The Police Offences Amendment Act (No 2) 1952: Sections 5, 7, and 11. (1957 Reprint, Vol 12, pp 51, 54, 80.)
-- 1956, No 57—The Police Offences Amendment Act 1956: Section 4. (1957 Reprint, Vol 12, p 82.)
-- 1958, No 87—The Police Offences Amendment Act 1958: Subsection (2) of section 2.
-- 1936, No 58—The Statutes Amendment Act 1936: [Sections 17](../1936/58-statutes-amendment-act-1936.md#DLM221364), [21](../1936/58-statutes-amendment-act-1936.md#DLM221368), [41](../1936/58-statutes-amendment-act-1936.md#DLM221390), [42](../1936/58-statutes-amendment-act-1936.md#DLM221391), and the Schedule. (1957 Reprint, Vol 2, pp 27, 46; Vol 3, pp 414, 415, 435, 437.)
-- 1937, No 38—The Statutes Amendment Act 1937: Section 5. (1957 Reprint, Vol 3, pp 412, 438.)
-- 1945, No 40—The Statutes Amendment Act 1945: [Section 37](../1945/40-statutes-amendment-act-1945.md#DLM239146). (1957 Reprint, Vol 6, pp 762, 799.)
-- 1946, No 40—The Statutes Amendment Act 1946: [Section 20](../1946/40-statutes-amendment-act-1946.md#DLM242179). (1957 Reprint, Vol 3, p 449.)
-- 1948, No 77—The Statutes Amendment Act 1948: [Section 8](../1948/77-statutes-amendment-act-1948.md#DLM255056). (1957 Reprint, Vol 3, p 450.)
-- 1957, No 87—The Summary Proceedings Act 1957: So much of [Schedule 3](../1957/87-summary-proceedings-act-1957.md#DLM314549) as relates to the Criminal Appeal Act 1945. (1957 Reprint, Vol 15, p 406).
+<a id="DLM2052853"></a>
 
-<details><summary>Amendment history</summary>
+#### Acts Interpretation Act 1924 (1924 No 11) (1957 Reprint, Vol 1, p 18)
 
-- Schedule 5 Infants Act 1908: repealed, on 19 December 1989, by [section 2(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/145-infants-act-repeal-act-1989.md) of the Infants Act Repeal Act 1989 (1989 No 145).
+*Amendment(s) incorporated in the Act(s).*
 
-</details>
+<a id="DLM2052854"></a>
+
+#### Capital Punishment Act 1950 (1950 No 81) (1957 Reprint, Vol 3, p 450)
+
+<a id="DLM2052855"></a>
+
+#### Crimes Act 1908 (1908 No 32) (1957 Reprint, Vol 3, p 249)
+
+<a id="DLM2052856"></a>
+
+#### Crimes Amendment Act 1920 (1920 No 15) (1957 Reprint, Vol 3, p 436)
+
+<a id="DLM2052857"></a>
+
+#### Crimes Amendment Act 1922 (1922 No 35) (1957 Reprint, Vol 3, p 436)
+
+<a id="DLM2052858"></a>
+
+#### Crimes Amendment Act 1941 (1941 No 10) (1957 Reprint, Vol 3, p 438)
+
+<a id="DLM2052859"></a>
+
+#### Crimes Amendment Act 1950 (1950 No 83) (1957 Reprint, Vol 3, p 451)
+
+<a id="DLM2052860"></a>
+
+#### Crimes Amendment Act 1952 (1952 No 42) (1957 Reprint, Vol 3, p 452)
+
+<a id="DLM2052861"></a>
+
+#### Crimes Amendment Act 1954 (1954 No 29) (1957 Reprint, Vol 3, p 454)
+
+<a id="DLM2052862"></a>
+
+#### Criminal Appeal Act 1945 (1945 No 23) (1957 Reprint, Vol 3, p 439)
+
+<a id="DLM2052863"></a>
+
+#### Criminal Justice Act 1954 (1954 No 50) (1957 Reprint, Vol 3, p 455)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052864"></a>
+
+#### Criminal Justice Amendment Act 1955 (1955 No 68) (1957 Reprint, Vol 3, p 495)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052865"></a>
+
+#### Indecent Publications Act 1910 (1910 No 19) (1957 Reprint, Vol 6, p 382)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052866"></a>
+
+#### Infants Act 1908 (1908 No 86) (1957 Reprint, Vol 6, p 598)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052867"></a>
+
+#### Juries Act 1908 (1908 No 90) (1957 Reprint, Vol 6, p 745)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052868"></a>
+
+#### Offences at Sea Act 1953 (1953 No 120) (1957 Reprint, Vol 3, p 453)
+
+<a id="DLM2052869"></a>
+
+#### Penal Institutions Act 1954 (1954 No 51) (1957 Reprint, Vol 11, p 690)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052870"></a>
+
+#### Police Offences Act 1927 (1927 No 35) (1957 Reprint, Vol 12, p 1)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052871"></a>
+
+#### Police Offences Amendment Act (No 2) 1952 (1952 No 43) (1957 Reprint, Vol 12, pp 51, 54, 80)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052872"></a>
+
+#### Police Offences Amendment Act 1956 (1956 No 57) (1957 Reprint, Vol 12, p 82)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052873"></a>
+
+#### Police Offences Amendment Act 1958 (1958 No 87)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052874"></a>
+
+#### Statutes Amendment Act 1936 (1936 No 58) (1957 Reprint, Vol 2, pp 27, 46; Vol 3, pp 414, 415, 435, 437)
+
+*Amendment(s) incorporated in the [Act(s)](../1936/58-statutes-amendment-act-1936.md#DLM221364).*
+
+<a id="DLM2052875"></a>
+
+#### Statutes Amendment Act 1937 (1937 No 38) (1957 Reprint, Vol 3, pp 412, 438)
+
+*Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2052876"></a>
+
+#### Statutes Amendment Act 1945 (1945 No 40) (1957 Reprint, Vol 6, pp 762, 799)
+
+*Amendment(s) incorporated in the [Act(s)](../1945/40-statutes-amendment-act-1945.md#DLM239146).*
+
+<a id="DLM2052877"></a>
+
+#### Statutes Amendment Act 1946 (1946 No 40) (1957 Reprint, Vol 3, p 449)
+
+*Amendment(s) incorporated in the [Act(s)](../1946/40-statutes-amendment-act-1946.md#DLM242179).*
+
+<a id="DLM2052878"></a>
+
+#### Statutes Amendment Act 1948 (1948 No 77) (1957 Reprint, Vol 3, p 450)
+
+*Amendment(s) incorporated in the [Act(s)](../1948/77-statutes-amendment-act-1948.md#DLM255056).*
+
+<a id="DLM2052879"></a>
+
+#### Summary Proceedings Act 1957 (1957 No 87) (1957 Reprint, Vol 15, p 406)
+
+*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314549).*
 
 <a id="DLM332446"></a>
 
 ## Schedule 6 Interception warrant
 
-s [312D(1)](#DLM330958)
+[s 312D(1)](#DLM330958)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6: repealed, on 1 February 1998, by [section 24](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418032) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Schedule 6: repealed, on 1 February 1998, by [section 24(1)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418032) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
 
 </details>
+
+**Crimes Amendment Act (No 2) 1979**
+
+1979-12-14
+
+14 December 1979
+
+<a id="DLM2046013"></a>
+
+#### 1 Short Title
+
+This Act may be cited as the Crimes Amendment Act (No 2) 1979, and shall be read together with and deemed part of the Crimes Act 1961 (hereinafter referred to as “the principal Act”).
+
+<a id="DLM2046015"></a>
+
+#### 2 New sections inserted
+
+(1) *Amendment(s) incorporated in the [Act(s)](#DLM331720).*
+
+(2) [Sections 361B](#DLM331722) and [361C](#DLM331729) of the principal Act (as inserted by subsection (1)) shall not apply in respect of any accused person who has been committed for trial before the commencement of this Act if the trial of the accused has commenced before the commencement of this Act; but, in respect of any accused person who has been committed for trial, and whose trial has not commenced before the commencement of this Act, the said provisions shall apply as if for the words “in which he is so committed” in subsection (1) of the said section 361B there were substituted the words “of the commencement of the Crimes Amendment Act (No 2) 1979”.
+
+**Crimes Amendment Act (No 3) 1985**
+
+1985-12-12
+
+see section 1(2)
+
+<a id="DLM2046021"></a>
+
+#### 1 Short Title and commencement
+
+(1) This Act may be cited as the Crimes Amendment Act (No 3) 1985, and shall be read together with and deemed part of the Crimes Act 1961 (hereinafter referred to as “the principal Act”).
+
+(2) This Act shall come into force on 1 February 1986.
+
+<a id="DLM2046023"></a>
+
+#### 6 Transitional provisions
+
+(1) No person shall be convicted of—
+
+- (a) sexual violation; or
+- (b) attempted sexual violation; or
+- (c) assault with intent to commit sexual violation; or
+- (d) an offence against [section 129A](#DLM329075) of the principal Act (inducing sexual connection by coercion); or
+- (e) an offence against [section 142A](#DLM329256) of that Act (compelling indecent act with animal); or
+- (f) being a party to the commission of any offence referred to in paragraphs (a) to (e); or
+- (g) conspiring with any person to commit any such offence,—
+
+in respect of any act done before 1 February 1986.
+
+(2) Every person who, but for the passing of this Act, could have been charged with any offence specified in subsection (3) in respect of any act done before 1 February 1986 may be charged with and convicted of such offence, and the relevant provisions of the principal Act shall continue to apply, as if [sections 2](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87389) and [4](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87392) had not been passed.
+
+(3) Subsection (2) applies to the following offences:
+
+- (a) rape:
+- (b) attempted rape:
+- (c) assault with intent to commit rape:
+- (d) being a party to the commission of any offence referred to in paragraphs (a) to (c):
+- (e) conspiring with any person to commit any such offence.
+
+(4) Notwithstanding anything in [section 1(2)](#DLM2046021) or in subsection (2), where the trial of any person for an offence specified in subsection (3) commences on or after the 28th day after the date on which this Act receives the Governor-General's assent, the provisions of [section 375A](#DLM331778) of the principal Act (as inserted by [section 5](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87393) of this Act) shall apply with all necessary modifications.
+
+**Crimes Amendment Act (No 2) 1989**
+
+1989-11-13
+
+see section 1(2)
+
+<a id="DLM2046037"></a>
+
+#### 1 Short Title and commencement
+
+(1) This Act may be cited as the Crimes Amendment Act (No 2) 1989, and shall be read together with and deemed part of the Crimes Act 1961 (hereinafter referred to as “the principal Act”).
+
+(2) This Act shall come into force on 1 January 1990.
+
+<a id="DLM2046039"></a>
+
+#### 3 Transitional provision
+
+[Section 2](../1989/103-crimes-amendment-act-no-2-1989.md#DLM192803) of this Act shall not apply in respect of any hearing or trial that has commenced before the commencement of this Act; and in respect of any such trial, [section 375A](#DLM331778) of the principal Act (as originally enacted) shall continue to apply as if [section 2](../1989/103-crimes-amendment-act-no-2-1989.md#DLM192803) of this Act had not been enacted.
+
+**Crimes Amendment Act (No 2) 1995**
+
+1995-12-12
+
+see section 1(2)
+
+<a id="DLM2046061"></a>
+
+#### 1 Short Title and commencement
+
+(1) This Act may be cited as the Crimes Amendment Act (No 2) 1995, and shall be read together with and deemed part of the Crimes Act 1961 (hereinafter referred to as the principal Act).
+
+(2) This Act shall come into force on a date to be appointed by the Governor-General by Order in Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 1(2): Crimes Amendment Act (No 2) 1995 brought into force, on 1 March 1996, by [clause 2](../../../secondary-legislation/pco-drafted/1996/1-crimes-amendment-act-commencement-order-1996.md#DLM207764) of the Crimes Amendment Act Commencement Order 1996 (SR 1996/1).
+
+</details>
+
+<a id="DLM2046063"></a>
+
+#### 5 Savings provision relating to indictments
+
+Nothing in [section 3](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371233) applies to any indictment in respect of an accused committed for trial before the commencement of that section.
+
+<a id="DLM2046064"></a>
+
+#### 6 Transitional and savings provisions relating to power of District Court to order trial by Trial Judge alone
+
+(1) Nothing effected by [section 4](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of this Act in relation to [section 28D(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 or [section 168C](../1957/87-summary-proceedings-act-1957.md#DLM313546) of the Summary Proceedings Act 1957 or [section 361B(1)](#DLM331722) or [section 361C(2)(a)](#DLM331729) of the Crimes Act 1961 applies in relation to any accused committed for trial before the date of commencement of that section if the trial of the accused has commenced before that date.
+
+(2) Where the accused has been committed for trial before the date of commencement of [section 4](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of this Act, but the trial of the accused has not commenced before that date, [section 361B(1)](#DLM331722) of the Crimes Act 1961 (as amended by section 4 of this Act) shall, so far as it is applicable, apply as if for the words “date on which he is so committed” there were substituted the words “commencement of section 4 of the Crimes Amendment Act (No 2) 1995”.
+
+**Crimes (Bribery of Foreign Public Officials) Amendment Act 2001**
+
+2001-05-02
+
+see section 2
+
+<a id="DLM2046078"></a>
+
+#### 1 Title
+
+(1) This Act may be cited as the Crimes (Bribery of Foreign Public Officials) Amendment Act 2001.
+
+(2) In this Act, the Crimes Act 1961 is called “the principal Act”.
+
+<a id="DLM2046079"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="DLM2046080"></a>
+
+#### 3 Purpose
+
+The purpose of this Act is to implement the Convention on Combating Bribery of Foreign Public Officials in International Business Transactions.
+
+### Extradition of offenders
+
+<a id="DLM2046082"></a>
+
+#### 10 Crimes against sections 105C and 105D deemed to be included in extradition treaties
+
+(1) For the purposes of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) and any Order in Council in force under [section 15](../1999/55-extradition-act-1999.md#DLM26205) or [section 104](../1999/55-extradition-act-1999.md#DLM27321) of that Act, the crimes described in [sections 105C](#DLM328761) and [105D](#DLM328779) are deemed to be offences described in any extradition treaty concluded before the commencement of this section and for the time being in force between New Zealand and any foreign country that is a party to the Bribery Convention.
+
+(2) If subsection (1) deems a crime to be an offence described in an extradition treaty, a person whose surrender is sought under the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) in respect of an act that amounts to that crime is liable to be surrendered in accordance with the provisions of that Act, whether the act occurred before or after the date on which the crime was deemed to be an offence described in the extradition treaty.
+
+(3) This section does not apply in respect of an act that, had it occurred within the jurisdiction of New Zealand, would not at that time have constituted an offence under New Zealand law.
+
+(4) A certificate given under the hand of the Minister of Foreign Affairs and Trade that any foreign country is a party to the Bribery Convention is, in the absence of proof to the contrary, sufficient evidence of that fact.
+
+(5) For the purposes of this section,—
+
+**Bribery Convention** means the Convention on Combating Bribery of Foreign Public Officials in International Business Transactions, done at Paris on 17 December 1997
+
+**foreign country** includes any territory for whose international relations the government of a foreign country is responsible and to which the extradition treaty and the Bribery Convention extends.
+
+**Crimes (Criminal Appeals) Amendment Act 2001**
+
+2001-11-13
+
+see section 2
+
+<a id="DLM2046096"></a>
+
+#### 1 Title
+
+(1) This Act is the Crimes (Criminal Appeals) Amendment Act 2001.
+
+(2) In this Act, the Crimes Act 1961 is called “the principal Act”.
+
+<a id="DLM2046097"></a>
+
+#### 2 Commencement
+
+This Act comes into force on a date to be appointed by the Governor-General by Order in Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: Crimes (Criminal Appeals) Amendment Act 2001 brought into force, on 10 December 2001, by [clause 2](../../../secondary-legislation/pco-drafted/2001/370-crimes-criminal-appeals-amendment-act-commencement-order-2001.md#DLM95705) of the Crimes (Criminal Appeals) Amendment Act Commencement Order 2001 (SR 2001/370).
+
+</details>
+
+<a id="DLM2047222"></a>
+
+## Part 1 Amendments to principal Act
+
+<a id="DLM2047201"></a>
+
+#### 12 Transitional provisions
+
+(1) If, before the commencement of this Act, a fixture for a hearing involving oral submissions has been set down for an appeal or application, then the principal Act and the Court of Appeal (Criminal) Rules 1997 (as the Act and those rules read immediately before the commencement of this Act) continue to apply to the appeal or application.
+
+(2) Any other appeal or application made before the commencement of this Act must be dealt with as if it had been made after the commencement of this Act, and the principal Act and the Court of Appeal (Criminal) Rules 1997 (as the Act and those rules (or any replacement of them) read immediately after the commencement of this Act) apply to the appeal or application.
+
+<a id="DLM2047202"></a>
+
+## Part 2 Validation of determinations
+
+<a id="DLM2047203"></a>
+
+#### 13 Validation of determinations made before Act commences
+
+(1) No determination of an appeal or application for leave to appeal that was made under [Part 13](#DLM331790) of the principal Act before the date on which this Act commences is invalid by reason only of any 1 or more of the following:
+
+- (a) a failure to comply with [Part 13](#DLM331790) of the principal Act or the Court of Appeal (Criminal) Rules 1997 (as the Act and Rules were at any time before the commencement of this Act):
+- (b) a failure to comply with the Criminal Appeal Rules 1946:
+- (c) a failure to give reasons for the determination or judgment.
+
+(2) Subsection (1) does not apply to any determination of the Court of Appeal that is the subject, as at 6 November 2000, of either of the following proceedings:
+
+- (a) *Fa'afete Taito v The Queen* (petition for special leave to appeal, CA 4/96):
+- (b) *James McLeod Bennett and 11 Others v Attorney-General and 2 Others* (CP 108/00).
+
+(3) Nothing in this section affects the right of any person to apply for the exercise of the prerogative of mercy.
+
+<a id="DLM2047204"></a>
+
+#### 14 Application for leave for rehearing
+
+(1) This section applies to any person—
+
+- (a) who appealed, or applied for leave to appeal, under [Part 13](#DLM331790) of the principal Act before the date of commencement of this section; and
+- (b) who applied for legal aid in respect of the appeal or application, but was not granted legal aid in respect of it; and
+- (c) whose appeal or application was determined without oral submissions being heard; and
+- (d) whose appeal or application was dismissed.
+
+(2) An applicant to whom this section applies may, at any time before the closing date set by Order in Council made under subsection (4), apply to the Court of Appeal for leave to have his or her original appeal or application reheard under [section 16](#DLM2047206).
+
+(3) An application for a rehearing must—
+
+- (a) identify a failure of the sort described in any of paragraphs (a), (b), or (c) of [section 13(1)](#DLM2047203) that occurred in relation to the original appeal or application; and
+- (b) set out the grounds on which the applicant claims that a miscarriage of justice has occurred.
+
+(4) The Governor-General may, by Order in Council, set the closing date by which applications for leave for a rehearing must be received by the Court of Appeal. The Order in Council may not be made until at least 1 year after the date on which the following cases before the Judicial Committee of the Privy Council are finally determined:
+
+- (a) *Fa'afete Taito v The Queen*:
+- (b) *James McLeod Bennett and 11 Others v The Queen*.
+
+<a id="DLM2047205"></a>
+
+#### 15 Decision on application for leave for rehearing
+
+(1) The decision on an application for leave for a rehearing must be made by a Judge of the Court of Appeal, acting alone, on the basis of—
+
+- (a) written material provided by the applicant in his or her application; and
+- (b) any written submissions made by the respondent; and
+- (c) any written submissions provided by the applicant in response to written submissions made by the respondent; and
+- (d) any documents that form part of the court record that the Judge considers necessary for the proper determination of the application.
+
+(2) Neither the parties nor their representatives may appear before a Judge on an application for leave for a rehearing.
+
+(3) The Registrar must, upon request, supply an applicant or prospective applicant with any documents that form part of the court record that the Registrar considers necessary for the proper determination of the application.
+
+(4) The Judge must grant leave for a rehearing if he or she is satisfied that—
+
+- (a) a failure of the sort described in any of paragraphs (a), (b), or (c) of [section 13(1)](#DLM2047203) occurred in relation to the original appeal or application; and
+- (b) there is an arguable case that a miscarriage of justice has occurred.
+
+<a id="DLM2047206"></a>
+
+#### 16 Rehearing of appeals and applications
+
+(1) The Court of Appeal may rehear any appeal, or application for leave to appeal, for which leave has been granted under [section 15](#DLM2047205).
+
+(2) The rehearing of an appeal or application for leave to appeal must be conducted as if it were an original appeal or application, and [Part 13](#DLM331790) of the principal Act and the rules of court apply accordingly.
+
+**Prostitution Reform Act 2003**
+
+2003-06-27
+
+see section 2
+
+<a id="DLM2089419"></a>
+
+#### 1 Title
+
+This Act is the Prostitution Reform Act 2003.
+
+<a id="DLM2047224"></a>
+
+## Part 1 Preliminary provisions
+
+<a id="DLM2047225"></a>
+
+#### 2 Commencement
+
+(1) This Act (other than the provisions referred to in subsection (2)) comes into force on the day after the date on which it receives the Royal assent.
+
+(2) [Part 3](../2003/28-prostitution-reform-act-2003.md#DLM197889) and [sections 49](../2003/28-prostitution-reform-act-2003.md#DLM198310) and [50(2)](../2003/28-prostitution-reform-act-2003.md#DLM198311) come into force 6 months after the date on which this Act receives the Royal assent.
+
+<a id="DLM2047260"></a>
+
+## Part 4 Miscellaneous provisions
+
+### Repeals, amendments, and transitional provisions
+
+<a id="DLM2047273"></a>
+
+#### 51 Transitional provisions for past offences
+
+(1) No person may be convicted of an offence against any of the enactments repealed by section 48 (other than an offence against [section 149A](#DLM329284) of the Crimes Act 1961) on or after the commencement of this Act if the offence was committed before the commencement of this Act.
+
+(2) The repeal of [section 149A](#DLM329284) of the Crimes Act 1961 does not affect a liability to conviction or to a penalty for an offence committed against that section before the commencement of this Act, and that section continues to have effect as if it had not been repealed for the purposes of—
+
+- (a) investigating the offence:
+- (b) commencing or completing proceedings for the offence:
+- (c) imposing a penalty for the offence.
+
+**Crimes Amendment Act 2005**
+
+2005-04-20
+
+see section 2
+
+<a id="DLM2047289"></a>
+
+#### 1 Title
+
+(1) This Act is the Crimes Amendment Act 2005.
+
+(2) In this Act, the Crimes Act 1961 is called “the principal Act”.
+
+<a id="DLM2047290"></a>
+
+#### 2 Commencement
+
+(1) [Sections 6](../2005/41-crimes-amendment-act-2005.md#DLM346172) and [8](../2005/41-crimes-amendment-act-2005.md#DLM346408) come into force on a date appointed by the Governor-General by Order in Council.
+
+(2) So much of [Schedule 1](../2005/41-crimes-amendment-act-2005.md#DLM346423) as relates to the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) or the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) comes into force on a date appointed by the Governor-General by Order in Council.
+
+(3) The rest of this Act comes into force on the 30th day after the date on which it receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): sections 6 and 8 brought into force, on 14 June 2006, by [clause 3](../../../secondary-legislation/pco-drafted/2006/121-crimes-amendment-act-commencement-order-2006.md#DLM382002) of the Crimes Amendment Act Commencement Order 2006 (SR 2006/121).
+
+</details>
+
+<a id="DLM2047298"></a>
+
+## Part 2 Amendments, repeals, and transitional matters
+
+<a id="DLM2047901"></a>
+
+#### 12 Acts done before commencement of amending provisions
+
+(1) Every provision of the principal Act amended or repealed by a section of this Act applies to an act or omission occurring before the commencement of the section as if the section had not been enacted.
+
+(2) Every enactment amended or repealed by section 10 or section 11 applies to an act or omission occurring before the commencement of those sections as if those sections had not been enacted.
+
+(3) Subsections (1) and (2) are subject to [section 13](#DLM2047903), the [District Courts Amendment Act (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md), and the [Summary Proceedings Amendment Act (No 2) 2008](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379706).
+
+<details><summary>Amendment history</summary>
+
+- Section 12(3): amended, on 26 June 2008, by [section 18(2)](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378665) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
+
+</details>
+
+<a id="DLM2047903"></a>
+
+#### 13 Availability of new defences
+
+To the extent (if any) that, with or without modification, a provision of the principal Act substituted by a section of this Act replaces or corresponds to a provision of the principal Act repealed by that section, there are available to a person charged after the commencement of that section with an offence against the repealed provision, so far as they are applicable,—
+
+- (a) all defences available to a person charged with an offence against the repealed provision; and
+- (b) with any necessary modifications, all defences available to a person charged with an offence against the substituted provision.
+
+**Crimes (Substituted Section 59) Amendment Act 2007**
+
+2007-05-21
+
+see section 2
+
+<a id="DLM2089420"></a>
+
+#### 1 Title
+
+This Act is the Crimes (Substituted Section 59) Amendment Act 2007.
+
+<a id="DLM2089421"></a>
+
+#### 2 Commencement
+
+This Act comes into force one month after the date on which it receives the Royal assent.
+
+<a id="DLM2089422"></a>
+
+#### 7 Chief executive to monitor effects of this Act
+
+(1) The chief executive must, in accordance with this section, monitor, and advise the Minister on, the effects of this Act, including the extent to which this Act is achieving its purpose as set out in [section 4](../2007/18-crimes-substituted-section-59-amendment-act-2007.md#DLM407670), and of any additional impacts.
+
+(2) As soon as practicable after the expiry of the period of 2 years after the date of the commencement of this Act, the chief executive must—
+
+- (a) review the available data and any trends indicated by that data about the matters referred to in subsection (1); and
+- (b) report the chief executive's findings to the Minister.
+
+(3) As soon as practicable after receiving the report under subsection (2), the Minister must present a copy of that report to the House of Representatives.
+
+(4) In this section, chief executive and Minister have the same meanings as in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989.
 
 **Crimes Amendment Act (No 2) 2008**
 
@@ -11391,13 +12521,13 @@ s [312D(1)](#DLM330958)
 
 see section 2
 
-<a id="DLM1402168"></a>
+<a id="DLM2106100"></a>
 
 #### 1 Title
 
 This Act is the Crimes Amendment Act (No 2) 2008.
 
-<a id="DLM1402169"></a>
+<a id="DLM2106101"></a>
 
 #### 2 Commencement
 
@@ -11405,77 +12535,25 @@ This Act is the Crimes Amendment Act (No 2) 2008.
 
 (2) The rest of this Act comes into force on the day after the date on which this Act receives the Royal assent.
 
-<a id="DLM1782115"></a>
+<a id="DLM2106103"></a>
 
-#### 4 New sections 361D and 361E inserted
+#### 3 Principal Act amended
 
-(1) *Amendment incorporated in the principal Act.*
+This Act amends the Crimes Act 1961.
 
-(2) *Amendment incorporated in the principal Act.*
+### Amendment to Crimes Amendment Act 2005
 
-(3) *Amendment incorporated in the principal Act.*
-
-(4) *Amendment incorporated in the principal Act.*
-
-(5) *Amendment incorporated in the principal Act.*
-
-(6) This section applies in respect of an accused person only if—
-
-- (a) the accused person is committed for trial on or after the date on which this section comes into force; or
-- (b) the accused person is committed for trial before the date on which this section comes into force and the trial has not commenced before that date.
-
-<a id="DLM1402171"></a>
-
-#### 5 Evidence and addresses
-
-(1) *Amendment incorporated in the principal Act*.
-
-(2) *Amendment incorporated in the principal Act*.
-
-(3) This section applies in respect of an accused person only if—
-
-- (a) the accused person is committed for trial on or after the date on which this section comes into force; or
-- (b) the accused person is committed for trial before the date on which this section comes into force and the trial has not commenced before that date.
-
-<a id="DLM1402174"></a>
+<a id="DLM2106109"></a>
 
 #### 19 Transitional provision
 
 Despite [section 384A](#DLM1402138) of the Crimes Act 1961, every appeal filed before the commencement of that section must be heard and determined as if section 384A had not been enacted.
 
-**Juries Amendment Act 2008**
-
-25 June 2008
-
-see section 2
-
-<a id="DLM1782403"></a>
-
-#### 1 Title
-
-This Act is the Juries Amendment Act 2008.
-
-<a id="DLM1782404"></a>
-
-#### 2 Commencement
-
-(1) This Act (except [sections 4](../2008/40-juries-amendment-act-2008.md#DLM1379214), [11](../2008/40-juries-amendment-act-2008.md#DLM1379226), [12](../2008/40-juries-amendment-act-2008.md#DLM1379229), and [19](../2008/40-juries-amendment-act-2008.md#DLM1379248)) comes into force on the day that is 6 months after the date on which this Act receives the Royal assent.
-
-(2) [Sections 4](../2008/40-juries-amendment-act-2008.md#DLM1379214), [11](../2008/40-juries-amendment-act-2008.md#DLM1379226), [12](../2008/40-juries-amendment-act-2008.md#DLM1379229), and [19](../2008/40-juries-amendment-act-2008.md#DLM1379248) come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different provisions.
-
-<a id="DLM1782421"></a>
-
-#### 15 New sections 22 to 22C substituted
-
-(1) *Amendment incorporated in the principal Act*
-
-(2) This section and [16](../2008/40-juries-amendment-act-2008.md#DLM1379238) (amendments and repeals consequential on new [sections 22 to 22C](../1981/23-juries-act-1981.md#DLM44822) substituted) apply only to any trial for which a jury is constituted on or after the date on which this section comes into force.
-
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Crimes Act 1961. It incorporates all the amendments to the Act as at 3 April 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Crimes Act 1961. It incorporates all the amendments to the Act as at 29 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -11485,9 +12563,13 @@ This eprint has not been officialised. For more information about officialisatio
 
 Corrections Amendment Act 2009 (2009 No 3): [section 35](../2009/3-corrections-amendment-act-2009.md#DLM1098397)
 
-Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+Policing Act 2008 (2008 No 72): [sections 116(a), (b)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
-Juries Amendment Act 2008 (2008 No 40): [section 16(1)](../2008/40-juries-amendment-act-2008.md#DLM1379238)
+Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050)
+
+Juries Amendment Act 2008 (2008 No 40): [sections 16(1)](../2008/40-juries-amendment-act-2008.md#DLM1379238), [19(2)](../2008/40-juries-amendment-act-2008.md#DLM1379248)
+
+Criminal Disclosure Act 2008 (2008 No 38): [section 40(1)](../2008/38-criminal-disclosure-act-2008.md#DLM1379000)
 
 [Crimes Amendment Act (No 2) 2008](../2008/37-crimes-amendment-act-no-2-2008.md#DLM999000) (2008 No 37)
 
@@ -11498,3 +12580,185 @@ Terrorism Suppression Amendment Act 2007 (2007 No 102): [section 47](../2007/102
 [Crimes (Repeal of Seditious Offences) Amendment Act 2007](../2007/96-crimes-repeal-of-seditious-offences-amendment-act-2007.md#DLM981000) (2007 No 96)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
+
+[Crimes (Substituted Section 59) Amendment Act 2007](../2007/18-crimes-substituted-section-59-amendment-act-2007.md#DLM407663) (2007 No 18)
+
+[Crimes (Intimate Covert Filming) Amendment Act 2006](../2006/75-crimes-intimate-covert-filming-amendment-act-2006.md#DLM398236) (2006 No 75)
+
+Evidence Act 2006 (2006 No 69): [sections 215](../2006/69-evidence-act-2006.md#DLM394551), [216](../2006/69-evidence-act-2006.md#DLM394552)
+
+[Crimes Amendment Act 2006](../2006/6-crimes-amendment-act-2006.md#DLM371816) (2006 No 6)
+
+[Crimes Amendment Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/121-crimes-amendment-act-commencement-order-2006.md#DLM381594) (SR 2006/121)
+
+[Crimes Amendment Act 2005](../2005/41-crimes-amendment-act-2005.md#DLM346154)(2005 No 41)
+
+Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
+
+Civil Union Act 2004 (2004 No 102): [sections 41](../2004/102-civil-union-act-2004.md#DLM323477), [42](../2004/102-civil-union-act-2004.md#DLM323478), [43](../2004/102-civil-union-act-2004.md#DLM323479)
+
+Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004.md#DLM297136)
+
+Civil Aviation Amendment Act 2004 (2004 No 8): [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md)
+
+Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115): [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534)
+
+[Crimes Amendment Act (No 2) 2003](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219410) (2003 No 105)
+
+Supreme Court Act 2003 (2003 No 53): [sections 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md), [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
+
+Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
+
+State Sector Amendment Act 2003 (2003 No 41): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
+
+[Crimes Amendment Act 2003](../2003/39-crimes-amendment-act-2003.md#DLM199765) (2003 No 39)
+
+Prostitution Reform Act 2003 (2003 No 28): [section 48(1)(a)](../2003/28-prostitution-reform-act-2003.md#DLM198309)
+
+New Zealand Trade and Enterprise Act 2003 (2003 No 27): [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801)
+
+Government Communications Security Bureau Act 2003 (2003 No 9): [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md)
+
+[Crimes Amendment Act 2002](../2002/20-crimes-amendment-act-2002.md#DLM145419) (2002 No 20)
+
+Sentencing Act 2002 (2002 No 9): [sections 164](../2002/9-sentencing-act-2002.md#DLM137219), [165](../2002/9-sentencing-act-2002.md#DLM137220), [186](../2002/9-sentencing-act-2002.md#DLM137267)
+
+[Crimes (Criminal Appeals) Amendment Act 2001](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119947) (2001 No 92)
+
+[Crimes (Bribery of Foreign Public Officials) Amendment Act 2001](../2001/28-crimes-bribery-of-foreign-public-officials-amendment-act-2001.md#DLM91241) (2001 No 28)
+
+[Crimes Amendment Act 2001](../2001/9-crimes-amendment-act-2001.md#DLM88521) (2001 No 9)
+
+[Crimes (Criminal Appeals) Amendment Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/370-crimes-criminal-appeals-amendment-act-commencement-order-2001.md#DLM95700) (SR 2001/370)
+
+[Crimes Amendment Act 2000](../2000/57-crimes-amendment-act-2000.md#DLM75786) (2000 No 57)
+
+Legal Services Act 2000 (2000 No 42): [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
+
+Bail Act 2000 (2000 No 38): [section 74(2)](../2000/38-bail-act-2000.md#DLM69643)
+
+International Crimes and International Criminal Court Act 2000 (2000 No 26): [section 181](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM65516)
+
+Penal Institutions Amendment Act 1999 (1999 No 114): section 10
+
+[Crimes (Home Invasion) Amendment Act 1999](../1999/75-crimes-home-invasion-amendment-act-1999.md#DLM30841) (1999 No 75)
+
+[Crimes Amendment Act (No 2) 1998](../1998/79-crimes-amendment-act-no-2-1998.md#DLM428114) (1998 No 79)
+
+[Crimes Amendment Act 1998](../1998/35-crimes-amendment-act-1998.md#DLM426408) (1998 No 35)
+
+Misuse of Drugs Amendment Act 1998 (1998 No 14): [section 13](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425330)
+
+Evidence (Witness Anonymity) Amendment Act 1997 (1997 No 103): [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/103-evidence-witness-anonymity-amendment-act-1997.md)
+
+[Crimes Amendment Act (No 2) 1997](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418002) (1997 No 93)
+
+[Crimes Amendment Act 1997](../1997/88-crimes-amendment-act-1997.md#DLM415475) (1997 No 88)
+
+State Sector Amendment Act 1997 (1997 No 8): [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/8-state-sector-amendment-act-1997.md)
+
+Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
+
+[Crimes Amendment Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/1-crimes-amendment-act-commencement-order-1996.md#DLM207759) (SR 1996/1)
+
+[Crimes Amendment Act (No 2) 1995](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371226) (1995 No 68)
+
+Crimes Amendment Act 1995 (1995 No 49)
+
+Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
+
+Penal Institutions Amendment Act 1994 (1994 No 120): section 27(1)
+
+Maritime Transport Act 1994 (1994 No 104): [section 202(1)](../1994/104-maritime-transport-act-1994.md#DLM336918)
+
+Films, Videos, and Publications Classification Act 1993 (1993 No 94): [section 150(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314425)
+
+Foreign Affairs Amendment Act 1993 (1993 No 48): [sections 2(3)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302521), [6(1)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302525)
+
+Crimes Amendment Act (No 2) 1993 (1993 No 46)
+
+Crimes Amendment Act 1993 (1993 No 33)
+
+Defamation Act 1992 (1992 No 105): [section 56(2)](../1992/105-defamation-act-1992.md#DLM281277)
+
+Crimes Amendment Act (No 2) 1991 (1991 No 106)
+
+Crimes Amendment Act 1991 (1991 No 63)
+
+Civil Aviation Act 1990 (1990 No 98): [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+Regulations (Disallowance) Act 1989 (1989 No 143): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md)
+
+Abolition of the Death Penalty Act 1989 (1989 No 119): [section 3](../1989/119-abolition-of-the-death-penalty-act-1989.md#DLM193579)
+
+[Crimes Amendment Act (No 2) 1989](../1989/103-crimes-amendment-act-no-2-1989.md#DLM192397) (1989 No 103)
+
+Crimes Amendment Act 1989 (1989 No 22)
+
+Foreign Affairs Act 1988 (1988 No 159): [section 14(1)](../1988/159-external-relations-act-1988.md#DLM138741)
+
+Crimes Amendment Act 1988 (1988 No 114)
+
+Crimes Amendment Act (No 2) 1987 (1987 No 167)
+
+Crimes Amendment Act 1987 (1987 No 1)
+
+Constitution Act 1986 (1986 No 114): [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263)
+
+Crimes Amendment Act (No 3) 1986 (1986 No 75)
+
+Crimes Amendment Act (No 2) 1986 (1986 No 71)
+
+Homosexual Law Reform Act 1986 (1986 No 33): [section 6(1)](../1986/33-homosexual-law-reform-act-1986.md#DLM93165)
+
+Crimes Amendment Act (No 4) 1985 (1985 No 171)
+
+[Crimes Amendment Act (No 3) 1985](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87383) (1985 No 160)
+
+Crimes Amendment Act (No 2) 1985 (1985 No 121)
+
+Foreign Affairs and Overseas Service Act 1983 (1983 No 128): section 30
+
+Crimes Amendment Act (No 2) 1982 (1982 No 157)
+
+Crimes Amendment Act 1982 (1982 No 46)
+
+Summary Offences Act 1981 (1981 No 113): [sections 48(1)](../1981/113-summary-offences-act-1981.md#DLM53746), [51(1)](../1981/113-summary-offences-act-1981.md#DLM53759)
+
+Juries Act 1981 (1981 No 23): [section 37(1)](../1981/23-juries-act-1981.md#DLM44849)
+
+Crimes Amendment Act (No 2) 1980 (1980 No 85)
+
+Crimes Amendment Act 1980 (1980 No 63)
+
+[Crimes Amendment Act (No 2) 1979](../1979/127-crimes-amendment-act-no-2-1979.md#DLM35088) (1979 No 127)
+
+District Courts Amendment Act 1979 (1979 No 125): [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
+
+Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
+
+Crimes Amendment Act 1979 (1979 No 5)
+
+Crimes Amendment Act 1978 (1978 No 6)
+
+Crimes Amendment Act 1977 (1977 No 113)
+
+Judicature Amendment Act 1977 (1977 No 32): [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/32-judicature-amendment-act-1977.md)
+
+Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28): [section 33(1)](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442752)
+
+Summary Proceedings Amendment Act 1976 (1976 No 169): [sections 19](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442161), [20(2)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442162)
+
+Crimes Amendment Act 1973 (1973 No 118)
+
+Armed Forces Discipline Act 1971 (1971 No 53): [section 208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242)
+
+Criminal Justice Amendment Act 1969 (1969 No 17): section 5(1)
+
+Costs in Criminal Cases Act 1967 (1967 No 129): [section 14(2)](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385070)
+
+Crimes Amendment Act 1966 (1966 No 98)
+
+Territorial Sea and Fishing Zone Act 1965 (1965 No 11): section 11
+
+Crimes Amendment Act 1963 (1963 No 120)
