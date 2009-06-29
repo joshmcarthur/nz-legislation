@@ -9,9 +9,9 @@ assent: "2006-06-27"
 
 # Land Transport Amendment Act (No 2) 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/30-land-transport-amendment-act-no-2-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/30-land-transport-amendment-act-no-2-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/30-land-transport-amendment-act-no-2-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/30/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/30-land-transport-amendment-act-no-2-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/30-land-transport-amendment-act-no-2-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/30-land-transport-amendment-act-no-2-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/30/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 29 June 2009
 
 **Assent:** 27 June 2006
 
@@ -33,9 +33,15 @@ This Act is the Land Transport Amendment Act (No 2) 2006.
 
 #### 2 Commencement
 
-(1) Section [6](#DLM374390) comes into force on 1 July 2009.
+(1) *\[Repealed\]*
 
 (2) This rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): repealed, on 29 June 2009, by [section 35(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+</details>
 
 <a id="DLM374383"></a>
 
@@ -80,38 +86,26 @@ Section [141](../1998/110-land-transport-act-1998.md#DLM435158) is amended by in
 
 #### 6 Repeal of amendments made by this Act to sections 2(1) and 141 of principal Act
 
-(1) The following provisions are repealed:
-
-- (a) paragraphs (c) and (d) of the definition of **enforcement authority** in section [2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the principal Act (as inserted by section [4](#DLM374384) of this Act); and
-
-  2009-07-01
-
-  [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619)
-
-- (b) section 141(3A) of the principal Act (as inserted by section [5](#DLM374389) of this Act).
-
-  2009-07-01
-
-  [section 141](../1998/110-land-transport-act-1998.md#DLM435158)
-
-(2) Subsection [(1)](#DLM374390) does not affect any proceedings commenced by a local authority or the New Zealand Transport Agency, or any infringement fees collected (or to be collected) by a local authority, before the commencement of this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 6(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 6: repealed, on 29 June 2009, by [section 35(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 </details>
+
+*\[Repealed\]*
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Land Transport Amendment Act (No 2) 2006. It incorporates all the amendments to the Land Transport Amendment Act (No 2) 2006 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Transport Amendment Act (No 2) 2006. It incorporates all the amendments to the Act as at 29 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Land Transport Amendment Act 2009 (2009 No 17): [section 35(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
