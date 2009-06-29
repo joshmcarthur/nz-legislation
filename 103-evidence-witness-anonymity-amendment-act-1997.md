@@ -9,15 +9,21 @@ assent: "1997-12-11"
 
 # Evidence (Witness Anonymity) Amendment Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/103-evidence-witness-anonymity-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/103-evidence-witness-anonymity-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/103-evidence-witness-anonymity-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/103/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/103-evidence-witness-anonymity-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/103-evidence-witness-anonymity-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/103-evidence-witness-anonymity-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/103/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 June 2009
 
 **Assent:** 11 December 1997
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice
 
 <details><summary>Amendment history</summary>
 
-- Evidence (Witness Anonymity) Amendment Act 1997 repealed, on 1 August 2007, pursuant to [section 215](../2006/69-evidence-act-2006.md#DLM394551) of the Evidence Act 2006 (2006 No 69
+- Evidence (Witness Anonymity) Amendment Act 1997 repealed, on 1 August 2007, pursuant to [section 215](../2006/69-evidence-act-2006.md#DLM394551) of the Evidence Act 2006 (2006 No 69).
 
 </details>
 
@@ -76,3 +82,23 @@ The Acts specified in the Schedule are amended in the manner indicated in that s
 section [5](../1957/87-summary-proceedings-act-1957.md#DLM311143)
 
 This Schedule substituted s [5(2)](../1957/87-summary-proceedings-act-1957.md#DLM311143), inserted s [168AA(5)](../1957/87-summary-proceedings-act-1957.md#DLM313538), and substituted s [178A](../1957/87-summary-proceedings-act-1957.md#DLM313599) [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), and inserted s [379A(1)(f)](../1961/43-crimes-act-1961.md#DLM331903) [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381).
+
+<details><summary>Amendment history</summary>
+
+- Schedule Summary Proceedings Act 1957: items repealed, on 29 June 2009, by [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Evidence (Witness Anonymity) Amendment Act 1997. It incorporates all the amendments to the Act as at 29 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): [section 17](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380049)
