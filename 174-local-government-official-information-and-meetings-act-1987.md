@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2008
+**Version as at:** 29 June 2009
 
 **Assent:** 17 July 1987
 
@@ -403,6 +403,9 @@ A request made in accordance with section [10](#DLM122292) of this Act may be re
   - (i) Be contrary to the provisions of a specified enactment; or
   - (ii) Constitute contempt of Court or of the House of Representatives:
 - (d) That the information requested is or will soon be publicly available:
+- (da) that the request is made by a defendant or person acting on behalf of a defendant and is—
+  - (i) for information that could be sought by the defendant under the [Criminal Disclosure Act 2008](../2008/38-criminal-disclosure-act-2008.md#DLM1378802); or
+  - (ii) for information that could be sought by the defendant under that Act and that has been disclosed to, or withheld from, the defendant under that Act:
 - (e) That the document alleged to contain the information requested does not exist or cannot be found:
 - (f) That the information requested cannot be made available without substantial collation or research:
 - (g) That the information requested is not held by the local authority and the person dealing with the request has no grounds for believing that the information is either—
@@ -411,6 +414,12 @@ A request made in accordance with section [10](#DLM122292) of this Act may be re
 - (h) That the request is frivolous or vexatious or that the information requested is trivial.
 
 [1982 No 156](../1982/156-official-information-act-1982.md#DLM64784) s [18](../1982/156-official-information-act-1982.md#DLM65600); [1987 No 8](8-official-information-amendment-act-1987.md#DLM101320) ss [4(2)](8-official-information-amendment-act-1987.md#DLM101328), [10](8-official-information-amendment-act-1987.md#DLM101335)
+
+<details><summary>Amendment history</summary>
+
+- Section 17(da): inserted, on 29 June 2009, by [section 37](../2008/38-criminal-disclosure-act-2008.md#DLM1378897) of the Criminal Disclosure Act 2008 (2008 No 38).
+
+</details>
 
 <a id="DLM123006"></a>
 
@@ -1602,12 +1611,14 @@ Section [58(2)](#DLM123615)
 
 ### 1 General
 
-This is an eprint of the Local Government Official Information and Meetings Act 1987. It incorporates all the amendments to the Local Government Official Information and Meetings Act 1987 as at 1 July 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Local Government Official Information and Meetings Act 1987. It incorporates all the amendments to the Act as at 29 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Criminal Disclosure Act 2008 (2008 No 38): [section 37](../2008/38-criminal-disclosure-act-2008.md#DLM1378897)
 
 Health (Drinking Water) Amendment Act 2007 (2007 No 92): [section 18](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970056)
