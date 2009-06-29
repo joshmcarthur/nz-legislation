@@ -9,9 +9,15 @@ assent: "1967-11-24"
 
 # Costs in Criminal Cases Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/129/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/129/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 June 2009
 
 **Assent:** 24 November 1967
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Department of Justice
 
@@ -78,7 +84,7 @@ This Act shall bind the Crown.
 
 #### 5 Costs of successful defendant
 
-(1) Where any defendant is acquitted of an offence or where the information charging him with an offence is dismissed or withdrawn, whether upon the merits or otherwise, or where he is discharged under section [167](../1957/87-summary-proceedings-act-1957.md#DLM313512) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) the Court may, subject to any regulations made under this Act, order that he be paid such sum as it thinks just and reasonable towards the costs of his defence.
+(1) Where any defendant is acquitted of an offence or where the information charging him with an offence is dismissed or withdrawn, whether upon the merits or otherwise, or where he is discharged under [section 184F](../1957/87-summary-proceedings-act-1957.md#DLM2185855) of the Summary Proceedings Act 1957 the Court may, subject to any regulations made under this Act, order that he be paid such sum as it thinks just and reasonable towards the costs of his defence.
 
 (2) Without limiting or affecting the Court's discretion under subsection [(1)](#DLM385051) of this section, it is hereby declared that the Court, in deciding whether to grant costs and the amount of any costs granted, shall have regard to all relevant circumstances and in particular (where appropriate) to—
 
@@ -100,6 +106,7 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
+- Section 5(1): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Subsection (1) was amended, as from 1 April 1968, by section 2 of the Costs in Criminal Cases Amendment Act 1968 (1968 No 75) by substituting the expression “section 167” for the expression “section 179”.
 
 </details>
@@ -270,3 +277,17 @@ Section [14(2)](#DLM385070)
 - The item relating to the Summary Proceedings Act 1957 was amended, as from 1 April 1968, by section 3 Costs in Criminal Cases Amendment Act 1968 (1968 No 75) by substituting the expression “140-142” for the expression “140-143”.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Costs in Criminal Cases Act 1967. It incorporates all the amendments to the Act as at 29 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050)
