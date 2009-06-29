@@ -9,11 +9,13 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2009-05-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 May 2009
+**Version as at:** 29 June 2009
 
 **Assent:** 27 May 1989
+
+**Commencement:** see section 1(2)
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -23,7 +25,7 @@ This Act is administered by the Ministry of Social Development.
 
 An Act to reform the law relating to children and young persons who are in need of care or protection or who offend against the law and, in particular,—
 
-- (a) to advance the wellbeing of families and the wellbeing of children and young persons as members of families, whanau, hapu, iwi, and family groups:
+- (a) to advance the well-being of families and the well-being of children and young persons as members of families, whanau, hapu, iwi, and family groups:
 - (b) to make provision for families, whanau, hapu, iwi, and family groups to receive assistance in caring for their children and young persons:
 - (c) to make provision for matters relating to children and young persons who are in need of care or protection or who have offended against the law to be resolved, wherever possible, by their own family, whanau, hapu, iwi, or family group:
 - (d) *\[Repealed\]*
@@ -34,8 +36,6 @@ An Act to reform the law relating to children and young persons who are in need 
 - Title paragraph (d): repealed, on 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children's Commissioner Act 2003 (2003 No 121).
 
 </details>
-
-BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <a id="DLM147093"></a>
 
@@ -51,27 +51,27 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) In this Act, unless the context otherwise requires,—
 
-**Care and Protection Co-ordinator** means a Care and Protection Co-ordinator appointed by the chief executive pursuant to [section 423](#DLM155027)
+**care and protection co-ordinator** means a care and protection co-ordinator appointed by the chief executive pursuant to [section 423](#DLM155027)
 
 **care and protection resource panel** means a care and protection resource panel established pursuant to [section 428](#DLM155036)
 
-**chief executive** means, subject to any enactment, the person holding office as the chief executive of the Department
+**chief executive** means, subject to any enactment, the person holding office as the chief executive of the department
 
 **child** means a boy or girl under the age of 14 years
 
 **child abuse** means the harming (whether physically, emotionally, or sexually), ill-treatment, abuse, neglect, or deprivation of any child or young person
 
-**Child and Family Support Service** means any organisation or body approved by the chief executive as a Child and Family Support Service pursuant to [section 396(3)](#DLM154552)
+**child and family support service** means any organisation or body approved by the chief executive as a child and family support service pursuant to [section 396(3)](#DLM154552)
 
-**Commissioner** means the Children's Commissioner continued under [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children's Commissioner Act 2003.
+**Commissioner** means the Children's Commissioner continued under [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children's Commissioner Act 2003
 
-**Community Service** means any service approved by the chief executive as a Community Service pursuant to [section 403](#DLM154574)
+**community service** means any service approved by the chief executive as a community service pursuant to [section 403](#DLM154574)
 
 **convene**, in relation to a family group conference, means to take the appropriate steps under [sections 20](#DLM149478) and [25](#DLM149485) (in the case of a family group conference authorised or required under [Part 2](#DLM149452)) or under [sections 247](#DLM152971) and [253](#DLM152993) (in the case of a conference authorised or required under [Part 4](#DLM152191)) in order to cause the conference to meet; and **reconvene** has a corresponding meaning
 
-**Court**, in relation to [Parts 2](#DLM149452), [3](#DLM151052), and [3A](#DLM151673), means a Family Court, and in relation to [Parts 4](#DLM152191) and [5](#DLM154027), means a Youth Court
+**court**, in relation to [Parts 2](#DLM149452), [3](#DLM151052), and [3A](#DLM151673), means a Family Court, and in relation to [Parts 4](#DLM152191) and [5](#DLM154027), means a Youth Court
 
-**Cultural Social Service** means any incorporated body approved by the chief executive as a Cultural Social Service pursuant to [section 396(2)](#DLM154552)
+**cultural social service** means any incorporated body approved by the chief executive as a cultural social service pursuant to [section 396(2)](#DLM154552)
 
 **custody** means the right to possession and care of a child or young person
 
@@ -83,7 +83,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 - (b) any information recorded or stored by means of any tape-recorder, computer, or other device; and any material subsequently derived from information so recorded or stored:
 - (c) any label, marking, or other writing that identifies or describes any thing of which it forms part, or to which it is attached by any means:
 - (d) any book, map, plan, graph, or drawing:
-- (e) any photograph, film, negative, tape, or other device in which one or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
+- (e) any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
 
 **enforcement agency** means—
 
@@ -93,20 +93,20 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **enforcement agency office** means—
 
-- (a) a police station:
+- (a) a Police station:
 - (b) any premises occupied by—
   - (i) any department (as defined in section 2(1) of the State Sector Act 1988):
   - (ii) any local authority
 
 **enforcement officer** means—
 
-- (a) any member of the police:
+- (a) any constable:
 - (b) an enforcement officer (as defined in section 2(1) of the Land Transport Act 1998):
 - (c) any person acting in the course of his or her official duties (being duties that consist of or include the detection, investigation, or prosecution of offences) as an officer or employee of—
   - (i) the Public Service (as defined in section 2(1) of the State Sector Act 1988); or
   - (ii) a local authority
 
-**ex parte application** means an application made without notice to the respondent to the application
+*ex parte* **application** means an application made without notice to the respondent to the application
 
 **family group**, in relation to a child or young person, means a family group, including an extended family,—
 
@@ -117,8 +117,8 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **family group conference**,—
 
-- (a) in relation to [Part 2](#DLM149452), means a meeting convened or reconvened by a Care and Protection Co-ordinator in accordance with [section 20](#DLM149478):
-- (b) in relation to [Part 4](#DLM152191), means a meeting convened or reconvened by a Youth Justice Co-ordinator in accordance with [section 247](#DLM152971) or [section 270](#DLM153415) or [section 281](#DLM153430) or [section 281B](#DLM153433)
+- (a) in relation to [Part 2](#DLM149452), means a meeting convened or reconvened by a care and protection co-ordinator in accordance with [section 20](#DLM149478):
+- (b) in relation to [Part 4](#DLM152191), means a meeting convened or reconvened by a youth justice co-ordinator in accordance with [section 247](#DLM152971) or [section 270](#DLM153415) or [section 281](#DLM153430) or [section 281B](#DLM153433)
 
 **family resource centre** means any premises that provide temporary accommodation for a child or young person and any person who has the care of that child or young person, where that accommodation is provided as part of a programme designed to provide assistance to that person
 
@@ -126,7 +126,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **indictable offence** means an indictable offence within the meaning of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)
 
-**Iwi Social Service** means any incorporated body approved by the chief executive as an Iwi Social Service pursuant to [section 396(1)](#DLM154552)
+**iwi social service** means any incorporated body approved by the chief executive as an iwi social service pursuant to [section 396(1)](#DLM154552)
 
 **lay advocate** does not include any person who is a barrister or solicitor
 
@@ -156,7 +156,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **secure care**, in relation to a child or young person in a residence established under [section 364](#DLM154320), means containment in that residence within a locked room or enclosure with visible physical barriers
 
-**Social Worker** means a person employed under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 in the department as a social worker
+**social worker** means a person employed under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 in the department as a social worker
 
 **summary offence** means a summary offence within the meaning of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742)
 
@@ -177,13 +177,13 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 **young person** means a boy or girl of or over the age of 14 years but under 17 years; but does not include any person who is or has been married or in a civil union
 
-**Youth Advocate** means a barrister or solicitor appointed pursuant to [section 323](#DLM154035) to represent a child or young person
+**youth advocate** means a barrister or solicitor appointed pursuant to [section 323](#DLM154035) to represent a child or young person
 
-**Youth Justice Co-ordinator** means a Youth Justice Co-ordinator appointed by the chief executive pursuant to [section 425](#DLM155030).
+**youth justice co-ordinator** means a youth justice co-ordinator appointed by the chief executive pursuant to [section 425](#DLM155030).
 
 (2) Where any proceedings are being considered or have been taken in respect of any offence allegedly committed by a person when that person was a child or young person, the age of that person at the date of the alleged offence shall be that person's age for the purpose of—
 
-- (a) whether there is jurisdiction to take any proceedings in respect of that alleged offence, and, subject to paragraph (d), which Court has jurisdiction in respect of proceedings that may be taken; and
+- (a) whether there is jurisdiction to take any proceedings in respect of that alleged offence, and, subject to paragraph (d), which court has jurisdiction in respect of proceedings that may be taken; and
 - (b) the proceedings taken,—
 
 but nothing in this subsection shall—
@@ -200,25 +200,26 @@ but nothing in this subsection shall—
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1) **Care and Protection Co-ordinator**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **care and protection co-ordinator**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **chief executive**: inserted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **child abuse**: inserted, on 8 January 1995, by [section 2(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 2(1) **Child and Family Support Service**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **child and family support service**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **Commissioner**: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 2(1) **Community Service**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **community service**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **convene**: inserted, on 8 January 1995, by [section 2(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 2(1) **Court**: amended, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
+- Section 2(1) **court**: amended, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 2(1) **Cultural Authority**: repealed, on 8 January 1995, by [section 2(3)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 2(1) **Cultural Social Service**: inserted, on 8 January 1995, by [section 2(3)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 2(1) **Cultural Social Service**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **cultural social service**: inserted, on 8 January 1995, by [section 2(3)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 2(1) **cultural social service**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **department**: substituted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **Director-General**: repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **enforcement officer** paragraph (b): substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)of the Land Transport Act 1998 (1998 No 110).
 - Section 2(1) **family group conference** paragraph (b): amended, on 8 January 1995, by [section 2(4)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(1) **guardianship**: amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 2(1) **Iwi Authority**: repealed, on 8 January 1995, by [section 2(5)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 2(1) **Iwi Social Service**: inserted, on 8 January 1995, by [section 2(5)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 2(1) **Iwi Social Service**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **iwi social service**: inserted, on 8 January 1995, by [section 2(5)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 2(1) **iwi social service**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **Minister**: substituted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **near relative**: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -231,12 +232,12 @@ but nothing in this subsection shall—
 - Section 2(1) **residence** paragraph (c)(iii): repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **residence** paragraph (c)(iv): amended, on 1 April 2000, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) of the Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
 - Section 2(1) **Social Welfare District** or **District**: repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 2(1) **Social Worker**: substituted, on 1 April 1990, by [section 35(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
-- Section 2(1) **Social Worker**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **social worker**: substituted, on 1 April 1990, by [section 35(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Section 2(1) **social worker**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **traffic offence** paragraph (a): substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 2(1) **working day**: substituted, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 2(1) **young person**: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 2(1) **Youth Justice Co-ordinator**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **youth justice co-ordinator**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(2): substituted, on 8 January 1995, by [section 2(6)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(2)(e): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 2(3): added, on 8 January 1995, by [section 2(6)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
@@ -260,9 +261,9 @@ This Act binds the Crown.
 
 #### 4 Objects
 
-The object of this Act is to promote the wellbeing of children, young persons, and their families and family groups by—
+The object of this Act is to promote the well-being of children, young persons, and their families and family groups by—
 
-- (a) establishing and promoting, and assisting in the establishment and promotion, of services and facilities within the community that will advance the wellbeing of children, young persons, and their families and family groups and that are—
+- (a) establishing and promoting, and assisting in the establishment and promotion, of services and facilities within the community that will advance the well-being of children, young persons, and their families and family groups and that are—
   - (i) appropriate having regard to the needs, values, and beliefs of particular cultural and ethnic groups; and
   - (ii) accessible to and understood by children and young persons and their families and family groups; and
   - (iii) provided by persons and organisations sensitive to the cultural perspectives and aspirations of different racial groups in the community:
@@ -283,7 +284,7 @@ The object of this Act is to promote the wellbeing of children, young persons, a
 
 #### 5 Principles to be applied in exercise of powers conferred by this Act
 
-Subject to [section 6](#DLM149441), any Court which, or person who, exercises any power conferred by or under this Act shall be guided by the following principles:
+Subject to [section 6](#DLM149441), any court which, or person who, exercises any power conferred by or under this Act shall be guided by the following principles:
 
 - (a) the principle that, wherever possible, a child's or young person's family, whanau, hapu, iwi, and family group should participate in the making of decisions affecting that child or young person, and accordingly that, wherever possible, regard should be had to the views of that family, whanau, hapu, iwi, and family group:
 - (b) the principle that, wherever possible, the relationship between a child or young person and his or her family, whanau, hapu, iwi, and family group should be maintained and strengthened:
@@ -299,15 +300,13 @@ Subject to [section 6](#DLM149441), any Court which, or person who, exercises an
 
 - (f) the principle that decisions affecting a child or young person should, wherever practicable, be made and implemented within a time-frame appropriate to the child's or young person's sense of time.
 
-1974 No 72 ss 4A to 4C; 1983 No 129 s 3
+1974 No 72 ss 4A–4C; 1983 No 129 s 3
 
 <a id="DLM149441"></a>
 
 #### 6 Welfare and interests of child or young person paramount
 
 In all matters relating to the administration or application of this Act (other than [Parts 4](#DLM152191) and [5](#DLM154027) and [sections 351 to 360](#DLM154093)), the welfare and interests of the child or young person shall be the first and paramount consideration, having regard to the principles set out in [sections 5](#DLM149440) and [13](#DLM149454).
-
-1974 No 72 s 4
 
 <details><summary>Amendment history</summary>
 
@@ -343,7 +342,7 @@ In all matters relating to the administration or application of this Act (other 
   - (ii) have particular regard for the values, culture, and beliefs of the Maori people; and
   - (iii) support the role of families, whanau, hapu, iwi, and family groups; and
   - (iv) avoid the alienation of children and young persons from their family, whanau, hapu, iwi, and family group:
-- (d) establish and fund Care and Protection Resource Panels:
+- (d) establish and fund care and protection resource panels:
 - (e) establish procedures to ensure that the cases of children and young persons in respect of whom action has been taken under this Act are regularly reviewed in order to assess the adequacy and appropriateness of that action:
 - (f) ensure that persons providing services under this Act receive adequate training and comply with appropriate standards:
 - (g) monitor and assess the services provided under this Act by the department and by other organisations, groups, and individuals.
@@ -384,10 +383,10 @@ In all matters relating to the administration or application of this Act (other 
 
 (1) Where—
 
-- (a) any Court hears any proceedings under this Act relating to a child or young person; or
+- (a) any court hears any proceedings under this Act relating to a child or young person; or
 - (b) any person takes or proposes to take any action under this Act in relation to a child or young person,—
 
-it is the duty of that Court or, as the case requires, that person to ensure that the requirements of this section are carried out wherever practicable.
+it is the duty of that court or, as the case requires, that person to ensure that the requirements of this section are carried out wherever practicable.
 
 (2) The requirements of this section are as follows:
 
@@ -407,13 +406,13 @@ it is the duty of that Court or, as the case requires, that person to ensure tha
 
 <a id="DLM149449"></a>
 
-#### 10 Duty of Court and counsel to explain proceedings
+#### 10 Duty of court and counsel to explain proceedings
 
-(1) Where, in any proceedings under this Act, a child or young person, or any parent or guardian or other person having the care of a child or young person, appears before a Family Court or a Youth Court, the Court shall—
+(1) Where, in any proceedings under this Act, a child or young person, or any parent or guardian or other person having the care of a child or young person, appears before a Family Court or a Youth Court, the court shall—
 
 - (a) explain in a manner and in language that can be understood by the child or young person or other person the nature of the proceedings, including, in the case of proceedings in a Youth Court, the nature and, where the child or young person or other person is not legally represented, the legal implications of the allegations; and
 - (b) satisfy itself that the child or young person or other person understands the proceedings; and
-- (c) where the Court makes any order under [section 83(1)](#DLM150083) or [section 84](#DLM150084) or [section 283](#DLM153436), explain to the child or young person to whom the order relates and to any parent or guardian or other person having the care of the child or young person, in a manner and in language that can be understood by that child or young person or other person,—
+- (c) where the court makes any order under [section 83(1)](#DLM150083) or [section 84](#DLM150084) or [section 283](#DLM153436), explain to the child or young person to whom the order relates and to any parent or guardian or other person having the care of the child or young person, in a manner and in language that can be understood by that child or young person or other person,—
   - (i) the nature and requirements of the order:
   - (ii) any provisions for variation of the order:
   - (iii) the existence of rights of appeal against the order or the finding on which the order is based.
@@ -422,15 +421,15 @@ it is the duty of that Court or, as the case requires, that person to ensure tha
 
 - (a) explain to the person whom that barrister or solicitor represents, in a manner and in language that can be understood by that person, the nature of the proceedings, including, in the case of proceedings in a Youth Court, the nature and legal implications of the allegations; and
 - (b) satisfy himself or herself that the person whom that barrister or solicitor represents understands the proceedings; and
-- (c) where the Court makes any order under [section 83(1)](#DLM150083) or [section 84](#DLM150084) or [section 283](#DLM153436), explain to the person whom that barrister or solicitor represents, in a manner and in language that can be understood by that person, the matters specified in subparagraphs (i) to (iii) of subsection (1)(c).
+- (c) where the court makes any order under [section 83(1)](#DLM150083) or [section 84](#DLM150084) or [section 283](#DLM153436), explain to the person whom that barrister or solicitor represents, in a manner and in language that can be understood by that person, the matters specified in subparagraphs (i) to (iii) of subsection (1)(c).
 
 1974 No 72 s 40(a); 1983 No 129 s 9
 
 <a id="DLM149450"></a>
 
-#### 11 Duty of Court and counsel to encourage and assist child or young person to participate in proceedings
+#### 11 Duty of court and counsel to encourage and assist child or young person to participate in proceedings
 
-Where, in any proceedings under this Act, a child or young person appears before a Family Court or a Youth Court, that Court and the barrister or solicitor representing the child or young person shall, where necessary and appropriate, encourage and assist the child or young person to participate in those proceedings to the degree appropriate to the age and level of maturity of the child or young person.
+Where, in any proceedings under this Act, a child or young person appears before a Family Court or a Youth Court, that court and the barrister or solicitor representing the child or young person shall, where necessary and appropriate, encourage and assist the child or young person to participate in those proceedings to the degree appropriate to the age and level of maturity of the child or young person.
 
 <a id="DLM149451"></a>
 
@@ -448,7 +447,7 @@ Every medical practitioner who carries out a medical examination of any child or
 
 #### 13 Principles
 
-Subject to [sections 5](#DLM149440) and [6](#DLM149441), any Court which, or person who, exercises any powers conferred by or under this Part or [Part 3](#DLM151052) or [Part 3A](#DLM151673) or [sections 341 to 350](#DLM154066) shall be guided by the following principles:
+Subject to [sections 5](#DLM149440) and [6](#DLM149441), any court which, or person who, exercises any powers conferred by or under this Part or [Part 3](#DLM151052) or [Part 3A](#DLM151673) or [sections 341 to 350](#DLM154066) shall be guided by the following principles:
 
 - (a) the principle that children and young persons must be protected from harm, their rights upheld, and their welfare promoted:
 - (b) the principle that the primary role in caring for and protecting a child or young person lies with the child's or young person's family, whanau, hapu, iwi, and family group, and that accordingly—
@@ -483,26 +482,26 @@ Subject to [sections 5](#DLM149440) and [6](#DLM149441), any Court which, or per
 
 #### 14 Definition of child or young person in need of care or protection
 
-(1) A child or young person is in need of care or protection within the meaning of this Part of this Act if—
+(1) A child or young person is in need of care or protection within the meaning of this Part if—
 
 - (a) the child or young person is being, or is likely to be, harmed (whether physically or emotionally or sexually), ill-treated, abused, or seriously deprived; or
-- (b) the child's or young person's development or physical or mental or emotional wellbeing is being, or is likely to be, impaired or neglected, and that impairment or neglect is, or is likely to be, serious and avoidable; or
-- (c) serious differences exist between the child or young person and the parents or guardians or other persons having the care of the child or young person to such an extent that the physical or mental or emotional wellbeing of the child or young person is being seriously impaired; or
+- (b) the child's or young person's development or physical or mental or emotional well-being is being, or is likely to be, impaired or neglected, and that impairment or neglect is, or is likely to be, serious and avoidable; or
+- (c) serious differences exist between the child or young person and the parents or guardians or other persons having the care of the child or young person to such an extent that the physical or mental or emotional well-being of the child or young person is being seriously impaired; or
 - (d) the child or young person has behaved, or is behaving, in a manner that—
-  - (i) is, or is likely to be, harmful to the physical or mental or emotional wellbeing of the child or young person or to others; and
+  - (i) is, or is likely to be, harmful to the physical or mental or emotional well-being of the child or young person or to others; and
   - (ii) the child's or young person's parents or guardians, or the persons having the care of the child or young person, are unable or unwilling to control; or
-- (e) in the case of a child of or over the age of 10 years and under 14 years, the child has committed an offence or offences the number, nature, or magnitude of which is such as to give serious concern for the wellbeing of the child; or
+- (e) in the case of a child of or over the age of 10 years and under 14 years, the child has committed an offence or offences the number, nature, or magnitude of which is such as to give serious concern for the well-being of the child; or
 - (f) the parents or guardians or other persons having the care of the child or young person are unwilling or unable to care for the child or young person; or
 - (g) the parents or guardians or other persons having the care of the child or young person have abandoned the child or young person; or
-- (h) serious differences exist between a parent, guardian, or other person having the care of the child or young person and any other parent, guardian, or other person having the care of the child or young person to such an extent that the physical or mental or emotional wellbeing of the child or young person is being seriously impaired; or
+- (h) serious differences exist between a parent, guardian, or other person having the care of the child or young person and any other parent, guardian, or other person having the care of the child or young person to such an extent that the physical or mental or emotional well-being of the child or young person is being seriously impaired; or
 - (i) the ability of the child or young person to form a significant psychological attachment to the person or persons having the care of the child or young person is being, or is likely to be, seriously impaired because of the number of occasions on which the child or young person has been in the care or charge of a person (not being a person specified in subsection (2)) for the purposes of maintaining the child or young person apart from the child's or young person's parents or guardians.
 
 (2) The persons referred to in subsection (1)(i) are as follows:
 
-- (a) any person who has custody of the child or young person pursuant to the order of any Court, whether or not that Court is a Court within the meaning of this Act:
+- (a) any person who has custody of the child or young person pursuant to the order of any court, whether or not that court is a court within the meaning of this Act:
 - (b) any person who has the child or young person in that person's care—
   - (i) pursuant to an agreement under [section 139](#DLM151023) or [section 140](#DLM151026) or [section 141](#DLM151029) or [section 142](#DLM151035); or
-  - (ii) For the purpose of adoption, and the requirements of [section 6](../1955/93-adoption-act-1955.md#DLM293134) of the Adoption Act 1955 are being complied with:
+  - (ii) for the purpose of adoption, and the requirements of [section 6](../1955/93-adoption-act-1955.md#DLM293134) of the Adoption Act 1955 are being complied with:
 - (c) any person who is caring for the child or young person in—
   - (i) any residential accommodation provided for children or young persons attending a registered school within the meaning of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
   - (ii) a hospital care institution within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001.
@@ -533,7 +532,13 @@ For the purposes of this Act, it does not matter whether the conduct constitutin
 
 #### 15 Reporting of ill-treatment or neglect of child or young person
 
-Any person who believes that any child or young person has been, or is likely to be, harmed (whether physically, emotionally, or sexually), ill-treated, abused, neglected, or deprived may report the matter to a Social Worker or a member of the police.
+Any person who believes that any child or young person has been, or is likely to be, harmed (whether physically, emotionally, or sexually), ill-treated, abused, neglected, or deprived may report the matter to a social worker or a constable.
+
+<details><summary>Amendment history</summary>
+
+- Section 15: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM149468"></a>
 
@@ -551,9 +556,9 @@ No civil, criminal, or disciplinary proceedings shall lie against any person in 
 
 #### 17 Investigation of report of ill-treatment or neglect of child or young person
 
-(1) Where any Social Worker or member of the police receives a report pursuant to [section 15](#DLM149467) relating to a child or young person, that Social Worker or member of the police shall, as soon as practicable after receiving the report, undertake or arrange for the undertaking of such investigation as may be necessary or desirable into the matters contained in the report and shall, as soon as practicable after the investigation has commenced, consult with a Care and Protection Resource Panel in relation to the investigation.
+(1) Where any social worker or constable receives a report pursuant to [section 15](#DLM149467) relating to a child or young person, that social worker or constable shall, as soon as practicable after receiving the report, undertake or arrange for the undertaking of such investigation as may be necessary or desirable into the matters contained in the report and shall, as soon as practicable after the investigation has commenced, consult with a care and protection resource panel in relation to the investigation.
 
-(2) Where, after an investigation under subsection (1) into the matters contained in a report under [section 15](#DLM149467), the Social Worker or member of the police to whom the report was made reasonably believes that the child or young person to whom the report relates is in need of care or protection, that Social Worker or member of the police shall, as soon as practicable, notify a Care and Protection Co-ordinator of those matters in accordance with [section 18](#DLM149472).
+(2) Where, after an investigation under subsection (1) into the matters contained in a report under [section 15](#DLM149467), the social worker or constable to whom the report was made reasonably believes that the child or young person to whom the report relates is in need of care or protection, that social worker or constable shall, as soon as practicable, notify a care and protection co-ordinator of those matters in accordance with [section 18](#DLM149472).
 
 (3) Where any person receives a report pursuant to [section 15](#DLM149467) relating to a child or young person, that person shall, as soon as practicable after—
 
@@ -565,29 +570,38 @@ unless it is impracticable or undesirable to do so, inform the person who made t
 <details><summary>Amendment history</summary>
 
 - Section 17(1): substituted, on 8 January 1995, by [section 6](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343898) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 17(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 17(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
 <a id="DLM149472"></a>
 
-#### 18 Referral of care or protection cases to Care and Protection Co-ordinator or Youth Justice Co-ordinator by Social Workers or members of the police
+#### 18 Referral of care or protection cases to care and protection co-ordinator or youth justice co-ordinator by social workers or constables
 
-(1) Where any Social Worker or member of the police believes, after inquiry, that any child or young person is in need of care or protection (other than on the ground specified in [section 14(1)(e)](#DLM149457)), that Social Worker or member of the police shall forthwith report the matter to a Care and Protection Co-ordinator, who shall convene a family group conference in accordance with [section 20](#DLM149478).
+(1) Where any social worker or constable believes, after inquiry, that any child or young person is in need of care or protection (other than on the ground specified in [section 14(1)(e)](#DLM149457)), that social worker or constable shall forthwith report the matter to a care and protection co-ordinator, who shall convene a family group conference in accordance with [section 20](#DLM149478).
 
-(2) Where any Social Worker suspects that any child is in need of care or protection on the ground specified in [section 14(1)(e)](#DLM149457), that Social Worker may refer the matter to the appropriate enforcement agency.
+(2) Where any social worker suspects that any child is in need of care or protection on the ground specified in [section 14(1)(e)](#DLM149457), that social worker may refer the matter to the appropriate enforcement agency.
 
-(3) Where any enforcement officer believes, after inquiry, that any child is in need of care or protection on the ground specified in [section 14(1)(e)](#DLM149457), that enforcement officer shall forthwith report the matter to a Youth Justice Co-ordinator, who after consulting with that enforcement officer, and if that enforcement officer believes that the making of an application for a declaration under [section 67](#DLM150051) in respect of that child is required in the public interest, shall convene a family group conference in accordance with [section 247](#DLM152971).
+(3) Where any enforcement officer believes, after inquiry, that any child is in need of care or protection on the ground specified in [section 14(1)(e)](#DLM149457), that enforcement officer shall forthwith report the matter to a youth justice co-ordinator, who after consulting with that enforcement officer, and if that enforcement officer believes that the making of an application for a declaration under [section 67](#DLM150051) in respect of that child is required in the public interest, shall convene a family group conference in accordance with [section 247](#DLM152971).
+
+<details><summary>Amendment history</summary>
+
+- Section 18 heading: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 18(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM149473"></a>
 
-#### 19 Referral of care or protection cases to Care and Protection Co-ordinator by other persons or by Court
+#### 19 Referral of care or protection cases to care and protection co-ordinator by other persons or by court
 
 (1) Where—
 
-- (a) after inquiry, any body or organisation (including a Government department or other agency of the Crown, or a local authority) concerned with the welfare of children and young persons; or
-- (b) in any proceedings, any Court—
+- (a) after inquiry, any body or organisation (including a government department or other agency of the Crown, or a local authority) concerned with the welfare of children and young persons; or
+- (b) in any proceedings, any court—
 
-believes that any child or young person is in need of care or protection on one or more of the grounds specified in [section 14(1)](#DLM149457), that body, organisation, or Court may refer the matter to a Care and Protection Co-ordinator.
+believes that any child or young person is in need of care or protection on 1 or more of the grounds specified in [section 14(1)](#DLM149457), that body, organisation, or court may refer the matter to a care and protection co-ordinator.
 
 (1A) Every referral pursuant to subsection (1) shall be accompanied by—
 
@@ -596,26 +610,26 @@ believes that any child or young person is in need of care or protection on one 
 - (c) a statement indicating whether or not the referral is being made with the consent or knowledge of—
   - (i) the parents or guardians or other persons having the care of the child or young person to whom the referral relates; or
   - (ii) the family, whanau, or family group of that child or young person; and
-- (d) any recommendation as to the course of action the Care and Protection Co-ordinator might take in respect of the referral.
+- (d) any recommendation as to the course of action the care and protection co-ordinator might take in respect of the referral.
 
-(2) Every Care and Protection Co-ordinator to whom a case is referred pursuant to subsection (1) shall, where it appears to that Care and Protection Co-ordinator to be necessary to do so,—
+(2) Every care and protection co-ordinator to whom a case is referred pursuant to subsection (1) shall, where it appears to that care and protection co-ordinator to be necessary to do so,—
 
 - (a) except where paragraph (b) applies, convene a family group conference in accordance with [section 20](#DLM149478); or
 - (b) where the child is believed to be in need of care or protection on the ground specified in [section 14(1)(e)](#DLM149457), report the matter to the appropriate enforcement agency; or
 - (c) take such other action as is appropriate in the circumstances.
 
-(3) For the purposes of determining whether or not it is necessary to convene a family group conference pursuant to subsection (2)(a), a Care and Protection Co-ordinator may arrange for a case to be investigated by a Social Worker.
+(3) For the purposes of determining whether or not it is necessary to convene a family group conference pursuant to subsection (2)(a), a care and protection co-ordinator may arrange for a case to be investigated by a social worker.
 
-(4) Every Care and Protection Co-ordinator to whom a case is referred pursuant to subsection (1) by a Court shall,—
+(4) Every care and protection co-ordinator to whom a case is referred pursuant to subsection (1) by a court shall,—
 
-- (a) within 28 days after receiving that referral, furnish to the Court a written report stating—
+- (a) within 28 days after receiving that referral, furnish to the court a written report stating—
   - (i) what action (if any) has been taken with respect to the case as a result of the referral; and
   - (ii) if any such action has been taken, whether that action has resolved the matter, and, if so, how that matter has been resolved; and
   - (iii) what further action (if any) is proposed with respect to the case, and, if any such action is proposed, when that action is likely to be completed; and
-- (b) subject to paragraph (c), where the report furnished pursuant to paragraph (a) indicates that further action is proposed with respect to the case, within 28 days of the furnishing of that report, furnish to the Court a written report stating—
+- (b) subject to paragraph (c), where the report furnished pursuant to paragraph (a) indicates that further action is proposed with respect to the case, within 28 days of the furnishing of that report, furnish to the court a written report stating—
   - (i) what progress (if any) has been made with respect to that action; and
   - (ii) when that action is likely to be completed; and
-- (c) where the report furnished pursuant to paragraph (a) indicates that further action is proposed with respect to the case, on the completion of that action, furnish to the Court a written report stating whether that action has resolved that matter, and, if so, how that matter has been resolved.
+- (c) where the report furnished pursuant to paragraph (a) indicates that further action is proposed with respect to the case, on the completion of that action, furnish to the court a written report stating whether that action has resolved that matter, and, if so, how that matter has been resolved.
 
 <details><summary>Amendment history</summary>
 
@@ -631,15 +645,15 @@ believes that any child or young person is in need of care or protection on one 
 
 #### 20 Convening of family group conferences
 
-Where, pursuant to this Part of this Act, a Care and Protection Co-ordinator is authorised or required to convene or reconvene a family group conference, that Care and Protection Co-ordinator shall, subject to [section 21](#DLM149479), fix the date on which and the time and place at which the conference is to be held.
+Where, pursuant to this Part, a care and protection co-ordinator is authorised or required to convene or reconvene a family group conference, that care and protection co-ordinator shall, subject to [section 21](#DLM149479), fix the date on which and the time and place at which the conference is to be held.
 
 <a id="DLM149479"></a>
 
-#### 21 Care and Protection Co-ordinator to consult family, whanau, or family group on convening of family group conference
+#### 21 Care and protection co-ordinator to consult family, whanau, or family group on convening of family group conference
 
-Every Care and Protection Co-ordinator shall, before convening any family group conference pursuant to this Part in respect of any child or young person,—
+Every care and protection co-ordinator shall, before convening any family group conference pursuant to this Part in respect of any child or young person,—
 
-- (a) consult with a Care and Protection Resource Panel; and
+- (a) consult with a care and protection resource panel; and
 - (b) make all reasonable endeavours to consult with the child's or young person's family, whanau, or family group in relation to—
   - (i) the date on which, and the time and place at which, the conference is to be held; and
   - (ii) the persons who should attend the conference; and
@@ -653,20 +667,20 @@ Every Care and Protection Co-ordinator shall, before convening any family group 
 
 (1) Subject to subsection (2), the following persons are entitled to attend a family group conference convened under this Part:
 
-- (a) the child or young person in respect of whom the conference is held, unless the Care and Protection Co-ordinator convening the conference is of the opinion that—
+- (a) the child or young person in respect of whom the conference is held, unless the care and protection co-ordinator convening the conference is of the opinion that—
   - (i) the attendance of that child or young person would not be in the interests of that child or young person, or would, for any other reason, be undesirable; or
   - (ii) the child or young person would be unable, by reason of its age or level of maturity, to understand the proceedings:
 - (b) every person who is—
   - (i) a parent or guardian of, or a person having the care of, that child or young person; or
   - (ii) a member of the family, whanau, or family group of the child or young person,—
 
-  unless the Care and Protection Co-ordinator convening the conference is of the opinion that that person's attendance would not be in the interests of the child or young person, or would be undesirable for any other reason:
+  unless the care and protection co-ordinator convening the conference is of the opinion that that person's attendance would not be in the interests of the child or young person, or would be undesirable for any other reason:
 
-- (c) the Care and Protection Co-ordinator who is convening the conference, or any Care and Protection Co-ordinator who is acting for that person:
-- (d) where the conference has been convened on the basis of a report under [section 18(1)](#DLM149472) from a Social Worker or a member of the police, that Social Worker or member of the police, or any Social Worker or member of the police who is acting for that person:
+- (c) the care and protection co-ordinator who is convening the conference, or any care and protection co-ordinator who is acting for that person:
+- (d) where the conference has been convened on the basis of a report under [section 18(1)](#DLM149472) from a social worker or a constable, that social worker or constable, or any social worker or constable who is acting for that person:
 - (e) where the conference has been convened on the basis of a referral of a matter under [section 19(1)(a)](#DLM149473) by any body or organisation, a representative of that body or organisation:
 - (f) where the conference has been convened or reconvened, for the purposes of [section 145](#DLM151043), in respect of a child or young person, a representative of the person who has the care of that child or young person pursuant to an agreement to which that section applies, or who it is proposed should have the care of that child or young person pursuant to such an agreement:
-- (g) if the child or young person is under the guardianship of the Court under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), any person appointed as agent for the Court under that Act, or any representative of that person:
+- (g) if the child or young person is under the guardianship of the court under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), any person appointed as agent for the court under that Act, or any representative of that person:
 - (h) any barrister or solicitor or lay advocate representing the child or young person:
 - (i) any person whose attendance at that conference is in accordance with the wishes of the family, whanau, or family group of the child or young person as expressed under [section 21](#DLM149479).
 
@@ -674,6 +688,7 @@ Every Care and Protection Co-ordinator shall, before convening any family group 
 
 <details><summary>Amendment history</summary>
 
+- Section 22(1)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 22(1)(g): substituted, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
 - Section 22(1)(g): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 
@@ -681,28 +696,28 @@ Every Care and Protection Co-ordinator shall, before convening any family group 
 
 <a id="DLM149483"></a>
 
-#### 23 Care and Protection Co-ordinator to ensure that relevant information and advice made available to family group conference
+#### 23 Care and protection co-ordinator to ensure that relevant information and advice made available to family group conference
 
-(1) Every Care and Protection Co-ordinator who convenes a family group conference under this Part shall take all reasonable steps to ensure that all information and advice required by the conference to carry out its functions are made available to the conference.
+(1) Every care and protection co-ordinator who convenes a family group conference under this Part shall take all reasonable steps to ensure that all information and advice required by the conference to carry out its functions are made available to the conference.
 
-(2) Subject to [section 22](#DLM149480), where it is appropriate for any person (including a member of a Care and Protection Resource Panel) to attend a family group conference for the purpose of conveying to that conference any information or advice required by the conference to carry out its functions, that person may attend that conference for that purpose, but may otherwise attend the conference only with the agreement of the conference.
+(2) Subject to [section 22](#DLM149480), where it is appropriate for any person (including a member of a care and protection resource panel) to attend a family group conference for the purpose of conveying to that conference any information or advice required by the conference to carry out its functions, that person may attend that conference for that purpose, but may otherwise attend the conference only with the agreement of the conference.
 
 <a id="DLM149484"></a>
 
-#### 24 Care and Protection Co-ordinator to ascertain views of persons unable to attend family group conference
+#### 24 Care and protection co-ordinator to ascertain views of persons unable to attend family group conference
 
-(1) Every Care and Protection Co-ordinator who convenes a family group conference under this Part shall take all reasonable steps to ascertain the views of the following persons in relation to the matters to be considered at the conference:
+(1) Every care and protection co-ordinator who convenes a family group conference under this Part shall take all reasonable steps to ascertain the views of the following persons in relation to the matters to be considered at the conference:
 
 - (a) any person who is excluded from attendance at the conference pursuant to paragraph (a)(i) or paragraph (b) of [section 22(1)](#DLM149480):
-- (b) any person who is entitled to attend the conference but who has notified the Care and Protection Co-ordinator that he or she or it is unable, for any reason, to do so.
+- (b) any person who is entitled to attend the conference but who has notified the care and protection co-ordinator that he or she or it is unable, for any reason, to do so.
 
-(2) Where, in respect of any family group conference, a Care and Protection Co-ordinator ascertains the views of any person pursuant to subsection (1), that Co-ordinator shall ensure that those views are made known at that conference.
+(2) Where, in respect of any family group conference, a care and protection co-ordinator ascertains the views of any person pursuant to subsection (1), that co-ordinator shall ensure that those views are made known at that conference.
 
 <a id="DLM149485"></a>
 
 #### 25 Notification of convening of family group conference
 
-(1) Subject to subsection (2), every Care and Protection Co-ordinator who convenes a family group conference under this Part shall take all reasonable steps to ensure that notice of the date on which, and the time and place at which, the conference is to be held is given to every person who is entitled to attend that conference.
+(1) Subject to subsection (2), every care and protection co-ordinator who convenes a family group conference under this Part shall take all reasonable steps to ensure that notice of the date on which, and the time and place at which, the conference is to be held is given to every person who is entitled to attend that conference.
 
 (2) No notice is required to be given pursuant to subsection (1) to any person whose whereabouts cannot, after reasonable enquiries, be ascertained.
 
@@ -744,28 +759,36 @@ The functions of a family group conference convened under this Part are as follo
 
 (2) In making such decisions and recommendations and formulating such plans, the conference shall have regard to the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454).
 
-(3) Every Care and Protection Co-ordinator who convenes a family group conference shall cause to be made a written record of the details of the decisions and recommendations made, and the plans formulated, by that conference pursuant to this section.
+(3) Every care and protection co-ordinator who convenes a family group conference shall cause to be made a written record of the details of the decisions and recommendations made, and the plans formulated, by that conference pursuant to this section.
 
 <a id="DLM149490"></a>
 
-#### 30 Care and Protection Co-ordinator to seek agreement to decisions, recommendations, and plans of family group conference
+#### 30 Care and protection co-ordinator to seek agreement to decisions, recommendations, and plans of family group conference
 
-(1) Where a family group conference makes any decision or recommendation, or formulates any plan, pursuant to [section 29(1)](#DLM149489) or subsection (4), the Care and Protection Co-ordinator who convened that conference shall,—
+(1) Where a family group conference makes any decision or recommendation, or formulates any plan, pursuant to [section 29(1)](#DLM149489) or subsection (4) of this section, the care and protection co-ordinator who convened that conference shall,—
 
-- (a) where the conference was convened under [section 18(1)](#DLM149472) on the basis of a report from a Social Worker or a member of the police,—
-  - (i) communicate that decision, recommendation, or plan to that Social Worker or member of the police (or any person acting for that Social Worker or that member of the police), and to every person who will be directly involved in the implementation of the decision, recommendation, or plan; and
-  - (ii) seek the agreement of that Social Worker or member of the police (or any person acting for that Social Worker or that member of the police), and of every other person to whom that decision, recommendation, or plan is communicated pursuant to subparagraph (i), to that decision, recommendation, or plan:
-- (b) where the conference was convened under [section 19(2)(a)](#DLM149473) on the basis of a referral from any body, organisation, or Court,—
-  - (i) communicate that decision, recommendation, or plan to that body, organisation, or Court, and to every person who will be directly involved in the implementation of that decision, recommendation, or plan; and
-  - (ii) seek the agreement of that organisation or body, and of every other person (other than a Court) to whom that decision, recommendation, or plan is communicated pursuant to subparagraph (i), to that decision, recommendation, or plan.
+- (a) where the conference was convened under [section 18(1)](#DLM149472) on the basis of a report from a social worker or a constable,—
+  - (i) communicate that decision, recommendation, or plan to that social worker or constable (or any person acting for that social worker or that constable), and to every person who will be directly involved in the implementation of the decision, recommendation, or plan; and
+  - (ii) seek the agreement of that social worker or constable (or any person acting for that social worker or that constable), and of every other person to whom that decision, recommendation, or plan is communicated pursuant to subparagraph (i), to that decision, recommendation, or plan:
+- (b) where the conference was convened under [section 19(2)(a)](#DLM149473) on the basis of a referral from any body, organisation, or court,—
+  - (i) communicate that decision, recommendation, or plan to that body, organisation, or court, and to every person who will be directly involved in the implementation of that decision, recommendation, or plan; and
+  - (ii) seek the agreement of that organisation or body, and of every other person (other than a court) to whom that decision, recommendation, or plan is communicated pursuant to subparagraph (i), to that decision, recommendation, or plan.
 
-(2) Where, pursuant to paragraph (a)(i) or paragraph (b)(i) of subsection (1), a Care and Protection Co-ordinator meets with any person, body, organisation, or Court for the purpose of communicating to that person, body, organisation, or Court any decision, recommendation, or plan made or formulated by a family group conference, the Care and Protection Co-ordinator may be accompanied by a person nominated by that family group conference.
+(2) Where, pursuant to paragraph (a)(i) or paragraph (b)(i) of subsection (1), a care and protection co-ordinator meets with any person, body, organisation, or court for the purpose of communicating to that person, body, organisation, or court any decision, recommendation, or plan made or formulated by a family group conference, the care and protection co-ordinator may be accompanied by a person nominated by that family group conference.
 
-(3) Where a Care and Protection Co-ordinator is unable to secure agreement, under subsection (1), to a decision, recommendation, or plan made or formulated by a family group conference, the Care and Protection Co-ordinator may, for the purpose of enabling that conference to reconsider that decision, recommendation, or plan, reconvene that conference.
+(3) Where a care and protection co-ordinator is unable to secure agreement, under subsection (1), to a decision, recommendation, or plan made or formulated by a family group conference, the care and protection co-ordinator may, for the purpose of enabling that conference to reconsider that decision, recommendation, or plan, reconvene that conference.
 
 (4) Any family group conference reconvened under subsection (3) may confirm, rescind, or modify its previous decision, recommendation, or plan, or rescind its previous decision, recommendation, or plan and make or formulate a new decision, recommendation, or plan.
 
 (5) Any decision, recommendation, or plan confirmed or modified under subsection (4), and any new decision, recommendation, or plan made or formulated under that subsection, shall be deemed to have been made or formulated pursuant to [section 29](#DLM149489).
+
+<details><summary>Amendment history</summary>
+
+- Section 30(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 30(1)(a)(i): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 30(1)(a)(ii): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM149491"></a>
 
@@ -774,32 +797,39 @@ The functions of a family group conference convened under this Part are as follo
 (1) Where—
 
 - (a) the members of a family group conference are unable to agree on what decisions, recommendations, or plans should be made in relation to the child or young person in respect of whom the conference was convened; or
-- (b) a Care and Protection Co-ordinator is unable to secure agreement under [section 30](#DLM149490) to the decisions, recommendations, and plans made or formulated by a family group conference,—
+- (b) a care and protection co-ordinator is unable to secure agreement under [section 30](#DLM149490) to the decisions, recommendations, and plans made or formulated by a family group conference,—
 
-the Care and Protection Co-ordinator who convened the conference—
+the care and protection co-ordinator who convened the conference—
 
 - (c) shall,—
-  - (i) where the conference was convened under [section 18(1)](#DLM149472) on the basis of a report from a Social Worker or a member of the police, make a report on the matter to that Social Worker or member of the police; or
-  - (ii) in any other case, report the matter to a Social Worker:
-- (d) shall, where proceedings have been commenced under this Act in any Court in relation to the child or young person in respect of whom the conference was convened, report the matter to that Court:
-- (e) shall, in every case, consult with a Care and Protection Resource Panel.
+  - (i) where the conference was convened under [section 18(1)](#DLM149472) on the basis of a report from a social worker or a constable, make a report on the matter to that social worker or constable; or
+  - (ii) in any other case, report the matter to a social worker:
+- (d) shall, where proceedings have been commenced under this Act in any court in relation to the child or young person in respect of whom the conference was convened, report the matter to that court:
+- (e) shall, in every case, consult with a care and protection resource panel.
 
-(2) Where a Care and Protection Co-ordinator makes a report, under subsection (1)(c)(i) or (ii), to any Social Worker or member of the police, that Social Worker or member of the police may take such action under this Act as that person considers appropriate.
+(2) Where a care and protection co-ordinator makes a report, under subsection (1)(c)(i) or (ii), to any social worker or constable, that social worker or constable may take such action under this Act as that person considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 31(1)(c)(i): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 31(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM149492"></a>
 
 #### 32 Records of decisions, recommendations, and plans of family group conferences to be made available to interested persons
 
-(1) Every Care and Protection Co-ordinator who convenes a family group conference under this Part shall ensure that a copy of every record made pursuant to [section 29(3)](#DLM149489) in relation to that conference is given or sent to—
+(1) Every care and protection co-ordinator who convenes a family group conference under this Part shall ensure that a copy of every record made pursuant to [section 29(3)](#DLM149489) in relation to that conference is given or sent to—
 
 - (a) the child or young person in respect of whom the conference was convened, unless the child or young person would be unable, by reason of its age or level of maturity, to understand the contents of the record; and
 - (b) every person who is a parent or guardian of that child or young person or has the care of that child or young person; and
 - (c) any barrister or solicitor or lay advocate representing the child or young person; and
 - (d) any other person who is or will be directly affected by any decision, recommendation, or plan detailed in that record; and
-- (e) where there is an appropriate Iwi Social Service or Cultural Social Service with respect to the child or young person, that Social Service; and
-- (f) the appropriate Care and Protection Resource Panel.
+- (e) where there is an appropriate iwi social service or cultural social service with respect to the child or young person, that social service; and
+- (f) the appropriate care and protection resource panel.
 
-(2) Where any child or young person is the subject of any proceedings under this Act before any Court, a copy of the record made pursuant to [section 29(3)](#DLM149489) in respect of any family group conference held in relation to that child or young person shall be made available to that Court.
+(2) Where any child or young person is the subject of any proceedings under this Act before any court, a copy of the record made pursuant to [section 29(3)](#DLM149489) in respect of any family group conference held in relation to that child or young person shall be made available to that court.
 
 <details><summary>Amendment history</summary>
 
@@ -816,17 +846,17 @@ the Care and Protection Co-ordinator who convened the conference—
 (2) The following persons shall have access to any such record:
 
 - (a) any person to whom a copy of that record is required to be sent pursuant to [section 32](#DLM149492):
-- (b) any Care and Protection Co-ordinator:
-- (c) any Social Worker:
-- (d) any other person who, in the opinion of a Care and Protection Co-ordinator, has a genuine and proper interest in the matter.
+- (b) any care and protection co-ordinator:
+- (c) any social worker:
+- (d) any other person who, in the opinion of a care and protection co-ordinator, has a genuine and proper interest in the matter.
 
 (3) Nothing in this section limits or affects the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
 
 <a id="DLM149495"></a>
 
-#### 34 Chief Executive to give effect to decisions, recommendations, and plans of family group conference
+#### 34 Chief executive to give effect to decisions, recommendations, and plans of family group conference
 
-(1) The chief executive shall consider every decision, recommendation, or plan that is made or formulated by a family group conference pursuant to this Part (other than a decision, recommendation, or plan to which the agreement of a Social Worker is not secured under [section 30](#DLM149490)), and, unless it is clearly impracticable or clearly inconsistent with the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454), shall give effect to that decision, recommendation, or plan by the provision of such services and resources, and the taking of such action and steps, as are necessary and appropriate in the circumstances of the particular case.
+(1) The chief executive shall consider every decision, recommendation, or plan that is made or formulated by a family group conference pursuant to this Part (other than a decision, recommendation, or plan to which the agreement of a social worker is not secured under [section 30](#DLM149490)), and, unless it is clearly impracticable or clearly inconsistent with the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454), shall give effect to that decision, recommendation, or plan by the provision of such services and resources, and the taking of such action and steps, as are necessary and appropriate in the circumstances of the particular case.
 
 (2) The chief executive may, from time to time, make such grants or provide such financial assistance as may be necessary to give effect to any decision, recommendation, or plan made or formulated by a family group conference pursuant to this Part.
 
@@ -846,15 +876,15 @@ Where—
 
 - (a) any decision, recommendation, or plan is made or formulated by a family group conference; and
 - (b) agreement to that decision, recommendation, or plan has been secured under [section 30](#DLM149490); and
-- (c) the implementation of that decision, recommendation, or plan involves any action on the part of the police,—
+- (c) the implementation of that decision, recommendation, or plan involves any action on the part of the Police,—
 
-unless it is clearly impracticable or clearly inconsistent with the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454) to do so, it is the duty of the police to give effect to that decision, recommendation, or plan by the taking of such action and steps as are necessary and appropriate in the circumstances of the particular case.
+unless it is clearly impracticable or clearly inconsistent with the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454) to do so, it is the duty of the Police to give effect to that decision, recommendation, or plan by the taking of such action and steps as are necessary and appropriate in the circumstances of the particular case.
 
 <a id="DLM149498"></a>
 
 #### 36 Family group conference may reconvene to review its decisions, recommendations, and plans
 
-(1) Where any decision, recommendation, or plan is made or formulated by a family group conference pursuant to this Part, the Care and Protection Co-ordinator who convened that conference may from time to time, at that Co-ordinator's own motion or at the request of at least 2 members of that conference, reconvene that conference for the purpose of reviewing that decision, recommendation, or plan.
+(1) Where any decision, recommendation, or plan is made or formulated by a family group conference pursuant to this Part, the care and protection co-ordinator who convened that conference may from time to time, at that co-ordinator's own motion or at the request of at least 2 members of that conference, reconvene that conference for the purpose of reviewing that decision, recommendation, or plan.
 
 (2) [Sections 20 to 35](#DLM149478) shall apply, with all necessary modifications, with respect to every family group conference reconvened under this section.
 
@@ -862,9 +892,9 @@ unless it is clearly impracticable or clearly inconsistent with the principles s
 
 #### 37 Proceedings of family group conference privileged
 
-(1) No evidence shall be admissible in any Court, or before any person acting judicially, of any information, statement, or admission disclosed or made in the course of a family group conference.
+(1) No evidence shall be admissible in any court, or before any person acting judicially, of any information, statement, or admission disclosed or made in the course of a family group conference.
 
-(2) Nothing in subsection (1) applies to a record made by a Care and Protection Co-ordinator under [section 29(3)](#DLM149489).
+(2) Nothing in subsection (1) applies to a record made by a care and protection co-ordinator under [section 29(3)](#DLM149489).
 
 <a id="DLM150000"></a>
 
@@ -890,24 +920,26 @@ unless it is clearly impracticable or clearly inconsistent with the principles s
 
 #### 39 Place of safety warrants
 
-(1) Any District Court Judge or, if no District Court Judge is available, any Justice or any Community Magistrate or any Registrar (not being a member of the police), who, on application in writing made on oath, is satisfied that there are reasonable grounds for suspecting that a child or young person is suffering, or is likely to suffer, ill-treatment, neglect, deprivation, abuse, or harm may issue a warrant authorising any member of the police or a Social Worker, either by name or generally, to search for the child or young person.
+(1) Any District Court Judge or, if no District Court Judge is available, any Justice or any Community Magistrate or any Registrar (not being a constable), who, on application in writing made on oath, is satisfied that there are reasonable grounds for suspecting that a child or young person is suffering, or is likely to suffer, ill-treatment, neglect, deprivation, abuse, or harm may issue a warrant authorising any constable or a social worker, either by name or generally, to search for the child or young person.
 
-(2) An application for a warrant under subsection (1) may be made by a member of the police or a Social Worker.
+(2) An application for a warrant under subsection (1) may be made by a constable or a social worker.
 
 (3) Any person authorised by warrant under this section to search for any child or young person may—
 
 - (a) enter and search, by force if necessary, any dwellinghouse, building, aircraft, ship, carriage, vehicle, premises or place:
 - (b) if that person believes, on reasonable grounds, that the child or young person has suffered, or is likely to suffer, ill-treatment, serious neglect, abuse, serious deprivation, or serious harm,—
   - (i) remove or detain, by force if necessary, the child or young person and place the child or young person in the custody of the chief executive; or
-  - (ii) where the child or young person is in a hospital, direct the Medical Superintendent of that hospital to keep that child or young person in that hospital.
+  - (ii) where the child or young person is in a hospital, direct the medical superintendent of that hospital to keep that child or young person in that hospital.
 
 (4) Where any direction is issued pursuant to subsection (3)(b)(ii) in respect of any child or young person, that child or young person shall be deemed to have been placed in the custody of the chief executive pursuant to this section.
 
-1974 No 72 s 7(1)-(3)
+1974 No 72 s 7(1)–(3)
 
 <details><summary>Amendment history</summary>
 
+- Section 39(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 39(1): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 39(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 39(3)(b)(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 39(4): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -917,16 +949,16 @@ unless it is clearly impracticable or clearly inconsistent with the principles s
 
 #### 40 Warrant to remove child or young person
 
-(1) Where an application for a declaration under [section 67](#DLM150051) has been made in respect of a child or young person, any District Court Judge or, if no District Court Judge is available, any Justice or any Community Magistrate or any Registrar (not being a member of the police), may, on application in writing made on oath, where there are reasonable grounds for believing that the child or young person is—
+(1) Where an application for a declaration under [section 67](#DLM150051) has been made in respect of a child or young person, any District Court Judge or, if no District Court Judge is available, any Justice or any Community Magistrate or any Registrar (not being a constable), may, on application in writing made on oath, where there are reasonable grounds for believing that the child or young person is—
 
 - (a) suffering, or is likely to suffer, ill-treatment, serious neglect, abuse, serious deprivation, or serious harm; or
 - (b) so seriously disturbed as to be likely—
   - (i) to act in a manner harmful to the child or young person or any other person; or
   - (ii) to cause serious damage to property,—
 
-  issue a warrant authorising any member of the police or a Social Worker, either by name or generally, to search for the child or young person.
+  issue a warrant authorising any constable or a social worker, either by name or generally, to search for the child or young person.
 
-(2) An application for a warrant under subsection (1) may be made by a member of the police or a Social Worker.
+(2) An application for a warrant under subsection (1) may be made by a constable or a social worker.
 
 (3) The alleged commission of an offence shall not of itself be sufficient grounds for the issue of a warrant under this section.
 
@@ -935,15 +967,17 @@ unless it is clearly impracticable or clearly inconsistent with the principles s
 - (a) enter and search, by force if necessary, any dwellinghouse, building, aircraft, ship, carriage, vehicle, premises or place:
 - (b) either—
   - (i) remove or detain, by force if necessary, the child or young person and place the child or young person in the custody of the chief executive; or
-  - (ii) where the child or young person is in a hospital, direct the Medical Superintendent of that hospital to keep that child or young person in that hospital.
+  - (ii) where the child or young person is in a hospital, direct the medical superintendent of that hospital to keep that child or young person in that hospital.
 
 (5) Where any direction is issued pursuant to subsection (4)(b)(ii) in respect of any child or young person, that child or young person shall be deemed to have been placed in the custody of the chief executive pursuant to this section.
 
-1974 No 72 s 28(1)-(3)
+1974 No 72 s 28(1)–(3)
 
 <details><summary>Amendment history</summary>
 
+- Section 40(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 40(1): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 40(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 40(4)(b)(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 40(5): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -965,23 +999,26 @@ unless it is clearly impracticable or clearly inconsistent with the principles s
 
 #### 42 Search without warrant
 
-(1) Any member of the police who believes on reasonable grounds that it is critically necessary to protect a child or young person from injury or death may, without warrant,—
+(1) Any constable who believes on reasonable grounds that it is critically necessary to protect a child or young person from injury or death may, without warrant,—
 
 - (a) enter and search, by force if necessary, any dwellinghouse, building, aircraft, ship, carriage, vehicle, premises or place:
 - (b) remove or detain, by force if necessary, the child or young person and place the child or young person in the custody of the chief executive.
 
-(2) Every member of the police who exercises any powers conferred by subsection (1) shall, on first entering any dwellinghouse, building, aircraft, ship, carriage, vehicle, premises or place, and if requested, at any subsequent time,—
+(2) Every constable who exercises any powers conferred by subsection (1) shall, on first entering any dwellinghouse, building, aircraft, ship, carriage, vehicle, premises or place, and if requested, at any subsequent time,—
 
 - (a) produce evidence of identity; and
 - (b) disclose that those powers are being exercised under this section.
 
-(3) A member of the police who exercises the power conferred by subsection (1) shall, within 3 days after the day on which the power is exercised, forward to the Commissioner of Police a written report on the exercise of the power and the circumstances in which it came to be exercised.
+(3) A constable who exercises the power conferred by subsection (1) shall, within 3 days after the day on which the power is exercised, forward to the Commissioner of Police a written report on the exercise of the power and the circumstances in which it came to be exercised.
 
 1974 No 72 s 8
 
 <details><summary>Amendment history</summary>
 
+- Section 42(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 42(1)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 42(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 42(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -994,7 +1031,7 @@ unless it is clearly impracticable or clearly inconsistent with the principles s
 - (a) a parent or guardian of the child or young person; or
 - (b) any other person who previously had the care of the child or young person; or
 - (c) any member of the child's or young person's family, whanau, or family group; or
-- (d) any person approved by a Social Worker.
+- (d) any person approved by a social worker.
 
 (2) If it is not practicable or appropriate to place the child or young person with any of the persons specified in any of paragraphs (a) to (d) of subsection (1), the chief executive may place the child or young person in a residence.
 
@@ -1013,9 +1050,9 @@ unless it is clearly impracticable or clearly inconsistent with the principles s
 
 #### 44 Parent or guardian may apply for release of or access to child or young person
 
-(1) Where a child or young person is placed in the custody of the chief executive pursuant to [section 39](#DLM150002) or [section 40](#DLM150005) or [section 42](#DLM150010), any parent or guardian or other person previously having the care of the child or young person may apply to the Court for the release of that child or young person, or for access to that child or young person while he or she is in the custody of the chief executive, and the Court may make any order that it is empowered to make under [section 46](#DLM150018).
+(1) Where a child or young person is placed in the custody of the chief executive pursuant to [section 39](#DLM150002) or [section 40](#DLM150005) or [section 42](#DLM150010), any parent or guardian or other person previously having the care of the child or young person may apply to the court for the release of that child or young person, or for access to that child or young person while he or she is in the custody of the chief executive, and the court may make any order that it is empowered to make under [section 46](#DLM150018).
 
-(2) An application may be made under subsection (1) at any time before the child or young person is released from the custody of the chief executive or is brought before the Court in accordance with [section 45](#DLM150016).
+(2) An application may be made under subsection (1) at any time before the child or young person is released from the custody of the chief executive or is brought before the court in accordance with [section 45](#DLM150016).
 
 <details><summary>Amendment history</summary>
 
@@ -1026,14 +1063,14 @@ unless it is clearly impracticable or clearly inconsistent with the principles s
 
 <a id="DLM150016"></a>
 
-#### 45 Child or young person placed in custody of chief executive to be brought before Court within 5 days unless sooner released
+#### 45 Child or young person placed in custody of chief executive to be brought before court within 5 days unless sooner released
 
 A child or young person who is placed in the custody of the chief executive pursuant to [section 39](#DLM150002) or [section 40](#DLM150005) or [section 42](#DLM150010)—
 
-- (a) shall be brought before the Court not later than the 5th day after the date on which that child or young person is so placed, unless, before that day,—
+- (a) shall be brought before the court not later than the fifth day after the date on which that child or young person is so placed, unless, before that day,—
   - (i) the child or young person is released from that custody; or
   - (ii) an order is made under [section 78](#DLM150069) with respect to the custody of that child or young person:
-- (b) may be kept in the custody of the chief executive until the child or young person is brought before the Court in accordance with paragraph (a), or for such further period as may be directed by a Family Court Judge.
+- (b) may be kept in the custody of the chief executive until the child or young person is brought before the court in accordance with paragraph (a), or for such further period as may be directed by a Family Court Judge.
 
 <details><summary>Amendment history</summary>
 
@@ -1045,13 +1082,13 @@ A child or young person who is placed in the custody of the chief executive purs
 
 <a id="DLM150018"></a>
 
-#### 46 Powers of Court where application made under section 44 or child or young person brought before Court under section 45
+#### 46 Powers of court where application made under section 44 or child or young person brought before court under section 45
 
-Where an application is made to the Court under [section 44](#DLM150014), or a child or young person is brought before the Court pursuant to [section 45](#DLM150016), the Court may—
+Where an application is made to the court under [section 44](#DLM150014), or a child or young person is brought before the court pursuant to [section 45](#DLM150016), the court may—
 
 - (a) make an order—
   - (i) directing that the child or young person be released from custody; and
-  - (ii) subject to any order in force under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) and relating to who has the role of providing day-to-day care for the child or young person, directing that the role of providing day-to-day care for the child or young person be exercised by any person the Court thinks fit:
+  - (ii) subject to any order in force under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) and relating to who has the role of providing day-to-day care for the child or young person, directing that the role of providing day-to-day care for the child or young person be exercised by any person the court thinks fit:
 - (b) if an application for a declaration under [section 67](#DLM150051) has been made in respect of the child or young person, make an order under [section 78](#DLM150069) relating to the custody of the child or young person pending the determination of the application:
 - (c) make any order that it is empowered to make under [section 121](#DLM150478).
 
@@ -1063,14 +1100,14 @@ Where an application is made to the Court under [section 44](#DLM150014), or a c
 
 <a id="DLM150020"></a>
 
-#### 47 Social Worker or member of police to furnish report to Commissioner where child or young person released before required to be brought before Court
+#### 47 Social worker or constable to furnish report to Commissioner where child or young person released before required to be brought before court
 
 (1) Where—
 
 - (a) a child or young person is placed in the custody of the chief executive pursuant to [section 39](#DLM150002) or [section 40](#DLM150005) or [section 42](#DLM150010); and
-- (b) the child or young person is released from that custody before the child or young person is required by [section 45(a)](#DLM150016) to be brought before the Court,—
+- (b) the child or young person is released from that custody before the child or young person is required by [section 45(a)](#DLM150016) to be brought before the court,—
 
-the Social Worker or member of the police who placed the child or young person in that custody shall, as soon as practicable after the release of the child or young person, send to the Commissioner a report containing the details required by subsection (2).
+the social worker or constable who placed the child or young person in that custody shall, as soon as practicable after the release of the child or young person, send to the Commissioner a report containing the details required by subsection (2).
 
 (2) The details to be included in a report required by subsection (1) in relation to the placing of a child or young person in the custody of the chief executive are as follows:
 
@@ -1079,16 +1116,19 @@ the Social Worker or member of the police who placed the child or young person i
 - (c) where and with whom the chief executive placed the child or young person while the child or young person was in the chief executive's custody:
 - (d) whether a medical examination of the child or young person was carried out pursuant to [section 53](#DLM150032), and, if so, the findings of that examination:
 - (e) the reason for releasing the child or young person from the custody of the chief executive:
-- (f) the details of any further action that the Social Worker or member of the police has taken, or is proposing to take, in relation to the child or young person.
+- (f) the details of any further action that the social worker or constable has taken, or is proposing to take, in relation to the child or young person.
 
 <details><summary>Amendment history</summary>
 
+- Section 47 heading: amended, on 1 October 2008, pursuant to [section 116(a)(i)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 47(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 47(1)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 47(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 47(2)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 47(2)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 47(2)(c): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 47(2)(e): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 47(2)(f): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -1096,19 +1136,19 @@ the Social Worker or member of the police who placed the child or young person i
 
 #### 48 Unaccompanied children and young persons
 
-(1) Where a child or young person is found unaccompanied by a parent or guardian or other person who usually has the care of the child or young person in a situation in which the child's or young person's physical or mental health is being, or is likely to be, impaired, a member of the police may, using such force as may reasonably be necessary, take the child or young person and—
+(1) Where a child or young person is found unaccompanied by a parent or guardian or other person who usually has the care of the child or young person in a situation in which the child's or young person's physical or mental health is being, or is likely to be, impaired, a constable may, using such force as may reasonably be necessary, take the child or young person and—
 
 - (a) with the consent of the child or young person, deliver the child or young person into the custody of a parent or guardian or other person usually having the care of the child or young person; or
 - (b) if—
   - (i) the child or young person does not wish to be returned to a parent or guardian or other person having the care of the child or young person; or
   - (ii) no parent or guardian or other such person is willing or able to have custody of the child or young person,—
 
-  place the child or young person in the custody of the chief executive by delivering the child or young person to a Social Worker.
+  place the child or young person in the custody of the chief executive by delivering the child or young person to a social worker.
 
-(2) Placement of a child or young person in the custody of the chief executive shall be sufficient authority for the detention of the child or young person by a Social Worker or in a residence under this Act until—
+(2) Placement of a child or young person in the custody of the chief executive shall be sufficient authority for the detention of the child or young person by a social worker or in a residence under this Act until—
 
 - (a) the child or young person agrees to being returned to a parent or guardian or other person usually having the care of the child or young person who is willing to have the care of the child or young person; or
-- (b) an application is made to the Court for a declaration under [section 67](#DLM150051) and the child or young person is brought before the Court for the purpose of determining whether the child or young person is to be held in custody pending the disposal of the application; or
+- (b) an application is made to the court for a declaration under [section 67](#DLM150051) and the child or young person is brought before the court for the purpose of determining whether the child or young person is to be held in custody pending the disposal of the application; or
 - (c) where the circumstances of the case indicate that the child or young person is, or may be, in need of care or protection, the expiry of 5 days after the day on which the child or young person was placed in custody, or in any other case, 3 days after that date—
 
 whichever first occurs.
@@ -1119,6 +1159,7 @@ whichever first occurs.
 
 <details><summary>Amendment history</summary>
 
+- Section 48(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 48(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 48(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 48(3): amended, on 8 January 1995, by [section 8](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344600) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
@@ -1131,34 +1172,35 @@ whichever first occurs.
 
 #### 49 Court may order medical examination of child or young person
 
-(1) Where the Court is satisfied—
+(1) Where the court is satisfied—
 
 - (a) that there are reasonable grounds for suspecting that a child or young person is suffering ill-treatment, abuse, neglect, deprivation, or serious harm; and
 - (b) that it is expedient that a medical examination of that child or young person be carried out for the purpose of determining whether that suspicion is well-founded,—
 
-the Court may order the child or young person to attend for a medical examination by a medical practitioner.
+the court may order the child or young person to attend for a medical examination by a medical practitioner.
 
-(2) An application for an order under subsection (1) may be made by a Social Worker or a member of the police.
+(2) An application for an order under subsection (1) may be made by a social worker or a constable.
 
-(3) Every application for an order under subsection (1) shall be served on the barrister or solicitor representing the child or young person and on such other persons as the Court directs.
+(3) Every application for an order under subsection (1) shall be served on the barrister or solicitor representing the child or young person and on such other persons as the court directs.
 
 (4) The following persons shall be entitled to appear and be heard on the hearing of an application under this section:
 
 - (a) the applicant:
 - (b) any person on whom the application is served:
-- (c) with the leave of the Court, any other person.
+- (c) with the leave of the court, any other person.
 
 <details><summary>Amendment history</summary>
 
 - Section 49(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 49(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
 <a id="DLM150029"></a>
 
-#### 50 Ex parte application for order for medical examination
+#### 50 *Ex parte* application for order for medical examination
 
-(1) An order may be made under [section 49](#DLM150027) on an *ex parte* application if the Court is satisfied—
+(1) An order may be made under [section 49](#DLM150027) on an *ex parte* application if the court is satisfied—
 
 - (a) that the delay that would be caused by proceeding on notice would or might entail risk to the personal safety of the child or young person who is the subject of the application; or
 - (b) that proceeding on notice would be likely to prejudice investigations into whether the child or young person is in need of care or protection.
@@ -1171,31 +1213,31 @@ the Court may order the child or young person to attend for a medical examinatio
 
 #### 51 Court may impose conditions on order for medical examination
 
-Any order under [section 49](#DLM150027) may be made on such terms and conditions as the Court thinks fit, including restrictions on the nature of the medical examination that may be carried out and the procedures that may be used to carry out that examination.
+Any order under [section 49](#DLM150027) may be made on such terms and conditions as the court thinks fit, including restrictions on the nature of the medical examination that may be carried out and the procedures that may be used to carry out that examination.
 
 <a id="DLM150031"></a>
 
 #### 52 Medical practitioner to prepare report on examination
 
-(1) Every medical practitioner who carries out a medical examination of a child or young person pursuant to an order under [section 49](#DLM150027) shall forthwith prepare a written report of the results of that examination and shall supply that report to the Court.
+(1) Every medical practitioner who carries out a medical examination of a child or young person pursuant to an order under [section 49](#DLM150027) shall forthwith prepare a written report of the results of that examination and shall supply that report to the court.
 
-(2) A copy of every report supplied to the Court pursuant to subsection (1) shall be given by the Registrar to—
+(2) A copy of every report supplied to the court pursuant to subsection (1) shall be given by the Registrar to—
 
 - (a) every person entitled to appear and be heard on the application to which the report relates:
-- (b) any other person whom the Court considers has a proper interest in receiving a copy of the report.
+- (b) any other person whom the court considers has a proper interest in receiving a copy of the report.
 
 <a id="DLM150032"></a>
 
-#### 53 Medical examination of child or young person at request of Social Worker
+#### 53 Medical examination of child or young person at request of social worker
 
 (1) This section applies to any child or young person—
 
 - (a) in respect of whom a warrant has been issued under [section 39](#DLM150002); or
 - (b) who is placed in the custody of the chief executive under that section or under [section 40](#DLM150005) or [section 42](#DLM150010).
 
-(2) A Social Worker may, with the consent of any parent or guardian of the child or young person, arrange for any child or young person to whom this section applies to be medically examined by a medical practitioner.
+(2) A social worker may, with the consent of any parent or guardian of the child or young person, arrange for any child or young person to whom this section applies to be medically examined by a medical practitioner.
 
-(3) Where, after making reasonable efforts to do so, a Social Worker does not obtain the consent of a parent or guardian of a child or young person to a medical examination under subsection (2), a Social Worker may require the child or young person to be medically examined by a medical practitioner.
+(3) Where, after making reasonable efforts to do so, a social worker does not obtain the consent of a parent or guardian of a child or young person to a medical examination under subsection (2), a social worker may require the child or young person to be medically examined by a medical practitioner.
 
 <details><summary>Amendment history</summary>
 
@@ -1209,9 +1251,9 @@ Any order under [section 49](#DLM150027) may be made on such terms and condition
 
 #### 54 Child or young person entitled to have adult present
 
-Every child or young person who is medically examined under [section 53](#DLM150032) is entitled to have present during that examination one adult—
+Every child or young person who is medically examined under [section 53](#DLM150032) is entitled to have present during that examination 1 adult—
 
-- (a) who is nominated for that purpose by that child or young person or, if the age or level of maturity of the child or young person makes it impracticable for him or her to make such a nomination, by a Social Worker; and
+- (a) who is nominated for that purpose by that child or young person or, if the age or level of maturity of the child or young person makes it impracticable for him or her to make such a nomination, by a social worker; and
 - (b) who consents to be present.
 
 <a id="DLM150036"></a>
@@ -1231,13 +1273,13 @@ Every child or young person who is medically examined under [section 53](#DLM150
 
 #### 56 Medical practitioner to prepare report on examination
 
-Every medical practitioner who carries out a medical examination of a child or young person under [section 53](#DLM150032) shall forthwith prepare a written report of the results of that examination and shall supply that report to the Social Worker by whom the examination was arranged or required, as the case may be.
+Every medical practitioner who carries out a medical examination of a child or young person under [section 53](#DLM150032) shall forthwith prepare a written report of the results of that examination and shall supply that report to the social worker by whom the examination was arranged or required, as the case may be.
 
 <a id="DLM150038"></a>
 
-#### 57 Social Worker to make report to chief executive
+#### 57 Social worker to make report to chief executive
 
-A Social Worker who exercises the power under [section 53(3)](#DLM150032) to require a medical examination to be carried out shall, within 3 days after the day on which that examination is carried out, forward to the chief executive a written report on the exercise of that power and the circumstances in which it came to be exercised.
+A social worker who exercises the power under [section 53(3)](#DLM150032) to require a medical examination to be carried out shall, within 3 days after the day on which that examination is carried out, forward to the chief executive a written report on the exercise of that power and the circumstances in which it came to be exercised.
 
 <details><summary>Amendment history</summary>
 
@@ -1253,7 +1295,7 @@ A Social Worker who exercises the power under [section 53(3)](#DLM150032) to req
 Where any person prepares a report pursuant to [section 52](#DLM150031) or [section 56](#DLM150037), the fees and expenses of that person shall be paid—
 
 - (a) out of money appropriated by Parliament for the purpose; or
-- (b) if the Court so decides, by such party or parties to the proceedings as the Court may order.
+- (b) if the court so decides, by such party or parties to the proceedings as the court may order.
 
 ### Production of documents relevant to investigation
 
@@ -1263,22 +1305,30 @@ Where any person prepares a report pursuant to [section 52](#DLM150031) or [sect
 
 (1) Subject to subsection (4), where—
 
-- (a) any Social Worker or member of the police believes, on reasonable grounds, that any person has in that person's possession, custody, or power any document that contains, or that the Social Worker or member of the police considers is likely to contain, information necessary or relevant for the purpose of determining whether any child or young person is in need of care or protection (other than on the ground specified in [section 14(1)(e)](#DLM149457)); and
-- (b) that person has refused to allow that document to be inspected by that Social Worker or member of the police,—
+- (a) any social worker or constable believes, on reasonable grounds, that any person has in that person's possession, custody, or power any document that contains, or that the social worker or constable considers is likely to contain, information necessary or relevant for the purpose of determining whether any child or young person is in need of care or protection (other than on the ground specified in [section 14(1)(e)](#DLM149457)); and
+- (b) that person has refused to allow that document to be inspected by that social worker or constable,—
 
-that Social Worker or member of the police may apply to the Court for an order requiring that person to produce that document for inspection by that Social Worker or member of the police.
+that social worker or constable may apply to the court for an order requiring that person to produce that document for inspection by that social worker or constable.
 
-(2) Subject to [section 60](#DLM150043), notice of an application under subsection (1) for an order for the production of a document shall be given by the applicant to the person in respect of whom the order is sought and to such other person or persons as the Court directs.
+(2) Subject to [section 60](#DLM150043), notice of an application under subsection (1) for an order for the production of a document shall be given by the applicant to the person in respect of whom the order is sought and to such other person or persons as the court directs.
 
 (3) The applicant and every person to whom notice of an application under subsection (1) is given shall be entitled to appear and be heard on the hearing of the application.
 
 (4) Nothing in subsection (1) applies in respect of any document the production of which would breach legal professional privilege.
 
+<details><summary>Amendment history</summary>
+
+- Section 59(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 59(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 59(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
+
 <a id="DLM150043"></a>
 
-#### 60 Ex parte application for order for production of document
+#### 60 *Ex parte* application for order for production of document
 
-(1) An order may be made under [section 61](#DLM150044) on an *ex parte* application if the Court is satisfied that proceeding on notice would be likely to prejudice investigations into whether a child or young person is in need of care or protection.
+(1) An order may be made under [section 61](#DLM150044) on an *ex parte* application if the court is satisfied that proceeding on notice would be likely to prejudice investigations into whether a child or young person is in need of care or protection.
 
 (2) Where an order is made under [section 61](#DLM150044) on an *ex parte* application, the person in respect of whom the order is made, or any other person affected by the order, may apply at any time for a variation or discharge of the order.
 
@@ -1286,9 +1336,9 @@ that Social Worker or member of the police may apply to the Court for an order r
 
 #### 61 Court may order document to be produced
 
-(1) Where an application is made under [section 59](#DLM150042) for the production of any document, and the Court is satisfied that the document contains information necessary or relevant for the purpose of determining whether any child or young person is in need of care or protection (other than on the ground specified in [section 14(1)(e)](#DLM149457)), the Court may, subject to [section 59(4)](#DLM150042), order the person named in the application as the person who has the document in that person's possession, custody, or power to produce that document for inspection by the applicant.
+(1) Where an application is made under [section 59](#DLM150042) for the production of any document, and the court is satisfied that the document contains information necessary or relevant for the purpose of determining whether any child or young person is in need of care or protection (other than on the ground specified in [section 14(1)(e)](#DLM149457)), the court may, subject to [section 59(4)](#DLM150042), order the person named in the application as the person who has the document in that person's possession, custody, or power to produce that document for inspection by the applicant.
 
-(2) The Court may inspect any document for the purpose of determining whether to make an order under this section for the production of that document, and for that purpose may order that document to be produced to the Court.
+(2) The court may inspect any document for the purpose of determining whether to make an order under this section for the production of that document, and for that purpose may order that document to be produced to the court.
 
 (3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,000 who, being a person who is ordered pursuant to this section to produce any document, refuses or fails to comply with that order.
 
@@ -1301,41 +1351,59 @@ that Social Worker or member of the police may apply to the Court for an order r
 (2) Subject to [section 59(4)](#DLM150042), no person shall be excused from producing any document under [section 61](#DLM150044)—
 
 - (a) on the ground that the production of that document could or would tend to incriminate that person or subject that person to any penalty or forfeiture; or
-- (b) on the ground of any other privilege that could otherwise be claimed by that person in relation to the production of the document in any proceedings in a Court.
+- (b) on the ground of any other privilege that could otherwise be claimed by that person in relation to the production of the document in any proceedings in a court.
 
 <a id="DLM150046"></a>
 
 #### 63 Right to remove, retain, and make copies of document produced under section 61
 
-A Social Worker or member of the police to whom a document is produced for inspection under [section 61](#DLM150044) may—
+A social worker or constable to whom a document is produced for inspection under [section 61](#DLM150044) may—
 
 - (a) remove and retain that document for so long as is necessary for a full inspection of that document:
 - (b) make copies of that document.
+
+<details><summary>Amendment history</summary>
+
+- Section 63: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM150047"></a>
 
 #### 64 Document produced under section 61 not to be used for any other purpose
 
-(1) A Social Worker or member of the police to whom a document is produced for inspection under [section 61](#DLM150044)—
+(1) A social worker or constable to whom a document is produced for inspection under [section 61](#DLM150044)—
 
 - (a) shall make use of that document, and any copy of that document taken pursuant to [section 63(b)](#DLM150046), only for the purposes of this Part; and
 - (b) except for the purposes of this Part, shall not disclose that document, or any copy of that document taken pursuant to [section 63(b)](#DLM150046), to any other person.
 
 (2) Every person commits an offence and is liable on summary conviction to a fine not exceeding $2,000 who contravenes subsection (1).
 
+<details><summary>Amendment history</summary>
+
+- Section 64(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
+
 <a id="DLM150048"></a>
 
 #### 65 Use of documents in subsequent proceedings
 
-(1) No document produced, pursuant to an order under [section 61](#DLM150044), to any Social Worker or member of the police shall be admissible as evidence in any proceedings under this Act or any other Act if, but for the provisions of [section 62](#DLM150045), that document could not, by virtue of any enactment, rule of law, or privilege, have been ordered to be so produced.
+(1) No document produced, pursuant to an order under [section 61](#DLM150044), to any social worker or constable shall be admissible as evidence in any proceedings under this Act or any other Act if, but for the provisions of [section 62](#DLM150045), that document could not, by virtue of any enactment, rule of law, or privilege, have been ordered to be so produced.
 
 (2) No document or information shall be privileged from being given in evidence in any proceedings under this Act or any other Act, and no objection to the admissibility of any document or information in any such proceedings shall be upheld, merely because the document or information was obtained as a result of the production of any document pursuant to an order under [section 61](#DLM150044).
 
+<details><summary>Amendment history</summary>
+
+- Section 65(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
+
 <a id="DLM150049"></a>
 
-#### 66 Government Departments may be required to supply information
+#### 66 Government departments may be required to supply information
 
-(1) Every Government Department, agent, or instrument of the Crown and every statutory body shall, when required, supply to every Care and Protection Co-ordinator, Social Worker, or member of the police such information as it has in its possession relating to any child or young person where that information is required—
+(1) Every government department, agent, or instrument of the Crown and every statutory body shall, when required, supply to every care and protection co-ordinator, social worker, or constable such information as it has in its possession relating to any child or young person where that information is required—
 
 - (a) for the purposes of determining whether that child or young person is in need of care or protection (other than on the ground specified in [section 14(1)(e)](#DLM149457)); or
 - (b) for the purposes of any proceedings under this Part.
@@ -1347,13 +1415,19 @@ A Social Worker or member of the police to whom a document is produced for inspe
 
 (3) Nothing in subsection (1) limits or affects the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
 
+<details><summary>Amendment history</summary>
+
+- Section 66(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
+
 ### Proceedings in respect of children and young persons in need of care or protection
 
 <a id="DLM150051"></a>
 
 #### 67 Grounds for declaration that child or young person is in need of care or protection
 
-A Court may, on application, where it is satisfied on any of the grounds specified in [section 14(1)](#DLM149457) that a child or young person is in need of care or protection, make a declaration that the child or young person is in need of care or protection.
+A court may, on application, where it is satisfied on any of the grounds specified in [section 14(1)](#DLM149457) that a child or young person is in need of care or protection, make a declaration that the child or young person is in need of care or protection.
 
 1974 No 72 s 27(2); 1977 No 126 s 7(1)
 
@@ -1363,17 +1437,29 @@ A Court may, on application, where it is satisfied on any of the grounds specifi
 
 An application for a declaration that a child or young person is in need of care or protection may be made by—
 
-- (a) a Social Worker; or
-- (b) a member of the police; or
-- (c) with the leave of the Court, any other person.
+- (a) a social worker; or
+- (b) a constable; or
+- (c) with the leave of the court, any other person.
 
 1974 No 72 s 27(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 68(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM150053"></a>
 
 #### 69 Joint applications
 
-An application for a declaration that a child or young person is in need of care or protection may be made jointly by a Social Worker or member of the police and a parent or guardian or other person having the care of the child or young person.
+An application for a declaration that a child or young person is in need of care or protection may be made jointly by a social worker or constable and a parent or guardian or other person having the care of the child or young person.
+
+<details><summary>Amendment history</summary>
+
+- Section 69: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM150054"></a>
 
@@ -1394,8 +1480,8 @@ An application for a declaration that a child or young person is in need of care
 
 (3) Where, pursuant to any of paragraphs (a) to (ba) of subsection (2), an application for a declaration under [section 67](#DLM150051) is made without a family group conference having been held, the Registrar shall forthwith refer the application to,—
 
-- (a) in the case of an application made on the ground specified in [section 14(1)(e)](#DLM149457), a Youth Justice Co-ordinator; or
-- (b) in any other case, a Care and Protection Co-ordinator—
+- (a) in the case of an application made on the ground specified in [section 14(1)(e)](#DLM149457), a youth justice co-ordinator; or
+- (b) in any other case, a care and protection co-ordinator—
 
 for the purposes of convening a family group conference.
 
@@ -1416,9 +1502,9 @@ for the purposes of convening a family group conference.
 Where—
 
 - (a) an application for a declaration that a child or young person is in need of care or protection is made on any of the grounds specified in paragraph (a) or paragraph (b) of [section 14(1)](#DLM149457); and
-- (b) the Court is satisfied that, but for the failure of the evidence to establish that a parent or guardian of the child or young person or a person having the care of the child or young person is culpable in relation to the harm suffered by the child or young person, the grounds for making the declaration are made out,—
+- (b) the court is satisfied that, but for the failure of the evidence to establish that a parent or guardian of the child or young person or a person having the care of the child or young person is culpable in relation to the harm suffered by the child or young person, the grounds for making the declaration are made out,—
 
-the Court may find those grounds made out.
+the court may find those grounds made out.
 
 1974 No 72 s 29A; 1983 No 129 s 6(1)
 
@@ -1426,19 +1512,19 @@ the Court may find those grounds made out.
 
 #### 72 Court not to make declaration unless family group conference held
 
-(1) Subject to subsection (2), the Court shall not make a declaration under [section 67](#DLM150051) that a child or young person is in need of care or protection unless a family group conference has been held under this Part (or, in the case of an application on the ground specified in [section 14(1)(e)](#DLM149457), under [Part 4](#DLM152191)) in relation to the matter that forms the ground of the application.
+(1) Subject to subsection (2), the court shall not make a declaration under [section 67](#DLM150051) that a child or young person is in need of care or protection unless a family group conference has been held under this Part (or, in the case of an application on the ground specified in [section 14(1)(e)](#DLM149457), under [Part 4](#DLM152191)) in relation to the matter that forms the ground of the application.
 
 (2) Nothing in subsection (1) applies in respect of any application to which [section 70(2)(c)](#DLM150054) applies.
 
-(3) Where an application is made to the Court for a declaration under [section 67](#DLM150051), the Court may, at any stage of the hearing of that application, on the application of any party to the proceedings or of its own motion, direct a Care and Protection Co-ordinator to convene a family group conference in relation to the matter that forms the ground of the application.
+(3) Where an application is made to the court for a declaration under [section 67](#DLM150051), the court may, at any stage of the hearing of that application, on the application of any party to the proceedings or of its own motion, direct a care and protection co-ordinator to convene a family group conference in relation to the matter that forms the ground of the application.
 
 <a id="DLM150061"></a>
 
 #### 73 Court not to make declaration unless satisfied that child's or young person's need for care or protection cannot be met by other means
 
-(1) The Court shall not make a declaration under [section 67](#DLM150051) that a child or young person is in need of care or protection unless it is satisfied that it is not practicable or appropriate to provide care or protection for the child or young person by any other means, including the implementation of any decision, recommendation, or plan made or formulated by a family group conference convened in relation to that child or young person.
+(1) The court shall not make a declaration under [section 67](#DLM150051) that a child or young person is in need of care or protection unless it is satisfied that it is not practicable or appropriate to provide care or protection for the child or young person by any other means, including the implementation of any decision, recommendation, or plan made or formulated by a family group conference convened in relation to that child or young person.
 
-(2) In deciding whether or not to make a declaration under [section 67](#DLM150051) that a child or young person is in need of care or protection on any of the grounds specified in paragraph (a) or paragraph (b) of [section 14(1)](#DLM149457), the Court shall take into account, among other things, any evidence before the Court—
+(2) In deciding whether or not to make a declaration under [section 67](#DLM150051) that a child or young person is in need of care or protection on any of the grounds specified in paragraph (a) or paragraph (b) of [section 14(1)](#DLM149457), the court shall take into account, among other things, any evidence before the court—
 
 - (a) that the kind of harm suffered by the child or young person will neither continue nor be repeated:
 - (b) that a parent or guardian or other person having the care of the child or young person will be capable of ensuring that the kind of harm suffered by the child or young person will be neither continued nor repeated.
@@ -1449,15 +1535,15 @@ the Court may find those grounds made out.
 
 #### 74 Court may require parties to undergo counselling
 
-(1) Where an application is made to the Court for a declaration under [section 67](#DLM150051) in relation to a child or young person, the Court may direct all or any of the following persons to participate in counselling of a nature specified by the Court:
+(1) Where an application is made to the court for a declaration under [section 67](#DLM150051) in relation to a child or young person, the court may direct all or any of the following persons to participate in counselling of a nature specified by the court:
 
 - (a) the child or young person in respect of whom the application is made:
 - (b) any parent or guardian of the child or young person or any person having the care of the child or young person:
 - (c) where the application is accompanied by or joined with an application for a restraining order or an interim restraining order, any person in respect of whose conduct that order or interim order is sought.
 
-(2) Where a direction made under subsection (1) does not specify the person who is to undertake the counselling, the direction shall be referred to the Registrar of the Court, and that Registrar shall, on receipt of the direction, refer to an appropriate counsellor the person or persons in respect of whom the direction is given.
+(2) Where a direction made under subsection (1) does not specify the person who is to undertake the counselling, the direction shall be referred to the Registrar of the court, and that Registrar shall, on receipt of the direction, refer to an appropriate counsellor the person or persons in respect of whom the direction is given.
 
-(3) In determining, for the purposes of any direction made under subsection (1), the nature of the counselling and the person who is to carry out the counselling, the Court or Registrar, as the case may be, shall have regard to the views of the person or persons in respect of whom that direction is given.
+(3) In determining, for the purposes of any direction made under subsection (1), the nature of the counselling and the person who is to carry out the counselling, the court or Registrar, as the case may be, shall have regard to the views of the person or persons in respect of whom that direction is given.
 
 1980 No 94 [s 10](../1980/94-family-proceedings-act-1980.md#DLM40089)
 
@@ -1472,7 +1558,7 @@ the Court may find those grounds made out.
 
 for the purpose of the counselling.
 
-(2) As soon as practicable after a direction is made under [section 74](#DLM150063), the person undertaking the counselling pursuant to that direction shall submit a written report to the Court on the outcome of that counselling.
+(2) As soon as practicable after a direction is made under [section 74](#DLM150063), the person undertaking the counselling pursuant to that direction shall submit a written report to the court on the outcome of that counselling.
 
 1980 No 94 [s 11](../1980/94-family-proceedings-act-1980.md#DLM40094)
 
@@ -1480,13 +1566,19 @@ for the purpose of the counselling.
 
 #### 76 Fees
 
-Any fees charged by any counsellor in respect of any counselling carried out pursuant to any direction made under [section 74](#DLM150063) shall, to the extent that those fees are reasonable, be paid out of the Consolidated Account from money appropriated by Parliament for the purpose.
+Any fees charged by any counsellor in respect of any counselling carried out pursuant to any direction made under [section 74](#DLM150063) shall, to the extent that those fees are reasonable, be paid out of a Crown Bank Account from money appropriated by Parliament for the purpose.
+
+<details><summary>Amendment history</summary>
+
+- Section 76: amended, on 25 January 2005, pursuant to [section 65R(3)](44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM150066"></a>
 
 #### 77 Privilege
 
-(1) No evidence shall be admissible in any Court, or before any person acting judicially, of any information, statement, or admission disclosed or made to any person in the course of carrying out that person's functions as a counsellor pursuant to a direction made under [section 74](#DLM150063).
+(1) No evidence shall be admissible in any court, or before any person acting judicially, of any information, statement, or admission disclosed or made to any person in the course of carrying out that person's functions as a counsellor pursuant to a direction made under [section 74](#DLM150063).
 
 (2) Except to the extent that it is necessary for a counsellor to do so in the proper discharge of that person's functions, every person who acts as a counsellor pursuant to a direction made under [section 74](#DLM150063) commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who discloses to any other person any information, statement, or admission received by or made to that person in the exercise of that person's functions pursuant to such a direction.
 
@@ -1504,22 +1596,20 @@ Any fees charged by any counsellor in respect of any counselling carried out pur
 
 #### 78 Custody of child or young person pending determination of proceedings
 
-(1) In any proceedings in a Court under [Part 2](#DLM149452) in relation to a child or young person, the Court may, on the application of any party to the proceedings, or a barrister or solicitor representing the child or young person, or of its own motion, make an order relating to the custody of the child or young person pending the determination of the proceedings.
+(1) In any proceedings in a court under [Part 2](#DLM149452) in relation to a child or young person, the court may, on the application of any party to the proceedings, or a barrister or solicitor representing the child or young person, or of its own motion, make an order relating to the custody of the child or young person pending the determination of the proceedings.
 
-(2) Without limiting the generality of subsection (1), the Court may make an order under that subsection in relation to a child or young person in the following cases:
+(2) Without limiting the generality of subsection (1), the court may make an order under that subsection in relation to a child or young person in the following cases:
 
-- (a) where the child or young person has been placed in the custody of the chief executive pursuant to [section 39](#DLM150002) or [section 40](#DLM150005) or [section 42](#DLM150010) and is brought before the Court pursuant to [section 45](#DLM150016):
-- (b) where the Court is satisfied that the child or young person is in need of care or protection for the period of the order:
+- (a) where the child or young person has been placed in the custody of the chief executive pursuant to [section 39](#DLM150002) or [section 40](#DLM150005) or [section 42](#DLM150010) and is brought before the court pursuant to [section 45](#DLM150016):
+- (b) where the court is satisfied that the child or young person is in need of care or protection for the period of the order:
 - (c) in the case of an application for a declaration under [section 67](#DLM150051) on the ground specified in [section 14(1)(e)](#DLM149457), where—
   - (i) it is not possible to make suitable alternative arrangements for the custody of the child pending the determination of the application; or
   - (ii) it is in the public interest that the child be held in custody pending the determination of the application:
-- (d) where the Court has made a declaration under [section 67](#DLM150051) and has adjourned the proceedings pending their disposition:
-- (e) where an application for a variation or discharge of any order (or the variation or discharge of any condition of any order) is made to the Court under [section 125](#DLM150486), at any time before such application is finally disposed of:
-- (f) where a report is furnished to the Court pursuant to [section 135](#DLM151015), at any time before the Court has completed its consideration of the report and accompanying revised plan under [section 137](#DLM151019).
+- (d) where the court has made a declaration under [section 67](#DLM150051) and has adjourned the proceedings pending their disposition:
+- (e) where an application for a variation or discharge of any order (or the variation or discharge of any condition of any order) is made to the court under [section 125](#DLM150486), at any time before such application is finally disposed of:
+- (f) where a report is furnished to the court pursuant to [section 135](#DLM151015), at any time before the court has completed its consideration of the report and accompanying revised plan under [section 137](#DLM151019).
 
-(3) An order under subsection (1) may be made on such terms and conditions as the Court thinks fit.
-
-1974 No 72 s 43(6)
+(3) An order under subsection (1) may be made on such terms and conditions as the court thinks fit.
 
 <details><summary>Amendment history</summary>
 
@@ -1535,12 +1625,12 @@ Any fees charged by any counsellor in respect of any counselling carried out pur
 (1) An order made under [section 78](#DLM150069) may place a child or young person in the custody of any of the following persons:
 
 - (a) the chief executive:
-- (b) an Iwi Social Service:
-- (c) a Cultural Social Service:
-- (d) the Director of a Child and Family Support Service:
+- (b) an iwi social service:
+- (c) a cultural social service:
+- (d) the director of a child and family support service:
 - (e) any other person.
 
-(2) The Court shall not make an order under [section 78](#DLM150069) placing any child or young person in the custody of any person (other than the chief executive) unless that person consents to the making of the order.
+(2) The court shall not make an order under [section 78](#DLM150069) placing any child or young person in the custody of any person (other than the chief executive) unless that person consents to the making of the order.
 
 <details><summary>Amendment history</summary>
 
@@ -1555,13 +1645,13 @@ Any fees charged by any counsellor in respect of any counselling carried out pur
 
 #### 80 Effect of order made under section 78
 
-[Section 104](#DLM150427), [section 105](#DLM150432) (other than paragraph (a), paragraph (b), and paragraph (c) of subsection (1) of that section), [section 106](#DLM150434), and [section 107](#DLM150436), so far as applicable and with all necessary modifications, shall apply with respect to every order made under [section 78](#DLM150069) as if it were an order made under [section 101](#DLM150420).
+[Section 104](#DLM150427), [section 105](#DLM150432) (other than paragraph (a), paragraph (b)(i), and paragraph (c) of subsection (1) of that section), [section 106](#DLM150434), and [section 107](#DLM150436), so far as applicable and with all necessary modifications, shall apply with respect to every order made under [section 78](#DLM150069) as if it were an order made under [section 101](#DLM150420).
 
 <a id="DLM150076"></a>
 
 #### 81 Placement of child or young person under order made under section 78
 
-(1) Where, pursuant to an order made under [section 78](#DLM150069), a child or young person is placed in the custody of any person (being the chief executive or an Iwi Social Service or a Cultural Social Service or the Director of a Child and Family Support Service), that order is sufficient authority for that person to place the child or young person—
+(1) Where, pursuant to an order made under [section 78](#DLM150069), a child or young person is placed in the custody of any person (being the chief executive or an iwi social service or a cultural social service or the director of a child and family support service), that order is sufficient authority for that person to place the child or young person—
 
 - (a) with a member of the child's or young person's family, whanau, or family group:
 - (b) where the child or young person is placed in the custody of the chief executive, in a residence.
@@ -1582,7 +1672,7 @@ Any fees charged by any counsellor in respect of any counselling carried out pur
 
 #### 82 Child or young person may be returned to person who previously had care
 
-(1) This section applies where a child or young person is placed in the custody of the chief executive, an Iwi Social Service, a Cultural Social Service, or the Director of a Child and Family Support Service pursuant to an order made under [section 78](#DLM150069).
+(1) This section applies where a child or young person is placed in the custody of the chief executive, an iwi social service, a cultural social service, or the director of a child and family support service pursuant to an order made under [section 78](#DLM150069).
 
 (2) Subject to subsection (5), where this section applies, the person in whose custody the child or young person is placed may, at any time before the order expires or is discharged, if that person considers it appropriate to do so, return the child or young person to the custody of the parent or guardian or other person who had the care of the child or young person immediately before the order was made.
 
@@ -1604,7 +1694,7 @@ without first consulting with the barrister or solicitor representing that child
 
 (6) Where a person gives a direction under subsection (4),—
 
-- (a) any Social Worker acting under the specific or general authority of that person may—
+- (a) any social worker acting under the specific or general authority of that person may—
   - (i) remove the child or young person to whom the direction relates, using such force as is reasonably necessary for the purpose; and
   - (ii) place the child or young person with such person, or (where the person giving the direction is the chief executive) in such residence, as the person giving the direction thinks fit:
 - (b) subsections (2) and (3) of [section 105](#DLM150432) shall apply, so far as applicable and with all necessary modifications, in relation to the removal of the child or young person pursuant to the direction.
@@ -1621,13 +1711,13 @@ without first consulting with the barrister or solicitor representing that child
 
 <a id="DLM150083"></a>
 
-#### 83 Orders of Court on making of declaration
+#### 83 Orders of court on making of declaration
 
-(1) Where the Court makes a declaration under [section 67](#DLM150051) relating to a child or young person, it may do one or more of the following things:
+(1) Where the court makes a declaration under [section 67](#DLM150051) relating to a child or young person, it may do 1 or more of the following things:
 
 - (a) discharge the child or young person, or any parent or guardian or other person having the care of the child or young person, or both, from the proceedings without further order:
-- (b) order that the child or young person, or any parent or guardian or other person having the care of the child or young person, or both, come before the Court, if called upon within 2 years of the making of the order, so that the Court may take further action under this section:
-- (c) order one or more of the following persons to receive counselling from such person or persons, and subject to such conditions, as are specified by the Court:
+- (b) order that the child or young person, or any parent or guardian or other person having the care of the child or young person, or both, come before the court, if called upon within 2 years of the making of the order, so that the court may take further action under this section:
+- (c) order 1 or more of the following persons to receive counselling from such person or persons, and subject to such conditions, as are specified by the court:
   - (i) the child or young person:
   - (ii) any parent or guardian or other person having the care of the child or young person:
   - (iii) any person in respect of whose conduct a restraining order or an interim restraining order was sought or made in the proceedings:
@@ -1637,7 +1727,7 @@ without first consulting with the barrister or solicitor representing that child
 - (g) make a custody order under [section 101](#DLM150420):
 - (h) make an order under [section 110](#DLM150441) appointing a guardian of the child or young person.
 
-(2) Where the Court makes an order under subsection (1)(c), [sections 74 to 77](#DLM150063) shall apply, with all necessary modifications, with respect to that order as if it were a direction made under [section 74(1)](#DLM150063).
+(2) Where the court makes an order under subsection (1)(c), [sections 74 to 77](#DLM150063) shall apply, with all necessary modifications, with respect to that order as if it were a direction made under [section 74(1)](#DLM150063).
 
 1974 No 72 s 31(1)(b), (c), (d), (h); 1983 No 129 s 7(1)
 
@@ -1645,23 +1735,23 @@ without first consulting with the barrister or solicitor representing that child
 
 #### 84 Power to make other orders where declaration made on ground of child's offending
 
-(1) Where the Court makes a declaration under [section 67](#DLM150051) in relation to a child, and the declaration is made on the ground specified in [section 14(1)(e)](#DLM149457), the Court may, in addition to or instead of making any order referred to in [section 83(1)](#DLM150083), make any one or more of the following orders:
+(1) Where the court makes a declaration under [section 67](#DLM150051) in relation to a child, and the declaration is made on the ground specified in [section 14(1)(e)](#DLM149457), the court may, in addition to or instead of making any order referred to in [section 83(1)](#DLM150083), make any 1 or more of the following orders:
 
 - (a) an order admonishing the child:
-- (b) where the Court is satisfied that any person (other than the child) suffered—
+- (b) where the court is satisfied that any person (other than the child) suffered—
   - (i) any emotional harm; or
   - (ii) any loss of or damage to property—
 
   through or by means of the child's offending, an order directing the child, or any parent or guardian of the child, to pay to the person who suffered the emotional harm or the loss of or damage to property such sum as it thinks fit by way of reparation:
 
-- (c) an order directing the child, or any parent or guardian or other person having the care of the child, to deliver to the person who appears to the Court to be entitled to it any property in the possession of the child or in the possession of any person for the child:
+- (c) an order directing the child, or any parent or guardian or other person having the care of the child, to deliver to the person who appears to the court to be entitled to it any property in the possession of the child or in the possession of any person for the child:
 - (d) an order for the forfeiture of property to the Crown in any case where the forfeiture of that property would have been obligatory or could have been ordered under any enactment applicable to the offence if the child were an adult and had been convicted of an offence by a District Court.
 
 (2) Any sum ordered to be paid pursuant to subsection (1)(b) in respect of the loss of or damage to property shall be limited to the cost of replacement or (as the case may require) the cost of repair, and shall not include any loss or damage of a consequential nature.
 
 (3) No order shall be made under subsection (1)(b) against the chief executive or any other person who has been appointed to be a guardian of the child under [section 110](#DLM150441).
 
-(4) No order shall be made under subsection (1)(b) in respect of the parent or guardian of the child unless that parent or guardian has been informed by the Court of the proposal to make the order and has been given an opportunity to make representations to the Court.
+(4) No order shall be made under subsection (1)(b) in respect of the parent or guardian of the child unless that parent or guardian has been informed by the court of the proposal to make the order and has been given an opportunity to make representations to the court.
 
 1974 No 72 s 31(1)(e), (f), (g); 1985 No 120 [s 22(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md); 1987 No 168 s 4
 
@@ -1673,17 +1763,17 @@ without first consulting with the barrister or solicitor representing that child
 
 <a id="DLM150086"></a>
 
-#### 85 Recall to come before Court
+#### 85 Recall to come before court
 
-(1) Where the Court makes an order under [section 83(1)(b)](#DLM150083), the Court may, at any time during the duration of the order, direct, on the application of—
+(1) Where the court makes an order under [section 83(1)(b)](#DLM150083), the court may, at any time during the duration of the order, direct, on the application of—
 
-- (a) a Social Worker; or
-- (b) a member of the police; or
+- (a) a social worker; or
+- (b) a constable; or
 - (c) the applicant in the proceedings in which the order was made,—
 
-the issue to the person in respect of whom the order was made of a summons, in a form prescribed for the purposes of this subsection by rules of Court, to appear before the Court.
+the issue to the person in respect of whom the order was made of a summons, in a form prescribed for the purposes of this subsection by rules of court, to appear before the court.
 
-(2) Where a person appears before the Court on a summons issued under subsection (1), the Court may consider the matter and after taking into account such factors as may be relevant since the making of the order, exercise any of the powers conferred on it under [section 83](#DLM150083) or [section 84](#DLM150084) except—
+(2) Where a person appears before the court on a summons issued under subsection (1), the court may consider the matter and after taking into account such factors as may be relevant since the making of the order, exercise any of the powers conferred on it under [section 83](#DLM150083) or [section 84](#DLM150084) except—
 
 - (a) the power conferred by [section 83(1)(b)](#DLM150083); and
 - (b) where any power conferred by paragraph (b), paragraph (c), or paragraph (d) of [section 84(1)](#DLM150084) was exercised in the first instance, any such power.
@@ -1693,6 +1783,7 @@ the issue to the person in respect of whom the order was made of a summons, in a
 <details><summary>Amendment history</summary>
 
 - Section 85(1): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 85(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -1702,21 +1793,21 @@ the issue to the person in respect of whom the order was made of a summons, in a
 
 #### 86 Services orders
 
-(1) Where the Court makes a declaration under [section 67](#DLM150051) in relation to a child or young person, it may—
+(1) Where the court makes a declaration under [section 67](#DLM150051) in relation to a child or young person, it may—
 
 - (a) make an order directing the chief executive or any other person or organisation named in the order to provide such services and assistance as may be specified in the order for such period and on such terms and conditions as may be specified to a parent or guardian or other person having the care of the child or young person:
 - (b) make an order directing the chief executive or any other person or organisation named in the order to provide such services and assistance as may be specified in the order for such period and on such terms and conditions as may be specified to the child or young person.
 
-(2) The Court shall not make an order under subsection (1) unless the chief executive (where the order is to be directed to the chief executive) or the person or organisation that would be required to provide services and assistance pursuant to the order (in any other case)—
+(2) The court shall not make an order under subsection (1) unless the chief executive (where the order is to be directed to the chief executive) or the person or organisation that would be required to provide services and assistance pursuant to the order (in any other case)—
 
-- (a) is given notice of the Court's intention to consider making the order; and
-- (b) is given an opportunity to appear and be heard by the Court before the order is made; and
+- (a) is given notice of the court's intention to consider making the order; and
+- (b) is given an opportunity to appear and be heard by the court before the order is made; and
 - (c) subject to subsection (3), consents to the making of the order.
 
-(3) An order directing the chief executive to provide services and assistance may be made under this section without the consent of the chief executive, but only if the Court, after having regard to any reasons advanced on behalf of the chief executive as to why the order should not be made, is satisfied—
+(3) An order directing the chief executive to provide services and assistance may be made under this section without the consent of the chief executive, but only if the court, after having regard to any reasons advanced on behalf of the chief executive as to why the order should not be made, is satisfied—
 
 - (a) that requiring the chief executive to provide those services and assistance is not clearly impracticable; and
-- (b) that the child or young person in respect of whom the Court proposes to make an order under this section is in the care of a person or organisation clearly consistently with the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454).
+- (b) that the child or young person in respect of whom the court proposes to make an order under this section is in the care of a person or organisation clearly consistently with the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454).
 
 <details><summary>Amendment history</summary>
 
@@ -1733,7 +1824,7 @@ the issue to the person in respect of whom the order was made of a summons, in a
 
 #### 86A Interim services orders
 
-Where an application is made to the Court for a declaration under [section 67](#DLM150051) in relation to a child or young person, the Court may, on application by the applicant, or a barrister or solicitor representing the child or young person, or of its own motion, make such an order as it is empowered to make under [section 86](#DLM150089) pending the determination of the application.
+Where an application is made to the court for a declaration under [section 67](#DLM150051) in relation to a child or young person, the court may, on application by the applicant, or a barrister or solicitor representing the child or young person, or of its own motion, make such an order as it is empowered to make under [section 86](#DLM150089) pending the determination of the application.
 
 <details><summary>Amendment history</summary>
 
@@ -1747,14 +1838,14 @@ Where an application is made to the Court for a declaration under [section 67](#
 
 #### 87 Restraining orders
 
-(1) Where the Court makes a declaration under [section 67](#DLM150051) in relation to a child or young person, it may, on or at any time after making that declaration, make an order restraining any person named in the order from doing all or any of the following things:
+(1) Where the court makes a declaration under [section 67](#DLM150051) in relation to a child or young person, it may, on or at any time after making that declaration, make an order restraining any person named in the order from doing all or any of the following things:
 
 - (a) residing with the child or young person:
 - (b) using or threatening violence or causing or threatening to cause physical harm to the child or young person:
 - (c) molesting the child or young person by watching or besetting the child's or young person's place of residence, work, or education, or by following or waylaying the child or young person in any public place within the meaning of section 2 of the Summary Offences Act 1981, or by contacting the child or young person in any way:
 - (d) molesting any person with whom the child or young person is residing by watching or besetting that person's place of residence, work, or education, or by following or waylaying that person in any public place within the meaning of [section 2](../1981/113-summary-offences-act-1981.md#DLM53353) of the Summary Offences Act 1981, or by contacting that person in any way.
 
-(2) Subject to any rules of Court empowering the Court to make an order under this section on an *ex parte* application, the Court shall not make an order under this section restraining the conduct of any person unless that person has been informed by the Court of the proposal to make the order and has been given an opportunity to make representations to the Court.
+(2) Subject to any rules of court empowering the court to make an order under this section on an *ex parte* application, the court shall not make an order under this section restraining the conduct of any person unless that person has been informed by the court of the proposal to make the order and has been given an opportunity to make representations to the court.
 
 <details><summary>Amendment history</summary>
 
@@ -1766,7 +1857,7 @@ Where an application is made to the Court for a declaration under [section 67](#
 
 #### 88 Interim restraining orders
 
-Where an application is made to the Court for a declaration under [section 67](#DLM150051) in relation to a child or young person, the Court may, on application by the applicant, or a barrister or solicitor representing the child or young person, or of its own motion, make such an order as it is empowered to make under [section 87](#DLM150095) pending the determination of the application.
+Where an application is made to the court for a declaration under [section 67](#DLM150051) in relation to a child or young person, the court may, on application by the applicant, or a barrister or solicitor representing the child or young person, or of its own motion, make such an order as it is empowered to make under [section 87](#DLM150095) pending the determination of the application.
 
 <a id="DLM150098"></a>
 
@@ -1778,7 +1869,7 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 
 #### 90 When restraining order shall cease to have effect
 
-Where the Court makes an order under [section 87](#DLM150095) or [section 88](#DLM150097) in relation to a child or young person, that order shall cease to have effect when that child or young person attains the age of 20 years or sooner marries or enters into a civil union.
+Where the court makes an order under [section 87](#DLM150095) or [section 88](#DLM150097) in relation to a child or young person, that order shall cease to have effect when that child or young person attains the age of 20 years or sooner marries or enters into a civil union.
 
 <details><summary>Amendment history</summary>
 
@@ -1792,20 +1883,18 @@ Where the Court makes an order under [section 87](#DLM150095) or [section 88](#D
 
 #### 91 Support orders
 
-(1) Where the Court makes a declaration under [section 67](#DLM150051) in relation to a child or young person, it may make an order directing the chief executive or any other person or organisation named in the order to provide support to that child or young person for such period (not exceeding 12 months) as is specified in the order.
+(1) Where the court makes a declaration under [section 67](#DLM150051) in relation to a child or young person, it may make an order directing the chief executive or any other person or organisation named in the order to provide support to that child or young person for such period (not exceeding 12 months) as is specified in the order.
 
-(2) The Court shall not make an order under subsection (1) unless the chief executive (where the order is to be directed to the chief executive) or the person or organisation that would be required to provide support pursuant to the order (in any other case)—
+(2) The court shall not make an order under subsection (1) unless the chief executive (where the order is to be directed to the chief executive) or the person or organisation that would be required to provide support pursuant to the order (in any other case)—
 
-- (a) is given notice of the Court's intention to consider making the order; and
-- (b) is given an opportunity to appear and be heard by the Court before the order is made; and
+- (a) is given notice of the court's intention to consider making the order; and
+- (b) is given an opportunity to appear and be heard by the court before the order is made; and
 - (c) subject to subsection (3), consents to the making of the order.
 
-(3) An order directing the chief executive to provide support may be made under this section without the consent of the chief executive, but only if the Court, after having regard to any reasons advanced on behalf of the chief executive as to why the order should not be made, is satisfied—
+(3) An order directing the chief executive to provide support may be made under this section without the consent of the chief executive, but only if the court, after having regard to any reasons advanced on behalf of the chief executive as to why the order should not be made, is satisfied—
 
 - (a) that requiring the chief executive to provide those services and assistance is not clearly impracticable; and
-- (b) that the child or young person in respect of whom the Court proposes to make an order under this section is in the care of a person or organisation clearly consistently with the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454).
-
-1974 No 72 s 31(1)(d)(ii); 1983 No 129 s 7(2)
+- (b) that the child or young person in respect of whom the court proposes to make an order under this section is in the care of a person or organisation clearly consistently with the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454).
 
 <details><summary>Amendment history</summary>
 
@@ -1821,7 +1910,7 @@ Where the Court makes an order under [section 87](#DLM150095) or [section 88](#D
 
 #### 92 Interim support orders
 
-Where an application is made to the Court for a declaration under [section 67](#DLM150051) in relation to a child or young person, the Court may, on application by the applicant, or a barrister or solicitor representing the child or young person, or of its own motion, make such an order as it is empowered to make under [section 91](#DLM150402) pending the determination of the application.
+Where an application is made to the court for a declaration under [section 67](#DLM150051) in relation to a child or young person, the court may, on application by the applicant, or a barrister or solicitor representing the child or young person, or of its own motion, make such an order as it is empowered to make under [section 91](#DLM150402) pending the determination of the application.
 
 <a id="DLM150406"></a>
 
@@ -1841,9 +1930,9 @@ Where an order is made under [section 91](#DLM150402) or [section 92](#DLM150405
 
 <a id="DLM150409"></a>
 
-#### 94 Duty of chief executive to appoint Social Worker to provide support
+#### 94 Duty of chief executive to appoint social worker to provide support
 
-Where, pursuant to [section 91](#DLM150402) or [section 92](#DLM150405), the chief executive is directed to provide support to a child or young person, the chief executive shall from time to time appoint a Social Worker to provide support to the child or young person on behalf of the chief executive.
+Where, pursuant to [section 91](#DLM150402) or [section 92](#DLM150405), the chief executive is directed to provide support to a child or young person, the chief executive shall from time to time appoint a social worker to provide support to the child or young person on behalf of the chief executive.
 
 1974 No 72 s 45A; 1983 No 129 s 12(1)
 
@@ -1858,34 +1947,34 @@ Where, pursuant to [section 91](#DLM150402) or [section 92](#DLM150405), the chi
 
 #### 95 Conditions of support order or interim support order
 
-Where the Court makes an order under [section 91](#DLM150402) or [section 92](#DLM150405) directing a person or organisation specified in the order to provide support to a child or young person, the following conditions shall apply:
+Where the court makes an order under [section 91](#DLM150402) or [section 92](#DLM150405) directing a person or organisation specified in the order to provide support to a child or young person, the following conditions shall apply:
 
-- (a) the Social Worker or person or organisation that is to provide the support may, at all reasonable times, visit and enter the building or place in which the child or young person is living:
-- (b) the child or young person shall not reside at an address at which, or with a person with whom, that Social Worker or person or organisation has directed the child or young person not to reside:
+- (a) the social worker or person or organisation that is to provide the support may, at all reasonable times, visit and enter the building or place in which the child or young person is living:
+- (b) the child or young person shall not reside at an address at which, or with a person with whom, that social worker or person or organisation has directed the child or young person not to reside:
 - (c) every person—
   - (i) who is a parent or guardian or other person having the care of the child or young person; and
   - (ii) with whom the child or young person is residing—
 
-  shall ensure that the Social Worker or person or organisation knows at all times of the address at which the child or young person is residing for the time being:
+  shall ensure that the social worker or person or organisation knows at all times of the address at which the child or young person is residing for the time being:
 
-- (d) in the case of a child or young person in respect of whom a declaration is made on the ground specified in [section 14(1)(d)](#DLM149457) or [(e)](#DLM149457), the child or young person shall not associate with any specified person, or with persons of any specified class, with whom the Social Worker or person or organisation has, in writing, warned the child or young person not to associate.
+- (d) in the case of a child or young person in respect of whom a declaration is made on the ground specified in [section 14(1)(d)](#DLM149457) or [(e)](#DLM149457), the child or young person shall not associate with any specified person, or with persons of any specified class, with whom the social worker or person or organisation has, in writing, warned the child or young person not to associate.
 
 1974 No 72 s 46(1); 1983 No 129 s 12(1)
 
 <a id="DLM150412"></a>
 
-#### 96 Power of Court to impose additional conditions
+#### 96 Power of court to impose additional conditions
 
-(1) The Court, in making an order under [section 91](#DLM150402) or [section 92](#DLM150405) directing a person or organisation to provide support to a child or young person, may, in its discretion, impose any or all of the following conditions:
+(1) The court, in making an order under [section 91](#DLM150402) or [section 92](#DLM150405) directing a person or organisation to provide support to a child or young person, may, in its discretion, impose any or all of the following conditions:
 
 - (a) in the case of a child or young person in respect of whom a declaration is made on the ground specified in [section 14(1)(d)](#DLM149457) or [(e)](#DLM149457),—
   - (i) that the child or young person shall not associate with any specified person or with persons of any specified class:
-  - (ii) that the child or young person attend and remain at, for such weekday, evening, and weekend hours each week and for such number of months as the Court thinks fit, any specified centre that is approved by the department and that conducts educational, recreational, instructional, cultural, or work programmes, or sporting activity, and take part in such activity as may be required by the person in charge of the centre:
-  - (iii) in the case of a child in respect of whom a declaration is made on the ground specified in [section 14(1)(e)](#DLM149457), such other conditions as the Court thinks fit to reduce the likelihood of further offending by the child:
+  - (ii) that the child or young person attend and remain at, for such weekday, evening, and weekend hours each week and for such number of months as the court thinks fit, any specified centre that is approved by the department and that conducts educational, recreational, instructional, cultural, or work programmes, or sporting activity, and take part in such activity as may be required by the person in charge of the centre:
+  - (iii) in the case of a child in respect of whom a declaration is made on the ground specified in [section 14(1)(e)](#DLM149457), such other conditions as the court thinks fit to reduce the likelihood of further offending by the child:
 - (b) that the child or young person shall undergo any specified medical examination and treatment or any specified psychological or psychiatric examination, counselling, and therapy:
-- (c) such conditions relating to the child's or young person's place of residence as the Court thinks fit.
+- (c) such conditions relating to the child's or young person's place of residence as the court thinks fit.
 
-(2) The Court shall not impose a condition under subsection (1)(a)(ii) without the consent of the child or young person.
+(2) The court shall not impose a condition under subsection (1)(a)(ii) without the consent of the child or young person.
 
 1974 No 72 s 47(1)(d), (e), (g), (i); 1983 No 129 s 12(1)
 
@@ -1893,20 +1982,20 @@ Where the Court makes an order under [section 91](#DLM150402) or [section 92](#D
 
 #### 97 Court may impose conditions in respect of parent, guardian, etc, of child or young person
 
-(1) The Court, in making an order under [section 91](#DLM150402) or [section 92](#DLM150405) directing any person or organisation to provide support to a child, or to a young person of or over the age of 14 years and under 16 years, may impose such conditions as the Court thinks fit for the purpose of assisting any parent or guardian or other person having the care of the child or young person, or any other person residing with the child or young person, to carry out their duties and responsibilities and to promote co-operation between the parents or other persons, the child or young person, and the Social Worker or person or organisation that is to provide support to the child or young person.
+(1) The court, in making an order under [section 91](#DLM150402) or [section 92](#DLM150405) directing any person or organisation to provide support to a child, or to a young person of or over the age of 14 years and under 16 years, may impose such conditions as the court thinks fit for the purpose of assisting any parent or guardian or other person having the care of the child or young person, or any other person residing with the child or young person, to carry out their duties and responsibilities and to promote co-operation between the parents or other persons, the child or young person, and the social worker or person or organisation that is to provide support to the child or young person.
 
-(2) The Court shall not impose any conditions under subsection (1) unless the parent or guardian or other person having the care of, or residing with, the child or young person has been given an opportunity to make representations to the Court and the Court has regard to those representations.
+(2) The court shall not impose any conditions under subsection (1) unless the parent or guardian or other person having the care of, or residing with, the child or young person has been given an opportunity to make representations to the court and the court has regard to those representations.
 
 <a id="DLM150414"></a>
 
 #### 98 Court not to impose condition requiring medical treatment without person's consent
 
-The Court shall not impose any condition under [section 96](#DLM150412) or [section 97](#DLM150413) requiring any person to undergo any medical, psychiatric, or psychological examination or treatment, or any psychological or psychiatric counselling or therapy, unless consent to the examination, treatment, or counselling is given—
+The court shall not impose any condition under [section 96](#DLM150412) or [section 97](#DLM150413) requiring any person to undergo any medical, psychiatric, or psychological examination or treatment, or any psychological or psychiatric counselling or therapy, unless consent to the examination, treatment, or counselling is given—
 
 - (a) in the case of a child or young person under the age of 16 years—
   - (i) by a parent or guardian (not being the chief executive) of the child or young person; or
   - (ii) if there is no such parent or guardian in New Zealand or no such parent or guardian can be found with reasonable diligence or is capable of giving consent, by a person in New Zealand who has been acting in the place of a parent; or
-  - (iii) if there is no person in New Zealand who has been so acting, or if no such person can be found with reasonable diligence or is capable of giving consent, by the Court or the chief executive:
+  - (iii) if there is no person in New Zealand who has been so acting, or if no such person can be found with reasonable diligence or is capable of giving consent, by the court or the chief executive:
 - (b) in the case of any other person, by that person.
 
 1974 No 72 s 47(1)(e); 1983 No 129 s 12(1)
@@ -1920,17 +2009,17 @@ The Court shall not impose any condition under [section 96](#DLM150412) or [sect
 
 <a id="DLM150416"></a>
 
-#### 99 Person or organisation providing support to child or young person to report to Court
+#### 99 Person or organisation providing support to child or young person to report to court
 
-Where, pursuant to [section 91](#DLM150402), any person or organisation is directed to provide support to a child or young person, that person or organisation shall, on the expiry of the period specified in the order, furnish to the Court a report in writing containing an assessment of the effectiveness of the order, the child's or young person's response to it, and such other information as that person or organisation considers relevant.
+Where, pursuant to [section 91](#DLM150402), any person or organisation is directed to provide support to a child or young person, that person or organisation shall, on the expiry of the period specified in the order, furnish to the court a report in writing containing an assessment of the effectiveness of the order, the child's or young person's response to it, and such other information as that person or organisation considers relevant.
 
 <a id="DLM150417"></a>
 
 #### 100 Failure to observe conditions of support order
 
-(1) Where the Court makes an order under [section 91](#DLM150402) or [section 92](#DLM150405) directing any person or organisation to provide support to a child or young person, the chief executive or that person or organisation may, in any case where the child or young person or a parent or guardian or other person having the care of, or residing with, the child or young person has failed to comply with a condition of the order (including any condition imposed under [section 96](#DLM150412) or [section 97](#DLM150413)), apply to the Court for a declaration that the child or young person or the parent or guardian or other person having the care of, or residing with, the child or young person has failed to comply with the condition.
+(1) Where the court makes an order under [section 91](#DLM150402) or [section 92](#DLM150405) directing any person or organisation to provide support to a child or young person, the chief executive or that person or organisation may, in any case where the child or young person or a parent or guardian or other person having the care of, or residing with, the child or young person has failed to comply with a condition of the order (including any condition imposed under [section 96](#DLM150412) or [section 97](#DLM150413)), apply to the court for a declaration that the child or young person or the parent or guardian or other person having the care of, or residing with, the child or young person has failed to comply with the condition.
 
-(2) The Court may, on any application under subsection (1), where it is satisfied that any child or young person or any parent or guardian or other person having the care of, or residing with, the child or young person has failed, without reasonable excuse, to comply with the condition of the order, make such a declaration and make any order under [section 127](#DLM150495) as if an application had been made under [section 125](#DLM150486) in relation to the order.
+(2) The court may, on any application under subsection (1), where it is satisfied that any child or young person or any parent or guardian or other person having the care of, or residing with, the child or young person has failed, without reasonable excuse, to comply with the condition of the order, make such a declaration and make any order under [section 127](#DLM150495) as if an application had been made under [section 125](#DLM150486) in relation to the order.
 
 (3) Every application under this section shall be served on—
 
@@ -1938,7 +2027,7 @@ Where, pursuant to [section 91](#DLM150402), any person or organisation is direc
 - (b) any parent or guardian or other person having the care of the child or young person; and
 - (c) if the application relates to any person residing with the child or young person, that person.
 
-1974 No 72 s 48(1)-(3)
+1974 No 72 s 48(1)–(3)
 
 <details><summary>Amendment history</summary>
 
@@ -1952,17 +2041,17 @@ Where, pursuant to [section 91](#DLM150402), any person or organisation is direc
 
 #### 101 Custody orders
 
-(1) Where the Court makes a declaration under [section 67](#DLM150051) in relation to a child or young person, it may make an order placing that child or young person in the custody of any of the following persons for such period as may be specified in the order:
+(1) Where the court makes a declaration under [section 67](#DLM150051) in relation to a child or young person, it may make an order placing that child or young person in the custody of any of the following persons for such period as may be specified in the order:
 
 - (a) the chief executive:
-- (b) an Iwi Social Service:
-- (c) a Cultural Social Service:
-- (d) the Director of a Child and Family Support Service:
+- (b) an iwi social service:
+- (c) a cultural social service:
+- (d) the director of a child and family support service:
 - (e) any other person.
 
-(2) Any such order may be made on such terms and conditions as the Court thinks fit.
+(2) Any such order may be made on such terms and conditions as the court thinks fit.
 
-(3) The Court shall not make an order under subsection (1) placing any child or young person in the custody of any person (other than the chief executive) unless that person consents to the making of the order.
+(3) The court shall not make an order under subsection (1) placing any child or young person in the custody of any person (other than the chief executive) unless that person consents to the making of the order.
 
 <details><summary>Amendment history</summary>
 
@@ -1977,22 +2066,22 @@ Where, pursuant to [section 91](#DLM150402), any person or organisation is direc
 
 #### 102 Interim custody orders
 
-(1) Where the Court makes a declaration under [section 67](#DLM150051), it may, instead of making a final order under [section 101](#DLM150420), make an interim custody order under that section.
+(1) Where the court makes a declaration under [section 67](#DLM150051), it may, instead of making a final order under [section 101](#DLM150420), make an interim custody order under that section.
 
 (2) No interim custody order made pursuant to this section shall continue in force for more than 6 months after the date on which it is made.
 
-(3) Where an interim custody order is made pursuant to this section, the Court may, on application by any person who was the applicant in the proceedings in which the order was made, or any person on whom the application in those proceedings was served in accordance with [section 152](#DLM151060), or the person in whose custody the child or young person was placed,—
+(3) Where an interim custody order is made pursuant to this section, the court may, on application by any person who was the applicant in the proceedings in which the order was made, or any person on whom the application in those proceedings was served in accordance with [section 152](#DLM151060), or the person in whose custody the child or young person was placed,—
 
-- (a) make one but only one further interim custody order under [section 101](#DLM150420); or
+- (a) make 1 but only 1 further interim custody order under [section 101](#DLM150420); or
 - (b) make a final order under that section; or
-- (c) make such other order referred to in [section 83(1)](#DLM150083) or [section 84(1)](#DLM150084) as the Court thinks fit; or
+- (c) make such other order referred to in [section 83(1)](#DLM150083) or [section 84(1)](#DLM150084) as the court thinks fit; or
 - (d) dismiss the application.
 
 <a id="DLM150424"></a>
 
 #### 103 Court may impose conditions to facilitate return of child or young person
 
-Where the Court makes an order under [section 101](#DLM150420) placing a child or young person in the custody of the chief executive or an Iwi Social Service or a Cultural Social Service or the Director of a Child and Family Support Service, it may impose such conditions as it thinks fit for the purpose of facilitating the return of the child or young person to the parents or guardians or other persons previously having the care of the child or young person.
+Where the court makes an order under [section 101](#DLM150420) placing a child or young person in the custody of the chief executive or an iwi social service or a cultural social service or the director of a child and family support service, it may impose such conditions as it thinks fit for the purpose of facilitating the return of the child or young person to the parents or guardians or other persons previously having the care of the child or young person.
 
 <details><summary>Amendment history</summary>
 
@@ -2005,34 +2094,35 @@ Where the Court makes an order under [section 101](#DLM150420) placing a child o
 
 #### 104 Effect of custody order
 
-(1) Where the Court makes an order under [section 101](#DLM150420) placing a child or young person in the custody of any person,—
+(1) Where the court makes an order under [section 101](#DLM150420) placing a child or young person in the custody of any person,—
 
 - (a) that person has the role of providing day-to-day care for the child or young person as if a parenting order had been made under [section 48(1)](../2004/90-care-of-children-act-2004.md#DLM317610) of the Care of Children Act 2004 giving that person the role of providing day-to-day care for the child or young person; and
-- (b) except to the extent that they are preserved by the Court in any order made under [section 121](#DLM150478), all the rights, powers, and duties of every other person having custody of the child or young person shall be suspended and shall have no effect; and
+- (b) except to the extent that they are preserved by the court in any order made under [section 121](#DLM150478), all the rights, powers, and duties of every other person having custody of the child or young person shall be suspended and shall have no effect; and
 - (c) for the purposes of [section 92](../2004/90-care-of-children-act-2004.md#DLM317685) of the Care of Children Act 2004,—
   - (i) the order constitutes an order about the role of providing day-to-day care for the child or young person; and
   - (ii) the person in whose custody the child or young person is placed is a person who, under the order, has the role of providing day-to-day care for the child or young person.
 
-(2) Any custody order shall be sufficient authority for any member of the police or any Social Worker or any other person authorised in that behalf by the chief executive to place the child or young person to whom the order relates—
+(2) Any custody order shall be sufficient authority for any constable or any social worker or any other person authorised in that behalf by the chief executive to place the child or young person to whom the order relates—
 
-- (a) where the order places the child or young person in the custody of the chief executive, with such person, or in such residence, as the principal manager of the department for the area in which the Court is situated may direct:
-- (b) where the order places the child or young person in the custody of an Iwi Social Service or a Cultural Social Service, with such person as the Convener of the Social Service directs:
-- (c) where the order places the child or young person in the custody of the Director of a Child and Family Support Service, with such person or in such residence as that Director directs:
+- (a) where the order places the child or young person in the custody of the chief executive, with such person, or in such residence, as the principal manager of the department for the area in which the court is situated may direct:
+- (b) where the order places the child or young person in the custody of an iwi social service or a cultural social service, with such person as the convener of the social service directs:
+- (c) where the order places the child or young person in the custody of the director of a child and family support service, with such person or in such residence as that director directs:
 - (d) where the order places the child or young person in the custody of any other person, with that person.
 
 (3) Any person authorised by subsection (2) to place any child or young person with any person or in any residence—
 
 - (a) may use such force as is reasonably necessary for that purpose:
 - (b) may exercise that authority from time to time in order to return the child or young person to that person or residence:
-- (c) may, for the purpose of exercising that authority, exercise the powers conferred by [section 105(2)](#DLM150432), and the provisions of subsections (2) and (3) of [section 105](#DLM150432) of this Act shall apply accordingly with all necessary modifications.
+- (c) may, for the purpose of exercising that authority, exercise the powers conferred by [section 105(2)](#DLM150432), and the provisions of subsections (2) and (3) of [section 105](#DLM150432) shall apply accordingly with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
 - Section 104(1)(a): substituted, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 104(1)(c): substituted, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 104(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 104(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 104(2)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 104(2)(b): substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121
+- Section 104(2)(b): substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -2040,19 +2130,19 @@ Where the Court makes an order under [section 101](#DLM150420) placing a child o
 
 #### 105 Living arrangements for child or young person placed in custody of chief executive
 
-(1) Where the Court makes an order under [section 101](#DLM150420) placing a child or young person in the custody of the chief executive,—
+(1) Where the court makes an order under [section 101](#DLM150420) placing a child or young person in the custody of the chief executive,—
 
 - (a) the chief executive may transfer the child or young person from one residence under this Act to any other residence under this Act:
-- (b) any Social Worker, acting with the specific or general authority of the chief executive, may arrange for the child or young person—
+- (b) any social worker, acting with the specific or general authority of the chief executive, may arrange for the child or young person—
   - (i) to be placed in any residence:
   - (ii) to be placed in any school or other institution that provides care or training or physical or mental health care:
   - (iii) to undertake employment or any training for employment:
-- (c) any Social Worker, acting with the specific or general authority of the chief executive, may arrange for the child or young person to live temporarily with the parents or guardians or other person previously having the care of the child or young person or with any other person, on such terms and conditions as the Social Worker may specify:
-- (d) any Social Worker, acting with the specific or general authority of the chief executive, may at any time cancel any arrangement made under paragraph (b) or paragraph (c) and, after any such cancellation, may remove the child or young person to a residence or to such other place as the Social Worker may decide, using such force as is reasonably necessary for that purpose.
+- (c) any social worker, acting with the specific or general authority of the chief executive, may arrange for the child or young person to live temporarily with the parents or guardians or other person previously having the care of the child or young person or with any other person, on such terms and conditions as the social worker may specify:
+- (d) any social worker, acting with the specific or general authority of the chief executive, may at any time cancel any arrangement made under paragraph (b) or paragraph (c) and, after any such cancellation, may remove the child or young person to a residence or to such other place as the social worker may decide, using such force as is reasonably necessary for that purpose.
 
-(2) For the purpose of removing any child or young person pursuant to subsection (1)(d), a Social Worker may enter and search any dwellinghouse, building, aircraft, ship, carriage, vehicle, premises, or place, with or without assistance and by force if necessary.
+(2) For the purpose of removing any child or young person pursuant to subsection (1)(d), a social worker may enter and search any dwellinghouse, building, aircraft, ship, carriage, vehicle, premises, or place, with or without assistance and by force if necessary.
 
-(3) The Social Worker exercising any powers under subsection (2) shall, on first entering any dwellinghouse, building, aircraft, ship, carriage, vehicle, premises, or place, and, if requested, at any subsequent time—
+(3) The social worker exercising any powers under subsection (2) shall, on first entering any dwelling house, building, aircraft, ship, carriage, vehicle, premises, or place, and, if requested, at any subsequent time—
 
 - (a) produce evidence of identity; and
 - (b) disclose that those powers are being exercised under subsection (2).
@@ -2070,37 +2160,39 @@ Where the Court makes an order under [section 101](#DLM150420) placing a child o
 
 <a id="DLM150434"></a>
 
-#### 106 Living arrangements where child or young person placed in custody of Iwi Social Service, etc
+#### 106 Living arrangements where child or young person placed in custody of iwi social service, etc
 
-(1) Where the Court makes an order under [section 101](#DLM150420) placing a child or young person in the custody of an Iwi Social Service or a Cultural Social Service or the Director of a Child and Family Support Service, the Convener of the Social Service or the Director of that Support Service, as the case may require,—
+(1) Where the court makes an order under [section 101](#DLM150420) placing a child or young person in the custody of an iwi social service or a cultural social service or the director of a child and family support service, the convener of the social service or the director of that support service, as the case may require,—
 
 - (a) may from time to time direct that the child or young person be removed from the person with whom or the residence in which that child or young person was placed pursuant to [section 104](#DLM150427) and placed with some other person or in some other residence; and
-- (b) may request any Social Worker or any member of the police to assist in carrying out any direction given under paragraph (a), and any Social Worker or member of the police so assisting may use such force as is reasonably necessary for that purpose.
+- (b) may request any social worker or any constable to assist in carrying out any direction given under paragraph (a), and any social worker or constable so assisting may use such force as is reasonably necessary for that purpose.
 
-(2) For the purposes of assisting in the carrying out of any direction given under subsection (1)(a), any Social Worker or member of the police may exercise the powers conferred by [section 105(2)](#DLM150432), and the provisions of subsections (2) and (3) of section 105 shall apply accordingly with all necessary modifications.
+(2) For the purposes of assisting in the carrying out of any direction given under subsection (1)(a), any social worker or constable may exercise the powers conferred by [section 105(2)](#DLM150432), and the provisions of subsections (2) and (3) of section 105 shall apply accordingly with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
 - Section 106: substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 106(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 106(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
 <a id="DLM150436"></a>
 
-#### 107 Person in whose custody child or young person is placed may determine access rights in absence of Court order
+#### 107 Person in whose custody child or young person is placed may determine access rights in absence of court order
 
 Where—
 
-- (a) the Court makes an order under [section 101](#DLM150420) placing a child or young person in the custody of any person; and
-- (b) the Court has not made an order under [section 121](#DLM150478) granting any person access to the child or young person,—
+- (a) the court makes an order under [section 101](#DLM150420) placing a child or young person in the custody of any person; and
+- (b) the court has not made an order under [section 121](#DLM150478) granting any person access to the child or young person,—
 
-the person in whose custody the child or young person is placed shall, subject to any order of any Court, have the sole authority to decide whether, and on what terms and conditions (if any), any person is to have access to the child or young person.
+the person in whose custody the child or young person is placed shall, subject to any order of any court, have the sole authority to decide whether, and on what terms and conditions (if any), any person is to have access to the child or young person.
 
 <a id="DLM150437"></a>
 
 #### 108 When custody order shall cease to have effect
 
-Where the Court makes an order under [section 101](#DLM150420) placing a child or young person in the custody of any person, that order shall cease to have effect when—
+Where the court makes an order under [section 101](#DLM150420) placing a child or young person in the custody of any person, that order shall cease to have effect when—
 
 - (a) the order expires in accordance with [section 102](#DLM150423); or
 - (b) the terms of the order expire; or
@@ -2128,20 +2220,20 @@ Where an order made under [section 101](#DLM150420) placing a child or young per
 
 #### 110 Guardianship orders
 
-(1) Where the Court makes a declaration under [section 67](#DLM150051) in relation to any child or young person, it may make an order appointing any of the following persons to be a guardian of the child or young person:
+(1) Where the court makes a declaration under [section 67](#DLM150051) in relation to any child or young person, it may make an order appointing any of the following persons to be a guardian of the child or young person:
 
 - (a) the chief executive:
-- (b) an Iwi Social Service:
-- (c) a Cultural Social Service:
-- (d) the Director of a Child and Family Support Service:
+- (b) an iwi social service:
+- (c) a cultural social service:
+- (d) the director of a child and family support service:
 - (e) any other person.
 
-(2) Subject to subsection (3), where the Court makes an order under subsection (1) appointing any person to be a guardian of a child or young person, the Court shall appoint that person to be—
+(2) Subject to subsection (3), where the court makes an order under subsection (1) appointing any person to be a guardian of a child or young person, the court shall appoint that person to be—
 
 - (a) the sole guardian of the child or young person; or
 - (b) a guardian of the child or young person in addition to any other guardian.
 
-(3) The Court shall not make an order under subsection (1) appointing the Director of a Child and Family Support Service as the sole guardian of a child or young person.
+(3) The court shall not make an order under subsection (1) appointing the director of a child and family support service as the sole guardian of a child or young person.
 
 1974 No 72 s 31(1)(d)(i); 1983 No 129 s 7(1)
 
@@ -2157,10 +2249,10 @@ Where an order made under [section 101](#DLM150420) placing a child or young per
 
 #### 111 Person not to be appointed as guardian without consent
 
-The Court shall not make an order under [section 110](#DLM150441) appointing any person (other than the chief executive) as a guardian unless—
+The court shall not make an order under [section 110](#DLM150441) appointing any person (other than the chief executive) as a guardian unless—
 
 - (a) it gives notice of its intention to consider making the order to that person; and
-- (b) that person is given an opportunity to appear and be heard by the Court before the Court makes such an order; and
+- (b) that person is given an opportunity to appear and be heard by the court before the court makes such an order; and
 - (c) that person consents to the making of the order.
 
 <details><summary>Amendment history</summary>
@@ -2173,10 +2265,11 @@ The Court shall not make an order under [section 110](#DLM150441) appointing any
 
 #### 112 Chief executive may be appointed as guardian for specific purpose
 
-Any order under section [section 110](#DLM150441) appointing the chief executive as a guardian may specify that the appointment is for a particular purpose only.
+Any order under [section 110](#DLM150441) appointing the chief executive as a guardian may specify that the appointment is for a particular purpose only.
 
 <details><summary>Amendment history</summary>
 
+- Section 112 heading: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 112: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
@@ -2185,7 +2278,7 @@ Any order under section [section 110](#DLM150441) appointing the chief executive
 
 #### 113 Court may impose conditions to facilitate return of child or young person
 
-Where the Court makes an order under [section 110](#DLM150441) appointing the chief executive or an Iwi Social Service or a Cultural Social Service to be the sole guardian of a child or young person, it may impose such conditions as it thinks fit for the purpose of facilitating the return of the child or young person to the parents or guardians or other persons previously having the care of the child or young person.
+Where the court makes an order under [section 110](#DLM150441) appointing the chief executive or an iwi social service or a cultural social service to be the sole guardian of a child or young person, it may impose such conditions as it thinks fit for the purpose of facilitating the return of the child or young person to the parents or guardians or other persons previously having the care of the child or young person.
 
 <details><summary>Amendment history</summary>
 
@@ -2198,18 +2291,18 @@ Where the Court makes an order under [section 110](#DLM150441) appointing the ch
 
 #### 114 Effect of guardianship order
 
-(1) Where the Court makes an order under [section 110](#DLM150441) appointing any person as a guardian of any child or young person (whether as sole guardian or as a guardian in addition to any other person),—
+(1) Where the court makes an order under [section 110](#DLM150441) appointing any person as a guardian of any child or young person (whether as sole guardian or as a guardian in addition to any other person),—
 
 - (a) that person shall be a guardian of that child or young person as if that person had been appointed under [section 27](../2004/90-care-of-children-act-2004.md#DLM317444) of the Care of Children Act 2004; and
-- (b) if the child or young person is, at the time of the making of the order, under the guardianship of the Court under an order made under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), that guardianship is suspended during the time when the person appointed under [section 110](#DLM150441) is the guardian (subject to [section 117(2)](#DLM150460)).
+- (b) if the child or young person is, at the time of the making of the order, under the guardianship of the court under an order made under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), that guardianship is suspended during the time when the person appointed under [section 110](#DLM150441) is the guardian (subject to [section 117(2)](#DLM150460)).
 
-(2) Where the Court makes an order under [section 110](#DLM150441) appointing any person as the sole guardian of any child or young person,—
+(2) Where the court makes an order under [section 110](#DLM150441) appointing any person as the sole guardian of any child or young person,—
 
 - (a) except to the extent that they are preserved by any other order made under this Act, all of the rights, powers and duties of every other person who is the guardian of that child or young person, or who may become a guardian during the time when the person appointed under that section is the guardian, shall be suspended and shall have no effect; and
 - (b) for the purposes of [section 92](../2004/90-care-of-children-act-2004.md#DLM317685) of the Care of Children Act 2004,—
   - (i) the order constitutes an order about the role of providing day-to-day care for the child or young person; and
   - (ii) the person in whose custody the child or young person is placed is a person who, under the order, has the role of providing day-to-day care for the child or young person; and
-- (c) Subject to any custody order made by the Court under [section 101](#DLM150420), the child or young person shall be deemed to have been placed in the custody of that person pursuant to that section, and the provisions of [sections 104 to 107](#DLM150427), so far as applicable and with all necessary modifications, shall apply accordingly.
+- (c) subject to any custody order made by the court under [section 101](#DLM150420), the child or young person shall be deemed to have been placed in the custody of that person pursuant to that section, and the provisions of [sections 104 to 107](#DLM150427), so far as applicable and with all necessary modifications, shall apply accordingly.
 
 1974 No 72 s 49(1); 1983 No 129 s 13
 
@@ -2231,7 +2324,7 @@ Where—
 - (a) pursuant to [section 110](#DLM150441), any person is appointed as guardian of a child or young person in addition to any other guardian; and
 - (b) those guardians are unable to agree on any matter concerning the exercise of their guardianship,—
 
-any of those guardians may apply to the Court for its direction, and the Court may make such order relating to the matter as it thinks fit.
+any of those guardians may apply to the court for its direction, and the court may make such order relating to the matter as it thinks fit.
 
 1968 No 63 s 13
 
@@ -2246,11 +2339,11 @@ any of those guardians may apply to the Court for its direction, and the Court m
 - (a) a young person is affected by a decision or by a refusal of consent by a guardian appointed under [section 110](#DLM150441); and
 - (b) that decision or refusal of consent is in respect of an important matter,—
 
-that young person may apply to the Court for a review of that decision or refusal.
+that young person may apply to the court for a review of that decision or refusal.
 
-(3) Where an application is made under this section in respect of a decision or refusal, the Court may, if it thinks it reasonable in the circumstances to do so, review the decision or refusal and make such order in respect of that decision or refusal as it thinks fit.
+(3) Where an application is made under this section in respect of a decision or refusal, the court may, if it thinks it reasonable in the circumstances to do so, review the decision or refusal and make such order in respect of that decision or refusal as it thinks fit.
 
-(4) Any consent given by the Court pursuant to this section shall have the same effect as if it had been given by the guardian.
+(4) Any consent given by the court pursuant to this section shall have the same effect as if it had been given by the guardian.
 
 (5) Nothing in this section limits or affects—
 
@@ -2279,16 +2372,16 @@ whichever occurs first.
 
 (2) A guardianship order made under [section 110](#DLM150441) ceases to have effect if, after it is made, a court having jurisdiction under [section 31](../2004/90-care-of-children-act-2004.md#DLM317453) of the Care of Children Act 2004—
 
-- (a) orders that the child or young person to whom the order relates be placed under the guardianship of the Court under that Act; or
-- (b) orders that the child or young person must continue to be under the guardianship of the Court, if the child or young person was under the guardianship of the Court at the time of the making of the order under [section 110](#DLM150441).
+- (a) orders that the child or young person to whom the order relates be placed under the guardianship of the court under that Act; or
+- (b) orders that the child or young person must continue to be under the guardianship of the court, if the child or young person was under the guardianship of the court at the time of the making of the order under [section 110](#DLM150441).
 
-(3) Subsection (2) does not apply if the Court making an order under that subsection orders that a guardianship order under [section 110](#DLM150441) continues in force.
+(3) Subsection (2) does not apply if the court making an order under that subsection orders that a guardianship order under [section 110](#DLM150441) continues in force.
 
 1974 No 72 s 49(7), (8); 1983 No 129 s 13
 
 <details><summary>Amendment history</summary>
 
-- Section 117(1)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3)..
+- Section 117(1)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 117(2): substituted, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
 - Section 117(2): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 117(3): substituted, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
@@ -2309,7 +2402,7 @@ Where an order made under [section 110](#DLM150441) expires or is discharged, gu
 
 On the death of any person (being a person referred to in subsection (1)(e) of [section 110](#DLM150441)) appointed the guardian of a child or young person pursuant to an order made under that section, and who at the time of that person's death was the sole guardian of the child or young person, guardianship of the child or young person shall vest,—
 
-- (a) where an Iwi Social Service or a Cultural Social Service was the sole guardian of the child or young person immediately before that person's appointment, in that Iwi Social Service or Cultural Social Service as if that Social Service had been appointed the sole guardian of the child or young person:
+- (a) where an iwi social service or a cultural social service was the sole guardian of the child or young person immediately before that person's appointment, in that iwi social service or cultural social service as if that social service had been appointed the sole guardian of the child or young person:
 - (b) in any other case, in the chief executive as if the chief executive had been appointed the sole guardian of the child or young person.
 
 <details><summary>Amendment history</summary>
@@ -2331,7 +2424,7 @@ On the death of any person (being a person referred to in subsection (1)(e) of [
 
 #### 120 Restriction on making of guardianship and parenting orders under Care of Children Act 2004
 
-(1) If a child or young person is subject to an order made under [section 78](#DLM150069) or [section 101](#DLM150420) or [section 110](#DLM150441), none of the following may be made under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232):
+(1) If a child or young person is subject to an order made under [section 78](#DLM150069) or [section 101](#DLM150420) or [section 110](#DLM150441) of this Act, none of the following may be made under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232):
 
 - (a) an order in respect of the guardianship of that child or young person; and
 - (b) an order about the role of providing day-to-day care for that child or young person; and
@@ -2339,7 +2432,7 @@ On the death of any person (being a person referred to in subsection (1)(e) of [
 
 (1A) Subsection (1) is subject to subsection (2) and [section 117(2)](#DLM150460).
 
-(2) Nothing in subsection (1) affects the power of a Court having jurisdiction under [section 31](../2004/90-care-of-children-act-2004.md#DLM317453) of the Care of Children Act 2004 to make an order under that section in respect of any child or young person who is subject to an order made under [section 78](#DLM150069) or [section 101](#DLM150420).
+(2) Nothing in subsection (1) affects the power of a court having jurisdiction under [section 31](../2004/90-care-of-children-act-2004.md#DLM317453) of the Care of Children Act 2004 to make an order under that section in respect of any child or young person who is subject to an order made under [section 78](#DLM150069) or [section 101](#DLM150420).
 
 <details><summary>Amendment history</summary>
 
@@ -2357,9 +2450,9 @@ On the death of any person (being a person referred to in subsection (1)(e) of [
 
 #### 121 Court may make orders for access and exercise of other rights by parents and other persons
 
-(1) Where an application is made to the Court under [section 44](#DLM150014) in respect of any child or young person, the Court may make an order granting access to that child or young person to the applicant.
+(1) Where an application is made to the court under [section 44](#DLM150014) in respect of any child or young person, the court may make an order granting access to that child or young person to the applicant.
 
-(2) Where the Court—
+(2) Where the court—
 
 - (a) makes an order under [section 78](#DLM150069) relating to the custody of a child or young person pending the determination of any proceedings; or
 - (b) makes a custody order or an interim custody order under [section 101](#DLM150420) in relation to a child or young person; or
@@ -2370,7 +2463,7 @@ it may, on making the order, or at any time after making the order, on applicati
 - (d) granting access to that child or young person to that parent or other person:
 - (e) conferring on that parent or other person such rights in relation to the child or young person as it thinks fit.
 
-(3) Any order made under subsection (1) or subsection (2) may be made on such terms and conditions as the Court thinks fit.
+(3) Any order made under subsection (1) or subsection (2) may be made on such terms and conditions as the court thinks fit.
 
 <details><summary>Amendment history</summary>
 
@@ -2383,21 +2476,33 @@ it may, on making the order, or at any time after making the order, on applicati
 
 #### 122 Enforcement of access rights
 
-(1) The Court may at any time, on the application of any person entitled to access to a child or young person under an order made under [section 121](#DLM150478), issue a warrant authorising any Social Worker or any member of the police or any other person named in the warrant to take possession of the child or young person and deliver him or her to the person entitled to access in accordance with the order.
+(1) The court may at any time, on the application of any person entitled to access to a child or young person under an order made under [section 121](#DLM150478), issue a warrant authorising any social worker or any constable or any other person named in the warrant to take possession of the child or young person and deliver him or her to the person entitled to access in accordance with the order.
 
-(2) The power conferred on the Court by subsection (1) may, if the Court thinks fit, be exercised on the making of the order.
+(2) The power conferred on the court by subsection (1) may, if the court thinks fit, be exercised on the making of the order.
 
-(3) Where, pursuant to this section, the Court declines to enforce a right of access under an order made under [section 121](#DLM150478), it may of its own motion vary or discharge the order accordingly.
+(3) Where, pursuant to this section, the court declines to enforce a right of access under an order made under [section 121](#DLM150478), it may of its own motion vary or discharge the order accordingly.
 
 1968 No 63 s 19(2), (3), (8); 1979 No 52 s 3(1); 1980 No 95 s 9(c)
+
+<details><summary>Amendment history</summary>
+
+- Section 122(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM150482"></a>
 
 #### 123 Power of entry
 
-For the purpose of executing any warrant issued under section [122](#DLM150481) of this Act, any Social Worker or member of the police or any other person named in the warrant may enter and search any dwellinghouse, building, aircraft, ship, carriage, vehicle, premises, or place, with or without assistance and by force if necessary.
+For the purpose of executing any warrant issued under [section 122](#DLM150481), any social worker or constable or any other person named in the warrant may enter and search any dwelling house, building, aircraft, ship, carriage, vehicle, premises, or place, with or without assistance and by force if necessary.
 
 1968 No 63 s 19(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 123: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM150483"></a>
 
@@ -2415,9 +2520,9 @@ For the purpose of executing any warrant issued under section [122](#DLM150481) 
 
 <a id="DLM150486"></a>
 
-#### 125 Application for variation or discharge of orders made under this Part of this Act
+#### 125 Application for variation or discharge of orders made under this Part
 
-(1) Any one or more of the persons specified in [section 126](#DLM150489) may, subject to that section, apply to the Court for the variation or discharge of any of the following orders, or for the variation or cancellation of any condition of any such order:
+(1) Any 1 or more of the persons specified in [section 126](#DLM150489) may, subject to that section, apply to the court for the variation or discharge of any of the following orders, or for the variation or cancellation of any condition of any such order:
 
 - (a) an order made under [section 78](#DLM150069) relating to the custody of a child or young person pending the determination of any proceedings:
 - (b) an order made under [section 83(1)(c)](#DLM150083) requiring any person to receive counselling:
@@ -2426,16 +2531,16 @@ For the purpose of executing any warrant issued under section [122](#DLM150481) 
 - (e) any restraining order or interim restraining order made under [section 87](#DLM150095) or [section 88](#DLM150097):
 - (f) any custody order or interim custody order made under [section 101](#DLM150420):
 - (g) any guardianship order made under [section 110](#DLM150441):
-- (h) any order made under [section 121](#DLM150478) of this Act granting access to, or conferring rights in respect of, any child or young person.
+- (h) any order made under [section 121](#DLM150478) granting access to, or conferring rights in respect of, any child or young person.
 
-(2) Any one or more of the persons specified in section [126](#DLM150489) may, subject to that section, apply to the Court for the variation, suspension, or discharge of any support order or interim support order made under [section 91](#DLM150402) or [section 92](#DLM150405), or for the variation, suspension, or cancellation of any condition of any such order.
+(2) Any 1 or more of the persons specified in section [126](#DLM150489) may, subject to that section, apply to the court for the variation, suspension, or discharge of any support order or interim support order made under [section 91](#DLM150402) or [section 92](#DLM150405), or for the variation, suspension, or cancellation of any condition of any such order.
 
 1974 No 72 s 64
 
 <details><summary>Amendment history</summary>
 
 - Section 125(1)(a): amended, on 8 January 1995, by [section 16(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344608) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 125(1)(d): amended, on 8 January 1995, by [section 16(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344608) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 125(1)(d): substituted, on 8 January 1995, by [section 16(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344608) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -2452,14 +2557,14 @@ The following persons may make an application under [section 125](#DLM150486) in
 - (e) any member of that child's or young person's whanau or family group:
 - (f) any person on whom the application for the declaration under [section 67](#DLM150051) in respect of which the order was made has been served in accordance with [section 152](#DLM151060):
 - (g) the chief executive:
-- (h) the Director of any Child and Family Support Service:
-- (i) any Iwi Social Service or Cultural Social Service:
+- (h) the director of any child and family support service:
+- (i) any iwi social service or cultural social service:
 - (j) in respect of an order made under [section 83(1)(c)](#DLM150083), any person required to receive counselling pursuant to that order:
 - (k) in respect of any services order or interim services order made under [section 86](#DLM150089) or [section 86A](#DLM150092), any person or organisation required to provide services or assistance pursuant to the order:
 - (l) in respect of any restraining order or interim restraining order made under [section 87](#DLM150095) or [section 88](#DLM150097), any person named in that order:
 - (m) in respect of any support order or interim support order made under [section 91](#DLM150402) or [section 92](#DLM150405), any person or organisation directed, pursuant to that order, to provide support to a child or young person:
 - (n) in respect of any custody order or interim custody order made under [section 101](#DLM150420), or any order made under [section 78](#DLM150069), any person granted custody of the child or young person by that order:
-- (o) with the leave of the Court, any other person.
+- (o) with the leave of the court, any other person.
 
 <details><summary>Amendment history</summary>
 
@@ -2473,7 +2578,7 @@ The following persons may make an application under [section 125](#DLM150486) in
 
 #### 126A Court may direct holding of family group conference to consider application
 
-(1) Where an application is made under [section 125](#DLM150486), the Court, at any stage of the proceedings, may direct a Care and Protection Co-ordinator to convene a family group conference for the purpose of considering such matters relating to the child or young person as the Court directs, and may adjourn the hearing of the application until the conference has been held.
+(1) Where an application is made under [section 125](#DLM150486), the court, at any stage of the proceedings, may direct a care and protection co-ordinator to convene a family group conference for the purpose of considering such matters relating to the child or young person as the court directs, and may adjourn the hearing of the application until the conference has been held.
 
 (2) The provisions of [sections 20 to 36](#DLM149478) shall apply with all necessary modifications with respect to the convening of a family group conference for the purposes of this section.
 
@@ -2487,31 +2592,31 @@ The following persons may make an application under [section 125](#DLM150486) in
 
 #### 127 Court may vary or discharge order
 
-(1) On the hearing of any application under [section 125(1)](#DLM150486) for the variation or discharge of any order, or the variation or discharge of any condition of any order, the Court may—
+(1) On the hearing of any application under [section 125(1)](#DLM150486) for the variation or discharge of any order, or the variation or discharge of any condition of any order, the court may—
 
 - (a) vary the order in such manner as it thinks fit:
 - (b) discharge the order:
 - (c) discharge the order and substitute any other order referred to in [section 83(1)](#DLM150083) or [section 84(1)](#DLM150084):
-- (ca) make any order referred to in [section 83(1)](#DLM150083) or [section 84(1)](#DLM150084) in addition to the order (whether or not the Court exercises any other power specified in paragraph (a) or any of paragraphs (d) to (g) in relation to the order):
+- (ca) make any order referred to in [section 83(1)](#DLM150083) or [section 84(1)](#DLM150084) in addition to the order (whether or not the court exercises any other power specified in paragraph (a) or any of paragraphs (d) to (g) in relation to the order):
 - (d) vary any condition of the order in such manner as it thinks fit:
 - (e) discharge any condition of the order:
 - (f) discharge any condition of the order and substitute any condition that could have been imposed when the order was first made:
 - (g) impose a further condition of the order.
 
-(2) On the hearing of any application under [section 125(2)](#DLM150486) for the variation, suspension, or discharge of any support order or interim support order made under [section 91](#DLM150402) or [section 92](#DLM150405), or for the variation, suspension, or cancellation of any condition of any such order, the Court may—
+(2) On the hearing of any application under [section 125(2)](#DLM150486) for the variation, suspension, or discharge of any support order or interim support order made under [section 91](#DLM150402) or [section 92](#DLM150405), or for the variation, suspension, or cancellation of any condition of any such order, the court may—
 
 - (a) vary the order in such manner as it thinks fit:
 - (b) suspend the order for such period as may be specified:
 - (c) discharge the order:
 - (d) discharge the order and substitute any other order referred to in [section 83(1)](#DLM150083) or [section 84(1)](#DLM150084):
-- (da) make any order referred to in [section 83(1)](#DLM150083) or [section 84(1)](#DLM150084) in addition to the order (whether or not the Court exercises any other power specified in paragraph (a) or paragraph (b) or any of paragraphs (e) to (i) in relation to the order):
+- (da) make any order referred to in [section 83(1)](#DLM150083) or [section 84(1)](#DLM150084) in addition to the order (whether or not the court exercises any other power specified in paragraph (a) or paragraph (b) or any of paragraphs (e) to (i) in relation to the order):
 - (e) vary any condition of the order in such manner as it thinks fit:
 - (f) suspend any condition of the order for such period as may be specified:
 - (g) discharge any condition of the order:
 - (h) discharge any condition of the order and substitute any condition that could have been imposed when the order was first made:
 - (i) impose a further condition of the order.
 
-(3) Where the Court makes any order under this section, the Court may, where it considers it necessary or desirable to do so, make such order under [section 134](#DLM151012) as it thinks fit with respect to any plan or revised plan in force concerning the child or young person.
+(3) Where the court makes any order under this section, the court may, where it considers it necessary or desirable to do so, make such order under [section 134](#DLM151012) as it thinks fit with respect to any plan or revised plan in force concerning the child or young person.
 
 1974 No 72 s 64
 
@@ -2529,7 +2634,7 @@ The following persons may make an application under [section 125](#DLM150486) in
 
 #### 128 Court to obtain and consider plan for child or young person before making certain orders
 
-(1) Where the Court proposes to make any one or more of the orders specified in subsection (2) in respect of any child or young person, the Court shall, before making any such order, obtain, in relation to that child or young person, a plan prepared in accordance with [sections 129](#DLM151004) and [130](#DLM151007).
+(1) Where the court proposes to make any 1 or more of the orders specified in subsection (2) in respect of any child or young person, the court shall, before making any such order, obtain, in relation to that child or young person, a plan prepared in accordance with [sections 129](#DLM151004) and [130](#DLM151007).
 
 (2) The orders referred to in subsection (1) are as follows:
 
@@ -2538,19 +2643,19 @@ The following persons may make an application under [section 125](#DLM150486) in
 - (c) an order (other than an interim order) under [section 101](#DLM150420) placing any child or young person in the custody of any person:
 - (d) an order under [section 110](#DLM150441) appointing any person as the sole guardian of a child or young person.
 
-(3) Where, pursuant to subsection (1), the Court is required to obtain a plan in relation to a child or young person, that plan shall be prepared notwithstanding that a plan prepared pursuant to this section is already in force in relation to that child or young person, and on the preparation of that plan any plan already in force in relation to the child or young person shall cease to be in force.
+(3) Where, pursuant to subsection (1), the court is required to obtain a plan in relation to a child or young person, that plan shall be prepared notwithstanding that a plan prepared pursuant to this section is already in force in relation to that child or young person, and on the preparation of that plan any plan already in force in relation to the child or young person shall cease to be in force.
 
 (4) Notwithstanding anything in subsection (1), where—
 
-- (a) the Court proposes to make an order in respect of a child or young person; and
-- (b) but for this subsection, the Court would be required, pursuant to subsection (1), to obtain a plan in respect of the order; and
+- (a) the court proposes to make an order in respect of a child or young person; and
+- (b) but for this subsection, the court would be required, pursuant to subsection (1), to obtain a plan in respect of the order; and
 - (c) the making of the order would be in accordance with a decision, recommendation, or plan made or formulated by a family group conference; and
 - (d) that conference has already formulated, in respect of the child or young person, a plan that complies with the requirements of [section 130](#DLM151007); and
 - (e) either—
-  - (i) that plan was prepared in consultation with the chief executive or a Social Worker; or
-  - (ii) the chief executive consents to that plan being treated as a plan obtained by the Court pursuant to subsection (1),—
+  - (i) that plan was prepared in consultation with the chief executive or a social worker; or
+  - (ii) the chief executive consents to that plan being treated as a plan obtained by the court pursuant to subsection (1),—
 
-the Court may treat that plan as a plan obtained by the Court pursuant to subsection (1), and that subsection and the other provisions of this Act that relate to plans obtained pursuant to that subsection shall apply accordingly as if the plan had been prepared by the chief executive.
+the court may treat that plan as a plan obtained by the court pursuant to subsection (1), and that subsection and the other provisions of this Act that relate to plans obtained pursuant to that subsection shall apply accordingly as if the plan had been prepared by the chief executive.
 
 <details><summary>Amendment history</summary>
 
@@ -2566,13 +2671,13 @@ the Court may treat that plan as a plan obtained by the Court pursuant to subsec
 
 #### 129 Court to direct who is to prepare plan
 
-(1) Where, pursuant to [section 128](#DLM151000), the Court is required to obtain a plan in respect of any order, the plan shall be prepared by such person as the Court directs.
+(1) Where, pursuant to [section 128](#DLM151000), the court is required to obtain a plan in respect of any order, the plan shall be prepared by such person as the court directs.
 
 (1A) Where—
 
 - (a) a person is directed, pursuant to subsection (1), to prepare a plan; and
-- (b) that person is not a Social Worker; and
-- (c) that plan has any implications for the chief executive ,—
+- (b) that person is not a social worker; and
+- (c) that plan has any implications for the chief executive,—
 
 the plan shall be of no effect unless it has been prepared in consultation with the chief executive or his or her representative, and contains an express statement to the effect.
 
@@ -2582,7 +2687,7 @@ the plan shall be of no effect unless it has been prepared in consultation with 
 - (b) the chief executive be required to provide support pursuant to a support order under [section 91](#DLM150402); or
 - (c) a child or young person be placed in the custody or care of the chief executive; or
 - (d) the chief executive be appointed as the sole guardian, or as an additional guardian, of a child or young person; or
-- (e) a child or young person receive counselling or other services under this Act, where that counselling or those services would be provided at the Department's expense; or
+- (e) a child or young person receive counselling or other services under this Act, where that counselling or those services would be provided at the department's expense; or
 - (f) either—
   - (i) a child or young person be placed in the custody or care of any person or organisation; or
   - (ii) any person or organisation be appointed as the sole guardian, or as an additional guardian, of a child or young person,—
@@ -2591,7 +2696,7 @@ the plan shall be of no effect unless it has been prepared in consultation with 
 
 - (g) any order (whether a services order under [section 86](#DLM150089) or a support order under [section 91](#DLM150402), or any other order) be made in relation to any person or organisation, and that the chief executive provide financial assistance to that person or organisation for the purpose of assisting that person or organisation to give effect to the order.
 
-(2) Where the Court considers that any plan prepared pursuant to [section 128](#DLM151000) is inadequate, it may direct the person who prepared the plan to furnish to the Court a revised plan, and may indicate any specific matter that it requires to be dealt with in that plan.
+(2) Where the court considers that any plan prepared pursuant to [section 128](#DLM151000) is inadequate, it may direct the person who prepared the plan to furnish to the court a revised plan, and may indicate any specific matter that it requires to be dealt with in that plan.
 
 <details><summary>Amendment history</summary>
 
@@ -2626,22 +2731,22 @@ Every plan prepared pursuant to [section 128](#DLM151000) in respect of a child 
 
 #### 131 Adjournment for purposes of obtaining plan
 
-(1) Any adjournment for the purposes of obtaining a plan pursuant to [section 128](#DLM151000) shall not exceed 28 days unless the Court in any special case otherwise determines, but may otherwise be on such conditions as the Court thinks fit.
+(1) Any adjournment for the purposes of obtaining a plan pursuant to [section 128](#DLM151000) shall not exceed 28 days unless the court in any special case otherwise determines, but may otherwise be on such conditions as the court thinks fit.
 
-(2) Where any proceedings are adjourned for the purposes of obtaining any plan pursuant to [section 128](#DLM151000), the person responsible for preparing that plan shall make all reasonable endeavours to ensure that the plan is filed with the Court at least 2 working days before the date set for the hearing of those proceedings to resume.
+(2) Where any proceedings are adjourned for the purposes of obtaining any plan pursuant to [section 128](#DLM151000), the person responsible for preparing that plan shall make all reasonable endeavours to ensure that the plan is filed with the court at least 2 working days before the date set for the hearing of those proceedings to resume.
 
 <a id="DLM151009"></a>
 
 #### 132 Access to plans
 
-(1) Subject to [section 133](#DLM151011), a copy of every plan furnished to the Court pursuant to [section 128](#DLM151000) shall be given by the Registrar of the Court—
+(1) Subject to [section 133](#DLM151011), a copy of every plan furnished to the court pursuant to [section 128](#DLM151000) shall be given by the Registrar of the court—
 
 - (a) to every person entitled to appear and be heard on the application to which the plan relates and to any barrister or solicitor appearing for that person:
 - (b) to any lay advocate, barrister or solicitor, or other person representing the child or young person to whom the application relates or a parent or guardian or other person usually having the care of the child or young person:
 - (c) to the chief executive:
-- (d) to any other person whom the Court considers has a proper interest in receiving a copy of the plan.
+- (d) to any other person whom the court considers has a proper interest in receiving a copy of the plan.
 
-(2) Every such copy shall, wherever possible, be supplied not later than 1 working day before the sitting of the Court.
+(2) Every such copy shall, wherever possible, be supplied not later than 1 working day before the sitting of the court.
 
 <details><summary>Amendment history</summary>
 
@@ -2653,24 +2758,24 @@ Every plan prepared pursuant to [section 128](#DLM151000) in respect of a child 
 
 #### 133 Court may order plan not to be disclosed
 
-The Court may order that the whole or any part of a plan given to any person pursuant to [section 132(1)](#DLM151009) shall not be disclosed to any person specified in the order where it is satisfied that such disclosure would be, or would be likely to be, detrimental to the physical or mental health, or the emotional wellbeing, of any child or young person or other person to whom the plan relates.
+The court may order that the whole or any part of a plan given to any person pursuant to [section 132(1)](#DLM151009) shall not be disclosed to any person specified in the order where it is satisfied that such disclosure would be, or would be likely to be, detrimental to the physical or mental health, or the emotional well-being, of any child or young person or other person to whom the plan relates.
 
 <a id="DLM151012"></a>
 
 #### 134 Court to set date for review of plan
 
-(1) Where a plan is prepared pursuant to [section 128](#DLM151000) in respect of any child or young person, the Court shall, on making any of the orders referred to in subsection (2) in respect of that child or young person, fix a date by which a review of that plan is to be carried out.
+(1) Where a plan is prepared pursuant to [section 128](#DLM151000) in respect of any child or young person, the court shall, on making any of the orders referred to in subsection (2) of that section in respect of that child or young person, fix a date by which a review of that plan is to be carried out.
 
 (2) The date fixed pursuant to subsection (1) on the making of an order shall be,—
 
 - (a) where the order is made in respect of a child under the age of 7 years, not later than 6 months from the date of the making of the order:
 - (b) in any other case, not later than 12 months from the date of the making of the order.
 
-(3) The Court shall not fix a date pursuant to subsection (1) that is later than the date on which any order made, or proposed to be made, pursuant to this Part in respect of the child or young person is to expire.
+(3) The court shall not fix a date pursuant to subsection (1) that is later than the date on which any order made, or proposed to be made, pursuant to this Part in respect of the child or young person is to expire.
 
-(4) On fixing a date pursuant to subsection (1), the Court may also direct who is to review the plan pursuant to [section 135](#DLM151015). If the Court does not make such a direction, the person who prepared the plan shall be deemed to have been directed pursuant to this subsection to review the plan.
+(4) On fixing a date pursuant to subsection (1), the court may also direct who is to review the plan pursuant to [section 135](#DLM151015). If the court does not make such a direction, the person who prepared the plan shall be deemed to have been directed pursuant to this subsection to review the plan.
 
-(5) The Court may at any time, on the application of any party to the proceedings, or a barrister or solicitor representing the child or young person, or of its own motion, amend any direction made or deemed to have been made under subsection (4), or revoke any such direction and substitute another direction.
+(5) The court may at any time, on the application of any party to the proceedings, or a barrister or solicitor representing the child or young person, or of its own motion, amend any direction made or deemed to have been made under subsection (4), or revoke any such direction and substitute another direction.
 
 <details><summary>Amendment history</summary>
 
@@ -2684,19 +2789,19 @@ The Court may order that the whole or any part of a plan given to any person pur
 
 #### 135 Review of plan
 
-(1) Subject to [section 127(3)](#DLM150495), the person who is directed, pursuant to [section 134](#DLM151012), to review a plan prepared under [section 128](#DLM151000) in respect of a child or young person shall, not later than the date fixed pursuant to [section 134](#DLM151012) for the review of that plan, review that plan and furnish to the Court a report setting out the results of that review, together with a revised plan in respect of that child or young person.
+(1) Subject to [section 127(3)](#DLM150495), the person who is directed, pursuant to [section 134](#DLM151012), to review a plan prepared under [section 128](#DLM151000) in respect of a child or young person shall, not later than the date fixed pursuant to [section 134](#DLM151012) for the review of that plan, review that plan and furnish to the court a report setting out the results of that review, together with a revised plan in respect of that child or young person.
 
 (2) [Section 130](#DLM151007) shall apply to a revised plan as if it were a plan required to be prepared pursuant to [section 128](#DLM151000).
 
-(3) Every report furnished to the Court pursuant to subsection (1) in respect of the review of a plan shall—
+(3) Every report furnished to the court pursuant to subsection (1) in respect of the review of a plan shall—
 
 - (a) state which of the objectives set out in the plan have been achieved and which of those objectives are yet to be achieved:
 - (b) state, in respect of those objectives that are yet to be achieved, what action is required to achieve those objectives:
-- (c) state, in respect of any order made by the Court under this Part of this Act in relation to the child or young person to whom the plan relates, whether that order should continue in force, or be varied, suspended, or discharged, and whether any condition of that order should be continued in force, or be varied, suspended, or discharged, and the reasons for those recommendations:
-- (d) state whether the Court should make any other order under this Part of this Act in relation to that child or young person, and the reasons for that recommendation:
+- (c) state, in respect of any order made by the court under this Part in relation to the child or young person to whom the plan relates, whether that order should continue in force, or be varied, suspended, or discharged, and whether any condition of that order should be continued in force, or be varied, suspended, or discharged, and the reasons for those recommendations:
+- (d) state whether the court should make any other order under this Part in relation to that child or young person, and the reasons for that recommendation:
 - (e) state, in respect of those persons who were required to be given a copy of the plan pursuant to [section 132](#DLM151009), whether each of those persons agrees with the recommendations contained in the report.
 
-(4) On the request of the person required to review a plan under subsection (1), a Care and Protection Co-ordinator may convene a family group conference for the purpose of reviewing the plan.
+(4) On the request of the person required to review a plan under subsection (1), a care and protection co-ordinator may convene a family group conference for the purpose of reviewing the plan.
 
 (5) The provisions of [sections 20 to 36](#DLM149478) shall apply with all necessary modifications with respect to the convening of a family group conference for the purposes of subsection (4).
 
@@ -2712,49 +2817,49 @@ The Court may order that the whole or any part of a plan given to any person pur
 
 #### 136 Access to reports and revised plans
 
-The provisions of [sections 132](#DLM151009) and [133](#DLM151011) shall apply, with such modifications as may be necessary, with respect to every report, and every revised plan, furnished to the Court pursuant to [section 135](#DLM151015).
+The provisions of [sections 132](#DLM151009) and [133](#DLM151011) shall apply, with such modifications as may be necessary, with respect to every report, and every revised plan, furnished to the court pursuant to [section 135](#DLM151015).
 
 <a id="DLM151019"></a>
 
 #### 137 Court to consider report and make directions
 
-(1) Where a report is furnished to the Court pursuant to [section 135](#DLM151015) in respect of the review of any plan prepared in relation to any child or young person, the Court shall consider the report and the accompanying revised plan, and, after giving such persons (if any) as it thinks fit an opportunity to be heard, may do any one or more of the following things:
+(1) Where a report is furnished to the court pursuant to [section 135](#DLM151015) in respect of the review of any plan prepared in relation to any child or young person, the court shall consider the report and the accompanying revised plan, and, after giving such persons (if any) as it thinks fit an opportunity to be heard, may do any 1 or more of the following things:
 
 - (a) in relation to any order that is in force under this Part and that relates to that child or young person,—
   - (i) make any order under [section 127](#DLM150495) as if an application had been made under [section 125](#DLM150486) in relation to that order; or
   - (ii) direct any person to make an application under [section 125](#DLM150486) in relation to that order:
 - (b) make, in respect of that child or young person, any order referred to in [section 83(1)](#DLM150083) or [section 84(1)](#DLM150084):
-- (c) direct a Care and Protection Co-ordinator to convene a family group conference for the purpose of considering such matters relating to that child or young person as the Court may specify:
-- (d) require any person to appear before the Court for the purpose of being examined as to any matter relating to, or arising out of,—
+- (c) direct a care and protection co-ordinator to convene a family group conference for the purpose of considering such matters relating to that child or young person as the court may specify:
+- (d) require any person to appear before the court for the purpose of being examined as to any matter relating to, or arising out of,—
   - (i) the plan prepared pursuant to [section 128](#DLM151000):
   - (ii) the report furnished under [section 135](#DLM151015) on the review of that plan:
   - (iii) the revised plan accompanying that report:
-- (e) where the Court considers that the report furnished under [section 135](#DLM151015), or the revised plan, or both, are inadequate, direct the person who prepared the report to furnish to the Court a further report, or a further revised plan, or both, and may indicate any specific matter that it requires to be dealt with in that report or plan:
-- (f) make any order that it is empowered to make under [section 178](#DLM151614) or [section 181](#DLM151622) or [section 186](#DLM151629) or [section 187](#DLM151633) in relation to the hearing of an application for a declaration under [section 67](#DLM150051), and the provisions of those sections, of [sections 179](#DLM151617), [180](#DLM151621), [182](#DLM151624), [183](#DLM151625), [184](#DLM151626), and [185](#DLM151627), and of [sections 188 to 194](#DLM151634) shall apply with such modifications as may be necessary with respect to every report required to be furnished to the Court under this paragraph.
+- (e) where the court considers that the report furnished under [section 135](#DLM151015), or the revised plan, or both, are inadequate, direct the person who prepared the report to furnish to the court a further report, or a further revised plan, or both, and may indicate any specific matter that it requires to be dealt with in that report or plan:
+- (f) make any order that it is empowered to make under [section 178](#DLM151614) or [section 181](#DLM151622) or [section 186](#DLM151629) or [section 187](#DLM151633) in relation to the hearing of an application for a declaration under [section 67](#DLM150051), and the provisions of those sections, of [sections 179](#DLM151617), [180](#DLM151621), [182](#DLM151624), [183](#DLM151625), [184](#DLM151626), and [185](#DLM151627), and of [sections 188 to 194](#DLM151634) shall apply with such modifications as may be necessary with respect to every report required to be furnished to the court under this paragraph.
 
-(2) The provisions of [section 199](#DLM151654) shall apply with respect to any person required to appear before the Court pursuant to subsection (1)(d) as if that person had been called by the Court as a witness.
+(2) The provisions of [section 199](#DLM151654) shall apply with respect to any person required to appear before the court pursuant to subsection (1)(d) as if that person had been called by the court as a witness.
 
-(3) The Court shall not make any order under paragraph (a)(i) or paragraph (b) of subsection (1) unless—
+(3) The court shall not make any order under paragraph (a)(i) or paragraph (b) of subsection (1) unless—
 
-- (a) the report furnished to the Court under [section 135](#DLM151015) recommends that the order be made, and the Court is satisfied that every person to whom a copy of that report is required to be given agrees with that recommendation; or
+- (a) the report furnished to the court under [section 135](#DLM151015) recommends that the order be made, and the court is satisfied that every person to whom a copy of that report is required to be given agrees with that recommendation; or
 - (b) a family group conference recommends that the order be made.
 
-(4) Nothing in [section 128](#DLM151000) shall apply in respect of any order that the Court proposes to make pursuant to subsection (1)(b).
+(4) Nothing in [section 128](#DLM151000) shall apply in respect of any order that the court proposes to make pursuant to subsection (1)(b).
 
-(5) Where a report is furnished to the Court pursuant to [section 135](#DLM151015) in respect of the review of any plan prepared in relation to any child or young person, any order that is in force under this Part and that relates to that child or young person shall, unless the Court otherwise directs, and subject to [section 108(c) to (e)](#DLM150437) and [section 117](#DLM150460) and to any order made pursuant to this section, continue in force until the Court has completed its consideration of the report in accordance with this section and has determined what (if any) decision it should make with respect to that order.
+(5) Where a report is furnished to the court pursuant to [section 135](#DLM151015) in respect of the review of any plan prepared in relation to any child or young person, any order that is in force under this Part and that relates to that child or young person shall, unless the court otherwise directs, and subject to [section 108(c) to (e)](#DLM150437) and [section 117](#DLM150460) and to any order made pursuant to this section, continue in force until the court has completed its consideration of the report in accordance with this section and has determined what (if any) decision it should make with respect to that order.
 
 <a id="DLM151020"></a>
 
 #### 138 Court to set date for further review of plan
 
-(1) After considering a report furnished pursuant to [section 135](#DLM151015) in respect of the review of a plan, and after taking such action (if any) under [section 137](#DLM151019) as it thinks fit, the Court shall, if any order referred to in [section 128(2)](#DLM151000) is to continue in force in respect of the child or young person to whom the plan relates, fix a date by which a review of the revised plan that accompanied that report is to be carried out.
+(1) After considering a report furnished pursuant to [section 135](#DLM151015) in respect of the review of a plan, and after taking such action (if any) under [section 137](#DLM151019) as it thinks fit, the court shall, if any order referred to in [section 128(2)](#DLM151000) is to continue in force in respect of the child or young person to whom the plan relates, fix a date by which a review of the revised plan that accompanied that report is to be carried out.
 
-(2) [Section 134](#DLM151012) of the principal Act shall apply, with all necessary modifications, with respect to—
+(2) [Section 134](#DLM151012) shall apply, with all necessary modifications, with respect to—
 
-- (a) The fixing of a date for the review of a revised plan; and
-- (b) The person who is to review a revised plan.
+- (a) the fixing of a date for the review of a revised plan; and
+- (b) the person who is to review a revised plan.
 
-(3) Where, pursuant to subsection (1), the Court fixes a date for the review of a revised plan, this section and [sections 135 to 137](#DLM151015) shall apply, with all necessary modifications, with respect to every such revised plan as if it were a plan prepared pursuant to [section 128](#DLM151000).
+(3) Where, pursuant to subsection (1), the court fixes a date for the review of a revised plan, this section and [sections 135 to 137](#DLM151015) shall apply, with all necessary modifications, with respect to every such revised plan as if it were a plan prepared pursuant to [section 128](#DLM151000).
 
 <details><summary>Amendment history</summary>
 
@@ -2766,13 +2871,13 @@ The provisions of [sections 132](#DLM151009) and [133](#DLM151011) shall apply, 
 
 <a id="DLM151023"></a>
 
-#### 139 Agreements for temporary care of children and young persons by chief executive, Iwi Social Services, etc
+#### 139 Agreements for temporary care of children and young persons by chief executive, iwi social services, etc
 
 (1) Subject to this section, any parent or guardian or other person having the care of a child or young person who is temporarily unable or unwilling to care for the child or young person may,—
 
 - (a) with the agreement of the chief executive, place the child or young person in the care of the chief executive for a period not exceeding 28 days; or
-- (b) with the agreement of an Iwi Social Service or a Cultural Social Service, place the child or young person in the care of that Social Service for a period not exceeding 28 days; or
-- (c) with the agreement of the Director of a Child and Family Support Service, place the child or young person in the care of the Director for a period not exceeding 28 days.
+- (b) with the agreement of an iwi social service or a cultural social service, place the child or young person in the care of that social service for a period not exceeding 28 days; or
+- (c) with the agreement of the director of a child and family support service, place the child or young person in the care of the director for a period not exceeding 28 days.
 
 (2) If the parent or guardian or other person having the care of the child or young person is, or will be, unable to resume the care of the child or young person at the end of the period during which the child or young person is in the care of any person pursuant to subsection (1), the period may, with the agreement of that person, be extended for one further period of up to 28 days.
 
@@ -2786,20 +2891,18 @@ The provisions of [sections 132](#DLM151009) and [133](#DLM151011) shall apply, 
 
 <a id="DLM151026"></a>
 
-#### 140 Agreements for extended care of children and young persons by chief executive, Iwi Social Service, etc
+#### 140 Agreements for extended care of children and young persons by chief executive, iwi social service, etc
 
 (1) Subject to this section and to [sections 143 to 145](#DLM151041) and [section 147](#DLM151045), where every person who is a parent or guardian or person having the care of a child or young person agrees to do so, those persons may,—
 
 - (a) with the agreement of the chief executive, place the child or young person in the care of the chief executive for a period of more than 28 days; or
-- (b) with the agreement of an Iwi Social Service or a Cultural Social Service, place the child or young person in the care of that Social Service for a period of more than 28 days; or
-- (c) with the agreement of the Director of a Child and Family Support Service, place the child or young person in the care of the Director for a period of more than 28 days.
+- (b) with the agreement of an iwi social service or a cultural social service, place the child or young person in the care of that social service for a period of more than 28 days; or
+- (c) with the agreement of the director of a child and family support service, place the child or young person in the care of the director for a period of more than 28 days.
 
 (2) No agreement may be made under subsection (1) providing for the placement of any child or young person in the care of any person for any period that exceeds,—
 
 - (a) in the case of a child who is under 7 years of age, 6 months:
 - (b) in the case of any other child or any young person, 12 months.
-
-1974 No 72 s 11(1)
 
 <details><summary>Amendment history</summary>
 
@@ -2817,8 +2920,8 @@ The provisions of [sections 132](#DLM151009) and [133](#DLM151011) shall apply, 
 
 (2) Subject to this section and to [sections 143 to 145](#DLM151041) and [section 147](#DLM151045), where every person who is a parent or guardian or person having the care of a child or young person to whom this section applies agrees to do so, those persons may,—
 
-- (a) with the agreement of an Iwi Social Service or a Cultural Social Service, place the child or young person in the care of that Social Service; or
-- (b) with the agreement of a Director of a Child and Family Support Service, place the child or young person in the care of the Director.
+- (a) with the agreement of an iwi social service or a cultural social service, place the child or young person in the care of that social service; or
+- (b) with the agreement of a director of a child and family support service, place the child or young person in the care of the director.
 
 (3) No agreement may be made under subsection (2) providing for the placement of any child or young person in the care of any person for any period that exceeds 2 years, but any such agreement may from time to time be extended for such period (not exceeding 2 years in each instance) as a family group conference may approve.
 
@@ -2889,7 +2992,7 @@ an agreement may be made under [section 140](#DLM151026) or [section 141](#DLM15
 
 unless that child or young person consents in writing to the making of the agreement.
 
-(2) The consent of a child or young person to whom [section 142](#DLM151035) applies is not required under subsection (1) if the child or young person is unable, by reason of that child's or young person's disability, to understand the nature of the agreement.
+(2) The consent of a child or young person to whom [section 142](#DLM151035) applies is not required under subsection (1) of this section if the child or young person is unable, by reason of that child's or young person's disability, to understand the nature of the agreement.
 
 (3) Before an agreement is entered into under [section 140](#DLM151026) or [section 141](#DLM151029) or [section 142](#DLM151035), the wishes of the child or young person shall, where practicable, be ascertained and given due consideration in concluding the terms of the agreement.
 
@@ -2903,9 +3006,9 @@ unless that child or young person consents in writing to the making of the agree
 
 - (a) a family group conference is held to consider whether such an agreement should be made; and
 - (b) that family group conference approves the making of the agreement; and
-- (c) a Care and Protection Co-ordinator issues a certificate to the effect that the requirements of paragraph (a) and paragraph (b) have been complied with.
+- (c) a care and protection co-ordinator issues a certificate to the effect that the requirements of paragraph (a) and paragraph (b) have been complied with.
 
-(2) A Care and Protection Co-ordinator may convene or reconvene a family group conference for the purpose of considering—
+(2) A care and protection co-ordinator may convene or reconvene a family group conference for the purpose of considering—
 
 - (a) whether an agreement should be entered into under [section 140](#DLM151026) or [section 141](#DLM151029) or [section 142](#DLM151035) in relation to any child or young person:
 - (b) whether an agreement entered into under [section 141](#DLM151029) or [section 142](#DLM151035) should be extended or terminated.
@@ -2933,9 +3036,9 @@ unless that child or young person consents in writing to the making of the agree
 
 #### 147 Further restrictions on making of agreements
 
-(1) No agreement relating to a child or young person shall be entered into under [section 140](#DLM151026) by any person (being the chief executive or an Iwi Social Service or a Cultural Social Service or a Director of a Child and Family Support Service) in any case where that person is not satisfied that a parent or guardian of the child or young person, or a person usually having the care of the child or young person, will resume the care of the child or young person on the termination of the agreement.
+(1) No agreement relating to a child or young person shall be entered into under [section 140](#DLM151026) by any person (being the chief executive or an iwi social service or a cultural social service or a director of a child and family support service) in any case where that person is not satisfied that a parent or guardian of the child or young person, or a person usually having the care of the child or young person, will resume the care of the child or young person on the termination of the agreement.
 
-(2) No agreement relating to a child or young person shall be entered into under [section 140](#DLM151026) or [section 141](#DLM151029) or [section 142](#DLM151035) by any person (being the chief executive or an Iwi Social Service or a Cultural Social Service or a Director of a Child and Family Support Service or a residential disability care operator within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability (Safety) Act 2001) in any case where no parent or guardian, or a person usually having the care of the child or young person, or a member of the child's or young person's family, whanau, or family group, is willing to maintain contact with the child or young person during the term of the agreement.
+(2) No agreement relating to a child or young person shall be entered into under [section 140](#DLM151026) or [section 141](#DLM151029) or [section 142](#DLM151035) by any person (being the chief executive or an iwi social service or a cultural social service or a director of a child and family support service or a residential disability care operator within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability (Safety) Act 2001) in any case where no parent or guardian, or a person usually having the care of the child or young person, or a member of the child's or young person's family, whanau, or family group, is willing to maintain contact with the child or young person during the term of the agreement.
 
 <details><summary>Amendment history</summary>
 
@@ -3007,7 +3110,7 @@ The following proceedings may be heard and determined in a District Court in any
 
 - (a) an application under [section 44](#DLM150014):
 - (b) any proceedings under [section 45](#DLM150016):
-- (c) an application under [section 78](#DLM150069)t:
+- (c) an application under [section 78](#DLM150069):
 - (d) an application under [section 88](#DLM150097) for an interim restraining order.
 
 ### Service of applications
@@ -3016,18 +3119,18 @@ The following proceedings may be heard and determined in a District Court in any
 
 #### 152 Service of application for declaration
 
-(1) Subject to [section 155](#DLM151069), every application for a declaration under [section 67](#DLM150051) that a child or young person is in need of care or protection shall be served, in accordance with rules of Court, on the following persons:
+(1) Subject to [section 155](#DLM151069), every application for a declaration under [section 67](#DLM150051) that a child or young person is in need of care or protection shall be served, in accordance with rules of court, on the following persons:
 
 - (a) each parent or guardian of the child or young person:
-- (b) if the child or young person is not residing with any of his or her parents or guardians, any person with whom the child or young person is living and who has had the care of the child or young person is living and who has had the care of the child or young person for a period of not less than 6 months immediately before the application was made:
-- (c) if the child or young person is in the custody or under the guardianship of the chief executive, the principal manager of the Department for the area in which the child or young person is residing:
-- (d) if the child or young person is in the custody or under the guardianship of an Iwi Social Service or a Cultural Social Service, that Social Service:
-- (e) if the child or young person is in the custody of the Director of a Child and Family Support Service, that Director:
-- (f) any other person specified by the Court.
+- (b) if the child or young person is not residing with any of his or her parents or guardians, any person with whom the child or young person is living and who has had the care of the child or young person for a period of not less than 6 months immediately before the application was made:
+- (c) if the child or young person is in the custody or under the guardianship of the chief executive, the principal manager of the department for the area in which the child or young person is residing:
+- (d) if the child or young person is in the custody or under the guardianship of an iwi social service or a cultural social service, that social service:
+- (e) if the child or young person is in the custody of the director of a child and family support service, that director:
+- (f) any other person specified by the court.
 
 (2) Any person served with proceedings under subsection (1) shall be entitled to appear and be heard as a party to the proceedings.
 
-1974 No 72 s 27(4)-(6)
+1974 No 72 s 27(4)–(6)
 
 <details><summary>Amendment history</summary>
 
@@ -3041,18 +3144,18 @@ The following proceedings may be heard and determined in a District Court in any
 
 #### 153 Notice of application for declaration to be given to child or young person
 
-Where an application is made for a declaration under [section 67](#DLM150051) in respect of any child of or over the age of 12 years or any young person, the Registrar of the Court in which that application is filed shall ensure that a copy of the application is given to that child or young person.
+Where an application is made for a declaration under [section 67](#DLM150051) in respect of any child of or over the age of 12 years or any young person, the Registrar of the court in which that application is filed shall ensure that a copy of the application is given to that child or young person.
 
 <a id="DLM151066"></a>
 
 #### 154 Service of application for variation or discharge of order
 
-(1) Subject to [section 155](#DLM151069), every application under [section 125](#DLM150486) shall be served, in accordance with rules of Court, on the following persons:
+(1) Subject to [section 155](#DLM151069), every application under [section 125](#DLM150486) shall be served, in accordance with rules of court, on the following persons:
 
 - (a) every person who would have been entitled, under [section 126(b)](#DLM150489), (c), (j), (k), (l), (m), or (n), to make an application under [section 125](#DLM150486) in respect of the order to which the application relates:
 - (b) the applicant for the declaration under [section 67](#DLM150051) in respect of which the order was made:
 - (c) the chief executive:
-- (d) any other person specified by the Court.
+- (d) any other person specified by the court.
 
 (2) Any person served with proceedings under subsection (1) shall be entitled to appear and be heard as a party to the proceedings.
 
@@ -3067,7 +3170,7 @@ Where an application is made for a declaration under [section 67](#DLM150051) in
 
 #### 155 Court may dispense with service
 
-Where any person cannot be served with an application in accordance with [section 152](#DLM151060) or [section 154](#DLM151066), the Court may, on such terms and conditions as it thinks fit, dispense with service on that person.
+Where any person cannot be served with an application in accordance with [section 152](#DLM151060) or [section 154](#DLM151066), the court may, on such terms and conditions as it thinks fit, dispense with service on that person.
 
 ### Attendance of parties at hearing
 
@@ -3075,13 +3178,13 @@ Where any person cannot be served with an application in accordance with [sectio
 
 #### 156 Court may require party to attend hearing
 
-(1) Where the Court considers that the presence of any person required to be served with an application under [section 152](#DLM151060) or [section 154](#DLM151066) or [section 207L](#DLM152127) or [section 207R](#DLM152141)  is necessary to enable the Court to hear and determine that application, the Court may direct the Registrar to issue a summons in a form prescribed by rules of Court requiring the person to whom it is addressed to appear before the Court at the time stated in the summons.
+(1) Where the court considers that the presence of any person required to be served with an application under [section 152](#DLM151060) or [section 154](#DLM151066) or [section 207L](#DLM152127) or [section 207R](#DLM152141)  is necessary to enable the court to hear and determine that application, the court may direct the Registrar to issue a summons in a form prescribed by rules of court requiring the person to whom it is addressed to appear before the court at the time stated in the summons.
 
-(2) In any case where a summons under this section has been served on any person, a Family Court Judge may, if the person to whom the summons is issued does not appear to answer to it, direct the issue of a warrant to arrest that person and bring that person before the Court.
+(2) In any case where a summons under this section has been served on any person, a Family Court Judge may, if the person to whom the summons is issued does not appear to answer to it, direct the issue of a warrant to arrest that person and bring that person before the court.
 
-(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, being required to appear before the Court under this section, refuses or fails without reasonable excuse to appear.
+(3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, being required to appear before the court under this section, refuses or fails without reasonable excuse to appear.
 
-1974 No 72 s 27(6), (8)-(11)
+1974 No 72 s 27(6), (8)–(11)
 
 <details><summary>Amendment history</summary>
 
@@ -3094,13 +3197,13 @@ Where any person cannot be served with an application in accordance with [sectio
 
 #### 157 Court may require child or young person to attend hearing
 
-(1) Where the Court considers that the presence of the child or young person in respect of whom any application is made under [Part 2](#DLM149452) or [Part 3A](#DLM151673)  is necessary to enable the Court to hear and determine that application, the Court may direct the Registrar to issue a summons in a form prescribed by rules of Court requiring the person who has custody of the child or young person to ensure that the child or young person is present at the hearing.
+(1) Where the court considers that the presence of the child or young person in respect of whom any application is made under [Part 2](#DLM149452) or [Part 3A](#DLM151673)  is necessary to enable the court to hear and determine that application, the court may direct the Registrar to issue a summons in a form prescribed by rules of court requiring the person who has custody of the child or young person to ensure that the child or young person is present at the hearing.
 
-(2) In any case where a summons under this section has been served on any person, a Family Court Judge may, if the child or young person in respect of whom the summons is issued does not appear at the hearing when required to do so, issue a warrant authorising any Social Worker or any member of the police or any other person named in the warrant to take possession of that child or young person and bring him or her before the Court.
+(2) In any case where a summons under this section has been served on any person, a Family Court Judge may, if the child or young person in respect of whom the summons is issued does not appear at the hearing when required to do so, issue a warrant authorising any social worker or any constable or any other person named in the warrant to take possession of that child or young person and bring him or her before the court.
 
 (3) [Section 123](#DLM150482) shall apply, with all necessary modifications, in relation to every warrant issued under subsection (2) as if every such warrant were a warrant issued under [section 122](#DLM150481).
 
-(4) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, being required pursuant to a summons issued under this section to ensure that a child or young person appears before the Court, fails to take all reasonable steps to ensure that the child or young person so appears.
+(4) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, being required pursuant to a summons issued under this section to ensure that a child or young person appears before the court, fails to take all reasonable steps to ensure that the child or young person so appears.
 
 1974 No 72 s 27(6)
 
@@ -3108,6 +3211,7 @@ Where any person cannot be served with an application in accordance with [sectio
 
 - Section 157(1): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
 - Section 157(1): amended, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
+- Section 157(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 157(3): amended, on 2 September 1996, by section 2(3) of the Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112).
 
 </details>
@@ -3118,7 +3222,7 @@ Where any person cannot be served with an application in accordance with [sectio
 
 #### 158 Applications may be heard together
 
-The Court may hear and determine an application for a declaration under [section 67](#DLM150051) or an application under [section 125](#DLM150486) (which relates to the variation, suspension, and discharge of orders made under [Part 2](#DLM149452)) or an application under [Part 3A](#DLM151673) in conjunction with any application under the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660) or the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) or the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) or the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) in any case where all the applications relate to the same child or young person (whether or not any or all of those applications also relate to any other person).
+The court may hear and determine an application for a declaration under [section 67](#DLM150051) or an application under [section 125](#DLM150486) (which relates to the variation, suspension, and discharge of orders made under [Part 2](#DLM149452)) or an application under [Part 3A](#DLM151673) in conjunction with any application under the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660) or the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) or the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) or the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) in any case where all the applications relate to the same child or young person (whether or not any or all of those applications also relate to any other person).
 
 1980 No 94 [s 160(2)](../1980/94-family-proceedings-act-1980.md#DLM41833)
 
@@ -3130,24 +3234,24 @@ The Court may hear and determine an application for a declaration under [section
 
 </details>
 
-### Appointment of persons to represent child or young person or assist Court
+### Appointment of persons to represent child or young person or assist court
 
 <a id="DLM151084"></a>
 
 #### 159 Appointment of barrister or solicitor to represent child or young person
 
-(1) Where a child or young person who is the subject of any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673) is not represented by a barrister or solicitor, the Court or the Registrar of the Court must appoint a barrister or solicitor to represent the child or young person—
+(1) Where a child or young person who is the subject of any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673) is not represented by a barrister or solicitor, the court or the Registrar of the court must appoint a barrister or solicitor to represent the child or young person—
 
 - (a) in those proceedings:
 - (b) for any other specified purpose (including in relation to other proceedings under this Act or any other Act) considered desirable.
 
-(2) Where a Court or a Registrar appoints a barrister or solicitor under subsection (1), the Court or the Registrar (as the case may be) must, so far as practicable, appoint a barrister or solicitor who is, by reason of personality, cultural background, training, and experience, suitably qualified to represent the child or young person.
+(2) Where a court or a Registrar appoints a barrister or solicitor under subsection (1), the court or the Registrar (as the case may be) must, so far as practicable, appoint a barrister or solicitor who is, by reason of personality, cultural background, training, and experience, suitably qualified to represent the child or young person.
 
-(3) Although the proceedings in respect of which any barrister or solicitor was appointed under subsection (1)(a) have been disposed of, or that the appointment is no longer required for any other purpose specified under subsection (1)(b), the Court may, if it is satisfied that it is necessary or desirable in the interests of the child or young person to do so,—
+(3) Although the proceedings in respect of which any barrister or solicitor was appointed under subsection (1)(a) have been disposed of, or that the appointment is no longer required for any other purpose specified under subsection (1)(b), the court may, if it is satisfied that it is necessary or desirable in the interests of the child or young person to do so,—
 
 - (a) extend the barrister’s or solicitor’s appointment for any specified purpose; or
 - (b) subject to subsection (2), appoint any other barrister or solicitor to represent the child or young person for any specified purpose; or
-- (c) direct the Registrar of the Court to do either of these things.
+- (c) direct the Registrar of the court to do either of these things.
 
 1974 No 72 s 29(3); 1977 No 126 s 8; 1980 No 94 [s 162(1), (2)](../1980/94-family-proceedings-act-1980.md#DLM41840)
 
@@ -3161,9 +3265,9 @@ The Court may hear and determine an application for a declaration under [section
 
 <a id="DLM151086"></a>
 
-#### 160 Appointment of barrister or solicitor to assist Court
+#### 160 Appointment of barrister or solicitor to assist court
 
-In any proceedings in a Family Court under [Part 2](#DLM149452) or [Part 3A](#DLM151673) the Court may appoint, or direct the Registrar of the Court to appoint, a barrister or solicitor to assist the Court.
+In any proceedings in a Family Court under [Part 2](#DLM149452) or [Part 3A](#DLM151673) the court may appoint, or direct the Registrar of the court to appoint, a barrister or solicitor to assist the court.
 
 1974 No 72 s 29(3); 1977 No 126 s 8; 1980 No 94 [s 162(1), (2)](../1980/94-family-proceedings-act-1980.md#DLM41840)
 
@@ -3183,8 +3287,8 @@ A barrister or solicitor appointed under [section 159](#DLM151084) or [section 1
 - (a) shall be served with all documents required to be served on the parties to the proceedings; and
 - (b) may—
   - (i) call any person as a witness in the proceedings:
-  - (ii) cross-examine witnesses called by any party to the proceedings or by the Court:
-  - (iii) request the Court to obtain any report that the Court is empowered to obtain for the purposes of the proceedings:
+  - (ii) cross-examine witnesses called by any party to the proceedings or by the court:
+  - (iii) request the court to obtain any report that the court is empowered to obtain for the purposes of the proceedings:
   - (iv) in the case of a barrister or solicitor appointed under [section 159](#DLM151084) to represent a child or young person, act on behalf of the child or young person in respect of any matter relating to the detention of that child or young person in secure care, or the care of that child or young person in a residence.
 
 1974 No 72 s 29(4); 1980 No 94 [s 162(3)](../1980/94-family-proceedings-act-1980.md#DLM41840)
@@ -3193,32 +3297,38 @@ A barrister or solicitor appointed under [section 159](#DLM151084) or [section 1
 
 #### 162 Payment of barrister or solicitor appointed under section 159 or section 160
 
-(1) The fees and expenses of any barrister or solicitor appointed under [section 159](#DLM151084) or [section 160](#DLM151086) shall, in accordance with regulations made under this Act, be paid out of the Consolidated Account from money appropriated by Parliament for the purpose.
+(1) The fees and expenses of any barrister or solicitor appointed under [section 159](#DLM151084) or [section 160](#DLM151086) shall, in accordance with regulations made under this Act, be paid out of a Crown Bank Account from money appropriated by Parliament for the purpose.
 
-(2) The bill of costs rendered by a barrister or solicitor appointed under [section 159](#DLM151084) or [section 160](#DLM151086) shall be given to the Registrar of the Court that made the appointment, and the Registrar may tax the bill of costs.
+(2) The bill of costs rendered by a barrister or solicitor appointed under [section 159](#DLM151084) or [section 160](#DLM151086) shall be given to the Registrar of the court that made the appointment, and the Registrar may tax the bill of costs.
 
 (3) A barrister or solicitor who is dissatisfied with the decision of the Registrar as to the amount of the bill may, within 14 days after the date of the decision, apply to a Family Court Judge to review the decision; and the Judge may make such order varying or confirming the decision as the Judge considers fair and reasonable.
 
-(4) Notwithstanding subsection (1), the Court may, if it thinks proper, order any party to the proceedings to refund to the Crown such amount as the Court specifies in respect of any fees and expenses paid under that subsection, and the amount ordered to be refunded shall be a debt due to the Crown by that party and shall be recoverable accordingly in any Court of competent jurisdiction.
+(4) Notwithstanding subsection (1), the court may, if it thinks proper, order any party to the proceedings to refund to the Crown such amount as the court specifies in respect of any fees and expenses paid under that subsection, and the amount ordered to be refunded shall be a debt due to the Crown by that party and shall be recoverable accordingly in any court of competent jurisdiction.
 
-1974 No 72 s 29(5); 1980 No 94 [s 162(4)-(7)](../1980/94-family-proceedings-act-1980.md#DLM41840)
+1974 No 72 s 29(5); 1980 No 94 [s 162(4)–(7)](../1980/94-family-proceedings-act-1980.md#DLM41840)
+
+<details><summary>Amendment history</summary>
+
+- Section 162(1): amended, on 25 January 2005, pursuant to [section 65R(3)](44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM151090"></a>
 
 #### 163 Appointment of lay advocate
 
-(1) The Court may, at any stage of any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673), on application by any party to the proceedings or of its own motion, appoint, in respect of the child or young person who is the subject of those proceedings, any person, not being a barrister or solicitor, to appear in support of that child or young person in those proceedings and, if the Court thinks desirable, for such other purposes (including any other proceedings under this Act or any other enactment) as the Court may specify.
+(1) The court may, at any stage of any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673), on application by any party to the proceedings or of its own motion, appoint, in respect of the child or young person who is the subject of those proceedings, any person, not being a barrister or solicitor, to appear in support of that child or young person in those proceedings and, if the court thinks desirable, for such other purposes (including any other proceedings under this Act or any other enactment) as the court may specify.
 
-(2) Where the Court appoints a lay advocate under subsection (1), it shall, so far as practicable, appoint a person who has, by reason of personality, cultural background, knowledge, and experience, sufficient standing in the culture of the child or young person in respect of whom the appointment is to be made to enable that person to carry out his or her duties under this Act.
+(2) Where the court appoints a lay advocate under subsection (1), it shall, so far as practicable, appoint a person who has, by reason of personality, cultural background, knowledge, and experience, sufficient standing in the culture of the child or young person in respect of whom the appointment is to be made to enable that person to carry out his or her duties under this Act.
 
-(3) The Court may make an appointment under subsection (1) notwithstanding that the child or young person is represented in the proceedings by a barrister or solicitor.
+(3) The court may make an appointment under subsection (1) notwithstanding that the child or young person is represented in the proceedings by a barrister or solicitor.
 
-(4) Notwithstanding that the proceedings in respect of which any lay advocate was appointed under subsection (1) have been disposed of or that the appointment is no longer required for any other purpose specified by the Court pursuant to that subsection, the Court may, if the Court is satisfied that it is necessary or desirable in the interests of the child or young person to do so,—
+(4) Notwithstanding that the proceedings in respect of which any lay advocate was appointed under subsection (1) have been disposed of or that the appointment is no longer required for any other purpose specified by the court pursuant to that subsection, the court may, if the court is satisfied that it is necessary or desirable in the interests of the child or young person to do so,—
 
 - (a) extend that lay advocate's appointment; or
 - (b) make a further appointment under subsection (1) in respect of that child or young person—
 
-for such purpose as the Court may specify.
+for such purpose as the court may specify.
 
 <details><summary>Amendment history</summary>
 
@@ -3232,7 +3342,7 @@ for such purpose as the Court may specify.
 
 (1) The principal functions of a lay advocate appointed under [section 163](#DLM151090) are as follows:
 
-- (a) to ensure that the Court is made aware of all cultural matters that are relevant to the proceedings:
+- (a) to ensure that the court is made aware of all cultural matters that are relevant to the proceedings:
 - (b) to represent the interests of the child's or young person's whanau, hapu, and iwi (or their equivalents (if any) in the culture of the child or young person) to the extent that those interests are not otherwise represented in the proceedings.
 
 (2) A lay advocate appointed under [section 163](#DLM151090) in respect of any proceedings—
@@ -3240,8 +3350,8 @@ for such purpose as the Court may specify.
 - (a) shall be served with all documents required to be served on the parties to the proceedings; and
 - (b) may—
   - (i) call any person as a witness in the proceedings:
-  - (ii) cross-examine witnesses called by any party to the proceedings or by the Court:
-  - (iii) request the Court to obtain any report that the Court is empowered to obtain for the purposes of the proceedings:
+  - (ii) cross-examine witnesses called by any party to the proceedings or by the court:
+  - (iii) request the court to obtain any report that the court is empowered to obtain for the purposes of the proceedings:
   - (iv) attend any family group conference held in respect of the child or young person who is the subject of the proceedings, and make representations on behalf of the child or young person at any such conference:
   - (v) make representations on behalf of the child or young person in respect of any matter relating to the detention of that child or young person in secure care, or the care of that child or young person in a residence.
 
@@ -3249,9 +3359,15 @@ for such purpose as the Court may specify.
 
 #### 165 Payment of lay advocate
 
-(1) The fees and expenses of any lay advocate appointed under [section 163](#DLM151090) shall, in accordance with regulations made under this Act, be paid out of the Consolidated Account from money appropriated by Parliament for the purpose.
+(1) The fees and expenses of any lay advocate appointed under [section 163](#DLM151090) shall, in accordance with regulations made under this Act, be paid out of a Crown Bank Account from money appropriated by Parliament for the purpose.
 
-(2) Notwithstanding subsection (1), the Court may, if it thinks proper, order any party to the proceedings to refund to the Crown such amount as the Court specifies in respect of any fees and expenses paid under that subsection, and the amount ordered to be refunded shall be a debt due to the Crown by that party and shall be recoverable accordingly in any Court of competent jurisdiction.
+(2) Notwithstanding subsection (1), the court may, if it thinks proper, order any party to the proceedings to refund to the Crown such amount as the court specifies in respect of any fees and expenses paid under that subsection, and the amount ordered to be refunded shall be a debt due to the Crown by that party and shall be recoverable accordingly in any court of competent jurisdiction.
+
+<details><summary>Amendment history</summary>
+
+- Section 165(1): amended, on 25 January 2005, pursuant to [section 65R(3)](44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 ### Attendance at hearings and right to make representations
 
@@ -3261,21 +3377,21 @@ for such purpose as the Court may specify.
 
 (1) No person shall be present during the hearing of any proceedings in a Family Court under [Part 2](#DLM149452) or [Part 3A](#DLM151673) relating to a child or young person except—
 
-- (a) officers of the Court:
+- (a) officers of the court:
 - (b) the parents or guardians or any other person having the care of the child or young person:
 - (c) the child or young person:
 - (d) any person who is a party to the proceedings:
 - (e) any near relative of the child or young person:
 - (f) any member of the child's or young person's whanau or family group:
-- (g) where there is an appropriate Iwi Social Service or Cultural Social Service with respect to the child or young person, a representative of that Social Service:
-- (h) any Director of a Child and Family Support Service or a representative of any such person:
-- (i) any barrister or solicitor representing-
+- (g) where there is an appropriate iwi social service or cultural social service with respect to the child or young person, a representative of that social service:
+- (h) any director of a child and family support service or a representative of any such person:
+- (i) any barrister or solicitor representing—
   - (i) any parent or guardian or other person having the care of the child or young person:
   - (ii) the child or young person:
   - (iii) any person who is a party to the proceedings:
-- (j) any barrister or solicitor appointed under [section 160](#DLM151086) to assist the Court:
-- (k) any Care and Protection Co-ordinator:
-- (l) any Social Worker:
+- (j) any barrister or solicitor appointed under [section 160](#DLM151086) to assist the court:
+- (k) any care and protection co-ordinator:
+- (l) any social worker:
 - (m) any lay advocate who appears in support of the child or young person or any parent or guardian or other person having the care of the child or young person:
 - (n) witnesses:
 - (na) accredited news media reporters:
@@ -3292,11 +3408,11 @@ for such purpose as the Court may specify.
 - (b) an accredited news media reporter:
 - (c) a support person whom the Judge permitted to be present under subsection (1)(nb).
 
-(4) Nothing in this section limits any other power of the Court—
+(4) Nothing in this section limits any other power of the court—
 
 - (a) to hear proceedings in private; or
 - (b) to permit a McKenzie friend to be present; or
-- (c) to exclude any person from the Court.
+- (c) to exclude any person from the court.
 
 1974 No 72 s 23; 1980 No 94 [s 159(2), (3)](../1980/94-family-proceedings-act-1980.md#DLM41830)
 
@@ -3316,9 +3432,9 @@ for such purpose as the Court may specify.
 
 #### 167 Child or young person may give evidence in private
 
-In any proceedings in a Court under [Part 2](#DLM149452) or [Part 3A](#DLM151673) relating to a child or young person, the Judge hearing the proceedings may, if he or she thinks it desirable to do so,—
+In any proceedings in a court under [Part 2](#DLM149452) or [Part 3A](#DLM151673) relating to a child or young person, the Judge hearing the proceedings may, if he or she thinks it desirable to do so,—
 
-- (a) require all or any of the following persons to withdraw from the Court while the child or young person gives evidence:
+- (a) require all or any of the following persons to withdraw from the court while the child or young person gives evidence:
   - (i) any parent or guardian or other person having the care of the child or young person:
   - (ii) any other person:
 - (b) confer in private with the child or young person.
@@ -3333,9 +3449,9 @@ In any proceedings in a Court under [Part 2](#DLM149452) or [Part 3A](#DLM151673
 
 <a id="DLM151600"></a>
 
-#### 168 Other powers of Court to hear proceedings in private or exclude persons not affected
+#### 168 Other powers of court to hear proceedings in private or exclude persons not affected
 
-Nothing in [section 166(2)](#DLM151095) or [section 167](#DLM151098) limits any other power of the Court to hear proceedings in private or to exclude any person from the Court.
+Nothing in [section 166(2)](#DLM151095) or [section 167](#DLM151098) limits any other power of the court to hear proceedings in private or to exclude any person from the court.
 
 1980 No 94 [s 159(5)](../1980/94-family-proceedings-act-1980.md#DLM41830)
 
@@ -3343,19 +3459,19 @@ Nothing in [section 166(2)](#DLM151095) or [section 167](#DLM151098) limits any 
 
 #### 169 Right to make representations
 
-(1) In any proceedings before a Court under [Part 2](#DLM149452) or [Part 3A](#DLM151673) relating to a child or young person, representations may be made to the Court on behalf of the child or young person by—
+(1) In any proceedings before a court under [Part 2](#DLM149452) or [Part 3A](#DLM151673) relating to a child or young person, representations may be made to the court on behalf of the child or young person by—
 
 - (a) the child or young person:
 - (b) any barrister or solicitor who represents the child or young person:
 - (c) any lay advocate who appears in support of the child or young person:
-- (d) with the leave of the Court, any other person.
+- (d) with the leave of the court, any other person.
 
-(2) Where any parent or guardian or other person having the care of a child or young person appears before a Court as a party to any proceedings before that Court under [Part 2](#DLM149452) or [Part 3A](#DLM151673), representations may be made to the Court on behalf of that parent or guardian or other person by—
+(2) Where any parent or guardian or other person having the care of a child or young person appears before a court as a party to any proceedings before that court under [Part 2](#DLM149452) or [Part 3A](#DLM151673), representations may be made to the court on behalf of that parent or guardian or other person by—
 
 - (a) that parent or guardian or other person:
 - (b) any barrister or solicitor who represents that parent or guardian or other person:
 - (c) any lay advocate who appears in support of that parent or guardian or other person:
-- (d) with the leave of the Court, any other person.
+- (d) with the leave of the court, any other person.
 
 1974 No 72 s 40(b), (c); 1983 No 129 s 9
 
@@ -3372,7 +3488,7 @@ Nothing in [section 166(2)](#DLM151095) or [section 167](#DLM151098) limits any 
 
 #### 170 Calling of mediation conference
 
-(1) Where an application is made to the Court for a declaration under [section 67](#DLM150051) (other than on the ground specified in [section 14(1)(e)](#DLM149457)), or for the exercise of the Court's jurisdiction under any other provision of [Part 2](#DLM149452) or [Part 3A](#DLM151673), a Family Court Judge or any of the following persons may ask the Registrar of the Court to arrange for a mediation conference to be convened:
+(1) Where an application is made to the court for a declaration under [section 67](#DLM150051) (other than on the ground specified in [section 14(1)(e)](#DLM149457)), or for the exercise of the court's jurisdiction under any other provision of [Part 2](#DLM149452) or [Part 3A](#DLM151673), a Family Court Judge or any of the following persons may ask the Registrar of the court to arrange for a mediation conference to be convened:
 
 - (a) the applicant:
 - (b) the child or young person to whom the application relates:
@@ -3398,7 +3514,7 @@ Nothing in [section 166(2)](#DLM151095) or [section 167](#DLM151098) limits any 
 
 The objectives of a mediation conference are—
 
-- (a) to identify the problem in respect of which the exercise of the Court's jurisdiction is sought; and
+- (a) to identify the problem in respect of which the exercise of the court's jurisdiction is sought; and
 - (b) to reach agreement on a solution for the problem.
 
 1988 No 4 [s 67](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127094)
@@ -3429,7 +3545,7 @@ The objectives of a mediation conference are—
 
 #### 173 Presiding Judge to make record of proceedings at mediation conference
 
-(1) Where, at a mediation conference, the parties to the proceedings in respect of which the conference is held reach agreement on the nature of the problem in respect of which the exercise of the Court's jurisdiction is sought, and on the solution for that problem, the presiding Judge shall record in writing the terms of the agreement.
+(1) Where, at a mediation conference, the parties to the proceedings in respect of which the conference is held reach agreement on the nature of the problem in respect of which the exercise of the court's jurisdiction is sought, and on the solution for that problem, the presiding Judge shall record in writing the terms of the agreement.
 
 (2) Where agreement is not reached on all matters, the presiding Judge shall record in writing those matters on which there is agreement and those matters on which there is no agreement.
 
@@ -3438,7 +3554,7 @@ The objectives of a mediation conference are—
 - (a) the child or young person who is the subject of the proceedings in respect of which the conference is held was present; and
 - (b) that child or young person agreed to any matter referred to in subsection (1) or subsection (2) on which the parties reached agreement.
 
-(4) The record made by the presiding Judge under subsection (1) or subsection (2) shall be filed in the Court in which the relevant application is filed.
+(4) The record made by the presiding Judge under subsection (1) or subsection (2) shall be filed in the court in which the relevant application is filed.
 
 1988 No 4 [s 69](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127096)
 
@@ -3446,11 +3562,11 @@ The objectives of a mediation conference are—
 
 #### 174 Power of presiding Judge to make consent orders
 
-(1) Subject to subsection (2), at a mediation conference the presiding Judge may, by consent of the parties, make any declaration or order that could have been made by the Court in the proceedings in respect of which the conference was held.
+(1) Subject to subsection (2), at a mediation conference the presiding Judge may, by consent of the parties, make any declaration or order that could have been made by the court in the proceedings in respect of which the conference was held.
 
 (2) Where the making of any order under this Act requires the consent of any person who is not a party to the proceedings, the presiding Judge shall not make that order under subsection (1) unless that person gives that consent.
 
-(3) An order made under this section shall for all purposes have the same effect as if it were made by consent in proceedings before the Court.
+(3) An order made under this section shall for all purposes have the same effect as if it were made by consent in proceedings before the court.
 
 1988 No 4 [s 70](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127097)
 
@@ -3458,7 +3574,7 @@ The objectives of a mediation conference are—
 
 #### 175 Power to require attendance at mediation conference
 
-(1) Where any person fails to comply with a request under [section 170(2)(b)](#DLM151604) to attend a mediation conference, a District Court Judge may, on the request of the Registrar of the Court, issue a summons requiring the person to attend a mediation conference at a time and place to be specified in the summons.
+(1) Where any person fails to comply with a request under [section 170(2)(b)](#DLM151604) to attend a mediation conference, a District Court Judge may, on the request of the Registrar of the court, issue a summons requiring the person to attend a mediation conference at a time and place to be specified in the summons.
 
 (2) Subsections (1) to (3) and (5) of [section 20](../1957/87-summary-proceedings-act-1957.md#DLM311316) of the Summary Proceedings Act 1957 shall apply to a summons under this section as if it were a witness summons issued under that section.
 
@@ -3468,7 +3584,7 @@ The objectives of a mediation conference are—
 
 #### 176 Privilege
 
-(1) No evidence shall be admissible in any Court, or before any person acting judicially, of any information, statement, or admission disclosed or made to any person in the course of a mediation conference.
+(1) No evidence shall be admissible in any court, or before any person acting judicially, of any information, statement, or admission disclosed or made to any person in the course of a mediation conference.
 
 (2) Nothing in subsection (1) applies to a record made by a Family Court Judge under [section 173](#DLM151608), or to any consent order made under [section 174](#DLM151609), or to any proceedings for the review of any such order.
 
@@ -3491,18 +3607,18 @@ The Family Court Judge who presides over a mediation conference shall be entitle
 
 #### 178 Medical, psychiatric, and psychological reports
 
-(1) If, at any stage of any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673), it appears to the Court to be expedient that a medical, psychiatric, or psychological report should be available to the Court in respect of any child or young person to whom the proceedings relate, the Court may, on application by any party to the proceedings or the barrister or solicitor representing the child or young person, or of its own motion, if it thinks fit,—
+(1) If, at any stage of any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673), it appears to the court to be expedient that a medical, psychiatric, or psychological report should be available to the court in respect of any child or young person to whom the proceedings relate, the court may, on application by any party to the proceedings or the barrister or solicitor representing the child or young person, or of its own motion, if it thinks fit,—
 
 - (a) order the child or young person to attend for a medical, psychiatric, or psychological examination; or
 - (b) where the child or young person is, or is to be, held in the custody of the chief executive or detained in any residence, order that the child or young person undergo a medical, psychiatric, or psychological examination at the place at which the child or young person is, or is to be, detained.
 
-(2) Subject to subsection (3) if, at any stage of any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673), it appears to the Court to be expedient that a medical, psychiatric, or psychological report should be available to the Court in respect of any parent or guardian or other person having the care of any child or young person to whom the proceedings relate or any person who it is proposed should have the care of the child or young person, the Court may, on application by any party to the proceedings, or of its own motion, if it thinks fit, order the parent or guardian or other person having the care of the child or young person, or other person, to attend for a medical, psychiatric, or psychological examination.
+(2) Subject to subsection (3) if, at any stage of any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673), it appears to the court to be expedient that a medical, psychiatric, or psychological report should be available to the court in respect of any parent or guardian or other person having the care of any child or young person to whom the proceedings relate or any person who it is proposed should have the care of the child or young person, the court may, on application by any party to the proceedings, or of its own motion, if it thinks fit, order the parent or guardian or other person having the care of the child or young person, or other person, to attend for a medical, psychiatric, or psychological examination.
 
-(3) The Court shall not make an order under subsection (2) requiring any person to undergo any medical, psychiatric, or psychological examination unless that person consents to the making of that order.
+(3) The court shall not make an order under subsection (2) requiring any person to undergo any medical, psychiatric, or psychological examination unless that person consents to the making of that order.
 
-(4) Subject to the right of the person who refuses to consent to the order to explain the reasons for that person's refusal, and to cross-examine witnesses and call evidence, the Court may draw such inferences (if any) from the fact of the refusal as appear to it to be proper in the circumstances.
+(4) Subject to the right of the person who refuses to consent to the order to explain the reasons for that person's refusal, and to cross-examine witnesses and call evidence, the court may draw such inferences (if any) from the fact of the refusal as appear to it to be proper in the circumstances.
 
-1974 No 72 s 42A(1)-(2); 1977 No 126 s 13
+1974 No 72 s 42A(1)–(2); 1977 No 126 s 13
 
 <details><summary>Amendment history</summary>
 
@@ -3524,13 +3640,13 @@ The Family Court Judge who presides over a mediation conference shall be entitle
 
 - (a) a registered medical practitioner holding a psychiatric appointment or holding vocational registration in the speciality of psychological medicine or psychiatry; or
 - (b) a registered psychologist; or
-- (c) a person appointed by the Court for the purpose, being a person whom the Court is satisfied—
+- (c) a person appointed by the court for the purpose, being a person whom the court is satisfied—
   - (i) is entitled to practice as a psychologist, or in the speciality of psychological medicine or psychiatry, in that person's country of permanent residence; and
   - (ii) has qualifications that, in the view of the appropriate registering body in New Zealand, are at least equivalent to those required of a person referred to in paragraph (a) or paragraph (b).
 
-(4) Every child or young person who is examined under [section 178(1)](#DLM151614) is, where practicable, entitled to have present during that examination one adult—
+(4) Every child or young person who is examined under [section 178(1)](#DLM151614) is, where practicable, entitled to have present during that examination 1 adult—
 
-- (a) who is nominated for that purpose by that child or young person or, if the age or level of maturity of the child or young person makes it impracticable for him or her to make such a nomination, by a Social Worker; and
+- (a) who is nominated for that purpose by that child or young person or, if the age or level of maturity of the child or young person makes it impracticable for him or her to make such a nomination, by a social worker; and
 - (b) who consents to be present.
 
 1974 No 72 s 42A(4); 1977 No 126 s 13
@@ -3547,7 +3663,7 @@ The Family Court Judge who presides over a mediation conference shall be entitle
 
 #### 180 Fees for reports prepared under section 178
 
-Where any person prepares a report pursuant to [section 178](#DLM151614), the fees and expenses of that person shall be paid by such party or parties to the proceedings as the Court shall order or, if the Court so decides, shall be paid out of money appropriated by Parliament for the purpose.
+Where any person prepares a report pursuant to [section 178](#DLM151614), the fees and expenses of that person shall be paid by such party or parties to the proceedings as the court shall order or, if the court so decides, shall be paid out of money appropriated by Parliament for the purpose.
 
 1968 No 63 s 29A(6); 1980 No 95 s 17
 
@@ -3557,10 +3673,10 @@ Where any person prepares a report pursuant to [section 178](#DLM151614), the fe
 
 (1) If, at any stage of the hearing of any proceedings under [Part 2](#DLM149452),—
 
-- (a) two medical practitioners have certified or given evidence that a psychiatric assessment of any child of or over the age of 10 years, or of any young person to whom the proceedings relate, should be obtained, and it appears to the Court that it would not be practicable for such assessment to be carried out outside a psychiatric hospital; or
-- (b) two psychiatric reports (whether obtained pursuant to [section 178(1)](#DLM151614) or otherwise) recommending detention of any such child or young person in a psychiatric hospital for further observation are available to the Court,—
+- (a) 2 medical practitioners have certified or given evidence that a psychiatric assessment of any child of or over the age of 10 years, or of any young person to whom the proceedings relate, should be obtained, and it appears to the court that it would not be practicable for such assessment to be carried out outside a psychiatric hospital; or
+- (b) 2 psychiatric reports (whether obtained pursuant to [section 178(1)](#DLM151614) or otherwise) recommending detention of any such child or young person in a psychiatric hospital for further observation are available to the court,—
 
-the Court may, if it considers it expedient, make an order for the detention and examination of that child or young person in a psychiatric hospital for such period, not exceeding 5 days, as the Court thinks fit.
+the court may, if it considers it expedient, make an order for the detention and examination of that child or young person in a psychiatric hospital for such period, not exceeding 5 days, as the court thinks fit.
 
 (2) Where an order is made under subsection (1), a Family Court Judge may, on application made at any time before the expiry of the period specified in the order, if he or she is satisfied that it is necessary to detain the child or young person to whom the order relates in a psychiatric hospital for longer than that period for the purpose of completing the assessment or observation of that child or young person pursuant to that order, extend the period for which that child or young person may be detained in that hospital for such period, not exceeding 14 days, as the Judge thinks fit.
 
@@ -3568,7 +3684,7 @@ the Court may, if it considers it expedient, make an order for the detention and
 
 (4) An order made under subsection (1) in respect of any child or young person is sufficient authority—
 
-- (a) for the detention of the child or young person by a Social Worker or any member of the police for the purpose of ensuring compliance with the order:
+- (a) for the detention of the child or young person by a social worker or any constable for the purpose of ensuring compliance with the order:
 - (b) for the transfer of the child or young person from a residence to a psychiatric hospital:
 - (c) for the detention of the child or young person and examination in a psychiatric hospital:
 - (d) for the return to any residence in which the child or young person was detained at the time of transfer to a psychiatric hospital.
@@ -3578,6 +3694,7 @@ the Court may, if it considers it expedient, make an order for the detention and
 <details><summary>Amendment history</summary>
 
 - Section 181(3): substituted, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
+- Section 181(4)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -3585,7 +3702,7 @@ the Court may, if it considers it expedient, make an order for the detention and
 
 #### 182 Release of child or young person from psychiatric hospital where detention no longer required
 
-Any child or young person who is detained in a psychiatric hospital pursuant to an order made under [section 181(1)](#DLM151622) may be released, or may be returned to a residence, as the case may require, notwithstanding that the period for which the child or young person was ordered to be detained has not expired, if the Superintendent of that psychiatric hospital certifies in writing that the assessment of the child or young person has been completed or that no further observation of the child or young person is required.
+Any child or young person who is detained in a psychiatric hospital pursuant to an order made under [section 181(1)](#DLM151622) may be released, or may be returned to a residence, as the case may require, notwithstanding that the period for which the child or young person was ordered to be detained has not expired, if the superintendent of that psychiatric hospital certifies in writing that the assessment of the child or young person has been completed or that no further observation of the child or young person is required.
 
 1974 No 72 s 42A(9); 1977 No 126 s 13
 
@@ -3593,13 +3710,13 @@ Any child or young person who is detained in a psychiatric hospital pursuant to 
 
 #### 183 Review of order made under section 178 or section 181
 
-The Court may, from time to time, review any order made under [section 178](#DLM151614) or [section 181](#DLM151622), and on any such review the Court may make such order as may be just.
+The court may, from time to time, review any order made under [section 178](#DLM151614) or [section 181](#DLM151622), and on any such review the court may make such order as may be just.
 
 <a id="DLM151626"></a>
 
 #### 184 Court may indicate matters to be dealt with in report
 
-Where the Court makes an order under subsection (1) or subsection (2) of [section 178](#DLM151614) or under [section 181(1)](#DLM151622), it may indicate any specific matter that it requires to be dealt with in any medical, psychiatric, or psychological report.
+Where the court makes an order under subsection (1) or subsection (2) of [section 178](#DLM151614) or under [section 181(1)](#DLM151622), it may indicate any specific matter that it requires to be dealt with in any medical, psychiatric, or psychological report.
 
 <a id="DLM151627"></a>
 
@@ -3615,26 +3732,26 @@ In respect of any person to whom an application for a declaration under [section
 
 <a id="DLM151629"></a>
 
-#### 186 Report by Social Worker
+#### 186 Report by social worker
 
-(1) Where the Court makes a declaration under [section 67](#DLM150051), the Court may, before making any order referred to in [section 83(1)](#DLM150083) or [section 84(1)](#DLM150084), obtain and consider a report from a Social Worker.
+(1) Where the court makes a declaration under [section 67](#DLM150051), the court may, before making any order referred to in [section 83(1)](#DLM150083) or [section 84(1)](#DLM150084), obtain and consider a report from a social worker.
 
-(2) The Court shall not make—
+(2) The court shall not make—
 
-- (a) a final order under [section 101](#DLM150420) placing a child or young person in the custody of the chief executive or an Iwi Social Service or a Cultural Social Service or the Director of a Child and Family Support Service; or
-- (b) an order under [section 110](#DLM150441) appointing the chief executive or an Iwi Social Service or a Cultural Social Service as the sole guardian of a child or young person—
+- (a) a final order under [section 101](#DLM150420) placing a child or young person in the custody of the chief executive or an iwi social service or a cultural social service or the director of a child and family support service; or
+- (b) an order under [section 110](#DLM150441) appointing the chief executive or an iwi social service or a cultural social service as the sole guardian of a child or young person—
 
-unless the Court has first obtained and considered a report from a Social Worker.
+unless the court has first obtained and considered a report from a social worker.
 
 (3) Every report obtained pursuant to this section in respect of a child or young person shall include—
 
 - (a) such information as is required to be included in such reports by guidelines issued from time to time in writing by the chief executive after consultation with the Principal Family Court Judge:
-- (b) such other information as may assist the Court in its consideration of the matter:
-- (c) such other information as the Court may direct.
+- (b) such other information as may assist the court in its consideration of the matter:
+- (c) such other information as the court may direct.
 
 (4) Every report required pursuant to this section shall be prepared, where appropriate, in consultation with a Maatua Whangai worker.
 
-(5) In this section, the term **Social Worker** includes a person employed in the speciality of social work by the Director of a Child and Family Support Service, or by an Iwi Social Service or a Cultural Social Service, who consents to make a report under this section.
+(5) In this section, the term **social worker** includes a person employed in the speciality of social work by the director of a child and family support service, or by an iwi social service or a cultural social service, who consents to make a report under this section.
 
 1974 No 72 s 41(3); 1982 No 135 s 9(1)
 
@@ -3653,7 +3770,7 @@ unless the Court has first obtained and considered a report from a Social Worker
 
 #### 187 Cultural and community reports
 
-(1) Where the Court makes a declaration under [section 67](#DLM150051) that a child or young person is in need of care or protection, the Court may, before making any order referred to in [section 83(1)](#DLM150083), of its own motion, or at the request of any of the persons specified in subsection (2), require any person to report to the Court on—
+(1) Where the court makes a declaration under [section 67](#DLM150051) that a child or young person is in need of care or protection, the court may, before making any order referred to in [section 83(1)](#DLM150083), of its own motion, or at the request of any of the persons specified in subsection (2), require any person to report to the court on—
 
 - (a) the heritage and the ethnic, cultural, or community ties and values of the child or young person or the child's or young person's family, whanau, or family group:
 - (b) the availability of any resources within the community that would, or would be likely to, assist the child or young person or the child's or young person's family, whanau, or family group:
@@ -3661,26 +3778,26 @@ unless the Court has first obtained and considered a report from a Social Worker
   - (i) that would be an alternative to an order under [Part 2](#DLM149452) relating to the custody or guardianship of the child or young person; and
   - (ii) that would, or would be likely to, ensure that the kind of harm suffered by the child or young person will neither continue nor be repeated.
 
-(2) Any of the following persons may ask the Court to obtain a report under subsection (1):
+(2) Any of the following persons may ask the court to obtain a report under subsection (1):
 
 - (a) the child or young person:
 - (b) any parent or guardian or other person having the care of the child or young person:
 - (c) any barrister or solicitor representing—
   - (i) any parent or guardian or other person having the care of the child or young person:
   - (ii) the child or young person:
-- (d) any barrister or solicitor appointed under [section 160](#DLM151086) to assist the Court:
+- (d) any barrister or solicitor appointed under [section 160](#DLM151086) to assist the court:
 - (e) any lay advocate who appears in support of the child or young person or any parent or guardian or other person having the care of the child or young person:
-- (f) any Social Worker after consultation, where appropriate, with a Maatua Whangai worker.
+- (f) any social worker after consultation, where appropriate, with a Maatua Whangai worker.
 
-(3) Unless it is impracticable or inappropriate to do so, the Court shall ascertain and have regard to the wishes of the child or young person and the child's or young person's family, whanau, or family group in determining the person required to furnish a report under this section.
+(3) Unless it is impracticable or inappropriate to do so, the court shall ascertain and have regard to the wishes of the child or young person and the child's or young person's family, whanau, or family group in determining the person required to furnish a report under this section.
 
-(4) The fees and expenses of any person who furnishes a report under this section shall, if the Court so directs, be paid out of money appropriated by Parliament for the purpose.
+(4) The fees and expenses of any person who furnishes a report under this section shall, if the court so directs, be paid out of money appropriated by Parliament for the purpose.
 
 <a id="DLM151634"></a>
 
 #### 188 Privilege for reports
 
-Any person who furnishes any report to the Court pursuant to [section 178](#DLM151614) or [section 181](#DLM151622) or [section 186](#DLM151629) or [section 187](#DLM151633) shall not be under any civil or criminal liability in respect of the report unless that person has acted in bad faith or without reasonable care.
+Any person who furnishes any report to the court pursuant to [section 178](#DLM151614) or [section 181](#DLM151622) or [section 186](#DLM151629) or [section 187](#DLM151633) shall not be under any civil or criminal liability in respect of the report unless that person has acted in bad faith or without reasonable care.
 
 1974 No 72 s 41(8); 1982 No 135 s 9(1)
 
@@ -3691,10 +3808,10 @@ Any person who furnishes any report to the Court pursuant to [section 178](#DLM1
 (1) Any adjournments for the purposes of obtaining a report pursuant to [section 178](#DLM151614) or [section 181](#DLM151622) or [section 186](#DLM151629) or [section 187](#DLM151633)—
 
 - (a) shall be for the minimum period necessary to enable the report to be prepared; and
-- (b) shall in no case exceed a total of more than 28 days unless the Court in any special case otherwise determines; but
-- (c) may otherwise be on such conditions as the Court thinks fit.
+- (b) shall in no case exceed a total of more than 28 days unless the court in any special case otherwise determines; but
+- (c) may otherwise be on such conditions as the court thinks fit.
 
-(2) Where any proceedings are adjourned for the purposes of obtaining any report pursuant to [section 178](#DLM151614) or [section 181](#DLM151622) or [section 186](#DLM151629) or [section 187](#DLM151633), the person responsible for preparing that report shall make all reasonable endeavours to ensure that the report is filed with the Court at least 2 working days before the date set for the hearing of those proceedings to resume.
+(2) Where any proceedings are adjourned for the purposes of obtaining any report pursuant to [section 178](#DLM151614) or [section 181](#DLM151622) or [section 186](#DLM151629) or [section 187](#DLM151633), the person responsible for preparing that report shall make all reasonable endeavours to ensure that the report is filed with the court at least 2 working days before the date set for the hearing of those proceedings to resume.
 
 1974 No 72 s 42A(2); 1977 No 126 s 13
 
@@ -3702,20 +3819,20 @@ Any person who furnishes any report to the Court pursuant to [section 178](#DLM1
 
 #### 190 Reports may be made orally
 
-The Court may, unless any party to the proceedings objects, direct that any report required pursuant to [section 186](#DLM151629) (other than a report to which subsection (2) of that section applies) or [section 187](#DLM151633) be made orally to the Court.
+The court may, unless any party to the proceedings objects, direct that any report required pursuant to [section 186](#DLM151629) (other than a report to which subsection (2) of that section applies) or [section 187](#DLM151633) be made orally to the court.
 
 <a id="DLM151637"></a>
 
 #### 191 Access to reports
 
-(1) Subject to [section 192](#DLM151639), a copy of every written report furnished to the Court pursuant to [section 178](#DLM151614) or [section 181](#DLM151622) or [section 186](#DLM151629) or [section 187](#DLM151633) shall be given by the Registrar of the Court—
+(1) Subject to [section 192](#DLM151639), a copy of every written report furnished to the court pursuant to [section 178](#DLM151614) or [section 181](#DLM151622) or [section 186](#DLM151629) or [section 187](#DLM151633) shall be given by the Registrar of the court—
 
 - (a) to every person entitled to appear and be heard on the proceedings to which the report relates, and to any barrister or solicitor appearing for that person:
 - (b) to each lay advocate, barrister or solicitor, or other person representing a child or young person to whom the proceedings relate or a parent or guardian or other person usually having the care of the child or young person:
 - (c) to the chief executive:
-- (d) to any other person whom the Court considers has a proper interest in receiving a copy of the report.
+- (d) to any other person whom the court considers has a proper interest in receiving a copy of the report.
 
-(2) Every such copy shall, wherever possible, be supplied not later than 1 working day before the sitting of the Court.
+(2) Every such copy shall, wherever possible, be supplied not later than 1 working day before the sitting of the court.
 
 1974 No 72 s 42(1); 1977 No 126 s 12(1), (2)
 
@@ -3729,7 +3846,7 @@ The Court may, unless any party to the proceedings objects, direct that any repo
 
 #### 192 Court may order report not to be disclosed
 
-The Court may order that the whole or any part of a report given to any person pursuant to [section 191(1)](#DLM151637) shall not be disclosed to any person specified in the order where it is satisfied that such disclosure would be, or would be likely to be, detrimental to the physical or mental health, or the emotional wellbeing, of any child or young person or other person to whom the report relates.
+The court may order that the whole or any part of a report given to any person pursuant to [section 191(1)](#DLM151637) shall not be disclosed to any person specified in the order where it is satisfied that such disclosure would be, or would be likely to be, detrimental to the physical or mental health, or the emotional well-being, of any child or young person or other person to whom the report relates.
 
 1974 No 72 s 42(5)
 
@@ -3745,7 +3862,7 @@ Any person to whom a report prepared pursuant to [section 178](#DLM151614) or [s
 
 #### 194 Court may call person making report as witness
 
-The Court may if it thinks fit call as a witness the person making any report to which [section 193](#DLM151640) applies.
+The court may if it thinks fit call as a witness the person making any report to which [section 193](#DLM151640) applies.
 
 1974 No 72 s 42(4)
 
@@ -3755,7 +3872,7 @@ The Court may if it thinks fit call as a witness the person making any report to
 
 #### 195 Evidence
 
-Subject to [sections 65](#DLM150048) and [198](#DLM151653), in any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673) the Court may receive any evidence that it thinks fit, whether it is otherwise admissible in a Court of law or not.
+Subject to [sections 65](#DLM150048) and [198](#DLM151653), in any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673) the court may receive any evidence that it thinks fit, whether it is otherwise admissible in a court of law or not.
 
 1974 No 72 s 29(1)
 
@@ -3796,10 +3913,10 @@ Subject to [section 198](#DLM151653), the standard of proof applying in any proc
 
 #### 198 Special provisions applying to applications for declaration on ground of child's offending
 
-(1) The Court shall not make a declaration under [section 67](#DLM150051) on the ground specified in [section 14(1)(e)](#DLM149457) unless—
+(1) The court shall not make a declaration under [section 67](#DLM150051) on the ground specified in [section 14(1)(e)](#DLM149457) unless—
 
 - (a) it would have found the child guilty of an offence if the proceedings had been pursuant to an information laid under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) charging the child with the offence; and
-- (b) the Court is satisfied that the child knew either that the act or omission constituting the offence was wrong or that it was contrary to law.
+- (b) the court is satisfied that the child knew either that the act or omission constituting the offence was wrong or that it was contrary to law.
 
 (2) Nothing in [section 195](#DLM151643) or [section 197](#DLM151651) applies to any proceedings for a declaration under [section 67](#DLM150051) on the ground specified in [section 14(1)(e)](#DLM149457).
 
@@ -3807,25 +3924,26 @@ Subject to [section 198](#DLM151653), the standard of proof applying in any proc
 
 <a id="DLM151654"></a>
 
-#### 199 Power of Court to call witnesses
+#### 199 Power of court to call witnesses
 
-(1) In any proceedings in a Court under [Part 2](#DLM149452) or [Part 3A](#DLM151673) (not being proceedings for a declaration under [section 67](#DLM150051) on the ground specified in [section 14(1)(e)](#DLM149457)) the Court may, of its own motion, call as a witness any person whose evidence may, in its opinion, be of assistance to the Court.
+(1) In any proceedings in a court under [Part 2](#DLM149452) or [Part 3A](#DLM151673) (not being proceedings for a declaration under [section 67](#DLM150051) on the ground specified in [section 14(1)(e)](#DLM149457)) the court may, of its own motion, call as a witness any person whose evidence may, in its opinion, be of assistance to the court.
 
 (2) The power conferred by subsection (1) shall include power to call as a witness any parent or guardian or other person having the care of the child or young person to whom the proceedings relate, or any person with whom any parent or guardian or other person is cohabiting, or any near relative of the child or young person.
 
-(3) A witness called by the Court under this section shall have the same privilege to refuse to answer any question as the witness would have if the witness had been called by a party to the proceedings.
+(3) A witness called by the court under this section shall have the same privilege to refuse to answer any question as the witness would have if the witness had been called by a party to the proceedings.
 
-(4) A witness called by the Court under this section may be examined and re-examined by the Court, or by any barrister or solicitor assisting the Court, and may be cross-examined by or on behalf of any party to the proceedings or by any barrister or solicitor or lay advocate appointed to represent a child or young person to whom the proceedings relate.
+(4) A witness called by the court under this section may be examined and re-examined by the court, or by any barrister or solicitor assisting the court, and may be cross-examined by or on behalf of any party to the proceedings or by any barrister or solicitor or lay advocate appointed to represent a child or young person to whom the proceedings relate.
 
-(5) [Sections 20](../1957/87-summary-proceedings-act-1957.md#DLM311316), [38](../1957/87-summary-proceedings-act-1957.md#DLM311638), and [39](../1957/87-summary-proceedings-act-1957.md#DLM311640) of the Summary Proceedings Act 1957, so far as they are applicable and with the necessary modifications, shall apply with respect to every person called as a witness by the Court under this section as if that person had been called by a party to the proceedings.
+(5) [Sections 20](../1957/87-summary-proceedings-act-1957.md#DLM311316), [38](../1957/87-summary-proceedings-act-1957.md#DLM311638), and [39](../1957/87-summary-proceedings-act-1957.md#DLM311640) of the Summary Proceedings Act 1957, so far as they are applicable and with the necessary modifications, shall apply with respect to every person called as a witness by the court under this section as if that person had been called by a party to the proceedings.
 
-(6) The expenses of any witness called by the Court under this section, in accordance with the prescribed scale of witnesses expenses, shall be paid in the first instance out of the Consolidated Account from money appropriated by Parliament for the purpose.
+(6) The expenses of any witness called by the court under this section, in accordance with the prescribed scale of witnesses expenses, shall be paid in the first instance out of a Crown Bank Account from money appropriated by Parliament for the purpose.
 
 1980 No 94 [s 165](../1980/94-family-proceedings-act-1980.md#DLM41848)
 
 <details><summary>Amendment history</summary>
 
 - Section 199(1): amended, on 1 October 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
+- Section 199(6): amended, on 25 January 2005, pursuant to [section 65R(3)](44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -3833,22 +3951,22 @@ Subject to [section 198](#DLM151653), the standard of proof applying in any proc
 
 #### 200 Court to ensure that application for declaration that child or young person in need of care or protection dealt with promptly
 
-Where an application is made to the Court for a declaration under [section 67](#DLM150051), the Court shall, so far as it is practicable, give priority to the proceedings in order to ensure that, unless there are special reasons why a longer period is required, the hearing of the application commences not later than 60 days after the application is filed in the Court.
+Where an application is made to the court for a declaration under [section 67](#DLM150051), the court shall, so far as it is practicable, give priority to the proceedings in order to ensure that, unless there are special reasons why a longer period is required, the hearing of the application commences not later than 60 days after the application is filed in the court.
 
 <a id="DLM151657"></a>
 
 #### 201 Adjournments
 
-(1) Subject to this section, the Court may, from time to time, adjourn the hearing of any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673).
+(1) Subject to this section, the court may, from time to time, adjourn the hearing of any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673).
 
 (2) In considering—
 
 - (a) whether to adjourn the hearing of any such proceedings; and
 - (b) the period of any such adjournment,—
 
-the Court shall have regard to the principle that proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673) should be dealt with as expeditiously as is possible.
+the court shall have regard to the principle that proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673) should be dealt with as expeditiously as is possible.
 
-(3) On the granting of an adjournment under this section the Court may—
+(3) On the granting of an adjournment under this section the court may—
 
 - (a) make an order under [section 78](#DLM150069) (which relates to the custody of a child or young person pending the determination of any proceedings):
 - (b) make an order under [section 121](#DLM150478) (which relates to access and other rights in respect of a child or young person).
@@ -3865,7 +3983,7 @@ the Court shall have regard to the principle that proceedings under [Part 2](#DL
 
 #### 202 Orders by consent
 
-In any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673), the Court may make any order (being an order that it is empowered to make in those proceedings) by the consent of all the parties to the proceedings.
+In any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673), the court may make any order (being an order that it is empowered to make in those proceedings) by the consent of all the parties to the proceedings.
 
 1980 No 94 [s 170](../1980/94-family-proceedings-act-1980.md#DLM41860)
 
@@ -3879,7 +3997,7 @@ In any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673), the Cour
 
 #### 203 Costs
 
-In any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673) the Court may make such order as to costs as it thinks fit.
+In any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673), the court may make such order as to costs as it thinks fit.
 
 1968 No 63 s 27B; 1980 No 95 s 14
 
@@ -3893,13 +4011,13 @@ In any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673) the Court
 
 #### 204 Rehearings
 
-(1) Where a declaration or an order has been made or refused on an application under [Part 2](#DLM149452) or [Part 3A](#DLM151673), the Court may, on the application of the applicant or any other person who was a party to the proceedings or the barrister or solicitor representing the child or young person to whom the proceedings relate, grant a rehearing of the application on such conditions as it thinks fit.
+(1) Where a declaration or an order has been made or refused on an application under [Part 2](#DLM149452) or [Part 3A](#DLM151673), the court may, on the application of the applicant or any other person who was a party to the proceedings or the barrister or solicitor representing the child or young person to whom the proceedings relate, grant a rehearing of the application on such conditions as it thinks fit.
 
-(2) Notice of any such rehearing shall be given to such persons and in such manner as the Court directs.
+(2) Notice of any such rehearing shall be given to such persons and in such manner as the court directs.
 
-(3) An application for a rehearing under this section shall not operate as a stay of proceedings unless the Court so orders.
+(3) An application for a rehearing under this section shall not operate as a stay of proceedings unless the court so orders.
 
-(4) If the Court grants an application for a rehearing, the declaration or order shall continue to have effect unless the Court orders otherwise.
+(4) If the court grants an application for a rehearing, the declaration or order shall continue to have effect unless the court orders otherwise.
 
 1980 No 94 [s 173](../1980/94-family-proceedings-act-1980.md#DLM41863)
 
@@ -3915,15 +4033,15 @@ In any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673) the Court
 
 (1) This section applies where—
 
-- (a) an application is made to the Court for a declaration under [section 67](#DLM150051), or for an order under [section 207K](#DLM152124) or [section 207Q](#DLM152138) in relation to a child or young person; and
-- (b) any District Court Judge or, if no District Court Judge is available, any Registrar (not being a member of the police) is satisfied that there are reasonable grounds for believing that any person is about to take that child or young person out of New Zealand.
+- (a) an application is made to the court for a declaration under [section 67](#DLM150051), or for an order under [section 207K](#DLM152124) or [section 207Q](#DLM152138), in relation to a child or young person; and
+- (b) any District Court Judge or, if no District Court Judge is available, any Registrar (not being a constable) is satisfied that there are reasonable grounds for believing that any person is about to take that child or young person out of New Zealand.
 
 (2) Where this section applies, the District Court Judge or Registrar—
 
-- (a) may order that any tickets or travel documents (including the passport) of the child or young person, or of the person believed to be about to take the child or young person out of New Zealand, or of both, be surrendered to the Court for such period and upon such conditions as the Court thinks fit; and
-- (b) may, in addition, issue a warrant directing any Social Worker or member of the police to take possession of the child or young person (using such reasonable force as may be necessary) and place the child or young person in the custody of the chief executive pending the order or further order of the Court.
+- (a) may order that any tickets or travel documents (including the passport) of the child or young person, or of the person believed to be about to take the child or young person out of New Zealand, or of both, be surrendered to the court for such period and upon such conditions as the court thinks fit; and
+- (b) may, in addition, issue a warrant directing any social worker or constable to take possession of the child or young person (using such reasonable force as may be necessary) and place the child or young person in the custody of the chief executive pending the order or further order of the court.
 
-(3) Any person against whom an order under subsection (2)(a) is in force may apply to the Court for the discharge of the order, and the Court, in its discretion, may discharge the order.
+(3) Any person against whom an order under subsection (2)(a) is in force may apply to the court for the discharge of the order, and the court, in its discretion, may discharge the order.
 
 (4) [Section 123](#DLM150482) shall apply, with all necessary modifications, in relation to every warrant issued under subsection (2) as if every such warrant were a warrant issued under [section 122](#DLM150481) (which relates to the enforcement of rights of access).
 
@@ -3932,6 +4050,8 @@ In any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673) the Court
 <details><summary>Amendment history</summary>
 
 - Section 205(1)(a): amended, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
+- Section 205(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 205(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 205(2)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 205(4): amended, on 2 September 1996, by section 2(4) of the Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112).
 
@@ -3941,9 +4061,9 @@ In any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673) the Court
 
 #### 206 Offence to take child or young person out of New Zealand where proceedings pending
 
-(1) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000 who, without the leave of the Court, takes or attempts to take any child or young person out of New Zealand knowing that an application for a declaration under [section 67](#DLM150051), or for an order under [section 207K](#DLM152124) or [section 207Q](#DLM152138) in respect of that child or young person is about to be made or that a determination of any such application is pending.
+(1) Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000 who, without the leave of the court, takes or attempts to take any child or young person out of New Zealand knowing that an application for a declaration under [section 67](#DLM150051), or for an order under [section 207K](#DLM152124) or [section 207Q](#DLM152138), in respect of that child or young person is about to be made or that a determination of any such application is pending.
 
-(2) No proceedings for contempt of Court shall be taken against any person in respect of any act to which this section applies.
+(2) No proceedings for contempt of court shall be taken against any person in respect of any act to which this section applies.
 
 1968 No 63 s 20(3), (4); 1979 No 52 s 3(1)
 
@@ -3957,9 +4077,9 @@ In any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673) the Court
 
 #### 207 Vexatious proceedings
 
-(1) The Court may dismiss any proceedings before it under [Part 2](#DLM149452) if it is satisfied that they are frivolous or vexatious or an abuse of the procedure of the Court.
+(1) The court may dismiss any proceedings before it under [Part 2](#DLM149452) if it is satisfied that they are frivolous or vexatious or an abuse of the procedure of the court.
 
-(2) The Court may, if it is satisfied that a person has persistently instituted vexatious proceedings under [Part 2](#DLM149452) or under the corresponding provisions of any former Act (whether those proceedings were in respect of the same person or matter or different persons or matters), after giving the first-mentioned person an opportunity of being heard, order that no proceedings under [Part 2](#DLM149452), or no proceedings under that Part of any specified kind or in respect of any specified person or matter, shall be commenced by the first-mentioned person without the leave of the Court.
+(2) The court may, if it is satisfied that a person has persistently instituted vexatious proceedings under [Part 2](#DLM149452) or under the corresponding provisions of any former Act (whether those proceedings were in respect of the same person or matter or different persons or matters), after giving the first-mentioned person an opportunity of being heard, order that no proceedings under [Part 2](#DLM149452), or no proceedings under that Part of any specified kind or in respect of any specified person or matter, shall be commenced by the first-mentioned person without the leave of the court.
 
 1980 No 94 [s 163](../1980/94-family-proceedings-act-1980.md#DLM41846)
 
@@ -4017,7 +4137,7 @@ In this Part, unless the context otherwise requires,—
   - (i) corresponds to [Parts 2](#DLM149452) and [3](#DLM151052); or
   - (ii) is declared to be a child welfare law for the purposes of this Part by regulations made under [section 447(aa)](#DLM155080)
 
-**Children's Court**, in relation to a participating State, means the Court with jurisdiction to hear and determine protection proceedings at first instance
+**Children's Court**, in relation to a participating State, means the court with jurisdiction to hear and determine protection proceedings at first instance
 
 **interim order** means—
 
@@ -4040,10 +4160,10 @@ In this Part, unless the context otherwise requires,—
 
 **protection proceedings** means—
 
-- (a) proceedings in a Court or a Children's Court under a child welfare law for the making, variation, discharge, or revocation of a protection order or interim order, or for the extension of any period of such an order; or
-- (b) proceedings in a Court or a Children's Court under a child welfare law (for example, proceedings for a declaration under [section 67](#DLM150051) that a child or young person is in need of care or protection) for a declaration or finding (by whatever name called)—
+- (a) proceedings in a court or a Children's Court under a child welfare law for the making, variation, discharge, or revocation of a protection order or interim order, or for the extension of any period of such an order; or
+- (b) proceedings in a court or a Children's Court under a child welfare law (for example, proceedings for a declaration under [section 67](#DLM150051) that a child or young person is in need of care or protection) for a declaration or finding (by whatever name called)—
   - (i) that a child or young person is in need of care or protection; and
-  - (ii) that empowers the Court or Children's Court to make a protection order
+  - (ii) that empowers the court or Children's Court to make a protection order
 
 **review proceedings** means proceedings—
 
@@ -4098,28 +4218,28 @@ In this Part, unless the context otherwise requires,—
 
 #### 207D Chief executive may transfer protection order
 
-(1) The chief executive may transfer a protection order (**the home order**) to a participating State if,—
+(1) The chief executive may transfer a protection order (the **home order**) to a participating State if,—
 
 - (a) in his or her opinion, a protection order to the same or a similar effect as the home order could be made under the child welfare law of that State; and
 - (b) the home order is not subject to an appeal to the High Court, or to any review proceedings; and
-- (c) the interstate officer of the participating State has consented in writing to the transfer and to the proposed terms of the protection order to be transferred (**the interstate order**); and
+- (c) the interstate officer of the participating State has consented in writing to the transfer and to the proposed terms of the protection order to be transferred (the **interstate order**); and
 - (d) any consent required under [section 207F](#DLM152112) has been given; and
 - (e) any consultation required under [section 207G](#DLM152115) has been carried out; and
 - (f) the child or young person is not subject to—
   - (i) an order made under paragraph (c), or any of paragraphs (k) to (o), of [section 283](#DLM153436); or
   - (ii) a community-based sentence under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341); or
   - (iii) a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002; and
-- (g) neither the chief executive, nor any officer or employee of the Department, knows of any information laid, or of any proceedings pending before a Youth Court or any other court, that could lead to the child or young person being made subject to an order or sentence referred to in paragraph (f).
+- (g) neither the chief executive, nor any officer or employee of the department, knows of any information laid, or of any proceedings pending before a Youth Court or any other court, that could lead to the child or young person being made subject to an order or sentence referred to in paragraph (f).
 
 (2) In determining whether a protection order to the same or a similar effect as the home order could be made under the child welfare law of a participating State, the chief executive must not take into account the maximum period for which such an order can have effect in that State.
 
-(3) Before deciding whether to transfer a protection order, the chief executive may request a Care and Protection Coordinator to convene a family group conference for the purpose of considering whether the order should be transferred, and [sections 20 to 36](#DLM149478) apply, with any necessary modification, to the convening of such a family group conference.
+(3) Before deciding whether to transfer a protection order, the chief executive may request a care and protection co-ordinator to convene a family group conference for the purpose of considering whether the order should be transferred, and [sections 20 to 36](#DLM149478) apply, with any necessary modification, to the convening of such a family group conference.
 
 <details><summary>Amendment history</summary>
 
 - Section 207D: inserted, on 1 November 1999, by [section 3](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43462) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 207D(1)(f)(ii): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 207D)1)(f)(ii): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 207D(1)(f)(ii): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 207D(1)(f)(iii): added, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
@@ -4149,7 +4269,7 @@ In deciding whether to transfer a protection order, the chief executive must hav
 
 - (a) the home order is a support order made under [section 91](#DLM150402); or
 - (b) the home order is a custody order made under [section 101](#DLM150420) placing the child or young person in the custody of any of the persons specified in paragraphs (a) to (d) of that section; or
-- (c) the home order is a custody order made under [section 101(e)](#DLM150420) and made subject to a condition that the chief executive or a Social Worker supervises the order; or
+- (c) the home order is a custody order made under [section 101(e)](#DLM150420) and made subject to a condition that the chief executive or a social worker supervises the order; or
 - (d) the home order is a sole guardianship order made under [section 110](#DLM150441).
 
 (2) If this section applies, consent to the transfer of the order is required from—
@@ -4175,8 +4295,8 @@ In deciding whether to transfer a protection order, the chief executive must hav
 
 (1) This section applies if the child or young person is subject to—
 
-- (a) a services order made under [section 86](#DLM150089) directing a person or organisation (other than the chief executive, or an officer or employee of the Department) to provide services and assistance to the child or young person; or
-- (b) a support order made under [section 91](#DLM150402) directing a person or organisation (other than the chief executive, or an officer or employee of the Department) to provide support to the child or young person.
+- (a) a services order made under [section 86](#DLM150089) directing a person or organisation (other than the chief executive, or an officer or employee of the department) to provide services and assistance to the child or young person; or
+- (b) a support order made under [section 91](#DLM150402) directing a person or organisation (other than the chief executive, or an officer or employee of the department) to provide support to the child or young person.
 
 (2) If this section applies, the chief executive must consult the person or organisation on whether the order should be transferred.
 
@@ -4244,7 +4364,7 @@ Any review proceedings in respect of a decision to transfer a protection order�
 
 </details>
 
-### Transfer of protection orders from New Zealand by order of Court
+### Transfer of protection orders from New Zealand by order of court
 
 <details><summary>Amendment history</summary>
 
@@ -4256,21 +4376,21 @@ Any review proceedings in respect of a decision to transfer a protection order�
 
 #### 207K Court may order transfer of protection order
 
-(1) A Court may order that a protection order be transferred to a participating State if—
+(1) A court may order that a protection order be transferred to a participating State if—
 
-- (a) the chief executive applies to the Court for the order to be transferred; and
-- (b) the Court has obtained and considered, in relation to the child or young person, a report from a Social Worker that covers the matters that [section 130](#DLM151007) requires a plan prepared under [section 128](#DLM151000) to specify, contain, or state; and
+- (a) the chief executive applies to the court for the order to be transferred; and
+- (b) the court has obtained and considered, in relation to the child or young person, a report from a social worker that covers the matters that [section 130](#DLM151007) requires a plan prepared under [section 128](#DLM151000) to specify, contain, or state; and
 - (c) the protection order is not subject to an appeal to the High Court, or to any review proceedings; and
 - (d) the interstate officer of the participating State has consented in writing to the transfer of the protection order and to the proposed terms of the order to be transferred; and
 - (e) the child or young person is not subject to—
   - (i) an order made under paragraph (c), or any of paragraphs (k) to (o), of [section 283](#DLM153436); or
   - (ii) a community-based sentence under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341); or
   - (iii) a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002; and
-- (f) the chief executive certifies that neither the chief executive, nor any officer or employee of the Department, knows of any information laid, or of any proceedings pending before a Youth Court or any other court, that could lead to the child or young person being made subject to an order or sentence referred to in paragraph (e).
+- (f) the chief executive certifies that neither the chief executive, nor any officer or employee of the department, knows of any information laid, or of any proceedings pending before a Youth Court or any other court, that could lead to the child or young person being made subject to an order or sentence referred to in paragraph (e).
 
-(2) Before deciding whether to order the transfer of a protection order, the Court may direct a Care and Protection Co-ordinator to convene a family group conference for the purpose of considering whether the transfer should be ordered, and [sections 20 to 36](#DLM149478) apply, with any necessary modification, to the convening of such a family group conference.
+(2) Before deciding whether to order the transfer of a protection order, the court may direct a care and protection co-ordinator to convene a family group conference for the purpose of considering whether the transfer should be ordered, and [sections 20 to 36](#DLM149478) apply, with any necessary modification, to the convening of such a family group conference.
 
-(3) [Sections 188](#DLM151634), [189](#DLM151635), and [191 to 194](#DLM151637) apply to a report obtained from a Social Worker under subsection (1)(b) as if it were a report obtained from a Social Worker under [section 186](#DLM151629).
+(3) [Sections 188](#DLM151634), [189](#DLM151635), and [191 to 194](#DLM151637) apply to a report obtained from a social worker under subsection (1)(b) as if it were a report obtained from a social worker under [section 186](#DLM151629).
 
 <details><summary>Amendment history</summary>
 
@@ -4285,7 +4405,7 @@ Any review proceedings in respect of a decision to transfer a protection order�
 
 #### 207L Service of application
 
-(1) As soon as possible after the chief executive files in a Court an application under [section 207K](#DLM152124), the Registrar of the Court must serve copies of the application in accordance with [section 154](#DLM151066) as if the application were an application by the chief executive under [section 125](#DLM150486) for the variation or discharge of the protection order to be transferred.
+(1) As soon as possible after the chief executive files in a court an application under [section 207K](#DLM152124), the Registrar of the court must serve copies of the application in accordance with [section 154](#DLM151066) as if the application were an application by the chief executive under [section 125](#DLM150486) for the variation or discharge of the protection order to be transferred.
 
 (2) [Section 155](#DLM151069) (Court may dispense with service) applies, with any necessary modification, to the service of copies of the application.
 
@@ -4301,7 +4421,7 @@ Any review proceedings in respect of a decision to transfer a protection order�
 
 #### 207M Court to have regard to certain matters
 
-In considering an application under [section 207K](#DLM152124), the Court must have regard to—
+In considering an application under [section 207K](#DLM152124), the court must have regard to—
 
 - (a) the principles referred to in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454); and
 - (b) whether an interstate officer is in a better position to exercise powers and responsibilities under a protection order relating to the child or young person than the person exercising those powers and responsibilities under the protection order; and
@@ -4317,22 +4437,22 @@ In considering an application under [section 207K](#DLM152124), the Court must h
 
 #### 207N Terms, conditions, and duration of order to be transferred
 
-(1) If a Court orders that a protection order (**the home order**) be transferred, the terms of the protection order to be transferred (**the interstate order**) must be terms that could be the terms of a protection order made under the child welfare law of the participating State and that the Court considers to be—
+(1) If a court orders that a protection order (the **home order**) be transferred, the terms of the protection order to be transferred (the **interstate order**) must be terms that could be the terms of a protection order made under the child welfare law of the participating State and that the court considers to be—
 
 - (a) to the same or a similar effect as the terms of the home order; or
 - (b) otherwise appropriate for the child or young person.
 
-(2) The Court may include in the interstate order any conditions that could be included in a protection order of that type made in the participating State.
+(2) The court may include in the interstate order any conditions that could be included in a protection order of that type made in the participating State.
 
-(3) In determining whether terms that could be the terms of a protection order made under the child welfare law of the participating State are to the same or similar effect as the terms of the home order, the Court must not take into account the maximum period for which such an order can have effect in that State.
+(3) In determining whether terms that could be the terms of a protection order made under the child welfare law of the participating State are to the same or similar effect as the terms of the home order, the court must not take into account the maximum period for which such an order can have effect in that State.
 
-(4) The Court must determine, and specify in the interstate order, the period for which the interstate order is to remain in force.
+(4) The court must determine, and specify in the interstate order, the period for which the interstate order is to remain in force.
 
 (5) The period must be a period—
 
 - (a) that commences on the date of the registration in the participating State of the interstate order; and
 - (b) that is possible for a protection order of the type of the proposed interstate order under the child welfare law of the participating State; and
-- (c) that the Court considers appropriate.
+- (c) that the court considers appropriate.
 
 <details><summary>Amendment history</summary>
 
@@ -4379,7 +4499,7 @@ The following provisions apply to an appeal to the High Court under [section 341
 
 </details>
 
-### Transfer of protection proceedings from New Zealand by order of Court
+### Transfer of protection proceedings from New Zealand by order of court
 
 <details><summary>Amendment history</summary>
 
@@ -4391,17 +4511,17 @@ The following provisions apply to an appeal to the High Court under [section 341
 
 #### 207Q Court may order transfer of protection proceedings
 
-(1) A Court may order that protection proceedings pending in the Court be transferred to the Children's Court in a participating State if—
+(1) A court may order that protection proceedings pending in the court be transferred to the Children's Court in a participating State if—
 
-- (a) the chief executive applies to the Court for an order that the proceedings be transferred; and
+- (a) the chief executive applies to the court for an order that the proceedings be transferred; and
 - (b) the interstate officer of the participating State has consented in writing to the transfer of the proceedings; and
 - (c) the child or young person is not subject to—
   - (i) an order made under paragraph (c), or any of paragraphs (k) to (o), of [section 283](#DLM153436); or
   - (ii) a community-based sentence under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341); or
   - (iii) a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002; and
-- (d) the chief executive certifies that neither the chief executive, nor any officer or employee of the Department, knows of any information laid, or of any proceedings pending before a Youth Court or any other court, that could lead to the child or young person being made subject to an order or sentence referred to in paragraph (c).
+- (d) the chief executive certifies that neither the chief executive, nor any officer or employee of the department, knows of any information laid, or of any proceedings pending before a Youth Court or any other court, that could lead to the child or young person being made subject to an order or sentence referred to in paragraph (c).
 
-(2) Before deciding whether to order that protection proceedings be transferred, the Court may direct a Care and Protection Co-ordinator to convene a family group conference for the purpose of considering whether the transfer should be ordered, and [sections 20 to 36](#DLM149478) apply, with any necessary modification, to the convening of such a family group conference.
+(2) Before deciding whether to order that protection proceedings be transferred, the court may direct a care and protection co-ordinator to convene a family group conference for the purpose of considering whether the transfer should be ordered, and [sections 20 to 36](#DLM149478) apply, with any necessary modification, to the convening of such a family group conference.
 
 <details><summary>Amendment history</summary>
 
@@ -4416,7 +4536,7 @@ The following provisions apply to an appeal to the High Court under [section 341
 
 #### 207R Service of application
 
-(1) As soon as possible after the chief executive files in a Court an application under [section 207Q](#DLM152138), the Registrar of the Court must serve a copy of the application on—
+(1) As soon as possible after the chief executive files in a court an application under [section 207Q](#DLM152138), the Registrar of the court must serve a copy of the application on—
 
 - (a) each parent of the child or young person concerned or other person with whom the child or young person concerned is living; and
 - (b) the child or young person concerned, unless he or she is incapable of understanding the application because of his or her level of maturity.
@@ -4435,10 +4555,10 @@ The following provisions apply to an appeal to the High Court under [section 341
 
 #### 207S Court to have regard to certain matters
 
-In considering an application under [section 207Q](#DLM152138), the Court must have regard to—
+In considering an application under [section 207Q](#DLM152138), the court must have regard to—
 
 - (a) whether any other proceedings relating to the child or young person are pending, or have previously been heard and determined, under the child welfare law in the participating State; and
-- (b) the place or places where any of the matters giving rise to the proceedings in the Court occurred; and
+- (b) the place or places where any of the matters giving rise to the proceedings in the court occurred; and
 - (c) the place of residence, or likely place of residence, of the child or young person, his or her parents, and of any other people who are significant to the child or young person; and
 - (d) the principles referred to in sections [5](#DLM149440), [6](#DLM149441), and [13](#DLM149454); and
 - (e) whether the chief executive or an interstate officer is in the better position to exercise powers and responsibilities under a protection order relating to the child or young person; and
@@ -4454,11 +4574,11 @@ In considering an application under [section 207Q](#DLM152138), the Court must h
 
 #### 207T Interim order
 
-(1) A Court that orders that protection proceedings be transferred may also make an interim order in respect of the child or young person concerned.
+(1) A court that orders that protection proceedings be transferred may also make an interim order in respect of the child or young person concerned.
 
 (2) An interim order—
 
-- (a) may release the child or young person into the care of any person, subject to any conditions that the Court considers appropriate; and
+- (a) may release the child or young person into the care of any person, subject to any conditions that the court considers appropriate; and
 - (b) may direct that supervision or support be provided to the child or young person by the interstate officer in the participating State or by any other person who could be so directed under the child welfare law of that State.
 
 (3) [Part 2](#DLM149452) applies, with any necessary modification, to an interim order, as if the interim order were an order made under [section 78](#DLM150069), except that an interim order—
@@ -4512,7 +4632,7 @@ The following provisions apply to an appeal to the High Court under [section 341
 
 #### 207W Transferred proceedings discontinued
 
-If a Court orders that protection proceedings be transferred, the proceedings are discontinued in the Court on the registration of the order in the Children's Court of the participating State in accordance with the interstate law of that State.
+If a court orders that protection proceedings be transferred, the proceedings are discontinued in the court on the registration of the order in the Children's Court of the participating State in accordance with the interstate law of that State.
 
 <details><summary>Amendment history</summary>
 
@@ -4532,9 +4652,9 @@ If a Court orders that protection proceedings be transferred, the proceedings ar
 
 #### 207X Registration of orders and proceedings to be transferred to New Zealand
 
-(1) As soon as practicable after a decision or order is made under an interstate law for the transfer to New Zealand of a protection order, the chief executive must register the protection order in a Court by filing the protection order in the office of the Court.
+(1) As soon as practicable after a decision or order is made under an interstate law for the transfer to New Zealand of a protection order, the chief executive must register the protection order in a court by filing the protection order in the office of the court.
 
-(2) As soon as practicable after an order is made under an interstate law for the transfer to New Zealand of protection proceedings, the chief executive must register the proceedings in a Court by filing the order, together with any interim order made at the same time, in the office of the Court.
+(2) As soon as practicable after an order is made under an interstate law for the transfer to New Zealand of protection proceedings, the chief executive must register the proceedings in a court by filing the order, together with any interim order made at the same time, in the office of the court.
 
 (3) The chief executive must not register a protection order, an order that protection proceedings be transferred, or an interim order, under this section if,—
 
@@ -4557,7 +4677,7 @@ If a Court orders that protection proceedings be transferred, the proceedings ar
 
 #### 207Y Notice of registration
 
-As soon as practicable after an order is registered in a Court under [section 207X](#DLM152154), the Registrar of the Court must give notice of the registration to—
+As soon as practicable after an order is registered in a court under [section 207X](#DLM152154), the Registrar of the court must give notice of the registration to—
 
 - (a) the appropriate officer of the Children's Court in the sending State; and
 - (b) the interstate officer of that State.
@@ -4572,16 +4692,16 @@ As soon as practicable after an order is registered in a Court under [section 20
 
 #### 207Z Effect of registration
 
-(1) If a protection order is registered in a Court under [section 207X](#DLM152154),—
+(1) If a protection order is registered in a court under [section 207X](#DLM152154),—
 
-- (a) the order is to be treated for all purposes as a protection order of the relevant kind made by the Court under [Part 2](#DLM149452) on the day on which it is registered; but
+- (a) the order is to be treated for all purposes as a protection order of the relevant kind made by the court under [Part 2](#DLM149452) on the day on which it is registered; but
 - (b) the making of the order cannot be appealed against under [section 341](#DLM154066).
 
-(2) If an order made under an interstate law for the transfer to New Zealand of protection proceedings is registered in a Court under [section 207X](#DLM152154), the proceedings must be treated as having been commenced in the Court on the day on which the order is registered.
+(2) If an order made under an interstate law for the transfer to New Zealand of protection proceedings is registered in a court under [section 207X](#DLM152154), the proceedings must be treated as having been commenced in the court on the day on which the order is registered.
 
-(3) If an interim order is registered in a Court under [section 207X](#DLM152154),—
+(3) If an interim order is registered in a court under [section 207X](#DLM152154),—
 
-- (a) the order is to be treated for all purposes as if it were an order made by the Court under [section 78](#DLM150069) on the day on which it is registered; but
+- (a) the order is to be treated for all purposes as if it were an order made by the court under [section 78](#DLM150069) on the day on which it is registered; but
 - (b) the making of the interim order cannot be appealed against under [section 341](#DLM154066).
 
 <details><summary>Amendment history</summary>
@@ -4594,7 +4714,7 @@ As soon as practicable after an order is registered in a Court under [section 20
 
 #### 207ZA Court to obtain plan for child or young person
 
-(1) As soon as practicable after a protection order of a kind referred to in [section 128(2)](#DLM151000) is registered in a Court under [section 207X](#DLM152154), the Court must obtain a plan in relation to the child or young person concerned, and [sections 129 to 133](#DLM151004) apply, with any necessary modification, to the obtaining of a plan required by this section, and to a plan required by this section.
+(1) As soon as practicable after a protection order of a kind referred to in [section 128(2)](#DLM151000) is registered in a court under [section 207X](#DLM152154), the court must obtain a plan in relation to the child or young person concerned, and [sections 129 to 133](#DLM151004) apply, with any necessary modification, to the obtaining of a plan required by this section, and to a plan required by this section.
 
 (2) A person preparing a plan required by this section must have regard to—
 
@@ -4602,7 +4722,7 @@ As soon as practicable after an order is registered in a Court under [section 20
 - (b) any plan, or other document (by whatever name called) that corresponds to a plan, prepared in relation to the child or young person under the child welfare law of the sending State:
 - (c) the matters addressed in any report made to the Children's Court in the sending State in relation to the application for the transfer of the protection order.
 
-(3) On obtaining a plan required by this section, the Court must fix a date in accordance with [section 134](#DLM151012) for the review of the plan, as if it were a plan required to be prepared under [section 128](#DLM151000), and [sections 135 to 138](#DLM151015) apply, with any necessary modification, to—
+(3) On obtaining a plan required by this section, the court must fix a date in accordance with [section 134](#DLM151012) for the review of the plan, as if it were a plan required to be prepared under [section 128](#DLM151000), and [sections 135 to 138](#DLM151015) apply, with any necessary modification, to—
 
 - (a) the review of the plan; and
 - (b) the resulting report and revised plan.
@@ -4617,7 +4737,7 @@ As soon as practicable after an order is registered in a Court under [section 20
 
 #### 207ZB Hearing and determination of transferred proceedings
 
-If an order made under an interstate law for the transfer to New Zealand of protection proceedings is registered in a Court under [section 207X](#DLM152154), the Court—
+If an order made under an interstate law for the transfer to New Zealand of protection proceedings is registered in a court under [section 207X](#DLM152154), the court—
 
 - (a) is not bound by any finding of fact made in the proceedings in the Children's Court in the sending State; and
 - (b) may have regard to any transcript of, or evidence adduced in, the proceedings in the Children's Court in the sending State.
@@ -4634,10 +4754,10 @@ If an order made under an interstate law for the transfer to New Zealand of prot
 
 (1) This section applies if—
 
-- (a) a protection order, or an order made under an interstate law for the transfer to New Zealand of protection proceedings, is registered in a Court under [section 207X](#DLM152154); and
+- (a) a protection order, or an order made under an interstate law for the transfer to New Zealand of protection proceedings, is registered in a court under [section 207X](#DLM152154); and
 - (b) a child or young person concerned is an Aboriginal or a Torres Strait Islander.
 
-(2) If this section applies in accordance with subsection (1), a Court or person exercising a power conferred by or under this Act in relation to the child or young person must be guided by the principle referred to in [section 5(b)](#DLM149440).
+(2) If this section applies in accordance with subsection (1), a court or person exercising a power conferred by or under this Act in relation to the child or young person must be guided by the principle referred to in [section 5(b)](#DLM149440).
 
 <details><summary>Amendment history</summary>
 
@@ -4649,7 +4769,7 @@ If an order made under an interstate law for the transfer to New Zealand of prot
 
 #### 207ZD Application to have registration revoked
 
-Any of the following persons may apply to a Court to have the registration of an order under [section 207X](#DLM152154) revoked:
+Any of the following persons may apply to a court to have the registration of an order under [section 207X](#DLM152154) revoked:
 
 - (a) the chief executive:
 - (b) the child or young person concerned:
@@ -4666,7 +4786,7 @@ Any of the following persons may apply to a Court to have the registration of an
 
 #### 207ZE Service of application
 
-(1) As soon as practicable after an application under [section 207ZD](#DLM152166) is filed in a Court, the Registrar of the Court must serve a copy of the application on—
+(1) As soon as practicable after an application under [section 207ZD](#DLM152166) is filed in a court, the Registrar of the court must serve a copy of the application on—
 
 - (a) the interstate officer of the sending State; and
 - (b) each person (other than the applicant) who could have made an application.
@@ -4685,7 +4805,7 @@ Any of the following persons may apply to a Court to have the registration of an
 
 #### 207ZF Revocation of registration
 
-(1) On an application under [section 207ZD](#DLM152166), the Court may revoke the registration of the order if, and only if, the Court is satisfied that, at the time of registration,—
+(1) On an application under [section 207ZD](#DLM152166), the court may revoke the registration of the order if, and only if, the court is satisfied that, at the time of registration,—
 
 - (a) as the case requires,—
   - (i) the interstate officer's decision to transfer the protection order; or
@@ -4708,7 +4828,7 @@ Any of the following persons may apply to a Court to have the registration of an
 
 #### 207ZG Notice of revocation
 
-As soon as practicable after the registration of an order is revoked under [section 207ZF](#DLM152170), the Registrar of the Court must give notice of the revocation to—
+As soon as practicable after the registration of an order is revoked under [section 207ZF](#DLM152170), the Registrar of the court must give notice of the revocation to—
 
 - (a) the appropriate officer of the Children's Court in the sending State; and
 - (b) the interstate officer of that State.
@@ -4723,10 +4843,10 @@ As soon as practicable after the registration of an order is revoked under [sect
 
 #### 207ZH Effect of revocation on plan and documents
 
-If the Court revokes the registration of an order under [section 207ZF](#DLM152170),—
+If the court revokes the registration of an order under [section 207ZF](#DLM152170),—
 
-- (a) the Court may, on its own initiative or on an application for the purpose, make such orders as it thinks fit with respect to the preparation or review of any plan or revised plan relating to the child or young person concerned:
-- (b) the Registrar of the Court must send the documents filed when the order was registered to the appropriate officer of the Children's Court in the sending State.
+- (a) the court may, on its own initiative or on an application for the purpose, make such orders as it thinks fit with respect to the preparation or review of any plan or revised plan relating to the child or young person concerned:
+- (b) the Registrar of the court must send the documents filed when the order was registered to the appropriate officer of the Children's Court in the sending State.
 
 <details><summary>Amendment history</summary>
 
@@ -4746,7 +4866,7 @@ If the Court revokes the registration of an order under [section 207ZF](#DLM1521
 
 #### 207ZI Expiry and revival of order transferred from New Zealand
 
-(1) A protection order transferred from New Zealand (**the home order**) ceases to have effect under this Act on the date on which the interstate officer registers a protection order (**the interstate order**) under the interstate law in the participating State to which the home order is transferred.
+(1) A protection order transferred from New Zealand (the **home order**) ceases to have effect under this Act on the date on which the interstate officer registers a protection order (the **interstate order**) under the interstate law in the participating State to which the home order is transferred.
 
 (2) If the registration of the interstate order is revoked under the interstate law in the participating State to which the home order is transferred, then the home order is revived under this Act.
 
@@ -4767,8 +4887,8 @@ If the Court revokes the registration of an order under [section 207ZF](#DLM1521
 
 (1) This section applies if—
 
-- (a) a child or young person is the subject of a protection order (**the home order**) that ceases to have effect in accordance with [section 207ZI(1)](#DLM152177); and
-- (b) that child or young person is subject to any other order (**the ancillary order**) that is an order of a kind referred to in any of paragraphs (b) to (h) (except paragraph (e)) of [section 83(1)](#DLM150083).
+- (a) a child or young person is the subject of a protection order (the **home order**) that ceases to have effect in accordance with [section 207ZI(1)](#DLM152177); and
+- (b) that child or young person is subject to any other order (the **ancillary order**) that is an order of a kind referred to in any of paragraphs (b) to (h) (except paragraph (e)) of [section 83(1)](#DLM150083).
 
 (2) The ancillary order ceases to have effect under this Act at the same time as the home order ceases to have effect.
 
@@ -4782,15 +4902,15 @@ If the Court revokes the registration of an order under [section 207ZF](#DLM1521
 
 <a id="DLM152181"></a>
 
-#### 207ZK Transfer of Court file
+#### 207ZK Transfer of court file
 
-(1) The Registrar of a Court must send all documents filed in the Court in connection with protection proceedings to the appropriate officer of the Children's Court in a participating State if—
+(1) The Registrar of a court must send all documents filed in the court in connection with protection proceedings to the appropriate officer of the Children's Court in a participating State if—
 
 - (a) a protection order made in the proceedings, or the proceedings themselves, are transferred to the participating State under this Part; and
 - (b) the transfer decision or order is not subject to an appeal or a review or a stay; and
 - (c) the period allowed under this Part for bringing an appeal, or bringing review proceedings, has expired.
 
-(2) The Registrar of the Court must make a copy of all documents sent under this section, and keep the copies for the same period as the sent documents would have been kept.
+(2) The Registrar of the court must make a copy of all documents sent under this section, and keep the copies for the same period as the sent documents would have been kept.
 
 <details><summary>Amendment history</summary>
 
@@ -4802,7 +4922,7 @@ If the Court revokes the registration of an order under [section 207ZF](#DLM1521
 
 #### 207ZL Disclosure of information to interstate officer
 
-(1) This section applies to information that has come to the notice of the chief executive, or to an officer or employee of the Department, in the performance of duties or exercise of powers under this Act.
+(1) This section applies to information that has come to the notice of the chief executive, or to an officer or employee of the department, in the performance of duties or exercise of powers under this Act.
 
 (2) Despite anything to the contrary in this Act, the chief executive may disclose to an interstate officer information to which this section applies if the chief executive considers the disclosure necessary or desirable to enable the interstate officer to perform duties or exercise powers under a child welfare law or an interstate law.
 
@@ -4835,11 +4955,11 @@ If the Court revokes the registration of an order under [section 207ZF](#DLM1521
 (1) This section applies to information—
 
 - (a) to which [section 207ZM](#DLM152185) applies; and
-- (b) that, if disclosed, would be likely to identify, or lead to the identification of, a person (**a notifier**) who notified the interstate officer of the person's belief that a child or young person was in need of care or protection.
+- (b) that, if disclosed, would be likely to identify, or lead to the identification of, a person (a **notifier**) who notified the interstate officer of the person's belief that a child or young person was in need of care or protection.
 
 (2) This section does not apply to information that is or may be evidence of any grounds that the notifier had for his or her belief.
 
-(3) The chief executive, or an officer or employee of the Department, must not disclose information to which this section applies unless—
+(3) The chief executive, or an officer or employee of the department, must not disclose information to which this section applies unless—
 
 - (a) the notifier has consented in writing to the disclosure; or
 - (b) the disclosure is to enable—
@@ -4854,7 +4974,7 @@ If the Court revokes the registration of an order under [section 207ZF](#DLM1521
 
 (5) A court or tribunal may grant leave under subsection (4) only if satisfied that the asking and answering of the question, or the admission as evidence of the information, is necessary—
 
-- (a) to ensure the safety and wellbeing of the child or young person; or
+- (a) to ensure the safety and well-being of the child or young person; or
 - (b) in the interests of justice.
 
 <details><summary>Amendment history</summary>
@@ -4885,7 +5005,7 @@ A document that purports to be the written consent of an interstate officer (or 
 
 #### 208 Principles
 
-Subject to [section 5](#DLM149440) of this Act, any Court which, or person who, exercises any powers conferred by or under this Part or [Part 5](#DLM154027) or [sections 351 to 360](#DLM154093) shall be guided by the following principles:
+Subject to [section 5](#DLM149440), any court which, or person who, exercises any powers conferred by or under this Part or [Part 5](#DLM154027) or [sections 351 to 360](#DLM154093) shall be guided by the following principles:
 
 - (a) the principle that, unless the public interest requires otherwise, criminal proceedings should not be instituted against a child or young person if there is an alternative means of dealing with the matter:
 - (b) the principle that criminal proceedings should not be instituted against a child or young person solely in order to provide any assistance or services needed to advance the welfare of the child or young person, or his or her family, whanau, or family group:
@@ -4902,7 +5022,7 @@ Subject to [section 5](#DLM149440) of this Act, any Court which, or person who, 
 - (g) the principle that any measures for dealing with offending by children or young persons should have due regard to the interests of any victims of that offending:
 - (h) the principle that the vulnerability of children and young persons entitles a child or young person to special protection during any investigation relating to the commission or possible commission of an offence by that child or young person.
 
-### Warnings and formal police cautions
+### Warnings and formal Police cautions
 
 <a id="DLM152195"></a>
 
@@ -4918,20 +5038,22 @@ Where, in respect of any offence alleged or admitted to have been committed by a
 
 <a id="DLM152197"></a>
 
-#### 211 Formal police caution
+#### 211 Formal Police caution
 
-(1) Where, in respect of any offence admitted or proved to have been committed by a child or young person, a family group conference recommends that a formal police caution be given to the child or young person, a member of the police may caution the child or young person.
+(1) Where, in respect of any offence admitted or proved to have been committed by a child or young person, a family group conference recommends that a formal Police caution be given to the child or young person, a constable may caution the child or young person.
 
-(2) The following provisions shall apply in respect of a formal police caution given to a child or young person:
+(2) The following provisions shall apply in respect of a formal Police caution given to a child or young person:
 
-- (a) where practicable, the caution shall be given at a police station:
-- (b) the caution shall be given by a member of the police who is of or above the level of position of sergeant, or if no such member of the police is available, by the most senior member available:
+- (a) where practicable, the caution shall be given at a Police station:
+- (b) the caution shall be given by a constable who is of or above the level of position of sergeant, or if no such constable is available, by the most senior constable available:
 - (c) the caution shall be given in the presence of—
   - (i) a parent or guardian or other person having the care of the child or young person; or
   - (ii) an adult person nominated by the child or young person.
 
 <details><summary>Amendment history</summary>
 
+- Section 211(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 211(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 211(2)(b): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -4940,15 +5062,15 @@ Where, in respect of any offence alleged or admitted to have been committed by a
 
 #### 212 Notice of warning or caution
 
-(1) Every person who gives a warning pursuant to [section 210](#DLM152196), or a formal police caution pursuant to [section 211](#DLM152197), to any child or young person shall, as soon as practicable after giving that warning or caution, give written notice specifying the offence in respect of which the warning or caution is given, and recording the fact that a warning or caution has been given in respect of that offence, to the child or young person and a parent or guardian or other person having the care of the child or young person.
+(1) Every person who gives a warning pursuant to [section 210](#DLM152196), or a formal Police caution pursuant to [section 211](#DLM152197), to any child or young person shall, as soon as practicable after giving that warning or caution, give written notice specifying the offence in respect of which the warning or caution is given, and recording the fact that a warning or caution has been given in respect of that offence, to the child or young person and a parent or guardian or other person having the care of the child or young person.
 
 (2) Where practicable, every such notice shall be given in language that can be understood by the child or young person and the parent or guardian or other person having the care of the child or young person.
 
 <a id="DLM152199"></a>
 
-#### 213 Evidence of warnings and formal police cautions and of offences to which they relate not admissible in criminal proceedings
+#### 213 Evidence of warnings and formal Police cautions and of offences to which they relate not admissible in criminal proceedings
 
-Where, in respect of any offence alleged or admitted or proved to have been committed by a child or young person, a warning or formal police caution is given to that child or young person pursuant to [section 210](#DLM152196) or [section 211](#DLM152197),—
+Where, in respect of any offence alleged or admitted or proved to have been committed by a child or young person, a warning or formal Police caution is given to that child or young person pursuant to [section 210](#DLM152196) or [section 211](#DLM152197),—
 
 - (a) no information relating to that warning or that caution shall be disclosed, other than on behalf of the defence, in any criminal proceedings against that child or young person:
 - (b) no evidence of that offence shall be admissible, on behalf of the prosecution, in any criminal proceedings against that child or young person for any other offence.
@@ -4962,30 +5084,35 @@ Where, in respect of any offence alleged or admitted or proved to have been comm
 (1) Subject to [sections 233](#DLM152936) and [244](#DLM152967), where, under any enactment, any enforcement officer has a power of arrest without warrant, that officer shall not arrest a child or young person pursuant to that power unless that officer is satisfied, on reasonable grounds,—
 
 - (a) that it is necessary to arrest that child or young person without warrant for the purpose of—
-  - (i) ensuring the appearance of the child or young person before the Court; or
+  - (i) ensuring the appearance of the child or young person before the court; or
   - (ii) preventing that child or young person from committing further offences; or
   - (iii) preventing the loss or destruction of evidence relating to an offence committed by the child or young person or an offence that the enforcement officer has reasonable cause to suspect that child or young person of having committed, or preventing interference with any witness in respect of any such offence; and
 - (b) where the child or young person may be proceeded against by way of summons, that proceeding by way of summons would not achieve that purpose.
 
-(2) Nothing in subsection (1) prevents a member of the police from arresting a child or young person without warrant on a charge of any offence where—
+(2) Nothing in subsection (1) prevents a constable from arresting a child or young person without warrant on a charge of any offence where—
 
-- (a) the member of the police has reasonable cause to suspect that the child or young person has committed a purely indictable offence; and
-- (b) the member of the police believes, on reasonable grounds, that the arrest of the child or young person is required in the public interest.
+- (a) the constable has reasonable cause to suspect that the child or young person has committed a purely indictable offence; and
+- (b) the constable believes, on reasonable grounds, that the arrest of the child or young person is required in the public interest.
 
 (3) Every enforcement officer who arrests a child or young person without warrant shall, within 3 days of making the arrest, furnish a written report—
 
-- (a) where that enforcement officer is a member of the police, to the Commissioner of Police:
-- (b) where that enforcement officer is a traffic officer who is a non-sworn member of the police, to the Commissioner of Police:
+- (a) where that enforcement officer is a constable, to the Commissioner of Police:
+- (b) where that enforcement officer is a traffic officer who is a Police employee who is not a constable, to the Commissioner of Police:
 - (c) where that enforcement officer is an officer or employee of the Public Service, to the chief executive of the department of which that person is an officer or employee:
 - (d) where that enforcement officer is an officer of a local authority, to the chief executive of that local authority.
 
 (4) Every report furnished pursuant to subsection (3) in respect of the arrest of any child or young person shall state the reason why the child or young person was arrested without warrant.
 
-Children's Services Ordinance 1986 (Australian Capital Territory), No 13, 1986, s 31
+Children's Services Ordinance 1986 s 31 (Australian Capital Territory)
 
 <details><summary>Amendment history</summary>
 
+- Section 214(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 214(2)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 214(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 214(3)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 214(3)(b): substituted, on 1 July 1992, by section 36 of the Transport Amendment Act (No 2) 1992 (1992 No 67).
+- Section 214(3)(b): amended, on 1 October 2008, pursuant to [section 116(d)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 214(3)(d): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -5057,7 +5184,7 @@ Subject to [sections 233](#DLM152936) and [244](#DLM152967), every enforcement o
 
 #### 218 Explanations to be given in manner and language appropriate to age and level of understanding of child or young person
 
-Every explanation required to be given to a child or young person pursuant to [section 215](#DLM152905) or [section 215A](#DLM152908) or [section216](#DLM152910) or [section 217](#DLM152911) shall be given in a manner and in language that is appropriate to the age and level of understanding of the child or young person.
+Every explanation required to be given to a child or young person pursuant to [section 215](#DLM152905) or [section 215A](#DLM152908) or [section 216](#DLM152910) or [section 217](#DLM152911) shall be given in a manner and in language that is appropriate to the age and level of understanding of the child or young person.
 
 <details><summary>Amendment history</summary>
 
@@ -5109,7 +5236,7 @@ Nothing in [section 215](#DLM152905) or [section 215A](#DLM152908) or [section 2
   - (i) except where subsection (1)(b)(i) or (iii) applies, the matters specified in paragraphs (a) and (b) of [section 215(1)](#DLM152905); and
   - (ii) the matters specified in paragraphs (c) to (f) of [section 215(1)](#DLM152905); and
 - (b) where the child or young person wishes to consult with a barrister or solicitor and any person nominated by that child or young person in accordance with [section 222](#DLM152920), or either of those persons, before making or giving the statement, the child or young person consults with those persons or, as the case requires, that person; and
-- (c) the child or young person makes or gives the statement in the presence of one or more of the following persons:
+- (c) the child or young person makes or gives the statement in the presence of 1 or more of the following persons:
   - (i) a barrister or solicitor:
   - (ii) any person nominated by the child or young person in accordance with [section 222](#DLM152920):
   - (iii) where the child or young person refuses or fails to nominate any person in accordance with [section 222](#DLM152920),—
@@ -5230,7 +5357,7 @@ unless it is impracticable to do so, inform the parents or guardians or other pe
 - (a) in the absence of any enforcement officer who is for the time being guarding that child or young person; or
 - (b) otherwise than subject to such reasonable conditions as may be necessary to ensure the safety of the child or young person or to prevent the commission of any offence.
 
-Children's Services Ordinance 1986 (Australian Capital Territory), No 13, 1986, ss 29, 32
+Children's Services Ordinance 1986 ss 29, 32 (Australian Capital Territory)
 
 <a id="DLM152931"></a>
 
@@ -5278,7 +5405,13 @@ Notwithstanding any other enactment or rule of law, no evidence of any communica
 
 (2) Every such notice shall be given in language that can be understood by all the persons who are required, by subsection (1), to be given that notice.
 
-### Breath-alcohol and blood-alcohol provisions of Transport Act 1962 not affected
+### Breath-alcohol and blood-alcohol provisions of Land Transport Act 1998 not affected
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 March 1999, pursuant to section 215(1) of the Land Transport Act 1998 (1998 No 110)
+
+</details>
 
 <a id="DLM152936"></a>
 
@@ -5298,21 +5431,23 @@ Nothing in the provisions of [sections 214 to 232](#DLM152901) limits or affects
 
 #### 234 Custody of child or young person following arrest
 
-Subject to [sections 235](#DLM152943), [236](#DLM152945), and [244](#DLM152967), where a child or young person is arrested with or without warrant, a member of the police shall—
+Subject to [sections 235](#DLM152943), [236](#DLM152945), and [244](#DLM152967), where a child or young person is arrested with or without warrant, a constable shall—
 
 - (a) release the child or young person; or
 - (b) where the child or young person may be released on bail under [section 21](../2000/38-bail-act-2000.md#DLM68931) of the Bail Act 2000, release the child or young person on bail; or
 - (c) deliver the child or young person into the custody of—
   - (i) any parent or guardian or other person having the care of the child or young person; or
-  - (ii) with the agreement of the child or young person, any Iwi Social Service or Cultural Social Service; or
-  - (iii) with the agreement of the child or young person, any other person or organisation approved by the chief executive or a member of the police for the purpose.
+  - (ii) with the agreement of the child or young person, any iwi social service or cultural social service; or
+  - (iii) with the agreement of the child or young person, any other person or organisation approved by the chief executive or a constable for the purpose.
 
 1974 No 72 s 43(1); 1982 No 135 s 10; 1983 No 129 s 10(1)
 
 <details><summary>Amendment history</summary>
 
+- Section 234: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 234(b): substituted, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 - Section 234(c)(ii): substituted, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 234(c)(iii): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 234(c)(iii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
@@ -5321,69 +5456,75 @@ Subject to [sections 235](#DLM152943), [236](#DLM152945), and [244](#DLM152967),
 
 #### 235 Child or young person who is arrested may be placed in custody of chief executive
 
-(1) Notwithstanding [section 234](#DLM152939) but subject to [section 244](#DLM152967), where a member of the police has reasonable grounds for believing, in relation to any child or young person who has been arrested, that—
+(1) Notwithstanding [section 234](#DLM152939) but subject to [section 244](#DLM152967), where a constable has reasonable grounds for believing, in relation to any child or young person who has been arrested, that—
 
-- (a) the child or young person is not likely to appear before the Court; or
+- (a) the child or young person is not likely to appear before the court; or
 - (b) the child or young person may commit further offences; or
 - (c) it is necessary to prevent—
-  - (i) the loss or destruction of evidence relating to an offence committed by the child or young person or an offence that the member of the police has reasonable cause to suspect the child or young person of having committed; or
+  - (i) the loss or destruction of evidence relating to an offence committed by the child or young person or an offence that the constable has reasonable cause to suspect the child or young person of having committed; or
   - (ii) interference with any witness in respect of any such offence,—
 
-the member of the police shall, as soon as practicable and not later than 24 hours after the arrest, place the child or young person in the custody of the chief executive in accordance with subsection (2).
+the constable shall, as soon as practicable and not later than 24 hours after the arrest, place the child or young person in the custody of the chief executive in accordance with subsection (2).
 
 (2) A child or young person shall be placed in the custody of the chief executive pursuant to this section by—
 
-- (a) delivering the child or young person to a Social Worker; and
-- (b) presenting to the Social Worker, on the prescribed form, details relating to—
+- (a) delivering the child or young person to a social worker; and
+- (b) presenting to the social worker, on the prescribed form, details relating to—
   - (i) the identity of the child or young person; and
   - (ii) the circumstances of the arrest of the child or young person; and
-  - (iii) the date and time of the intended appearance of the child or young person before the Court having jurisdiction in the matter in relation to which the child or young person was arrested.
+  - (iii) the date and time of the intended appearance of the child or young person before the court having jurisdiction in the matter in relation to which the child or young person was arrested.
 
-(3) Placement of a child or young person in the custody of the chief executive under subsection (1) shall be sufficient authority for the detention of the child or young person by a Social Worker or in a residence under this Act, or under the care of any suitable person approved by a Social Worker.
+(3) Placement of a child or young person in the custody of the chief executive under subsection (1) shall be sufficient authority for the detention of the child or young person by a social worker or in a residence under this Act, or under the care of any suitable person approved by a social worker.
 
-(4) No member of the police shall exercise the power conferred by subsection (1) merely because the member of the police believes that any child or young person is in need of care or protection (as defined in [section 14](#DLM149457)).
+(4) No constable shall exercise the power conferred by subsection (1) merely because the constable believes that any child or young person is in need of care or protection (as defined in [section 14](#DLM149457)).
 
 1974 No 72 s 43(2), (5); 1982 No 135 s 10; 1983 No 129 s 10(2), (3)
 
 <details><summary>Amendment history</summary>
 
 - Section 235 heading: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 235(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 235(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 235(1)(c)(i): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 235(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 235(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 235(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
 <a id="DLM152945"></a>
 
-#### 236 Young person who is arrested may be detained in police custody
+#### 236 Young person who is arrested may be detained in Police custody
 
-(1) Notwithstanding the provisions of [sections 234](#DLM152939) and [235](#DLM152943) but subject to [section 244](#DLM152967), where a senior Social Worker and a member of the police, being a senior sergeant or a commissioned officer, are satisfied on reasonable grounds—
+(1) Notwithstanding the provisions of [sections 234](#DLM152939) and [235](#DLM152943) but subject to [section 244](#DLM152967), where a senior social worker and a constable, being a senior sergeant or a constable who is of or above the level of position of inspector, are satisfied on reasonable grounds—
 
 - (a) that a young person who has been arrested is likely to abscond or be violent; and
 - (b) that suitable facilities for the detention in safe custody of that young person are not available to the chief executive,—
 
-the young person may, on the joint certificate in the prescribed form of that senior Social Worker and that member of the police, be detained in police custody for a period exceeding 24 hours and until appearance before the Court.
+the young person may, on the joint certificate in the prescribed form of that senior social worker and that constable, be detained in Police custody for a period exceeding 24 hours and until appearance before the court.
 
-(2) Where a senior Social Worker and a member of the police issue a joint certificate under subsection (1), there shall, within 5 days after the day on which the certificate is issued, be furnished by the senior Social Worker to the chief executive and by the member of the police to the Commissioner of Police—
+(2) Where a senior social worker and a constable issue a joint certificate under subsection (1), there shall, within 5 days after the day on which the certificate is issued, be furnished by the senior social worker to the chief executive and by the constable to the Commissioner of Police—
 
 - (a) a copy of the certificate; and
 - (b) a written report stating—
   - (i) the circumstances in which the certificate came to be issued; and
-  - (ii) the duration of the period for which the young person has been detained, or is likely to be detained, in police custody.
+  - (ii) the duration of the period for which the young person has been detained, or is likely to be detained, in Police custody.
 
 1974 No 72 s 43(3), (4); 1982 No 135 s 10
 
 <details><summary>Amendment history</summary>
 
+- Section 236(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 236(1): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 236(1)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 236(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 236(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
 
 <a id="DLM152947"></a>
 
-#### 237 Child or young person who is arrested to be brought before Court as soon as possible
+#### 237 Child or young person who is arrested to be brought before court as soon as possible
 
 Subject to [section 244](#DLM152967), a child or young person to whom [section 235](#DLM152943) or [section 236](#DLM152945) applies shall be brought before a Youth Court or, as the case requires, a Family Court, as soon as possible, to be dealt with according to law.
 
@@ -5393,13 +5534,13 @@ Subject to [section 244](#DLM152967), a child or young person to whom [section 2
 
 #### 238 Custody of child or young person pending hearing
 
-(1) Where a child or young person appears before a Youth Court, the Court shall—
+(1) Where a child or young person appears before a Youth Court, the court shall—
 
 - (a) release the child or young person; or
 - (b) release the child or young person on bail; or
-- (c) order that the child or young person be delivered into the custody of the parents or guardians or other persons having the care of the child or young person or any person approved by a Social Worker for the purpose; or
-- (d) subject to [section 239(1)](#DLM152953), order that the child or young person be detained in the custody of the chief executive, an Iwi Social Service, or a Cultural Social Service; or
-- (e) subject to [section 239(2)](#DLM152953), order that the child or young person be detained in police custody.
+- (c) order that the child or young person be delivered into the custody of the parents or guardians or other persons having the care of the child or young person or any person approved by a social worker for the purpose; or
+- (d) subject to [section 239(1)](#DLM152953), order that the child or young person be detained in the custody of the chief executive, an iwi social service, or a cultural social service; or
+- (e) subject to [section 239(2)](#DLM152953), order that the child or young person be detained in Police custody.
 
 (1A) *\[Expired\]*
 
@@ -5407,7 +5548,7 @@ Subject to [section 244](#DLM152967), a child or young person to whom [section 2
 
 (1C) *\[Expired\]*
 
-(2) The Court shall not refuse bail to a child or young person merely because the Court considers that the child or young person is in need of care or protection (as defined in [section 14](#DLM149457)).
+(2) The court shall not refuse bail to a child or young person merely because the court considers that the child or young person is in need of care or protection (as defined in [section 14](#DLM149457)).
 
 1974 No 72 s 43(6); 1982 No 135 s 10
 
@@ -5423,15 +5564,15 @@ Subject to [section 244](#DLM152967), a child or young person to whom [section 2
 
 <a id="DLM152953"></a>
 
-#### 239 Restrictions on power of Court to order child or young person to be detained in custody
+#### 239 Restrictions on power of court to order child or young person to be detained in custody
 
-(1) The Court shall not make an order under [section 238(1)(d)](#DLM152948) for the detention of a child or young person in the custody of the chief executive or an Iwi Social Service or a Cultural Social Service unless it appears to the Court that pending the determination of the charge—
+(1) The court shall not make an order under [section 238(1)(d)](#DLM152948) for the detention of a child or young person in the custody of the chief executive or an iwi social service or a cultural social service unless it appears to the court that pending the determination of the charge—
 
 - (a) the child or young person is likely to abscond; or
 - (b) the child or young person may commit further offences; or
 - (c) it is necessary to prevent the loss or destruction of evidence relating to the offence with which the child or young person is charged or prevent interference with any witness in respect of any such offence.
 
-(2) The Court shall not make an order under [section 238(1)(e)](#DLM152948) for the detention of a child or young person in police custody unless the Court is satisfied—
+(2) The court shall not make an order under [section 238(1)(e)](#DLM152948) for the detention of a child or young person in Police custody unless the court is satisfied—
 
 - (a) that the child or young person is likely to abscond or be violent; and
 - (b) that suitable facilities for the detention in safe custody of that child or young person are not available to the chief executive.
@@ -5465,9 +5606,9 @@ Subject to [section 244](#DLM152967), a child or young person to whom [section 2
 
 #### 240 Conditions of bail
 
-(1) Where a child or young person is released on bail pursuant to [section 238(1)(b)](#DLM152948), the Court may impose as a condition of that child's or young person's release that the child or young person shall not during a specified period be absent from home or engage in a particular activity without the consent of the parents or guardians or other persons having the care of the child or young person.
+(1) Where a child or young person is released on bail pursuant to [section 238(1)(b)](#DLM152948), the court may impose as a condition of that child's or young person's release that the child or young person shall not during a specified period be absent from home or engage in a particular activity without the consent of the parents or guardians or other persons having the care of the child or young person.
 
-(2) The power conferred by subsection (1) is in addition to the powers conferred on a Court by [section 31](../2000/38-bail-act-2000.md#DLM68947) of the Bail Act 2000.
+(2) The power conferred by subsection (1) is in addition to the powers conferred on a court by [section 31](../2000/38-bail-act-2000.md#DLM68947) of the Bail Act 2000.
 
 <details><summary>Amendment history</summary>
 
@@ -5490,17 +5631,19 @@ A Youth Court or the High Court may, from time to time, review any order made un
 (1) The making of an order under [section 238(1)(d)](#DLM152948) for the detention of a child or young person in the custody of the chief executive shall be sufficient authority—
 
 - (a) for the detention of the child or young person in a residence under this Act; and
-- (b) for the detention of the child or young person in police custody for a period of not more than 24 hours at any one time if a senior Social Worker and a member of the police, being a senior sergeant or a commissioned officer, are satisfied on reasonable grounds—
+- (b) for the detention of the child or young person in Police custody for a period of not more than 24 hours at any one time if a senior social worker and a constable, being a senior sergeant or a constable who is of or above the level of position of inspector, are satisfied on reasonable grounds—
   - (i) that the child or young person is likely to abscond or be violent; and
   - (ii) that suitable facilities for the detention in safe custody of that child or young person are not available to the chief executive.
 
-(2) The making of an order under [section 238(1)(e)](#DLM152948) for the detention of a child or young person in police custody shall be sufficient authority for the detention of the child or young person in police custody.
+(2) The making of an order under [section 238(1)(e)](#DLM152948) for the detention of a child or young person in Police custody shall be sufficient authority for the detention of the child or young person in Police custody.
 
 1974 No 72 s 43(8); 1982 No 135 s 10
 
 <details><summary>Amendment history</summary>
 
 - Section 242(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 242(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 242(1)(b): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 242(1)(b)(ii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
@@ -5525,44 +5668,44 @@ Nothing in [sections 214 to 243](#DLM152901) limits or affects any provision of 
 
 <a id="DLM152969"></a>
 
-#### 245 Proceedings not to be instituted against young person unless Youth Justice Co-ordinator consulted and family group conference held
+#### 245 Proceedings not to be instituted against young person unless youth justice co-ordinator consulted and family group conference held
 
 (1) Where a young person is alleged to have committed an offence, and the offence is such that if the young person is charged he or she will be required pursuant to [section 272](#DLM153418) to be brought before a Youth Court then, unless the young person has been arrested, no information in respect of that offence shall be laid unless—
 
 - (a) the informant believes that the institution of criminal proceedings against the young person for that offence is required in the public interest; and
 - (b) consultation in relation to the matter has taken place between—
   - (i) the informant, or a person acting on the informant's behalf; and
-  - (ii) a Youth Justice Co-ordinator; and
+  - (ii) a youth justice co-ordinator; and
 - (c) the matter has been considered by a family group conference convened under this Part.
 
-(2) Notwithstanding anything in subparagraph (i) of paragraph (b) of subsection (1), where the informant is not an enforcement officer, the consultation required by that paragraph shall be consultation between a Youth Justice Co-ordinator and an enforcement officer authorised in that behalf by the informant.
+(2) Notwithstanding anything in subparagraph (i) of paragraph (b) of subsection (1), where the informant is not an enforcement officer, the consultation required by that paragraph shall be consultation between a youth justice co-ordinator and an enforcement officer authorised in that behalf by the informant.
 
 1974 No 72 s 26; 1977 No 126 s 6(1)
 
 <a id="DLM152970"></a>
 
-#### 246 Procedure where young person arrested and brought before Court
+#### 246 Procedure where young person arrested and brought before court
 
 Where a young person is arrested for an offence (other than murder or manslaughter or a traffic offence not punishable by imprisonment) and is brought before a Youth Court to answer the charge, the following provisions shall apply:
 
-- (a) if, after consulting with the barrister or solicitor representing the young person or with a Youth Advocate, the young person denies the charge, then the charge shall be dealt with in accordance with [sections 273 to 276](#DLM153419):
-- (b) in any other case the Court shall not enter a plea to the charge but shall—
-  - (i) direct a Youth Justice Co-ordinator to convene a family group conference in relation to the matter; and
+- (a) if, after consulting with the barrister or solicitor representing the young person or with a youth advocate, the young person denies the charge, then the charge shall be dealt with in accordance with [sections 273 to 276](#DLM153419):
+- (b) in any other case the court shall not enter a plea to the charge but shall—
+  - (i) direct a youth justice co-ordinator to convene a family group conference in relation to the matter; and
   - (ii) adjourn the proceedings until that family group conference had been held.
 
 <a id="DLM152971"></a>
 
-#### 247 Youth Justice Co-ordinator to convene family group conference
+#### 247 Youth justice co-ordinator to convene family group conference
 
 Where—
 
-- (a) pursuant to [section 18(3)](#DLM149472), a Youth Justice Co-ordinator is required to convene a family group conference; or
-- (b) after any consultations under [section 245(1)(b)](#DLM152969) in relation to any offence alleged to have been committed by a young person, a Youth Justice Co-ordinator is notified by an enforcement officer that the intended informant desires that the young person be charged with that offence; or
-- (c) pursuant to [section 246(a)](#DLM152970), a young person denies a charge and the Court makes an order under [section 238(1)(d)](#DLM152948) or (e) for the detention of the young person pending the determination of the charge; or
-- (d) pursuant to [section 246(b)(i)](#DLM152970), a Youth Justice Co-ordinator is directed by a Court to convene a family group conference; or
-- (e) a charge against a young person is proved before a Youth Court, and a family group conference has not had an opportunity to consider ways in which the Court might deal with the young person for the offence that forms the basis of that charge,—
+- (a) pursuant to [section 18(3)](#DLM149472), a youth justice co-ordinator is required to convene a family group conference; or
+- (b) after any consultations under [section 245(1)(b)](#DLM152969) in relation to any offence alleged to have been committed by a young person, a youth justice co-ordinator is notified by an enforcement officer that the intended informant desires that the young person be charged with that offence; or
+- (c) pursuant to [section 246(a)](#DLM152970), a young person denies a charge and the court makes an order under [section 238(1)(d)](#DLM152948) or (e) for the detention of the young person pending the determination of the charge; or
+- (d) pursuant to [section 246(b)(i)](#DLM152970), a youth justice co-ordinator is directed by a court to convene a family group conference; or
+- (e) a charge against a young person is proved before a Youth Court, and a family group conference has not had an opportunity to consider ways in which the court might deal with the young person for the offence that forms the basis of that charge,—
 
-a Youth Justice Co-ordinator shall, subject to [sections 248 to 250](#DLM152972), fix the date on which and the time and place at which a family group conference is to be held.
+a youth justice co-ordinator shall, subject to [sections 248 to 250](#DLM152972), fix the date on which and the time and place at which a family group conference is to be held.
 
 <a id="DLM152972"></a>
 
@@ -5578,7 +5721,7 @@ a Youth Justice Co-ordinator shall, subject to [sections 248 to 250](#DLM152972)
 
 - (b) the young person is subject to a sentence of imprisonment or a community-based sentence (as those terms are defined in [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002), or to a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002, or to any order made under any of paragraphs (k) to (o) of [section 283](#DLM153436),—
 
-and, subject to subsection (5), in either case, a Youth Justice Co-ordinator is of the view that the holding of a family group conference would serve no useful purpose, and the family or whanau or family group of the young person agree with that view.
+and, subject to subsection (5), in either case, a youth justice co-ordinator is of the view that the holding of a family group conference would serve no useful purpose, and the family or whanau or family group of the young person agree with that view.
 
 (2) Where—
 
@@ -5590,9 +5733,9 @@ the family group conference may make in respect of the latter offence any decisi
 (3) Nothing in [section 245(1)(c)](#DLM152969) or [section 246(b)](#DLM152970) or [section 247(b)](#DLM152971) or (d) or (e) or [section 281](#DLM153430) requires a family group conference to be held in respect of any offence alleged or proved to have been committed by a young person if—
 
 - (a) the requirement to convene a conference under any of those sections arose within 6 weeks of the completion of a previous family group conference—
-  - (i) that was convened under this Part of this Act in respect of any other offence; and
+  - (i) that was convened under this Part in respect of any other offence; and
   - (ii) that had the opportunity to consider how that offence should be dealt with; and
-- (b) subject to subsections (4) and (5), a Youth Justice Co-ordinator—
+- (b) subject to subsections (4) and (5), a youth justice co-ordinator—
   - (i) is of the view that the holding of a family group conference would serve no useful purpose; and
   - (ii) is satisfied that—
     - (A) the family, whanau, or family group of the young person; and
@@ -5600,7 +5743,7 @@ the family group conference may make in respect of the latter offence any decisi
 
     agree with that view.
 
-(4) Before forming a view as to whether or not a family group conference would serve a useful purpose under subsection (3), the Youth Justice Co-ordinator shall—
+(4) Before forming a view as to whether or not a family group conference would serve a useful purpose under subsection (3), the youth justice co-ordinator shall—
 
 - (a) consult with—
   - (i) the family, whanau, or family group of the young person concerned; and
@@ -5609,7 +5752,7 @@ the family group conference may make in respect of the latter offence any decisi
   - (i) the response of the young person to any decisions, recommendations, or plans made or formulated by the previous family group conference; and
   - (ii) the seriousness and extent of the offending alleged or proved to have been committed by the young person and that gives rise to the requirement to hold a family group conference.
 
-(5) Before forming a view as to whether or not a family group conference would serve a useful purpose under subsection (1) or subsection (3), the Youth Justice Co-ordinator shall consider whether a family group conference is necessary for the purpose of considering whether the young person should be required to make reparation for any offence.
+(5) Before forming a view as to whether or not a family group conference would serve a useful purpose under subsection (1) or subsection (3), the youth justice co-ordinator shall consider whether a family group conference is necessary for the purpose of considering whether the young person should be required to make reparation for any offence.
 
 <details><summary>Amendment history</summary>
 
@@ -5623,23 +5766,23 @@ the family group conference may make in respect of the latter offence any decisi
 
 #### 249 Time limits for convening of family group conferences
 
-(1) Every family group conference to which [section 247(a)](#DLM152971) applies shall be convened not later than 21 days after the date on which the Youth Justice Co-ordinator received the report in relation to which the family group conference is required to be held.
+(1) Every family group conference to which [section 247(a)](#DLM152971) applies shall be convened not later than 21 days after the date on which the youth justice co-ordinator received the report in relation to which the family group conference is required to be held.
 
-(2) Every family group conference to which paragraph (b) of [section 247](#DLM152971) applies shall be convened not later than 21 days after the date on which the notification referred to in that paragraph is received by the Youth Justice Co-ordinator.
+(2) Every family group conference to which paragraph (b) of [section 247](#DLM152971) applies shall be convened not later than 21 days after the date on which the notification referred to in that paragraph is received by the youth justice co-ordinator.
 
-(3) Every family group conference to which [section 247(c)](#DLM152971) applies shall be convened not later than 7 days after the date on which the Court made the order under [section 238(1)(d)](#DLM152948) or (e) for the detention of the young person pending the determination of the charge.
+(3) Every family group conference to which [section 247(c)](#DLM152971) applies shall be convened not later than 7 days after the date on which the court made the order under [section 238(1)(d)](#DLM152948) or (e) for the detention of the young person pending the determination of the charge.
 
 (4) Every family group conference to which [section 247(d)](#DLM152971) applies shall be convened,—
 
 - (a) where the young person in respect of whom that conference is to be held is detained in custody pursuant to an order under [section 238(1)(d)](#DLM152948) or (e), not later than 7 days after the date of the making of that order; or
 - (b) in any other case, not later than 14 days after the date on which the direction requiring that conference to be held was given.
 
-(5) Every family group conference to which [section 247(e)](#DLM152971) applies shall be convened not later than 14 days after the date on which the Court finds that the charge against the young person is proved.
+(5) Every family group conference to which [section 247(e)](#DLM152971) applies shall be convened not later than 14 days after the date on which the court finds that the charge against the young person is proved.
 
 (6) Unless there are special reasons why a longer period is required,—
 
 - (a) every family group conference to which subsection (3) or subsection (4) applies shall be completed within 7 days after it is convened:
-- (b) every other family group conference shall be completed within one month after it is convened.
+- (b) every other family group conference shall be completed within 1 month after it is convened.
 
 <details><summary>Amendment history</summary>
 
@@ -5651,7 +5794,7 @@ the family group conference may make in respect of the latter offence any decisi
 
 #### 250 Consultation on convening of family group conference
 
-(1) Every Youth Justice Co-ordinator shall, before convening a family group conference pursuant to this Part in respect of a child or young person, make all reasonable endeavours to consult with the child's or young person's family, whanau, or family group in relation to—
+(1) Every youth justice co-ordinator shall, before convening a family group conference pursuant to this Part in respect of a child or young person, make all reasonable endeavours to consult with the child's or young person's family, whanau, or family group in relation to—
 
 - (a) the date on which, and the time and place at which, the conference is to be held; and
 - (b) the persons who should attend the conference; and
@@ -5659,14 +5802,14 @@ the family group conference may make in respect of the latter offence any decisi
 
 and, subject to subsection (2) and to [sections 249](#DLM152975) and [251](#DLM152979), shall, so far as it is practicable and consistent with the principles of this Act, give effect to the wishes of the child's or young person's family, whanau, or family group in relation to those matters.
 
-(2) The Youth Justice Co-ordinator shall also make all reasonable endeavours to consult with—
+(2) The youth justice co-ordinator shall also make all reasonable endeavours to consult with—
 
 - (a) any victim of the offence or alleged offence to which the conference relates; and
 - (b) either,—
   - (i) in the case of a conference required to be convened under [section 18(3)](#DLM149472), the applicant or intended applicant for a declaration under [section 67](#DLM150051) in relation to the child to whom the conference relates; or
   - (ii) in the case of any other proceedings or proposed proceedings for the offence or alleged offence to which the conference relates, the informant or intended informant in those proceedings—
 
-  in relation to the date on which, and the time and place at which, the conference is to be held, and, in convening the conference, shall take into account, in relation to those matters, the views of the person or persons consulted.
+in relation to the date on which, and the time and place at which, the conference is to be held, and, in convening the conference, shall take into account, in relation to those matters, the views of the person or persons consulted.
 
 <details><summary>Amendment history</summary>
 
@@ -5684,27 +5827,27 @@ and, subject to subsection (2) and to [sections 249](#DLM152975) and [251](#DLM1
 - (b) every person who is—
   - (i) a parent or guardian of, or a person having the care of, that child or young person; or
   - (ii) a member of the family, whanau, or family group of that child or young person:
-- (c) the Youth Justice Co-ordinator who is convening the conference, or any Youth Justice Co-ordinator who is acting for that person:
+- (c) the youth justice co-ordinator who is convening the conference, or any youth justice co-ordinator who is acting for that person:
 - (d) the informant or intended informant in the proceedings for the offence or alleged offence to which the conference relates, or a representative of that person:
 - (e) if the informant or intended informant in those proceedings is not an enforcement officer acting in that capacity, a representative of the appropriate enforcement agency:
 - (f) any victim of the offence or alleged offence to which the conference relates, or a representative of that victim:
-- (g) any barrister or solicitor or Youth Advocate or lay advocate representing the child or young person:
-- (h) a Social Worker, in any case where—
+- (g) any barrister or solicitor or youth advocate or lay advocate representing the child or young person:
+- (h) a social worker, in any case where—
   - (i) the chief executive is a guardian of the child or young person; or
-  - (ii) the chief executive has the role of providing day-to-day care for the child or young person under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), or is entitled to custody of the child or young person under an order or agreement made under [Part 2](#DLM149452); or
+  - (ii) the chief executive has the role of providing day-to-day care for the child or young person under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), or is entitled to custody of the child or young person under an order or agreement made under [Part 2](#DLM149452) of this Act; or
   - (iii) the chief executive is required, pursuant to an order made under [section 91](#DLM150402), to provide support to the child or young person; or
   - (iv) the young person is under the supervision of the chief executive pursuant to an order made under [section 283(k)](#DLM153436) or [section 307](#DLM153497) or [section 311](#DLM154005):
-- (i) a representative of an Iwi Social Service, of a Cultural Social Service, or of the Director of a Child and Family Support Service, if that Service or that Director—
+- (i) a representative of an iwi social service, of a cultural social service, or of the director of a child and family support service, if that service or that director—
   - (i) is a guardian of the child or young person; or
-  - (ii) has the role of providing day-to-day care for the child or young person under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), or is entitled to custody of the child or young person under an order or agreement made under [Part 2](#DLM149452).
+  - (ii) has the role of providing day-to-day care for the child or young person under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), or is entitled to custody of the child or young person under an order or agreement made under [Part 2](#DLM149452) of this Act:
 - (j) if the young person is subject to a community-based sentence (as that term is defined in [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002) or a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002,—
   - (i) a probation officer:
   - (ii) in the case of a young person who is subject to a sentence of community work (within the meaning of that Act), a representative of the agency on whose behalf the young person is required to perform any work for the purposes of the sentence:
   - (iii) in the case of a young person who is subject to a sentence of supervision, intensive supervision, or a sentence of home detention (within the meaning of that Act), any person or agency, or a representative of any person or agency, that provides any course or conducts any programme that the young person is required to undertake as a condition of the sentence or to undergo under the sentence:
-- (k) if the child or young person is under the guardianship of the Court under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), any person appointed as agent for the Court under that Act, or any representative of that person:
+- (k) if the child or young person is under the guardianship of the court under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), any person appointed as agent for the court under that Act, or any representative of that person:
 - (l) where the child or young person is subject to an order made under [section 91](#DLM150402), a representative of the person or organisation required, pursuant to that order to provide support to that child or young person:
 - (m) where the young person is under the supervision of any person (not being the chief executive), or any organisation, pursuant to an order made under [section 283(k)](#DLM153436) or [section 307](#DLM153497), that person or a representative of that organisation:
-- (n) where a community work order made under [section 283(l)](#DLM153436) is in force with respect to the young person, the Social Worker or person or a representative of the organisation supervising the order:
+- (n) where a community work order made under [section 283(l)](#DLM153436) is in force with respect to the young person, the social worker or person or a representative of the organisation supervising the order:
 - (o) any other person whose attendance at that conference is in accordance with the wishes of the family, whanau, or family group of the child or young person as expressed under [section 250](#DLM152977).
 
 (2) Where, pursuant to subsection (1)(f), any victim of an offence or alleged offence attends a family group conference in person and not by a representative, that person may be accompanied by any reasonable number of persons (being members of his or her family, whanau, or family group or any other persons) who attend the conference for the purpose of providing support to that victim.
@@ -5734,7 +5877,7 @@ and, subject to subsection (2) and to [sections 249](#DLM152975) and [251](#DLM1
 
 #### 252 Child or young person in custody to be permitted to attend family group conference
 
-(1) Any child or young person who is entitled to attend a family group conference pursuant to [section 251(1)(a)](#DLM152979) and who is detained in the custody of the chief executive or the police or in any prison shall be permitted to attend that conference, unless it is impracticable for the child or young person so to attend.
+(1) Any child or young person who is entitled to attend a family group conference pursuant to [section 251(1)(a)](#DLM152979) and who is detained in the custody of the chief executive or the Police or in any prison shall be permitted to attend that conference, unless it is impracticable for the child or young person so to attend.
 
 (2) Nothing in subsection (1) entitles any child or young person to whom this section applies to attend a family group conference otherwise than subject to such reasonable conditions as may be necessary to prevent the child or young person from absconding while the child or young person is attending that conference.
 
@@ -5751,7 +5894,7 @@ and, subject to subsection (2) and to [sections 249](#DLM152975) and [251](#DLM1
 
 #### 253 Notification of convening of family group conference
 
-(1) Subject to subsection (2), every Youth Justice Co-ordinator who convenes a family group conference shall take all reasonable steps to ensure that notice of the date on which, and the time and place at which, the conference is to be held is given to every person who is entitled to attend that conference.
+(1) Subject to subsection (2), every youth justice co-ordinator who convenes a family group conference shall take all reasonable steps to ensure that notice of the date on which, and the time and place at which, the conference is to be held is given to every person who is entitled to attend that conference.
 
 (2) No notice is required to be given pursuant to subsection (1) to any person whose whereabouts cannot, after reasonable enquiries, be ascertained.
 
@@ -5761,17 +5904,17 @@ and, subject to subsection (2) and to [sections 249](#DLM152975) and [251](#DLM1
 
 <a id="DLM152994"></a>
 
-#### 254 Youth Justice Co-ordinator to ascertain views of persons unable to attend family group conference
+#### 254 Youth justice co-ordinator to ascertain views of persons unable to attend family group conference
 
-(1) Every Youth Justice Co-ordinator who convenes a family group conference shall take all reasonable steps to ascertain the views of any person who is entitled to attend the conference but who has notified the Youth Justice Co-ordinator that he or she or it is unable, for any reason, to do so.
+(1) Every youth justice co-ordinator who convenes a family group conference shall take all reasonable steps to ascertain the views of any person who is entitled to attend the conference but who has notified the youth justice co-ordinator that he or she or it is unable, for any reason, to do so.
 
-(2) Where, in respect of any family group conference, a Youth Justice Co-ordinator ascertains the views of any person pursuant to subsection (1), that Co-ordinator shall ensure that those views are made known at that conference.
+(2) Where, in respect of any family group conference, a youth justice co-ordinator ascertains the views of any person pursuant to subsection (1), that co-ordinator shall ensure that those views are made known at that conference.
 
 <a id="DLM152995"></a>
 
-#### 255 Youth Justice Co-ordinator to ensure that relevant information and advice made available to family group conference
+#### 255 Youth justice co-ordinator to ensure that relevant information and advice made available to family group conference
 
-(1) Every Youth Justice Co-ordinator who convenes a family group conference shall take all reasonable steps to ensure that all information and advice required by the conference to carry out its functions are made available to the conference.
+(1) Every youth justice co-ordinator who convenes a family group conference shall take all reasonable steps to ensure that all information and advice required by the conference to carry out its functions are made available to the conference.
 
 (2) Subject to [section 251](#DLM152979), where it is appropriate for any person to attend a family group conference for the purpose of conveying to that conference any information or advice required by that conference to carry out its functions, that person may attend that conference for that purpose, but may otherwise attend the conference only with the agreement of the conference.
 
@@ -5795,13 +5938,13 @@ The department shall provide such administrative services as may be necessary to
 
 A family group conference convened under [section 247](#DLM152971) shall have such of the following functions as are appropriate in the circumstances of the particular case:
 
-- (a) where the conference is convened under paragraph (a),—
+- (a) where the conference is convened under paragraph (a) of that section,—
   - (i) to consider, in relation to the child in respect of whom the conference was convened, such matters relating to the care or protection of that child as the conference thinks fit; and
   - (ii) where the conference considers that the child is in need of care or protection, to make such decisions or recommendations, and to formulate such plans, in relation to that child as the conference considers necessary or desirable, having regard to the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454):
 - (b) where the conference is convened in relation to an alleged offence in respect of which proceedings have not been commenced under this Part, to consider whether the young person should be prosecuted for that offence or whether the matter can be dealt with in some other way, and to recommend to the relevant enforcement agency accordingly:
-- (c) where the young person in respect of whom the conference is convened is detained in the custody of the chief executive or the police pending the determination of a charge, to make a recommendation to the Court in relation to the custody of the young person pending that determination:
-- (d) where the conference is convened in relation to an offence in respect of which proceedings have been commenced under this Part, to consider whether the offence alleged to have been committed by that young person should be dealt with by the Court or whether the matter can be dealt with in some other way, and to recommend to the Court accordingly:
-- (e) where the charge against the young person is admitted or proved, to consider how the young person should be dealt with for that offence, and to recommend to the Court accordingly.
+- (c) where the young person in respect of whom the conference is convened is detained in the custody of the chief executive or the Police pending the determination of a charge, to make a recommendation to the court in relation to the custody of the young person pending that determination:
+- (d) where the conference is convened in relation to an offence in respect of which proceedings have been commenced under this Part, to consider whether the offence alleged to have been committed by that young person should be dealt with by the court or whether the matter can be dealt with in some other way, and to recommend to the court accordingly:
+- (e) where the charge against the young person is admitted or proved, to consider how the young person should be dealt with for that offence, and to recommend to the court accordingly.
 
 <details><summary>Amendment history</summary>
 
@@ -5828,7 +5971,7 @@ A family group conference convened under [section 247](#DLM152971) shall have su
 (3) Without limiting the generality of subsection (1), a family group conference may—
 
 - (a) recommend that any proceedings commenced against the child or young person for any offence should proceed or be discontinued:
-- (b) recommend that a formal police caution should be given to the child or young person:
+- (b) recommend that a formal Police caution should be given to the child or young person:
 - (c) recommend that an application for a declaration under [section 67](#DLM150051) should be made in respect of the child:
 - (d) recommend appropriate penalties that might be imposed on the young person:
 - (e) recommend that the child or young person make reparation to any victim of the offence.
@@ -5837,7 +5980,7 @@ A family group conference convened under [section 247](#DLM152971) shall have su
 
 #### 261 Family group conference may make decisions, recommendations, and plans relating to care or protection of child or young person
 
-(1) Where any family group conference convened under this Part considers that the child or young person in respect of whom that conference is held is in need of care or protection (within the meaning of [section 14](#DLM149457)), that conference may, with the prior agreement of a Care and Protection Co-ordinator, make or formulate such decisions, recommendations, and plans as it considers necessary or desirable in relation to the care or protection of the child or young person.
+(1) Where any family group conference convened under this Part considers that the child or young person in respect of whom that conference is held is in need of care or protection (within the meaning of [section 14](#DLM149457)), that conference may, with the prior agreement of a care and protection co-ordinator, make or formulate such decisions, recommendations, and plans as it considers necessary or desirable in relation to the care or protection of the child or young person.
 
 (2) Every such decision, recommendation, or plan shall be deemed to have been made or formulated pursuant to [section 29](#DLM149489), and the provisions of [sections 30 to 38](#DLM149490) shall apply, so far as applicable and with all necessary modifications, with respect to the decision, recommendation, or plan.
 
@@ -5845,15 +5988,15 @@ A family group conference convened under [section 247](#DLM152971) shall have su
 
 <a id="DLM153403"></a>
 
-#### 262 Youth Justice Co-ordinator to make record of decisions, recommendations, and plans of family group conference
+#### 262 Youth justice co-ordinator to make record of decisions, recommendations, and plans of family group conference
 
-Every Youth Justice Co-ordinator who convenes a family group conference shall cause to be made a written record of the details of the decisions and recommendations made, and the plans formulated, by that conference pursuant to [section 260](#DLM153401) or [section 261](#DLM153402).
+Every youth justice co-ordinator who convenes a family group conference shall cause to be made a written record of the details of the decisions and recommendations made, and the plans formulated, by that conference pursuant to [section 260](#DLM153401) or [section 261](#DLM153402).
 
 <a id="DLM153404"></a>
 
-#### 263 Youth Justice Co-ordinator to seek agreement to decisions, recommendations, and plans of family group conference
+#### 263 Youth justice co-ordinator to seek agreement to decisions, recommendations, and plans of family group conference
 
-(1) Where a family group conference makes any decision or recommendation, or formulates any plan, pursuant to [section 260](#DLM153401) or subsection (4), the Youth Justice Co-ordinator who convened that conference shall—
+(1) Where a family group conference makes any decision or recommendation, or formulates any plan, pursuant to [section 260](#DLM153401) or subsection (4), the youth justice co-ordinator who convened that conference shall—
 
 - (a) where the conference was convened under [section 247(a)](#DLM152971) on the basis of a report from an enforcement officer,—
   - (i) communicate that decision, recommendation, or plan to that enforcement officer (or any person acting for that enforcement officer), and to every person who will be directly involved in the implementation of the decision, recommendation, or plan; and
@@ -5861,11 +6004,11 @@ Every Youth Justice Co-ordinator who convenes a family group conference shall ca
 - (b) where the conference was convened under [section 247(b)](#DLM152971) or (d) or (e),—
   - (i) communicate that decision, recommendation, or plan to the informant or intended informant in the proceedings for the offence or alleged offence to which the conference relates (or to any person acting for that informant or intended informant), and to every person who will be directly involved in the implementation of the decision, recommendation, or plan; and
   - (ii) seek the agreement of that person, and of every other person to whom that decision, recommendation, or plan is communicated pursuant to subparagraph (i), to that decision, recommendation, or plan:
-- (c) where the conference was convened under [section 247(c)](#DLM152971), communicate that decision, recommendation, or plan to the Court.
+- (c) where the conference was convened under [section 247(c)](#DLM152971), communicate that decision, recommendation, or plan to the court.
 
-(2) Where, pursuant to paragraph (a)(i) or paragraph (b)(i) of subsection (1), a Youth Justice Co-ordinator meets with any person for the purpose of communicating to that person any decision, recommendation, or plan made or formulated by a family group conference, the Youth Justice Co-ordinator may be accompanied by a person nominated by that family group conference.
+(2) Where, pursuant to paragraph (a)(i) or paragraph (b)(i) of subsection (1), a youth justice co-ordinator meets with any person for the purpose of communicating to that person any decision, recommendation, or plan made or formulated by a family group conference, the youth justice co-ordinator may be accompanied by a person nominated by that family group conference.
 
-(3) Where a Youth Justice Co-ordinator is unable to secure agreement, under subsection (1), to a decision, recommendation, or plan made or formulated by a family group conference, the Youth Justice Co-ordinator may reconvene that conference for the purpose of enabling that conference to reconsider that decision, recommendation, or plan.
+(3) Where a youth justice co-ordinator is unable to secure agreement, under subsection (1), to a decision, recommendation, or plan made or formulated by a family group conference, the youth justice co-ordinator may reconvene that conference for the purpose of enabling that conference to reconsider that decision, recommendation, or plan.
 
 (4) Any family group conference reconvened under subsection (3) may confirm, rescind, or modify its previous decision, recommendation, or plan, or rescind its previous decision, recommendation, or plan and make or formulate a new decision, recommendation, or plan.
 
@@ -5878,32 +6021,32 @@ Every Youth Justice Co-ordinator who convenes a family group conference shall ca
 (1) Where—
 
 - (a) the members of a family group conference are unable to agree on what decisions, recommendations, or plans should be made in relation to the child or young person in respect of whom the conference was convened; or
-- (b) a Youth Justice Co-ordinator is unable to secure agreement under [section 263](#DLM153404) to the decisions, recommendations, and plans made or formulated by a family group conference,—
+- (b) a youth justice co-ordinator is unable to secure agreement under [section 263](#DLM153404) to the decisions, recommendations, and plans made or formulated by a family group conference,—
 
-the Youth Justice Co-ordinator who convened the conference shall—
+the youth justice co-ordinator who convened the conference shall—
 
 - (c) adjourn the proceedings of the family group conference; and
 - (d) where the conference was convened under [section 247(a)](#DLM152971) or (b), report the matter to the appropriate enforcement agency; and
-- (e) where the conference was convened under [section 247(d)](#DLM152971) or (e), report the matter to the Court.
+- (e) where the conference was convened under [section 247(d)](#DLM152971) or (e), report the matter to the court.
 
-(2) Where a Youth Justice Co-ordinator makes a report under subsection (1)(d) to an enforcement agency, any enforcement officer may take such action under this Act as that officer considers appropriate.
+(2) Where a youth justice co-ordinator makes a report under subsection (1)(d) to an enforcement agency, any enforcement officer may take such action under this Act as that officer considers appropriate.
 
 <a id="DLM153406"></a>
 
 #### 265 Records of decisions, recommendations, and plans of family group conference to be made available to interested persons
 
-(1) Every Youth Justice Co-ordinator who convenes a family group conference shall ensure that a copy of every record made pursuant to [section 262](#DLM153403) in relation to that conference is given or sent to—
+(1) Every youth justice co-ordinator who convenes a family group conference shall ensure that a copy of every record made pursuant to [section 262](#DLM153403) in relation to that conference is given or sent to—
 
 - (a) the child or young person in respect of whom the conference was convened; and
 - (b) every person who is a parent or guardian of that child or young person or has the care of that child or young person; and
-- (c) any barrister or solicitor, Youth Advocate, or lay advocate representing the child or young person; and
+- (c) any barrister or solicitor, youth advocate, or lay advocate representing the child or young person; and
 - (d) the informant or intended informant in the proceedings for the offence or alleged offence in respect of which the conference was held; and
 - (e) if the informant or intended informant in those proceedings is not an enforcement officer acting in that capacity, the appropriate enforcement agency; and
 - (f) any victim of the offence or alleged offence in respect of which the conference was held; and
 - (g) any other person who is or will be directly affected by any decision, recommendation, or plan detailed in that record; and
-- (h) where there is an appropriate Iwi Social Service or Cultural Social Service with respect to the child or young person, that Social Service.
+- (h) where there is an appropriate iwi social service or cultural social service with respect to the child or young person, that social service.
 
-(2) Where the child or young person is the subject of proceedings under this Part or [Part 2](#DLM149452), a copy of the record made pursuant to [section 262](#DLM153403) shall be made available to the Court that is hearing those proceedings.
+(2) Where the child or young person is the subject of proceedings under this Part or [Part 2](#DLM149452), a copy of the record made pursuant to [section 262](#DLM153403) shall be made available to the court that is hearing those proceedings.
 
 <details><summary>Amendment history</summary>
 
@@ -5915,14 +6058,14 @@ the Youth Justice Co-ordinator who convened the conference shall—
 
 #### 266 Department to maintain records of proceedings of family group conferences
 
-(1) Every written record made pursuant to [section 262](#DLM153403) in relation to a family group conference shall be kept at the Office of the Department that is nearest to where the conference is held.
+(1) Every written record made pursuant to [section 262](#DLM153403) in relation to a family group conference shall be kept at the office of the department that is nearest to where the conference is held.
 
 (2) The following persons shall have access to any such record:
 
 - (a) any person who is required, by [section 265](#DLM153406), to be sent a copy of that record:
-- (b) any Youth Justice Co-ordinator:
-- (c) any Social Worker:
-- (d) any other person who, in the opinion of a Youth Justice Co-ordinator, has a genuine and proper interest in the matter.
+- (b) any youth justice co-ordinator:
+- (c) any social worker:
+- (d) any other person who, in the opinion of a youth justice co-ordinator, has a genuine and proper interest in the matter.
 
 (3) Nothing in this section limits or affects the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
 
@@ -5956,7 +6099,7 @@ unless it is clearly impracticable or clearly inconsistent with the principles s
 
 the chief executive shall consider that decision, recommendation, or plan, and, unless it is clearly impracticable or clearly inconsistent with the principles set out in [sections 5](#DLM149440) and [208](#DLM152193), shall give effect to that decision, recommendation, or plan by the provision of such services and resources, and the taking of such action and steps, as are necessary and appropriate in the circumstances of the particular case.
 
-(2) Where the chief executive considers that it is clearly impracticable or clearly inconsistent with the principles set out in [sections 5](#DLM149440) and [208](#DLM152193) to give effect to any decision, recommendation, or plan made or formulated by a family group conference, the chief executive shall notify that fact to a Youth Justice Co-ordinator, who may reconvene the family group conference for the purpose of considering whether to make or formulate any other decision, recommendation, or plan.
+(2) Where the chief executive considers that it is clearly impracticable or clearly inconsistent with the principles set out in [sections 5](#DLM149440) and [208](#DLM152193) to give effect to any decision, recommendation, or plan made or formulated by a family group conference, the chief executive shall notify that fact to a youth justice co-ordinator, who may reconvene the family group conference for the purpose of considering whether to make or formulate any other decision, recommendation, or plan.
 
 (3) [Sections 250 to 269](#DLM152977) shall apply, with all necessary modifications, with respect to every family group conference reconvened under subsection (2).
 
@@ -5986,7 +6129,7 @@ The chief executive may, from time to time, make such grants or provide such fin
 
 #### 270 Family group conference may reconvene to review its decisions, recommendations, and plans
 
-(1) Where any decision, recommendation, or plan is made or formulated by a family group conference pursuant to this Part, a Youth Justice Co-ordinator may from time to time, at that Co-ordinator's own motion or at the request of at least 2 members of that conference, reconvene that conference for the purpose of reviewing that decision, recommendation, or plan.
+(1) Where any decision, recommendation, or plan is made or formulated by a family group conference pursuant to this Part, a youth justice co-ordinator may from time to time, at that co-ordinator's own motion or at the request of at least 2 members of that conference, reconvene that conference for the purpose of reviewing that decision, recommendation, or plan.
 
 (2) [Sections 250 to 269](#DLM152977) shall apply, with all necessary modifications, with respect to every family group conference reconvened under this section.
 
@@ -6004,7 +6147,7 @@ The chief executive may, from time to time, make such grants or provide such fin
 
 (1) Where any child who is of or over the age of 10 years is alleged to have committed an offence (other than murder or manslaughter) proceedings shall not be commenced against the child under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
 
-(2) Where any child who is of or over the age of 10 years is charged with murder or manslaughter the preliminary hearing of the charge shall, subject to [section 274](#DLM153420) , take place before a Youth Court and the provisions of this Act (other than [sections 275](#DLM153422) and [276](#DLM153423)) shall apply accordingly as if that child were a young person.
+(2) Where any child who is of or over the age of 10 years is charged with murder or manslaughter the committal process for the charge shall, subject to [section 274](#DLM153420), take place before a Youth Court and the provisions of this Act (other than [sections 275](#DLM153422) and [276](#DLM153423)) shall apply accordingly as if that child were a young person.
 
 (3) Any young person charged with an offence other than—
 
@@ -6014,17 +6157,24 @@ The chief executive may, from time to time, make such grants or provide such fin
 
 shall be brought before a Youth Court to be dealt with in accordance with the provisions of this Act irrespective of whether the offence is punishable on summary conviction or on indictment.
 
-(4) Where a young person is charged with murder or manslaughter the preliminary hearing of the charge shall, subject to [section 274](#DLM153420), take place before a Youth Court.
+(4) Where a young person is charged with murder or manslaughter the committal process for the charge shall, subject to [section 274](#DLM153420), take place before a Youth Court.
 
 (5) Notwithstanding subsection (3)(c), where a young person is charged with a traffic offence not punishable by imprisonment, a Youth Court shall hear and determine the information for that offence if—
 
 - (a) the young person is charged with any other offence, being an offence in respect of which the young person is required to be brought before a Youth Court to be dealt with; and
 - (b) both offences arise out of the same event or series of events; and
-- (c) the Court considers—
+- (c) the court considers—
   - (i) that it is desirable that the charges be heard together; or
   - (ii) that the charges can be conveniently heard together.
 
-1974 No 72 s 25(2)-(4); 1977 No 126 s 5
+1974 No 72 s 25(2)–(4); 1977 No 126 s 5
+
+<details><summary>Amendment history</summary>
+
+- Section 272(2): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 272(4): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
 
 <a id="DLM153419"></a>
 
@@ -6033,7 +6183,7 @@ shall be brought before a Youth Court to be dealt with in accordance with the pr
 Where a young person is charged with a summary offence or an indictable offence (other than a purely indictable offence), a Youth Court shall, subject to [section 272](#DLM153418), hear and determine the information unless—
 
 - (a) the offence is punishable by imprisonment for a term exceeding 3 months and the young person elects trial by jury under [section 66](../1957/87-summary-proceedings-act-1957.md#DLM311786) of the Summary Proceedings Act 1957; or
-- (b) the Court discharges the information under [section 282](#DLM153435).
+- (b) the court discharges the information under [section 282](#DLM153435).
 
 1974 No 72 s 34(1)
 
@@ -6048,13 +6198,14 @@ Where a young person is charged with a summary offence or an indictable offence 
 
 (2) Subject to [sections 275](#DLM153422) and [276](#DLM153423), where this section applies,—
 
-- (a) the preliminary hearing shall take place in accordance with [Part 5](../1957/87-summary-proceedings-act-1957.md#DLM313128) of the Summary Proceedings Act 1957, except that the hearing shall take place in a Youth Court which for that purpose shall have all the powers of a District Court and which shall be presided over by a Youth Court Judge or, in the absence of a Youth Court Judge, by a District Court Judge or by 2 or more Justices or by one or more Community Magistrates; and
+- (a) the committal proceedings must take place in accordance with [Part 5](../1957/87-summary-proceedings-act-1957.md#DLM313128) of the Summary Proceedings Act 1957, except that the committal proceedings, (including the standard committal, or committal hearing (if required)) shall take place in a Youth Court which for that purpose shall have all the powers of a District Court and which shall be presided over by a Youth Court Judge or, in the absence of a Youth Court Judge, by a District Court Judge or by 2 or more Justices or by one or more Community Magistrates or, in the case of a standard committal, by a Registrar; and
 - (b) [sections 329](#DLM154045) and [438](#DLM155054), and not [section 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, shall apply in respect of the proceedings.
 
 1974 No 72 s 34(2)(a), (b)
 
 <details><summary>Amendment history</summary>
 
+- Section 274(2)(a): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 274(2)(a): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 
 </details>
@@ -6063,17 +6214,30 @@ Where a young person is charged with a summary offence or an indictable offence 
 
 #### 275 Young person may forego right to jury trial and elect to have proceedings determined by Youth Court
 
-(1) Where [section 274](#DLM153420) applies and the offence is not murder or manslaughter, if, when all the evidence has been given, the Youth Court is of the opinion that the evidence adduced by the informant is sufficient to put the young person on trial for the offence, the Youth Court may give the young person an opportunity of foregoing the right to trial by jury and of electing to have the information heard and determined in a Youth Court by a Youth Court Judge.
+(1) Where [section 274](#DLM153420) applies and the offence is not murder or manslaughter, if the Youth Court proposes to, or is to, commit the young person for trial for the offence, the Youth Court may give the young person an opportunity of forgoing the right to trial by jury and of electing to have the information heard and determined in a Youth Court by a Youth Court Judge.
 
-(2) If the young person accepts the opportunity given under subsection (1) of this section and elects to have the information so heard and determined, the Youth Court shall have jurisdiction to hear and determine the information and otherwise deal with the young person in accordance with this Act.
+(1A) For the purposes of determining whether to exercise the power conferred by subsection (1), despite [section 177](../1957/87-summary-proceedings-act-1957.md#DLM313594) of the Summary Proceedings Act 1957, the Youth Court—
+
+- (a) must consider the evidence produced by the prosecution for the purposes of the standard committal or committal hearing of the young person:
+- (b) must allow the prosecutor and the young person to make oral or written submissions as to whether the young person should be given the opportunity referred to in subsection (1):
+- (c) without limiting any other power of the court to adjourn proceedings, may adjourn the committal proceedings for a hearing at which the prosecutor and the young person may make those submissions.
+
+(2) If the young person accepts the opportunity given under subsection (1) and elects to have the information so heard and determined, the Youth Court shall have jurisdiction to hear and determine the information and otherwise deal with the young person in accordance with this Act.
 
 1974 No 72 s 34(2)(c), (d); 1982 No 135 s 8
+
+<details><summary>Amendment history</summary>
+
+- Section 275(1): substituted, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 275(1A): inserted, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+
+</details>
 
 <a id="DLM153423"></a>
 
 #### 276 Young person may plead guilty and elect to be dealt with by Youth Court
 
-(1) Where [section 274](#DLM153420) applies and the offence is not murder or manslaughter, if, before the evidence has been given or while the evidence is being given or after all the evidence has been given, the young person indicates to the Court that the young person desires to plead guilty to the offence, the Court may give the young person an opportunity of foregoing the right to trial by jury and of electing to be dealt with in a Youth Court by a Youth Court Judge.
+(1) Where [section 274](#DLM153420) applies and the offence is not murder or manslaughter, if, before the evidence has been given or while the evidence is being given or after all the evidence has been given, the young person indicates to the court that the young person desires to plead guilty to the offence, the court may give the young person an opportunity of foregoing the right to trial by jury and of electing to be dealt with in a Youth Court by a Youth Court Judge.
 
 (2) If the young person accepts the opportunity given under subsection (1) and elects to be so dealt with, the Youth Court shall have jurisdiction to deal with the young person in accordance with this Act.
 
@@ -6083,7 +6247,7 @@ Where a young person is charged with a summary offence or an indictable offence 
 
 #### 277 Provisions applicable where young person charged jointly with person who is not a young person
 
-(1) In any case where an information is laid charging a young person with any offence jointly with any other person or persons, the provisions of subsections (2) to (5) shall apply if one or more of the persons jointly charged is not a young person within the meaning of this Act.
+(1) In any case where an information is laid charging a young person with any offence jointly with any other person or persons, the provisions of subsections (2) to (5) shall apply if 1 or more of the persons jointly charged is not a young person within the meaning of this Act.
 
 (2) In any case to which subsection (1) applies, the information shall be submitted for the consideration of a Youth Court Judge, and the Youth Court Judge shall direct that the proceedings be heard in the Youth Court or elsewhere as the Youth Court Judge thinks fit.
 
@@ -6096,24 +6260,25 @@ Where a young person is charged with a summary offence or an indictable offence 
 - (a) any sentence imposed or order made shall be one that could have been imposed or made if that accused person had been convicted following a summary hearing in a District Court; and
 - (b) that accused person shall for all purposes, including [section 71(2)](../1957/87-summary-proceedings-act-1957.md#DLM311813) of the Summary Proceedings Act 1957, be deemed to have been convicted in a District Court.
 
-1974 No 72 s 34(3)-(7)
+1974 No 72 s 34(3)–(7)
 
 <a id="DLM153425"></a>
 
 #### 278 Parent or guardian may be summoned to appear when young person charged with offence
 
-(1) Any Youth Court Judge or District Court Judge or Justice or Community Magistrate or Registrar (not being a member of the police) may, where an information is laid against a young person in respect of any offence, issue a summons to any parent, guardian, or person for the time being having the care of the young person, requiring that parent or guardian or person to appear before a Youth Court at a time to be named in the summons.
+(1) Any Youth Court Judge or District Court Judge or Justice or Community Magistrate or Registrar (not being a constable) may, where an information is laid against a young person in respect of any offence, issue a summons to any parent, guardian, or person for the time being having the care of the young person, requiring that parent or guardian or person to appear before a Youth Court at a time to be named in the summons.
 
 (2) At the hearing of the proceedings in respect of the offence any such parent or guardian or other person may be examined in respect of any matter relating to the proceedings.
 
 (3) Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, being required to appear before a Youth Court under this section, refuses or fails, without reasonable excuse, so to appear.
 
-(4) In any case where a person does not appear in answer to a summons that has been served under this section, a Youth Court Judge or District Court Judge may direct the issue of a warrant to arrest that person and bring that person before the Court.
+(4) In any case where a person does not appear in answer to a summons that has been served under this section, a Youth Court Judge or District Court Judge may direct the issue of a warrant to arrest that person and bring that person before the court.
 
 1974 No 72 s 39
 
 <details><summary>Amendment history</summary>
 
+- Section 278(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 278(1): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 
 </details>
@@ -6122,18 +6287,18 @@ Where a young person is charged with a summary offence or an indictable offence 
 
 #### 279 Court to consider recommendations of family group conference
 
-Where, in any proceedings under this Part in respect of any information laid against a young person for an offence, a family group conference has been held under [section 247(b)](#DLM152971) or (d) in respect of that offence, the Court shall, before hearing that information, consider any decision, recommendation, or plan made or formulated by the family group conference in relation to that offence.
+Where, in any proceedings under this Part in respect of any information laid against a young person for an offence, a family group conference has been held under [section 247(b)](#DLM152971) or (d) in respect of that offence, the court shall, before hearing that information, consider any decision, recommendation, or plan made or formulated by the family group conference in relation to that offence.
 
 <a id="DLM153428"></a>
 
-#### 280 Court may refer case to Care and Protection Co-ordinator to determine whether matter should be dealt with under Part 2
+#### 280 Court may refer case to care and protection co-ordinator to determine whether matter should be dealt with under Part 2
 
-(1) If, at any stage of the hearing of any proceedings under this Part in respect of a young person, it appears to the Court that the young person may be in need of care or protection (as defined in [section 14](#DLM149457)), the Court may—
+(1) If, at any stage of the hearing of any proceedings under this Part in respect of a young person, it appears to the court that the young person may be in need of care or protection (as defined in [section 14](#DLM149457)), the court may—
 
-- (a) refer the matter to a Care and Protection Co-ordinator under [section 19(1)(b)](#DLM149473); and
+- (a) refer the matter to a care and protection co-ordinator under [section 19(1)(b)](#DLM149473); and
 - (b) adjourn the proceedings pending the outcome of that reference, and if an application for a declaration under [section 67](#DLM150051) is made in respect of the young person, may adjourn the proceedings until that application is determined.
 
-(2) Where any proceedings in respect of any information laid against a young person for an offence are adjourned pursuant to subsection (1), the Court may, at any time, discharge the information under [section 282](#DLM153435).
+(2) Where any proceedings in respect of any information laid against a young person for an offence are adjourned pursuant to subsection (1), the court may, at any time, discharge the information under [section 282](#DLM153435).
 
 ### Disposal of proceedings in Youth Court
 
@@ -6141,16 +6306,16 @@ Where, in any proceedings under this Part in respect of any information laid aga
 
 #### 281 Court not to make orders unless family group conference held
 
-(1) Subject to [section 248](#DLM152972), where a charge against a young person is proved before a Youth Court, the Court shall not make any order under [section 282](#DLM153435) or [section 283](#DLM153436) unless a family group conference has had an opportunity to consider ways in which the Court might deal with the young person in relation to the charge.
+(1) Subject to [section 248](#DLM152972), where a charge against a young person is proved before a Youth Court, the court shall not make any order under [section 282](#DLM153435) or [section 283](#DLM153436) unless a family group conference has had an opportunity to consider ways in which the court might deal with the young person in relation to the charge.
 
 (2) A Youth Court shall not—
 
-- (a) where a young person appears before the Court on a summons issued under [section 295](#DLM153471), exercise any of the powers conferred on it by subsection (2); or
-- (b) where the Court cancels a community work order pursuant to [section 299](#DLM153480) or [section 300](#DLM153481), substitute any other order in place of that community work order; or
-- (c) where the Court cancels a supervision order or a supervision with activity order pursuant to [section 309](#DLM154000), substitute any other order in place of that order; or
-- (d) where the Court cancels a supervision with residence order pursuant to [section 316](#DLM154016), substitute any other order in place of that order,—
+- (a) where a young person appears before the court on a summons issued under [section 295](#DLM153471), exercise any of the powers conferred on it by subsection (2) of that section; or
+- (b) where the court cancels a community work order pursuant to [section 299](#DLM153480) or [section 300](#DLM153481), substitute any other order in place of that community work order; or
+- (c) where the court cancels a supervision order or a supervision with activity order pursuant to [section 309](#DLM154000), substitute any other order in place of that order; or
+- (d) where the court cancels a supervision with residence order pursuant to [section 316](#DLM154016), substitute any other order in place of that order,—
 
-unless a family group conference has first been convened to consider the matter, and for that purpose the Court shall direct a Youth Justice Co-ordinator to convene a family group conference in relation to the matter not later than 14 days after the date on which that direction is given.
+unless a family group conference has first been convened to consider the matter, and for that purpose the court shall direct a youth justice co-ordinator to convene a family group conference in relation to the matter not later than 14 days after the date on which that direction is given.
 
 (3) The provisions of [sections 250 to 269](#DLM152977) (other than [section 259](#DLM153400)) shall apply, so far as applicable and with all necessary modifications, to every family group conference directed to be convened pursuant to subsection (2).
 
@@ -6158,7 +6323,7 @@ unless a family group conference has first been convened to consider the matter,
 
 #### 281A Court to consider whether family group conference should be held
 
-Where, in respect of any offence, the holding of a family group conference has been waived pursuant to [section 248](#DLM152972), the Court shall,—
+Where, in respect of any offence, the holding of a family group conference has been waived pursuant to [section 248](#DLM152972), the court shall,—
 
 - (a) before hearing the information for that offence; or
 - (b) before making any order or exercising any power in any proceedings relating to or arising out of that offence, in any case where subsection (1) or subsection (2) of [section 281](#DLM153430) would otherwise require a family group conference to have been held in relation to the matter,—
@@ -6175,7 +6340,7 @@ as the case may be, consider whether or not a family group conference should nev
 
 #### 281B Court may direct holding of family group conference at any time
 
-(1) If, at any stage of the hearing of any proceedings under this Part, it appears to the Court that it is necessary or desirable for a family group conference to be held in relation to any matter relating to the young person to whom the proceedings relate, the Court may direct a Youth Justice Co-ordinator to convene a family group conference for the purpose of considering such matters relating to the young person as the Court directs, and may adjourn the proceedings until the conference has been held.
+(1) If, at any stage of the hearing of any proceedings under this Part, it appears to the court that it is necessary or desirable for a family group conference to be held in relation to any matter relating to the young person to whom the proceedings relate, the court may direct a youth justice co-ordinator to convene a family group conference for the purpose of considering such matters relating to the young person as the court directs, and may adjourn the proceedings until the conference has been held.
 
 (2) The provisions of [sections 250 to 269](#DLM152977) shall apply with all necessary modifications with respect to the convening of a family group conference for the purposes of this section.
 
@@ -6187,28 +6352,28 @@ as the case may be, consider whether or not a family group conference should nev
 
 <a id="DLM153435"></a>
 
-#### 282 Power of Court to discharge information
+#### 282 Power of court to discharge information
 
 (1) Where an information is laid charging a young person with a summary offence or with an indictable offence (other than a purely indictable offence), a Youth Court, after inquiry into the circumstances of the case, may discharge the information.
 
 (2) An information discharged under subsection (1) shall be deemed never to have been laid.
 
-(3) The Court discharging any information under this section may, if it is satisfied that the charge is proved against the young person, make an order under any of the provisions of paragraphs (e) to (j) of [section 283](#DLM153436).
+(3) The court discharging any information under this section may, if it is satisfied that the charge is proved against the young person, make an order under any of the provisions of paragraphs (e) to (j) of [section 283](#DLM153436).
 
 1974 No 72 s 35
 
 <a id="DLM153436"></a>
 
-#### 283 Orders of the Court
+#### 283 Orders of the court
 
-Where a charge against a young person is proved before a Youth Court, the Court may, subject to [sections 284 to 290](#DLM153441), do one or more of the following:
+Where a charge against a young person is proved before a Youth Court, the court may, subject to [sections 284 to 290](#DLM153441), do 1 or more of the following:
 
 - (a) discharge the young person from the proceedings without further order or penalty:
 - (b) admonish the young person:
-- (c) order that the young person come before the Court, if called upon within 12 months after the making of the order, so that the Court may take further action under this section:
+- (c) order that the young person come before the court, if called upon within 12 months after the making of the order, so that the court may take further action under this section:
 - (d) impose such fine as could have been imposed by a District Court if the young person were an adult and had been convicted of the offence following a summary hearing in a District Court, and exercise any of the powers conferred on a District Court by [sections 81](../1957/87-summary-proceedings-act-1957.md#DLM311883) and [83](../1957/87-summary-proceedings-act-1957.md#DLM311891) of the Summary Proceedings Act 1957 (other than the power to impose a period of imprisonment in default of payment):
 - (e) order the young person or, in the case of a young person who is under the age of 16 years, any parent or guardian of the young person, to pay a sum towards the cost of the prosecution:
-- (f) where the Court is satisfied that any person (other than the young person) suffered—
+- (f) where the court is satisfied that any person (other than the young person) suffered—
   - (i) any emotional harm; or
   - (ii) any loss of or damage to property—
 
@@ -6217,7 +6382,7 @@ Where a charge against a young person is proved before a Youth Court, the Court 
 - (g) order the young person or, in the case of a young person who is under the age of 16 years, any parent or guardian of the young person, to make restitution in accordance with [section 404](../1961/43-crimes-act-1961.md#DLM332179) of the Crimes Act 1961:
 - (h) make an order for the forfeiture of property to the Crown in any case where the forfeiture of that property would have been obligatory or could have been ordered under any enactment applicable to the offence if the young person were an adult and had been convicted of that offence by a District Court:
 - (i) make an order under [section 293A](#DLM153459):
-- (j) make any order that could have been made by a court other than a Youth Court under [section 128](../2002/9-sentencing-act-2002.md#DLM136850) or [section 129](../2002/9-sentencing-act-2002.md#DLM136853) of the Sentencing Act 2002 (which relate to confiscation of motor vehicles) if the young person were an adult and had been convicted of the offence in a court other than a Youth Court, and if the Court makes such an order, [section 128](../2002/9-sentencing-act-2002.md#DLM136850) or [section 129](../2002/9-sentencing-act-2002.md#DLM136853), as the case may be, and [sections 127](../2002/9-sentencing-act-2002.md#DLM136837), and [130 to 142](../2002/9-sentencing-act-2002.md#DLM136859) of that Act apply accordingly:
+- (j) make any order that could have been made by a court other than a Youth Court under [section 128](../2002/9-sentencing-act-2002.md#DLM136850) or [section 129](../2002/9-sentencing-act-2002.md#DLM136853) of the Sentencing Act 2002 (which relate to confiscation of motor vehicles) if the young person were an adult and had been convicted of the offence in a court other than a Youth Court, and if the court makes such an order, [section 128](../2002/9-sentencing-act-2002.md#DLM136850) or [section 129](../2002/9-sentencing-act-2002.md#DLM136853), as the case may be, and [sections 127](../2002/9-sentencing-act-2002.md#DLM136837), and [130 to 142](../2002/9-sentencing-act-2002.md#DLM136859) of that Act apply accordingly:
 - (k) make an order placing the young person under the supervision of the chief executive or such person or organisation as may be specified in the order for a period not exceeding 6 months:
 - (l) make a community work order under [section 298](#DLM153478):
 - (m) make a supervision with activity order under [section 307](#DLM153497):
@@ -6239,10 +6404,10 @@ Where a charge against a young person is proved before a Youth Court, the Court 
 
 #### 284 Factors to be taken into account on sentencing
 
-(1) In deciding whether to make any order under [section 283](#DLM153436) in respect of any young person, the Court shall have regard to the following matters:
+(1) In deciding whether to make any order under [section 283](#DLM153436) in respect of any young person, the court shall have regard to the following matters:
 
 - (a) the nature and circumstances of the offence proved to have been committed by the young person and the young person's involvement in that offence:
-- (b) the personal history, social circumstances, and personal characteristics of the young person, so far as those matters are relevant to the offence and any order that the Court is empowered to make in respect of it:
+- (b) the personal history, social circumstances, and personal characteristics of the young person, so far as those matters are relevant to the offence and any order that the court is empowered to make in respect of it:
 - (c) the attitude of the young person towards the offence:
 - (d) the response of the young person's family, whanau, or family group to—
   - (i) the offending by that young person; and
@@ -6252,21 +6417,21 @@ Where a charge against a young person is proved before a Youth Court, the Court 
 - (g) any previous offence proved to have been committed by the young person (not being an offence in respect of which an order has been made under [section 282](#DLM153435) or section 35 of the Children and Young Persons Act 1974), any penalty imposed or order made in relation to that offence, and the effect on the young person of the penalty or order:
 - (h) any decision, recommendation, or plan made or formulated by a family group conference.
 
-(2) The Court shall not make an order under any of paragraphs (k) to (o) of [section 283](#DLM153436) merely because the Court considers that the young person is in need of care or protection (as defined in [section 14](#DLM149457)).
+(2) The court shall not make an order under any of paragraphs (k) to (o) of [section 283](#DLM153436) merely because the court considers that the young person is in need of care or protection (as defined in [section 14](#DLM149457)).
 
 <a id="DLM153442"></a>
 
-#### 285 Restrictions on power of Court to make certain orders under section 283
+#### 285 Restrictions on power of court to make certain orders under section 283
 
-(1) The Court shall not make an order under paragraph (c) of [section 283](#DLM153436) in any case where it makes an order under paragraph (k) or paragraph (m) or paragraph (n) of that section.
+(1) The court shall not make an order under paragraph (c) of [section 283](#DLM153436) in any case where it makes an order under paragraph (k) or paragraph (m) or paragraph (n) of that section.
 
-(2) The Court shall not impose a fine under paragraph (d) of [section 283](#DLM153436) unless it is satisfied that the young person on whom the fine is imposed has the capacity to pay the fine within a period of 12 months from the date on which the fine is imposed.
+(2) The court shall not impose a fine under paragraph (d) of [section 283](#DLM153436) unless it is satisfied that the young person on whom the fine is imposed has the capacity to pay the fine within a period of 12 months from the date on which the fine is imposed.
 
 (3) No orders shall be made under paragraph (f) or paragraph (g) of [section 283](#DLM153436) against the chief executive or any other person who has been appointed to be a guardian of a young person under [section 110](#DLM150441).
 
-(4) Where the Court exercises in respect of any young person the power conferred by paragraph (o) of [section 283](#DLM153436), it shall not exercise in respect of that young person any of its powers under paragraph (a) or paragraphs (c) to (n) of that section.
+(4) Where the court exercises in respect of any young person the power conferred by paragraph (o) of [section 283](#DLM153436), it shall not exercise in respect of that young person any of its powers under paragraph (a) or paragraphs (c) to (n) of that section.
 
-(5) The Court shall not make an order under paragraph (l) or paragraph (m) or paragraph (n) of [section 283](#DLM153436) if that order would be concurrent with, or cumulative on,—
+(5) The court shall not make an order under paragraph (l) or paragraph (m) or paragraph (n) of [section 283](#DLM153436) if that order would be concurrent with, or cumulative on,—
 
 - (a) any other order made under any of those paragraphs; or
 - (b) any community-based sentence (as that term is defined in [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002; or
@@ -6277,12 +6442,12 @@ unless that other order or that sentence will expire not later than 14 days afte
 
 (6) Where—
 
-- (a) but for the provisions of paragraph (b), (ba), or (c) of subsection (5), the Court would have made an order under paragraph (l) or paragraph (m) or paragraph (n) of [section 283](#DLM153436); and
-- (b) the Court considers that it would not be appropriate to make an order under any of paragraphs (a) to (k) of that section as an alternative to such an order,—
+- (a) but for the provisions of paragraph (b), (ba), or (c) of subsection (5), the court would have made an order under paragraph (l) or paragraph (m) or paragraph (n) of [section 283](#DLM153436); and
+- (b) the court considers that it would not be appropriate to make an order under any of paragraphs (a) to (k) of that section as an alternative to such an order,—
 
-notwithstanding anything in [section 290](#DLM153451) the Court may, if the young person is of or over the age of 15 years, make an order under [section 283(o)](#DLM153436).
+notwithstanding anything in [section 290](#DLM153451) the court may, if the young person is of or over the age of 15 years, make an order under [section 283(o)](#DLM153436).
 
-1974 No 72 s 36(1) (proviso), (4); 1977 No 126 s 10(3)(a)
+1974 No 72 s 36(1) proviso, (4); 1977 No 126 s 10(3)(a)
 
 <details><summary>Amendment history</summary>
 
@@ -6318,7 +6483,7 @@ Any sum ordered to be paid pursuant to [section 283(f)](#DLM153436) in respect o
 
 #### 288 Order not to be made in respect of parent or guardian unless given opportunity to be heard
 
-No order shall be made under [section 283](#DLM153436) in respect of the parent or guardian of any young person unless that parent or guardian has been informed by the Court of the proposal to make the order and has been given an opportunity to make representations to the Court.
+No order shall be made under [section 283](#DLM153436) in respect of the parent or guardian of any young person unless that parent or guardian has been informed by the court of the proposal to make the order and has been given an opportunity to make representations to the court.
 
 1974 No 72 s 36(5)
 
@@ -6326,7 +6491,7 @@ No order shall be made under [section 283](#DLM153436) in respect of the parent 
 
 #### 289 Restriction on imposition of supervision with activity order
 
-The Court shall not make an order under paragraph (m) of [section 283](#DLM153436) unless the nature and circumstances of the offence are such that, but for the availability of that order, the Court would have considered making an order under paragraph (n) of that section.
+The court shall not make an order under paragraph (m) of [section 283](#DLM153436) unless the nature and circumstances of the offence are such that, but for the availability of that order, the court would have considered making an order under paragraph (n) of that section.
 
 <a id="DLM153451"></a>
 
@@ -6335,14 +6500,14 @@ The Court shall not make an order under paragraph (m) of [section 283](#DLM15343
 (1) No order shall be made under paragraph (n) or paragraph (o) of [section 283](#DLM153436) in respect of a young person unless—
 
 - (a) the offence is a purely indictable offence; or
-- (b) the nature or circumstances of the offence are such that if the young person were an adult and had been convicted of the offence in a Court other than a Youth Court, a sentence of imprisonment (within the meaning of [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002) or a sentence of home detention under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002 would be required to be imposed on the young person; or
-- (c) the Court is satisfied that, because of the special circumstances of the offence or of the offender, any order of a non-custodial nature would be clearly inadequate.
+- (b) the nature or circumstances of the offence are such that if the young person were an adult and had been convicted of the offence in a court other than a Youth Court, a sentence of imprisonment (within the meaning of [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002) or a sentence of home detention under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002 would be required to be imposed on the young person; or
+- (c) the court is satisfied that, because of the special circumstances of the offence or of the offender, any order of a non-custodial nature would be clearly inadequate.
 
-(2) No order shall be made under [section 283(o)](#DLM153436) unless the Court has considered all other alternatives available to it under this Part and is satisfied that none of them is appropriate in the circumstances of the particular case.
+(2) No order shall be made under [section 283(o)](#DLM153436) unless the court has considered all other alternatives available to it under this Part and is satisfied that none of them is appropriate in the circumstances of the particular case.
 
 (3) On making an order under paragraph (n) or paragraph (o) of [section 283](#DLM153436), a Judge shall record in writing his or her reasons for making that order.
 
-(4) Nothing in subsection (1) or subsection (2) limits the powers of a District Court in respect of any young person brought before that Court pursuant to an order made under [section 283(o)](#DLM153436).
+(4) Nothing in subsection (1) or subsection (2) limits the powers of a District Court in respect of any young person brought before that court pursuant to an order made under [section 283(o)](#DLM153436).
 
 <details><summary>Amendment history</summary>
 
@@ -6355,7 +6520,7 @@ The Court shall not make an order under paragraph (m) of [section 283](#DLM15343
 
 #### 291 Transfer of other charges to District Court for sentence
 
-Where, in any proceedings before a Youth Court, the Court makes an order under paragraph (o) of [section 283](#DLM153436) in respect of any charge proved against a young person, notwithstanding anything in [section 290](#DLM153451) the Court may, at the same time, make an order under that paragraph in respect of any other charge proved against that young person in those proceedings and in respect of which the Court is empowered to make an order under section 283.
+Where, in any proceedings before a Youth Court, the court makes an order under paragraph (o) of [section 283](#DLM153436) in respect of any charge proved against a young person, notwithstanding anything in [section 290](#DLM153451) the court may, at the same time, make an order under that paragraph in respect of any other charge proved against that young person in those proceedings and in respect of which the court is empowered to make an order under section 283.
 
 <a id="DLM153454"></a>
 
@@ -6385,7 +6550,6 @@ Every order or decision made under any of the provisions of paragraphs (d) to (h
 
 - Section 293(b): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 293(b): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
-- Section 293(b): amended, on 8 January 1995, by [section 39](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344631) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
 
@@ -6399,13 +6563,13 @@ Every order or decision made under any of the provisions of paragraphs (d) to (h
 - (b) be required or empowered under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) to make an order disqualifying the offender from holding or obtaining a driver's licence; or
 - (c) be required to make an order under [section 65](../1998/110-land-transport-act-1998.md#DLM434820) of the Land Transport Act 1998 requiring the offender to attend an Assessment Centre and disqualifying the person from holding or obtaining a driver's licence,—
 
-then the Youth Court may make such order (being an order of any of the kinds referred to in any of paragraphs (a) to (c)) as would have been obligatory or could have been ordered under any of those sections if the young person were an adult and had been convicted of the offence in a Court other than a Youth Court.
+then the Youth Court may make such order (being an order of any of the kinds referred to in any of paragraphs (a) to (c)) as would have been obligatory or could have been ordered under any of those sections if the young person were an adult and had been convicted of the offence in a court other than a Youth Court.
 
 (2) Where a Youth Court makes an order pursuant to subsection (1)(a), the provisions of [sections 124 to 126](../2002/9-sentencing-act-2002.md#DLM136832) of the Sentencing Act 2002 shall apply accordingly.
 
 (3) Subject to subsection (5), where a Youth Court makes an order pursuant to subsection (1)(b) or (c), [Parts 5 to 7](../1998/110-land-transport-act-1998.md#DLM434634) of the Land Transport Act 1998 shall apply, so far as applicable and with any necessary modifications, as if the order had been made under that Act.
 
-(4) In determining, for the purposes of paragraph (b) or paragraph (c) of subsection (1), whether any order would have been obligatory or could have been ordered under any of the sections referred to in either of those paragraphs, a finding (whether made before or after the commencement of this section), by a Children and Young Persons Court or a Youth Court, that a young person is proved to have committed an offence referred to in [section 32(1)](../1998/110-land-transport-act-1998.md#DLM434641) or [section 65(1)](../1998/110-land-transport-act-1998.md#DLM434820) of the Land Transport Act 1998 (not being an offence in respect of which an order has been made under [section 282](#DLM153435) or section 35 of the Children and Young Persons Act 1974) shall be deemed to be a conviction for that offence.
+(4) In determining, for the purposes of paragraph (b) or paragraph (c) of subsection (1), whether any order would have been obligatory or could have been ordered under any of the sections referred to in either of those paragraphs, a finding (whether made before or after the commencement of this section), by a Children and Young Persons Court or a Youth Court, that a young person is proved to have committed an offence referred to in [section 32(1)](../1998/110-land-transport-act-1998.md#DLM434641) or [section 65(1)](../1998/110-land-transport-act-1998.md#DLM434820) of the Land Transport Act 1998 (not being an offence in respect of which an order has been made under [section 282](#DLM153435) of this Act or section 35 of the Children and Young Persons Act 1974) shall be deemed to be a conviction for that offence.
 
 (5) Where a Youth Court makes an order pursuant to subsection (1)(c) in respect of a young person, that young person shall not be required to pay the Assessment Centre fee payable under [section 65(4)](../1998/110-land-transport-act-1998.md#DLM434820) of the Land Transport Act 1998 in respect of that order unless the Youth Court, being satisfied that the young person has the capacity to pay that fee within a period of 12 months from the date on which the fee is payable, so orders.
 
@@ -6433,11 +6597,9 @@ Where—
 
 the young person is, unless the information is discharged under [section 282](#DLM153435), deemed, for the purposes of [sections 88 to 91](../1998/110-land-transport-act-1998.md#DLM435009) of the Land Transport Act 1998 and of any regulations made under [section 167(1)(g)](../1998/110-land-transport-act-1998.md#DLM435407) of that Act, to have been convicted of that offence, and the provisions of those sections of that Act and those regulations apply accordingly with all necessary modifications.
 
-1974 No 72 s 38
-
 <details><summary>Amendment history</summary>
 
-- Section 294: substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1999 No 82).
+- Section 294: substituted, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 - Section 294(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 294(b): amended, on 1 December 2004, by [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 
@@ -6445,21 +6607,22 @@ the young person is, unless the information is discharged under [section 282](#D
 
 <a id="DLM153471"></a>
 
-#### 295 Recall to come before Court
+#### 295 Recall to come before court
 
-(1) Where the Court makes an order under [section 283(c)](#DLM153436), the Court may, at any time during the duration of the order, direct, on the application of a Social Worker or member of the police, the issue to the young person in respect of whom the order was made of a summons, in a form prescribed by rules of Court, to appear before the Court.
+(1) Where the court makes an order under [section 283(c)](#DLM153436), the court may, at any time during the duration of the order, direct, on the application of a social worker or constable, the issue to the young person in respect of whom the order was made of a summons, in a form prescribed by rules of court, to appear before the court.
 
-(2) Where a young person appears before the Court on a summons issued under subsection (1), the Court may consider the matter and after taking into account such factors as may be relevant since the making of the order, exercise any of the powers conferred on it under [section 283](#DLM153436), except that,—
+(2) Where a young person appears before the court on a summons issued under subsection (1), the court may consider the matter and after taking into account such factors as may be relevant since the making of the order, exercise any of the powers conferred on it under [section 283](#DLM153436), except that,—
 
 - (a) where any power conferred by paragraph (d), paragraph (e), paragraph (f), paragraph (g) or paragraph (h) of that section was exercised in the first instance, the powers so exercised shall not be exercised again; and
-- (b) where the Court makes a further order under paragraph (c) of that section, the Court shall not, if the young person appears before the Court on a summons issued under subsection (1) of this section in relation to that further order, make any further order under that paragraph.
+- (b) where the court makes a further order under paragraph (c) of that section, the court shall not, if the young person appears before the court on a summons issued under subsection (1) of this section in relation to that further order, make any further order under that paragraph.
 
-(3) In any case where a young person does not appear in answer to a summons that has been served under this section, a Youth Court Judge or District Court Judge may direct the issue of a warrant to arrest that young person and bring that young person before the Court.
+(3) In any case where a young person does not appear in answer to a summons that has been served under this section, a Youth Court Judge or District Court Judge may direct the issue of a warrant to arrest that young person and bring that young person before the court.
 
 1974 No 72 s 36(3)
 
 <details><summary>Amendment history</summary>
 
+- Section 295(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 295(1): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
 
 </details>
@@ -6476,12 +6639,12 @@ Every order made under paragraph (c), paragraph (k), paragraph (l), paragraph (m
 
 <a id="DLM153476"></a>
 
-#### 297 Powers of Court in dealing with young person subject to order made under this Part of this Act
+#### 297 Powers of court in dealing with young person subject to order made under this Part
 
-Where a Court finds a charge against a young person proved, and that young person is subject to an order made by a Court under this Part, the Court may—
+Where a court finds a charge against a young person proved, and that young person is subject to an order made by a court under this Part, the court may—
 
-- (a) subject to [section 285(5)](#DLM153442), make such order under [section 283](#DLM153436) as the Court thinks fit in addition to the order to which the young person is subject:
-- (b) Revoke the order to which the young person is subject and make such order under [section 283](#DLM153436) as the Court thinks fit.
+- (a) subject to [section 285(5)](#DLM153442), make such order under [section 283](#DLM153436) as the court thinks fit in addition to the order to which the young person is subject:
+- (b) revoke the order to which the young person is subject and make such order under [section 283](#DLM153436) as the court thinks fit.
 
 ### Community work order
 
@@ -6489,18 +6652,18 @@ Where a Court finds a charge against a young person proved, and that young perso
 
 #### 298 Community work order
 
-(1) Subject to this section, where a charge against a young person is proved before a Youth Court, the Court may, with the consent of the young person, order that the young person undertake work in the interests of the community for such number of hours, being not less than 20 nor more than 200, as the Court may specify.
+(1) Subject to this section, where a charge against a young person is proved before a Youth Court, the court may, with the consent of the young person, order that the young person undertake work in the interests of the community for such number of hours, being not less than 20 nor more than 200, as the court may specify.
 
 (2) The work required to be undertaken for the purposes of a community work order shall—
 
-- (a) be performed within such period not exceeding 12 months as the Court shall specify:
+- (a) be performed within such period not exceeding 12 months as the court shall specify:
 - (b) be performed under the supervision of—
-  - (i) a Social Worker; or
+  - (i) a social worker; or
   - (ii) any person or organisation (being a person or organisation approved by the chief executive either generally or in the particular case) who or which agrees to supervise the order.
 
 (3) No Youth Court shall make a community work order unless it is satisfied that suitable work is available for the young person to perform for the purposes of the order.
 
-1974 No 72 s 36(1)ia); 1977 No 126 s 10(2)
+1974 No 72 s 36(1)(ia); 1977 No 126 s 10(2)
 
 <details><summary>Amendment history</summary>
 
@@ -6512,9 +6675,9 @@ Where a Court finds a charge against a young person proved, and that young perso
 
 #### 299 Failure to comply with community work order
 
-(1) A Youth Court may at any time, on the application of a Social Worker or the person or organisation supervising the order, cancel a community work order and substitute, in relation to the young person in respect of whom that order was made, any other order that could have been made at the time that order was made.
+(1) A Youth Court may at any time, on the application of a social worker or the person or organisation supervising the order, cancel a community work order and substitute, in relation to the young person in respect of whom that order was made, any other order that could have been made at the time that order was made.
 
-(2) The Court shall not cancel a community work order and substitute any other order under subsection (1) unless it is satisfied—
+(2) The court shall not cancel a community work order and substitute any other order under subsection (1) unless it is satisfied—
 
 - (a) that the young person has failed without reasonable excuse to perform the work satisfactorily in accordance with the order; or
 - (b) that the young person has failed without reasonable excuse to complete the required number of hours within the period prescribed.
@@ -6523,18 +6686,18 @@ Where a Court finds a charge against a young person proved, and that young perso
 
 #### 300 Variation or cancellation of community work order
 
-(1) A community work order may at any time, on the application of the young person or a Social Worker or the person or organisation supervising the order, be varied by reducing the number of hours of service to be performed for the purposes of the order, or cancelled, by a Youth Court, on any of the following grounds:
+(1) A community work order may at any time, on the application of the young person or a social worker or the person or organisation supervising the order, be varied by reducing the number of hours of service to be performed for the purposes of the order, or cancelled, by a Youth Court, on any of the following grounds:
 
 - (a) that there has been a change of circumstances since the order was made that would justify the variation or cancellation of the order:
 - (b) that a continuation of the order is no longer necessary in the interests of the community or the young person:
 - (c) that no, or no more, work is available to be performed by the young person for the purposes of the order.
 
-(2) Without limiting subsection (1), a Youth Court may, on the application of the young person or a Social Worker or the person or organisation supervising the order, suspend, for such time as it thinks fit, the running of the period during which the work is to be performed for the purposes of a community work order if it is satisfied—
+(2) Without limiting subsection (1), a Youth Court may, on the application of the young person or a social worker or the person or organisation supervising the order, suspend, for such time as it thinks fit, the running of the period during which the work is to be performed for the purposes of a community work order if it is satisfied—
 
 - (a) that the young person has arranged to perform the work or any part of it during a specified period; and
-- (b) because of incapacity or any humanitarian or other reasons considered sufficient by the Court, it will be impossible for the young person to perform the work during that period or that it would be unreasonable to require the young person to do so.
+- (b) because of incapacity or any humanitarian or other reasons considered sufficient by the court, it will be impossible for the young person to perform the work during that period or that it would be unreasonable to require the young person to do so.
 
-(3) Where a Social Worker or the person or organisation supervising the order applies for the cancellation of a community work order on the ground set out in subsection (1)(c), that Social Worker or person or organisation may also, in that application, apply to the Court to substitute another order in place of the community work order; and in such a case the Court may make such other order that could have been made when the community work order was made.
+(3) Where a social worker or the person or organisation supervising the order applies for the cancellation of a community work order on the ground set out in subsection (1)(c), that social worker or person or organisation may also, in that application, apply to the court to substitute another order in place of the community work order; and in such a case the court may make such other order that could have been made when the community work order was made.
 
 <a id="DLM153482"></a>
 
@@ -6542,14 +6705,14 @@ Where a Court finds a charge against a young person proved, and that young perso
 
 (1) Every application under [section 300](#DLM153481) shall—
 
-- (a) in the case of an application by a young person, be served on the Social Worker or person or organisation supervising the order:
-- (b) in the case of an application by a Social Worker or person or organisation supervising the order, be served on the young person.
+- (a) in the case of an application by a young person, be served on the social worker or person or organisation supervising the order:
+- (b) in the case of an application by a social worker or person or organisation supervising the order, be served on the young person.
 
 (2) The following persons shall be entitled to appear and be heard at the hearing of the application:
 
 - (a) the applicant:
 - (b) the person on whom the application is served:
-- (c) with the leave of the Court, any other person.
+- (c) with the leave of the court, any other person.
 
 1985 No 120 [s 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
@@ -6563,8 +6726,6 @@ When a young person performs any service or does any work for the purposes of a 
   - (i) the personal injury is deemed, for the purposes of [section 97](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101448) of that Act only, to be a work-related personal injury; and
   - (ii) the Crown is liable to pay compensation to which the young person is entitled under that section:
 - (b) the cost of all other entitlements of the young person under that Act must be met from the Earners' Account in the case of a young person who is an earner and from the Non-Earners' Account in all other cases.
-
-1985 No 120 [s 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
@@ -6584,7 +6745,7 @@ Where—
 - (a) a community work order is in force in respect of a young person; and
 - (b) a sentence of imprisonment or a community-based sentence (as those terms are defined in [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002) or a sentence of home detention under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002 is subsequently imposed on that young person for another offence,—
 
-the community work order shall be deemed to be cancelled unless the Court imposing that sentence otherwise orders.
+the community work order shall be deemed to be cancelled unless the court imposing that sentence otherwise orders.
 
 1985 No 120 [s 63(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
@@ -6601,7 +6762,7 @@ the community work order shall be deemed to be cancelled unless the Court imposi
 
 #### 304 Duty of chief executive to provide for supervision
 
-Where, pursuant to [section 283(k)](#DLM153436) or [section 307(1)](#DLM153497), a young person is placed under the supervision of the chief executive, the chief executive shall from time to time appoint a Social Worker to supervise the young person on behalf of the chief executive.
+Where, pursuant to [section 283(k)](#DLM153436) or [section 307(1)](#DLM153497), a young person is placed under the supervision of the chief executive, the chief executive shall from time to time appoint a social worker to supervise the young person on behalf of the chief executive.
 
 1974 No 72 s 45A; 1983 No 129 s 12(1)
 
@@ -6616,14 +6777,14 @@ Where, pursuant to [section 283(k)](#DLM153436) or [section 307(1)](#DLM153497),
 
 #### 305 Conditions of supervision order
 
-Where the Court makes an order under [section 283(k)](#DLM153436) placing a young person under the supervision of the chief executive or a person or organisation specified in the order, the following conditions shall apply:
+Where the court makes an order under [section 283(k)](#DLM153436) placing a young person under the supervision of the chief executive or a person or organisation specified in the order, the following conditions shall apply:
 
-- (a) the Social Worker or person or organisation under whose supervision the young person is may, at all reasonable times, visit and enter the building or place in which the young person is living:
-- (b) the young person shall report to the Social Worker or person or organisation as and when the young person is required to do so by the Social Worker or person or a representative of the organisation:
-- (c) the young person shall not reside at an address at which that Social Worker or person or organisation has directed the young person not to reside:
-- (d) the young person shall only continue in employment, or continue to engage in any occupation, approved by that Social Worker or person or organisation:
-- (e) the young person shall ensure that the Social Worker or person or organisation knows at all times of the address at which the young person is residing for the time being:
-- (f) the young person shall not associate with any specified person, or with persons of any specified class, with whom the Social Worker or person or organisation has, in writing, warned the young person not to associate.
+- (a) the social worker or person or organisation under whose supervision the young person is may, at all reasonable times, visit and enter the building or place in which the young person is living:
+- (b) the young person shall report to the social worker or person or organisation as and when the young person is required to do so by the social worker or person or a representative of the organisation:
+- (c) the young person shall not reside at an address at which that social worker or person or organisation has directed the young person not to reside:
+- (d) the young person shall only continue in employment, or continue to engage in any occupation, approved by that social worker or person or organisation:
+- (e) the young person shall ensure that the social worker or person or organisation knows at all times of the address at which the young person is residing for the time being:
+- (f) the young person shall not associate with any specified person, or with persons of any specified class, with whom the social worker or person or organisation has, in writing, warned the young person not to associate.
 
 1974 No 72 s 46(1); 1983 No 129 s 12(1)
 
@@ -6635,18 +6796,18 @@ Where the Court makes an order under [section 283(k)](#DLM153436) placing a youn
 
 <a id="DLM153495"></a>
 
-#### 306 Power of Court to impose additional conditions
+#### 306 Power of court to impose additional conditions
 
-(1) The Court, in making an order under [section 283(k)](#DLM153436) placing a young person under the supervision of the chief executive or a person or organisation specified in the order, may, in its discretion, impose any or all of the following conditions:
+(1) The court, in making an order under [section 283(k)](#DLM153436) placing a young person under the supervision of the chief executive or a person or organisation specified in the order, may, in its discretion, impose any or all of the following conditions:
 
-- (a) that any sum required to be paid by that young person pursuant to an order made under paragraph (e) or paragraph (f) of [section 283](#DLM153436) shall be paid within such period and by such instalments as may from time to time be directed by the Social Worker or person or organisation under whose supervision the young person is:
+- (a) that any sum required to be paid by that young person pursuant to an order made under paragraph (e) or paragraph (f) of [section 283](#DLM153436) shall be paid within such period and by such instalments as may from time to time be directed by the social worker or person or organisation under whose supervision the young person is:
 - (b) that the young person shall not own or drive a motorcycle or any other kind of motor vehicle:
 - (c) that the young person shall not associate with any specified person or with persons of any specified class:
 - (d) that the young person shall undergo any specified medical examination and treatment or any specified psychological or psychiatric examination, counselling, and therapy:
-- (e) such conditions relating to the young person's place of residence, employment, or earnings as the Court thinks fit:
-- (f) such other conditions as the Court thinks fit to reduce the likelihood of further offending by the young person.
+- (e) such conditions relating to the young person's place of residence, employment, or earnings as the court thinks fit:
+- (f) such other conditions as the court thinks fit to reduce the likelihood of further offending by the young person.
 
-(2) The Court shall not impose any condition under subsection (1) requiring any young person to undergo any medical, psychiatric, or psychological examination or treatment, or any psychological or psychiatric counselling or therapy, unless consent to the examination, treatment, counselling, or therapy is given—
+(2) The court shall not impose any condition under subsection (1) requiring any young person to undergo any medical, psychiatric, or psychological examination or treatment, or any psychological or psychiatric counselling or therapy, unless consent to the examination, treatment, counselling, or therapy is given—
 
 - (a) in the case of a young person of or over the age of 16 years, by that young person; or
 - (b) in any other case,—
@@ -6654,7 +6815,7 @@ Where the Court makes an order under [section 283(k)](#DLM153436) placing a youn
   - (ii) if there is no such parent or guardian in New Zealand or no such parent or guardian can be found with reasonable diligence or is capable of giving consent, by a person in New Zealand who has been acting in the place of a parent; or
   - (iii) if there is no person in New Zealand who has been so acting, or if no such person can be found with reasonable diligence or is capable of giving consent, by a District Court Judge or the chief executive.
 
-1974 No 72 s 47(1)(a)-(f), (i); 1983 No 129 s 12(1)
+1974 No 72 s 47(1)(a)–(f), (i); 1983 No 129 s 12(1)
 
 <details><summary>Amendment history</summary>
 
@@ -6668,14 +6829,14 @@ Where the Court makes an order under [section 283(k)](#DLM153436) placing a youn
 
 #### 307 Supervision with activity order
 
-(1) Where a charge against a young person is proved before a Youth Court, the Court may, with the consent of the young person, make an order placing the young person under the supervision of the chief executive or such person or organisation as may be specified in the order for a period not exceeding 3 months, and imposing either or both of the following conditions:
+(1) Where a charge against a young person is proved before a Youth Court, the court may, with the consent of the young person, make an order placing the young person under the supervision of the chief executive or such person or organisation as may be specified in the order for a period not exceeding 3 months, and imposing either or both of the following conditions:
 
-- (a) that the young person attend and remain at, for such weekday, evening, and weekend hours each week and for such number of months as the Court thinks fit, any specified centre that is approved by the Department, and take part in such activity as may be required by the person in charge of the centre:
+- (a) that the young person attend and remain at, for such weekday, evening, and weekend hours each week and for such number of months as the court thinks fit, any specified centre that is approved by the department, and take part in such activity as may be required by the person in charge of the centre:
 - (b) that the young person undertake any specified programme or activity.
 
-(2) Where the Court makes an order under subsection (1) of this section in respect of a young person, it may at the same time make an order under [section 283(k)](#DLM153436) placing that young person under the supervision of the chief executive or such person or organisation as is specified in the order for such period (not exceeding 3 months) as the Court may specify, and any order so made under that section shall come into force on the expiry of the order made under subsection (1) of this section.
+(2) Where the court makes an order under subsection (1) in respect of a young person, it may at the same time make an order under [section 283(k)](#DLM153436) placing that young person under the supervision of the chief executive or such person or organisation as is specified in the order for such period (not exceeding 3 months) as the court may specify, and any order so made under that section shall come into force on the expiry of the order made under subsection (1).
 
-(3) Where, in respect of any young person, the Court makes an order under subsection (1) of this section, and, pursuant to subsection (2) of this section, at the same time makes an order under [section 283(k)](#DLM153436), both orders shall place the young person under the supervision of the same person or organisation.
+(3) Where, in respect of any young person, the court makes an order under subsection (1), and, pursuant to subsection (2), at the same time makes an order under [section 283(k)](#DLM153436), both orders shall place the young person under the supervision of the same person or organisation.
 
 1974 No 72 s 47(1)(g), (h); 1983 No 129 s 12(1)
 
@@ -6692,22 +6853,22 @@ Where the Court makes an order under [section 283(k)](#DLM153436) placing a youn
 
 (1) The conditions specified in [section 305](#DLM153493) shall apply to every order made under [section 307(1)](#DLM153497) as if that order were an order made under [section 283(k)](#DLM153436).
 
-(2) The Court may, in making an order under [section 307(1)](#DLM153497), impose any or all of the conditions specified in [section 306](#DLM153495).
+(2) The court may, in making an order under [section 307(1)](#DLM153497), impose any or all of the conditions specified in [section 306](#DLM153495).
 
 <a id="DLM154000"></a>
 
 #### 309 Failure to observe conditions of supervision order or supervision with activity order
 
-(1) Where the Court makes an order under [section 283(k)](#DLM153436) or [section 307](#DLM153497) placing a young person under the supervision of the chief executive or a person or organisation specified in the order, the chief executive or, as the case may be, that person or organisation may, in any case where the young person has failed to comply with a condition of the order (including any condition imposed under [section 306](#DLM153495)), apply to the Court for a declaration that the young person has failed to comply with the condition.
+(1) Where the court makes an order under [section 283(k)](#DLM153436) or [section 307](#DLM153497) placing a young person under the supervision of the chief executive or a person or organisation specified in the order, the chief executive or, as the case may be, that person or organisation may, in any case where the young person has failed to comply with a condition of the order (including any condition imposed under [section 306](#DLM153495)), apply to the court for a declaration that the young person has failed to comply with the condition.
 
-(2) The Court may, on any application under subsection (1), where it is satisfied that any young person or the parent or guardian or other person having the care of the young person has failed, without reasonable excuse, to comply with the condition of the order, make a declaration to that effect and may—
+(2) The court may, on any application under subsection (1), where it is satisfied that any young person or the parent or guardian or other person having the care of the young person has failed, without reasonable excuse, to comply with the condition of the order, make a declaration to that effect and may—
 
-- (a) cancel the order, and in substitution for that order make such other order under [section 283](#DLM153436) as the Court thinks fit; or
-- (b) make any order that the Court is empowered to make under [section 310](#DLM154002) as if an application had been made under that section in relation to that order.
+- (a) cancel the order, and in substitution for that order make such other order under [section 283](#DLM153436) as the court thinks fit; or
+- (b) make any order that the court is empowered to make under [section 310](#DLM154002) as if an application had been made under that section in relation to that order.
 
 (3) Every application under this section shall be served on the young person to whom the order relates and on any parent or guardian or other person having the care of the young person.
 
-1974 No 72 s 48(1)-(3)
+1974 No 72 s 48(1)–(3)
 
 <details><summary>Amendment history</summary>
 
@@ -6719,7 +6880,7 @@ Where the Court makes an order under [section 283(k)](#DLM153436) placing a youn
 
 #### 310 Suspension, cancellation, and variation of supervision order or supervision with activity order
 
-(1) Where the Court makes an order under [section 283(k)](#DLM153436) or [section 307](#DLM153497) placing a young person under the supervision of the chief executive or a person or organisation specified in the order, it may on application by that young person, or any parent or guardian or other person having the care of the young person,—
+(1) Where the court makes an order under [section 283(k)](#DLM153436) or [section 307](#DLM153497) placing a young person under the supervision of the chief executive or a person or organisation specified in the order, it may on application by that young person, or any parent or guardian or other person having the care of the young person,—
 
 - (a) cancel the order:
 - (b) suspend the order for such period as may be specified:
@@ -6733,7 +6894,7 @@ Where the Court makes an order under [section 283(k)](#DLM153436) placing a youn
 
 who shall be entitled to appear and be heard at the hearing of the application.
 
-(3) Where the Court makes an order under [section 283(k)](#DLM153436) or [section 307](#DLM153497) placing a young person under the supervision of the chief executive or a person or organisation specified in the order, it may on application made by the chief executive (where the young person is placed under the supervision of the chief executive), or the person or organisation under whose supervision the young person is placed (in any other case),—
+(3) Where the court makes an order under [section 283(k)](#DLM153436) or [section 307](#DLM153497) placing a young person under the supervision of the chief executive or a person or organisation specified in the order, it may on application made by the chief executive (where the young person is placed under the supervision of the chief executive), or the person or organisation under whose supervision the young person is placed (in any other case),—
 
 - (a) cancel the order:
 - (b) suspend the order for such period as may be specified:
@@ -6760,9 +6921,9 @@ who shall be entitled to appear and be heard at the hearing of the application.
 
 #### 311 Supervision with residence order
 
-(1) Where a charge against a young person is proved before a Youth Court, the Court may make an order placing the young person in the custody of the chief executive for a period of 3 months.
+(1) Where a charge against a young person is proved before a Youth Court, the court may make an order placing the young person in the custody of the chief executive for a period of 3 months.
 
-(2) Where the Court makes an order under subsection (1) in respect of a young person, it shall at the same time make an order under [section 283(k)](#DLM153436) placing that young person under the supervision of the chief executive.
+(2) Where the court makes an order under subsection (1) in respect of a young person, it shall at the same time make an order under [section 283(k)](#DLM153436) placing that young person under the supervision of the chief executive.
 
 (3) The order required to be made pursuant to subsection (2) shall come into force on the expiry of the order made under subsection (1) or the date on which the young person is released from the custody of the chief executive pursuant to [section 314](#DLM154012), whichever first occurs.
 
@@ -6780,23 +6941,24 @@ who shall be entitled to appear and be heard at the hearing of the application.
 
 #### 312 Effect of supervision with residence order
 
-(1) Where the Court makes an order under [section 311](#DLM154005) placing a young person in the custody of the chief executive,—
+(1) Where the court makes an order under [section 311](#DLM154005) placing a young person in the custody of the chief executive,—
 
 - (a) the chief executive has the role of providing day-to-day care for the child or young person as if a parenting order had been made with respect to the child or young person under [section 48(1)](../2004/90-care-of-children-act-2004.md#DLM317610) of the Care of Children Act 2004; and
-- (b) except to the extent that they are preserved by the Court in any order made under [section 313](#DLM154010), all the rights, powers, and duties of every other person having custody of the young person shall be suspended and shall have no effect; and
+- (b) except to the extent that they are preserved by the court in any order made under [section 313](#DLM154010), all the rights, powers, and duties of every other person having custody of the young person shall be suspended and shall have no effect; and
 - (c) for the purposes of [section 91](../2004/90-care-of-children-act-2004.md#DLM317683) of the Care of Children Act 2004,—
   - (i) the order constitutes an order about the role of providing day-to-day care for the child or young person; and
   - (ii) the chief executive is a person who, under the order, has the role of providing day-to-day care for the child or young person.
 
-(2) Any order made under [section 311(1)](#DLM154005) shall be sufficient authority for any member of the police or any Social Worker or any other person authorised in that behalf by the chief executive to take the young person to whom the order relates to such residence as is specified in the plan prepared under [section 335](#DLM154056) in relation to that young person and approved by the Court, and to use such force as is reasonably necessary for that purpose.
+(2) Any order made under [section 311(1)](#DLM154005) shall be sufficient authority for any constable or any social worker or any other person authorised in that behalf by the chief executive to take the young person to whom the order relates to such residence as is specified in the plan prepared under [section 335](#DLM154056) in relation to that young person and approved by the court, and to use such force as is reasonably necessary for that purpose.
 
-(3) Where the Court makes an order under [section 311](#DLM154005) placing a young person in the custody of the chief executive, the chief executive may, with the approval of the Court, transfer the young person from any residence under this Act to any other residence under this Act, and may, for that purpose, use such force as is reasonably necessary.
+(3) Where the court makes an order under [section 311](#DLM154005) placing a young person in the custody of the chief executive, the chief executive may, with the approval of the court, transfer the young person from any residence under this Act to any other residence under this Act, and may, for that purpose, use such force as is reasonably necessary.
 
 <details><summary>Amendment history</summary>
 
 - Section 312(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 312(1)(a): substituted, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 312(1)(c): substituted, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 312(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 312(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 312(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -6806,12 +6968,12 @@ who shall be entitled to appear and be heard at the hearing of the application.
 
 #### 313 Court may make orders for access and exercise of other rights by parents and other persons
 
-(1) Where the Court makes an order under [section 311](#DLM154005) placing a young person in the custody of the chief executive, it may on making the order, or at any time thereafter, on application made by any parent of that young person or by any other person, make an order—
+(1) Where the court makes an order under [section 311](#DLM154005) placing a young person in the custody of the chief executive, it may on making the order, or at any time thereafter, on application made by any parent of that young person or by any other person, make an order—
 
 - (a) granting access to that young person to that parent or other person:
 - (b) conferring on that parent or other person such other rights in relation to the young person as it thinks fit.
 
-(2) Any such order may be made on such terms and conditions as the Court thinks fit.
+(2) Any such order may be made on such terms and conditions as the court thinks fit.
 
 <details><summary>Amendment history</summary>
 
@@ -6823,13 +6985,14 @@ who shall be entitled to appear and be heard at the hearing of the application.
 
 #### 314 Chief executive may release young person from custody before expiry of supervision with residence order
 
-Where the Court makes an order under [section 311](#DLM154005) placing a young person in the custody of the chief executive, the chief executive shall, when that young person has been in the custody of the chief executive pursuant to that order for a period of 2 months, release the young person from that custody if—
+Where the court makes an order under [section 311](#DLM154005) placing a young person in the custody of the chief executive, the chief executive shall, when that young person has been in the custody of the chief executive pursuant to that order for a period of 2 months, release the young person from that custody if—
 
 - (a) the chief executive is satisfied that the young person has not committed any further offence in the period during which the young person has been in the custody of the chief executive; and
 - (b) the young person has not absconded during that period.
 
 <details><summary>Amendment history</summary>
 
+- Section 314 heading: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 314: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 314(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -6851,14 +7014,14 @@ Where a young person who is subject to an order made under [section 311(1)](#DLM
 
 #### 316 Court may cancel supervision with residence order if young person absconds
 
-(1) A Youth Court may, on the application of the chief executive, cancel an order made under [section 311](#DLM154005) placing a young person in the custody of the chief executive if the Court is satisfied that the young person has, at any time while that order is in force, absconded from the custody of the chief executive.
+(1) A Youth Court may, on the application of the chief executive, cancel an order made under [section 311](#DLM154005) placing a young person in the custody of the chief executive if the court is satisfied that the young person has, at any time while that order is in force, absconded from the custody of the chief executive.
 
-(2) Where the Court cancels a supervision with residence order under subsection (1),—
+(2) Where the court cancels a supervision with residence order under subsection (1),—
 
-- (a) the Court shall at the same time cancel the order required to be made under [section 311(2)](#DLM154005) in conjunction with that order:
-- (b) the Court may substitute, in relation to the young person in respect of whom the order was made, any other order that it could have made at the time when the order was made.
+- (a) the court shall at the same time cancel the order required to be made under [section 311(2)](#DLM154005) in conjunction with that order:
+- (b) the court may substitute, in relation to the young person in respect of whom the order was made, any other order that it could have made at the time when the order was made.
 
-(3) Every application under this section shall be served on the young person to whom the supervision with residence order relates, and on the barrister or solicitor or Youth Advocate representing that young person, and those persons shall be entitled to appear and be heard at the hearing of the application.
+(3) Every application under this section shall be served on the young person to whom the supervision with residence order relates, and on the barrister or solicitor or youth advocate representing that young person, and those persons shall be entitled to appear and be heard at the hearing of the application.
 
 <details><summary>Amendment history</summary>
 
@@ -6874,7 +7037,7 @@ Where a young person who is subject to an order made under [section 311(1)](#DLM
 
 (2) Where an order made under [section 311(1)](#DLM154005) expires or is cancelled pursuant to [section 316](#DLM154016), custody of the young person shall revert to the person having custody of the young person immediately before the order was made.
 
-1974 No 72 s 49(1)-(7), (9); 1983 No 129 s 13
+1974 No 72 s 49(1)–(7), (9); 1983 No 129 s 13
 
 <details><summary>Amendment history</summary>
 
@@ -6886,9 +7049,9 @@ Where a young person who is subject to an order made under [section 311(1)](#DLM
 
 #### 318 Search without warrant
 
-(1) For the purpose of exercising the powers conferred by [section 312](#DLM154007) in respect of any young person, any member of the police or any Social Worker or any other person authorised in that behalf by the chief executive may, without a warrant, enter and search, by force if necessary, any dwellinghouse, building, aircraft, ship, carriage, vehicle, premises, or place, and remove the young person.
+(1) For the purpose of exercising the powers conferred by [section 312](#DLM154007) in respect of any young person, any constable or any social worker or any other person authorised in that behalf by the chief executive may, without a warrant, enter and search, by force if necessary, any dwelling house, building, aircraft, ship, carriage, vehicle, premises, or place, and remove the young person.
 
-(2) Every member of the police or Social Worker or other person who exercises any powers under this section shall, on entering any dwellinghouse, building, aircraft, ship, carriage, vehicle, premises or place, and, if requested at any subsequent time,—
+(2) Every constable or social worker or other person who exercises any powers under this section shall, on entering any dwelling house, building, aircraft, ship, carriage, vehicle, premises or place, and, if requested at any subsequent time,—
 
 - (a) produce evidence of identity; and
 - (b) disclose that those powers are being exercised under this section.
@@ -6897,7 +7060,9 @@ Where a young person who is subject to an order made under [section 311(1)](#DLM
 
 <details><summary>Amendment history</summary>
 
+- Section 318(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 318(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 318(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -6926,21 +7091,21 @@ No young person who has been placed in the custody of the chief executive pursua
 
 <a id="DLM154025"></a>
 
-#### 320 Report to be made to Court on effectiveness of certain orders
+#### 320 Report to be made to court on effectiveness of certain orders
 
-(1) Where the Court makes a community work order under [section 298](#DLM153478), the Social Worker or, as the case may be, the person or organisation supervising the order shall, on the expiry of the order, furnish to the Court a report in writing.
+(1) Where the court makes a community work order under [section 298](#DLM153478), the social worker or, as the case may be, the person or organisation supervising the order shall, on the expiry of the order, furnish to the court a report in writing.
 
-(2) Where, pursuant to an order made under [section 283(k)](#DLM153436) or [section 307](#DLM153497) (including any order made pursuant to [section 307(2)](#DLM153497) or [section 311(2)](#DLM154005)), a young person is placed under the supervision of the chief executive or a person or organisation, the chief executive or, as the case may be, that person or organisation shall, on the expiry of the period specified in the order, furnish to the Court a report in writing.
+(2) Where, pursuant to an order made under [section 283(k)](#DLM153436) or [section 307](#DLM153497) (including any order made pursuant to [section 307(2)](#DLM153497) or [section 311(2)](#DLM154005)), a young person is placed under the supervision of the chief executive or a person or organisation, the chief executive or, as the case may be, that person or organisation shall, on the expiry of the period specified in the order, furnish to the court a report in writing.
 
-(3) Where, pursuant to an order made under [section 311(1)](#DLM154005), a young person is placed in the custody of the chief executive, the chief executive shall, on the expiry of the order, furnish a report to the Court in writing.
+(3) Where, pursuant to an order made under [section 311(1)](#DLM154005), a young person is placed in the custody of the chief executive, the chief executive shall, on the expiry of the order, furnish a report to the court in writing.
 
-(4) Every report required by this section to be furnished to the Court in relation to any order shall contain an assessment of the effectiveness of the order, the young person's response to it, and such other information as the person who is required to furnish the report considers relevant.
+(4) Every report required by this section to be furnished to the court in relation to any order shall contain an assessment of the effectiveness of the order, the young person's response to it, and such other information as the person who is required to furnish the report considers relevant.
 
-(5) Where, pursuant to this section, any person or organisation furnishes a report to the Court, that person or organisation shall send a copy of that report to—
+(5) Where, pursuant to this section, any person or organisation furnishes a report to the court, that person or organisation shall send a copy of that report to—
 
-- (a) the appropriate Youth Justice Co-ordinator; and
+- (a) the appropriate youth justice co-ordinator; and
 - (b) the young person to whom the report relates; and
-- (c) the barrister or solicitor or Youth Advocate representing that young person.
+- (c) the barrister or solicitor or youth advocate representing that young person.
 
 <details><summary>Amendment history</summary>
 
@@ -6957,9 +7122,9 @@ No young person who has been placed in the custody of the chief executive pursua
 
 <a id="DLM154029"></a>
 
-#### 321 Application of District Courts Act 1947 and Summary Proceedings Act 1957
+#### 321 Application of District Courts Act 1947, Summary Proceedings Act 1957, Bail Act 2000, and Criminal Disclosure Act 2008
 
-(1) Subject to the provisions of this Act, the provisions set out in [Schedule 1](#DLM155340) shall apply, with such modifications as are indicated in that Schedule or are necessary, to Youth Courts and to proceedings in such Courts, as the case may require.
+(1) Subject to the provisions of this Act, the provisions set out in [Schedule 1](#DLM155340) shall apply, with such modifications as are indicated in that schedule or are necessary, to Youth Courts and to proceedings in such courts, as the case may require.
 
 (2) For the purposes of [section 293](#DLM153456) every Youth Court and its officers shall have all the powers and duties of a District Court and its officers respectively, and [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 shall apply accordingly with all necessary modifications and the following specific modification, namely, that where any child or young person is examined as to the means of that child or young person under that Part of that Act any parent or guardian or other person having the care of that child or young person may be present.
 
@@ -6976,8 +7141,9 @@ No young person who has been placed in the custody of the chief executive pursua
 
 <details><summary>Amendment history</summary>
 
+- Section 321 heading: amended, on 29 June 2009, by [section 40(1)](../2008/38-criminal-disclosure-act-2008.md#DLM1379000) of the Criminal Disclosure Act 2008 (2008 No 38).
 - Section 321(5): added, on 8 January 1995, by [section 40](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344633) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 321(5): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 78).
+- Section 321(5): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 
 </details>
 
@@ -6993,61 +7159,67 @@ A Youth Court Judge may dismiss any information charging a young person with the
 
 <a id="DLM154035"></a>
 
-#### 323 Appointment of Youth Advocate to represent child or young person
+#### 323 Appointment of youth advocate to represent child or young person
 
 (1) Where a child or young person appears before a Youth Court charged with an offence, then unless—
 
 - (a) the child or young person is already represented by a barrister or solicitor in those proceedings; or
-- (b) the Court is satisfied that legal representation has been arranged, or will be arranged, for that child or young person in those proceedings,—
+- (b) the court is satisfied that legal representation has been arranged, or will be arranged, for that child or young person in those proceedings,—
 
-the Court shall appoint a barrister or solicitor to represent that child or young person in those proceedings.
+the court shall appoint a barrister or solicitor to represent that child or young person in those proceedings.
 
-(2) Where the Court appoints a barrister or solicitor under subsection (1), it shall, so far as practicable, appoint a barrister or solicitor who is, by reason of personality, cultural background, training, and experience, suitably qualified to represent the child or young person.
+(2) Where the court appoints a barrister or solicitor under subsection (1), it shall, so far as practicable, appoint a barrister or solicitor who is, by reason of personality, cultural background, training, and experience, suitably qualified to represent the child or young person.
 
 (3) Where,—
 
-- (a) pursuant to subsection (1), the Court is required to appoint a barrister or solicitor to represent a child or young person in any proceedings; and
-- (b) a Youth Advocate has been appointed to represent the child or young person in any previous proceedings,—
+- (a) pursuant to subsection (1), the court is required to appoint a barrister or solicitor to represent a child or young person in any proceedings; and
+- (b) a youth advocate has been appointed to represent the child or young person in any previous proceedings,—
 
-the Court shall, where possible, appoint that Youth Advocate to represent the child or young person in the later proceedings.
+the court shall, where possible, appoint that youth advocate to represent the child or young person in the later proceedings.
 
 <a id="DLM154036"></a>
 
-#### 324 Further provisions relating to Youth Advocate
+#### 324 Further provisions relating to youth advocate
 
-(1) A Youth Advocate appointed to represent a child or young person in any proceedings shall have, in relation to the representation of that child or young person in those proceedings and on any other occasion on which that Youth Advocate represents that child or young person, the same rights, powers, duties, privileges, and immunities that the Youth Advocate would have had if he or she had not been appointed pursuant to [section 323](#DLM154035) but had been retained by that child or young person to provide legal representation.
+(1) A youth advocate appointed to represent a child or young person in any proceedings shall have, in relation to the representation of that child or young person in those proceedings and on any other occasion on which that youth advocate represents that child or young person, the same rights, powers, duties, privileges, and immunities that the youth advocate would have had if he or she had not been appointed pursuant to [section 323](#DLM154035) but had been retained by that child or young person to provide legal representation.
 
 (2) Where—
 
-- (a) a Youth Advocate is appointed to represent a young person in any proceedings; and
-- (b) in those proceedings the Court makes, in respect of that young person, any order under [section 283](#DLM153436),—
+- (a) a youth advocate is appointed to represent a young person in any proceedings; and
+- (b) in those proceedings the court makes, in respect of that young person, any order under [section 283](#DLM153436),—
 
-that Youth Advocate shall, if the young person agrees, be entitled to represent the young person—
+that youth advocate shall, if the young person agrees, be entitled to represent the young person—
 
 - (c) on any appeal under [section 351](#DLM154093) or [section 352](#DLM154094) or [section 353](#DLM154095) or [section 354](#DLM154096) in respect of those proceedings, and in any subsequent proceedings under [Part 4](#DLM152191) in relation to that order:
-- (d) where the Court makes an order under [section 283(o)](#DLM153436) that the young person be brought before a District Court for sentence or decision,—
+- (d) where the court makes an order under [section 283(o)](#DLM153436) that the young person be brought before a District Court for sentence or decision,—
   - (i) in the proceedings before the District Court:
   - (ii) on any appeal against that sentence or decision:
   - (iii) in relation to any matter arising out of that sentence or decision while that young person is detained in custody pursuant to that sentence or decision.
 
-(3) A Youth Advocate appointed to represent a child or young person in any proceedings may, if requested to do so by the child or young person,—
+(3) A youth advocate appointed to represent a child or young person in any proceedings may, if requested to do so by the child or young person,—
 
 - (a) attend any family group conference held under [Part 4](#DLM152191) in respect of the child or young person, and may make representations on behalf of the child or young person at any such conference:
 - (b) act on behalf of the child or young person in respect of any matter relating to the detention of that child or young person in secure care, or the care of that child or young person in a residence.
 
 <a id="DLM154037"></a>
 
-#### 325 Payment of Youth Advocate
+#### 325 Payment of youth advocate
 
-(1) The fees and expenses of a Youth Advocate shall, in accordance with regulations made under this Act, be paid out of the Consolidated Account from money appropriated by Parliament for the purpose.
+(1) The fees and expenses of a youth advocate shall, in accordance with regulations made under this Act, be paid out of a Crown Bank Account from money appropriated by Parliament for the purpose.
 
-(2) The bill of costs rendered by a Youth Advocate shall be given to the Registrar of the Court that appointed that Youth Advocate, and the Registrar may tax the bill of costs.
+(2) The bill of costs rendered by a youth advocate shall be given to the Registrar of the court that appointed that youth advocate, and the Registrar may tax the bill of costs.
 
-(3) A Youth Advocate who is dissatisfied with the decision of the Registrar as to the amount of the bill may, within 14 days after the date of the decision, apply to a Youth Court Judge to review the decision; and the Judge may make such order varying or confirming the decision as the Judge considers fair and reasonable.
+(3) A youth advocate who is dissatisfied with the decision of the Registrar as to the amount of the bill may, within 14 days after the date of the decision, apply to a Youth Court Judge to review the decision; and the Judge may make such order varying or confirming the decision as the Judge considers fair and reasonable.
 
-(4) Notwithstanding subsection (1), the Court may, if it thinks proper, order any party to the proceedings to refund to the Crown such amount as the Court specifies in respect of any fees and expenses paid under that subsection, and the amount ordered to be refunded shall be a debt due to the Crown by that party and shall be recoverable accordingly in any Court of competent jurisdiction.
+(4) Notwithstanding subsection (1), the court may, if it thinks proper, order any party to the proceedings to refund to the Crown such amount as the court specifies in respect of any fees and expenses paid under that subsection, and the amount ordered to be refunded shall be a debt due to the Crown by that party and shall be recoverable accordingly in any court of competent jurisdiction.
 
 1980 No 94 [s 162](../1980/94-family-proceedings-act-1980.md#DLM41840)
+
+<details><summary>Amendment history</summary>
+
+- Section 325(1): amended, on 25 January 2005, pursuant to [section 65R(3)](44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 ### Lay advocates
 
@@ -7055,11 +7227,11 @@ that Youth Advocate shall, if the young person agrees, be entitled to represent 
 
 #### 326 Appointment of lay advocate
 
-(1) Where a child or young person appears before a Youth Court charged with an offence, the Court may, on application by any person entitled to make representations in those proceedings on behalf of any person, or of its own motion, appoint any person, not being a barrister or solicitor, to appear in support of that child or young person in those proceedings.
+(1) Where a child or young person appears before a Youth Court charged with an offence, the court may, on application by any person entitled to make representations in those proceedings on behalf of any person, or of its own motion, appoint any person, not being a barrister or solicitor, to appear in support of that child or young person in those proceedings.
 
-(2) Where the Court appoints a lay advocate under subsection (1), it shall, so far as practicable, appoint a person who has, by reason of personality, cultural background, knowledge, and experience, sufficient standing in the culture of the child or young person in respect of whom the appointment is to be made to enable that person to carry out his or her duties under this Act.
+(2) Where the court appoints a lay advocate under subsection (1), it shall, so far as practicable, appoint a person who has, by reason of personality, cultural background, knowledge, and experience, sufficient standing in the culture of the child or young person in respect of whom the appointment is to be made to enable that person to carry out his or her duties under this Act.
 
-(3) The Court may make an appointment under subsection (1) notwithstanding that the child or young person is represented in the proceedings by a barrister or solicitor.
+(3) The court may make an appointment under subsection (1) notwithstanding that the child or young person is represented in the proceedings by a barrister or solicitor.
 
 <a id="DLM154040"></a>
 
@@ -7067,14 +7239,14 @@ that Youth Advocate shall, if the young person agrees, be entitled to represent 
 
 The principal functions of a lay advocate appointed under [section 326](#DLM154039) are as follows:
 
-- (a) to ensure that the Court is made aware of all cultural matters that are relevant to the proceedings:
+- (a) to ensure that the court is made aware of all cultural matters that are relevant to the proceedings:
 - (b) to represent the interests of the child's or young person's whanau, hapu, and iwi (or their equivalents (if any) in the culture of the child or young person) to the extent that those interests are not otherwise represented in the proceedings.
 
 <a id="DLM154041"></a>
 
 #### 328 Further provisions relating to lay advocate
 
-Subsections (2) and (3) of [section 324](#DLM154036) shall apply, with all necessary modifications, with respect to every lay advocate appointed under [section 326(1)](#DLM154039) to appear in support of a child or young person in any proceedings as if that lay advocate were a Youth Advocate appointed to represent that child or young person in those proceedings.
+Subsections (2) and (3) of [section 324](#DLM154036) shall apply, with all necessary modifications, with respect to every lay advocate appointed under [section 326(1)](#DLM154039) to appear in support of a child or young person in any proceedings as if that lay advocate were a youth advocate appointed to represent that child or young person in those proceedings.
 
 <a id="DLM154042"></a>
 
@@ -7082,7 +7254,7 @@ Subsections (2) and (3) of [section 324](#DLM154036) shall apply, with all neces
 
 (1) The fees and expenses of any lay advocate appointed under [section 326](#DLM154039) shall, in accordance with regulations made under this Act, be paid out of public money appropriated by Parliament for the purpose.
 
-(2) Notwithstanding subsection (1), the Court may, if it thinks proper, order any party to the proceedings to refund to the Crown such amount as the Court specifies in respect of any fees and expenses paid under that subsection, and the amount ordered to be refunded shall be a debt due to the Crown by that party and shall be recoverable accordingly in any Court of competent jurisdiction.
+(2) Notwithstanding subsection (1), the court may, if it thinks proper, order any party to the proceedings to refund to the Crown such amount as the court specifies in respect of any fees and expenses paid under that subsection, and the amount ordered to be refunded shall be a debt due to the Crown by that party and shall be recoverable accordingly in any court of competent jurisdiction.
 
 <details><summary>Amendment history</summary>
 
@@ -7098,15 +7270,15 @@ Subsections (2) and (3) of [section 324](#DLM154036) shall apply, with all neces
 
 (1) No person shall be present during the hearing of any proceedings in a Youth Court relating to a child or young person except—
 
-- (a) officers of the Court:
+- (a) officers of the court:
 - (b) the child or young person:
 - (c) the informant and any person, including any barrister or solicitor, conducting the proceedings against the child or young person:
 - (d) the parents or guardians or other person having the care of the child or young person:
 - (e) where a family group conference has been held under [Part 4](#DLM152191) in relation to the child or young person, a representative appointed by that family group conference:
-- (f) any barrister or solicitor or Youth Advocate representing the child or young person:
+- (f) any barrister or solicitor or youth advocate representing the child or young person:
 - (g) any barrister or solicitor representing any parent or guardian of the child or young person:
-- (h) any Youth Justice Co-ordinator:
-- (i) any Social Worker:
+- (h) any youth justice co-ordinator:
+- (i) any social worker:
 - (j) any lay advocate who appears in support of the child or young person or any parent or guardian or other person having the care of the child or young person:
 - (k) witnesses:
 - (l) accredited news media reporters:
@@ -7114,7 +7286,7 @@ Subsections (2) and (3) of [section 324](#DLM154036) shall apply, with all neces
 
 (2) Any witness shall leave the courtroom if asked to do so by the Judge.
 
-(3) Nothing in this section limits any other power of the Court to hear proceedings in private or to exclude any person from the Court.
+(3) Nothing in this section limits any other power of the court to hear proceedings in private or to exclude any person from the court.
 
 1974 No 72 s 23; 1980 No 94 [s 159(2), (3), (5)](../1980/94-family-proceedings-act-1980.md#DLM41830)
 
@@ -7122,22 +7294,22 @@ Subsections (2) and (3) of [section 324](#DLM154036) shall apply, with all neces
 
 #### 330 Right to make representations in Youth Court
 
-(1) Where a child or young person appears before a Youth Court charged with an offence, representations may be made to the Court on behalf of the child or young person by—
+(1) Where a child or young person appears before a Youth Court charged with an offence, representations may be made to the court on behalf of the child or young person by—
 
 - (a) the child or young person:
-- (b) any barrister or solicitor or Youth Advocate who represents the child or young person:
+- (b) any barrister or solicitor or youth advocate who represents the child or young person:
 - (c) any parent or guardian or other person having the care of the child or young person:
 - (d) any lay advocate who appears in support of the child or young person or any parent or guardian or other person having the care of the child or young person:
-- (e) with the leave of the Court, any other person.
+- (e) with the leave of the court, any other person.
 
-(2) Where a child or young person appears before a Youth Court charged with an offence, representations may be made to the Court on behalf of any parent or guardian or other person having the care of that child or young person by—
+(2) Where a child or young person appears before a Youth Court charged with an offence, representations may be made to the court on behalf of any parent or guardian or other person having the care of that child or young person by—
 
 - (a) that parent or guardian or other person:
 - (b) any barrister or solicitor who represents that parent or guardian or other person:
 - (c) any lay advocate who appears in support of that parent or guardian or other person:
-- (d) with the leave of the Court, any other person.
+- (d) with the leave of the court, any other person.
 
-(3) Where, in respect of any child or young person who appears before a Youth Court charged with an offence, a family group conference has been held pursuant to [Part 4](#DLM152191), a representative of that family group conference shall be entitled to address the Court.
+(3) Where, in respect of any child or young person who appears before a Youth Court charged with an offence, a family group conference has been held pursuant to [Part 4](#DLM152191), a representative of that family group conference shall be entitled to address the court.
 
 1974 No 72 s 40(b), (c); 1983 No 129 s 9
 
@@ -7145,12 +7317,12 @@ Subsections (2) and (3) of [section 324](#DLM154036) shall apply, with all neces
 
 <a id="DLM154048"></a>
 
-#### 331 Matters before Court to be dealt with separately
+#### 331 Matters before court to be dealt with separately
 
 So far as practicable the sittings of a Youth Court shall be so arranged that—
 
-- (a) persons attending are not brought into contact with persons in attendance at any other Court; and
-- (b) both the extent to which children and young persons are able to associate within the Court premises while awaiting hearing, and the extent to which parents are obliged to congregate in common waiting facilities pending the hearing of proceedings in which they are involved, are reduced to a minimum.
+- (a) persons attending are not brought into contact with persons in attendance at any other court; and
+- (b) both the extent to which children and young persons are able to associate within the court premises while awaiting hearing, and the extent to which parents are obliged to congregate in common waiting facilities pending the hearing of proceedings in which they are involved, are reduced to a minimum.
 
 1974 No 72 s 22
 
@@ -7160,7 +7332,7 @@ So far as practicable the sittings of a Youth Court shall be so arranged that—
 
 (1) So far as practicable the hearing of proceedings in a Youth Court shall be arranged in a manner that keeps to a minimum the time that the persons involved have to wait for the proceedings to be heard.
 
-(2) The time stated in every summons requiring a person to appear before a Youth Court shall be a time that accords with the reasonable expectation of the Registrar of the Court of the time when the proceedings in respect of which the summons is issued will be heard.
+(2) The time stated in every summons requiring a person to appear before a Youth Court shall be a time that accords with the reasonable expectation of the Registrar of the court of the time when the proceedings in respect of which the summons is issued will be heard.
 
 ### Reports
 
@@ -7168,16 +7340,16 @@ So far as practicable the sittings of a Youth Court shall be so arranged that—
 
 #### 333 Medical, psychiatric, and psychological reports
 
-(1) If, at any stage of any proceedings under [Part 4](#DLM152191), it appears to the Court that a medical, psychiatric, or psychological report should be available to the Court, the Court may make any order that a Family Court is empowered to make under any of the provisions of [sections 178](#DLM151614) and [181](#DLM151622), and the provisions of those sections and of [sections 179](#DLM151617), [180](#DLM151621), [182](#DLM151624), [183](#DLM151625), [184](#DLM151626), and [185](#DLM151627) shall apply with such modifications as may be necessary.
+(1) If, at any stage of any proceedings under [Part 4](#DLM152191), it appears to the court that a medical, psychiatric, or psychological report should be available to the court, the court may make any order that a Family Court is empowered to make under any of the provisions of [sections 178](#DLM151614) and [181](#DLM151622), and the provisions of those sections and of [sections 179](#DLM151617), [180](#DLM151621), [182](#DLM151624), [183](#DLM151625), [184](#DLM151626), and [185](#DLM151627) shall apply with such modifications as may be necessary.
 
-(2) Without limiting the provisions of subsection (1), the Court may obtain a psychiatric or psychological report under this section in respect of a young person for the purpose of assisting the Court in determining—
+(2) Without limiting the provisions of subsection (1), the court may obtain a psychiatric or psychological report under this section in respect of a young person for the purpose of assisting the court in determining—
 
 - (a) whether the young person is unfit to stand trial within the meaning of [section 4](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223825) of the Criminal Procedure (Mentally Impaired Persons) Act 2003; or
 - (b) if the young person is insane within the meaning of [section 23](../1961/43-crimes-act-1961.md#DLM328219) of the Crimes Act 1961; or
 - (c) the type and duration of any order that it is empowered to make under [Part 4](#DLM152191); or
 - (d) the nature of any requirement that it might impose as part of, or as a condition of, any order that it is empowered to make under [Part 4](#DLM152191).
 
-(3) Without limiting the provisions of subsection (1), the Court may make it a condition of any grant of bail that a young person shall attend, in accordance with the Court's directions, for the purposes of a psychiatric examination or a psychological assessment under this section.
+(3) Without limiting the provisions of subsection (1), the court may make it a condition of any grant of bail that a young person shall attend, in accordance with the court's directions, for the purposes of a psychiatric examination or a psychological assessment under this section.
 
 <details><summary>Amendment history</summary>
 
@@ -7189,18 +7361,18 @@ So far as practicable the sittings of a Youth Court shall be so arranged that—
 
 <a id="DLM154055"></a>
 
-#### 334 Report by Social Worker
+#### 334 Report by social worker
 
-(1) Where the Court makes a finding that a charge against a young person is proved, the Court may, before making any order under [section 283](#DLM153436), obtain a report from a Social Worker.
+(1) Where the court makes a finding that a charge against a young person is proved, the court may, before making any order under [section 283](#DLM153436), obtain a report from a social worker.
 
-(2) The Court shall not make an order under paragraph (k) or paragraph (l) or paragraph (m) or paragraph (n) or paragraph (o) of [section 283](#DLM153436) unless a report from a Social Worker is first obtained by the Court.
+(2) The court shall not make an order under paragraph (k) or paragraph (l) or paragraph (m) or paragraph (n) or paragraph (o) of [section 283](#DLM153436) unless a report from a social worker is first obtained by the court.
 
-(3) The Court shall consider every report furnished to it pursuant to this section.
+(3) The court shall consider every report furnished to it pursuant to this section.
 
-(4) Every report furnished to the Court pursuant to this section shall include—
+(4) Every report furnished to the court pursuant to this section shall include—
 
-- (a) such information relating to the disposition of the case as will assist the Court in its consideration of the matter:
-- (b) such information as the Court may direct.
+- (a) such information relating to the disposition of the case as will assist the court in its consideration of the matter:
+- (b) such information as the court may direct.
 
 (5) Every report required pursuant to this section shall be prepared, where appropriate, in consultation with a Maatua Whangai worker.
 
@@ -7218,7 +7390,7 @@ So far as practicable the sittings of a Youth Court shall be so arranged that—
 (2) Every plan required by subsection (1) shall be prepared—
 
 - (a) where it is proposed to place the young person under the supervision of any person (other than the chief executive), or any organisation, by that person or organisation:
-- (b) by a Social Worker in any other case.
+- (b) by a social worker in any other case.
 
 <details><summary>Amendment history</summary>
 
@@ -7231,28 +7403,28 @@ So far as practicable the sittings of a Youth Court shall be so arranged that—
 
 #### 336 Court may obtain cultural or community report
 
-Before making any order under [section 283](#DLM153436) the Court may make any order that a Family Court is empowered to make under [section 187](#DLM151633), and the provisions of that section shall apply with such modifications as may be necessary.
+Before making any order under [section 283](#DLM153436) the court may make any order that a Family Court is empowered to make under [section 187](#DLM151633), and the provisions of that section shall apply with such modifications as may be necessary.
 
 <a id="DLM154059"></a>
 
 #### 337 Reports may be made orally
 
-The Court may, unless any person entitled to make representations in the proceedings objects, direct that any report required pursuant to [section 334](#DLM154055) (other than a report to which subsection (2) of that section applies) or [section 336](#DLM154058) be made orally to the Court.
+The court may, unless any person entitled to make representations in the proceedings objects, direct that any report required pursuant to [section 334](#DLM154055) (other than a report to which subsection (2) of that section applies) or [section 336](#DLM154058) be made orally to the court.
 
 <a id="DLM154060"></a>
 
 #### 338 Privilege for reports
 
-The provisions of [section 188](#DLM151634) shall apply with such modifications as may be necessary with respect to every report furnished to the Court pursuant to [section 333](#DLM154051) or [section 334](#DLM154055) or [section 336](#DLM154058).
+The provisions of [section 188](#DLM151634) shall apply with such modifications as may be necessary with respect to every report furnished to the court pursuant to [section 333](#DLM154051) or [section 334](#DLM154055) or [section 336](#DLM154058).
 
 <a id="DLM154061"></a>
 
-#### 339 Access to reports and plans under this Part of this Act
+#### 339 Access to reports and plans under this Part
 
 The provisions of [sections 191 to 194](#DLM151637) shall apply with such modifications as may be necessary with respect to—
 
-- (a) every report furnished to the Court pursuant to [section 333](#DLM154051) or [section 334](#DLM154055) or [section 336](#DLM154058); and
-- (b) every plan furnished to the Court pursuant to [section 335](#DLM154056).
+- (a) every report furnished to the court pursuant to [section 333](#DLM154051) or [section 334](#DLM154055) or [section 336](#DLM154058); and
+- (b) every plan furnished to the court pursuant to [section 335](#DLM154056).
 
 ### Written statement of terms of orders
 
@@ -7260,16 +7432,16 @@ The provisions of [sections 191 to 194](#DLM151637) shall apply with such modifi
 
 #### 340 Written statement of terms of certain orders to be given to young person
 
-(1) Where a Court makes an order under paragraph (k) or paragraph (l) or paragraph (m) or paragraph (n) or paragraph (o) of [section 283](#DLM153436), it shall, before the young person leaves the Court, cause a written statement to be supplied to the young person to whom the order relates, and to the barrister or solicitor or Youth Advocate representing the young person, specifying—
+(1) Where a court makes an order under paragraph (k) or paragraph (l) or paragraph (m) or paragraph (n) or paragraph (o) of [section 283](#DLM153436), it shall, before the young person leaves the court, cause a written statement to be supplied to the young person to whom the order relates, and to the barrister or solicitor or youth advocate representing the young person, specifying—
 
 - (a) the terms of the order:
 - (b) in the case of an order referred to in paragraph (n) or paragraph (o) of that section, the reasons for the making of that order:
 - (c) provisions for variation of the order:
 - (d) the existence of rights of appeal against the order or the finding on which the order was based.
 
-(2) For the purposes of subsection (1), the Court may direct that the young person shall remain at the Court for a period, not exceeding 1 hour, as may be necessary to enable the statement to be supplied to the young person.
+(2) For the purposes of subsection (1), the court may direct that the young person shall remain at the court for a period, not exceeding 1 hour, as may be necessary to enable the statement to be supplied to the young person.
 
-(3) Where it is not practicable to supply a written statement to the young person before the young person leaves the Court, the statement shall be supplied to the young person, and to the barrister or solicitor or Youth Advocate representing that young person, as soon as practicable.
+(3) Where it is not practicable to supply a written statement to the young person before the young person leaves the court, the statement shall be supplied to the young person, and to the barrister or solicitor or youth advocate representing that young person, as soon as practicable.
 
 1985 No 120 [s 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
@@ -7315,12 +7487,13 @@ The provisions of [sections 191 to 194](#DLM151637) shall apply with such modifi
 
 <a id="DLM154072"></a>
 
-#### 343 Notice of appeal to be given to local principal manager of the Department
+#### 343 Notice of appeal to be given to local principal manager
 
-Except where the appellant is the chief executive, notice of the fact that an appeal has been lodged under [section 341(2)](#DLM154066) shall be given forthwith by the Registrar of the High Court to the principal manager of the department for the area in which the Court appealed from is situated.
+Except where the appellant is the chief executive, notice of the fact that an appeal has been lodged under [section 341(2)](#DLM154066) shall be given forthwith by the Registrar of the High Court to the principal manager of the department for the area in which the court appealed from is situated.
 
 <details><summary>Amendment history</summary>
 
+- Section 343 heading: amended, on 1 April 1992, pursuant to [section 4(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/15-social-security-amendment-act-1992.md) of the Social Security Amendment Act 1992 (1992 No 15).
 - Section 343: amended, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 343: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -7328,9 +7501,9 @@ Except where the appellant is the chief executive, notice of the fact that an ap
 
 <a id="DLM154076"></a>
 
-#### 344 Notice of appeal not to affect orders unless Court otherwise directs
+#### 344 Notice of appeal not to affect orders unless court otherwise directs
 
-Except where the Court making the order appealed from otherwise directs, the operation of an order made under this Act shall not be suspended by an appeal under [section 341](#DLM154066), and every order made under this Act may be enforced in the same manner in all respects as if no appeal under that section were pending.
+Except where the court making the order appealed from otherwise directs, the operation of an order made under this Act shall not be suspended by an appeal under [section 341](#DLM154066), and every order made under this Act may be enforced in the same manner in all respects as if no appeal under that section were pending.
 
 1980 No 94 [s 174(9)](../1980/94-family-proceedings-act-1980.md#DLM41865)
 
@@ -7338,7 +7511,7 @@ Except where the Court making the order appealed from otherwise directs, the ope
 
 #### 345 Interim custody order pending appeal
 
-(1) Any party to an appeal under [section 341(2)](#DLM154066) may apply to the Court appealed from or to the High Court for an order relating to the custody of the child or young person to whom the appeal relates pending the determination of the appeal, and the Court may make the order on such terms and conditions as it thinks fit.
+(1) Any party to an appeal under [section 341(2)](#DLM154066) may apply to the court appealed from or to the High Court for an order relating to the custody of the child or young person to whom the appeal relates pending the determination of the appeal, and the court may make the order on such terms and conditions as it thinks fit.
 
 (2) Every order made under subsection (1) shall come into force on the day on which it is made and, unless sooner revoked, shall remain in force until the appeal is finally determined by the High Court.
 
@@ -7437,15 +7610,15 @@ Except where the Court making the order appealed from otherwise directs, the ope
 
 (1) Every young person who has been found by a Youth Court to have committed an offence may appeal to the High Court against—
 
-- (a) the finding of the Court:
-- (b) any order made by the Court based on that finding:
-- (c) both the finding of the Court and any order made based on that finding.
+- (a) the finding of the court:
+- (b) any order made by the court based on that finding:
+- (c) both the finding of the court and any order made based on that finding.
 
-(2) A young person may not appeal against a finding of the Court until the young person has been dealt with by the Court under [section 283](#DLM153436).
+(2) A young person may not appeal against a finding of the court until the young person has been dealt with by the court under [section 283](#DLM153436).
 
-(3) Nothing in subsection (2) shall prevent a young person who has not been dealt with by the Court under [section 283](#DLM153436) within 1 month after the date of the finding of the Court from appealing against the finding of the Court.
+(3) Nothing in subsection (2) shall prevent a young person who has not been dealt with by the court under [section 283](#DLM153436) within 1 month after the date of the finding of the court from appealing against the finding of the court.
 
-(4) In any case where a young person has not been dealt with by the Court under [section 283](#DLM153436) within 1 month after the date of the finding of the Court and has not appealed to the High Court under subsection (3), the young person may appeal to the High Court in accordance with subsection (1) after the Court has made any order or imposed any sentence on the young person.
+(4) In any case where a young person has not been dealt with by the court under [section 283](#DLM153436) within 1 month after the date of the finding of the court and has not appealed to the High Court under subsection (3), the young person may appeal to the High Court in accordance with subsection (1) after the court has made any order or imposed any sentence on the young person.
 
 1974 No 72 s 53(1), (2); 1980 No 87 s 2
 
@@ -7469,8 +7642,8 @@ Any parent or guardian or other person having the care of a young person may app
 (1) Any person, other than a young person, who is convicted in a Youth Court of any offence may appeal to the High Court against—
 
 - (a) the conviction:
-- (b) any sentence of the Court based on the conviction:
-- (c) both the conviction and any sentence of the Court based on the conviction.
+- (b) any sentence of the court based on the conviction:
+- (c) both the conviction and any sentence of the court based on the conviction.
 
 (2) No appeal against a conviction may be brought under subsection (1) until the person convicted has been sentenced or otherwise dealt with.
 
@@ -7490,7 +7663,7 @@ Any parent or guardian or other person having the care of a young person may app
 
 #### 355 Application of Part 4 of Summary Proceedings Act 1957
 
-(1) Subject to the provisions of this Part of this Act, the provisions of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 (including the other provisions of that Act that are applied in that Part), as far as they are applicable and with the necessary modifications,—
+(1) Subject to the provisions of this Part, the provisions of [Part 4](../1957/87-summary-proceedings-act-1957.md#DLM312656) of the Summary Proceedings Act 1957 (including the other provisions of that Act that are applied in that Part), as far as they are applicable and with the necessary modifications,—
 
 - (a) so far as they relate to general appeals, shall apply with respect to every appeal under [section 351](#DLM154093) or [section 352](#DLM154094) or [section 353](#DLM154095):
 - (b) so far as they relate to appeals on points of law only by way of case stated, shall apply with respect to every appeal under [section 354](#DLM154096).
@@ -7513,9 +7686,9 @@ Any parent or guardian or other person having the care of a young person may app
 
 #### 356 Effect of notice of appeal on certain orders
 
-(1) The operation of any order made by a Youth Court under paragraph (k) or paragraph (l) or paragraph (m) or paragraph (n) of [section 283](#DLM153436) shall not be affected by the filing of a notice of appeal relating to the order, unless the Youth Court Judge who presided over the Court making the order or, if that Youth Court Judge is not available, some other Youth Court Judge exercising jurisdiction in a Youth Court, on application by the appellant, directs that the operation of the order shall be suspended pending the determination of the appeal.
+(1) The operation of any order made by a Youth Court under paragraph (k) or paragraph (l) or paragraph (m) or paragraph (n) of [section 283](#DLM153436) shall not be affected by the filing of a notice of appeal relating to the order, unless the Youth Court Judge who presided over the court making the order or, if that Youth Court Judge is not available, some other Youth Court Judge exercising jurisdiction in a Youth Court, on application by the appellant, directs that the operation of the order shall be suspended pending the determination of the appeal.
 
-(2) Notice of any application or direction under subsection (1) shall be given by the Registrar to the principal manager of the department for the area in which the Court is situated.
+(2) Notice of any application or direction under subsection (1) shall be given by the Registrar to the principal manager of the department for the area in which the court is situated.
 
 (3) Where a direction is given under subsection (1) in respect of any order, the term of the order shall cease to run from the date of the direction.
 
@@ -7537,19 +7710,20 @@ The provisions of [section 329](#DLM154045), with all necessary modifications, s
 
 #### 358 Presence of young person at hearing of appeal
 
-(1) On the hearing of any appeal relating to an order under paragraph (k) or paragraph (l) or paragraph (m) or paragraph (n) of [section 283](#DLM153436) (not being an appeal on a point of law only), the young person, if the young person is then, pursuant to that order, under the supervision of the chief executive or any other person or organisation, or, as the case may be, is in the custody of the chief executive, shall be entitled to be present unless the High Court or a Judge of that Court otherwise directs.
+(1) On the hearing of any appeal relating to an order under paragraph (k) or paragraph (l) or paragraph (m) or paragraph (n) of [section 283](#DLM153436) (not being an appeal on a point of law only), the young person, if the young person is then, pursuant to that order, under the supervision of the chief executive or any other person or organisation, or, as the case may be, is in the custody of the chief executive, shall be entitled to be present unless the High Court or a Judge of that court otherwise directs.
 
-(2) On the hearing of any appeal relating to an order made under [section 283(n)](#DLM153436) (being an appeal on a point of law only), the young person, if the young person is then in the custody of the chief executive, shall not be entitled to be present except with the leave of the High Court or a Judge of that Court.
+(2) On the hearing of any appeal relating to an order made under [section 283(n)](#DLM153436) (being an appeal on a point of law only), the young person, if the young person is then in the custody of the chief executive, shall not be entitled to be present except with the leave of the High Court or a Judge of that court.
 
 (3) Where under this section a young person is entitled to be present in the High Court on the hearing of any appeal, the person having custody of that young person may, without further authority than this subsection, cause that young person to be taken to the High Court for the hearing.
 
-(4) Where any appeal relating to a young person is made under this Part, the High Court or a Judge of that Court may order that the young person shall be present at the hearing.
+(4) Where any appeal relating to a young person is made under this Part, the High Court or a Judge of that court may order that the young person shall be present at the hearing.
 
 1974 No 72 s 60
 
 <details><summary>Amendment history</summary>
 
 - Section 358(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 358(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
 
@@ -7557,11 +7731,11 @@ The provisions of [section 329](#DLM154045), with all necessary modifications, s
 
 #### 359 Presence of parents at hearing of appeal from decisions of Youth Court
 
-(1) Where any appeal relating to a young person is made under this Part from a decision of a Youth Court, the High Court or a Judge of that Court may order that any parent or guardian of the young person, or any person having the care of the young person, shall be present at the hearing, and may further order that that parent, guardian, or other person shall bring the young person with that person.
+(1) Where any appeal relating to a young person is made under this Part from a decision of a Youth Court, the High Court or a Judge of that court may order that any parent or guardian of the young person, or any person having the care of the young person, shall be present at the hearing, and may further order that that parent, guardian, or other person shall bring the young person with that person.
 
-(2) Where, pursuant to subsection (1), the High Court or a Judge of that Court orders any person to be present at any hearing, the Registrar of that Court shall cause every person so ordered to be present to be served with written notice of the time and place at which that person is required to attend.
+(2) Where, pursuant to subsection (1), the High Court or a Judge of that court orders any person to be present at any hearing, the Registrar of that court shall cause every person so ordered to be present to be served with written notice of the time and place at which that person is required to attend.
 
-(3) If any person fails to attend at the High Court in accordance with an order made under subsection (1), the Court may direct the issue of a warrant to arrest that person and bring that person before the Court.
+(3) If any person fails to attend at the High Court in accordance with an order made under subsection (1), the court may direct the issue of a warrant to arrest that person and bring that person before the court.
 
 (4) At the hearing of any such appeal, any parent or guardian of the young person, or any person having the care of the young person, may be examined in respect of any matter relating to the proceedings.
 
@@ -7569,9 +7743,9 @@ The provisions of [section 329](#DLM154045), with all necessary modifications, s
 
 <a id="DLM154305"></a>
 
-#### 360 Notification of appeal and result of appeal to local Principal Manager of the Department
+#### 360 Notification of appeal and result of appeal to local principal manager
 
-(1) Where any appeal under this Part relates to an order made under paragraph (k) or paragraph (m) or paragraph (n) of [section 283](#DLM153436), an additional copy of the notice of appeal shall be filed, and the Registrar of the Youth Court shall forthwith deliver or post that copy to the principal manager of the Department for the area in which the Court is situated.
+(1) Where any appeal under this Part relates to an order made under paragraph (k) or paragraph (m) or paragraph (n) of [section 283](#DLM153436), an additional copy of the notice of appeal shall be filed, and the Registrar of the Youth Court shall forthwith deliver or post that copy to the principal manager of the department for the area in which the court is situated.
 
 (2) Where the decision of the High Court on any such appeal has been given, the Registrar of the High Court shall send to that principal manager a certificate setting out the result of the appeal.
 
@@ -7583,6 +7757,7 @@ The provisions of [section 329](#DLM154045), with all necessary modifications, s
 
 <details><summary>Amendment history</summary>
 
+- Section 360 heading: amended, on 1 April 1992, pursuant to [section 4(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/15-social-security-amendment-act-1992.md) of the Social Security Amendment Act 1992 (1992 No 15).
 - Section 360(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 360(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 360(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -7594,21 +7769,27 @@ The provisions of [section 329](#DLM154045), with all necessary modifications, s
 
 ## Part 7 Children and young persons in care of chief executive or other persons or bodies
 
+<details><summary>Amendment history</summary>
+
+- Part 7 heading: amended, on 1 October 1999, pursuant to [section 11(3)](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+
+</details>
+
 <a id="DLM154309"></a>
 
 #### 361 Application of sections 362, 364, 365, 387, 390 to 392, 394, and 395
 
 [Sections 362](#DLM154313), [364](#DLM154320), [365](#DLM154326), [387](#DLM154519), [390 to 392](#DLM154526), [394](#DLM154539), and [395](#DLM154544) apply to—
 
-- (a) any child or young person who is placed in the care of the chief executive or an Iwi Social Service or a Cultural Social Service or the Director of a Child and Family Support Service pursuant to an agreement made under [section 139](#DLM151023) or [section 140](#DLM151026) or [section 141](#DLM151029):
+- (a) any child or young person who is placed in the care of the chief executive or an iwi social service or a cultural social service or the director of a child and family support service pursuant to an agreement made under [section 139](#DLM151023) or [section 140](#DLM151026) or [section 141](#DLM151029):
 - (b) any child or young person who is placed in the custody of the chief executive pursuant to [section 39](#DLM150002) or [section 40](#DLM150005) or [section 42](#DLM150010):
-- (c) any child or young person who is placed in the custody of the chief executive or an Iwi Social Service or a Cultural Social Service or the Director of a Child and Family Support Service pursuant to an order made under [section 78](#DLM150069) or [section 101](#DLM150420):
-- (d) any child or young person who is placed under the sole guardianship of the chief executive or an Iwi Social Service or a Cultural Social Service pursuant to an order made under [section 110](#DLM150441):
-- (e) any child or young person who is placed in the custody of an Iwi Social Service or a Cultural Social Service pursuant to [section 234(c)(ii)](#DLM152939):
+- (c) any child or young person who is placed in the custody of the chief executive or an iwi social service or a cultural social service or the director of a child and family support service pursuant to an order made under [section 78](#DLM150069) or [section 101](#DLM150420):
+- (d) any child or young person who is placed under the sole guardianship of the chief executive or an iwi social service or a cultural social service pursuant to an order made under [section 110](#DLM150441):
+- (e) any child or young person who is placed in the custody of an iwi social service or a cultural social service pursuant to [section 234(c)(ii)](#DLM152939):
 - (f) any child or young person who is placed in the custody of the chief executive pursuant to [section 235](#DLM152943):
-- (g) any child or young person who is ordered to be detained in the custody of the chief executive or an Iwi Social Service or a Cultural Social Service pursuant to [section 238(1)(d)](#DLM152948):
+- (g) any child or young person who is ordered to be detained in the custody of the chief executive or an iwi social service or a cultural social service pursuant to [section 238(1)(d)](#DLM152948):
 - (h) any young person who is placed in the custody of the chief executive pursuant to a supervision with residence order made under [section 283(n)](#DLM153436):
-- (i) any child or young person who is placed in the custody of the chief executive or an Iwi Social Service or a Cultural Social Service or the Director of a Child and Family Support Service pursuant to an order made under [section 345](#DLM154077).
+- (i) any child or young person who is placed in the custody of the chief executive or an iwi social service or a cultural social service or the director of a child and family support service pursuant to an order made under [section 345](#DLM154077).
 
 <details><summary>Amendment history</summary>
 
@@ -7635,7 +7816,7 @@ The provisions of [section 329](#DLM154045), with all necessary modifications, s
 
 #### 362 Children and young persons may be placed in care of approved persons
 
-Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [114(2)(c)](#DLM150451), the chief executive or, as the case requires, an Iwi Social Service or a Cultural Social Service or the Director of a Child and Family Support Service may place any child or young person (being a child or young person to whom this section applies) who is in the care or custody or under the guardianship of the chief executive or, as the case requires, that Social Service or that Director in the charge of any person whom or organisation which the chief executive or, as the case requires, that Social Service or that Director considers suitable to provide for that child's or young person's care, control, and upbringing.
+Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [114(2)(c)](#DLM150451), the chief executive or, as the case requires, an iwi social service or a cultural social service or the director of a child and family support service may place any child or young person (being a child or young person to whom this section applies) who is in the care or custody or under the guardianship of the chief executive or, as the case requires, that social service or that director in the charge of any person whom or organisation which the chief executive or, as the case requires, that social service or that director considers suitable to provide for that child's or young person's care, control, and upbringing.
 
 1974 No 72 s 67
 
@@ -7652,9 +7833,9 @@ Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [
 
 (1) The chief executive shall from time to time determine the rates of payment to persons and organisations in whose charge a child or young person is placed pursuant to [section 362](#DLM154313).
 
-(2) Where, pursuant to [section 362](#DLM154313), any person (being the chief executive or an Iwi Social Service or a Cultural Social Service or the Director of a Child and Family Support Service) places a child or young person in the charge of a person or organisation, it is the duty of the first-mentioned person to ensure that the payments specified in subsection (1) are made and that any additional payments necessary to meet the reasonable needs of the child or young person are made.
+(2) Where, pursuant to [section 362](#DLM154313), any person (being the chief executive or an iwi social service or a cultural social service or the director of a child and family support service) places a child or young person in the charge of a person or organisation, it is the duty of the first-mentioned person to ensure that the payments specified in subsection (1) are made and that any additional payments necessary to meet the reasonable needs of the child or young person are made.
 
-(3) Subject to any limits that are determined from time to time by the chief executive, the chief executive or, as the case requires, an Iwi Social Service or a Cultural Social Service or the Director of a Child and Family Support Service may make payments under this section at a higher rate in cases where there is special need.
+(3) Subject to any limits that are determined from time to time by the chief executive, the chief executive or, as the case requires, an iwi social service or a cultural social service or the director of a child and family support service may make payments under this section at a higher rate in cases where there is special need.
 
 1974 No 72 s 68
 
@@ -7729,6 +7910,7 @@ Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [
 
 <details><summary>Amendment history</summary>
 
+- Section 365 heading: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 365(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 365(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -7775,9 +7957,9 @@ Subject to [sections 368](#DLM154333) and [370](#DLM154337) and to any regulatio
 
 (2) The conditions referred to in subsection (1)(a) are—
 
-- (a) the child or young person has, on one or more occasions within the preceding 6 months, absconded from a residence or from police custody:
+- (a) the child or young person has, on 1 or more occasions within the preceding 6 months, absconded from a residence or from Police custody:
 - (b) there is a real likelihood that the child or young person will abscond from the residence:
-- (c) the physical, mental, or emotional wellbeing of the child or young person is likely to be harmed if the child or young person absconds from the residence.
+- (c) the physical, mental, or emotional well-being of the child or young person is likely to be harmed if the child or young person absconds from the residence.
 
 <details><summary>Amendment history</summary>
 
@@ -7791,14 +7973,14 @@ Subject to [sections 368](#DLM154333) and [370](#DLM154337) and to any regulatio
 
 (1) Where any child or young person is placed in secure care, the chief executive shall give notice that the child or young person has been placed in secure care to—
 
-- (a) at least one of the following persons:
+- (a) at least 1 of the following persons:
   - (i) a parent of the child or young person:
   - (ii) a guardian (other than the chief executive) of the child or young person:
   - (iii) any other person previously having the care of the child or young person:
 - (b) any person nominated by the child or young person, in accordance with regulations made under [section 447](#DLM155080), to receive any such notice:
 - (c) either—
   - (i) any barrister or solicitor who represents the child or young person; or
-  - (ii) any Youth Advocate appointed under [section 323](#DLM154035) to represent the child or young person.
+  - (ii) any youth advocate appointed under [section 323](#DLM154035) to represent the child or young person.
 
 (2) Every notice under subsection (1) shall be given—
 
@@ -7828,7 +8010,7 @@ Subject to [sections 368](#DLM154333) and [370](#DLM154337) and to any regulatio
 
 (1) Subject to subsection (2), no child or young person shall be kept in secure care for a continuous period of more than 72 hours, or on more than 3 consecutive days (whether continuously or not), unless an approval has been granted under [section 376](#DLM154347).
 
-(2) Notwithstanding anything in subsection (1), no child or young person (being a child or young person who is placed in the custody of the chief executive pursuant to [section 42](#DLM150010) or [section 235](#DLM152943)) shall be kept in secure care for a continuous period of more than 24 hours unless an approval has been granted under [section 376](#DLM154347) .
+(2) Notwithstanding anything in subsection (1), no child or young person (being a child or young person who is placed in the custody of the chief executive pursuant to [section 42](#DLM150010) or [section 235](#DLM152943)) shall be kept in secure care for a continuous period of more than 24 hours unless an approval has been granted under [section 376](#DLM154347).
 
 (3) In calculating, for the purposes of subsection (2), the period for which a child or young person has been kept in secure care, any period spent in secure care on any of the following days shall not be included:
 
@@ -7853,9 +8035,9 @@ Subject to [sections 368](#DLM154333) and [370](#DLM154337) and to any regulatio
 - (a) the child or young person in respect of whom the application is made:
 - (b) each parent or guardian of the child or young person:
 - (c) any person who had the care of the child or young person immediately before the child or young person was placed in the residence:
-- (d) any other person specified by the Court.
+- (d) any other person specified by the court.
 
-(3) Where notice of an application cannot be given to any person to whom paragraph (b) or paragraph (c) of subsection (2) applies, the Court may, on such terms and conditions as it thinks fit, dispense with the giving of notice to that person.
+(3) Where notice of an application cannot be given to any person to whom paragraph (b) or paragraph (c) of subsection (2) applies, the court may, on such terms and conditions as it thinks fit, dispense with the giving of notice to that person.
 
 <details><summary>Amendment history</summary>
 
@@ -7868,7 +8050,7 @@ Subject to [sections 368](#DLM154333) and [370](#DLM154337) and to any regulatio
 
 #### 372 Registrar may authorise continued detention in secure care until application is determined
 
-(1) Where an application is made under [section 371(1)](#DLM154339) in respect of a child or young person, the Registrar of the Court in which that application is filed may, on the *ex parte* application of the chief executive, make an order authorising the continued detention of that child or young person in secure care.
+(1) Where an application is made under [section 371(1)](#DLM154339) in respect of a child or young person, the Registrar of the court in which that application is filed may, on the *ex parte* application of the chief executive, make an order authorising the continued detention of that child or young person in secure care.
 
 (2) An order made under subsection (1) in respect of a child or young person shall, notwithstanding anything in [section 370](#DLM154337), be sufficient authority to detain that child or young person in secure care until—
 
@@ -7881,9 +8063,9 @@ whichever first occurs.
 
 (4) Where an order is made under subsection (1), any person affected by that order may apply at any time for the discharge of that order.
 
-(5) The provisions of [section 378](#DLM154355) shall apply, with all necessary modifications, with respect to every order made under subsection (1) as if such an order were the decision of a Court on an application made under [section 371](#DLM154339).
+(5) The provisions of [section 378](#DLM154355) shall apply, with all necessary modifications, with respect to every order made under subsection (1) as if such an order were the decision of a court on an application made under [section 371](#DLM154339).
 
-(6) The provisions of [section 379](#DLM154358) shall apply, with all necessary modifications, with respect to every order made under subsection (1) as if such an order were an approval granted by a Court under [section 376](#DLM154347).
+(6) The provisions of [section 379](#DLM154358) shall apply, with all necessary modifications, with respect to every order made under subsection (1) as if such an order were an approval granted by a court under [section 376](#DLM154347).
 
 <details><summary>Amendment history</summary>
 
@@ -7897,7 +8079,7 @@ whichever first occurs.
 
 (1) No person shall be present during the hearing of an application under [section 371](#DLM154339) in respect of a child or young person except—
 
-- (a) officers of the Court:
+- (a) officers of the court:
 - (b) the child or young person:
 - (c) any parent or guardian of the child or young person:
 - (d) any near relative of the child or young person:
@@ -7908,28 +8090,28 @@ whichever first occurs.
   - (i) the child or young person; or
   - (ii) any parent or guardian of the child or young person:
 - (i) the manager of the residence in which the child or young person is detained, or a representative of that manager:
-- (j) any Social Worker:
+- (j) any social worker:
 - (k) witnesses:
 - (ka) persons whom the Judge permits to be present as support persons for any person described in paragraphs (b) to (f) on a request by that person:
-- (l) any person whom the Court permits to be present.
+- (l) any person whom the court permits to be present.
 
 (1A) The Judge must agree to a request under subsection (1)(ka) unless the Judge considers there is a good reason why the named support persons should not be permitted to be present.
 
 (2) Any witness and any support person whom the Judge permitted to be present under subsection (1)(ka) must, if asked to do so by the Judge, leave the courtroom or other room where the hearing is held.
 
-(3) Nothing in this section limits any other power of the Court—
+(3) Nothing in this section limits any other power of the court—
 
 - (a) to hear the application in private; or
 - (b) to permit a McKenzie friend to be present; or
-- (c) to exclude any person from the Court.
+- (c) to exclude any person from the court.
 
 <details><summary>Amendment history</summary>
 
 - Section 373(1)(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 373(1)(ka): inserted, on 18 May 2009, by [section 7(1)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301910) of the Children, Young Persons, and Their Families Amendment Act 2008
-- Section 373(1A): inserted, on 18 May 2009, by [section 7(2)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301910) of the Children, Young Persons, and Their Families Amendment Act 2008
-- Section 373(2): amended, on 18 May 2009, by [section 7(3)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301910) of the Children, Young Persons, and Their Families Amendment Act 2008
-- Section 373(3): substituted, on 18 May 2009, by [section 7(4)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301910) of the Children, Young Persons, and Their Families Amendment Act 2008
+- Section 373(1)(ka): inserted, on 18 May 2009, by [section 7(1)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301910) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
+- Section 373(1A): inserted, on 18 May 2009, by [section 7(2)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301910) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
+- Section 373(2): amended, on 18 May 2009, by [section 7(3)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301910) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
+- Section 373(3): substituted, on 18 May 2009, by [section 7(4)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301910) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
 
 </details>
 
@@ -7937,7 +8119,7 @@ whichever first occurs.
 
 #### 374 Right to make representations
 
-(1) On the hearing of an application under [section 371](#DLM154339) in respect of a child or young person, representations may be made to the Court by—
+(1) On the hearing of an application under [section 371](#DLM154339) in respect of a child or young person, representations may be made to the court by—
 
 - (a) the applicant, or any barrister or solicitor representing the applicant:
 - (b) the child or young person:
@@ -7946,11 +8128,11 @@ whichever first occurs.
 - (e) any lay advocate who appears in support of—
   - (i) the child or young person; or
   - (ii) any parent or guardian of the child or young person:
-- (f) with the leave of the Court, any other person.
+- (f) with the leave of the court, any other person.
 
-(2) Where a child or young person who is the subject of an application under [section 371](#DLM154339) is not represented by a barrister or solicitor, the Court shall—
+(2) Where a child or young person who is the subject of an application under [section 371](#DLM154339) is not represented by a barrister or solicitor, the court shall—
 
-- (a) in the case of a young person to whom [section 361(h)](#DLM154309) applies, appoint a Youth Advocate under [section 323](#DLM154035) to represent that young person, and the provisions of that section and of [sections 324](#DLM154036) and [325](#DLM154037) shall apply with all necessary modifications with respect to that appointment:
+- (a) in the case of a young person to whom [section 361(h)](#DLM154309) applies, appoint a youth advocate under [section 323](#DLM154035) to represent that young person, and the provisions of that section and of [sections 324](#DLM154036) and [325](#DLM154037) shall apply with all necessary modifications with respect to that appointment:
 - (b) in any other case, appoint a barrister or solicitor under [section 159](#DLM151084) to represent that child or young person, and the provisions of that section and of [sections 161](#DLM151088) and [162](#DLM151089) shall apply with all necessary modifications with respect to that appointment.
 
 <a id="DLM154346"></a>
@@ -7963,23 +8145,23 @@ The hearing of an application under [section 371](#DLM154339) shall, where pract
 
 #### 376 Court may authorise continued detention in secure care
 
-(1) If, on an application under [section 371](#DLM154339) in respect of a child or young person, the Court is satisfied that it is necessary, on either or both of the grounds specified in [section 368](#DLM154333), to detain the child or young person in secure care, the Court may grant an approval authorising the continued detention of the child or young person in secure care.
+(1) If, on an application under [section 371](#DLM154339) in respect of a child or young person, the court is satisfied that it is necessary, on either or both of the grounds specified in [section 368](#DLM154333), to detain the child or young person in secure care, the court may grant an approval authorising the continued detention of the child or young person in secure care.
 
-(2) In considering an application under [section 371](#DLM154339), the Court may take into account any oral or documentary material that the Court considers relevant, whether or not it would be admissible in a Court of law.
+(2) In considering an application under [section 371](#DLM154339), the court may take into account any oral or documentary material that the court considers relevant, whether or not it would be admissible in a court of law.
 
-(3) On granting an approval under subsection (1), the Court—
+(3) On granting an approval under subsection (1), the court—
 
 - (a) shall record in writing the reasons for granting the approval; and
-- (b) may impose such conditions relating to the continued detention of the child or young person in secure care as the Court thinks fit.
+- (b) may impose such conditions relating to the continued detention of the child or young person in secure care as the court thinks fit.
 
-(4) Subject to subsection (5), an approval granted under subsection (1) shall be valid for a period of 14 days commencing on the day on which it is granted, or such shorter period as the Court may specify.
+(4) Subject to subsection (5), an approval granted under subsection (1) shall be valid for a period of 14 days commencing on the day on which it is granted, or such shorter period as the court may specify.
 
-(5) Notwithstanding subsection (4), where an application under [section 371](#DLM154339) relates to a child or young person who is remanded, by the High Court or a District Court, in the custody of the chief executive pursuant to subsection (4B) or (5A) of [section 142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)of the Criminal Justice Act 1985, the Court may grant an approval under subsection (1) for such period (being more than 14 days but not more than 28 days) as the Court shall specify, in any case where the Court is satisfied that, because of the length of time for which the child or young person is likely to be detained in the chief executive's custody, the public interest so requires. Any approval so granted shall be valid for the specified period commencing on the day on which it is granted.
+(5) Notwithstanding subsection (4), where an application under [section 371](#DLM154339) relates to a child or young person who is remanded, by the High Court or a District Court, in the custody of the chief executive pursuant to subsection (4B) or (5A) of [section 142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, the court may grant an approval under subsection (1) for such period (being more than 14 days but not more than 28 days) as the court shall specify, in any case where the court is satisfied that, because of the length of time for which the child or young person is likely to be detained in the chief executive's custody, the public interest so requires. Any approval so granted shall be valid for the specified period commencing on the day on which it is granted.
 
 <details><summary>Amendment history</summary>
 
 - Section 376(4): amended, on 8 January 1995, by [section 42(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344635) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 376(5): added, on 8 January 1995, by [section 42(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344635) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 376(5): added, on 8 January 1995, by [section 42(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344635) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 376(5): amended, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
 - Section 376(5): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -7989,9 +8171,9 @@ The hearing of an application under [section 371](#DLM154339) shall, where pract
 
 #### 377 Renewal of approval for continued detention in secure care
 
-(1) The Court may from time to time grant a renewal of an approval granted under [section 376(1)](#DLM154347) upon application made by the chief executive at any time before the approval (or any current renewal of that approval) has expired.
+(1) The court may from time to time grant a renewal of an approval granted under [section 376(1)](#DLM154347) upon application made by the chief executive at any time before the approval (or any current renewal of that approval) has expired.
 
-(2) A renewal of an approval granted under [section 376(1)](#DLM154347) may be granted under this section if the Court is satisfied that the ground on which the approval was granted still obtains.
+(2) A renewal of an approval granted under [section 376(1)](#DLM154347) may be granted under this section if the court is satisfied that the ground on which the approval was granted still obtains.
 
 (3) The provisions of [section 371](#DLM154339) and [sections 373 to 376](#DLM154343) shall apply with all necessary modifications with respect to an application for the renewal of an approval granted under [section 376](#DLM154347) as if it were an application under [section 371](#DLM154339).
 
@@ -8013,21 +8195,21 @@ whichever first occurs.
 
 <a id="DLM154355"></a>
 
-#### 378 Notification of decision of Court
+#### 378 Notification of decision of court
 
-(1) Where the decision of the Court has been given on any application under [section 371](#DLM154339) or [section 377](#DLM154352), the Registrar of the Court shall forthwith give notice in writing of the Court's decision to the following persons:
+(1) Where the decision of the court has been given on any application under [section 371](#DLM154339) or [section 377](#DLM154352), the Registrar of the court shall forthwith give notice in writing of the court's decision to the following persons:
 
 - (a) the child or young person to whom the application relates:
 - (b) each parent or guardian of the child or young person:
 - (c) any person who had the care of the child or young person immediately before the child or young person was placed in the residence:
 - (d) the chief executive:
 - (e) the manager of the residence in which the child or young person is detained:
-- (f) any other person specified by the Court.
+- (f) any other person specified by the court.
 
 (2) Every such notice shall contain, where applicable,—
 
-- (a) the reasons recorded by the Court for granting the approval or the renewal of the approval:
-- (b) any conditions imposed by the Court on the continued detention of the child or young person.
+- (a) the reasons recorded by the court for granting the approval or the renewal of the approval:
+- (b) any conditions imposed by the court on the continued detention of the child or young person.
 
 <details><summary>Amendment history</summary>
 
@@ -8040,11 +8222,11 @@ whichever first occurs.
 
 #### 379 Review of decision to grant or renew approval
 
-(1) Where a Court grants an approval under [section 376](#DLM154347), or grants a renewal of an approval under [section 377](#DLM154352), or imposes any condition under either of those sections relating to the continued detention of a child or young person in secure care, that Court or the High Court may from time to time, on the application of the child or young person to whom the approval or condition relates, or any barrister or solicitor or Youth Advocate representing that child or young person, review that decision.
+(1) Where a court grants an approval under [section 376](#DLM154347), or grants a renewal of an approval under [section 377](#DLM154352), or imposes any condition under either of those sections relating to the continued detention of a child or young person in secure care, that court or the High Court may from time to time, on the application of the child or young person to whom the approval or condition relates, or any barrister or solicitor or youth advocate representing that child or young person, review that decision.
 
 (2) The fact that an application for a review is lodged or is pending under this section shall not affect any approval to detain the child or young person in secure care, which approval shall, unless it sooner expires, continue pending the review.
 
-(3) On any review under this section the Court may make such order as may be just.
+(3) On any review under this section the court may make such order as may be just.
 
 <a id="DLM154359"></a>
 
@@ -8057,7 +8239,7 @@ whichever first occurs.
 - (a) the child or young person who is placed in secure care:
 - (b) any parent or guardian of the child or young person:
 - (c) any person who had the care of the child or young person immediately before the child or young person was placed in a residence:
-- (d) any barrister or solicitor or Youth Advocate representing the child or young person.
+- (d) any barrister or solicitor or youth advocate representing the child or young person.
 
 (3) The fact that an application has been made under this section shall not affect any authority to detain the child or young person in secure care.
 
@@ -8065,11 +8247,11 @@ whichever first occurs.
 
 #### 381 Notice of application for review of detention in secure care
 
-(1) Subject to subsection (3), where any application is made under [section 380](#DLM154359), the person making the application shall give written notice of the application to the manager of the residence in which the child or young person is detained in secure care and to such other persons (if any) as the Court directs.
+(1) Subject to subsection (3), where any application is made under [section 380](#DLM154359), the person making the application shall give written notice of the application to the manager of the residence in which the child or young person is detained in secure care and to such other persons (if any) as the court directs.
 
 (2) Every person who is given notice of an application under [section 380](#DLM154359) shall be entitled to appear and be heard on the hearing of the application.
 
-(3) Notwithstanding anything in subsection (1), a review of a decision to place a child or young person in secure care may be made upon an *ex parte* application if the Court is satisfied that the delay that would be caused by proceeding on notice would or might entail undue hardship.
+(3) Notwithstanding anything in subsection (1), a review of a decision to place a child or young person in secure care may be made upon an *ex parte* application if the court is satisfied that the delay that would be caused by proceeding on notice would or might entail undue hardship.
 
 <details><summary>Amendment history</summary>
 
@@ -8081,19 +8263,19 @@ whichever first occurs.
 
 #### 382 Disposal of application for review of detention in secure care
 
-(1) On an application under [section 380](#DLM154359) in respect of the detention of a child or young person in secure care, the Court may—
+(1) On an application under [section 380](#DLM154359) in respect of the detention of a child or young person in secure care, the court may—
 
 - (a) order that the child or young person be released from secure care; or
 - (b) refuse the application; or
-- (c) refuse the application and impose such conditions relating to the detention of the child or young person in secure care as the Court thinks fit.
+- (c) refuse the application and impose such conditions relating to the detention of the child or young person in secure care as the court thinks fit.
 
-(2) In considering an application under [section 380](#DLM154359) of this Act, the Court may take into account any oral or documentary material that the Court considers relevant, whether or not it would be admissible in a Court of law.
+(2) In considering an application under [section 380](#DLM154359), the court may take into account any oral or documentary material that the court considers relevant, whether or not it would be admissible in a court of law.
 
 <a id="DLM154363"></a>
 
 #### 383 Review of refusal of application
 
-(1) Where a Court refuses an application under [section 380](#DLM154359), or refuses an application under that section and imposes any condition pursuant to [section 382(1)(c)](#DLM154362), the applicant or any other person who would have been entitled, pursuant to [section 380(2)](#DLM154359), to make that application may apply to the High Court to review that decision.
+(1) Where a court refuses an application under [section 380](#DLM154359), or refuses an application under that section and imposes any condition pursuant to [section 382(1)(c)](#DLM154362), the applicant or any other person who would have been entitled, pursuant to [section 380(2)](#DLM154359), to make that application may apply to the High Court to review that decision.
 
 (2) On any review under this section the High Court may make such order as may be just.
 
@@ -8238,7 +8420,7 @@ The manager may cause to be inspected, in accordance with the regulations, any m
 
 (1) In exercising a power of search conferred by [sections 384B](#DLM154393) and [384C](#DLM154395), a member of staff may have with him or her, and use for the purposes of searching, any dog trained for that purpose.
 
-(2) A dog must not be used unless it is under the control of another person (being a police employee, or a customs officer, or a member of the Armed Forces, or an employee of the Department of Corrections), who may accompany the member of staff for the purposes of the search.
+(2) A dog must not be used unless it is under the control of another person (being a Police employee, or a Customs officer, or a member of the Armed Forces, or an employee of the Department of Corrections), who may accompany the member of staff for the purposes of the search.
 
 (3) A member of staff who uses a dog for the purposes of searching any child or young person must conduct the search with decency and sensitivity and in a manner that—
 
@@ -8280,13 +8462,14 @@ The manager may cause to be inspected, in accordance with the regulations, any m
   - (ii) in the case of a search carried out under [section 384C](#DLM154395), to ensure the safety of the child or young person by detecting any harmful item, or to detect any article, drug, or substance that may not be lawfully possessed by the child or young person in the residence; or
   - (iii) in the case of a search carried out under [section 384E](#DLM154399), to ensure the safety of the child or young person and the safety of others by detecting any harmful item; and
 - (b) that any item seized during the inspection or search will, after consultation with the child or young person, be dealt with in the ways provided for by the regulations; and
-- (c) that any item seized during the inspection or search and subsequently handed to a member of the police in accordance with the regulations may be used as evidence in criminal proceedings against the child or young person.
+- (c) that any item seized during the inspection or search and subsequently handed to a constable in accordance with the regulations may be used as evidence in criminal proceedings against the child or young person.
 
 (2) The explanation required by subsection (1) need not be given if the member of staff has reasonable grounds for believing that the situation involves a serious and immediate risk to the safety of the child or young person or of any other person.
 
 <details><summary>Amendment history</summary>
 
 - Section 384F: inserted, on 25 June 2001, by [section 4](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85915) of the Children, Young Persons, and Their Families Amendment Act 2001 (2001 No 3).
+- Section 384F(1)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -8303,10 +8486,10 @@ The manager may cause to be inspected, in accordance with the regulations, any m
 - (a) a person who is not of the same sex as the child or young person, unless the person is a parent or guardian (other than the chief executive) of the child or young person or a person who would otherwise have the care of the child or young person:
 - (b) another child or young person in the residence.
 
-(4) A pat down search or a strip search must not be conducted unless 1 of the following persons is also present:
+(4) A pat down search or a strip search must not be conducted unless one of the following persons is also present:
 
 - (a) another member of staff:
-- (b) a member of the police:
+- (b) a constable:
 - (c) a parent or guardian (other than the chief executive) of the child or young person or a person who would otherwise have the care of the child or young person.
 
 (5) A person who conducts a pat down search or a strip search must conduct the search with decency and sensitivity and in a manner that affords the child or young person being searched the greatest degree of privacy and dignity consistent with the purpose of the search.
@@ -8314,6 +8497,7 @@ The manager may cause to be inspected, in accordance with the regulations, any m
 <details><summary>Amendment history</summary>
 
 - Section 384G: inserted, on 25 June 2001, by [section 4](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85915) of the Children, Young Persons, and Their Families Amendment Act 2001 (2001 No 3).
+- Section 384G(4)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -8393,19 +8577,25 @@ A child or young person who has had his or her mail inspected under [section 384
 - (c) leaves or is taken without authority from the care of any person or organisation in whose charge that child or young person was placed pursuant to [section 362](#DLM154313):
 - (d) refuses or neglects to return to the care of any such person or organisation.
 
-(2) Any child or young person to whom this section applies may be detained without warrant by any member of the police or a Social Worker and returned to any residence or to the care of any person or organisation, as the case may be, or otherwise dealt with in accordance with this Act.
+(2) Any child or young person to whom this section applies may be detained without warrant by any constable or a social worker and returned to any residence or to the care of any person or organisation, as the case may be, or otherwise dealt with in accordance with this Act.
 
 (3) A child or young person to whom this section applies, unless that child or young person was being detained pursuant to [section 238(1)(d)](#DLM152948) or (e) or [section 142A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985, does not, by reason only of an act or omission referred to in subsection (1), commit an offence against [section 120](../1961/43-crimes-act-1961.md#DLM329014) of the Crimes Act 1961.
 
-(4) For the purpose of detaining without warrant any child or young person who leaves or is taken without authority from a residence under this Act, every member of the staff of any such residence shall, if it is administered by the Crown, have the powers conferred on a Social Worker by subsection (2).
+(4) For the purpose of detaining without warrant any child or young person who leaves or is taken without authority from a residence under this Act, every member of the staff of any such residence shall, if it is administered by the Crown, have the powers conferred on a social worker by subsection (2).
 
 1974 No 72 s 104; 1977 No 126 s 18(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 385(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM154515"></a>
 
 #### 386 Search warrants
 
-(1) Any Judge or Justice or Community Magistrate or any Registrar (not being a member of the police) who, on application in writing made on oath by any member of the police or a Social Worker, is satisfied that there are reasonable grounds for suspecting that a child or young person to whom [section 385](#DLM154514) applies is for the time being at any known premises or place, may issue a warrant authorising any member of the police or Social Worker to—
+(1) Any Judge or Justice or Community Magistrate or any Registrar (not being a constable) who, on application in writing made on oath by any constable or a social worker, is satisfied that there are reasonable grounds for suspecting that a child or young person to whom [section 385](#DLM154514) applies is for the time being at any known premises or place, may issue a warrant authorising any constable or social worker to—
 
 - (a) enter and search, by force if necessary, any such premises or place specified in the warrant; and
 - (b) remove the child or young person, using such force as may reasonably be necessary; and
@@ -8419,6 +8609,7 @@ A child or young person who has had his or her mail inspected under [section 384
 
 <details><summary>Amendment history</summary>
 
+- Section 386(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 386(1): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 386(2): repealed, on 2 September 1996, by section 2(2) of the Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112).
 
@@ -8434,6 +8625,7 @@ The chief executive may, from time to time, make such payments as may be necessa
 
 <details><summary>Amendment history</summary>
 
+- Section 387 heading: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 387: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
@@ -8479,7 +8671,7 @@ The chief executive may, from time to time, make grants or provide financial ass
 
 #### 390 Power to control finances of young persons under guardianship or in custody
 
-(1) Every person (being the chief executive or an Iwi Social Service or a Cultural Social Service or the Director of a Child and Family Support Service) shall have such authority and powers as may be necessary to exercise control over the earnings and other income of any young person (being a young person to whom this section applies) who is in the care or custody, or under the guardianship, of that person, and may for that purpose—
+(1) Every person (being the chief executive or an iwi social service or a cultural social service or the director of a child and family support service) shall have such authority and powers as may be necessary to exercise control over the earnings and other income of any young person (being a young person to whom this section applies) who is in the care or custody, or under the guardianship, of that person, and may for that purpose—
 
 - (a) open an account in the name of that young person in any bank:
 - (b) pay or arrange for the payment or crediting of the whole or any part of the earnings or other income of that young person into that account.
@@ -8487,9 +8679,9 @@ The chief executive may, from time to time, make grants or provide financial ass
 (2) Any account opened under subsection (1) shall be operated either—
 
 - (a) by the young person; or
-- (b) if the chief executive or, as the case requires, the Iwi Social Service or the Cultural Social Service or the Director of the Child and Family Support Service so directs, by the young person jointly with a person nominated by the chief executive or, as the case requires, that Social Service or that Director.
+- (b) if the chief executive or, as the case requires, the iwi social service or the cultural social service or the director of the child and family support service so directs, by the young person jointly with a person nominated by the chief executive or, as the case requires, that social service or that director.
 
-(3) All money standing to the credit of a young person in any such account shall be paid to the young person when the young person is discharged from the care, custody, or guardianship of the chief executive or, as the case requires, of the Iwi Social Service or the Cultural Social Service or the Director of a Child and Family Support Service, and may be paid at any time before the young person is so discharged if the chief executive or, as the case requires, that Social Service or that Director thinks fit.
+(3) All money standing to the credit of a young person in any such account shall be paid to the young person when the young person is discharged from the care, custody, or guardianship of the chief executive or, as the case requires, of the iwi social service or the cultural social service or the director of a child and family support service, and may be paid at any time before the young person is so discharged if the chief executive or, as the case requires, that social service or that director thinks fit.
 
 1974 No 72 s 50
 
@@ -8508,9 +8700,9 @@ The chief executive may, from time to time, make grants or provide financial ass
 
 #### 391 Imposition of charge to meet expenses of providing care for children and young persons
 
-(1) Where any child or young person to whom this section applies receives earnings or income, the chief executive or, as the case requires, an Iwi Social Service or a Cultural Social Service or the Director of a Child and Family Support Service may impose a charge to meet the expenses of providing for the care of that child or young person.
+(1) Where any child or young person to whom this section applies receives earnings or income, the chief executive or, as the case requires, an iwi social service or a cultural social service or the director of a child and family support service may impose a charge to meet the expenses of providing for the care of that child or young person.
 
-(2) No charge imposed under subsection (1) shall exceed 25 percent of the net earnings and other income of the child or young person.
+(2) No charge imposed under subsection (1) shall exceed 25% of the net earnings and other income of the child or young person.
 
 <details><summary>Amendment history</summary>
 
@@ -8552,21 +8744,19 @@ The chief executive may, from time to time, make grants or provide financial ass
 (1) Subject to subsections (2) and (3), no liability in tort shall attach to—
 
 - (a) the chief executive, or any employee of the department; or
-- (b) any Iwi Social Service or Cultural Social Service or Child and Family Support Service, or any member or employee of any such Social Service or Support Service; or
+- (b) any iwi social service or cultural social service or child and family support service, or any member or employee of any such social service or support service; or
 - (c) any person or organisation in whose charge a child or young person is placed pursuant to [section 362](#DLM154313), or any member or employee of any such person or organisation,—
 
 in respect of an act or omission on the part of a child or young person to whom this section applies.
 
 (2) Nothing in subsection (1) applies if the act or omission—
 
-- (a) occurs while the child or young person is acting as the employee or agent of any person, organisation, Social Service, or Support Service referred to in any of paragraphs (a) to (c) of subsection (1), or of any member or employee of any such person, organisation, Social Service, or Support Service; and
+- (a) occurs while the child or young person is acting as the employee or agent of any person, organisation, social service, or support service referred to in any of paragraphs (a) to (c) of subsection (1), or of any member or employee of any such person, organisation, social service, or support service; and
 - (b) is within the scope of the child's or young person's employment or authority as such.
 
 (3) Nothing in subsection (1) exempts any person or organisation referred to in paragraph (c) of that subsection from any liability in tort for any loss resulting from the use, care, or control of a motor vehicle, if that motor vehicle is in the possession or under the control of a child or young person with the authority of that person or organisation.
 
 (4) In subsection (3), the term **motor vehicle** has the same meaning as in the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
-
-1974 No 72 s 51
 
 <details><summary>Amendment history</summary>
 
@@ -8585,27 +8775,30 @@ in respect of an act or omission on the part of a child or young person to whom 
 
 Where a child or young person to whom this section applies dies, the following provisions shall apply:
 
-- (a) where the child or young person was, at the time of his or her death, in the care or custody or under the guardianship of an Iwi Social Service or a Cultural Social Service or the Director of a Child and Family Support Service, that Social Service or, as the case requires, that Director shall give notice of the death—
-  - (i) forthwith on learning of it, to a member of the police:
+- (a) where the child or young person was, at the time of his or her death, in the care or custody or under the guardianship of an iwi social service or a cultural social service or the director of a child and family support service, that social service or, as the case requires, that director shall give notice of the death—
+  - (i) forthwith on learning of it, to a constable:
   - (ii) within 24 hours of learning of it, to the principal manager of the department for the area in which the child or young person was residing at the time of his or her death:
 - (b) where the child or young person was, at the time of his or her death, in the charge of any person or organisation pursuant to [section 362](#DLM154313), that person or organisation shall give notice of the death—
-  - (i) forthwith on learning of it, to a member of the police:
+  - (i) forthwith on learning of it, to a constable:
   - (ii) within 24 hours of learning of it, to the principal manager of the department for the area in which the child or young person was residing at the time of his or her death:
-- (c) where the child or young person was, at the time of his or her death, residing in a residence established under [section 364](#DLM154320), the person in charge of that residence shall, on learning of that death, forthwith notify a member of the police.
+- (c) where the child or young person was, at the time of his or her death, residing in a residence established under [section 364](#DLM154320), the person in charge of that residence shall, on learning of that death, forthwith notify a constable.
 
 1974 No 72 ss 69A, 82; [1988 No 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md) s [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 395(a): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 395(a)(i): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 395(a)(ii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 395(b)(i): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 395(b)(ii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 395(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
 <a id="DLM154548"></a>
 
-## Part 8 Provisions relating to Iwi Social Services, Cultural Social Services, Child and Family Support Services, and Community Services
+## Part 8 Provisions relating to iwi social services, cultural social services, child and family support services, and community services
 
 <details><summary>Amendment history</summary>
 
@@ -8613,7 +8806,7 @@ Where a child or young person to whom this section applies dies, the following p
 
 </details>
 
-### Iwi Social Services, Cultural Social Services, and Child and Family Support Services
+### Iwi social services, cultural social services, and child and family support services
 
 <details><summary>Amendment history</summary>
 
@@ -8623,13 +8816,13 @@ Where a child or young person to whom this section applies dies, the following p
 
 <a id="DLM154552"></a>
 
-#### 396 Approval of Iwi Social Services, Cultural Social Services, and Child and Family Support Services
+#### 396 Approval of iwi social services, cultural social services, and child and family support services
 
-(1) The chief executive may, from time to time, on application made to the chief executive, approve any incorporated body (being a body established by an iwi) as an Iwi Social Service for the purposes of this Act.
+(1) The chief executive may, from time to time, on application made to the chief executive, approve any incorporated body (being a body established by an iwi) as an iwi social service for the purposes of this Act.
 
-(2) The chief executive may, from time to time, on application made to the chief executive, approve any incorporated body (being a body established by one or more cultural groups (not being iwi) within New Zealand) as a Cultural Social Service for the purposes of this Act.
+(2) The chief executive may, from time to time, on application made to the chief executive, approve any incorporated body (being a body established by 1 or more cultural groups (not being iwi) within New Zealand) as a cultural social service for the purposes of this Act.
 
-(3) The chief executive may, from time to time, on application made to the chief executive, approve any organisation or body (including a children's home), whether incorporated or unincorporated, as a Child and Family Support Service for the purposes of this Act.
+(3) The chief executive may, from time to time, on application made to the chief executive, approve any organisation or body (including a children's home), whether incorporated or unincorporated, as a child and family support service for the purposes of this Act.
 
 (4) The chief executive may grant an approval under this section subject to such conditions as the chief executive thinks fit.
 
@@ -8647,10 +8840,10 @@ Where a child or young person to whom this section applies dies, the following p
 
 #### 397 Restrictions on granting of approval
 
-The chief executive shall not approve any body or organisation as an Iwi Social Service or a Cultural Social Service or a Child and Family Support Service unless the chief executive, after making such enquiries as may be appropriate, is satisfied that the body or organisation is—
+The chief executive shall not approve any body or organisation as an iwi social service or a cultural social service or a child and family support service unless the chief executive, after making such enquiries as may be appropriate, is satisfied that the body or organisation is—
 
 - (a) suitable to act as the custodian or guardian of children and young persons; and
-- (b) capable of exercising or performing the powers, duties, and functions conferred or imposed by or under this Act on an Iwi Social Service or, as the case requires, a Cultural Social Service or a Child and Family Support Service.
+- (b) capable of exercising or performing the powers, duties, and functions conferred or imposed by or under this Act on an iwi social service or, as the case requires, a cultural social service or a child and family support service.
 
 <details><summary>Amendment history</summary>
 
@@ -8682,17 +8875,17 @@ The chief executive shall not decline an application for an approval under [sect
 
 #### 399 Revocation of approval
 
-(1) Subject to this section, where the chief executive is satisfied, in relation to any Iwi Social Service or Cultural Social Service or Child and Family Support Service, that proper standards of care are not being provided for the children and young persons who are in the custody or under the guardianship of that Social Service or Support Service, the chief executive may exercise either or both of the following powers:
+(1) Subject to this section, where the chief executive is satisfied, in relation to any iwi social service or cultural social service or child and family support service, that proper standards of care are not being provided for the children and young persons who are in the custody or under the guardianship of that social service or support service, the chief executive may exercise either or both of the following powers:
 
-- (a) if the chief executive considers that suspension of the approval of the Iwi Social Service or Cultural Social Service or Child and Family Support Service is desirable in the public interest, the chief executive may suspend the approval of that Social Service or Support Service:
-- (b) after giving the Social Service or Support Service not less than 60 days' notice of the date on which the chief executive will consider the matter, the chief executive may revoke the approval of that Social Service or Support Service.
+- (a) if the chief executive considers that suspension of the approval of the iwi social service or cultural social service or child and family support service is desirable in the public interest, the chief executive may suspend the approval of that social service or support service:
+- (b) after giving the social service or support service not less than 60 days' notice of the date on which the chief executive will consider the matter, the chief executive may revoke the approval of that social service or support service.
 
-(2) Where, under subsection (1), the chief executive revokes or suspends the approval of an Iwi Social Service or a Cultural Social Service or a Child and Family Support Service, the chief executive shall—
+(2) Where, under subsection (1), the chief executive revokes or suspends the approval of an iwi social service or a cultural social service or a child and family support service, the chief executive shall—
 
-- (a) give notice of the suspension or revocation to the Iwi Social Service or Cultural Social Service or Child and Family Support Service and the reasons for it; and
+- (a) give notice of the suspension or revocation to the iwi social service or cultural social service or child and family support service and the reasons for it; and
 - (b) give notice of the suspension or revocation in the *Gazette*.
 
-(3) Every Iwi Social Service or Cultural Social Service or Child and Family Support Service to whom a notice is given under subsection (1)(b) is entitled to make submissions to the chief executive, and the chief executive shall have regard to those submissions before deciding whether or not to revoke the approval of that Social Service or Support Service.
+(3) Every iwi social service or cultural social service or child and family support service to whom a notice is given under subsection (1)(b) is entitled to make submissions to the chief executive, and the chief executive shall have regard to those submissions before deciding whether or not to revoke the approval of that social service or support service.
 
 <details><summary>Amendment history</summary>
 
@@ -8707,15 +8900,15 @@ The chief executive shall not decline an application for an approval under [sect
 
 <a id="DLM154564"></a>
 
-#### 400 Assessment of Iwi Social Services, etc
+#### 400 Assessment of iwi social services, etc
 
-(1) Any Social Worker or other officer of the Department authorised by the chief executive may, from time to time, carry out an assessment of an Iwi Social Service or a Cultural Social Service or a Child and Family Support Service for the purpose of assessing—
+(1) Any social worker or other officer of the department authorised by the chief executive may, from time to time, carry out an assessment of an iwi social service or a cultural social service or a child and family support service for the purpose of assessing—
 
-- (a) the operation of that Social Service or Support Service:
-- (b) the standards of care being provided for the children and young persons who are in the care or custody or under the guardianship of that Social Service or Support Service:
-- (c) the practices and procedures applying in respect of the Social Service or Support Service.
+- (a) the operation of that social service or support service:
+- (b) the standards of care being provided for the children and young persons who are in the care or custody or under the guardianship of that social service or support service:
+- (c) the practices and procedures applying in respect of the social service or support service.
 
-(2) Every Social Worker or officer of the department who carries out an assessment of an Iwi Social Service or a Cultural Social Service or a Child and Family Support Service under subsection (1) shall prepare a report on that assessment for the chief executive, and a copy of that report shall be supplied by the chief executive to that Social Service or Support Service.
+(2) Every social worker or officer of the department who carries out an assessment of an iwi social service or a cultural social service or a child and family support service under subsection (1) shall prepare a report on that assessment for the chief executive, and a copy of that report shall be supplied by the chief executive to that social service or support service.
 
 <details><summary>Amendment history</summary>
 
@@ -8727,25 +8920,25 @@ The chief executive shall not decline an application for an approval under [sect
 
 <a id="DLM154567"></a>
 
-#### 401 Powers of persons carrying out assessment of Iwi Social Service, etc
+#### 401 Powers of persons carrying out assessment of iwi social service, etc
 
-(1) For the purpose of carrying out an assessment of an Iwi Social Service or a Cultural Social Service or a Child and Family Support Service under [section 400](#DLM154564), a Social Worker or other officer of the Department authorised by the chief executive may—
+(1) For the purpose of carrying out an assessment of an iwi social service or a cultural social service or a child and family support service under [section 400](#DLM154564), a social worker or other officer of the department authorised by the chief executive may—
 
-- (a) at any reasonable time enter any premises that are occupied by the Social Service or Support Service and that provide residential accommodation for children or young persons who are in the care or custody or under the guardianship of the Social Service or Support Service and inspect any part of those premises:
+- (a) at any reasonable time enter any premises that are occupied by the social service or support service and that provide residential accommodation for children or young persons who are in the care or custody or under the guardianship of the social service or support service and inspect any part of those premises:
 - (b) interview—
-  - (i) the Convener of the Social Service or, as the case requires, the Director of the Support Service:
-  - (ii) any officer or employee of the Social Service or Support Service:
-- (c) communicate with any person having the care of any child or young person who is in the care or custody or under the guardianship of that Social Service or Support Service and with that child or young person:
-- (d) examine any documents or records that are held by that Social Service or Support Service and that relate to any child or young person who is in the care or custody or under the guardianship of the Social Service or Support Service.
+  - (i) the convener of the social service or, as the case requires, the director of the support service:
+  - (ii) any officer or employee of the social service or support service:
+- (c) communicate with any person having the care of any child or young person who is in the care or custody or under the guardianship of that social service or support service and with that child or young person:
+- (d) examine any documents or records that are held by that social service or support service and that relate to any child or young person who is in the care or custody or under the guardianship of the social service or support service.
 
-(2) Every Social Worker or officer shall give reasonable notice of that person's intention to enter any premises pursuant to subsection (1)(a) to the Social Service or Support Service concerned.
+(2) Every social worker or officer shall give reasonable notice of that person's intention to enter any premises pursuant to subsection (1)(a) to the social service or support service concerned.
 
-(3) Every Social Worker or officer shall, on entering any premises under this section, and when requested at any subsequent time, produce—
+(3) Every social worker or officer shall, on entering any premises under this section, and when requested at any subsequent time, produce—
 
 - (a) evidence of that person's authority to enter the premises; and
 - (b) evidence of that person's identity.
 
-(4) Any Social Worker or officer who is carrying out an assessment under [section 400](#DLM154564) may at any time be accompanied by such other person or persons (including a medical practitioner) as may be necessary to carry out the assessment.
+(4) Any social worker or officer who is carrying out an assessment under [section 400](#DLM154564) may at any time be accompanied by such other person or persons (including a medical practitioner) as may be necessary to carry out the assessment.
 
 <details><summary>Amendment history</summary>
 
@@ -8757,9 +8950,9 @@ The chief executive shall not decline an application for an approval under [sect
 
 <a id="DLM154571"></a>
 
-#### 402 Convener of Iwi Social Service or Cultural Social Service to have power of decision for purposes of this Act
+#### 402 Convener of iwi social service or cultural social service to have power of decision for purposes of this Act
 
-Where, pursuant to any provision of this Act, a child or young person is placed in the care or custody or under the guardianship of an Iwi Social Service or a Cultural Social Service, the Convener of that Social Service shall have and may exercise or carry out, on behalf of the Social Service, all rights, powers, and duties in respect of the child or young person that are conferred or imposed on the Social Service by virtue of this Act.
+Where, pursuant to any provision of this Act, a child or young person is placed in the care or custody or under the guardianship of an iwi social service or a cultural social service, the convener of that social service shall have and may exercise or carry out, on behalf of the social service, all rights, powers, and duties in respect of the child or young person that are conferred or imposed on the social service by virtue of this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -8771,13 +8964,13 @@ Where, pursuant to any provision of this Act, a child or young person is placed 
 
 <a id="DLM154574"></a>
 
-#### 403 Approval of Community Services
+#### 403 Approval of community services
 
-(1) The chief executive may, from time to time, on application by any person, body, or organisation whether incorporated or unincorporated, approve any service as a Community Service for the purposes of this Act, either generally or subject to such limitations as the chief executive may specify.
+(1) The chief executive may, from time to time, on application by any person, body, or organisation whether incorporated or unincorporated, approve any service as a community service for the purposes of this Act, either generally or subject to such limitations as the chief executive may specify.
 
 (2) The chief executive may grant an approval under this section subject to such conditions as the chief executive thinks fit.
 
-(3) The chief executive shall not approve any service to be a Community Service unless the chief executive is satisfied that the service will provide services designed to further all or any of the objects of this Act (as set out in [section 4](#DLM149438)).
+(3) The chief executive shall not approve any service to be a community service unless the chief executive is satisfied that the service will provide services designed to further all or any of the objects of this Act (as set out in [section 4](#DLM149438)).
 
 <details><summary>Amendment history</summary>
 
@@ -8809,17 +9002,17 @@ The chief executive shall not decline an application for an approval under [sect
 
 #### 405 Revocation of approval
 
-(1) Subject to this section, where the chief executive is satisfied, in relation to any Community Service, that the Service is no longer providing services designed to further the objects of this Act, or is not providing services of an adequate standard, the chief executive may exercise either or both of the following powers:
+(1) Subject to this section, where the chief executive is satisfied, in relation to any community service, that the service is no longer providing services designed to further the objects of this Act, or is not providing services of an adequate standard, the chief executive may exercise either or both of the following powers:
 
-- (a) if the chief executive considers that suspension of the approval of the Community Service is desirable in the public interest, the chief executive may suspend the approval of the Service:
-- (b) after giving the Service not less than 60 days' notice of the date on which the chief executive will consider the matter, the chief executive may revoke the approval of the Service.
+- (a) if the chief executive considers that suspension of the approval of the community service is desirable in the public interest, the chief executive may suspend the approval of the service:
+- (b) after giving the service not less than 60 days' notice of the date on which the chief executive will consider the matter, the chief executive may revoke the approval of the service.
 
-(2) Where the chief executive revokes or suspends the approval of a Community Service under subsection (1), the chief executive shall—
+(2) Where the chief executive revokes or suspends the approval of a community service under subsection (1), the chief executive shall—
 
-- (a) give notice of the suspension or revocation to the Community Service and the reasons for it; and
+- (a) give notice of the suspension or revocation to the community service and the reasons for it; and
 - (b) give notice of the suspension or revocation in the *Gazette*.
 
-(3) Every Community Service to whom a notice is given under subsection (1)(b) is entitled to make submissions to the chief executive, and the chief executive shall have regard to those submissions before deciding whether or not to revoke the approval of the Service.
+(3) Every community service to whom a notice is given under subsection (1)(b) is entitled to make submissions to the chief executive, and the chief executive shall have regard to those submissions before deciding whether or not to revoke the approval of the service.
 
 <details><summary>Amendment history</summary>
 
@@ -8833,9 +9026,9 @@ The chief executive shall not decline an application for an approval under [sect
 
 <a id="DLM154580"></a>
 
-#### 406 Financial assistance to Community Services
+#### 406 Financial assistance to community services
 
-(1) Subject to any general directions given from time to time by the Minister, the chief executive may, from time to time, make grants or provide financial assistance to any Community Service.
+(1) Subject to any general directions given from time to time by the Minister, the chief executive may, from time to time, make grants or provide financial assistance to any community service.
 
 (2) Any grants made, or financial assistance provided, under subsection (1) may be made or provided on such conditions, including conditions as to repayment and the giving of security to secure repayment, as the chief executive thinks fit.
 
@@ -8848,9 +9041,9 @@ The chief executive shall not decline an application for an approval under [sect
 
 <a id="DLM154582"></a>
 
-#### 407 Chief executive may contract with Community Services for provision of services
+#### 407 Chief executive may contract with community services for provision of services
 
-The chief executive may from time to time, on behalf of the Crown, enter into a contract with any Community Service for the provision, by that Community Service, of such services as the chief executive considers necessary or desirable for the purposes of enabling the chief executive to carry out any function imposed on the chief executive by or under this Act.
+The chief executive may from time to time, on behalf of the Crown, enter into a contract with any community service for the provision, by that community service, of such services as the chief executive considers necessary or desirable for the purposes of enabling the chief executive to carry out any function imposed on the chief executive by or under this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -8861,15 +9054,15 @@ The chief executive may from time to time, on behalf of the Crown, enter into a 
 
 <a id="DLM154584"></a>
 
-#### 408 Assessment of Community Services
+#### 408 Assessment of community services
 
-(1) Any Social Worker or other officer of the Department authorised by the chief executive may, from time to time, carry out an assessment of a Community Service for the purpose of assessing—
+(1) Any social worker or other officer of the department authorised by the chief executive may, from time to time, carry out an assessment of a community service for the purpose of assessing—
 
-- (a) the operation of that Community Service:
-- (b) the standard of the services being provided by that Service:
-- (c) the practices and procedures applying in respect of the Service.
+- (a) the operation of that community service:
+- (b) the standard of the services being provided by that service:
+- (c) the practices and procedures applying in respect of the service.
 
-(2) Every Social Worker or officer of the Department who carries out an assessment of a Community Service under subsection (1) shall prepare a report on that assessment for the chief executive, and a copy of that report shall be supplied by the chief executive to that Service.
+(2) Every social worker or officer of the department who carries out an assessment of a community service under subsection (1) shall prepare a report on that assessment for the chief executive, and a copy of that report shall be supplied by the chief executive to that service.
 
 <details><summary>Amendment history</summary>
 
@@ -8880,23 +9073,23 @@ The chief executive may from time to time, on behalf of the Crown, enter into a 
 
 <a id="DLM154586"></a>
 
-#### 409 Powers of person carrying out assessment of Community Service
+#### 409 Powers of person carrying out assessment of community service
 
-(1) For the purpose of carrying out an assessment of a Community Service under [section 408](#DLM154584), a Social Worker or other officer of the Department authorised by the chief executive may—
+(1) For the purpose of carrying out an assessment of a community service under [section 408](#DLM154584), a social worker or other officer of the department authorised by the chief executive may—
 
-- (a) at any reasonable time enter any premises that are occupied by the Service and inspect any part of those premises:
-- (b) interview any officer or employee of the Service:
-- (c) communicate with any person to whom the Service is providing, or has provided, any service:
-- (d) examine any documents or records that are held by the Service and that relate to the provision by that Service of any service to which the approval granted under [section 403](#DLM154574) relates.
+- (a) at any reasonable time enter any premises that are occupied by the service and inspect any part of those premises:
+- (b) interview any officer or employee of the service:
+- (c) communicate with any person to whom the service is providing, or has provided, any service:
+- (d) examine any documents or records that are held by the service and that relate to the provision by that service of any service to which the approval granted under [section 403](#DLM154574) relates.
 
-(2) Every Social Worker or officer shall give reasonable notice of that person's intention to enter any premises pursuant to subsection (1)(a) to the Service concerned.
+(2) Every social worker or officer shall give reasonable notice of that person's intention to enter any premises pursuant to subsection (1)(a) to the service concerned.
 
-(3) Every Social Worker or officer shall, on entering any premises under this section, and when requested at any subsequent time, produce—
+(3) Every social worker or officer shall, on entering any premises under this section, and when requested at any subsequent time, produce—
 
 - (a) evidence of that person's authority to enter the premises; and
 - (b) evidence of that person's identity.
 
-(4) Any Social Worker or officer who is carrying out an assessment under [section 408](#DLM154584) may at any time be accompanied by such other person or persons (including a medical practitioner) as may be necessary to carry out the assessment.
+(4) Any social worker or officer who is carrying out an assessment under [section 408](#DLM154584) may at any time be accompanied by such other person or persons (including a medical practitioner) as may be necessary to carry out the assessment.
 
 <details><summary>Amendment history</summary>
 
@@ -8916,6 +9109,12 @@ The chief executive may from time to time, on behalf of the Crown, enter into a 
 </details>
 
 ### Appointment and functions
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children's Commissioner Act 2003 (2003 No 121).
+
+</details>
 
 <a id="DLM154592"></a>
 
@@ -9087,7 +9286,7 @@ The chief executive may from time to time, on behalf of the Crown, enter into a 
 
 <a id="DLM155023"></a>
 
-#### 422 Money to be appropriated by Parliament for purposes of this Part of this Act
+#### 422 Money to be appropriated by Parliament for purposes of this Part
 
 <details><summary>Amendment history</summary>
 
@@ -9101,15 +9300,15 @@ The chief executive may from time to time, on behalf of the Crown, enter into a 
 
 ## Part 10 Miscellaneous provisions
 
-### Care and Protection Co-ordinators and Youth Justice Co-ordinators
+### Care and protection co-ordinators and youth justice co-ordinators
 
 <a id="DLM155027"></a>
 
-#### 423 Appointment of Care and Protection Co-ordinators
+#### 423 Appointment of care and protection co-ordinators
 
-(1) The chief executive shall, from time to time, for the purposes of this Act, appoint under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a sufficient number of Care and Protection Co-ordinators.
+(1) The chief executive shall, from time to time, for the purposes of this Act, appoint under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a sufficient number of care and protection co-ordinators.
 
-(2) A person shall not be appointed to be a Care and Protection Co-ordinator unless that person is, by reason of his or her personality, training, and experience, suitably qualified to exercise or perform the functions, duties, and powers conferred or imposed on a Care and Protection Co-ordinator by or under this Act.
+(2) A person shall not be appointed to be a care and protection co-ordinator unless that person is, by reason of his or her personality, training, and experience, suitably qualified to exercise or perform the functions, duties, and powers conferred or imposed on a care and protection co-ordinator by or under this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -9119,13 +9318,13 @@ The chief executive may from time to time, on behalf of the Crown, enter into a 
 
 <a id="DLM155029"></a>
 
-#### 424 Duties of Care and Protection Co-ordinator
+#### 424 Duties of care and protection co-ordinator
 
-The duties of a Care and Protection Co-ordinator are as follows:
+The duties of a care and protection co-ordinator are as follows:
 
 - (a) to receive reports and referrals in accordance with [Part 2](#DLM149452):
 - (b) to convene family group conferences in accordance with [Part 2](#DLM149452), and, where necessary, to convene further meetings of any such conference:
-- (c) to consult with any Care and Protection Resource Panel as appropriate:
+- (c) to consult with any care and protection resource panel as appropriate:
 - (d) to consult, as appropriate, with persons having knowledge of or experience in cultural matters:
 - (e) to record the details of any decision, recommendation, or plan made or formulated by a family group conference pursuant to [Part 2](#DLM149452):
 - (f) to ensure that any decision, recommendation, or plan made or formulated by a family group conference pursuant to [Part 2](#DLM149452) is reviewed regularly:
@@ -9134,11 +9333,11 @@ The duties of a Care and Protection Co-ordinator are as follows:
 
 <a id="DLM155030"></a>
 
-#### 425 Appointment of Youth Justice Co-ordinators
+#### 425 Appointment of youth justice co-ordinators
 
-(1) The chief executive shall, from time to time, for the purposes of this Act, appoint under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a sufficient number of Youth Justice Co-ordinators.
+(1) The chief executive shall, from time to time, for the purposes of this Act, appoint under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a sufficient number of youth justice co-ordinators.
 
-(2) A person shall not be appointed to be a Youth Justice Co-ordinator unless that person is, by reason of his or her personality, training, and experience, suitably qualified to exercise or perform the functions, duties, and powers conferred or imposed on a Youth Justice Co-ordinator by or under this Act.
+(2) A person shall not be appointed to be a youth justice co-ordinator unless that person is, by reason of his or her personality, training, and experience, suitably qualified to exercise or perform the functions, duties, and powers conferred or imposed on a youth justice co-ordinator by or under this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -9148,9 +9347,9 @@ The duties of a Care and Protection Co-ordinator are as follows:
 
 <a id="DLM155032"></a>
 
-#### 426 Duties of Youth Justice Co-ordinator
+#### 426 Duties of youth justice co-ordinator
 
-The duties of a Youth Justice Co-ordinator are as follows:
+The duties of a youth justice co-ordinator are as follows:
 
 - (a) to receive reports in accordance with [section 18(3)](#DLM149472):
 - (b) where a child or young person is alleged to have committed an offence, to explore with the relevant enforcement agency the possibility of dealing with the matter by means other than the institution of criminal proceedings:
@@ -9161,23 +9360,23 @@ The duties of a Youth Justice Co-ordinator are as follows:
 
 <a id="DLM155033"></a>
 
-#### 427 Delegation of functions of Care and Protection Co-ordinator or Youth Justice Co-ordinator to Social Worker
+#### 427 Delegation of functions of care and protection co-ordinator or youth justice co-ordinator to social worker
 
-(1) A Care and Protection Co-ordinator or a Youth Justice Co-ordinator may, from time to time, delegate to any Social Worker (being a Social Worker who is, in the opinion of that Co-ordinator, suitable by reason of his or her training or experience to carry out that function or power) any function or power of that Co-ordinator under this Act.
+(1) A care and protection co-ordinator or a youth justice co-ordinator may, from time to time, delegate to any social worker (being a social worker who is, in the opinion of that co-ordinator, suitable by reason of his or her training or experience to carry out that function or power) any function or power of that co-ordinator under this Act.
 
 (2) Every delegation under subsection (1)—
 
 - (a) shall be in writing:
-- (b) may be given on such terms and conditions as the Co-ordinator thinks fit:
-- (c) shall be revocable in writing at will by the Co-ordinator or the chief executive.
+- (b) may be given on such terms and conditions as the co-ordinator thinks fit:
+- (c) shall be revocable in writing at will by the co-ordinator or the chief executive.
 
-(3) Subject to any terms or conditions imposed by the Co-ordinator, a Social Worker to whom any functions or powers are delegated under subsection (1) may exercise those functions or powers as if they had been conferred on that person directly by this Act and not by delegation.
+(3) Subject to any terms or conditions imposed by the co-ordinator, a social worker to whom any functions or powers are delegated under subsection (1) may exercise those functions or powers as if they had been conferred on that person directly by this Act and not by delegation.
 
 (4) Every person purporting to act pursuant to any delegation under subsection (1) shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
 
-(5) No delegation under subsection (1) shall affect or prevent the exercise of any function or power by the Care and Protection Co-ordinator or Youth Justice Co-ordinator who made the delegation.
+(5) No delegation under subsection (1) shall affect or prevent the exercise of any function or power by the care and protection co-ordinator or youth justice co-ordinator who made the delegation.
 
-(6) Any delegation under subsection (1), until it is revoked by the chief executive, shall continue in force according to its tenor, notwithstanding that the Care and Protection Co-ordinator or Youth Justice Co-ordinator by whom the delegation was made may have ceased to hold office.
+(6) Any delegation under subsection (1), until it is revoked by the chief executive, shall continue in force according to its tenor, notwithstanding that the care and protection co-ordinator or youth justice co-ordinator by whom the delegation was made may have ceased to hold office.
 
 <details><summary>Amendment history</summary>
 
@@ -9186,19 +9385,19 @@ The duties of a Youth Justice Co-ordinator are as follows:
 
 </details>
 
-### Care and Protection Resource Panels
+### Care and protection resource panels
 
 <a id="DLM155036"></a>
 
-#### 428 Care and Protection Resource Panels
+#### 428 Care and protection resource panels
 
-(1) The chief executive shall establish advisory committees, to be known as Care and Protection Resource Panels, which shall have the functions specified in [section 429](#DLM155038) and such other functions as the chief executive thinks fit.
+(1) The chief executive shall establish advisory committees, to be known as care and protection resource panels, which shall have the functions specified in [section 429](#DLM155038) and such other functions as the chief executive thinks fit.
 
-(2) Every Care and Protection Resource Panel shall consist of such number of members as the chief executive thinks fit, which members shall be appointed by the chief executive.
+(2) Every care and protection resource panel shall consist of such number of members as the chief executive thinks fit, which members shall be appointed by the chief executive.
 
-(3) In making appointments to a Care and Protection Resource Panel the chief executive shall have regard to the desirability of having as members of such Panels persons from occupations and organisations (including voluntary and statutory organisations, cultural and community groups, government departments, and government agencies) that are concerned with the care and protection of children and young persons.
+(3) In making appointments to a care and protection resource panel the chief executive shall have regard to the desirability of having as members of such panels persons from occupations and organisations (including voluntary and statutory organisations, cultural and community groups, government departments, and government agencies) that are concerned with the care and protection of children and young persons.
 
-(4) Every Care and Protection Resource Panel may at any time be discharged, altered, or reconstituted by the chief executive.
+(4) Every care and protection resource panel may at any time be discharged, altered, or reconstituted by the chief executive.
 
 <details><summary>Amendment history</summary>
 
@@ -9211,32 +9410,33 @@ The duties of a Youth Justice Co-ordinator are as follows:
 
 <a id="DLM155038"></a>
 
-#### 429 Functions of Care and Protection Resource Panels
+#### 429 Functions of care and protection resource panels
 
-The functions of every Care and Protection Resource Panel shall be—
+The functions of every care and protection resource panel shall be—
 
-- (a) to provide advice to Social Workers, Care and Protection Co-ordinators, and members of the police on the exercise or performance, by such persons, of the functions, powers, and duties conferred or imposed on them by or under [Part 2](#DLM149452) or [Part 3](#DLM151052):
-- (b) to receive reports from Care and Protection Co-ordinators on matters relating to the exercise or performance, by such Co-ordinators, of the functions, powers, and duties conferred or imposed on them by or under this Act:
+- (a) to provide advice to social workers, care and protection co-ordinators, and constables on the exercise or performance, by such persons, of the functions, powers, and duties conferred or imposed on them by or under [Part 2](#DLM149452) or [Part 3](#DLM151052):
+- (b) to receive reports from care and protection co-ordinators on matters relating to the exercise or performance, by such co-ordinators, of the functions, powers, and duties conferred or imposed on them by or under this Act:
 - (c) to promote co-ordination of the provision of services by the community to children and young persons in need of care or protection, and to the families and family groups of such children and young persons:
-- (d) to advise the chief executive on matters relating to the appointment of Care and Protection Co-ordinators.
+- (d) to advise the chief executive on matters relating to the appointment of care and protection co-ordinators.
 
 <details><summary>Amendment history</summary>
 
+- Section 429(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 429(d): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
 
 <a id="DLM155040"></a>
 
-#### 430 Care and Protection Resource Panels may regulate own procedure
+#### 430 Care and protection resource panels may regulate own procedure
 
-Every Care and Protection Resource Panel may regulate its own procedure.
+Every care and protection resource panel may regulate its own procedure.
 
 <a id="DLM155041"></a>
 
 #### 431 Annual report
 
-Without limiting the right of a Care and Protection Resource Panel to report at any other time, each Care and Protection Resource Panel shall, within 3 months after the expiration of each year ending with the 31st day of March or such other date as may from time to time be directed by the chief executive, furnish to the chief executive a report on the exercise of that Panel's functions under this Act during that year.
+Without limiting the right of a care and protection resource panel to report at any other time, each care and protection resource panel shall, within 3 months after the expiration of each year ending 31 March or such other date as may from time to time be directed by the chief executive, furnish to the chief executive a report on the exercise of that panel's functions under this Act during that year.
 
 <details><summary>Amendment history</summary>
 
@@ -9248,9 +9448,9 @@ Without limiting the right of a Care and Protection Resource Panel to report at 
 
 #### 432 Fees and allowances
 
-(1) Every Care and Protection Resource Panel is hereby declared to be a statutory Board within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
+(1) Every care and protection resource panel is hereby declared to be a statutory board within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
 
-(2) There may be paid out of funds appropriated by Parliament for the purpose to the members of any Care and Protection Resource Panel remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly.
+(2) There may be paid out of funds appropriated by Parliament for the purpose to the members of any care and protection resource panel remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly.
 
 ### Youth Courts
 
@@ -9276,7 +9476,7 @@ Every District Court shall have a division to be known as a Youth Court.
 
 (6) Despite subsection (2), the Principal Youth Court Judge continues in office until his or her successor comes into office.
 
-(7) The Principal Youth Court Judge is responsible for ensuring the orderly and expeditious discharge of the business of the Court in consultation with the Chief District Court Judge.
+(7) The Principal Youth Court Judge is responsible for ensuring the orderly and expeditious discharge of the business of the court in consultation with the Chief District Court Judge.
 
 <details><summary>Amendment history</summary>
 
@@ -9298,13 +9498,13 @@ Every District Court shall have a division to be known as a Youth Court.
 
 <a id="DLM155049"></a>
 
-#### 435A Stationing of Judges and sittings of Courts
+#### 435A Stationing of Judges and sittings of courts
 
-(1) Each Youth Court Judge must be stationed in the town, and must sit in the Court, that may from time to time be determined by the Principal Youth Court Judge.
+(1) Each Youth Court Judge must be stationed in the town, and must sit in the court, that may from time to time be determined by the Principal Youth Court Judge.
 
-(2) Despite subsection (1), the fact that a Youth Court Judge sits in any particular Court is conclusive evidence of the Judge's authority to do so, and no exercise of any jurisdiction or power by a Youth Court Judge may be questioned on the ground that the Judge was not stationed in the town or authorised to sit in the Court where he or she exercised the jurisdiction or power.
+(2) Despite subsection (1), the fact that a Youth Court Judge sits in any particular court is conclusive evidence of the Judge's authority to do so, and no exercise of any jurisdiction or power by a Youth Court Judge may be questioned on the ground that the Judge was not stationed in the town or authorised to sit in the court where he or she exercised the jurisdiction or power.
 
-(3) Sittings of a Youth Court for the dispatch of its business must be held on the days and times that may be appointed by the Judge exercising the jurisdiction of the Court at the place at which the sittings are held.
+(3) Sittings of a Youth Court for the dispatch of its business must be held on the days and times that may be appointed by the Judge exercising the jurisdiction of the court at the place at which the sittings are held.
 
 (4) However, the days appointed for regular sittings of a Youth Court are subject to the approval of the Principal Youth Court Judge.
 
@@ -9322,7 +9522,7 @@ Every District Court shall have a division to be known as a Youth Court.
 
 #### 436 District Court Judge may exercise jurisdiction in absence of Youth Court Judge
 
-(1) In the case of the absence from any Court of any Youth Court Judge (from whatever cause the absence may arise), or in any case where no District Court Judge has been designated as a Youth Court Judge to exercise jurisdiction in a Youth Court, any District Court Judge may exercise jurisdiction in that Court.
+(1) In the case of the absence from any court of any Youth Court Judge (from whatever cause the absence may arise), or in any case where no District Court Judge has been designated as a Youth Court Judge to exercise jurisdiction in a Youth Court, any District Court Judge may exercise jurisdiction in that court.
 
 (2) The fact that a District Court Judge exercises jurisdiction in a Youth Court under this section shall be conclusive evidence of the authority of that District Court Judge to do so, and no act done by that District Court Judge while acting as such shall, in any proceedings, be questioned on the ground that the occasion for so acting had not arisen or had ceased.
 
@@ -9332,16 +9532,16 @@ Every District Court shall have a division to be known as a Youth Court.
 
 #### 437 Notice of proceedings and orders to be given to parents or guardians or other persons having care of child or young person
 
-(1) Where any application is made to, or any proceedings are commenced in, any Court under this Act, being an application or proceedings relating to any child or young person, it shall be the duty of the person making the application or commencing the proceedings to give notice of the application or proceedings to a parent or guardian or other person having the care of the child or young person together with a copy of any such application or proceedings.
+(1) Where any application is made to, or any proceedings are commenced in, any court under this Act, being an application or proceedings relating to any child or young person, it shall be the duty of the person making the application or commencing the proceedings to give notice of the application or proceedings to a parent or guardian or other person having the care of the child or young person together with a copy of any such application or proceedings.
 
 (2) Every notice given under subsection (1) shall specify—
 
 - (a) the nature of the application or proceedings and any orders sought in sufficient detail to enable that parent or guardian or other person to understand both the nature and implications of the application or proceedings; and
 - (b) the rights or obligations of any parent or guardian or other person to appear at the hearing of the application or proceedings or be represented by a barrister or solicitor.
 
-(3) Where any order is made by a Court on any application made or in any proceedings brought under this Act relating to a child or young person, it is the duty of the Registrar of the Court by which the order was made to give notice of the making of the order to a parent or guardian or other person having the care of the child or young person, and also give that parent or guardian or other person a copy of the order.
+(3) Where any order is made by a court on any application made or in any proceedings brought under this Act relating to a child or young person, it is the duty of the Registrar of the court by which the order was made to give notice of the making of the order to a parent or guardian or other person having the care of the child or young person, and also give that parent or guardian or other person a copy of the order.
 
-(4) Every notice given under subsection (3) of this section shall specify—
+(4) Every notice given under subsection (3) shall specify—
 
 - (a) the terms of the order made in sufficient detail to enable the parent or guardian or other person to understand both the nature and implications of it; and
 - (b) any rights of appeal against the order.
@@ -9353,7 +9553,7 @@ Every District Court shall have a division to be known as a Youth Court.
 [Sections 11B to 11D](../1980/161-family-courts-act-1980.md#DLM2061203) of the Family Courts Act 1980 apply to the publication of a report of any proceedings under [Part 2](#DLM149452), [Part 3A](#DLM151673), or [section 371](#DLM154339)—
 
 - (a) in a Family Court:
-- (b) in any other court, in which case references in those sections to the Family Court or Court must be read as references to that other court.
+- (b) in any other court, in which case references in those sections to the Family Court or court must be read as references to that other court.
 
 <details><summary>Amendment history</summary>
 
@@ -9365,7 +9565,7 @@ Every District Court shall have a division to be known as a Youth Court.
 
 #### 438 Publication of reports of proceedings under Part 4
 
-(1) Subject to subsection (2), no person shall publish any report of proceedings under [Part 4](#DLM152191) except with the leave of the Court that heard the proceedings.
+(1) Subject to subsection (2), no person shall publish any report of proceedings under [Part 4](#DLM152191) except with the leave of the court that heard the proceedings.
 
 (2) Nothing in subsection (1) applies to the publication of—
 
@@ -9385,7 +9585,7 @@ Every District Court shall have a division to be known as a Youth Court.
 (4) Nothing in this section shall be construed to limit—
 
 - (a) the provisions of any other enactment relating to the prohibition or regulation of the publication of reports or particulars relating to judicial proceedings; or
-- (b) the power of any Court to punish any contempt of Court.
+- (b) the power of any court to punish any contempt of court.
 
 (5) Every person who contravenes this section commits an offence against this Act and is liable on summary conviction,—
 
@@ -9411,7 +9611,7 @@ Every District Court shall have a division to be known as a Youth Court.
 
 (1) No conviction or order or direction or other process or proceedings or action taken shall be held invalid by reason only that it related to a person who was not a child or young person if there were, at the time of conviction, order, direction, process, proceedings, or action, reasonable grounds for believing that that person was a child or young person.
 
-(2) Notwithstanding subsection (1), on the application of either party a rehearing of an information may be granted under the provisions of [section 75](../1957/87-summary-proceedings-act-1957.md#DLM311833) of the Summary Proceedings Act 1957 (as applied by [section 321](#DLM154029)) and where the proceedings should have been dealt with in a District Court the proceedings shall be remitted to a District Court to be reheard in that Court.
+(2) Notwithstanding subsection (1), on the application of either party a rehearing of an information may be granted under the provisions of [section 75](../1957/87-summary-proceedings-act-1957.md#DLM311833) of the Summary Proceedings Act 1957 (as applied by [section 321](#DLM154029)) and where the proceedings should have been dealt with in a District Court the proceedings shall be remitted to a District Court to be reheard in that court.
 
 1974 No 72 s 44
 
@@ -9419,7 +9619,7 @@ Every District Court shall have a division to be known as a Youth Court.
 
 #### 440 Proceedings not to be questioned for want of form
 
-No information, summons, conviction, order, sentence, bond, warrant, or other document under this Act, and no application, proceedings, or process under this Act, shall be quashed, set aside, or held invalid by any Court by reason only of any defect, irregularity, omission or want of form unless the Court is satisfied that there has been a miscarriage of justice.
+No information, summons, conviction, order, sentence, bond, warrant, or other document under this Act, and no application, proceedings, or process under this Act, shall be quashed, set aside, or held invalid by any court by reason only of any defect, irregularity, omission or want of form unless the court is satisfied that there has been a miscarriage of justice.
 
 1974 No 72 s 45
 
@@ -9427,7 +9627,7 @@ No information, summons, conviction, order, sentence, bond, warrant, or other do
 
 #### 441 Court may determine age of child or young person in absence of evidence
 
-(1) If, in any application or proceedings under this Act, the age of any child or young person is in question, the Court in which the application is made or the proceedings are brought shall, in the absence of sufficient evidence, fix the age of the child or young person, and the age so fixed shall, for the purposes of this Act, be the true age of that child or young person.
+(1) If, in any application or proceedings under this Act, the age of any child or young person is in question, the court in which the application is made or the proceedings are brought shall, in the absence of sufficient evidence, fix the age of the child or young person, and the age so fixed shall, for the purposes of this Act, be the true age of that child or young person.
 
 (2) Every guardianship order or custody order made pursuant to this Act shall specify the age of the child or young person to whom it relates, and where the age of the child or young person is fixed under subsection (1), the order shall be endorsed to that effect.
 
@@ -9435,9 +9635,9 @@ No information, summons, conviction, order, sentence, bond, warrant, or other do
 
 <a id="DLM155058"></a>
 
-#### 442 No Court fees payable
+#### 442 No court fees payable
 
-No Court fees of any of the following kinds shall be payable in respect of any proceedings under this Act:
+No court fees of any of the following kinds shall be payable in respect of any proceedings under this Act:
 
 - (a) any fee for the filing of any document:
 - (b) any setting down fee:
@@ -9457,15 +9657,15 @@ Any warrant issued under any provisions of this Act may be issued or executed at
 
 #### 444 Liability of persons providing reports
 
-No person who furnishes a report to any Court for the purposes of any proceedings under this Act or who supplies any information for the purposes of any such report shall be under any civil or criminal liability in respect of the furnishing of that report or the supply of that information unless the report was furnished or the information was supplied in bad faith.
+No person who furnishes a report to any court for the purposes of any proceedings under this Act or who supplies any information for the purposes of any such report shall be under any civil or criminal liability in respect of the furnishing of that report or the supply of that information unless the report was furnished or the information was supplied in bad faith.
 
 <a id="DLM155061"></a>
 
 #### 445 Witnesses expenses
 
-(1) Where any person is required to give evidence before a Family Court or a Youth Court, that person may, if the Court so directs, be paid fees, allowances, and expenses, and the provisions of any regulations in that behalf under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) and for the time being in force shall apply accordingly.
+(1) Where any person is required to give evidence before a Family Court or a Youth Court, that person may, if the court so directs, be paid fees, allowances, and expenses, and the provisions of any regulations in that behalf under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) and for the time being in force shall apply accordingly.
 
-(2) A Family Court or Youth Court, as the case may be, shall have the powers of a Court under any such regulations to fix or disallow, in whole or in part, or increase the amounts payable under those regulations.
+(2) A Family Court or Youth Court, as the case may be, shall have the powers of a court under any such regulations to fix or disallow, in whole or in part, or increase the amounts payable under those regulations.
 
 1974 No 72 s 102
 
@@ -9473,7 +9673,7 @@ No person who furnishes a report to any Court for the purposes of any proceeding
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 2 September 1996, by section 2 of the Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112).
+- Heading: inserted, on 2 September 1996, by section 2(1) of the Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112).
 
 </details>
 
@@ -9481,20 +9681,22 @@ No person who furnishes a report to any Court for the purposes of any proceeding
 
 #### 445A Person executing warrant to produce evidence of authority and identity
 
-Every Social Worker, member of the police, or other person executing any warrant issued under [section 39](#DLM150002) or [section 40](#DLM150005) or [section 122](#DLM150481) or [section 157(2)](#DLM151074) or [section 205(2)(b)](#DLM151666) or [section 386](#DLM154515)—
+Every social worker, constable, or other person executing any warrant issued under [section 39](#DLM150002) or [section 40](#DLM150005) or [section 122](#DLM150481) or [section 157(2)](#DLM151074) or [section 205(2)(b)](#DLM151666) or [section 386](#DLM154515)—
 
 - (a) shall have that warrant with him or her; and
 - (b) shall produce it on initial entry and, if requested, at any subsequent time; and
 - (c) shall identify himself or herself to any person in or on the dwellinghouse, building, aircraft, ship, carriage, vehicle, premises, or place who questions his or her right to enter or search the same or to take possession of the child or young person; and
-- (d) if he or she is a member of the police who is not in uniform, shall produce evidence that he or she is a member of the police; and
-- (e) if he or she is a Social Worker, shall produce evidence that he or she is a Social Worker; and
-- (f) if he or she is a person (not being a Social Worker) authorised by the warrant to take possession of the child or young person, shall produce evidence that he or she is the person so authorised.
+- (d) if he or she is a constable who is not in uniform, shall produce evidence that he or she is a constable; and
+- (e) if he or she is a social worker, shall produce evidence that he or she is a social worker; and
+- (f) if he or she is a person (not being a social worker) authorised by the warrant to take possession of the child or young person, shall produce evidence that he or she is the person so authorised.
 
 1968 No 63 s 19(5); 1983 No 76 s 2
 
 <details><summary>Amendment history</summary>
 
-- Section 445A: inserted, on 2 September 1996, by section 2 of the Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112).
+- Section 445A: inserted, on 2 September 1996, by section 2(1) of the Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112).
+- Section 445A: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 445A(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -9504,7 +9706,7 @@ Every Social Worker, member of the police, or other person executing any warrant
 
 (1) In this section, the term **facsimile copy**, in relation to a warrant, means a copy of the warrant that is produced by a facsimile machine, computer, or other electronic device when the warrant is sent by facsimile transmission.
 
-(2) Any District Court Judge, Justice, Community Magistrate, or Registrar (not being a member of the police) may authorise the use of a facsimile copy of a warrant issued under [section 39](#DLM150002), [40](#DLM150005), [122](#DLM150481), [157(2)](#DLM151074), [205(2)(b)](#DLM151666), or [386](#DLM154515) in the execution of that warrant.
+(2) Any District Court Judge, Justice, Community Magistrate, or Registrar (not being a constable) may authorise the use of a facsimile copy of a warrant issued under [section 39](#DLM150002), [40](#DLM150005), [122](#DLM150481), [157(2)](#DLM151074), [205(2)(b)](#DLM151666), or [386](#DLM154515) in the execution of that warrant.
 
 (2A) The use of a facsimile copy of a warrant may be authorised when the warrant is issued, or later.
 
@@ -9521,12 +9723,13 @@ and shall sign that endorsement.
 
 (5) A facsimile copy of a warrant in respect of which an authorisation granted under this section is in force shall be treated, for all purposes, as if it were the warrant, and the provisions of this Act (including, without limitation, [sections 445A](#DLM155064) and [445C](#DLM155070) and [section 446(1)(a)](#DLM155073) and [(b)](#DLM155073)) shall apply accordingly with all necessary modifications.
 
-(6) Without limiting any other enactment or rule of law, it is hereby declared that [section 44](../2008/72-policing-act-2008.md#DLM1102245) of the Policing Act 2008 (which relates to protection of police employees for acts pursuant to process) applies in relation to a facsimile copy of a warrant in respect of which an authorisation granted under this section is in force as if that facsimile copy were the warrant.
+(6) Without limiting any other enactment or rule of law, it is hereby declared that [section 44](../2008/72-policing-act-2008.md#DLM1102245) of the Policing Act 2008 (which relates to protection of Police employees for acts pursuant to process) applies in relation to a facsimile copy of a warrant in respect of which an authorisation granted under this section is in force as if that facsimile copy were the warrant.
 
 <details><summary>Amendment history</summary>
 
-- Section 445B: inserted, on 2 September 1996, by section 2 of the Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112).
+- Section 445B: inserted, on 2 September 1996, by section 2(1) of the Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112).
 - Section 445B(2): substituted, on 20 September 2007, by [section 4](../2007/46-children-young-persons-and-their-families-amendment-act-2007.md#DLM968127) of the Children, Young Persons, and Their Families Amendment Act 2007 (2007 No 46).
+- Section 445B(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 445B(2A): inserted, on 20 September 2007, by [section 4](../2007/46-children-young-persons-and-their-families-amendment-act-2007.md#DLM968127) of the Children, Young Persons, and Their Families Amendment Act 2007 (2007 No 46).
 - Section 445B(2B): inserted, on 20 September 2007, by [section 4](../2007/46-children-young-persons-and-their-families-amendment-act-2007.md#DLM968127) of the Children, Young Persons, and Their Families Amendment Act 2007 (2007 No 46).
 - Section 445B(3): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
@@ -9541,7 +9744,7 @@ and shall sign that endorsement.
 
 Any warrant issued under any provision of this Act may be issued or executed at any hour of the day or night and may be issued or executed on a Sunday as on any other day.
 
-1974 No 72 s 10
+1974 No 72 s 101
 
 <details><summary>Amendment history</summary>
 
@@ -9566,14 +9769,14 @@ Any warrant issued under any provision of this Act may be issued or executed at 
 - (a) incites or knowingly assists any child or young person to depart without proper authority from any residence under this Act, or from the custody and care of any person who for the time being has been lawfully entrusted under this Act with the custody or care of the child or young person:
 - (b) without lawful authority removes any child or young person from any residence under this Act, or from the custody or care of any person as aforesaid:
 - (c) harbours or conceals any child or young person who has departed without proper authority or been removed without lawful authority from any residence under this Act, or from the custody or care of any person as aforesaid:
-- (d) obstructs any Social Worker or other officer of the department in obtaining possession of any child or young person for the time being in the care of the chief executive or placed under the guardianship of the chief executive, or in carrying out any order under this Act.
+- (d) obstructs any social worker or other officer of the department in obtaining possession of any child or young person for the time being in the care of the chief executive or placed under the guardianship of the chief executive, or in carrying out any order under this Act.
 
 1974 No 72 s 103
 
 <details><summary>Amendment history</summary>
 
 - Section 446(1)(c): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 446(1)(d): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 446(2)(d): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
 
@@ -9585,17 +9788,17 @@ Any warrant issued under any provision of this Act may be issued or executed at 
 
 - (a) that the chief executive proposes to transfer under [section 207D](#DLM152107) to a participating State (as defined in [section 207B](#DLM151679)); or
 - (b) that the chief executive has decided to transfer under [section 207D](#DLM152107) to a participating State; or
-- (c) that is an order in relation to which the chief executive has filed in a Court an application under [section 207K](#DLM152124); or
-- (d) that a Court has ordered under [section 207K](#DLM152124) be transferred to a participating State.
+- (c) that is an order in relation to which the chief executive has filed in a court an application under [section 207K](#DLM152124); or
+- (d) that a court has ordered under [section 207K](#DLM152124) be transferred to a participating State.
 
 (2) [Section 446B](#DLM155077) applies to a child or young person who is the subject of protection proceedings (as defined in [section 207B](#DLM151679)) that have not been discontinued under this Act in accordance with [section 207W](#DLM152151) and—
 
-- (a) that are proceedings in relation to which the chief executive has filed in a Court an application under [section 207Q](#DLM152138); or
-- (b) that a Court has ordered under [section 207Q](#DLM152138) be transferred to a participating State.
+- (a) that are proceedings in relation to which the chief executive has filed in a court an application under [section 207Q](#DLM152138); or
+- (b) that a court has ordered under [section 207Q](#DLM152138) be transferred to a participating State.
 
-(3) [Section 446B](#DLM155077) applies to a child or young person who is the subject of a protection order registered in a Court under [section 207X](#DLM152154).
+(3) [Section 446B](#DLM155077) applies to a child or young person who is the subject of a protection order registered in a court under [section 207X](#DLM152154).
 
-(4) [Section 446B](#DLM155077) applies to a child or young person who is the subject of protection proceedings registered in a Court under [section 207X](#DLM152154).
+(4) [Section 446B](#DLM155077) applies to a child or young person who is the subject of protection proceedings registered in a court under [section 207X](#DLM152154).
 
 <details><summary>Amendment history</summary>
 
@@ -9649,7 +9852,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (e) prescribing the amounts payable to—
   - (i) any barrister or solicitor appointed under [section 159](#DLM151084) or [section 160](#DLM151086):
   - (ii) any lay advocate appointed under [section 163](#DLM151090) or [section 326](#DLM154039):
-  - (iii) any Youth Advocate appointed under [section 323](#DLM154035):
+  - (iii) any youth advocate appointed under [section 323](#DLM154035):
 - (f) prescribing forms of applications, licences, notices, or other documents for the purposes of this Act, or authorising the chief executive to prescribe or approve forms, and requiring the use of such forms:
 - (g) conferring rights of review of any decision or determination made or any requirements or conditions imposed under regulations made pursuant to this section:
 - (h) providing for such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
@@ -9673,7 +9876,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 (1) The Governor-General may, by Order in Council, make rules regulating the practice and procedure of Youth Courts under this Act.
 
-(2) Rules may be made regulating the practice and procedure of Courts (other than Youth Courts) under this Act,—
+(2) Rules may be made regulating the practice and procedure of courts (other than Youth Courts) under this Act,—
 
 - (a) in the case of the High Court, under [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908:
 - (b) in the case of District Courts, under [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947:
@@ -9719,14 +9922,7 @@ The enactments specified in [Schedule 2](#DLM155349) are hereby consequentially 
 
 #### 450 Adoption Act 1955 amended
 
-(1) [Section 6](../1955/93-adoption-act-1955.md#DLM293134) of the Adoption Act 1955 is hereby amended by repealing subsection (4), and substituting the following subsection:
-
-> (4) This section shall not apply in any case where—
->
-> - (a) the child is in the home pursuant to any provision of the Children, Young Persons, and Their Families Act 1989 or to an order made pursuant to that Act; or
-> - (b) the child is in the home pursuant to an order made pursuant to the Guardianship Act 1968; or
-> - (c) the child is in the home of one of the child's parents and a step-parent of the child; or
-> - (d) the child is in the home of a relative of the child (not being a relative who, in the absence of special circumstances, is prohibited, by reason of age or sex, from adopting the child).
+(1) *Amendment(s) incorporated in the [Act(s)](../1955/93-adoption-act-1955.md#DLM293134)*.
 
 (2) Notwithstanding anything in subsection (1), where, immediately before the commencement of this section, any person has a child in that person's home for care under a licence or warrant of exemption granted under section 73 of the Children and Young Persons Act 1974, nothing in [section 6](../1955/93-adoption-act-1955.md#DLM293134) of the Adoption Act 1955 shall apply, during the period of 6 months beginning on the date of the commencement of this section, to the keeping of that child by that person.
 
@@ -9758,63 +9954,19 @@ The enactments specified in [Schedule 2](#DLM155349) are hereby consequentially 
 
 #### 453 Summary Offences Act 1981 amended
 
-The [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM53347) is hereby amended by inserting, after [section 10](../1981/113-summary-offences-act-1981.md#DLM53530), the following sections:
-
-> #### 10A Ill-treatment or wilful neglect of child
->
-> Every person is liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $2,000 who,—
->
-> - (a) being a paid or unpaid staff member of a residence under the Children, Young Persons, and Their Families Act 1989, ill-treats or wilfully neglects any child under the age of 17 years who resides in that residence; or
-> - (b) being a person to whom the care or custody of a child under the age of 17 years has been lawfully entrusted, ill-treats or wilfully neglects that child.
->
-> 1974 No 72 s 103(1)
->
-> #### 10B Leaving child without reasonable supervision and care
->
-> Every person is liable to a fine not exceeding $1,000 who, being a parent or guardian or a person for the time being having the care of a child under the age of 14 years, leaves that child, without making reasonable provision for the supervision and care of the child, for a time that is unreasonable or under conditions that are unreasonable having regard to all the circumstances.
->
-> 1974 No 72 s 9
+*Amendment(s) incorporated in the [Act(s)](../1981/113-summary-offences-act-1981.md#DLM53347)*.
 
 <a id="DLM155300"></a>
 
 #### 454 Criminal Justice Act 1985 amended
 
-(1) The [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) is hereby amended by inserting, after [section 139](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), the following section:
-
-> #### 139A Protection of identity of children called as witnesses in criminal proceedings
->
-> (1) Subject to subsection (2), no person shall publish, in any report of any criminal proceedings in any Court, the name of any person under the age of 17 years who is called as a witness in those proceedings or any particulars likely to lead to the identification of that person.
->
-> (2) Nothing in subsection (1) prevents the publication of the name of the defendant or the nature of the charge.
->
-> (3) Every person who acts in contravention of subsection (1) commits an offence and is liable on summary conviction,—
->
-> - (a) in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000:
-> - (b) in the case of a body corporate, to a fine not exceeding $5,000.
->
-> 1974 No 72 s 97
-
-(2) The [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) is hereby amended by inserting, after [section 142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), the following section:
-
-> #### 142A Detention of children or young persons serving sentence of imprisonment
->
-> (1) Notwithstanding anything in the Penal Institutions Act 1954, any child or young person who is serving a sentence of imprisonment may be detained under that sentence not only in accordance with the Penal Institutions Act 1954 but also in any residence for the time being approved by the Director-General of Social Welfare and the Secretary.
->
-> (2) The provisions of the Penal Institutions Act 1954 and this Act shall continue to apply, with such modifications as are necessary, to any such child or young person who is detained for the time being in any such residence.
->
-> (3) For the purposes of this section the terms **child**, **young person**, and **residence** have the same meanings as they have in the Children, Young Persons, and Their Families Act 1989.
-
-1974 No 72 s 103A; 1977 No 126 s 18
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)*.
 
 <a id="DLM155306"></a>
 
 #### 455 Child Care Regulations 1985 consequentially amended
 
-(1) Regulation 2 of the Child Care Regulations 1985 (SR 1985/48) (as amended by section 2(3) of the Education Amendment Act 1986) is hereby amended by revoking paragraphs (a) and (b) of the definition of the term **other institution**, and substituting the following paragraph:
-
-> - (a) a residence within the meaning of section 2(1) of the Children, Young Persons, and Their Families Act 1989:
-
-.
+(1) *Amendment(s) incorporated in the regulations*.
 
 (2) The amendment, by subsection (1), of the Child Care Regulations 1985 shall be without prejudice to any power of amending or revoking those regulations.
 
@@ -9868,7 +10020,7 @@ The [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM5334
 
 <a id="DLM155317"></a>
 
-#### 460 Plans and reports to be furnished to Court in respect of orders deemed to be guardianship orders under this Act
+#### 460 Plans and reports to be furnished to court in respect of orders deemed to be guardianship orders under this Act
 
 <details><summary>Amendment history</summary>
 
@@ -10005,7 +10157,7 @@ The [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM5334
 
 <a id="DLM155340"></a>
 
-## Schedule 1 Provisions applied to Youth Courts and to proceedings in such Courts
+## Schedule 1 Provisions applied to Youth Courts and to proceedings in such courts
 
 [s 321](#DLM154029)
 
@@ -10054,12 +10206,26 @@ The [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/bl
 
 - (a) neither a Justice nor a Community Magistrate may exercise any of the powers conferred by [section 34](../2000/38-bail-act-2000.md#DLM68956):
 - (b) the provisions of [section 31](../2000/38-bail-act-2000.md#DLM68947) apply as if there were inserted in that section, as subsections (1A) and (1B), the following subsections:
-  - (1A) Despite anything in subsection (1), if the hearing is adjourned for the purpose of enabling a family group conference to be held under the provisions of the Children, Young Persons, and Their Families Act 1989, the defendant must be excused from attending at the time and place to which the hearing is adjourned if, before that time, the Youth Justice Co-ordinator convening that conference notifies the Court, in writing, that the proceedings of that family group conference will not be completed by that time.
-  - (1B) If, under subsection (1A), the defendant is excused from attending any hearing, and the Court adjourns that hearing, the Registrar must notify the defendant of the time and place to which the hearing is adjourned.
+
+  > (1A) Despite anything in subsection (1), if the hearing is adjourned for the purpose of enabling a family group conference to be held under the provisions of the Children, Young Persons, and Their Families Act 1989, the defendant must be excused from attending at the time and place to which the hearing is adjourned if, before that time, the youth justice co-ordinator convening that conference notifies the court, in writing, that the proceedings of that family group conference will not be completed by that time.
+  >
+  > (1B) If, under subsection (1A), the defendant is excused from attending any hearing, and the court adjourns that hearing, the Registrar must notify the defendant of the time and place to which the hearing is adjourned.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 3: inserted, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Schedule 1 clause 3: added, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+
+</details>
+
+<a id="DLM2184910"></a>
+
+#### 4
+
+The Criminal Disclosure Act 2008.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: added, on 29 June 2009, by [section 40(1)](../2008/38-criminal-disclosure-act-2008.md#DLM1379000) of the Criminal Disclosure Act 2008 (2008 No 38).
 
 </details>
 
@@ -10068,6 +10234,12 @@ The [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/bl
 ## Schedule 2 Enactments amended
 
 [s 449](#DLM155091)
+
+<a id="DLM2172335"></a>
+
+###### Coroners Act 1988 (1988 No 111)
+
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM1909294"></a>
 
@@ -10081,17 +10253,29 @@ The [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/bl
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).*
 
+<a id="DLM2172336"></a>
+
+###### Education Act 1964 (1964 No 135) (RS Vol 34, p 355)
+
+*Amendment(s) incorporated in the Act(s)*.
+
 <a id="DLM1909297"></a>
 
-###### Family Courts Act 1980 (1980 No 161) (RS Vol 28, p 537)
+###### Family Courts Act 1980 (1980 No 161)
 
 *Amendment(s) incorporated in the [Act(s)](../1980/161-family-courts-act-1980.md#DLM42253).*
 
 <a id="DLM1909298"></a>
 
-###### Guardianship Act 1968 (1968 No 63) (RS Vol 38, p 613)
+###### Guardianship Act 1968 (1968 No 63)
 
 *Amendment(s) incorporated in the Act(s).*
+
+<a id="DLM2172337"></a>
+
+###### Higher Salaries Commission Act 1977 (1977 No 110) (RS Vol 35, p 307)
+
+*Amendment(s) incorporated in the [Act(s)](../1977/110-higher-salaries-commission-act-1977.md#DLM15636)*.
 
 <a id="DLM1909300"></a>
 
@@ -10099,11 +10283,23 @@ The [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/bl
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).*
 
+<a id="DLM2172338"></a>
+
+###### Legal Aid Act 1969 (1969 No 47) (Reprinted 1975, Vol 3, p 2111)
+
+*Amendment(s) incorporated in the Act(s)*.
+
 <a id="DLM1909302"></a>
 
 ###### Maori Language Act 1987 (1987 No 176)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md).*
+
+<a id="DLM2172339"></a>
+
+###### Offenders Legal Aid Act 1954 (1954 No 62) (RS Vol 10, p 513)
+
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM1909304"></a>
 
@@ -10123,16 +10319,11 @@ The [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/bl
 
 *Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM310742).*
 
-<details><summary>Amendment history</summary>
+<a id="DLM2172340"></a>
 
-- Schedule 2 **Coroners Act 1988**: repealed, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
-- Schedule 2 **Education Act 1964**: repealed, on 23 July 1990, by [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Schedule 2 **Higher Salaries Commission Act 1977**: repealed, on 1 July 1992, by section 3(2)(b) of the Remuneration Authority Amendment Act 1992 (1992 No 66).
-- Schedule 2 **Legal Aid Act 1969**: repealed, on 1 February 1992, by section 159(2) of the Legal Services Act 1991 (1991 No 71).
-- Schedule 2 **Offenders Legal Aid Act 1954**: repealed, on 1 February 1992, by section 159(2) of the Legal Services Act 1991 (1991 No 71).
-- Schedule 2 **Wanganui Computer Centre Act 1976**: repealed, on 1 July 1993, by [section 129(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 (1993 No 28).
+###### Wanganui Computer Centre Act 1976 (1976 No 19)
 
-</details>
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM155363"></a>
 
@@ -10144,92 +10335,199 @@ The [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/bl
 
 ###### Area Health Boards Act 1983 (1983 No 134)
 
-*Amendment(s) incorporated in the Act(s).*
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM1909315"></a>
 
 ###### Children and Young Persons Act 1974 (1974 No 72)
 
-*Amendment(s) incorporated in the Act(s).*
-
 <a id="DLM1909316"></a>
 
 ###### Children and Young Persons Amendment Act 1977 (1977 No 126)
-
-*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM1909317"></a>
 
 ###### Children and Young Persons Amendment Act 1980 (1980 No 87)
 
-*Amendment(s) incorporated in the Act(s).*
-
 <a id="DLM1909318"></a>
 
 ###### Children and Young Persons Amendment Act 1982 (1982 No 135)
-
-*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM1909319"></a>
 
 ###### Children and Young Persons Amendment Act 1983 (1983 No 129)
 
-*Amendment(s) incorporated in the Act(s).*
-
 <a id="DLM1909320"></a>
 
 ###### Disabled Persons Community Welfare Act 1975 (1975 No 122)
 
-*Amendment(s) incorporated in the [Act(s)](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM436789).*
+*Amendment(s) incorporated in the [Act(s)](../1975/122-disabled-persons-community-welfare-act-1975.md#DLM437093)*.
 
 <a id="DLM1909321"></a>
 
 ###### Education Amendment Act 1986 (1986 No 28)
 
-*Amendment(s) incorporated in the Act(s).*
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM1909322"></a>
 
 ###### Local Government Amendment Act 1979 (1979 No 59)
 
-*Amendment(s) incorporated in the [Act(s)](../1979/59-local-government-amendment-act-1979.md#DLM34653).*
+*Amendment(s) incorporated in the [Act(s)](../1979/59-local-government-amendment-act-1979.md#DLM34682)*.
 
 <a id="DLM1909323"></a>
 
 ###### Social Security Amendment Act 1987 (1987 No 106)
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md)*.
 
 <a id="DLM1909324"></a>
 
 ###### State Sector Act 1988 (1988 No 20)
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)*.
 
 <a id="DLM1909325"></a>
 
 ###### Summary Offences Act 1981 (1981 No 113)
 
-*Amendment(s) incorporated in the [Act(s)](../1981/113-summary-offences-act-1981.md#DLM53347).*
+*Amendment(s) incorporated in the [Act(s)](../1981/113-summary-offences-act-1981.md#DLM53756)*.
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Children, Young Persons, and Their Families Act 1989. It incorporates all the amendments to the Act as at 18 May 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Children, Young Persons, and Their Families Act 1989. The reprint incorporates all the amendments to the Act as at 29 June 2009, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Children, Young Persons, and Their Families Amendment Act 2008](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301902) (2008 No 76)
 
-Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+Policing Act 2008 (2008 No 72): [sections 116(a)(i), (ii), (b), (d)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
-Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
+Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050)
+
+Criminal Disclosure Act 2008 (2008 No 38): [section 40(1)](../2008/38-criminal-disclosure-act-2008.md#DLM1379000)
 
 [Children, Young Persons, and Their Families Amendment Act 2007](../2007/46-children-young-persons-and-their-families-amendment-act-2007.md#DLM968120) (2007 No 46)
+
+Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
+
+Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
+
+Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
+
+Land Transport Management Amendment Act 2004 (2004 No 97): [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838)
+
+Care of Children Act 2004 (2004 No 90): [section 151](../2004/90-care-of-children-act-2004.md#DLM317988)
+
+Building Act 2004 (2004 No 72): [section 414](../2004/72-building-act-2004.md#DLM309090)
+
+Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004.md#DLM297136)
+
+[Children, Young Persons, and Their Families Amendment Act 2004](../2004/39-children-young-persons-and-their-families-amendment-act-2004.md#DLM293747) (2004 No 39)
+
+Children's Commissioner Act 2003 (2003 No 121): [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)
+
+Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115): [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534)
+
+Supreme Court Act 2003 (2003 No 53): [sections 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md), [48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
+
+Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+District Courts Amendment Act 2002 (2002 No 63): [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md)
+
+Sentencing Act 2002 (2002 No 9): [sections 163](../2002/9-sentencing-act-2002.md#DLM137216), [186](../2002/9-sentencing-act-2002.md#DLM137267)
+
+Health and Disability Services (Safety) Act 2001 (2001 No 93): [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905)
+
+Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117)
+
+[Children, Young Persons, and Their Families Amendment Act 2001](../2001/3-children-young-persons-and-their-families-amendment-act-2001.md#DLM85908) (2001 No 3)
+
+New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
+
+Family Courts Amendment Act 2000 (2000 No 65): [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831)
+
+Bail Act 2000 (2000 No 38): [section 74(2)](../2000/38-bail-act-2000.md#DLM69643)
+
+Accident Insurance Amendment Act 2000 (2000 No 6): section 9(1)
+
+Children's Health Camps Board Dissolution Act 1999 (1999 No 141): [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md)
+
+[Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43453) (1999 No 116)
+
+Department of Child, Youth, and Family Services Act 1999 (1999 No 82): [sections 11(3)](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413), [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416)
+
+Land Transport Act 1998 (1998 No 110) [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)
+
+District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
+
+Guardianship Amendment Act 1998 (1998 No 48): section 8
+
+District Courts Amendment Act 1996 (1996 No 119): section 3(4)
+
+Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112)
+
+Medical Practitioners Act 1995 (1995 No 95): section 143(1)
+
+Domestic Violence Act 1995 (1995 No 86): [section 131](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+[Children, Young Persons, and Their Families Amendment Act 1994](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343888) (1994 No 121)
+
+Transport Amendment Act (No 2) 1992 (1992 No 67): section 36
+
+Social Security Amendment Act 1992 (1992 No 15): [section 4(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/15-social-security-amendment-act-1992.md)
+
+Building Act 1991 (1991 No 150): section 92(1), (2)
+
+Child Support Act 1991 (1991 No 142): [section 244](../1991/142-child-support-act-1991.md#DLM257703)
+
+Social Welfare (Transitional Provisions) Amendment Act 1991 (1991 No 4): [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/4-social-welfare-transitional-provisions-amendment-act-1991.md)
+
+Social Welfare (Transitional Provisions) Act 1990 (1990 No 26): [sections 33(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md), [35(1)(d), (2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+Children, Young Persons, and Their Families Amendment Act 1989 (1989 No 70)
+
+Public Finance Act 1989 (1989 No 44): [section 65R(3)](44-public-finance-act-1989.md#DLM162942)
