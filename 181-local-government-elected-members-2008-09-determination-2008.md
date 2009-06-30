@@ -10,15 +10,21 @@ gazetted: "2008-07-03"
 
 # Local Government Elected Members (2008/09) Determination 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/181/en/2009-06-19B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/181-local-government-elected-members-2008-09-determination-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/181/en/2009-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 June 2009
+**Version as at:** 30 June 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This determination is administered by theRemuneration Authority.
+This determination is administered by the Remuneration Authority.
+
+<details><summary>Amendment history</summary>
+
+- Local Government Elected Members (2008/09) Determination 2008: expired, on 30 June 2009, by [clause 3](#DLM1402606).
+
+</details>
 
 Pursuant to clause 6 of [Schedule 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175643) of the Local Government Act 2002 and to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
 
@@ -2737,7 +2743,7 @@ Date of notification in *Gazette*: 30 April 2009.
 
 ### 1 General
 
-This is a reprint of the Local Government Elected Members (2008/09) Determination 2008. The reprint incorporates all the amendments to the determination as at 19 June 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Elected Members (2008/09) Determination 2008. The reprint incorporates all the amendments to the determination as at 30 June 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2749,7 +2755,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2785,3 +2791,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Local Government Elected Members (2008/09) Determination 2008 Amendment Determination (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/443-local-government-elected-members-2008-09-determination-2008-amendment.md) (SR 2008/443)
 
 [Local Government Elected Members (2008/09) Determination 2008 Amendment Determination 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/361-local-government-elected-members-2008-09-determination-2008-amendment.md) (SR 2008/361)
+
+Local Government Elected Members (2008/09) Determination 2008 (SR 2008/181): [clause 3](#DLM1402606)
