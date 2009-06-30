@@ -10,9 +10,9 @@ gazetted: "2001-10-18"
 
 # Fisheries (Infringement Offences) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/316/en/2009-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/316/en/2009-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2009
+**Version as at:** 30 June 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -267,7 +267,7 @@ Every infringement offence reminder notice issued under [section 260B](../../../
 
 | **Provision** | **Description of offence** | **Fee**<br>**($)** |
 | --- | --- | --- |
-| [r 3A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Taking or possessing blue cod in Milford or Doubtful Sounds contrary to the regulations | 250 |
+| [r 3A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Taking or possessing blue cod in Milford or Doubtful Sounds contrary to the regulations | 250 |
 | [r 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Taking or possessing more than the daily limit of fish, but not more than 2 times the daily limit | 250 |
 | [r 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Taking or possessing more than 2 times the daily limit of fish, but not more than 3 times the daily limit | 500 |
 | [r 4AA(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) | Taking or possessing more than the daily limit of fish, but not more than 2 times the daily limit | 250 |
@@ -287,7 +287,8 @@ Every infringement offence reminder notice issued under [section 260B](../../../
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 *Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991* r 3A(4): inserted, on 30 June 2005, by [regulation 3](../2005/142-fisheries-infringement-offences-amendment-regulations-2005.md#DLM331372) of the Fisheries (Infringement Offences) Amendment Regulations 2005 (SR 2005/142).
+- Schedule 1 *Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991* r 3A(1): inserted, on 30 June 2009, by [regulation 4](../2009/178-fisheries-infringement-offences-amendment-regulations-no-2-2009.md#DLM2134335) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2009 (SR 2009/178).
+- Schedule 1 *Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991* r 3A(4): repealed, on 30 June 2009, by [regulation 4](../2009/178-fisheries-infringement-offences-amendment-regulations-no-2-2009.md#DLM2134335) of the Fisheries (Infringement Offences) Amendment Regulations (No 2) 2009 (SR 2009/178).
 - Schedule 1 *Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991* r 4AA(5): inserted, on 30 June 2005, by [regulation 3](../2005/142-fisheries-infringement-offences-amendment-regulations-2005.md#DLM331372) of the Fisheries (Infringement Offences) Amendment Regulations 2005 (SR 2005/142).
 - Schedule 1 *Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991* r 4AAB(3): inserted, on 30 June 2005, by [regulation 3](../2005/142-fisheries-infringement-offences-amendment-regulations-2005.md#DLM331372) of the Fisheries (Infringement Offences) Amendment Regulations 2005 (SR 2005/142).
 - Schedule 1 *Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991* r 5AA(1): revoked, on 1 October 2004, by [regulation 3(5)](../2004/287-fisheries-infringement-offences-amendment-regulations-2004.md#DLM285324) of the Fisheries (Infringement Offences) Amendment Regulations 2004 (SR 2004/287).
@@ -614,13 +615,15 @@ Date of notification in *Gazette*: 18 October 2001.
 
 ### 1 General
 
-This is an eprint of the Fisheries (Infringement Offences) Regulations 2001. It incorporates all the amendments to the regulations as at 1 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries (Infringement Offences) Regulations 2001. It incorporates all the amendments to the regulations as at 30 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Infringement Offences) Amendment Regulations (No 2) 2009](../2009/178-fisheries-infringement-offences-amendment-regulations-no-2-2009.md#DLM2134328) (SR 2009/178)
 
 [Fisheries (Infringement Offences) Amendment Regulations 2009](../2009/95-fisheries-infringement-offences-amendment-regulations-2009.md#DLM1939800) (SR 2009/95)
 
