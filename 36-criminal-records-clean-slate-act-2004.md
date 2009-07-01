@@ -9,9 +9,9 @@ assent: "2004-05-16"
 
 # Criminal Records (Clean Slate) Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2009-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2009
+**Version as at:** 1 July 2009
 
 **Assent:** 16 May 2004
 
@@ -82,7 +82,7 @@ In this Act, unless the context otherwise requires,—
 **conviction**—
 
 - (a) means a conviction entered by a court in New Zealand for an offence, including a conviction for a traffic offence; and
-- (b) does not include a conviction entered by a court or court-martial under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) or resulting from an appeal from a decision under that Act
+- (b) does not include a conviction entered by the Court Martial of New Zealand or a disciplinary officer under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) or resulting from an appeal from a decision under that Act
 
 **criminal record** means,—
 
@@ -205,6 +205,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **conviction** paragraph (b): substituted, on 1 July 2009, by [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 4 **criminal record** paragraph (b)(ii): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 4 **criminal record** paragraph (b)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4 **non-custodial sentence**: amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
@@ -513,7 +514,7 @@ The clean slate scheme applies—
 
 ### 1 General
 
-This is a reprint of the Criminal Records (Clean Slate) Act 2004. The reprint incorporates all the amendments to the Act as at 24 January 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Records (Clean Slate) Act 2004. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -557,6 +558,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 Policing Act 2008 (2008 No 72): [sections 123(2)](../2008/72-policing-act-2008.md#DLM1102361), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
+
+Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98): [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
 
