@@ -9,17 +9,19 @@ assent: "1991-07-22"
 
 # Crown Minerals Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2008-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 November 2008
+**Version as at:** 1 July 2009
 
 **Assent:** 22 July 1991
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Ministry of Commerce
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Economic Development.
 
 An Act to restate and reform the law relating to the management of Crown owned minerals
 
@@ -29,7 +31,7 @@ An Act to restate and reform the law relating to the management of Crown owned m
 
 (1) This Act may be cited as the Crown Minerals Act 1991.
 
-(2) This Act shall come into force on the 1st day of October 1991.
+(2) This Act shall come into force on 1 October 1991.
 
 <a id="DLM242541"></a>
 
@@ -70,7 +72,7 @@ An Act to restate and reform the law relating to the management of Crown owned m
 **Crown land** means all land held in allodium by, or the fee simple title to which is vested in, the Crown whether by virtue of Crown prerogative, operation of law, any enactment, or any deed or instrument; and includes—
 
 - (a) land alienated by way of lease or licence under [section 66](../1948/64-land-act-1948.md#DLM251765), [section 68](../1948/64-land-act-1948.md#DLM251787), or [section 69](../1948/64-land-act-1948.md#DLM251791) of the Land Act 1948; and
-- (b) crown land within the meaning of paragraphs (a) to (f) of the definition of the term **Crown land** in [section 2](../1948/64-land-act-1948.md#DLM250592) of the Land Act 1948:
+- (b) Crown land within the meaning of paragraphs (a) to (f) of the definition of the term Crown land in [section 2](../1948/64-land-act-1948.md#DLM250592) of the Land Act 1948
 
 **Crown owned mineral** means any mineral that is the property of the Crown
 
@@ -86,7 +88,7 @@ An Act to restate and reform the law relating to the management of Crown owned m
 
 **enter** includes to re-enter; and **entry** has a similar meaning
 
-**exploration** means any activity undertaken for the purpose of identifying mineral deposits or occurrences and evaluating the feasibility of mining particular deposits or occurrences of one or more minerals; and includes any drilling, dredging, or excavations (whether surface or sub-surface) that are reasonably necessary to determine the nature and size of a mineral deposit or occurrence; and **to explore** has a corresponding meaning
+**exploration** means any activity undertaken for the purpose of identifying mineral deposits or occurrences and evaluating the feasibility of mining particular deposits or occurrences of 1 or more minerals; and includes any drilling, dredging, or excavations (whether surface or subsurface) that are reasonably necessary to determine the nature and size of a mineral deposit or occurrence; and **to explore** has a corresponding meaning
 
 **exploration permit** means an exploration permit granted under this Act
 
@@ -114,7 +116,7 @@ An Act to restate and reform the law relating to the management of Crown owned m
 
 **minerals programme** means a programme issued by the Governor-General under [section 18](#DLM246320) that is current
 
-**minimum impact activity** means any of the following
+**minimum impact activity** means any of the following:
 
 - (a) geological, geochemical, and geophysical surveying:
 - (b) taking samples by hand or hand held methods:
@@ -131,7 +133,7 @@ to the extent that it does not involve any activity that results in impacts of g
 - (j) any breach of the provisions of this or any other Act, including provisions in relation to protected native plants, water, noise, and historic sites; or
 - (k) the use of more persons for any particular activity than is reasonably necessary; or
 - (l) any impacts prescribed as prohibited impacts; or
-- (m) entry on land prescribed as prohibited land:
+- (m) entry on land prescribed as prohibited land
 
 **mining** means to take, win, or extract, by whatever means, a mineral existing in its natural state in land, or a chemical substance from that mineral, for the purpose of obtaining the mineral or chemical substance; but does not include prospecting or exploration; and **to mine** has a corresponding meaning
 
@@ -153,16 +155,16 @@ when carried out at or near the site where the mining, exploration, or prospecti
 
 **non-metallic minerals** includes asbestos, barite, bentonite, calcite, clays, dolomite, feldspar, fluorite, magnesite, mica, phosphate, potash, quartz, salt, silica lump, silica sand, sulphur, talc, and wax
 
-**occupier**, in relation to land, means a person who has a right to occupy the land by virtue of a lease, sub-lease, licence, or any renewal thereof, granted by the owner of the land; and includes—
+**occupier**, in relation to land, means a person who has a right to occupy the land by virtue of a lease, sublease, licence, or any renewal thereof, granted by the owner of the land; and includes—
 
 - (a) a holder of an exploration permit or mining permit who has a right of access in respect of the land for the purpose of carrying out an activity under the permit or mining operations; and
 - (b) a person in actual occupation of the land by virtue of being the holder of an existing privilege as defined in [section 106](#DLM247306) (other than an exploration licence or prospector's right granted under the Mining Act 1971, or an authorisation granted under Part 2 of the Petroleum Act 1937); and
-- (c) a controlling authority in respect of the land:
+- (c) a controlling authority in respect of the land
 
 **owner** means—
 
 - (a) in relation to Crown land, the appropriate Minister within the meaning of subsection (2); and
-- (b) in relation to land other than Crown land, the person or persons who hold the fee simple title to the land; and includes, except for the purposes of [sections 8](#DLM246306) and [49 to 52](#DLM246396), the person or persons (other than the Crown) who owns or own the minerals in the land:
+- (b) in relation to land other than Crown land, the person or persons who hold the fee simple title to the land; and includes, except for the purposes of [sections 8](#DLM246306) and [49 to 52](#DLM246396), the person or persons (other than the Crown) who owns or own the minerals in the land
 
 **permit** means a prospecting permit, an exploration permit, or a mining permit to the extent that it remains current; or, if the context requires, all or any of these permits
 
@@ -174,7 +176,7 @@ when carried out at or near the site where the mining, exploration, or prospecti
 
 - (a) any naturally occurring hydrocarbon (other than coal) whether in a gaseous, liquid, or solid state; or
 - (b) any naturally occurring mixture of hydrocarbons (other than coal) whether in a gaseous, liquid, or solid state; or
-- (c) any naturally occurring mixture of one or more hydrocarbons (other than coal) whether in a gaseous, liquid, or solid state, and one or more of the following, namely hydrogen sulphide, nitrogen, helium, or carbon dioxide—
+- (c) any naturally occurring mixture of 1 or more hydrocarbons (other than coal) whether in a gaseous, liquid, or solid state, and 1 or more of the following, namely hydrogen sulphide, nitrogen, helium, or carbon dioxide—
 
 and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petroleum as so defined which has been mined or otherwise recovered from its natural condition, or which has been so mined or otherwise recovered but which has been returned to a natural reservoir for storage purposes in the same or an adjacent area
 
@@ -200,7 +202,7 @@ and **to prospect** has a corresponding meaning
 
 **public foreshore and seabed** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004
 
-**public notice**, when given by the Minister, means notice published in one or more daily newspapers circulating in the main metropolitan areas
+**public notice**, when given by the Minister, means notice published in 1 or more daily newspapers circulating in the main metropolitan areas
 
 **railway** means a railway within the meaning of the [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005) and also within the meaning of [section 2](../1981/35-public-works-act-1981.md#DLM45433) of the Public Works Act 1981
 
@@ -212,7 +214,7 @@ and **to prospect** has a corresponding meaning
 - (b) in relation to an initial permit, means a minerals programme that applies to a mineral to which the initial permit applies and—
   - (i) that was in force at the time the initial permit was granted; or
   - (ii) that applies to the initial permit by virtue of a term of that permit; and
-- (c) in relation to a subsequent permit or an application for a subsequent permit, means, except where paragraph (d) applies, a minerals programme that, in accordance with paragraph (b) of this definition, is the relevant minerals programme in relation to the initial permit that relates to the subsequent permit or application; and
+- (c) in relation to a subsequent permit or an application for a subsequent permit, means, except where paragraph (d) applies, a minerals programme that, in accordance with paragraph (b), is the relevant minerals programme in relation to the initial permit that relates to the subsequent permit or application; and
 - (d) in relation to an application for a subsequent mining permit in respect of a discovery made under a subsequent mining permit, means a minerals programme that applies to the mineral to which the application applies, that was in force at the commencement of the exploration activities resulting in the discovery
 
 **right of access** means, in respect of land, the right of a permit holder (and employees, agents, and contractors of a permit holder) to enter, use, occupy, and enjoy (with or without vehicles and equipment) the land for the purpose of carrying out lawful activity under a permit or any mining operations
@@ -228,7 +230,7 @@ and **to prospect** has a corresponding meaning
 
 **sand** does not include ironsand
 
-**secretary** means the chief executive of the Ministry of Economic Development
+**Secretary** means the chief executive of the Ministry of Economic Development
 
 **serve** means serve in accordance with [section 352](69-resource-management-act-1991.md#DLM239099) or [section 353](69-resource-management-act-1991.md#DLM239316) of the Resource Management Act 1991
 
@@ -238,18 +240,18 @@ and **to prospect** has a corresponding meaning
 
 **subsequent permit** means a permit granted in accordance with [section 32](#DLM246341)
 
-**territorial sea** means the territorial sea of New Zealand as defined by [section 3](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea and Exclusive Economic Zone Act 1977
+**territorial sea** means the territorial sea of New Zealand as defined by [section 3](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
-**Treaty of Waitangi (Te Tiriti o Waitangi)** has the same meaning as the word **Treaty** as defined in [section 2](../1975/114-treaty-of-waitangi-act-1975.md#DLM435375) of the Treaty of Waitangi Act 1975
+**Treaty of Waitangi (Te Tiriti o Waitangi)** has the same meaning as the word Treaty as defined in [section 2](../1975/114-treaty-of-waitangi-act-1975.md#DLM435375) of the Treaty of Waitangi Act 1975
 
 **uranium** includes thorium and all natural substances, chemical compounds, and physical combinations of uranium or thorium
 
 **working day** means any day except—
 
 - (a) a Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
-- (b) a day in the period commencing with the 20th day of December in any year and ending with the 15th day of January in the following year.
+- (b) a day in the period commencing with 20 December in any year and ending with 15 January in the following year.
 
-(2) **appropriate Minister**, in relation to Crown land, means—
+(2) **Appropriate Minister**, in relation to Crown land, means—
 
 - (a) the Minister charged with the administration of the land or of the enactment (if any) that the land is subject to; and
 - (b) the Minister of Conservation, if the Crown land is public foreshore and seabed; or
@@ -273,14 +275,15 @@ and **to prospect** has a corresponding meaning
 - Section 2(1) **enforcement officer**: inserted, on 28 September 1993, by section 2(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) **exploration permit**: amended, on 28 September 1993, by section 2(2)(a) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) **industrial rocks and building stones**: amended, on 28 September 1993, by section 2(2)(b) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 2(1) **Maori land**: amended for a reference to the repealed Maori Affairs Act 1953.
-- Section 2(1) **metallic minerals**: amended, on 28 September 1993, by section 2(2)(c) of the Crown Minerals Amendment Act 1993 (1992 No 139).
+- Section 2(1) **Maori land**: amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 2(1) **metallic minerals**: amended, on 28 September 1993, by section 2(2)(c) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) **mining permit**: amended, on 28 September 1993, by section 2(2)(d) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 2(1) **occupier**: paragraph (a): amended, on 21 August 2003, by [section 3](../2003/45-crown-minerals-amendment-act-2003.md#DLM201721) of the Crown Minerals Amendment Act 2003 (2003 No 45).
-- Section 2(1) **owner**: amended, on 28 September 1993, by section 2(2)(e) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 2(1) **occupier** paragraph (a): amended, on 21 August 2003, by [section 3](../2003/45-crown-minerals-amendment-act-2003.md#DLM201721) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 2(1) **owner** paragraph (b): amended, on 28 September 1993, by section 2(2)(e) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) **prospecting permit**: amended, on 28 September 1993, by section 2(2)(f) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) **public foreshore and seabed**: inserted, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
-- Section 2(1) **secretary**: substituted, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 2(1) **Secretary**: substituted, on 7 September 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 2(1) **territorial sea**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(2): substituted, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
 
 </details>
@@ -307,14 +310,14 @@ The Minister shall have the following functions under this Act:
 
 - (a) the preparation of minerals programmes:
 - (b) the grant of minerals permits:
-- (c) the monitoring of the effect and implementation of minerals programmes and minerals permits.
+- (c) the monitoring of the effect and implementation of minerals programmes and minerals permits:
 - (d) the collection and disclosure of information in connection with petroleum reserves and petroleum production in order to—
   - (i) promote informed investment decisions; and
   - (ii) improve security of supply in the gas and electricity markets.
 
 <details><summary>Amendment history</summary>
 
-- Section 5(d): inserted, on 18 October 2004, by [section 3](../2004/84-crown-minerals-amendment-act-2004.md#DLM315674) of the Crown Minerals Amendment Act 2004 (2004 No 84).
+- Section 5(d): added, on 18 October 2004, by [section 3](../2004/84-crown-minerals-amendment-act-2004.md#DLM315674) of the Crown Minerals Amendment Act 2004 (2004 No 84).
 
 </details>
 
@@ -335,7 +338,7 @@ The Minister shall have the following functions under this Act:
 
 #### 7 Appointment of enforcement officers
 
-(1) The Minister may authorise any officers of a department of State or of a local authority to exercise and carry out the functions and powers of an enforcement officer under the [Resource Management Act 1991](69-resource-management-act-1991.md#DLM230264) in relation to compliance with a permit, or this Act and for this purpose, [sections 332](69-resource-management-act-1991.md#DLM239020) and [334](69-resource-management-act-1991.md#DLM239029) of that Act shall be read as if—
+(1) The Minister may authorise any officers of a department of State or of a local authority to exercise and carry out the functions and powers of an enforcement officer under the [Resource Management Act 1991](69-resource-management-act-1991.md#DLM230264) in relation to compliance with a permit or this Act, and for this purpose, [sections 332](69-resource-management-act-1991.md#DLM239020) and [334](69-resource-management-act-1991.md#DLM239029) of that Act shall be read as if—
 
 - (a) every reference to a consent authority included a reference to the Minister; and
 - (b) every reference to a resource consent included a reference to a permit; and
@@ -353,7 +356,7 @@ The Minister shall have the following functions under this Act:
 
 - Section 7(1): amended, on 28 September 1993, by section 3(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 7(1)(b): amended, on 28 September 1993, by section 3(2) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 7(1)(c): inserted, on 28 September 1993, by section 3(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 7(1)(c): added, on 28 September 1993, by section 3(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 
 </details>
 
@@ -380,11 +383,11 @@ The Minister shall have the following functions under this Act:
 
 (3) Subsection (1) does not prohibit prospecting or exploring for, or mining, gold in a gold fossicking area by means of hand held non-motorised machinery.
 
-(4) This section applies subject to [section 86](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM340004) of the Ngati Awa Claims Settlement Act 2005.
+(4) This section applies subject to [section 86](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM340004) of the Ngāti Awa Claims Settlement Act 2005.
 
 <details><summary>Amendment history</summary>
 
-- Section 8(4): inserted, on 25 March 2005, by [section 87](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM340009) of the Ngati Awa Claims Settlement Act 2005 (2005 No 28).
+- Section 8(4): added, on 25 March 2005, by [section 87](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM340009) of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
 
 </details>
 
@@ -439,7 +442,7 @@ Where a mineral to which no minerals programme applies is (or, in the opinion of
 
 #### 14 Preparation of draft minerals programme
 
-(1) The Minister may at any time arrange for the preparation of one or more draft minerals programmes or proposed changes to minerals programmes.
+(1) The Minister may at any time arrange for the preparation of 1 or more draft minerals programmes or proposed changes to minerals programmes.
 
 (2) A proposed change to a minerals programme may involve a proposed change to any part of a minerals programme.
 
@@ -460,7 +463,7 @@ Where a mineral to which no minerals programme applies is (or, in the opinion of
 - (d) the policies relating to the financial return to be obtained by the Crown in respect of any mineral to which it applies; and
 - (e) the principal reasons for and against adopting the policies, procedures, and provisions included in the minerals programme.
 
-(2) There shall not be more than one minerals programme for any mineral but a minerals programme may provide that different policies, procedures, and provisions apply to different areas within New Zealand.
+(2) There shall not be more than 1 minerals programme for any mineral but a minerals programme may provide that different policies, procedures, and provisions apply to different areas within New Zealand.
 
 (3) On the request of an iwi, a minerals programme may provide that defined areas of land of particular importance to its mana are excluded from the operation of the minerals programme or shall not be included in any permit.
 
@@ -499,7 +502,7 @@ Where a mineral to which no minerals programme applies is (or, in the opinion of
 - (a) notify every person who made a submission of the recommendations and of the Minister's decision on the recommendations; and
 - (b) publicly notify the draft minerals programme incorporating any changes made under subsection (5).
 
-(7) Notwithstanding the provisions of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), where a request is made by any person for disclosure of information contained in a submission, the Department or Minister to whom the request was made may refuse to make the information available where the Department or Minister is satisfied that such refusal is necessary to avoid serious offence to tikanga Maori or to avoid the disclosure of the location of waahi tapu and, in the circumstances of the particular case, the importance of avoiding such offence or disclosure outweighs the public interest in making that information available.
+(7) Notwithstanding the provisions of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), where a request is made by any person for disclosure of information contained in a submission, the department or Minister to whom the request was made may refuse to make the information available where the department or Minister is satisfied that such refusal is necessary to avoid serious offence to tikanga Maori or to avoid the disclosure of the location of waahi tapu and, in the circumstances of the particular case, the importance of avoiding such offence or disclosure outweighs the public interest in making that information available.
 
 <a id="DLM246320"></a>
 
@@ -622,9 +625,9 @@ the Minister may defer his or her consideration of the application until the pro
 
 (1) On the granting of a permit, the Secretary must forward 1 copy of the permit to the permit holder.
 
-(2) The Secretary must also forward 1 copy of the permit to the Registrar of the Maori Land Court if the permit was granted in respect of Maori land.
+(2) The Secretary must also forward 1 copy of the permit to the Registrar of the Māori Land Court if the permit was granted in respect of Māori land.
 
-(3) On receipt of a copy of a permit under subsection (2), the Registrar of the Maori Land Court must enter in his or her records the particulars of the permit.
+(3) On receipt of a copy of a permit under subsection (2), the Registrar of the Māori Land Court must enter in his or her records the particulars of the permit.
 
 <details><summary>Amendment history</summary>
 
@@ -634,9 +637,9 @@ the Minister may defer his or her consideration of the application until the pro
 
 <a id="DLM246333"></a>
 
-#### 26 Priority of applications if more than one made and no minerals programme
+#### 26 Priority of applications if more than 1 made and no minerals programme
 
-(1) Subject to the provisions of this Act, if more than one application is made for a permit in respect of all or part of the same land and in respect of a common mineral, and there is no minerals programme for that mineral, the applicant whose application is first received by the Secretary shall have a right in priority over every other applicant to have the permit applied for by him or her granted in respect of such land and mineral.
+(1) Subject to the provisions of this Act, if more than 1 application is made for a permit in respect of all or part of the same land and in respect of a common mineral, and there is no minerals programme for that mineral, the applicant whose application is first received by the Secretary shall have a right in priority over every other applicant to have the permit applied for by him or her granted in respect of such land and mineral.
 
 (2) If 2 or more applications in respect of the same or partly the same land and a common mineral appear to have been received at the same time, the applicant to have a prior right shall be determined as the Minister thinks fit.
 
@@ -658,7 +661,7 @@ the Minister may defer his or her consideration of the application until the pro
 
 #### 28 Restriction on granting of prospecting permits
 
-(1) Where, in respect of any application for a prospecting permit, the Minister considers that—
+Where, in respect of any application for a prospecting permit, the Minister considers that—
 
 - (a) the prospecting proposed in the application is unlikely to materially add to the existing knowledge of the mineral in all or part of the land to which the application relates; or
 - (b) there exists, at the time of the application, substantial interest in exploring for or mining the mineral in all or part of the land to which the application relates,—
@@ -819,9 +822,9 @@ and any such extension shall be only for such period as the Minister considers r
 
 (5B) On the granting of a certificate of change in relation to a permit, the Secretary must forward 1 copy of the certificate of change to the permit holder.
 
-(5C) If the certificate of change is for an extension of land to which a permit relates and that extension of land was granted in respect of Maori land, the Secretary must also forward 1 copy of the certificate to the Registrar of the Maori Land Court.
+(5C) If the certificate of change is for an extension of land to which a permit relates and that extension of land was granted in respect of Māori land, the Secretary must also forward 1 copy of the certificate to the Registrar of the Māori Land Court.
 
-(5D) On receiving a copy of a certificate of change under subsection (5C), the Registrar of the Maori Land Court must enter in his or her records the particulars of that certificate.
+(5D) On receiving a copy of a certificate of change under subsection (5C), the Registrar of the Māori Land Court must enter in his or her records the particulars of that certificate.
 
 (6) Every application under this section shall be in the form and contain the information required by the Minister in that case.
 
@@ -883,7 +886,7 @@ the Minister shall decline the application and give written notice to the permit
 
 <details><summary>Amendment history</summary>
 
-- Section 38(4): substituted, on 15 August 1991, by [section 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
+- Section 38(4): amended, on 15 August 1991, pursuant to [section 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
 
 </details>
 
@@ -918,8 +921,8 @@ the Minister shall decline the application and give written notice to the permit
 
 <details><summary>Amendment history</summary>
 
-- Section 39(4): substituted, on 15 August 1991, pursuant to [section 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
-- Section 39(9): inserted, on 21 August 2003, by [section 6](../2003/45-crown-minerals-amendment-act-2003.md#DLM201725) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 39(5): amended, on 15 August 1991, pursuant to [section 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
+- Section 39(9): added, on 21 August 2003, by [section 6](../2003/45-crown-minerals-amendment-act-2003.md#DLM201725) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 
 </details>
 
@@ -1105,7 +1108,7 @@ and shall notify the applicant accordingly.
 - (a) the land to which any 2 or more permits or existing privileges relate or any part thereof forms part of a single deposit of a mineral (in this section referred to as a mineral deposit); and
 - (b) in order to prevent waste, avoid unnecessary competitive extraction, and secure the maximum ultimate recovery of the mineral, the mineral deposit should be worked as a unit in co-operation by all relevant permit or existing privilege holders whose permits or existing privileges comprise any part thereof—
 
-the Minister may, on the request of one or more of the permit or existing privilege holders or of his or her own accord, by notice in writing require all the permit or existing privilege holders to co-operate in the preparation of a scheme (in this section referred to as a development scheme) for the working and development of the mineral deposit as a unit by the permit or existing privilege holders in co-operation and to submit the scheme jointly for the approval of the Minister.
+the Minister may, on the request of 1 or more of the permit or existing privilege holders or of his or her own accord, by notice in writing require all the permit or existing privilege holders to co-operate in the preparation of a scheme (in this section referred to as a development scheme) for the working and development of the mineral deposit as a unit by the permit or existing privilege holders in co-operation and to submit the scheme jointly for the approval of the Minister.
 
 (2) The notice shall specify the land in respect of which, and the period within which, the Minister requires a development scheme to be submitted.
 
@@ -1118,12 +1121,12 @@ the Minister may, on the request of one or more of the permit or existing privil
 <details><summary>Amendment history</summary>
 
 - Section 46(1): substituted, on 28 September 1993, by section 9(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 46(1): amended, on 21 August 2003, by [section 9(1)(a)](../2003/45-crown-minerals-amendment-act-2003.md#DLM201728) of the Crown Minerals Amendment Act 2003 (2003 No 45).
-- Section 46(1): amended, on 21 August 2003, by [section 9(1)(b)](../2003/45-crown-minerals-amendment-act-2003.md#DLM201728) Crown Minerals Amendment Act 2003 (2003 No 45).
-- Section 46(1): amended, on 21 August 2003, by [section 9(1)(c)](../2003/45-crown-minerals-amendment-act-2003.md#DLM201728) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 46(1): amended, on 21 August 2003, by [section 9(1)(d)](../2003/45-crown-minerals-amendment-act-2003.md#DLM201728) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 46(1): amended, on 21 August 2003, by [section 9(1)(e)](../2003/45-crown-minerals-amendment-act-2003.md#DLM201728) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 46(1): amended, on 21 August 2003, by [section 9(1)(f)](../2003/45-crown-minerals-amendment-act-2003.md#DLM201728) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 46(1)(a): amended, on 21 August 2003, by [section 9(1)(a)](../2003/45-crown-minerals-amendment-act-2003.md#DLM201728) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 46(1)(b): amended, on 21 August 2003, by [section 9(1)(b)](../2003/45-crown-minerals-amendment-act-2003.md#DLM201728) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 46(1)(b): amended, on 21 August 2003, by [section 9(1)(c)](../2003/45-crown-minerals-amendment-act-2003.md#DLM201728) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 46(3): amended, on 21 August 2003, by [section 9(2)](../2003/45-crown-minerals-amendment-act-2003.md#DLM201728) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 46(4): amended, on 21 August 2003, by [section 9(3)](../2003/45-crown-minerals-amendment-act-2003.md#DLM201728) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 46(5): repealed, on 28 September 1993, by section 9(2) of the Crown Minerals Amendment Act 1993 (1993 No 139).
@@ -1188,24 +1191,24 @@ No person may, without the consent of the owner or occupier of the land, enter l
 
 for the purpose of carrying out a minimum impact activity.
 
-(4) Subsection (1)(b) of this section shall apply in relation to land registered in the name of Pootatau Te Wherowhero under [section 19](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370572) of the Waikato Raupatu Claims Settlement Act 1995 as if that land were Maori land and as if the land holding trustee were the local iwi authority of that land.
+(4) Subsection (1)(b) shall apply in relation to land registered in the name of Pootatau Te Wherowhero under [section 19](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370572) of the Waikato Raupatu Claims Settlement Act 1995 as if that land were Maori land and as if the land holding trustee were the local iwi authority of that land.
 
-(5) No person may, for the purpose of carrying out a minimum impact activity, enter on any land without the consent of the Ngati Awa governance entity (as defined in [section 12](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM338908) of the Ngati Awa Claims Settlement Act 2005), if the land is—
+(5) No person may, for the purpose of carrying out a minimum impact activity, enter on any land without the consent of the Ngāti Awa governance entity (as defined in [section 12](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM338908) of the Ngāti Awa Claims Settlement Act 2005), if the land is—
 
-- (a) registered in the name of Awanuiarangi II as protected land under [section 157](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM340137) of that Act; and
-- (b) regarded as wahi tapu by the Ngati Awa governance entity.
+- (a) registered in the name of Awanuiārangi II as protected land under [section 157](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM340137) of that Act; and
+- (b) regarded as wāhi tapu by the Ngāti Awa governance entity.
 
-(6) Subsection (1)(b) applies in relation to land registered in the name of Awanuiarangi II as protected land under [section 157](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM340137) of the Ngati Awa Claims Settlement Act 2005 as if—
+(6) Subsection (1)(b) applies in relation to land registered in the name of Awanuiārangi II as protected land under [section 157](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM340137) of the Ngāti Awa Claims Settlement Act 2005 as if—
 
 - (a) the land were Maori land; and
-- (b) the Ngati Awa governance entity were the local iwi authority of the land.
+- (b) the Ngāti Awa governance entity were the local iwi authority of the land.
 
 <details><summary>Amendment history</summary>
 
-- Section 51(3): inserted, on 15 November 1995, by [section 35](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370618) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
-- Section 51(4): inserted, on 15 November 1995, by [section 35](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370618) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
-- Section 51(5): inserted, on 25 March 2005, by [section 160](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM340143) of the Ngati Awa Claims Settlement Act 2005 (2005 No 28).
-- Section 51(6): inserted, on 25 March 2005, by [section 160](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM340143) of the Ngati Awa Claims Settlement Act 2005 (2005 No 28).
+- Section 51(3): added, on 15 November 1995, by [section 35](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370618) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
+- Section 51(4): added, on 15 November 1995, by [section 35](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370618) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
+- Section 51(5): added, on 25 March 2005, by [section 160](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM340143) of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
+- Section 51(6): added, on 25 March 2005, by [section 160](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM340143) of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
 
 </details>
 
@@ -1254,7 +1257,7 @@ Where a permit holder or other person authorised to enter on land under [section
 
 (2) Unless otherwise agreed between the each owner and occupier of the land and the person desiring access, an arbitrator shall not be entitled to determine an access arrangement to enable prospecting or exploration for, or mining of, petroleum in respect of the following classes of land:
 
-- (a) any land held or managed under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any other Act specified in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) to the Conservation Act 1987:
+- (a) any land held or managed under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any other Act specified in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of the Conservation Act 1987:
 - (b) land subject to an open space covenant in terms of the [Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800):
 - (c) land subject to a covenant in terms of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304):
 - (d) land for the time being under crop:
@@ -1295,7 +1298,7 @@ For the purposes of [sections 53](#DLM246703) and [54](#DLM246704), prospecting,
 - (b) any activity is a minimum impact activity; or
 - (c) prospecting, exploration, or mining carried out below the surface of any land constitutes prospecting, exploration, or mining on or in land for the purposes of [section 53](#DLM246703) or [section 54](#DLM246704)—
 
-a party to the dispute may apply to a District Court for that Court to determine the matter.
+a party to the dispute may apply to a District Court for that court to determine the matter.
 
 (2) At least 10 days' notice in writing of any such application shall be given by the applicant to every other party to the dispute.
 
@@ -1388,13 +1391,13 @@ all situated in the Mercury Islands.
 <details><summary>Amendment history</summary>
 
 - Section 61(1A): inserted, on 26 November 1997, by [section 2(1)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417072) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
-- Section 61(3): inserted, on 28 September 1993, by section 12 of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 61(4): inserted, on 26 November 1997, by [section 2(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417072) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
-- Section 61(5): inserted, on 26 November 1997, by [section 2(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417072) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
-- Section 61(6): inserted, on 26 November 1997, by [section 2(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417072) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
-- Section 61(7): inserted, on 26 November 1997, by [section 2(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417072) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
+- Section 61(3): added, on 28 September 1993, by section 12 of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 61(4): added, on 26 November 1997, by [section 2(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417072) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
+- Section 61(5): added, on 26 November 1997, by [section 2(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417072) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
+- Section 61(6): added, on 26 November 1997, by [section 2(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417072) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
+- Section 61(7): added, on 26 November 1997, by [section 2(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417072) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
 - Section 61(7): amended, on 21 October 2000, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md) of the Forests (West Coast Accord) Act 2000 (2000 No 45).
-- Section 61(8): inserted, on 26 November 1997, by [section 2(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417072) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
+- Section 61(8): added, on 26 November 1997, by [section 2(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417072) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
 
 </details>
 
@@ -1499,7 +1502,7 @@ all situated in the Mercury Islands.
 (1) If—
 
 - (a) the owner or occupier of any land which is subject to a permit fails or refuses to enter into an access arrangement with the holder of the permit in respect of such land by the end of 60 days after the holder has served on the owner or occupier a notice of intention to obtain an access arrangement as specified in [section 59](#DLM246712); and
-- (b) the land is not Maori land, or land registered in the name of Pootatau Te Wherowhero under [section 19](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370572) of the Waikato Raupatu Claims Settlement Act 1995, or land defined as private land by section 5(1) of the Mining Act 1971, or a class of land to which any of paragraphs (a) to (g) of section 55(2) relate—
+- (b) the land is not Maori land, or land registered in the name of Pootatau Te Wherowhero under [section 19](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370572) of the Waikato Raupatu Claims Settlement Act 1995, or land defined as private land by section 5(1) of the Mining Act 1971, or a class of land to which any of paragraphs (a) to (g) of [section 55(2)](#DLM246706) relate—
 
 the permit holder may apply to the Secretary for a declaration by the Governor-General that an arbitrator may proceed to determine an access arrangement between the permit holder and owner or occupier in respect of the land concerned, on the grounds of the public interest.
 
@@ -1552,7 +1555,7 @@ the Governor-General, within 3 months after the expiry of that period, may by Or
 
 (2) An arbitrator shall act according to equity, good conscience, and the substantial merits of the case without regard for technicalities or legal forms.
 
-(3) An arbitrator may conduct a hearing even though one or more of the parties to the hearing fails to attend the hearing.
+(3) An arbitrator may conduct a hearing even though 1 or more of the parties to the hearing fails to attend the hearing.
 
 <a id="DLM246735"></a>
 
@@ -1652,18 +1655,20 @@ No person entitled to exercise a right of access by virtue of an access arrangem
 - (a) of unknown whereabouts and has no known agent; or
 - (b) unknown,—
 
-the person seeking the right of access may, after notifying Public Trust, apply to a District Court for an order authorising Public Trust to act as if it were the agent of the owner or occupier; and that Court may make such an order.
+the person seeking the right of access may, after notifying Public Trust, apply to a District Court for an order authorising Public Trust to act as if it were the agent of the owner or occupier; and that court may make such an order.
 
 (2) On the making of such an order, Public Trust shall, for the purposes of this Part, be deemed to be the agent of the owner or occupier in respect of whom the order was made, and notwithstanding the provisions of any Act, rule of law, deed, or instrument, may enter into an access arrangement on behalf of the owner or occupier.
 
-(3) any compensation payable under an access arrangement to an owner or occupier to which an order under subsection (1) applies shall be paid to Public Trust who shall hold such compensation on behalf of the owner or occupier concerned.
+(3) Any compensation payable under an access arrangement to an owner or occupier to which an order under subsection (1) applies shall be paid to Public Trust who shall hold such compensation on behalf of the owner or occupier concerned.
 
-(4) where any doubt or dispute arises as to the right of any person to receive compensation held by Public Trust under subsection (3), the High Court may, upon the application of any of the parties interested, make such order in relation to the compensation as it thinks fit, and Public Trust shall pay any such compensation in accordance with that order.
+(4) Where any doubt or dispute arises as to the right of any person to receive compensation held by Public Trust under subsection (3), the High Court may, upon the application of any of the parties interested, make such order in relation to the compensation as it thinks fit, and Public Trust shall pay any such compensation in accordance with that order.
 
 <details><summary>Amendment history</summary>
 
-- Section 78: amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 78(1): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 78(2): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 78(3): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 78(4): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
 </details>
 
@@ -1683,15 +1688,17 @@ then in the absence of steps taken to appoint a person to represent the owner an
 
 (3) Public Trust shall not enter into an agreement with the applicant for the purchase of the title to or any interest in the mineral estate if he or she considers an offer at fair market value has not been made.
 
-(4) Any money payable pursuant to any such agreement shall be paid to the Public Trust, and Public Trust, after deducting any fair and reasonable costs incurred by it in relation to the agreement, shall hold the remaining money on behalf of the person represented by it.
+(4) Any money payable pursuant to any such agreement shall be paid to Public Trust, and Public Trust, after deducting any fair and reasonable costs incurred by it in relation to the agreement, shall hold the remaining money on behalf of the person represented by it.
 
 (5) If any doubt or dispute arises as to the rights of any person to receive the money held by Public Trust under this section, Public Trust may apply to the High Court for an order instructing Public Trust how to deal with and apply any such money.
 
 <details><summary>Amendment history</summary>
 
-- Section 79: amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 79(1): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 79(2): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 79(3): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 79(4): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 79(5): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
 </details>
 
@@ -1699,15 +1706,25 @@ then in the absence of steps taken to appoint a person to represent the owner an
 
 #### 80 Access arrangements in respect of Maori land
 
-(1) Except where the land is owned by a single owner in severalty or is vested in trust in a body corporate or a trustee (other than the Maori Trustee), any arrangement for the purposes of [section 50](#DLM246397) or [section 60](#DLM246713) with any person having a freehold interest in Maori land or any claim for compensation under [section 76](#DLM246741) shall be entered into or made by the Maori Trustee on behalf of that person.
+(1) Except where the land is owned by a single owner in severalty or is vested in trust in a body corporate or a trustee (other than the Māori Trustee), any arrangement for the purposes of [section 50](#DLM246397) or [section 60](#DLM246713) with any person having a freehold interest in Maori land or any claim for compensation under [section 76](#DLM246741) shall be entered into or made by the Māori Trustee on behalf of that person.
 
-(2) If any Maori land is owned by a single owner in severalty or is vested in trust in a body corporate or a trustee (other than the Maori Trustee), the owner or the body corporate or the trustee, as the case may be, may appoint the Maori Trustee as his, her, or its agent to act in respect of any arrangement for the purposes of [section 50](#DLM246397) or [section 60](#DLM246713) or any claim for compensation under [section 76](#DLM246741); and in any such case the Maori Trustee, if he or she accepts the appointment, shall have all the powers and discretions of the person appointing him or her in respect of such an arrangement.
+(2) If any Maori land is owned by a single owner in severalty or is vested in trust in a body corporate or a trustee (other than the Māori Trustee), the owner or the body corporate or the trustee, as the case may be, may appoint the Māori Trustee as his, her, or its agent to act in respect of any arrangement for the purposes of [section 50](#DLM246397) or [section 60](#DLM246713) or any claim for compensation under [section 76](#DLM246741); and in any such case the Māori Trustee, if he or she accepts the appointment, shall have all the powers and discretions of the person appointing him or her in respect of such an arrangement.
 
-(3) Any compensation agreed upon in any case where the Maori Trustee is acting for the person entitled to it shall be paid to the Maori Trustee; and, subject to subsection (4) of this section, the Maori Trustee shall distribute the compensation money, after making any proper deductions, to the persons entitled to it.
+(3) Any compensation agreed upon in any case where the Māori Trustee is acting for the person entitled to it shall be paid to the Māori Trustee; and, subject to subsection (4), the Māori Trustee shall distribute the compensation money, after making any proper deductions, to the persons entitled to it.
 
-(4) If he or she thinks fit to do so, the Maori Trustee may apply to the Maori Land Court to determine to whom, and in what proportions, any compensation money paid to him or her under this section should, according to what the Court considers just and equitable in the circumstances, be distributed; and the compensation money shall be distributed in accordance with any order made by the Court in that behalf.
+(4) If he or she thinks fit to do so, the Māori Trustee may apply to the Maori Land Court to determine to whom, and in what proportions, any compensation money paid to him or her under this section should, according to what the court considers just and equitable in the circumstances, be distributed; and the compensation money shall be distributed in accordance with any order made by the court in that behalf.
 
-(5) Any action or decision of the Maori Trustee under this section shall be binding on all persons whom he or she represents, and anything done or omitted to be done by the Maori Trustee in the exercise of his or her rights and powers under this section shall not be actionable at the suit of any person.
+(5) Any action or decision of the Māori Trustee under this section shall be binding on all persons whom he or she represents, and anything done or omitted to be done by the Māori Trustee in the exercise of his or her rights and powers under this section shall not be actionable at the suit of any person.
+
+<details><summary>Amendment history</summary>
+
+- Section 80(1): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 80(2): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 80(3): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 80(4): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 80(5): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+
+</details>
 
 ### Notation on land titles
 
@@ -1746,7 +1763,7 @@ then in the absence of steps taken to appoint a person to represent the owner an
 (3) On receipt of copies of a notice under subsection (1) and of the prescribed fee, the District Land Registrar shall, if everything is in order,—
 
 - (a) sign and seal on all copies a statement of the time and date of receipt; and
-- (b) record and file one of the copies in his or her office, and endorse on all copies the record reference; and
+- (b) record and file 1 of the copies in his or her office, and endorse on all copies the record reference; and
 - (c) enter on every certificate of title, provisional register, or other instrument of title registered or lodged in his or her office in respect of land to which the arrangement relates, the particulars of the arrangement, including the record reference.
 
 <a id="DLM246757"></a>
@@ -1759,7 +1776,7 @@ then in the absence of steps taken to appoint a person to represent the owner an
 
 <details><summary>Amendment history</summary>
 
-- Section 84(2): inserted, on 21 August 2003, by [section 12](../2003/45-crown-minerals-amendment-act-2003.md#DLM201731) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 84(2): added, on 21 August 2003, by [section 12](../2003/45-crown-minerals-amendment-act-2003.md#DLM201731) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 
 </details>
 
@@ -1773,7 +1790,7 @@ then in the absence of steps taken to appoint a person to represent the owner an
 
 <details><summary>Amendment history</summary>
 
-- Section 85(2): inserted, on 21 August 2003, by [section 13](../2003/45-crown-minerals-amendment-act-2003.md#DLM201732) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 85(2): added, on 21 August 2003, by [section 13](../2003/45-crown-minerals-amendment-act-2003.md#DLM201732) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 
 </details>
 
@@ -1843,7 +1860,7 @@ Any person may, for the purpose of inspection, have access to any document recor
 
 <details><summary>Amendment history</summary>
 
-- Section 89(2): inserted, on 21 August 2003, by [section 17](../2003/45-crown-minerals-amendment-act-2003.md#DLM201736) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 89(2): added, on 21 August 2003, by [section 17](../2003/45-crown-minerals-amendment-act-2003.md#DLM201736) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 
 </details>
 
@@ -1999,13 +2016,19 @@ Except as otherwise provided in this Act or in regulations, no person holding an
 (4) On the termination or transfer of any permit in respect of which money is held by the Secretary the following provisions shall apply:
 
 - (a) if the permit holder has substantially complied with the conditions of the permit throughout its currency, he or she shall be entitled to a refund of the deposit, together with all accrued interest thereon, less any amount that has been applied by the Minister in accordance with subsection (2):
-- (b) if, in the opinion of the Minister, the permit holder has failed to comply substantially with the conditions of his or her permit, the Minister may direct that the full deposit or such part of it as he or she thinks fit shall be paid into the Departmental Bank Account in respect of outstanding fees, or into the Crown Bank Account in respect of other payments outstanding; and in any such case the balance (if any) of the deposit shall be refunded to the permit holder.
+- (b) if, in the opinion of the Minister, the permit holder has failed to comply substantially with the conditions of his or her permit, the Minister may direct that the full deposit or such part of it as he or she thinks fit shall be paid into the Departmental Bank Account in respect of outstanding fees, or into a Crown Bank Account in respect of other payments outstanding; and in any such case the balance (if any) of the deposit shall be refunded to the permit holder.
+
+<details><summary>Amendment history</summary>
+
+- Section 97(4)(b): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM246792"></a>
 
 #### 98 Gold fossicking areas
 
-(1) The appropriate Minister and the Minister may, by notice in the Gazette, jointly designate any area of Crown land as a gold fossicking area, which shall then be open for public fossicking in respect of gold.
+(1) The appropriate Minister and the Minister may, by notice in the *Gazette*, jointly designate any area of Crown land as a gold fossicking area, which shall then be open for public fossicking in respect of gold.
 
 (2) The area and location of every gold fossicking area declared under subsection (1) shall be defined in the notice under that subsection.
 
@@ -2013,7 +2036,7 @@ Except as otherwise provided in this Act or in regulations, no person holding an
 
 (4) The designation of an area of land as a gold fossicking area does not prevent or restrict the granting of any permit in respect of that area.
 
-(5) The Minister may, by notice in the Gazette, revoke any designation of a gold fossicking area.
+(5) The Minister may, by notice in the *Gazette*, revoke any designation of a gold fossicking area.
 
 <a id="DLM246793"></a>
 
@@ -2060,7 +2083,7 @@ Except as otherwise provided in this Act or in regulations, no person holding an
 
 (4) A court may sentence any person who commits an offence against this Act to a sentence of community work, and the provisions of [Part 2](../2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002, with all necessary modifications, apply accordingly.
 
-(5) Where a person is convicted of an offence against [section 77](#DLM246742), the Court may, instead of, or in addition to, imposing a fine, cancel or revoke the right of access or impose additional conditions on the right where it considers it is appropriate to do so in the circumstances.
+(5) Where a person is convicted of an offence against [section 77](#DLM246742), the court may, instead of, or in addition to, imposing a fine, cancel or revoke the right of access or impose additional conditions on the right where it considers it is appropriate to do so in the circumstances.
 
 (6) The continued existence of anything, or the intermittent repetition of any actions, contrary to any provision of this Act shall be deemed to be a continuing offence.
 
@@ -2107,7 +2130,7 @@ Except as otherwise provided in this Act or in regulations, no person holding an
   - (i) the action or event could not reasonably have been foreseen or been provided against by the defendant; and
   - (ii) the effects of the action or event were adequately mitigated or remedied by the defendant after it occurred.
 
-(3) Except with the leave of the Court, subsection (2) does not apply unless, within 7 days after the service of the summons or within such further time as the Court may allow, the defendant delivers to the prosecutor a written notice—
+(3) Except with the leave of the court, subsection (2) does not apply unless, within 7 days after the service of the summons or within such further time as the court may allow, the defendant delivers to the prosecutor a written notice—
 
 - (a) stating that he or she intends to rely on subsection (2); and
 - (b) specifying the facts that support his or her reliance on subsection (2).
@@ -2116,9 +2139,15 @@ Except as otherwise provided in this Act or in regulations, no person holding an
 
 #### 104 Recovery of fees and other money
 
-(1) All fees and other money payable to the Crown under this Part, or under any permit granted under this Part, shall be recoverable as money due to the Crown, and, without limiting any other method of recovery, may be recovered in any Court of competent jurisdiction as a debt due to the Crown.
+(1) All fees and other money payable to the Crown under this Part, or under any permit granted under this Part, shall be recoverable as money due to the Crown, and, without limiting any other method of recovery, may be recovered in any court of competent jurisdiction as a debt due to the Crown.
 
-(2) All fees payable under this Act shall be paid into a departmental bank account, and all other money payable to the Crown under this Act, or under any permit granted under this Act, shall be paid into the Crown Bank Account.
+(2) All fees payable under this Act shall be paid into a Departmental Bank Account, and all other money payable to the Crown under this Act, or under any permit granted under this Act, shall be paid into a Crown Bank Account.
+
+<details><summary>Amendment history</summary>
+
+- Section 104(2): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 ### Regulations
 
@@ -2143,7 +2172,7 @@ Except as otherwise provided in this Act or in regulations, no person holding an
 - (k) prescribing the amount of monetary deposits or bonds required with applications for permits:
 - (l) prescribing the duties of permit holders and the activities to be carried out under permits:
 - (m) prohibiting or regulating activities under a permit near the boundaries of the land comprised in the permit and on or near land comprised in other permits:
-- (n) for the purposes of the definition of **minimum impact activity**, prescribing impacts as prohibited impacts and land as prohibited land:
+- (n) for the purposes of the definition of minimum impact activity, prescribing impacts as prohibited impacts and land as prohibited land:
 - (o) generally regulating activities carried out under permits:
 - (p) providing for the exemption of permit holders, either wholly or partially, and either absolutely or conditionally, from any of the conditions of their permits or from the provisions of any regulations for the time being in force under this Part:
 - (q) the prevention of the waste or loss of petroleum:
@@ -2204,7 +2233,7 @@ that is in force immediately before the date of commencement of this Act
 
 <details><summary>Amendment history</summary>
 
-- Section 107: substituted, on 1 October 1991, by section 16(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 107: substituted (with effect on 1 October 1991), on 28 September 1993, by section 16(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 107(1)(d): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 107(2): amended, on 21 August 2003, by [section 20](../2003/45-crown-minerals-amendment-act-2003.md#DLM201741) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 
@@ -2221,7 +2250,7 @@ that is in force immediately before the date of commencement of this Act
 
 shall be exercisable by the appropriate consent authority within the meaning of that Act; and the provisions of the Act relating to the existing privilege, with all necessary modifications, shall apply accordingly.
 
-(2) Where there is doubt as to which person is responsible for exercising a particular function, power, or duty, and that doubt cannot be resolved by agreement between those persons, any such person may apply to the Environment Court for an order determining the matter, and the Court may grant such an order on such conditions as it thinks fit.
+(2) Where there is doubt as to which person is responsible for exercising a particular function, power, or duty, and that doubt cannot be resolved by agreement between those persons, any such person may apply to the Environment Court for an order determining the matter, and the court may grant such an order on such conditions as it thinks fit.
 
 (3) Before the Minister of Energy varies the terms and conditions of an existing privilege, or takes any enforcement action against the holder of an existing privilege in respect of that existing privilege, the Minister shall give written notice to the consent authority which has any functions, powers, and duties in relation to the privilege under this section, of the proposed action and the reasons therefor.
 
@@ -2242,17 +2271,17 @@ shall be exercisable by such an Inspector; and the provisions of that Act relati
 
 (9) Despite [section 107(1)(c)](#DLM247312), the functions, powers, and duties—
 
-- (a) that before the commencement of this Act would have been exercisable by an inspector and that would have arisen in respect of an existing privilege, or of any condition of an existing privilege, or of any provisions of an Act that relate to an existing privilege; and
-- (b) that concern matters that are not within the functions of a local authority under [section 30](69-resource-management-act-1991.md#DLM232560) or [section 31](69-resource-management-act-1991.md#DLM232574) of the Resource Management Act 1991 or an inspector under [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992—
+- (a) that before the commencement of this Act would have been exercisable by an Inspector and that would have arisen in respect of an existing privilege, or of any condition of an existing privilege, or of any provisions of an Act that relate to an existing privilege; and
+- (b) that concern matters that are not within the functions of a local authority under [section 30](69-resource-management-act-1991.md#DLM232560) or [section 31](69-resource-management-act-1991.md#DLM232574) of the Resource Management Act 1991 or an Inspector under [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992—
 
 are exercisable by the Secretary, and the provisions of the Act relating to the existing privilege, with all the necessary modifications, apply accordingly.
 
 <details><summary>Amendment history</summary>
 
-- Section 108: substituted by section 2(1) of the Crown Minerals Amendment Act 1991 (1991 No 102).
+- Section 108: substituted, on 1 October 1991, by section 2(1) of the Crown Minerals Amendment Act 1991 (1991 No 102).
 - Section 108(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 108(8): inserted, on 1 April 1993, by section 17(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 108(9): inserted, on 21 August 2003, by [section 21](../2003/45-crown-minerals-amendment-act-2003.md#DLM201742) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 108(8): added (with effect on 1 April 1993), on 28 September 1993, by section 17(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 108(9): added, on 21 August 2003, by [section 21](../2003/45-crown-minerals-amendment-act-2003.md#DLM201742) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 
 </details>
 
@@ -2290,19 +2319,19 @@ are exercisable by the Secretary, and the provisions of the Act relating to the 
 <details><summary>Amendment history</summary>
 
 - Section 109(1)(b): amended, on 28 September 1993, by section 18(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 109(1)(c): inserted, on 28 September 1993, by section 18(2) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 109(2): inserted, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 109(3): inserted, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 109(1)(c): added, on 28 September 1993, by section 18(2) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 109(2): added, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 109(3): added, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 109(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 109(4): inserted, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 109(4): added, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 109(4): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 109(5): inserted, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 109(5): added, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 109(5): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 109(6): inserted, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 109(6): added, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 109(6): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 109(7): inserted, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 109(7): added, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 109(7): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 109(8): inserted, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 109(8): added, on 28 September 1993, by section 18(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 109(8): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 </details>
@@ -2318,14 +2347,14 @@ Notwithstanding [section 107](#DLM247312)—
 - (c) persons entitled to the payment of rental under the Coal Mines Act 1979 shall not be entitled to the payment of rental under that Act in respect of any period following the date of commencement of this Act; and
 - (d) persons entitled to the payment of rental under the Mining Act 1971 shall not be entitled to the payment of rental under that Act in respect of any period following the date of commencement of this Act; and
 - (e) from the date of commencement of this Act, the holders of coal mining rights under the Coal Mines Act 1979 and the holders of mining privileges under the Mining Act 1971 shall be liable to pay to the Secretary such fees in respect of their coal mining right or mining privilege as they would be liable to pay if their coal mining right or mining privilege were the equivalent kind of minerals permit; and
-- (f) any ironsands export levy payable under an authorisation given or an agreement entered into under the Iron and Steel Industry Act 1959 shall be paid 6-monthly within 30 days after the 1st days of January and July in each year; and
-- (g) where the holder of an existing privilege fails to make payment to the Crown of an ironsands export levy or royalties payable under the existing privilege by the due date, a penalty of 10 percent of the amount due shall also become due and payable, by the holder of the existing privilege, to the Crown; and
-- (h) on and after the 1st day of January 1994, every holder of a prospecting licence or mining licence granted under the Petroleum Act 1937 shall not be liable to pay any fees provided for in that Act or in any regulations made under that Act, but shall pay to the Secretary such fees in respect of the licence as the holder would be liable to pay if the licence was the equivalent kind of minerals permit.
+- (f) any ironsands export levy payable under an authorisation given or an agreement entered into under the Iron and Steel Industry Act 1959 shall be paid 6-monthly within 30 days after 1 January and 1 July in each year; and
+- (g) where the holder of an existing privilege fails to make payment to the Crown of an ironsands export levy or royalties payable under the existing privilege by the due date, a penalty of 10% of the amount due shall also become due and payable, by the holder of the existing privilege, to the Crown; and
+- (h) on and after 1 January 1994, every holder of a prospecting licence or mining licence granted under the Petroleum Act 1937 shall not be liable to pay any fees provided for in that Act or in any regulations made under that Act, but shall pay to the Secretary such fees in respect of the licence as the holder would be liable to pay if the licence was the equivalent kind of minerals permit.
 
 <details><summary>Amendment history</summary>
 
 - Section 110(g): amended, on 28 September 1993, by section 19(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 110(h): inserted, on 28 September 1993, by section 19(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 110(h): added, on 28 September 1993, by section 19(2) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 
 </details>
 
@@ -2333,7 +2362,7 @@ Notwithstanding [section 107](#DLM247312)—
 
 #### 110A Data lodgement requirements in respect of petroleum licences
 
-Notwithstanding [section 107](#DLM247312), on and after the 1st day of October 1993, every holder of a prospecting licence or mining licence granted under the Petroleum Act 1937 shall not be required to comply with the requirements for the lodging of data and reports specified in the Petroleum Act 1937 or in any regulations made under that Act, but shall comply with the requirements for the lodging of data and reports in respect of the licence that would apply if the licence was the equivalent kind of minerals permit.
+Notwithstanding [section 107](#DLM247312), on and after 1 October 1993, every holder of a prospecting licence or mining licence granted under the Petroleum Act 1937 shall not be required to comply with the requirements for the lodging of data and reports specified in the Petroleum Act 1937 or in any regulations made under that Act, but shall comply with the requirements for the lodging of data and reports in respect of the licence that would apply if the licence was the equivalent kind of minerals permit.
 
 <details><summary>Amendment history</summary>
 
@@ -2365,7 +2394,7 @@ Notwithstanding [section 107](#DLM247312), the Minister's power to extend the du
 - (a) the Acts specified in subsection (2) do not apply in respect of the application; but
 - (b) this Act (including, in particular, [section 32](#DLM246341)) applies in respect of the application for Crown owned minerals as if the existing privilege were a minerals permit of the appropriate kind.
 
-(2) The enactments for the purposes of subsection (1) are
+(2) The enactments for the purposes of subsection (1) are—
 
 - (a) sections 57A, 68, and 77 of the Mining Act 1971:
 - (b) sections 40 and 48 of the Coal Mines Act 1979:
@@ -2478,7 +2507,7 @@ has been made, but not determined or withdrawn, before the date of commencement 
 
 <details><summary>Amendment history</summary>
 
-- Section 114: inserted, on 28 September 1993, by section 21 of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 114A: inserted, on 28 September 1993, by section 21 of the Crown Minerals Amendment Act 1993 (1993 No 139).
 
 </details>
 
@@ -2560,7 +2589,7 @@ No person is entitled to compensation from the Crown in respect of any losses ar
 
 #### 121 Consequential amendments
 
-The enactments specified in [Schedule 3](#DLM247371) are hereby amended in the manner indicated in that Schedule.
+The enactments specified in [Schedule 3](#DLM247371) are hereby amended in the manner indicated in that schedule.
 
 <a id="DLM247365"></a>
 
@@ -2570,7 +2599,7 @@ Where, immediately before the date of commencement of this Act, any claim for co
 
 <a id="DLM247366"></a>
 
-#### 123 Savings as to Court proceedings
+#### 123 Savings as to court proceedings
 
 Nothing in this Act shall affect the rights of any party to any proceedings commenced in any court on or before the commencement of this Act.
 
@@ -2594,17 +2623,17 @@ Nothing in this Act shall affect the rights of any party to any proceedings comm
 
 <a id="DLM2724114"></a>
 
-#### The Coal Mining (Licensing) Regulations 1980 (SR 1980/50)
+#### Coal Mining (Licensing) Regulations 1980 (SR 1980/50)
 
 <a id="DLM2724115"></a>
 
-#### The Mining Regulations 1981 (SR 1981/347)
+#### Mining Regulations 1981 (SR 1981/347)
 
-*Amendment(s) incorporated in the [regulation(s)](../../../secondary-legislation/pco-drafted/1981/347-mining-regulations-1981.md#DLM78955)*
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1981/347-mining-regulations-1981.md#DLM78955).*
 
 <a id="DLM2724116"></a>
 
-#### The Mining Regulations 1981, Amendment No 3 (SR 1988/329)
+#### Mining Regulations 1981, Amendment No 3 (SR 1988/329)
 
 <a id="DLM247371"></a>
 
@@ -2618,73 +2647,73 @@ Nothing in this Act shall affect the rights of any party to any proceedings comm
 
 <a id="DLM2724118"></a>
 
-#### The Conservation Act 1987 (1987 No 65)
+#### Conservation Act 1987 (1987 No 65)
 
 *Amendment(s) incorporated in the [Act(s)](../1987/65-conservation-act-1987.md#DLM103609)*.
 
 <a id="DLM2724119"></a>
 
-#### The Conservation Law Reform Act 1990 (1990 No 31)
+#### Conservation Law Reform Act 1990 (1990 No 31)
 
 *Amendment(s) incorporated in the [Act(s)](../1990/31-conservation-law-reform-act-1990.md#DLM207911)*.
 
 <a id="DLM2724120"></a>
 
-#### The Continental Shelf Act 1964 (1964 No 28)
+#### Continental Shelf Act 1964 (1964 No 28) (RS Vol 16, p 83)
 
 *Amendment(s) incorporated in the [Act(s)](../1964/28-continental-shelf-act-1964.md#DLM351638)*.
 
 <a id="DLM2724121"></a>
 
-#### The Environment Act 1986 (1986 No 127)
+#### Environment Act 1986 (1986 No 127)
 
 *Amendment(s) incorporated in the [Act(s)](../1986/127-environment-act-1986.md#DLM98974)*.
 
 <a id="DLM2724122"></a>
 
-#### The Marine Farming Act 1971 (1971 No 29)
+#### Marine Farming Act 1971 (1971 No 29) (RS Vol 22, p 695)
 
 *Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM2724123"></a>
 
-#### The Ministry of Energy (Abolition) Act 1989 (1989 No 140)
+#### Ministry of Energy (Abolition) Act 1989 (1989 No 140)
 
 *Amendment(s) incorporated in the [Act(s)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194753)*.
 
 <a id="DLM2724124"></a>
 
-#### The National Parks Act 1980 (1980 No 66)
+#### National Parks Act 1980 (1980 No 66)
 
 *Amendment(s) incorporated in the [Act(s)](../1980/66-national-parks-act-1980.md#DLM36962)*.
 
 <a id="DLM2724125"></a>
 
-#### The Public Finance Act 1989 (1989 No 44)
+#### Public Finance Act 1989 (1989 No 44)
 
 *Amendment(s) incorporated in the [Act(s)](../1989/44-public-finance-act-1989.md#DLM160808)*.
 
 <a id="DLM2724126"></a>
 
-#### The State Owned Enterprises Act 1986 (1986 No 124)
+#### State-Owned Enterprises Act 1986 (1986 No 124)
 
 *Amendment(s) incorporated in the [Act(s)](../1986/124-state-owned-enterprises-act-1986.md#DLM97376)*.
 
 <a id="DLM2724127"></a>
 
-#### The State-Owned Enterprises Amendment Act 1987 (1987 No 117)
+#### State-Owned Enterprises Amendment Act 1987 (1987 No 117)
 
 *Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM2724128"></a>
 
-#### The Survey Act 1986 (1986 No 123)
+#### Survey Act 1986 (1986 No 123)
 
 *Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM2724129"></a>
 
-#### The Transit New Zealand Act 1989 (1989 No 75)
+#### Transit New Zealand Act 1989 (1989 No 75)
 
 *Amendment(s) incorporated in the [Act(s)](../1989/75-transit-new-zealand-act-1989.md#DLM173368)*.
 
@@ -2694,120 +2723,54 @@ Nothing in this Act shall affect the rights of any party to any proceedings comm
 
 <a id="DLM2724131"></a>
 
-#### The Petroleum Pipelines Regulations (SR 1984/114)
+#### Petroleum Pipelines Regulations 1984 (SR 1984/114)
 
-*Amendment(s) incorporated in the regulation(s)*.
+*Amendment(s) incorporated in the regulations*.
 
 <a id="DLM2724132"></a>
 
-#### The Petroleum Regulations 1978 (SR 1978/255)
+#### Petroleum Regulations 1978 (SR 1978/255)
 
-*Amendment(s) incorporated in the regulation(s)*.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 3 Part 1: amended, on 1 June 2002, by [section 68(1)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
-
-</details>
+*Amendment(s) incorporated in the regulations*.
 
 <a id="DLM247378"></a>
 
-## Schedule 4 Description of Crown land to which section 61(1a) applies
+## Schedule 4 Description of Crown land to which section 61(1A) applies
 
 [s 61(1A), (4)](#DLM246714)
 
-<a id="DLM2724133"></a>
+<details><summary>Amendment history</summary>
 
-#### 1
+- Schedule 4: added, on 26 November 1997, by [section 3](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417073) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
 
-All land within a national park held and administered under the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962):
+</details>
 
-<a id="DLM2724134"></a>
+- (1) All land within a national park held and administered under the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962):
+- (2) All land within any reserve classified as a nature reserve or a scientific reserve under [section 20](../1977/66-reserves-act-1977.md#DLM444612) or [section 21](../1977/66-reserves-act-1977.md#DLM444617) of the Reserves Act 1977:
+- (3) Every part of a reserve or conservation area set apart or declared as a wilderness area under [section 47](../1977/66-reserves-act-1977.md#DLM444695) of the Reserves Act 1977 or [section 18](../1987/65-conservation-act-1987.md#DLM104682) of the Conservation Act 1987:
+- (4) All land within any conservation area declared as a sanctuary area under [section 18](../1987/65-conservation-act-1987.md#DLM104682) of the Conservation Act 1987:
+- (5) Every wildlife sanctuary declared under [section 9](../1953/31-wildlife-act-1953.md#DLM277212) of the Wildlife Act 1953:
+- (6) Every marine reserve declared under [section 4](../1971/15-marine-reserves-act-1971.md#DLM398107) of the Marine Reserves Act 1977:
+- (7) Any land within a wetland approved by the Minister of Foreign Affairs and notified to the Bureau of the Convention on Wetlands of International Importance done at Ramsar on 2 February 1971:
+- (8) The Otahu Ecological Area as described on page 654 of the *Gazette* 1976:
+- (9) The Parakowhai Quarry Ecological Area as described on page 2408 of the *Gazette* 1976:
+- (10) All land that is—
+  - (a) held, managed, or administered under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or under any enactment set out in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act at the commencement of this Act; and
+  - (b) situated on any island in the area bounded by latitude 35°50΄ and latitude 37°10΄, and longitude 177° and longitude 174°35΄—
 
-#### 2
+    but does not include—
 
-All land within any reserve classified as a nature reserve or a scientific reserve under [section 20](../1977/66-reserves-act-1977.md#DLM444612) or [section 21](../1977/66-reserves-act-1977.md#DLM444617) of the Reserves Act 1977:
-
-<a id="DLM2724135"></a>
-
-#### 3
-
-Every part of a reserve or conservation area set apart or declared as a wilderness area under [section 47](../1977/66-reserves-act-1977.md#DLM444695) of the Reserves Act 1977 or [section 18](../1987/65-conservation-act-1987.md#DLM104682) of the Conservation Act 1987:
-
-<a id="DLM2724136"></a>
-
-#### 4
-
-All land within any conservation area declared as a sanctuary area under [section 18](../1987/65-conservation-act-1987.md#DLM104682) of the Conservation Act 1987:
-
-<a id="DLM2724137"></a>
-
-#### 5
-
-Every wildlife sanctuary declared under [section 9](../1953/31-wildlife-act-1953.md#DLM277212) of the Wildlife Act 1953:
-
-<a id="DLM2724138"></a>
-
-#### 6
-
-Every marine reserve declared under [section 4](../1971/15-marine-reserves-act-1971.md#DLM398107) of the Marine Reserves Act 1977:
-
-<a id="DLM2724139"></a>
-
-#### 7
-
-Any land within a wetland approved by the Minister of Foreign Affairs and notified to the Bureau of the Convention on Wetlands of International Importance done at Ramsar on the 2nd day of February 1971:
-
-<a id="DLM2724140"></a>
-
-#### 8
-
-The Otahu Ecological Area as described on page 654 of the *Gazette* 1976:
-
-<a id="DLM2724141"></a>
-
-#### 9
-
-The Parakowhai Quarry Ecological Area as described on page 2408 of the *Gazette* 1976:
-
-<a id="DLM2724142"></a>
-
-#### 10
-
-All land that is—
-
-- (a) held, managed, or administered under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or under any enactment set out in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act at the commencement of this Act; and
-- (b) situated on any island in the area bounded by latitude 35 degrees 50 minutes and latitude 37 degrees 10 minutes, and longitude 177 degrees and longitude 174 degrees 35 minutes—
-
-  but does not include—
-
-  - (i) Red Mercury Island (Whakau); or
-  - (ii) Green Island; or
-  - (iii) Atiu or Middle Island; or
-  - (iv) Korapuki Island,—
+    - (i) Red Mercury Island (Whakau); or
+    - (ii) Green Island; or
+    - (iii) Atiu or Middle Island; or
+    - (iv) Korapuki Island,—
 
   all situated in the Mercury Islands:
 
-<a id="DLM2724143"></a>
-
-#### 11
-
-All Crown owned land held under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any enactment set out in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act on the Coromandel Peninsula that lies north and north west of State Highway 25A (Kopu-Hikuai road) and the road from Hikuai to Pauanui Beach known as the Hikuai Settlement Road:
-
-<a id="DLM2724144"></a>
-
-#### 12
-
-The internal waters (as defined in [section 4](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442667) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977) of the Coromandel Peninsula—
-
-where those lands or areas were so held, managed, administered, classified, declared, notified, or gazetted at the date of commencement of this Act.
-
-<a id="DLM2724145"></a>
-
-#### 13
-
-The following marine reserves established under the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837):
-
+- (11) All Crown owned land held under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any enactment set out in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act on the Coromandel Peninsula that lies north and north-west of State Highway 25A (Kopu-Hikuai road) and the road from Hikuai to Pauanui Beach known as the Hikuai Settlement Road:
+- (12) The internal waters (as defined in [section 4](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442667) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977) of the Coromandel Peninsula—
+- where those lands or areas were so held, managed, administered, classified, declared, notified, or gazetted at the date of commencement of this Act.
+- (13) The following marine reserves established under the Marine Reserves Act 1971:
   - (a) Auckland Islands—Motu Maha Marine Reserve (SR 2003/389):
   - (b) Kapiti Marine Reserve (SR 1992/71):
   - (c) Long Bay-Okura Marine Reserve (SR 1995/215):
@@ -2825,12 +2788,13 @@ The following marine reserves established under the [Marine Reserves Act 1971](.
   - (o) Westhaven (Te Tai Tapu) Marine Reserve (SR 1994/56):
   - (p) Whanganui A Hei (Cathedral Cove) Marine Reserve (SR 1992/387).
 
-<a id="DLM2724146"></a>
+<details><summary>Amendment history</summary>
 
-#### 14
+- Schedule 4 clause 13: added, on 6 November 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/378-crown-minerals-act-schedule-4-order-2008.md#DLM1631806) of the Crown Minerals Act (Schedule 4) Order 2008 (SR 2008/378).
 
-The following marine reserves established by [section 7(1)](../2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md#DLM341253) of the Fiordland (Te Moana o Atawhenua) Marine Management Act 2005:
+</details>
 
+- (14) The following marine reserves established by section 7(1) of the Fiordland (Te Moana o Atawhenua) Marine Management Act 2005:
   - (a) Hawea (Clio Rocks) Marine Reserve:
   - (b) Kahukura (Gold Arm) Marine Reserve:
   - (c) Kutu Parera (Gaer Arm) Marine Reserve:
@@ -2840,12 +2804,13 @@ The following marine reserves established by [section 7(1)](../2005/36-fiordland
   - (g) Te Hapua (Sutherland Sound) Marine Reserve:
   - (h) Te Tapuwae o Hua (Long Sound) Marine Reserve.
 
-<a id="DLM2724147"></a>
+<details><summary>Amendment history</summary>
 
-#### 15
+- Schedule 4 clause 14: added, on 6 November 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/378-crown-minerals-act-schedule-4-order-2008.md#DLM1631806) of the Crown Minerals Act (Schedule 4) Order 2008 (SR 2008/378).
 
-The following national parks or parts of national parks constituted under the National Parks Act 1980:
+</details>
 
+- (15) The following national parks or parts of national parks constituted under the National Parks Act 1980:
   - (a) Arthur's Pass National Park additions (*Gazette* 7 July 1994, p 2227):
   - (b) Fiordland National Park addition in relation to Waitutu Forest (*Gazette* 23 September 1999, p 3211):
   - (c) Kahurangi National Park (*Gazette* 4 April 1996, p 977):
@@ -2855,32 +2820,29 @@ The following national parks or parts of national parks constituted under the Na
   - (g) Rakiura National Park (SR 2002/6):
   - (h) Westland National Park additions (*Gazette* 28 March 2002, p 808).
 
-<a id="DLM2724148"></a>
+<details><summary>Amendment history</summary>
 
-#### 16
+- Schedule 4 clause 15: added, on 6 November 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/378-crown-minerals-act-schedule-4-order-2008.md#DLM1631806) of the Crown Minerals Act (Schedule 4) Order 2008 (SR 2008/378).
 
-The following areas declared to be wilderness areas under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609):
+</details>
 
+- (16) The following areas declared to be wilderness areas under the Conservation Act 1987:
   - (a) Adams Wilderness Area (*Gazette* 22 May 2003, p 1380):
   - (b) Paparoa Wilderness Area (*Gazette* 1 July 2004, p 2073).
 
-<a id="DLM2724149"></a>
+<details><summary>Amendment history</summary>
 
-#### 17
+- Schedule 4 clause 16: added, on 6 November 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/378-crown-minerals-act-schedule-4-order-2008.md#DLM1631806) of the Crown Minerals Act (Schedule 4) Order 2008 (SR 2008/378).
 
-The following reserves under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304):
+</details>
 
+- (17) The following reserves under the Reserves Act 1977:
   - (a) a scientific reserve in the Mackenzie District (*Gazette* 29 August 1996, p 2465):
   - (b) Tuku Nature Reserve (Chatham Islands) (*Gazette* 15 August 1996, p 2269):
   - (c) Whatipu Scientific Reserve (*Gazette* 26 September 2002, p 3776).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4: inserted, on 26 November 1997, by [section 3](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417073) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
-- Schedule 4 clause 13: added, on 6 November 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/378-crown-minerals-act-schedule-4-order-2008.md#DLM1631806) of the Crown Minerals Act (Schedule 4) Order 2008 (SR 2008/378).
-- Schedule 4 clause 14: added, on 6 November 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/378-crown-minerals-act-schedule-4-order-2008.md#DLM1631806) of the Crown Minerals Act (Schedule 4) Order 2008 (SR 2008/378).
-- Schedule 4 clause 15: added, on 6 November 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/378-crown-minerals-act-schedule-4-order-2008.md#DLM1631806) of the Crown Minerals Act (Schedule 4) Order 2008 (SR 2008/378).
-- Schedule 4 clause 16: added, on 6 November 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/378-crown-minerals-act-schedule-4-order-2008.md#DLM1631806) of the Crown Minerals Act (Schedule 4) Order 2008 (SR 2008/378).
 - Schedule 4 clause 17: added, on 6 November 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/378-crown-minerals-act-schedule-4-order-2008.md#DLM1631806) of the Crown Minerals Act (Schedule 4) Order 2008 (SR 2008/378).
 
 </details>
@@ -2889,12 +2851,85 @@ The following reserves under the [Reserves Act 1977](../1977/66-reserves-act-197
 
 ### 1 General
 
-This is an eprint of the Crown Minerals Act 1991. It incorporates all the amendments to the Act as at 6 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Crown Minerals Act 1991. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
 [Crown Minerals Act (Schedule 4) Order 2008](../../../secondary-legislation/pco-drafted/2008/378-crown-minerals-act-schedule-4-order-2008.md#DLM1631800) (SR 2008/378)
+
+Ngāti Awa Claims Settlement Act 2005 (2005 No 28): [sections 87](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM340009), [160](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM340143)
+
+Foreshore and Seabed Act 2004 (2004 No 93): [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md)
+
+Crown Minerals Amendment Act 2004 (2004 No 84)
+
+Crown Minerals Amendment Act 2003 (2003 No 45)
+
+Sentencing Act 2002 (2002 No 9): [section 186](../2002/9-sentencing-act-2002.md#DLM137267)
+
+Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529)
+
+Forests (West Coast Accord) Act 2000 (2000 No 45): [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md)
+
+Ministry of Economic Development Act 2000 (2000 No 28): [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/28-ministry-of-economic-development-act-2000.md)
+
+Crown Minerals Amendment Act (No 2) 1997 (1997 No 91)
+
+Crown Minerals Amendment Act 1997 (1997 No 82)
+
+Resource Management Amendment Act 1996 (1996 No 160): [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465)
+
+Crown Minerals Amendment Act 1996 (1996 No 77)
+
+Waikato Raupatu Claims Settlement Act 1995 (1995 No 58): [sections 35](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370618), [36](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370619)
+
+Crown Minerals Amendment Act 1993 (1993 No 139)
+
+Health and Safety in Employment Act 1992 (1992 No 96): [section 62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
+
+Crown Research Institutes Act 1992 (1992 No 47): [section 46(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265666)
+
+Crown Minerals Amendment Act 1991 (1991 No 102)
+
+Judicature Amendment Act 1991 (1991 No 60): [section 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md)
+
+Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
