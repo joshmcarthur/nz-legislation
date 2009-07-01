@@ -9,9 +9,9 @@ assent: "2004-05-19"
 
 # Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/38/en/2007-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/38/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2007
+**Version as at:** 1 July 2009
 
 **Assent:** 19 May 2004
 
@@ -87,7 +87,9 @@ In this Act, unless the context otherwise requires,—
 - (b) in relation to the Court of Appeal, the President of the Court of Appeal:
 - (c) in relation to the High Court, the Chief High Court Judge:
 - (d) in relation to the Employment Court, the Chief Judge of the Employment Court:
-- (e) in relation to the Courts Martial Appeal Court, the Chief Justice:
+- (eaa) in relation to the Court Martial, the Judge Advocate General:
+- (e) in relation to the Court Martial Appeal Court, the Chief High Court Judge:
+- (ea) in relation to the Summary Appeal Court of New Zealand, the Judge Advocate General:
 - (f) in relation to a District Court, the Chief District Court Judge:
 - (g) in relation to the Environment Court, the Principal Environment Judge:
 - (h) in relation to the Maori Land Court, the Chief Judge of the Maori Land Court:
@@ -100,7 +102,8 @@ In this Act, unless the context otherwise requires,—
   - (ii) a Judge of the Court of Appeal; or
   - (iii) a Judge or an Associate Judge of the High Court; or
   - (iv) a Judge of the Employment Court; or
-  - (v) a Judge of the Courts Martial Appeal Court; or
+  - (iva) a Judge of the Court Martial; or
+  - (v) a Judge of the Court Martial Appeal Court; or
   - (vi) a District Court Judge; or
   - (vii) a Judge of the Environment Court; or
   - (viii) a Judge of the Maori Land Court; or
@@ -116,8 +119,13 @@ In this Act, unless the context otherwise requires,—
 
 - Section 5 **coroner**: inserted, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
 - Section 5 **District Court Judge**: inserted, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
+- Section 5 **Head of Bench** paragraph (eaa): inserted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
+- Section 5 **Head of Bench** paragraph (e): substituted, on 1 July 2009, by [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 5 **Head of Bench** paragraph (ea): inserted, on 1 July 2009, by [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 5 **Head of Bench** paragraph (h): substituted, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
 - Section 5 **Head of Bench** paragraph (i): added, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
+- Section 5 **Judge** paragraph (a)(iva): inserted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
+- Section 5 **Judge** paragraph (a)(v): amended, on 1 July 2009, by [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 5 **Judge** paragraph (a)(viii): substituted, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
 - Section 5 **Judge** paragraph (a)(ix): added, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
 
@@ -806,7 +814,7 @@ The Chairperson may call the first meeting of a Judicial Conduct Panel held in r
 
 ### 1 General
 
-This is a reprint of the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004. The reprint incorporates all the amendments to the Act as at 1 July 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -846,6 +854,12 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Court Martial Act 2007 (2007 No 101): [section 87](../2007/101-court-martial-act-2007.md#DLM1002056)
+
+Court Martial Appeals Amendment Act 2007 (2007 No 99): [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866)
+
+Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98): [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362)
 
 Coroners Act 2006 (2006 No 38): [section 145](../2006/38-coroners-act-2006.md#DLM378302)
 
