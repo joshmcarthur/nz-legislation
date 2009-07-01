@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 July 2009
 
 **Assent:** 7 November 2006
 
@@ -3844,9 +3844,9 @@ A person who obtained an order for costs against the bankrupt before adjudicatio
 (5) After paying the claims referred to in subsection (4), the Assignee must next pay, to the extent that it remains unpaid to the Commissioner of Inland Revenue or to the Collector of Customs, as the case may require, the amount of—
 
 - (a) tax payable by the bankrupt in the manner required by [Part 3](../1985/141-goods-and-services-tax-act-1985.md#DLM83095) of the Goods and Services Tax Act 1985; and
-- (b) tax deductions made by the bankrupt under the PAYE rules of the Income Tax Act 2007; and
-- (c) non-resident withholding tax deducted by the bankrupt under the NRWT rules of the Income Tax Act 2007; and
-- (d) resident withholding tax deducted by the bankrupt under the RWT rules of the Income Tax Act 2007; and
+- (b) tax deductions made by the bankrupt under the PAYE rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); and
+- (c) non-resident withholding tax deducted by the bankrupt under the NRWT rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); and
+- (d) resident withholding tax deducted by the bankrupt under the RWT rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); and
 - (e) duty payable within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
 
 1967 No 54 [s 104(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md); 1993 No 105 Schedule 7 [cls 1–5](../1993/105-companies-act-1993.md#DLM323546)
@@ -5463,25 +5463,36 @@ The court, on hearing an application under this Part, may—
 
 <a id="DLM387753"></a>
 
-#### 386 Certificate filed by Public Trust or Maori Trustee has effect as application and order
+#### 386 Certificate filed by Public Trust or Māori Trustee has effect as application and order
 
-(1) Public Trust or the Maori Trustee may file a certificate under this section if Public Trust or the Maori Trustee (as the case may be) is the administrator of, or would be entitled to obtain a grant of administration for, an apparently insolvent estate.
+(1) Public Trust or the Māori Trustee may file a certificate under this section if Public Trust or the Māori Trustee (as the case may be) is the administrator of, or would be entitled to obtain a grant of administration for, an apparently insolvent estate.
 
 (2) The filing of the certificate in the prescribed form has the effect both of an application and an order that the estate be administered under this Part.
 
 (3) The certificate must be filed in the registry of—
 
 - (a) the court out of which the grant of administration issued; or
-- (b) the court in which Public Trust or the Maori Trustee has filed an election to administer under—
+- (b) the court in which Public Trust or the Māori Trustee has filed an election to administer under—
   - (i) Part 4 of the Public Trust Office Act 1957 or [Part 6](../2001/100-public-trust-act-2001.md#DLM124015) of the Public Trust Act 2001, in the case of Public Trust; or
-  - (ii) [section 12A](../1953/95-maori-trustee-act-1953.md#DLM282065) or [section 12B](../1953/95-maori-trustee-act-1953.md#DLM282072) of the Maori Trustee Act 1953, in the case of the Maori Trustee; or
-- (c) if no grant of administration has been issued or no election to administer has been filed, the court that Public Trust or the Maori Trustee thinks appropriate.
+  - (ii) [section 12A](../1953/95-maori-trustee-act-1953.md#DLM282065) or [section 12B](../1953/95-maori-trustee-act-1953.md#DLM282072) of the Maori Trustee Act 1953, in the case of the Māori Trustee; or
+- (c) if no grant of administration has been issued or no election to administer has been filed, the court that Public Trust or the Māori Trustee thinks appropriate.
 
 (4) An election to administer an estate under this Part may be combined with an election to administer the estate under [Part 6](../2001/100-public-trust-act-2001.md#DLM124015) of the Public Trust Act 2001 or [section 12A](../1953/95-maori-trustee-act-1953.md#DLM282065) or [section 12B](../1953/95-maori-trustee-act-1953.md#DLM282072) of the Maori Trustee Act 1953.
 
-(5) Powers conferred on Public Trust or the Maori Trustee under this Part are in addition to the powers conferred on either of them by any other enactment or law.
+(5) Powers conferred on Public Trust or the Māori Trustee under this Part are in addition to the powers conferred on either of them by any other enactment or law.
 
 1967 No 54 [s 160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 386 heading: amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 386(1): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 386(3)(b): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 386(3)(b)(ii): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 386(3)(c): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 386(5): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+
+</details>
 
 ### Effect of order that estate be administered under this Part
 
@@ -7052,7 +7063,7 @@ Heading to [section 156S](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DL
 
 ### 1 General
 
-This is a reprint of the Insolvency Act 2006. The reprint incorporates all the amendments to the Insolvency Act 2006 as at 1 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Insolvency Act 2006. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -7093,7 +7104,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
+
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
