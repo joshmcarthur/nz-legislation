@@ -9,9 +9,9 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 July 2009
 
 **Assent:** 20 March 2006
 
@@ -1240,7 +1240,7 @@ A person who commits an offence against [section 21](#DLM365726) or [section 22]
 This Part does not limit or affect—
 
 - (a) [section 168](../1999/142-animal-welfare-act-1999.md#DLM51919) of the Animal Welfare Act 1999; or
-- (b) [section 142](../1971/53-armed-forces-discipline-act-1971.md#DLM403622) of the Armed Forces Discipline Act 1971; or
+- (b) [section 68](../2007/101-court-martial-act-2007.md#DLM1002023) of the Court Martial Act 2007; or
 - (c) [sections 323](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154035) and [324](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154036) of the Children, Young Persons, and Their Families Act 1989; or
 - (d) [section 4A(3)](../1908/25-commissions-of-inquiry-act-1908.md#DLM139150) of the Commissions of Inquiry Act 1908; or
 - (e) [section 214(1)](../1994/143-copyright-act-1994.md#DLM346884) of the Copyright Act 1994; or
@@ -1251,6 +1251,12 @@ This Part does not limit or affect—
 - (j) [section 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953; or
 - (k) [section 37](../1957/87-summary-proceedings-act-1957.md#DLM311635) of the Summary Proceedings Act 1957; or
 - (l) [section 190](../2002/49-trade-marks-act-2002.md#DLM165237) of the Trade Marks Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 47(b): substituted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
+
+</details>
 
 <a id="DLM365765"></a>
 
@@ -8012,7 +8018,7 @@ unless the Council or the committee or person has acted in bad faith.
 
 ### 1 General
 
-This is a reprint of the Lawyers and Conveyancers Act 2006. The reprint incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Lawyers and Conveyancers Act 2006. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -8058,6 +8064,8 @@ Policing Act 2008 (2008 No 72): [sections 116(a)(ii), (iii)](../2008/72-policing
 [Lawyers and Conveyancers Amendment Act 2008](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375400) (2008 No 54)
 
 [Lawyers and Conveyancers Act Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/182-lawyers-and-conveyancers-act-commencement-order-2008.md#DLM1403219) (SR 2008/182)
+
+Court Martial Act 2007 (2007 No 101): [section 87](../2007/101-court-martial-act-2007.md#DLM1002056)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
