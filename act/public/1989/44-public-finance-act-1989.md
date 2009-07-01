@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2009-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 May 2009
+**Version as at:** 1 July 2009
 
 **Assent:** 26 July 1989
 
@@ -5100,6 +5100,7 @@ NOTE: A tick alongside the name of an organisation means that the section of the
 | Asia New Zealand Foundation |  |  | ![Tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
 | Auckland Transition Agency |  |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | Leadership Development Centre Trust |  |  | ![Tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
+| the Māori Trustee |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
 | National Pacific Radio Trust | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | New Zealand Fast Forward Limited |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | New Zealand Fish and Game Council and Fish and Game Councils |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
@@ -5169,6 +5170,7 @@ NOTE: A tick alongside the name of an organisation means that the section of the
 - Learning Media Limited: inserted, as from 25 June 1993, section [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) Education Amendment Act 1993 (1993 No 51).
 - Legal Services Agency: this item was substituted for the item “Legal Services Board”, as from 1 February 2001, by section [128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) Legal Services Act 2000 (2000 No 42).
 - Management Development Centre Trust: inserted, as from 24 November 1994, by clause [2](../../../secondary-legislation/pco-drafted/1994/235-public-finance-crown-entities-order-1994.md#DLM196828) Public Finance (Crown Entities) Order 1994 (SR 1994/235).
+- Schedule 4 the Māori Trustee: inserted, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Maritime Safety Authority of New Zealand: inserted, as from 20 August 1993, section 20(1) Maritime Transport Act 1993 (1993 No 89).
 - Mental Health Commission: inserted, as from 1 April 1998, by section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/5-mental-health-commission-act-1998.md) Mental Health Commission Act 1998 (1998 No 5).
 - Schedule 4 National Pacific Radio Trust: inserted, on 1 July 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/167-public-finance-national-pacific-radio-trust-order-2008.md#DLM1374406) of the Public Finance (National Pacific Radio Trust) Order 2008 (SR 2008/167).
@@ -5475,7 +5477,7 @@ Section [16](#DLM161621)
 
 ### 1 General
 
-This is an eprint of the Public Finance Act 1989. It incorporates all the amendments to the Act as at 25 May 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Public Finance Act 1989. It incorporates all the amendments to the Act as at 1 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -5484,6 +5486,8 @@ This eprint has not been officialised. For more information about officialisatio
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
 Local Government (Tamaki Makaurau Reorganisation) Act 2009 (2009 No 13): [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md)
+
+Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
 [Public Finance (New Zealand Fast Forward Limited) Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/265-public-finance-new-zealand-fast-forward-limited-order-2008.md) (SR 2008/265)
 
