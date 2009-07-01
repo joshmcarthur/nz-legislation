@@ -10,9 +10,9 @@ gazetted: "2007-06-28"
 
 # Social Security (Transitional Protection Supplement) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/178-social-security-transitional-protection-supplement-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/178-social-security-transitional-protection-supplement-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/178-social-security-transitional-protection-supplement-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/178/en/2008-04-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/178-social-security-transitional-protection-supplement-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/178-social-security-transitional-protection-supplement-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/178-social-security-transitional-protection-supplement-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/178/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 April 2008
+**Version as at:** 1 July 2009
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Social Security (Transitional Protection Supplement) Regulations 2007 are administered by the Ministry of Social Development
+These regulations are administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Social Security (Transitional Protection Supplement) Regulations 2007: expired, on 1 July 2009, by [regulation 3](#DLM441586).
+
+</details>
 
 Pursuant to [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -233,7 +239,7 @@ The chief executive must terminate a supplement granted to a person if—
 
 (3) The amount of a supplement granted under [regulation 12](#DLM441815) must be decreased (by the amount of the increase in rate concerned) if, as a result of a change in the circumstances of the person to whom it was granted or his or her spouse or partner (being a change occurring on or after the transition day concerned)—
 
-- (a) the rate of one or more of the benefits payable the person or his or her spouse or partner increases; or
+- (a) the rate of one or more of the benefits payable to the person or his or her spouse or partner increases; or
 - (b) the person or his or her spouse or partner is granted a new benefit in substitution for some other benefit, and the rate of the new benefit is more than the rate of the other benefit.
 
 (4) Subclause (1) is subject to subclause (3), and to [regulations 12(2)](#DLM441815) and [14(2)](#DLM441817).
@@ -291,14 +297,6 @@ The chief executive must terminate a supplement granted to a person with a spous
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-<a id="DLM1349900"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on and take effect on 2 July 2007 and expire on 30 June 2009, provide for the granting of transitional protection supplements to beneficiaries financially disadvantaged by amendments to the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) made by the [Social Security Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md).
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 28 June 2007.
@@ -307,7 +305,7 @@ Date of notification in *Gazette*: 28 June 2007.
 
 ### 1 General
 
-This is a reprint of the Social Security (Transitional Protection Supplement) Regulations 2007. The reprint incorporates all the amendments to the Social Security (Transitional Protection Supplement) Regulations 2007 as at 22 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Social Security (Transitional Protection Supplement) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 July 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -347,3 +345,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Social Security (Transitional Protection Supplement) Regulations 2007 (SR 2007/178): [regulation 3](#DLM441586)
