@@ -2,6 +2,7 @@
 title: "Courts-Martial Appeal Rules 1954"
 work: "secondary-legislation/pco-drafted/1954/215"
 number: "SR 1954/215"
+made: "1954-12-06"
 gazetted: "1954-12-09"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "1954-12-09"
 
 # Courts-Martial Appeal Rules 1954
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/215-courts-martial-appeal-rules-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1954/215-courts-martial-appeal-rules-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1954/215-courts-martial-appeal-rules-1954.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1954/215/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/215-courts-martial-appeal-rules-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1954/215-courts-martial-appeal-rules-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1954/215-courts-martial-appeal-rules-1954.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1954/215/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Navy, Army, and Air Departments.
+
+<details><summary>Amendment history</summary>
+
+- Courts-Martial Appeal Rules 1954: revoked, on 1 July 2009, by [rule 54(1)](../2008/238-court-martial-appeal-court-rules-2008.md#DLM1454787) of the Court Martial Appeal Court Rules 2008 (SR 2008/238).
+
+</details>
 
 PURSUANT to the [Courts-Martial Appeals Act 1953](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM282966) and the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and six other members of the Rules Committee constituted under the Judicature Amendment Act 1930 (two of those other members being Judges of the Supreme Court), hereby makes the following rules.
 
@@ -525,3 +538,17 @@ Clerk of the Executive Council.
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 9 December 1954.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Courts-Martial Appeal Rules 1954. It incorporates all the amendments to the rules as at 1 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Court Martial Appeal Court Rules 2008 (SR 2008/238): [rule 54(1)](../2008/238-court-martial-appeal-court-rules-2008.md#DLM1454787)
