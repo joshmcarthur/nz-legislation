@@ -9,9 +9,15 @@ assent: "2007-11-13"
 
 # Armed Forces Discipline Amendment Act (No 2) 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/98-armed-forces-discipline-amendment-act-no-2-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/98-armed-forces-discipline-amendment-act-no-2-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/98-armed-forces-discipline-amendment-act-no-2-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/98/en/2007-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/98-armed-forces-discipline-amendment-act-no-2-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/98-armed-forces-discipline-amendment-act-no-2-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/98-armed-forces-discipline-amendment-act-no-2-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/98/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2009
 
 **Assent:** 13 November 2007
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by the New Zealand Defence Force.
 
@@ -32,6 +38,12 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 OIC SR 2008/232 2009-07-01
 
 [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062)
+
+<details><summary>Amendment history</summary>
+
+- Section 2: Armed Forces Discipline Amendment Act (No 2) 2007 brought into force, on 1 July 2009, by the [Armed Forces Discipline Amendment Act (No 2) 2007 Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/232-armed-forces-discipline-amendment-act-no-2-2007-commencement-order-2008.md#DLM1474400) (SR 2008/232).
+
+</details>
 
 <a id="DLM1034013"></a>
 
@@ -2239,7 +2251,7 @@ Section 150 is repealed and the following sections are substituted:
 > - (a) any conduct of counsel that would be liable to censure or would constitute contempt of court if it took place before the High Court is similarly liable to censure by the military tribunal or court of inquiry or, as the case may be, similarly constitutes contempt of the military tribunal or court of inquiry:
 > - (b) the rules of procedure and any rules prescribed for the guidance of counsel appearing before the military tribunal or court of inquiry are binding on counsel:
 > - (c) counsel—
->   - (i) is guilty of professional misconduct if lie or she disobeys any of those rules; and
+>   - (i) is guilty of professional misconduct if he or she disobeys any of those rules; and
 >   - (ii) commits a contempt of the military tribunal or court of inquiry if he or she perseveres in the disobedience:
 > - (d) if counsel is alleged to have committed conduct liable to censure, or a contempt of the military tribunal or court of inquiry, he or she may be dealt with in the same manner as a person who is alleged to have committed a contempt of the military tribunal or court of inquiry under section 150E.
 >
@@ -3462,8 +3474,16 @@ Regulation 12(1): omit “a court-martial or found guilty by an officer exercisi
 
 The Schedule: revoke.
 
-**Legislative history**
+**Notes**
 
-10 October 2007 Divided from Armed Forces Law Reform Bill (Bill 108-2) by committee of the whole House as Bill 108-3A
+### 1 General
 
-6 November 2007 Third reading
+This is an eprint of the Armed Forces Discipline Amendment Act (No 2) 2007. It incorporates all the amendments to the Act as at 1 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Armed Forces Discipline Amendment Act (No 2) 2007 Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/232-armed-forces-discipline-amendment-act-no-2-2007-commencement-order-2008.md#DLM1474400) (SR 2008/232)
