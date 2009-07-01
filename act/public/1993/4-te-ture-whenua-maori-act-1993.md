@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993/Maori Land Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2008
+**Version as at:** 1 July 2009
 
 **Assent:** 21 March 1993
 
@@ -203,7 +203,7 @@ In this Act, unless the context otherwise requires,—
 
 **Maori reserve** means any lands that are for the time being vested in the Maori Trustee as or for the purposes of a Maori reserve; and, in particular, includes all lands that are for the time being subject to the provisions of the [Maori Reserved Land Act 1955](../1955/38-maori-reserved-land-act-1955.md#DLM289716)
 
-**Maori Trustee** means the Maori Trustee appointed under the [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037)
+**Māori Trustee** means the Māori Trustee appointed under the [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037)
 
 **Minister** means the Minister of Maori Affairs
 
@@ -331,6 +331,9 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 4 heading was amended, as from 1 July 2002, by section [5(4)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16) by omitting the words “of English terms”.
+- Section 4 **Maori Trustee**: repealed, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 4 **Māori Trustee**: inserted, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 4 **Māori Trustee**: amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
 </details>
 
@@ -4239,14 +4242,14 @@ A person with a life interest or a determinable life interest in Maori freehold 
 
 <a id="DLM291563"></a>
 
-#### 159 Proceeds of alienation to be paid to Maori Trustee, Court appointed agent, or trustees
+#### 159 Proceeds of alienation to be paid to Māori Trustee, Court appointed agent, or trustees
 
-(1) Subject to the succeeding provisions of this section, all proceeds derived from the alienation of any interest in Maori freehold land shall be paid to the Maori Trustee or the Court appointed agent or to trustees appointed under this Act; and the receipt of the Maori Trustee or the Court appointed agent or the trustees shall be a sufficient discharge for all such proceeds received by the Maori Trustee or the Court appointed agent or the trustees.
+(1) Subject to the succeeding provisions of this section, all proceeds derived from the alienation of any interest in Maori freehold land shall be paid to the Māori Trustee or the Court appointed agent or to trustees appointed under this Act; and the receipt of the Māori Trustee or the Court appointed agent or the trustees shall be a sufficient discharge for all such proceeds received by the Māori Trustee or the Court appointed agent or the trustees.
 
 (2) Nothing in this section shall apply to the proceeds of any alienation that—
 
 - (a) Is effected by a vesting order under this Part of this Act; or
-- (b) Relates to an equitable interest in Maori land that is vested in the Maori Trustee under the [Maori Vested Lands Administration Act 1954](../1954/60-maori-vested-lands-administration-act-1954.md#DLM287740) or the [Maori Reserved Land Act 1955](../1955/38-maori-reserved-land-act-1955.md#DLM289716); or
+- (b) Relates to an equitable interest in Maori land that is vested in the Māori Trustee under the [Maori Vested Lands Administration Act 1954](../1954/60-maori-vested-lands-administration-act-1954.md#DLM287740) or the [Maori Reserved Land Act 1955](../1955/38-maori-reserved-land-act-1955.md#DLM289716); or
 - (c) Is effected by the Official Assignee or by any person as the trustee, executor, or administrator of an owner, otherwise than by an instrument separately executed by more than one person in respect of the several interests in the same land of more than one owner in common; or
 - (d) Is effected by a Maori incorporation; or
 - (e) Is effected by the trustees of a trust constituted under Part [12](#DLM291869) of this Act; or
@@ -4254,21 +4257,29 @@ A person with a life interest or a determinable life interest in Maori freehold 
 - (eb) Is an alienation by way of sublease or by way of assignment of a lease, sublease, licence, or easement; or
 - (f) Is an alienation by way of mortgage.
 
-(3) When all money payable in respect of an alienation has been paid to, or secured to the satisfaction of, the Maori Trustee or Court appointed agent or trustees, the Maori Trustee or Court appointed agent or trustees shall file in the Court a certificate to that effect.
+(3) When all money payable in respect of an alienation has been paid to, or secured to the satisfaction of, the Māori Trustee or Court appointed agent or trustees, the Māori Trustee or Court appointed agent or trustees shall file in the Court a certificate to that effect.
 
-(4) All money received by the Maori Trustee or the Court appointed agent or the trustees under this section shall, after the making of all proper deductions, be distributed by the Maori Trustee or the Court appointed agent or the trustees to the persons entitled to it.
+(4) All money received by the Māori Trustee or the Court appointed agent or the trustees under this section shall, after the making of all proper deductions, be distributed by the Māori Trustee or the Court appointed agent or the trustees to the persons entitled to it.
 
-(5) All money payable to the Maori Trustee or the Court appointed agent or the trustees under this section shall, as it becomes due and payable, constitute a debt due to the Maori Trustee or the Court appointed agent or the trustees and shall be recoverable accordingly.
+(5) All money payable to the Māori Trustee or the Court appointed agent or the trustees under this section shall, as it becomes due and payable, constitute a debt due to the Māori Trustee or the Court appointed agent or the trustees and shall be recoverable accordingly.
 
-(6) For services rendered by the Maori Trustee in respect of money received under this section, the Maori Trustee shall be entitled to commission at a rate determined in accordance with the provisions of the [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037); and any such commission shall be payable by the alienee and shall be recoverable by the Maori Trustee as a debt due by the alienee.
+(6) For services rendered by the Māori Trustee in respect of money received under this section, the Māori Trustee shall be entitled to commission at a rate determined in accordance with the provisions of the [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037); and any such commission shall be payable by the alienee and shall be recoverable by the Māori Trustee as a debt due by the alienee.
 
-(7) For services rendered by a Court appointed agent in respect of money received under this section, the agent shall likewise be entitled to commission at the rate payable to the Maori Trustee; and any such commission shall be payable by the alienee and shall be recoverable by the agent as a debt due by the alienee.
+(7) For services rendered by a Court appointed agent in respect of money received under this section, the agent shall likewise be entitled to commission at the rate payable to the Māori Trustee; and any such commission shall be payable by the alienee and shall be recoverable by the agent as a debt due by the alienee.
 
 1953 No 94 s 231; 1967 No 124 s 104; [1982 No 124](../1982/124-maori-purposes-act-1982.md#DLM63913) s [7](../1982/124-maori-purposes-act-1982.md#DLM63930)
 
 <details><summary>Amendment history</summary>
 
+- Section 159 heading: amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 159(1): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 159(2)(b): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Subsection (2)(ea) and (eb) were inserted, as from 1 July 1994, by section [7](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332845) Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
+- Section 159(3): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 159(4): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 159(5): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 159(6): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 159(7): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
 </details>
 
@@ -4836,13 +4847,13 @@ In this Part of this Act, unless the context otherwise requires,—
 
 (1) Nothing in sections [195 to 199](#DLM291833) of this Act shall apply in respect of any lease of land while that land is vested in trustees under Part [12](#DLM291869) of this Act or in a Maori incorporation (whether the vesting took place before or after the commencement of this Act).
 
-(2) Where a special valuation is made under section [207](#DLM291849) of this Act of any land that is vested in trustees under Part [12](#DLM291869) of this Act or in a Maori incorporation (not being a special valuation made at the request of the Maori Trustee), section [208](#DLM291862) of this Act shall have effect as if—
+(2) Where a special valuation is made under section [207](#DLM291849) of this Act of any land that is vested in trustees under Part [12](#DLM291869) of this Act or in a Maori incorporation (not being a special valuation made at the request of the Māori Trustee), section [208](#DLM291862) of this Act shall have effect as if—
 
-- (a) Subsection [(1)](#DLM291849) of that section did not require the certificate in relation to that valuation to be served on the Maori Trustee but required instead that the it be served on those trustees or on that Maori incorporation, as the case may require; and
-- (b) Subsection [(2)](#DLM291849) of that section did not impose any obligations on the Maori Trustee in relation to the service of copies of the certificate in relation to that valuation but required instead that those trustees or that Maori incorporation, as the case may require, serve a copy of that certificate on the lessee; and
-- (c) Subsection [(6)](#DLM291849) of that section did not require the Registrar of the Court to give to the Maori Trustee notice of the filing by the lessee of any objection to that valuation but required instead that the Registrar of the Court give to those trustees or that Maori incorporation, as the case may require, notice of the filing by the lessee of any such objection.
+- (a) Subsection [(1)](#DLM291849) of that section did not require the certificate in relation to that valuation to be served on the Māori Trustee but required instead that the it be served on those trustees or on that Maori incorporation, as the case may require; and
+- (b) Subsection [(2)](#DLM291849) of that section did not impose any obligations on the Māori Trustee in relation to the service of copies of the certificate in relation to that valuation but required instead that those trustees or that Maori incorporation, as the case may require, serve a copy of that certificate on the lessee; and
+- (c) Subsection [(6)](#DLM291849) of that section did not require the Registrar of the Court to give to the Māori Trustee notice of the filing by the lessee of any objection to that valuation but required instead that the Registrar of the Court give to those trustees or that Maori incorporation, as the case may require, notice of the filing by the lessee of any such objection.
 
-(3) Where section [209](#DLM291867) of this Act applies in respect of any lease of any land while that land is vested in trustees under Part [12](#DLM291869) of this Act or in a Maori incorporation (whether that vesting took place before or after the commencement of this Act), that section shall, with any necessary modifications, apply in relation to that lease as if every reference in that section to the Maori Trustee were in each case a reference to those trustees or that Maori incorporation, as the case may require.
+(3) Where section [209](#DLM291867) of this Act applies in respect of any lease of any land while that land is vested in trustees under Part [12](#DLM291869) of this Act or in a Maori incorporation (whether that vesting took place before or after the commencement of this Act), that section shall, with any necessary modifications, apply in relation to that lease as if every reference in that section to the Māori Trustee were in each case a reference to those trustees or that Maori incorporation, as the case may require.
 
 (4) Section [50](../1953/95-maori-trustee-act-1953.md#DLM282958) of the [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037) shall be read subject to the provisions of this Part of this Act.
 
@@ -4850,7 +4861,12 @@ In this Part of this Act, unless the context otherwise requires,—
 
 - Subsection (1) of the original section 193 was amended, as from 28 September 1993, by section 9 Te Ture Whenua Maori Amendment Act (No 2) 1993/Maori Land Amendment Act (No 2) 1993 (1993 No 104) by omitting the words “relating to the appointment of the Maori Trustee or other agent”. However section 9 of that Act was repealed, as from its commencement, as though it had never been in force, by section 6(2) Te Ture Whenua Maori Amendment Act 1996/Maori Land Amendment Act 1996 (1996 No 35)
 - Section 193 was substituted, as from 1 July 1993, by section 6(1) Te Ture Whenua Maori Amendment Act 1996/Maori Land Amendment Act 1996 (1996 No 35).
+- Section 193(2): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 193(2)(a): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Subsection (2)(a) was amended, as from 1 July 1998, by section [54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) Ratings Valuations Act 1998 (1998 No 69) by substituting the words “it be served” for the words “Valuer-General serve that certificate”. *See* sections [55 to 63](../1998/69-rating-valuations-act-1998.md#DLM427719) for the savings and transitional provisions.
+- Section 193(2)(b): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 193(2)(c): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 193(3): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
 </details>
 
@@ -5558,7 +5574,7 @@ Where any individual or body is appointed as an advisory trustee of a trust cons
 - (f) Where 2 or more advisory trustees have been appointed in respect of a trust and they are not unanimous in respect of any advice or direction tendered to the responsible trustees, the trustees may similarly apply to the Court for directions:
 - (g) No person dealing with the responsible trustees in relation to any trust property shall be concerned to inquire as to the concurrence or otherwise of the advisory trustee, or be affected by notice of the fact that the advisory trustee has not concurred:
 - (h) Subject to the order creating the trust and to any further order of the Court, in any case where remuneration is payable to the responsible trustees, remuneration or commission may be paid to both the responsible trustees and the advisory trustee, the amount to be determined—
-  - (i) where 1 of the responsible trustees is the Maori Trustee, by or under regulations made under the [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037); or
+  - (i) where 1 of the responsible trustees is the Māori Trustee, by or under regulations made under the [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037); or
   - (ia) where 1 of the responsible trustees is Public Trust, in accordance with Public Trust's scale of charges; or
   - (ii) Where one of the responsible trustees is a trustee company within the meaning of the [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179), in accordance with that company's scale of charges; or
   - (iii) In any other case, by the Court.
@@ -5566,6 +5582,7 @@ Where any individual or body is appointed as an advisory trustee of a trust cons
 <details><summary>Amendment history</summary>
 
 - Paragraph (h)(i) was substituted, and paragraph (h)(ia) was inserted, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 224(h)(i): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
 </details>
 
@@ -5588,7 +5605,7 @@ Where any individual or body is appointed as a custodian trustee of a trust cons
 - (i) No person dealing with the custodian trustee shall be concerned to inquire as to the concurrence or otherwise of the responsible trustees, or be affected by notice of the fact that the responsible trustees have not concurred:
 - (j) On the application of the custodian trustee, or of any of the responsible trustees, or of any beneficiary, and on satisfactory proof that it is the general wish of the beneficiaries, or that on other grounds it is expedient, to terminate the custodian trusteeship, the Court may make an order for that purpose, and may also make such vesting orders and give such directions as in the circumstances seem to the Court to be necessary or expedient:
 - (k) Subject to the order creating the trust and to any further order of the Court, in any case where remuneration is payable to the responsible trustees, remuneration or commission may be paid to both the responsible trustees and the custodian trustee, the amount to be determined—
-  - (i) where the custodian trustee is the Maori Trustee, by or under regulations made under the [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037); or
+  - (i) where the custodian trustee is the Māori Trustee, by or under regulations made under the [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037); or
   - (ia) where the custodian trustee is Public Trust, in accordance with Public Trust's scale of charges; or
   - (ii) Where the custodian trustee is a trustee company within the meaning of the [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179), in accordance with that company's scale of charges; or
   - (iii) In any other case, by the Court.
@@ -5596,6 +5613,7 @@ Where any individual or body is appointed as a custodian trustee of a trust cons
 <details><summary>Amendment history</summary>
 
 - Paragraph (k)(i) was substituted, and paragraph (k)(ia) was inserted, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 225(k)(i): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
 </details>
 
@@ -8499,13 +8517,15 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is an eprint of Te Ture Whenua Maori Act 1993/Maori Land Act 1993. It incorporates all the amendments to Te Ture Whenua Maori Act 1993/Maori Land Act 1993 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of Te Ture Whenua Maori Act 1993/Maori Land Act 1993. It incorporates all the amendments to the Act as at 1 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 21](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404069)
 
