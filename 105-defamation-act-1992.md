@@ -9,9 +9,15 @@ assent: "1992-11-26"
 
 # Defamation Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/105-defamation-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/105-defamation-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/105-defamation-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/105/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/105-defamation-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/105-defamation-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/105-defamation-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/105/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2009
 
 **Assent:** 26 November 1992
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice.
 
@@ -751,7 +757,7 @@ Sections [16](#DLM281228), [17](#DLM281229), [18](#DLM281230), and [19](#DLM2812
 
 <a id="DLM281279"></a>
 
-### 1 Publications not subject to restrictions in section [18](#DLM281230)
+### Part 1 Publications not subject to restrictions in section [18](#DLM281230)
 
 <a id="DLM281280"></a>
 
@@ -803,7 +809,7 @@ The publication of a fair and accurate translation of words from one language to
 
 <a id="DLM281287"></a>
 
-### 2 Publications subject to restrictions in section [18](#DLM281230)
+### Part 2 Publications subject to restrictions in section [18](#DLM281230)
 
 <a id="DLM281288"></a>
 
@@ -934,17 +940,23 @@ A copy or a fair and accurate report or summary of a statement, notice, or other
 
 <a id="DLM281403"></a>
 
-### 3 Interpretation
+### Part 3 Interpretation
 
 In this Schedule, unless the context otherwise requires,—
 
-**Court** includes the International Court of Justice and any other judicial or arbitral tribunal deciding matters in dispute between states; and also includes a court martial
+**Court** includes the International Court of Justice and any other judicial or arbitral tribunal deciding matters in dispute between states; and also includes the Court Martial of New Zealand established under [section 8](../2007/101-court-martial-act-2007.md#DLM1001934) of the Court Martial Act 2007
 
 **Government**, in relation to a territory outside New Zealand that is subject to a central and a local government, means either of those governments
 
 **Legislature**, in relation to a territory outside New Zealand that is subject to a central and a local legislature, means either of those legislatures
 
 **Local authority** means a local body or public body named or specified in Schedule [1](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123616) or Schedule [2](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123633) to the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3 **Court**: amended, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
+
+</details>
 
 <a id="DLM281412"></a>
 
@@ -994,3 +1006,17 @@ Section [56(2)](#DLM281277)
 - This Schedule was amended, as from 1 July 1993, by section [129(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) Privacy Act 1993 (1993 No 28), by omitting so much as relates to the Wanganui Computer Centre Amendment Act 1980.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Defamation Act 1992. It incorporates all the amendments to the Act as at 1 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Court Martial Act 2007 (2007 No 101): [section 87](../2007/101-court-martial-act-2007.md#DLM1002056)
