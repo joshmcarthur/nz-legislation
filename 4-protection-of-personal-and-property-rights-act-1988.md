@@ -9,9 +9,9 @@ assent: "1988-03-12"
 
 # Protection of Personal and Property Rights Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2009-05-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 May 2009
+**Version as at:** 1 July 2009
 
 **Assent:** 12 March 1988
 
@@ -835,11 +835,19 @@ For the purpose of enabling Public Trust to exercise effectively any of the powe
 
 #### 41 Application of Maori Trustee Act 1953
 
-(1) The management of the property of a person subject to a property order in respect of which the Maori Trustee is the manager or one of the managers shall be deemed to be placed in the Maori Trust Office; and, subject to the provisions of this Act, all the provisions of the [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037), so far as they are applicable and with any necessary modifications, shall extend and apply accordingly to the management of that person's property.
+(1) The management of the property of a person subject to a property order in respect of which the Māori Trustee is the manager or one of the managers shall be deemed to be placed in the Māori Trustee; and, subject to the provisions of this Act, all the provisions of the [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037), so far as they are applicable and with any necessary modifications, shall extend and apply accordingly to the management of that person's property.
 
-(2) All expenses incurred by the Maori Trustee as manager, whether alone or together with any other person or persons, in respect of the maintenance of any person subject to a property order or in the management of the property of any such person, or in the exercise of the powers, authorities, and discretions conferred on the Maori Trustee in respect of that property, shall be charged against and payable out of that person's property; and, in addition, there shall be payable in respect of that property the commissions and other charges from time to time prescribed by regulations made under section [48](../1953/95-maori-trustee-act-1953.md#DLM282952) of the [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037).
+(2) All expenses incurred by the Māori Trustee as manager, whether alone or together with any other person or persons, in respect of the maintenance of any person subject to a property order or in the management of the property of any such person, or in the exercise of the powers, authorities, and discretions conferred on the Māori Trustee in respect of that property, shall be charged against and payable out of that person's property; and, in addition, there shall be payable in respect of that property the commissions and other charges from time to time prescribed by regulations made under section [48](../1953/95-maori-trustee-act-1953.md#DLM282952) of the [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037).
 
-(3) All such expenses, commissions, and other charges shall be payable out of the estate of the person subject to a property order notwithstanding that the person dies or his or her property otherwise ceases to be under the management of the Maori Trustee before such payment is made.
+(3) All such expenses, commissions, and other charges shall be payable out of the estate of the person subject to a property order notwithstanding that the person dies or his or her property otherwise ceases to be under the management of the Māori Trustee before such payment is made.
+
+<details><summary>Amendment history</summary>
+
+- Section 41(1): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 41(2): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 41(3): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+
+</details>
 
 <a id="DLM127043"></a>
 
@@ -3044,13 +3052,15 @@ Section [116](#DLM128107)
 
 ### 1 General
 
-This is an eprint of the Protection of Personal and Property Rights Act 1988. It incorporates all the amendments to the Act as at 18 May 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Protection of Personal and Property Rights Act 1988. It incorporates all the amendments to the Act as at 1 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
 [Protection of Personal and Property Rights Amendment Act 2008](../2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md#DLM1304102) (2008 No 84)
 
