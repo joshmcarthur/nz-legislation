@@ -9,9 +9,15 @@ assent: "1962-12-14"
 
 # Maori Community Development Act 1962
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/133-maori-welfare-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/133-maori-welfare-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/133-maori-welfare-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/133/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/133-maori-welfare-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/133-maori-welfare-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/133-maori-welfare-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/133/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2009
 
 **Assent:** 14 December 1962
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered by Te Puni Kokiri
 
@@ -513,7 +519,13 @@ With respect to meetings of Maori Associations, the following provisions shall a
 
 #### 24 Contributions to funds
 
-Any local authority or other public body, corporation sole, company, or other corporate body, trustee (including the Maori Trustee) or any other person may, unless expressly prohibited by any Act or by any instrument of trust, make to any Maori Association donations or gifts of money for the purpose of augmenting the funds of that Association.
+Any local authority or other public body, corporation sole, company, or other corporate body, trustee (including the Māori Trustee) or any other person may, unless expressly prohibited by any Act or by any instrument of trust, make to any Maori Association donations or gifts of money for the purpose of augmenting the funds of that Association.
+
+<details><summary>Amendment history</summary>
+
+- Section 24: amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+
+</details>
 
 <a id="DLM341134"></a>
 
@@ -827,3 +839,17 @@ Section [44](#DLM341174)
 - 1955, No 106—The [Maori Purposes Act 1955](../1955/106-maori-purposes-act-1955.md#DLM293837): Section [9](../1955/106-maori-purposes-act-1955.md#DLM293858). (1957 Reprint, Vol 9, p 163)
 - 1957, No 81—The [Maori Purposes Act 1957](../1957/81-maori-purposes-act-1957.md#DLM310712): Section [12](../1957/81-maori-purposes-act-1957.md#DLM310736). (1957 Reprint, Vol 9, p 163)
 - 1961, No 41—The Maori Social and Economic Advancement Amendment Act 1961.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Maori Community Development Act 1962. It incorporates all the amendments to the Act as at 1 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
