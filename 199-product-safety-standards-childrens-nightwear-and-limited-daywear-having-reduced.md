@@ -10,9 +10,9 @@ gazetted: "2008-07-03"
 
 # Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/199-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/199-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/199-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/199/en/2009-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/199-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/199-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/199-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/199/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2009
+**Version as at:** 1 July 2009
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -120,24 +120,17 @@ Until the 2005 regulations are revoked,—
 
 #### 8 Additional transitional variations to product safety standard
 
-(1) On and after 1 April 2009 until the close of 30 June 2009,—
-
-- (a) a person must comply with either [regulation 5](#DLM1384418) or this regulation; and
-- (b) compliance with either regulation is compliance with the other regulation.
-
-(2) AS/NZS 1249:2003 (with the variations set out in [Schedule 1](#DLM1384421) and the further variations set out in [Schedule 2](#DLM1945582)) is a product safety standard for the goods to which these regulations apply for the purposes of [section 29](../../../act/public/1986/121-fair-trading-act-1986.md#DLM96964) of the Fair Trading Act 1986.
-
-(3) This regulation and [Schedule 2](#DLM1945582) expire on the close of 30 June 2009.
-
 2009-07-01
 
 [Regulation 8 and Schedule 2](#DLM1945579)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8: added, on 1 April 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/52-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) of the Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Amendment Regulations 2009 (SR 2009/52).
+- Regulation 8: expired, on 1 July 2009, by regulation 8(3).
 
 </details>
+
+*\[Expired\]*
 
 <a id="DLM1384421"></a>
 
@@ -169,17 +162,9 @@ Until the 2005 regulations are revoked,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: added, on 1 April 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/52-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) of the Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Amendment Regulations 2009 (SR 2009/52).
+- Schedule 2: expired, on 1 July 2009, by [regulation 8(3)](#DLM1945579).
 
 </details>
-
-| **Provision** | **Variations** |
-| --- | --- |
-| Clause 5.2 | Add “(except as set out in Clause 5.7)” after “the following information”. |
-| Clause 5.3 | Add “(except as set out in Clause 5.7)” after “shall apply”. |
-| Clause 5.4 | Add “(except as set out in Clause 5.7)” after “shall apply”. |
-| Clause 5.5(i) | Add “(except as set out in Clause 5.7)” after “as specified in NZS 7702”. |
-| New clause 5.7 | Add:<br>“**5.7 TRANSITIONAL FIRE HAZARD LABEL REQUIREMENTS FOR CATEGORY 2 AND 3 GARMENTS**<br>A Category 2 or 3 garment need not have a label complying with Clauses 5.2(c), 5.3(a), and 5.4, or in the light orange specified in NZS 7702 (see Clause 5.5(i)), but instead may have an adhesive label (to which the rest of this Section applies) if—<br>- (“(a) the fire hazard wording for the category, as shown in Table 5.1, is clearly marked on the adhesive label and that label is firmly adhered to the garment at all times when the garment is offered for retail sale; and<br>- (“(b) that adhesive label is located on the front and outside of the garment, as close as possible to the top and centre of the garment as its design allows; and<br>- (“(c) that adhesive label is a light orange colour; and<br>- (“(d) any other fire hazard information on any other label is permanently erased (or the label is permanently removed from the garment); and<br>- (“(e) there is a sign that is clearly and prominently placed close to the display of the garments for retail sale that—<br>- (“(i) explains that new fire hazard labels are required on and from 1 April 2009, but that until 1 July 2009 an adhesive label may be used for some garments (which should be removed before washing) instead of a sewn-in label; and<br>- (“(ii) gives brief advice on the effect of the new fire hazard label and on how to reduce fire hazard risks.” |
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -191,7 +176,7 @@ Date of notification in *Gazette*: 3 July 2008.
 
 ### 1 General
 
-This is a reprint of the Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 April 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 July 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -232,4 +217,4 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-[Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/52-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) (SR 2009/52)
+Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 2008 (SR 2008/199): [regulation 8(3)](#DLM1945579)
