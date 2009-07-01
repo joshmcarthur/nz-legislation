@@ -1,5 +1,5 @@
 ---
-title: "Courts Martial Appeals Act 1953"
+title: "Court Martial Appeals Act 1953"
 work: "act/public/1953/100"
 number: "1953 No 100"
 assent: "1953-11-26"
@@ -7,17 +7,29 @@ assent: "1953-11-26"
 
 <a id="DLM282966"></a>
 
-# Courts Martial Appeals Act 1953
+# Court Martial Appeals Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/100-courts-martial-appeals-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/100-courts-martial-appeals-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/100-courts-martial-appeals-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/100/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/100-courts-martial-appeals-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/100-courts-martial-appeals-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/100-courts-martial-appeals-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/100/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2009
 
 **Assent:** 26 November 1953
 
-An Act to establish a Courts Martial Appeal Court and to provide for appeals thereto from courts martial
+**Commencement:** see section 1(2)
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the New Zealand Defence Force.
+
+An Act to establish a Court Martial Appeal Court and to provide for appeals thereto from the Court Martial
 
 <details><summary>Amendment history</summary>
 
-- The Title of this Act was amended, as from 22 October 2003, by section [3](../2003/68-courts-martial-appeals-amendment-act-2003.md#DLM216586) Courts Martial Appeals Amendment Act 2003 (2003 No 68) by omitting the words “and certain naval disciplinary courts”.
+- Title: amended, on 1 July 2009, by [section 4(2)(a)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001807) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Title: amended, on 1 July 2009, by [section 4(2)(b)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001807) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Title: amended, on 22 October 2003, by [section 3](../2003/68-courts-martial-appeals-amendment-act-2003.md#DLM216586) of the Courts Martial Appeals Amendment Act 2003 (2003 No 68).
 
 </details>
 
@@ -25,17 +37,19 @@ An Act to establish a Courts Martial Appeal Court and to provide for appeals the
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Courts Martial Appeals Act 1953.
+(1) This Act may be cited as the Court Martial Appeals Act 1953.
 
 (2) This Act shall come into force on a day to be appointed for the commencement thereof by the Governor-General by Order in Council.
 
 (3) *\[Repealed\]*
 
-Courts Martial (Appeals) Act 1951, s 25 (UK)
+Courts-Martial (Appeals) Act 1951 s 25 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was repealed by section 22 Armed Forces Discipline Amendment Act 1988.
+- Section 1(2): Court Martial Appeals Act 1953 brought into force, on 1 March 1955, by the Courts Martial Appeals Act Commencement Order 1955 (SR 1955/41).
+- Section 1(1): amended, on 1 July 2009, by [section 4(3)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001807) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 1(3): repealed, on 27 May 1988, by section 22 of the Armed Forces Discipline Amendment Act 1988 (1988 No 89).
 
 </details>
 
@@ -45,275 +59,350 @@ Courts Martial (Appeals) Act 1951, s 25 (UK)
 
 (1) In this Act, unless the context otherwise requires,—
 
-**Air Board**
+**appellant** includes a person who has been convicted by the Court Martial and desires to appeal under this Act to the court
 
-<details><summary>Amendment history</summary>
+**appointed Judge** means a Judge of the court appointed under paragraph (b) of subsection (1) of [section 3](#DLM283228)
 
-- Air Board: this definition was repealed by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971, which came into force on 1 December 1983. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
+**court** means the Court Martial Appeal Court constituted by this Act
 
-</details>
+**Court of Appeal** means the Court of Appeal of New Zealand constituted under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908
 
-**Air Force Act**
+**Court Martial** means the Court Martial of New Zealand established under [section 8](../2007/101-court-martial-act-2007.md#DLM1001934) of the Court Martial Act 2007
 
-<details><summary>Amendment history</summary>
+**Director of Military Prosecutions** means the Director of Military Prosecutions appointed under section 101E of the Armed Forces Discipline Act 1971
 
-- Air Force Act: this definition was repealed by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971, which came into force on 1 December 1983. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
+Can't be linked until section inserted in Armed Forces etc Act (SH)
 
-</details>
+**Judge Advocate General** means the Judge Advocate General of the Armed Forces appointed under [section 203](../1971/53-armed-forces-discipline-act-1971.md#DLM404209) of the Armed Forces Discipline Act 1971
 
-**Air Force Court Martial**
-
-<details><summary>Amendment history</summary>
-
-- Air Force Court Martial: this definition was repealed by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971, which came into force on 1 December 1983. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
-
-</details>
-
-**Appellant** includes a person who has been convicted by a court martial and desires to appeal under this Act to the Court
-
-**Appointed Judge** means a Judge of the Court appointed under paragraph [(b)](#DLM283228) of subsection (1) of section 3 of this Act
-
-**Army Act**
-
-<details><summary>Amendment history</summary>
-
-- Army Act: this definition was repealed by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971, which came into force on 1 December 1983. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
-
-</details>
-
-**Army Board**
-
-<details><summary>Amendment history</summary>
-
-- Army Board: this definition was repealed by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971, which came into force on 1 December 1983. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
-
-</details>
-
-**Army Court Martial**
-
-<details><summary>Amendment history</summary>
-
-- Army Court Martial: this definition was repealed by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971, which came into force on 1 December 1983. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
-
-</details>
-
-**Court** means the Courts Martial Appeal Court constituted by this Act
-
-**Court of Appeal** means the Court of Appeal of New Zealand constituted under Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
-
-**Court martial** means a court martial duly constituted under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062)
-
-<details><summary>Amendment history</summary>
-
-- Court martial: The definition of this term was substituted for the original definition by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
-
-</details>
-
-**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section [114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of the profession of medicine.
-
-<details><summary>Amendment history</summary>
-
-- medical practitioner: this definition was inserted, as from 18 September 2004, by section [175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections [178 to 227](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205017) of that Act as to the transitional provisions.
-
-</details>
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **Minister** means the Minister of Defence
 
-**Naval Board**
+**offence** means an offence against the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062)
+
+**prescribed** means prescribed by rules of court
+
+**Registrar** means the Registrar of the court
+
+**rules of court** means rules of court made under [section 26](#DLM283411).
+
+(2) In this Act, the expression **on active service**, in relation to a person subject to service law, has the meaning assigned to it by [section 5](../1971/53-armed-forces-discipline-act-1971.md#DLM402310) of the Armed Forces Discipline Act 1971.
+
+(3) *\[Repealed\]*
+
+Courts-Martial (Appeals) Act 1951 s 24 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Naval Board: this definition was repealed by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971, which came into force on 1 December 1983. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
+- Section 2(1) **Air Board**: repealed, on 1 December 1983, by [section 208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) of the Armed Forces Discipline Act 1971 (1971 No 53).
+- Section 2(1) **Air Force Act**: repealed, on 1 December 1983, by [section 208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) of the Armed Forces Discipline Act 1971 (1971 No 53).
+- Section 2(1) **Air Force Court Martial**: repealed, on 1 December 1983, by [section 208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) of the Armed Forces Discipline Act 1971 (1971 No 53).
+- Section 2(1) **appellant**: amended, on 1 July 2009, by [section 5(1)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001808) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 2(1) **Army Act**: repealed, on 1 December 1983, by [section 208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) of the Armed Forces Discipline Act 1971 (1971 No 53).
+- Section 2(1) **Army Board**: repealed, on 1 December 1983, by [section 208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) of the Armed Forces Discipline Act 1971 (1971 No 53).
+- Section 2(1) **Army Court Martial**: repealed, on 1 December 1983, by [section 208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) of the Armed Forces Discipline Act 1971 (1971 No 53).
+- Section 2(1) **court**: amended, on 1 July 2009, by [section 5(2)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001808) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 2(1) **Court Martial**: substituted, on 1 July 2009, by [section 5(3)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001808) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 2(1) **Director of Military Prosecutions**: inserted, on 1 July 2009, by [section 5(3)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001808) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 2(1) **Judge Advocate General**: inserted, on 1 July 2009, by [section 5(3)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001808) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **Naval Board**: repealed, on 1 December 1983, by [section 208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) of the Armed Forces Discipline Act 1971 (1971 No 53).
+- Section 2(1) **Naval Court Martial**: repealed, on 1 December 1983, by [section 208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) of the Armed Forces Discipline Act 1971 (1971 No 53).
+- Section 2(1) **offence**: inserted, on 1 December 1983, by [section 208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) of the Armed Forces Discipline Act 1971 (1971 No 53).
+- Section 2(2): substituted, on 1 December 1983, by [section 208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) of the Armed Forces Discipline Act 1971 (1971 No 53).
+- Section 2(3): repealed, on 1 July 2009, by [section 5(4)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001808) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
 
-**Naval Court Martial**
+### The Court Martial Appeal Court
 
 <details><summary>Amendment history</summary>
 
-- Naval Court Martial: this definition was repealed by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971, which came into force on 1 December 1983. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
+- Heading: amended, on 1 July 2009, by [section 6](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001815) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
-
-**Offence** means an offence against the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062)
-
-<details><summary>Amendment history</summary>
-
-- Offence: The definition of this term was inserted by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
-
-</details>
-
-**Prescribed** means prescribed by rules of Court
-
-**Registrar** means the Registrar of the Court
-
-**Rules of Court** means rules of Court made under section [26](#DLM283411) of this Act.
-
-(2) In this Act, the expression **on active service**, in relation to a person subject to service law, has the meaning assigned to it by section [5](../1971/53-armed-forces-discipline-act-1971.md#DLM402310) of the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062).
-
-(3) For the purposes of this Act, any finding or sentence substituted, by virtue of powers conferred in that behalf by the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062), for a finding of, or sentence passed by, a court martial shall be deemed to be a finding of, or sentence passed by, that court martial, and any conviction obtained by virtue of a finding substituted as aforesaid shall be deemed to be a conviction by the court martial.
-
-Courts Martial (Appeals) Act 1951, s 24 (UK)
-
-<details><summary>Amendment history</summary>
-
-- Subsection (2) was substituted by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
-- Subsection (3) was amended by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971 by substituting the words “the Armed Forces Discipline Act 1971” for the words “the Army Act or the Air Force Act”. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
-
-</details>
-
-<a id="DLM283227"></a>
-
-## Part The Courts Martial Appeal Court
 
 <a id="DLM283228"></a>
 
-#### 3 Constitution of Courts Martial Appeal Court
+#### 3 Constitution of Court Martial Appeal Court
 
-(1) There shall be a Courts Martial Appeal Court, of which the Judges shall be—
+(1) There shall be a Court Martial Appeal Court, of which the Judges shall be—
 
-- (a) The Judges of the High Court; and
-- (b) Such other persons, being barristers of the High Court of New Zealand who have held a practising certificate as such for not less than 7 years or former Judges of the High Court, as the Governor-General in Council may appoint.
+- (a) the Judges of the High Court; and
+- (b) such other persons, being barristers of the High Court of New Zealand who have held a practising certificate as such for not less than 7 years or former Judges of the High Court, as the Governor-General in Council may appoint.
 
-(2) The appointment of a person under paragraph [(b)](#DLM283228) of subsection (1) of this section to be a Judge of the Court shall be for such term and subject to such conditions as the Governor-General in Council may determine; and a person appointed as aforesaid who ceases to hold office as a Judge of the Court shall be eligible for reappointment.
+(2) An appointed Judge continues to hold office—
 
-(3) There shall be paid to each appointed Judge, out of money appropriated by Parliament, such remuneration by way of fees or salary and such travelling and other allowances as may be fixed or determined by or in accordance with regulations made under this Act.
+- (a) unless he or she sooner vacates, or ceases to hold, or is removed from office under subsection (3); and
+- (b) until his or her successor comes into office.
 
-(4) Every person appointed under subsection [(1)(b)](#DLM283228) has all the immunities of a Judge of the High Court for the purposes of carrying out his or her tasks and functions as a Judge of the Courts Martial Appeal Court.
+(3) An appointed Judge—
 
-Courts Martial (Appeals) Act 1951, s 1(1)-(3) (UK)
+- (a) may resign from office by giving the Minister written notice to that effect and stating when the resignation takes effect:
+- (b) ceases to hold office when he or she reaches the age of 75 years:
+- (c) ceases to hold office if he or she is, under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298), adjudged bankrupt:
+- (d) may be removed from office only by the Sovereign or the Governor-General, acting upon the address of the House of Representatives.
+
+(3A) An address under subsection (3)(d) may be moved only on the ground of—
+
+- (a) the appointed Judge’s misbehaviour; or
+- (b) the appointed Judge’s incapacity to discharge the functions of his or her office.
+
+(3B) Each appointed Judge is to be paid, out of public money, without further authority than this section,—
+
+- (a) a salary at the rate that the Remuneration Authority determines; and
+- (b) any allowances that are determined by the Remuneration Authority; and
+- (c) any additional allowances (being travelling allowances or other incidental or minor allowances) that may be determined by the Governor-General.
+
+(4) Every person appointed under subsection (1)(b) has all the immunities of a Judge of the High Court for the purposes of carrying out his or her tasks and functions as a Judge of the Court Martial Appeal Court.
+
+Courts-Martial (Appeals) Act 1951 s 1(1)–(3) (UK)
 
 <details><summary>Amendment history</summary>
 
-- In subsection (1), paras (a) and (b) were substituted, as from 1 December 1983, for the original paras (a) and (b) (as amended by section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979) by section 2 Courts Martial Appeals Amendment Act 1980 (1980 No 38).
-- Subsection (3) was amended, as from 28 July 1997, by section [2](../1997/39-courts-martial-appeals-amendment-act-1997.md#DLM409989) Courts Martial Appeals Amendment Act 1997 (1997 No 39) by substituting the words “may be fixed or determined by or in accordance with regulations made under this Act” for the words “are from time to time approved by the Minister of Finance”.
-- Subsection (4) was inserted, as from 20 May 2004, by section [3](../2004/41-courts-martial-appeals-amendment-act-2004.md#DLM293779) Courts Martial Appeals Amendment Act 2004 (2004 No 41).
+- Section 3 heading: amended, on 1 July 2009, by [section 7(1)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001816) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 3(1): amended, on 1 July 2009, by [section 7(2)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001816) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 3(1)(a): substituted, on 1 December 1983, by section 2 of the Courts Martial Appeals Amendment Act 1980 (1980 No 38).
+- Section 3(1)(b): substituted, on 1 December 1983, by section 2 of the Courts Martial Appeals Amendment Act 1980 (1980 No 38).
+- Section 3(2): substituted, on 1 July 2009, by [section 7(3)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001816) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 3(3): substituted, on 1 July 2009, by [section 7(3)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001816) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 3(3A): inserted, on 1 July 2009, by [section 7(3)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001816) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 3(3B): inserted, on 1 July 2009, by [section 7(3)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001816) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 3(4): added, on 20 May 2004, by [section 3](../2004/41-courts-martial-appeals-amendment-act-2004.md#DLM293779) of the Courts Martial Appeals Amendment Act 2004 (2004 No 41).
+- Section 3(4): amended, on 1 July 2009, by [section 7(2)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001816) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
 
 <a id="DLM283232"></a>
 
-#### 4 Supplementary provisions as to Court
+#### 4 Supplementary provisions as to court
 
-(1) For the purpose of hearing and determining appeals under this Act, or any matter preliminary or incidental to an appeal, the Court shall be summoned in accordance with directions given by the Chief Justice, and shall be deemed to be duly constituted if—
+(1) For the purpose of hearing and determining appeals under this Act, or any matter preliminary or incidental to an appeal, the court shall be summoned in accordance with directions given by the Chief High Court Judge, and shall be deemed to be duly constituted if—
 
-- (a) It consists of an uneven number of Judges, not being less than 3; and
-- (b) Subject to subsection [(4)](#DLM283232) of this section, at least one of the Judges of whom it consists is a Judge of the High Court and at least one is an appointed Judge.
+- (a) it consists of an uneven number of Judges, not being less than 3; and
+- (b) subject to subsection (4), at least 1 of the Judges of whom it consists is a Judge of the High Court and at least 1 is an appointed Judge.
 
-(2) If the Chief Justice so directs, the Court may sit in 2 or more divisions.
+(2) If the Chief High Court Judge so directs, the court may sit in 2 or more divisions.
 
-(3) The Court shall sit in such place as the Chief Justice directs, whether within or outside New Zealand.
+(3) The court shall sit in such place as the Chief High Court Judge directs, whether within or outside New Zealand.
 
-(4) Where the Court is directed to sit at a place outside New Zealand, the Chief Justice may, if he thinks it expedient so to do, direct that the Court shall consist exclusively of appointed Judges.
+(4) Where the court is directed to sit at a place outside New Zealand, the Chief High Court Judge may, if he thinks it expedient so to do, direct that the court shall consist exclusively of appointed Judges.
 
-(5) The determination of any question before the Court shall be according to the opinion of the majority of the Judges of the Court hearing the case.
+(5) The determination of any question before the court shall be according to the opinion of the majority of the Judges of the court hearing the case.
 
-(6) The Court shall be a superior Court of record and shall, for the purposes of and subject to the provisions of this Act, have full power to determine, in accordance with this Act, any question necessary to be determined for the purpose of doing justice in any case before the Court.
+(6) The court shall be a superior court of record and shall, for the purposes of and subject to the provisions of this Act, have full power to determine, in accordance with this Act, any question necessary to be determined for the purpose of doing justice in any case before the court.
 
-Courts Martial (Appeals) Act 1951, s 2 (UK)
+Courts-Martial (Appeals) Act 1951 s 2 (UK)
 
 <details><summary>Amendment history</summary>
 
-- In subsection (1)(b) the reference to a “Judge of the High Court” was substituted for a reference to a “Judge of the Supreme Court” by section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979.
+- Section 4(1): amended, on 1 July 2009, by [section 8](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001817) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 4(1)(b): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 4(2): amended, on 1 July 2009, by [section 8](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001817) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 4(3): amended, on 1 July 2009, by [section 8](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001817) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 4(4): amended, on 1 July 2009, by [section 8](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001817) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
 
 <a id="DLM283234"></a>
 
-#### 5 Registrar and officers of Court
+#### 5 Registrar and officers of court
 
-(1) There may from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a Registrar of the Court and such other officers of the Court as may be required. Any such office may be held either separately or in conjunction with any other office in the Public Service.
+(1) There may from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a Registrar of the court and such other officers of the court as may be required. Any such office may be held either separately or in conjunction with any other office in the Public Service.
 
-(2) Unless any other person is appointed under subsection [(1)](#DLM283234) of this section to hold office as the Registrar of the Court, the person who for the time being holds office as the Registrar of the High Court at Wellington shall, without further appointment, be deemed to have been appointed under this section to be also the Registrar of the Courts Martial Appeal Court.
+(2) Unless any other person is appointed under subsection (1) to hold office as the Registrar of the court, the person who for the time being holds office as the Registrar of the High Court at Wellington shall, without further appointment, be deemed to have been appointed under this section to be also the Registrar of the Court Martial Appeal Court.
 
-Courts Martial (Appeals) Act 1951, s 1(4) (UK)
+Courts-Martial (Appeals) Act 1951 s 1(4) (UK)
 
 <details><summary>Amendment history</summary>
 
-- In subsection (1) the reference to the State Sector Act 1988 was substituted, as from 1 April 1988, for a reference to the State Services Act 1962 (which had repealed and replaced the Public Service Act 1912) pursuant to section [90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) State Sector Act 1988 (1988 No 20).
-- Subsection (2) was amended, as from 28 July 1997, by section [3](../1997/39-courts-martial-appeals-amendment-act-1997.md#DLM409990) Courts Martial Appeals Amendment Act 1997 (1997 No 39) by substituting the words “High Court at Wellington” for the words “Court of Appeal”.
+- Section 5(1): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 5(2): amended, on 1 July 2009, by [section 9](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001818) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 5(2): amended, on 28 July 1997, by [section 3](../1997/39-courts-martial-appeals-amendment-act-1997.md#DLM409990) of the Courts Martial Appeals Amendment Act 1997 (1997 No 39).
 
 </details>
 
-<a id="DLM283237"></a>
-
-## Part Appeals to the Court
+### Appeals to the court
 
 <a id="DLM283238"></a>
 
-#### 6 Right of appeal from court martial
+#### 6 Appeal against decision of Court Martial relating to bail
 
-(1) A person convicted by a court martial may, with the leave of the Court, appeal to the Court against his conviction:
+(1) This section applies to a decision made by a Judge of the Court Martial to—
 
-Provided that the leave of the Court shall not be required in any case where the person convicted was sentenced by the court martial to imprisonment for 90 days or more or to detention for 90 days or more.
+- (a) grant or refuse bail to a person in custody under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062); or
+- (b) impose or substitute or revoke or vary any condition of bail; or
+- (c) refuse to impose any condition of bail or any particular condition of bail; or
+- (d) refuse to vary or revoke any condition of bail.
 
-Courts Martial (Appeals) Act 1951, s 3 (UK)
+(2) Either the Director of Military Prosecutions or the accused may appeal to the court against a decision to which this section applies—
+
+- (a) within 21 days after the date of the decision; or
+- (b) within any further time that the court may allow.
+
+(3) For the purposes of an appeal under this section, the failure of a Judge of the Court Martial to impose any condition of bail, or any particular condition of bail, on any occasion on which the condition could lawfully have been imposed is deemed to be a refusal to impose the condition.
 
 <details><summary>Amendment history</summary>
 
-- The proviso was added by section 2 Courts Martial Appeals Amendment Act 1959.
+- Section 6: substituted, on 1 July 2009, by [section 10](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001819) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
 
 <a id="DLM283240"></a>
 
-#### 7 Application for leave to appeal
+#### 7 Appeal against ruling
 
-(1) Leave to appeal to the Court shall not be given except in pursuance of an application in that behalf made by or on behalf of the appellant, and lodged, within the prescribed period, with the Registrar, being an application in the prescribed form and specifying the grounds on which leave to appeal is sought and such other particulars, if any, as may be prescribed.
+(1) This section applies to a ruling given by a Judge of the Court Martial on a question of law or procedure that arises during proceedings in that court.
 
-(2) Rules of Court may provide that, in such circumstances as may be specified in the rules, any such application as aforesaid which is lodged with such person (other than the Registrar) as is specified in the rules shall be treated, for the purposes of subsection [(1)](#DLM283240) of this section, as having been lodged with the Registrar.
+(2) Either the Director of Military Prosecutions or the accused may, with the leave of the court obtained in accordance with [section 8](#DLM283241), appeal to the court against a ruling to which this section applies.
 
-(3) Where an application for leave to appeal to the Court is lodged with a person other than the Registrar in accordance with rules of Court having effect by virtue of subsection [(2)](#DLM283240) of this section, it shall be the duty of that person—
+(3) On an appeal under this section, the court may—
 
-- (a) To forward the application to the Registrar with as much expedition as possible; and
-- (b) If it appears to that person that it is practicable to furnish the Registrar, before the receipt by him of the application, with such particulars of the application as will enable him to prepare a copy of it, and that in all the circumstances it is expedient so to do, forthwith to furnish him with those particulars.
+- (a) confirm the ruling; or
+- (b) vary the ruling; or
+- (c) set the ruling aside.
 
-(4) The Court may extend the period within which an application for leave to appeal must be lodged, whether that period has expired or not.
+(4) If subsection (3)(c) applies, the court may make any other ruling that—
 
-(5) Where the Court dismisses an application for leave to appeal it may, if it considers the application to have been frivolous or vexatious, order that any sentence passed upon the applicant in the proceedings from which it was sought to bring the appeal shall begin to run from the day on which the Court dismisses the application.
+- (a) could have been made in the first place; and
+- (b) the court thinks appropriate.
 
-Courts Martial (Appeals) Act 1951, s 4 (UK)
+(5) In this section, **question of law** includes any question arising in respect of—
 
-<a id="DLM283241"></a>
-
-#### 8 Determination of appeals in ordinary cases
-
-(1) Subject to the provisions of section [9](#DLM283242) of this Act, on an appeal under this Act the Court shall allow the appeal if it thinks that the finding of the court martial is unreasonable or cannot be supported having regard to the evidence or involves a wrong decision on a question of law or that, on any other ground, there was a miscarriage of justice, and in any other case shall dismiss the appeal:
-
-Provided that the Court may, notwithstanding that it is of opinion that the point raised in the appeal might be decided in favour of the appellant, dismiss the appeal if it considers that no substantial miscarriage of justice has actually occurred.
-
-(2) If the Court allows an appeal under this Act, it shall quash the conviction and in its discretion either direct a judgment and finding of acquittal to be entered or direct a new trial.
-
-Courts Martial (Appeals) Act 1951, s 5 (UK)
-
-<a id="DLM283242"></a>
-
-#### 9 Adjustment of sentence in case of conviction on 2 or more charges
-
-Where—
-
-- (a) It appears to the Court that an appellant, thought not properly convicted on some charge preferred against him before the court martial by which he was tried, was properly convicted on some other charge so preferred; and
-- (b) The sentence passed by the court martial on the appellant was not warranted by the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) for the offence of which he was convicted on the other charge—
-
-the Court shall pass on the appellant, in substitution for the sentence passed on him by the court martial, such sentence so warranted as it thinks proper.
+- (a) a plea to the general jurisdiction of the Court Martial:
+- (b) a plea in bar of trial:
+- (c) an application for the separation of trials:
+- (d) an application for the severance of charge sheets:
+- (e) an application for the severance of charges:
+- (f) a submission that there is no case to answer:
+- (g) the admissibility of evidence:
+- (h) an application for a ruling referred to in [section 30(2)(a)](../2007/101-court-martial-act-2007.md#DLM1001963) of the Court Martial Act 2007:
+- (i) an application for an order specified in [section 39(2)](../2007/101-court-martial-act-2007.md#DLM1001979) of the Court Martial Act 2007:
+- (j) an order under any of [sections 139 to 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (as applied to proceedings under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) by [section 145](../1971/53-armed-forces-discipline-act-1971.md#DLM403637) of that Act):
+- (k) an application for discovery.
 
 <details><summary>Amendment history</summary>
 
-- Section 9 was substituted, as from 1 December 1983, by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
+- Section 7: substituted, on 1 July 2009, by [section 10](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001819) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+
+</details>
+
+<a id="DLM283241"></a>
+
+#### 8 Procedure for obtaining leave of court to appeal against ruling
+
+(1) If a person wishes to obtain the leave of the court to appeal under [section 7](#DLM283240), he or she—
+
+- (a) must, within 10 days after the ruling is given, give notice of the application for leave to appeal in any manner that may be directed by rules of the court; and
+- (b) may do so—
+  - (i) whether or not reasons for the ruling are given at a later date; and
+  - (ii) whether or not any formal steps to sign, enter, or otherwise perfect the ruling are necessary or are taken later.
+
+(2) The time within which notice of an application for leave to appeal to the court under this section must be given may be extended at any time by the court.
+
+(3) Despite the making of an application for leave to appeal under this section, the Court Martial may, if it is satisfied that it is in the interests of justice to do so, proceed with the trial without awaiting the determination of the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 8: substituted, on 1 July 2009, by [section 10](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001819) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+
+</details>
+
+<a id="DLM283242"></a>
+
+#### 9 Right of appeal against conviction or sentence
+
+(1) A person convicted by the Court Martial may appeal to the court against—
+
+- (a) the conviction; or
+- (b) the sentence imposed for the conviction (unless the sentence is one fixed by law); or
+- (c) both.
+
+(2) The Director of Military Prosecutions may appeal to the court against the sentence imposed by the Court Martial, unless the sentence is one fixed by law.
+
+(3) An appeal under this section must be brought—
+
+- (a) within 21 days after the date of the decision appealed against; or
+- (b) within any further time that the court may allow.
+
+(4) If an appeal under subsection (2) against a sentence of imprisonment or detention is not heard before the date on which the convicted person has completed serving that sentence, the appeal—
+
+- (a) lapses on that date; and
+- (b) is deemed to have been dismissed by the court for non-prosecution.
+
+(5) For the purposes of this section, **sentence** includes any method of disposing of a case following conviction.
+
+<details><summary>Amendment history</summary>
+
+- Section 9: substituted, on 1 July 2009, by [section 10](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001819) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
 
 <a id="DLM283244"></a>
 
-#### 9A Substitution of conviction on different charge
+#### 9A Determination of appeals against conviction
 
-(1) This section applies where an appellant has been convicted of an offence and the court martial by which he was tried could lawfully have convicted him of some other offence, and it appears to the Court that the court martial must have been satisfied of facts which proved him guilty of that other offence.
+(1) On an appeal to the court against conviction, the court must—
 
-(2) The Court may, instead of allowing or dismissing the appeal, substitute for the conviction recorded by the court martial a conviction for the other offence, and may pass on the appellant, in substitution for the sentence passed on him by the court martial, such sentence as it thinks proper, being a sentence warranted by the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) for that other offence, but not a sentence of greater severity.
+- (a) allow the appeal if it considers that—
+  - (i) the finding of the Court Martial should be set aside on the ground that it is unreasonable or cannot be supported having regard to the evidence; or
+  - (ii) the finding of the Court Martial involves a wrong decision on a question of law; or
+  - (iii) there was, on any ground, a miscarriage of justice; or
+  - (iv) the trial was a nullity; or
+- (b) dismiss the appeal in any other case.
+
+(2) However, the court may dismiss the appeal if it considers that no substantial miscarriage of justice has actually occurred even though it considers that the point raised in the appeal might be decided in favour of the appellant.
+
+(3) If the court allows an appeal, the court—
+
+- (a) may squash the conviction; and
+- (b) may do any of the following:
+  - (i) direct a judgment and finding of acquittal to be entered; or
+  - (ii) direct a new trial; or
+  - (iii) make any other order that justice requires.
 
 <details><summary>Amendment history</summary>
 
-- Sections 9A to 9F were inserted, as from 1 December 1983, by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
+- Section 9A: substituted, on 1 July 2009, by [section 10](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001819) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+
+</details>
+
+<a id="DLM2093655"></a>
+
+#### 9AB Determination of appeals against sentence
+
+On an appeal to the court against sentence, the court must—
+
+- (a) do either of the following if it thinks that a different sentence should have been imposed:
+  - (i) quash the sentence imposed and impose any other sentence warranted in law (whether more or less severe) in substitution for the sentence that was quashed; or
+  - (ii) vary, within the limits warranted in law, the sentence or any part of it or any condition imposed in it; or
+- (b) dismiss the appeal in any other case.
+
+<details><summary>Amendment history</summary>
+
+- Section 9AB: inserted, on 1 July 2009, by [section 10](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001819) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+
+</details>
+
+<a id="DLM2093656"></a>
+
+#### 9AC Substitution of conviction on different charge
+
+(1) This section applies if—
+
+- (a) an appellant has been convicted of an offence; and
+- (b) the Court Martial could have found the appellant guilty of some other offence (being an included offence or an offence that was recorded as an alternative charge in the charge sheet); and
+- (c) on the finding of the Court Martial it appears to the court that the Court Martial must have been satisfied of facts that proved the appellant guilty of that other offence.
+
+(2) The court may, instead of allowing or dismissing the appeal,—
+
+- (a) substitute for the finding of the Court Martial a finding of guilty of that other offence; and
+- (b) impose a sentence in substitution for the sentence imposed that may be warranted in law for that other offence (which must not be a sentence of greater severity).
+
+<details><summary>Amendment history</summary>
+
+- Section 9AC: inserted, on 1 July 2009, by [section 10](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001819) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
 
@@ -321,13 +410,16 @@ the Court shall pass on the appellant, in substitution for the sentence passed o
 
 #### 9B Variation of conviction so as to attract different sentence
 
-(1) Where an appellant has been convicted of an offence committed under circumstances involving the higher of 2 degrees of punishment, and it appears to the Court that the court martial by which he was tried ought to have convicted him of the offence under circumstances involving the lower degree of punishment, the Court may, instead of allowing or dismissing the appeal, substitute for the conviction recorded by the court martial a conviction for the offence as being committed under circumstances involving the lower degree of punishment.
+(1) Where an appellant has been convicted of an offence committed under circumstances involving the higher of 2 degrees of punishment, and it appears to the court that the Court Martial ought to have convicted him of the offence under circumstances involving the lower degree of punishment, the court may, instead of allowing or dismissing the appeal, substitute for the conviction recorded by the Court Martial a conviction for the offence as being committed under circumstances involving the lower degree of punishment.
 
-(2) Where the Court exercises the power conferred by subsection [(1)](#DLM283246) of this section, it may pass on the appellant, in substitution for the sentence passed on him by the court martial, such sentence as it thinks proper being a sentence warranted by the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) for the offence specified or involved in the substituted conviction, but not being a sentence of greater severity than that actually passed by the court martial.
+(2) Where the court exercises the power conferred by subsection (1), it may pass on the appellant, in substitution for the sentence passed on him by the Court Martial, such sentence as it thinks proper being a sentence warranted by the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) for the offence specified or involved in the substituted conviction, but not being a sentence of greater severity than that actually passed by the Court Martial.
 
 <details><summary>Amendment history</summary>
 
-- Sections 9A to 9F were inserted, as from 1 December 1983, by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
+- Section 9B: inserted, on 1 December 1983, by [section 208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) of the Armed Forces Discipline Act 1971 (1971 No 53).
+- Section 9B(1): amended, on 1 July 2009, by [section 11(1)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001829) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 9B(1): amended, on 1 July 2009, by [section 11(2)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001829) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 9B(2): amended, on 1 July 2009, by [section 11(1)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001829) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
 
@@ -335,47 +427,53 @@ the Court shall pass on the appellant, in substitution for the sentence passed o
 
 #### 9C Court may vary sentence in certain cases
 
-Where, on appeal against conviction by court martial, the Court is satisfied that—
-
-- (a) The facts which were proved in evidence differed from the facts alleged in the particulars of the charge but were sufficient to prove the commission of the offence of which the appellant was convicted; and
-- (b) The difference was not so material as to have prejudiced the appellant in his defence—
-
-the Court may nevertheless confirm the conviction, but substitute for the sentence passed on the appellant such sentence as it thinks just, being a sentence warranted by the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) for the offence, but not being a sentence of greater severity than that actually imposed by the court martial.
-
 <details><summary>Amendment history</summary>
 
-- Sections 9A to 9F were inserted, as from 1 December 1983, by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
+- Section 9C: repealed, on 1 July 2009, by [section 12](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001830) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM283250"></a>
 
-#### 9D Term of sentence passed under sections 9, 9A, 9B, and 9C
+#### 9D Term of sentence passed under sections 9AB, 9AC, and 9B
 
-(1) The term of any sentence passed by the Court under section [9](#DLM283242), section [9A](#DLM283244), section [9B](#DLM283246), or section [9C](#DLM283248) of this Act shall, unless the Court otherwise directs, begin to run from the time from which it would have begun to run if it had been passed in the proceedings from which the appeal was brought.
+(1) The term of any sentence passed by the court under [section 9AB](#DLM2093655), [9AC](#DLM2093656), or [9B](#DLM283246) shall, unless the court otherwise directs, begin to run from the time from which it would have begun to run if it had been passed in the proceedings from which the appeal was brought.
 
-(2) A sentence passed by the Court under any of the sections referred to in subsection [(1)](#DLM283250) of this section shall, if passed on an appeal against conviction by a court martial, be deemed for the purposes of the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) to be a sentence passed by the court martial which convicted the appellant.
+(2) A sentence passed by the court under [section 9AB](#DLM2093655), [9AC](#DLM2093656), or [9B](#DLM283246) is deemed to be a sentence passed by the Court Martial for the purposes of the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062).
 
-(3) Except in a case to which subsection [(4)](#DLM283250) of this section applies, where the Court substitutes a sentence of imprisonment or of detention for the sentence of imprisonment or of detention passed by a court martial, the term of the substituted sentence shall be deemed to have commenced or shall commence on the date when the term of the original sentence commenced or would have commenced.
+(3) Except in a case to which subsection (4) applies, where the court substitutes a sentence of imprisonment or of detention for the sentence of imprisonment or of detention passed by the Court Martial, the term of the substituted sentence shall be deemed to have commenced or shall commence on the date when the term of the original sentence commenced or would have commenced.
 
 (4) Where—
 
-- (a) A sentence of imprisonment or of detention passed by a court martial was directed to be cumulative on any earlier sentence; and
-- (b) The Court substitutes a sentence of imprisonment or of detention for the sentence of imprisonment or of detention passed by the court martial, but does not direct the sentence to be cumulative on the earlier sentence referred to in paragraph [(a)](#DLM283250) of this subsection,—
+- (a) a sentence of imprisonment or of detention passed by the Court Martial was directed to be cumulative on any earlier sentence; and
+- (b) the court substitutes a sentence of imprisonment or of detention for the sentence of imprisonment or of detention passed by the Court Martial, but does not direct the sentence to be cumulative on the earlier sentence referred to in paragraph (a),—
 
-the term of the substituted sentence shall be deemed to have commenced or shall commence on the date when the sentence passed by the court martial would have commenced had that sentence not been directed to be cumulative on the earlier sentence.
+the term of the substituted sentence shall be deemed to have commenced or shall commence on the date when the sentence passed by the Court Martial would have commenced had that sentence not been directed to be cumulative on the earlier sentence.
 
 (5) Where—
 
-- (a) A sentence of imprisonment or of detention passed by a court martial is directed to be cumulative on any earlier sentence of imprisonment or of detention; and
-- (b) The Court substitutes a sentence other than one of imprisonment or of detention for that earlier sentence,—
+- (a) a sentence of imprisonment or of detention passed by the Court Martial is directed to be cumulative on any earlier sentence of imprisonment or of detention; and
+- (b) the court substitutes a sentence other than one of imprisonment or of detention for that earlier sentence,—
 
-the sentence passed by the court martial shall commence when the earlier sentence would have commenced.
+the sentence passed by the Court Martial shall commence when the earlier sentence would have commenced.
 
 <details><summary>Amendment history</summary>
 
-- Sections 9A to 9F were inserted, as from 1 December 1983, by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
-- Subs (3)-(5) were added by section 2 Courts Martial Appeals Amendment Act 1985.
+- Section 9D: inserted, on 1 December 1983, by [section 208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) of the Armed Forces Discipline Act 1971 (1971 No 53).
+- Section 9D heading: amended, on 1 July 2009, by [section 13(1)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001831) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 9D(1): amended, on 1 July 2009, by [section 13(2)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001831) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 9D(2): substituted, on 1 July 2009, by [section 13(3)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001831) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 9D(3): added, on 1 January 1986, by section 2 of the Courts Martial Appeals Amendment Act 1985 (1985 No 200).
+- Section 9D(3): amended, on 1 July 2009, by [section 13(4)(a)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001831) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 9D(4): added, on 1 January 1986, by section 2 of the Courts Martial Appeals Amendment Act 1985 (1985 No 200).
+- Section 9D(4): amended, on 1 July 2009, by [section 13(4)(b)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001831) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 9D(4)(a): amended, on 1 July 2009, by [section 13(4)(a)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001831) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 9D(4)(b): amended, on 1 July 2009, by [section 13(4)(b)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001831) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 9D(5): added, on 1 January 1986, by section 2 of the Courts Martial Appeals Amendment Act 1985 (1985 No 200).
+- Section 9D(5): amended, on 1 July 2009, by [section 13(4)(b)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001831) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 9D(5)(a): amended, on 1 July 2009, by [section 13(4)(a)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001831) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
 
@@ -383,23 +481,26 @@ the sentence passed by the court martial shall commence when the earlier sentenc
 
 #### 9E Appeal against acquittal on account of insanity
 
-(1) A person who is acquitted by a court martial on account of his insanity shall have the same right of appeal against the finding of the court martial as he would if the finding had been a conviction.
+(1) A person who is acquitted by the Court Martial on account of his insanity shall have the same right of appeal against the finding of the Court Martial as he would if the finding had been a conviction.
 
-(2) If on any such appeal the finding of insanity is challenged by the appellant, and the Court is of the opinion that the finding ought not to stand, and is satisfied that in the absence of such a finding the proper finding would have been that the appellant was guilty of an offence (whether that with which he was charged or any offence of which he could have been convicted at the trial), the Court shall substitute for the acquittal a conviction for the offence. Thereupon the Court shall have the same powers of sentencing or otherwise dealing with the appellant, and such other powers, as the court martial would have had if the substituted conviction had been recorded at the trial.
+(2) If on any such appeal the finding of insanity is challenged by the appellant, and the court is of the opinion that the finding ought not to stand, and is satisfied that in the absence of such a finding the proper finding would have been that the appellant was guilty of an offence (whether that with which he was charged or any offence of which he could have been convicted at the trial), the court shall substitute for the acquittal a conviction for the offence. Thereupon the court shall have the same powers of sentencing or otherwise dealing with the appellant, and such other powers, as the Court Martial would have had if the substituted conviction had been recorded at the trial.
 
-(3) Except as provided in subsection [(2)](#DLM283253) of this section, on any such appeal the Court may—
+(3) Except as provided in subsection (2), on any such appeal the court may—
 
-- (a) Allow the appeal, and direct that the appellant be acquitted:
-- (b) Dismiss the appeal:
-- (c) Exercise any power, whether to direct a new trial or otherwise, that it could exercise if the appeal were an appeal against conviction.
+- (a) allow the appeal, and direct that the appellant be acquitted:
+- (b) dismiss the appeal:
+- (c) exercise any power, whether to direct a new trial or otherwise, that it could exercise if the appeal were an appeal against conviction.
 
-(4) No such appeal shall be allowed by reason only of the fact that the appellant ought to have been acquitted of the offence charged, if the Court is of the opinion that, but for the insanity, the proper finding would have been that he was guilty of some other offence; but the Court may direct that the other offence be substituted, in the record of the finding, for the offence charged.
+(4) No such appeal shall be allowed by reason only of the fact that the appellant ought to have been acquitted of the offence charged, if the court is of the opinion that, but for the insanity, the proper finding would have been that he was guilty of some other offence; but the court may direct that the other offence be substituted, in the record of the finding, for the offence charged.
 
-(5) Unless the Court otherwise directs, the term of any sentence passed by it pursuant to subsection [(2)](#DLM283253) of this section shall begin to run from the time when it would have begun to run if passed on the date on which the finding appealed against was made.
+(5) Unless the court otherwise directs, the term of any sentence passed by it pursuant to subsection (2) shall begin to run from the time when it would have begun to run if passed on the date on which the finding appealed against was made.
 
 <details><summary>Amendment history</summary>
 
-- Sections 9A to 9F were inserted, as from 1 December 1983, by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
+- Section 9E: inserted, on 1 December 1983, by [section 208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) of the Armed Forces Discipline Act 1971 (1971 No 53).
+- Section 9E(1): amended, on 1 July 2009, by [section 14(1)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001832) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 9E(1): amended, on 1 July 2009, by [section 14(2)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001832) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 9E(2): amended, on 1 July 2009, by [section 14(2)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001832) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
 
@@ -407,7 +508,7 @@ the sentence passed by the court martial shall commence when the earlier sentenc
 
 #### 9EA Appeal by accused against finding relating to fitness to stand trial
 
-(1) A person who has been found unfit to stand trial by a court martial may appeal against 1 or both of the following findings:
+(1) A person who has been found unfit to stand trial by the Court Martial may appeal against one or both of the following findings:
 
 - (a) that the evidence against the appellant is sufficient to establish that the appellant caused the act or omission that forms the basis of the offence with which the appellant is charged:
 - (b) that the appellant is unfit to stand trial.
@@ -417,66 +518,69 @@ the sentence passed by the court martial shall commence when the earlier sentenc
 - (a) the finding appealed against is to be regarded as a conviction; and
 - (b) the provisions of this Act relating to appeals, so far as they are applicable and with any necessary modifications, apply to the appeal.
 
-(3) If the Court is satisfied that the evidence presented against the appellant is not sufficient to establish that the appellant caused the act or omission that forms the basis of the offence with which the appellant is charged, the Court must quash the finding appealed against and direct that the appellant be discharged.
+(3) If the court is satisfied that the evidence presented against the appellant is not sufficient to establish that the appellant caused the act or omission that forms the basis of the offence with which the appellant is charged, the court must quash the finding appealed against and direct that the appellant be discharged.
 
-(4) A discharge under subsection [(3)](#DLM283255) does not amount to an acquittal.
+(4) A discharge under subsection (3) does not amount to an acquittal.
 
-(5) In the case of an appeal against a finding relating to the appellant's fitness to stand trial, the Court must (except where the appellant has been discharged under subsection [(3)](#DLM283255)) consider the evidence of 2 qualified medical practitioners (within the meaning of section [187(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM403887) of the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062)), and confirm or quash the finding relating to the appellant's mental impairment.
+(5) In the case of an appeal against a finding relating to the appellant’s fitness to stand trial, the court must (except where the appellant has been discharged under subsection (3)) consider the evidence of 2 qualified medical practitioners (within the meaning of [section 187(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM403887) of the Armed Forces Discipline Act 1971), and confirm or quash the finding relating to the appellant’s mental impairment.
 
-(6) If the Court is satisfied that the appellant is mentally impaired, the Court must—
+(6) If the court is satisfied that the appellant is mentally impaired, the court must—
 
 - (a) give the appellant and the respondent an opportunity to be heard and to present evidence as to whether the appellant is unfit to stand trial; and
-- (b) confirm or quash the finding relating to the appellant's fitness to stand trial.
+- (b) confirm or quash the finding relating to the appellant’s fitness to stand trial.
 
-(7) If the result of the appeal is that the appellant is fit to stand trial, the Court must give a written direction to the appropriate convening officer to convene a court martial to try the charge on which the appellant was previously remanded for trial by court martial.
+(7) If the result of the appeal is that the appellant is fit to stand trial, the court must give written notice of that fact to the Director of Military Prosecutions, who may then lay before the Registrar the charge sheet that, in accordance with section 101E(c) of the Armed Forces Discipline Act 1971, he or she has previously certified in respect of the appellant.
+
+s 101E (referred to in subsection (7)) not inserted at time of compilation (SH)
 
 <details><summary>Amendment history</summary>
 
-- Section 9EA was inserted by section 3 Courts Martial Appeals Amendment Act 1985 (1985 No 200).
-- Section 9EA was substituted, as from 1 September 2004, by section [49(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224531) Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* section [49(2)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224531) of that Act as to an appeal against a finding under section [188(1A)](../1971/53-armed-forces-discipline-act-1971.md#DLM404013) Armed Forces Discipline Act 1971 (as in force immediately before the commencement of the [Criminal Procedure (Mentally Impaired Persons) Act 2003](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223817)) proceeding as if this section has not been substituted. See clause [2](../../../secondary-legislation/pco-drafted/2004/147-criminal-procedure-mentally-impaired-persons-act-commencement-order-2004.md#DLM261165) [Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/147-criminal-procedure-mentally-impaired-persons-act-commencement-order-2004.md#DLM261160) (SR 2004/147).
+- Section 9EA: substituted, on 1 September 2004, by [section 49(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224531) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 9EA(1): amended, on 1 July 2009, by [section 15(1)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001833) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 9EA(7): substituted, on 1 July 2009, by [section 15(2)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001833) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
 
 <a id="DLM283258"></a>
 
-#### 9F Powers of Court to acquit on account of insanity on appeal against conviction
+#### 9F Powers of court to acquit on account of insanity on appeal against conviction
 
-(1) If in the case of an appeal against conviction it appears to the Court that the appellant did or omitted the act constituting the offence for which he was convicted, but was at the time at which he did or omitted the act insane, the Court shall—
+(1) If in the case of an appeal against conviction it appears to the court that the appellant did or omitted the act constituting the offence for which he was convicted, but was at the time at which he did or omitted the act insane, the court shall—
 
-- (a) Substitute for the conviction an acquittal on account of his insanity; and
-- (b) Quash the sentence passed in respect of the conviction.
+- (a) substitute for the conviction an acquittal on account of his insanity; and
+- (b) quash the sentence passed in respect of the conviction.
 
-(2) When, pursuant to subsection [(1)](#DLM283258) of this section, the Court substitutes for a conviction an acquittal on account of insanity, sections [191](../1971/53-armed-forces-discipline-act-1971.md#DLM404027) and [193](../1971/53-armed-forces-discipline-act-1971.md#DLM404053) of the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) shall apply to the appellant in the same manner and to the same extent as if the substituted finding were a finding of a court martial, and as if references in those sections to courts martial were references to the Court.
+(2) When, pursuant to subsection (1), the court substitutes for a conviction an acquittal on account of insanity, [sections 191](../1971/53-armed-forces-discipline-act-1971.md#DLM404027) and [193](../1971/53-armed-forces-discipline-act-1971.md#DLM404053) of the Armed Forces Discipline Act 1971 shall apply to the appellant in the same manner and to the same extent as if the substituted finding were a finding of the Court Martial, and as if references in those sections to the Court Martial were references to the court.
 
 (3) When an appellant is ordered under the provisions of this section to be detained as a special patient, or as a patient, the provisions of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) shall apply to him as if he were a special patient or a patient, as the case may be, within the meaning of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Sections 9A to 9F were inserted, as from 1 December 1983, by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
-- Subsection (2) was amended, as from 28 July 1997, by section [4(a)](../1997/39-courts-martial-appeals-amendment-act-1997.md#DLM409991) Courts Martial Appeals Amendment Act 1997 (1997 No 39) by substituting the expression “and 193” for the expression “, 193 and 195”.
-- Subsection (3) was amended, as from 28 July 1997, by section [4(b)](../1997/39-courts-martial-appeals-amendment-act-1997.md#DLM409991) Courts Martial Appeals Amendment Act 1997 (1997 No 39) by omitting the word “committed”. It was further amended by section [4(c)](../1997/39-courts-martial-appeals-amendment-act-1997.md#DLM409991) of that Act by substituting the words “Mental Health (Compulsory Assessment and Treatment) Act 1992” for the words “Mental Health Act 1969”.
+- Section 9F: inserted, on 1 December 1983, by [section 208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) of the Armed Forces Discipline Act 1971 (1971 No 53).
+- Section 9F(2): amended, on 1 July 2009, by [section 16(a)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001834) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 9F(2): amended, on 1 July 2009, by [section 16(b)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001834) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 9F(2): amended, on 28 July 1997, by [section 4(a)](../1997/39-courts-martial-appeals-amendment-act-1997.md#DLM409991) of the Courts Martial Appeals Amendment Act 1997 (1997 No 39).
+- Section 9F(3): amended, on 28 July 1997, by [section 4(b)](../1997/39-courts-martial-appeals-amendment-act-1997.md#DLM409991) of the Courts Martial Appeals Amendment Act 1997 (1997 No 39).
+- Section 9F(3): amended, on 28 July 1997, by [section 4(c)](../1997/39-courts-martial-appeals-amendment-act-1997.md#DLM409991) of the Courts Martial Appeals Amendment Act 1997 (1997 No 39).
 
 </details>
 
 <a id="DLM283262"></a>
 
-#### 10 Appeals to Court of Appeal
+#### 10 Appeals to Court of Appeal or Supreme Court
 
-(1) The appellant in an appeal to the Courts Martial Appeal Court under this Act or the Chief of Defence Force may, within 14 days after the decision of the Courts Martial Appeal Court was given, apply to the Attorney-General for a certificate that—
+(1) With the leave of the court appealed to, a party to an appeal under any of [sections 6](#DLM283238), [7](#DLM283240), or [9](#DLM283242) may appeal to the Court of Appeal or the Supreme Court against any decision of the court in the appeal.
 
-- (a) the decision involves a point of law of exceptional public importance; and
-- (b) it is desirable in the public interest that a further appeal should be brought.
+(2) Subsection (1) is subject to [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (which provides that the Supreme Court must not give leave to appeal directly to it against a decision made in a New Zealand court other than the Court of Appeal unless it is satisfied that there are exceptional circumstances that justify taking the proposed appeal directly to the Supreme Court).
 
-(2) The Courts Martial Appeal Court may extend the period within which an application for a certificate under subsection [(1)](#DLM283262) must be made, whether that period has expired or not.
+(3) An application for leave to appeal under this section must be made—
 
-(3) If, and only if, given a certificate under subsection [(1)](#DLM283262), the appellant in an appeal to the Courts Martial Appeal Court under this Act or the Chief of Defence Force may appeal to the Court of Appeal against the decision of the Courts Martial Appeal Court.
+- (a) within 28 days after the date of the issue of the decision or within any further time that the court appealed to may allow; and
+- (b) in the manner that may be directed by rules of the court appealed to for leave to appeal to that court.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971 by substituting the words “the Defence Council” for the words “the Naval Board, the Army Board, or the Air Board”.
-- Subsection (1) was amended by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971 by substituting the word “Council” for the word “Board”. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
-- Subsection (1) was amended, as from 1 April 1990, by section [105(1)](../1990/28-defence-act-1990.md#DLM206946) Defence Act 1990 (1990 No 28) by substituting the words “the Chief of Defence Force” for the words “the Defence Council” and the word “Council”.
-- Section 10 was substituted, as from 1 January 2004, by section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
+- Section 10: substituted, on 1 July 2009, by [section 17](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001835) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
 
@@ -484,25 +588,24 @@ the sentence passed by the court martial shall commence when the earlier sentenc
 
 #### 10A Appeals to Supreme Court from Court of Appeal
 
-With the leave of the Supreme Court, the appellant in an appeal to the Court of Appeal under section [10(3)](#DLM283262) or the Chief of Defence Force may appeal to the Supreme Court against the decision of the Court of Appeal in the appeal.
+With the leave of the Supreme Court, a party to an appeal to the Court of Appeal under [section 10](#DLM283262) may appeal to the Supreme Court against the decision of the Court of Appeal in the appeal.
 
 <details><summary>Amendment history</summary>
 
-- Sections 10A to 10C were inserted, as from 1 January 2004, by section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
+- Section 10A: inserted, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 10A: amended, on 1 July 2009, by [section 18](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001837) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
 
 <a id="DLM283269"></a>
 
-#### 10B Direct appeals to Supreme Court in exceptional circumstances
+#### 10B Effect of appeal
 
-(1) With the leave of the Supreme Court, the appellant in an appeal to the Courts Martial Appeal Court under this Act or the Chief of Defence Force may appeal to the Supreme Court against the decision of the Courts Martial Appeal Court.
-
-(2) Subsection [(1)](#DLM283269) is subject to section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the [Supreme Court Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) (which provides that the Supreme Court must not give leave to appeal directly to it against a decision made in a court other than the Court of Appeal unless it is satisfied that there are exceptional circumstances that justify taking the proposed appeal directly to the Supreme Court).
+Neither an application for leave to appeal, nor an appeal, under [section 10](#DLM283262) or [10A](#DLM283267) operates as a stay of proceedings on the decision to which the application or the appeal relates unless the court appealed to orders otherwise.
 
 <details><summary>Amendment history</summary>
 
-- Sections 10A to 10C were inserted, as from 1 January 2004, by section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
+- Section 10B: substituted, on 1 July 2009, by [section 19](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001838) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
 
@@ -510,89 +613,97 @@ With the leave of the Supreme Court, the appellant in an appeal to the Court of 
 
 #### 10C Powers and procedure of Court of Appeal and Supreme Court
 
-In an appeal to the Court of Appeal or the Supreme Court under section [10(3)](#DLM283262) or section [10A](#DLM283267) or section [10B(1)](#DLM283269),—
+In an appeal to the Court of Appeal or the Supreme Court under [section 10](#DLM283262) or [10A](#DLM283267),—
 
-- (a) the court appealed to has the same powers as the Courts Martial Appeal Court; and
-- (b) this Act, as far as it is applicable and with any necessary modifications, applies to the appeal as it applies to an appeal to the Courts Martial Appeal Court.
+- (a) the court appealed to has the same powers as the court; and
+- (b) this Act, as far as it is applicable and with any necessary modifications, applies to the appeal as it applies to an appeal to the court.
 
 <details><summary>Amendment history</summary>
 
-- Sections 10A to 10C were inserted, as from 1 January 2004, by section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
+- Section 10C: inserted, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 10C: amended, on 1 July 2009, by [section 20(a)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001840) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 10C(a): amended, on 1 July 2009, by [section 20(b)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001840) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 10C(b): amended, on 1 July 2009, by [section 20(b)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001840) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
 
 <a id="DLM283273"></a>
 
-#### 11 Supplementary powers of the Court
+#### 11 Supplementary powers of the court
 
-For the purposes of this Act the Court may, if it thinks it necessary or expedient in the interests of justice,—
+(1) For the purposes of this Act the court may, if it thinks it necessary or expedient in the interests of justice,—
 
-- (a) Order the production of any document, exhibit, or other thing connected with the proceedings the production of which appears to the Court to be necessary for the determination of the case:
-- (b) Order the taking of such steps as are requisite to obtain from any member of the court martial by which the appellant was tried or the person who officiated as Judge Advocate at the trial a report giving his opinion upon the case or upon any point arising therein or containing a statement as to any facts whereof the ascertainment appears to the Court to be material for the purpose of the determination of the case:
+- (a) order the production of any document, exhibit, or other thing connected with the proceedings the production of which appears to the court to be necessary for the determination of the case:
+- (b) order that all necessary steps be taken to obtain from any military member who sat in the Court Martial at the trial of the appellant, or from the Judge at that trial, a report that—
+  - (i) sets out that person’s opinion on the case or on any point arising in the case; or
+  - (ii) contains a statement of any facts that the court considers to be in need of clarification because they appear to the court to be material for the purpose of the determination of the case:
+- (c) order any witnesses who would have been compellable witnesses at the trial to attend and be examined before the court, whether they were or were not called at the trial, or order the examination of any such witnesses to be conducted in the prescribed manner before any Judge of the court or before any other person appointed by the court for that purpose, and allow the admission of any depositions so taken as evidence before the court:
+- (d) receive the evidence, if tendered, of any witness (including the appellant) who is a competent but not compellable witness and, if the appellant makes an application for the purpose, of the spouse or civil union partner of the appellant in cases where the evidence of the spouse or civil union partner could not have been given at the trial except on such an application:
+- (e) where any question arising on the appeal involves prolonged examination of documents or accounts, or any scientific or local investigation, which cannot in the opinion of the court conveniently be conducted before the court, order the reference of the question in the prescribed manner for inquiry and report to a special commissioner appointed by the court, and act upon the report of any such commissioner so far as the court thinks fit to adopt it:
+- (f) appoint any person with special expert knowledge to act as an assessor to the court in any case where it appears to the court that such special knowledge is required for the proper determination of the case,—
 
-  Provided that the Court shall not make an order under this paragraph for the purpose of obtaining a report from a member of a court martial other than the President thereof unless it also makes such an order for the purpose of obtaining a report from the President or is satisfied that the obtaining of a report from him is impracticable or would involve undue delay:
+and may issue any warrants necessary for enforcing the orders or sentences of the court.
 
-- (c) Order any witnesses who would have been compellable witnesses at the trial to attend and be examined before the Court, whether they were or were not called at the trial, or order the examination of any such witnesses to be conducted in the prescribed manner before any Judge of the Court or before any other person appointed by the Court for that purpose, and allow the admission of any depositions so taken as evidence before the Court:
-- (d) Receive the evidence, if tendered, of any witness (including the appellant) who is a competent but not compellable witness and, if the appellant makes an application for the purpose, of the spouse or civil union partner of the appellant in cases where the evidence of the spouse or civil union partner could not have been given at the trial except on such an application:
-- (e) Where any question arising on the appeal involves prolonged examination of documents or accounts, or any scientific or local investigation, which cannot in the opinion of the Court conveniently be conducted before the Court, order the reference of the question in the prescribed manner for inquiry and report to a special commissioner appointed by the Court, and act upon the report of any such commissioner so far as the Court thinks fit to adopt it:
-- (f) Appoint any person with special expert knowledge to act as an assessor to the Court in any case where it appears to the Court that such special knowledge is required for the proper determination of the case,—
+(2) The court must not make an order under subsection (1)(b) for the purpose of obtaining a report from a military member of the Court Martial unless—
 
-and may issue any warrants necessary for enforcing the orders or sentences of the Court.
+- (a) it also makes an order for the purpose of obtaining a report from the Judge at the trial; or
+- (b) it is satisfied that obtaining a report from the Judge at the trial is impracticable or would involve undue delay.
 
-Courts Martial (Appeals) Act 1951, s 8(1) (UK)
+Courts-Martial (Appeals) Act 1951 s 8(1) (UK)
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (d) was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “spouse or civil union partner” for the words “husband or wife” in both places where they appear.
+- Section 11(1)(b): substituted, on 1 July 2009, by [section 21(1)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001841) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 11(1)(d): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 11(2): added, on 1 July 2009, by [section 21(2)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001841) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
 
 <a id="DLM283275"></a>
 
-#### 12 Right of appellant to present his case in writing
+#### 12 Right of appellant to present case in writing
 
-An appellant may, if he so desires, instead of presenting his case orally, present it in writing.
+(1) An appellant may, instead of having his or her case presented orally, have it presented in writing.
 
-Courts Martial (Appeals) Act 1951, s 9 (UK)
+(2) If subsection (1) applies, the court may deal with the appellant’s case by way of a hearing on the papers.
+
+<details><summary>Amendment history</summary>
+
+- Section 12: substituted, on 1 July 2009, by [section 22](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001842) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+
+</details>
 
 <a id="DLM283276"></a>
 
 #### 13 Legal aid to appellants
 
-(1) The Court may at any time assign to an appellant a solicitor and counsel, or counsel only, in any appeal or proceedings preliminary or incidental to an appeal in which, in the opinion of the Court, it appears desirable in the interests of justice that the appellant should have legal aid and that he has not sufficient means to enable him to obtain that aid.
-
-(2) If, on a question of granting an appellant legal aid under this section, there is a doubt whether it is desirable in the interests of justice that the appellant should have legal aid or whether he has sufficient means to enable him to obtain that aid, the doubt shall be resolved in favour of granting him legal aid.
-
-(3) Before a person is granted legal aid under this section he may be required to furnish a written statement in the prescribed form about matters relevant for determining whether his means are insufficient to enable him to obtain legal aid, and if a person in furnishing such a written statement as aforesaid (whether required so to do or not) knowingly makes any false statement or false representation he shall be liable on summary conviction to a fine not exceeding $200 or to imprisonment for a term not exceeding 4 months or to both.
-
-(4) The Registrar shall report to the Court or a Judge thereof any case in which it appears to him that, although no application has been made for the purpose, legal aid ought to be granted under this section to an appellant.
-
-Courts Martial (Appeals) Act 1951, s 10(1)-(4) (UK)
-
 <details><summary>Amendment history</summary>
 
-- In subsection (3) the sum of “$200” was substituted for “£100” by section [7](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964.
+- Section 13: repealed, on 1 July 2009, by [section 23](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001844) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM283278"></a>
 
 #### 14 Right of appellant to be present
 
-An appellant shall not be entitled to be present at the hearing of an appeal under this Act to the Court or at any proceedings preliminary or incidental to such an appeal except where rules of Court provide that he shall have the right to be present or the Court gives him leave to be present, and accordingly any power of the Court under this Act to pass a sentence may be exercised notwithstanding the absence of the appellant.
+An appellant shall not be entitled to be present at the hearing of an appeal under this Act to the court or at any proceedings preliminary or incidental to such an appeal except where rules of court provide that he shall have the right to be present or the court gives him leave to be present, and accordingly any power of the court under this Act to pass a sentence may be exercised notwithstanding the absence of the appellant.
 
-Courts Martial (Appeals) Act 1951, s 11 (UK)
+Courts-Martial (Appeals) Act 1951 s 11 (UK)
 
 <a id="DLM283279"></a>
 
 #### 15 Defence of appeals
 
-On an appeal under this Act to the Court against a conviction by a court martial under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062), it shall be the duty of the Chief of Defence Force to undertake the defence of the appeal.
+On an appeal under this Act to the court against a conviction by the Court Martial under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062), it shall be the duty of the Director of Military Prosecutions to undertake the defence of the appeal.
 
 <details><summary>Amendment history</summary>
 
-- Section 15 was substituted by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
-- Section 15 was amended, as from 1 April 1990, by section [105(1)](../1990/28-defence-act-1990.md#DLM206946) Defence Act 1990 (1990 No 28) by substituting the words “Chief of Defence Force” for the words “Defence Council”.
+- Section 15: substituted, on 1 December 1983, by [section 208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) of the Armed Forces Discipline Act 1971 (1971 No 53).
+- Section 15: amended, on 1 July 2009, by [section 24(a)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001845) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 15: amended, on 1 July 2009, by [section 24(b)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001845) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
 
@@ -602,32 +713,30 @@ On an appeal under this Act to the Court against a conviction by a court martial
 
 (1) On the hearing and determination of an appeal or any proceedings preliminary or incidental thereto under this Act no costs shall be allowed on either side.
 
-(2) The expenses of any solicitor or counsel assigned to an appellant under this Act, and the expenses of any witnesses attending on the order of the Court or examined in any proceedings incidental to the appeal, and of the appearance of an appellant on the hearing of his appeal or on any proceedings preliminary or incidental to the appeal, and all expenses of and incidental to any examination of witnesses conducted by any person appointed by the Court for the purpose, or any reference of a question to a special commissioner appointed by the Court, and the expenses of any person appointed as assessor to the Court shall be defrayed in the same manner as the expenses of a trial of a criminal case in the High Court.
+(2) The expenses of any solicitor or counsel assigned to an appellant under this Act, and the expenses of any witnesses attending on the order of the court or examined in any proceedings incidental to the appeal, and of the appearance of an appellant on the hearing of his appeal or on any proceedings preliminary or incidental to the appeal, and all expenses of and incidental to any examination of witnesses conducted by any person appointed by the court for the purpose, or any reference of a question to a special commissioner appointed by the court, and the expenses of any person appointed as assessor to the court shall be defrayed in the same manner as the expenses of a trial of a criminal case in the High Court.
 
 (3) *\[Repealed\]*
 
-1945 No 23 s 13; [1948 No 77](../1948/77-statutes-amendment-act-1948.md#DLM255043) s [9(2)](../1948/77-statutes-amendment-act-1948.md#DLM255057), [(3)](../1948/77-statutes-amendment-act-1948.md#DLM255057)
+1945 No 23 s 13; 1948 No 77 [s 9(2), (3)](../1948/77-statutes-amendment-act-1948.md#DLM255057)
 
 <details><summary>Amendment history</summary>
 
-- In subsection (2) the reference to the “High Court” was substituted, as from 1 April 1980, for a reference to the “Supreme Court” by section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979.
-- Subsection (3) was repealed, as from 28 July 1997, by section [5](../1997/39-courts-martial-appeals-amendment-act-1997.md#DLM409992) Courts Martial Appeals Amendment Act 1997 (1997 No 39).
+- Section 16(2): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 16(3): repealed, on 28 July 1997, by [section 5](../1997/39-courts-martial-appeals-amendment-act-1997.md#DLM409992) of the Courts Martial Appeals Amendment Act 1997 (1997 No 39).
 
 </details>
 
 <a id="DLM283285"></a>
 
-#### 17 Proceedings to be in open Court, unless it is necessary to clear the Court
+#### 17 Proceedings to be in open court, unless it is necessary to clear the court
 
-The proceedings of the Court shall be conducted in open Court, except when the Court is dealing with matters of procedure or is deliberating:
+The proceedings of the court shall be conducted in open court, except when the court is dealing with matters of procedure or is deliberating:
 
-Provided that the presiding Judge may cause the Court to be cleared of all persons or of any persons or classes of persons if he considers it necessary in the interests of national safety, or for the due administration of justice, or proper in the interests of public morals.
+provided that the presiding Judge may cause the court to be cleared of all persons or of any persons or classes of persons if he considers it necessary in the interests of national safety or for the due administration of justice or proper in the interests of public morals.
 
 1950 No 39 s 111; 1950 No 40 s 111
 
-<a id="DLM283286"></a>
-
-## Part Supplementary provisions as to appeals
+### Supplementary provisions as to appeals
 
 <a id="DLM283287"></a>
 
@@ -635,8 +744,7 @@ Provided that the presiding Judge may cause the Court to be cleared of all perso
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) proviso was amended by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971 by substituting the words “by a court martial is reviewed and the reviewing authority on that review” for the words “by an army or air force court martial is confirmed, and the authority who confirms the sentence” *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
-- Section 18 was repealed, as from 28 July 1997, by section [6](../1997/39-courts-martial-appeals-amendment-act-1997.md#DLM409993) Courts Martial Appeals Amendment Act 1997 (1997 No 39).
+- Section 18: repealed, on 28 July 1997, by [section 6](../1997/39-courts-martial-appeals-amendment-act-1997.md#DLM409993) of the Courts Martial Appeals Amendment Act 1997 (1997 No 39).
 
 </details>
 
@@ -646,22 +754,27 @@ Provided that the presiding Judge may cause the Court to be cleared of all perso
 
 #### 19 Court may make an order for the payment of compensation or restitution of property
 
-(1) On hearing an appeal under this Act, the Court may in the appropriate case order the appellant to pay compensation under section [86](../1971/53-armed-forces-discipline-act-1971.md#DLM403020), or to make restitution of property under section [87](../1971/53-armed-forces-discipline-act-1971.md#DLM403024) (with or without compensation under subsection [(3)](../1971/53-armed-forces-discipline-act-1971.md#DLM403024) of that section), of the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062), or both to pay compensation and to make restitution, in the same manner and to the same extent as a court martial, notwithstanding that the court martial which tried the appellant made no such order.
+(1) On hearing an appeal under this Act, the court may in the appropriate case order the appellant to pay compensation under [section 86](../1971/53-armed-forces-discipline-act-1971.md#DLM403020), or to make restitution of property under [section 87](../1971/53-armed-forces-discipline-act-1971.md#DLM403024) (with or without compensation under subsection (3) of that section), of the Armed Forces Discipline Act 1971, or both to pay compensation and to make restitution, in the same manner and to the same extent as the Court Martial, notwithstanding that the Court Martial made no such order.
 
-(2) Where a court martial has made an order under section [86](../1971/53-armed-forces-discipline-act-1971.md#DLM403020) or section [87](../1971/53-armed-forces-discipline-act-1971.md#DLM403024) of the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) and a reviewing authority has approved or varied the order or has not yet reviewed the order, or where a reviewing authority has made an order under subsection [(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM403684) of section 160 of the said [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062), the Court may, on hearing an appeal against any such order,—
+(2) Where the Court Martial has made an order under [section 86](../1971/53-armed-forces-discipline-act-1971.md#DLM403020) or [section 87](../1971/53-armed-forces-discipline-act-1971.md#DLM403024) of the Armed Forces Discipline Act 1971, the court may, on hearing an appeal against any such order,—
 
-- (a) Confirm the order; or
-- (b) Quash the order; or
-- (c) In the case of an order requiring the payment of compensation, vary the order by requiring a reduced amount of compensation to be paid, or by requiring an increased amount of compensation to be paid (not exceeding the limit imposed by the said section [86](../1971/53-armed-forces-discipline-act-1971.md#DLM403020)), in which case the order as varied shall take effect accordingly; or
-- (d) In the case of an order requiring restitution of property to be made, vary the order by requiring property additional to or different from that specified in the order to be restored to the person who appears to the authority to be entitled to it, or, if the Court thinks that the person to whom property is to be restored by an order is not entitled to the whole of it, vary the order by excluding the part to which he does not appear to be entitled; and the order as varied shall take effect accordingly.
+- (a) confirm the order; or
+- (b) quash the order; or
+- (c) in the case of an order requiring the payment of compensation, vary the order by requiring a reduced amount of compensation to be paid, or by requiring an increased amount of compensation to be paid (not exceeding the limit imposed by the said [section 86](../1971/53-armed-forces-discipline-act-1971.md#DLM403020)), in which case the order as varied shall take effect accordingly; or
+- (d) in the case of an order requiring restitution of property to be made, vary the order by requiring property additional to or different from that specified in the order to be restored to the person who appears to be entitled to it, or, if the court thinks that the person to whom property is to be restored by an order is not entitled to the whole of it, vary the order by excluding the part to which he does not appear to be entitled; and the order as varied shall take effect accordingly.
 
 (3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended by section 3(1) Courts Martial Appeals Amendment Act 1980.
-- Subsection (3) was repealed by section 3(2) Courts Martial Appeals Amendment Act 1980.
-- Section 19 was substituted by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
+- Section 19: substituted, on 1 December 1983, by [section 208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) of the Armed Forces Discipline Act 1971 (1971 No 53).
+- Section 19(1): amended, on 1 July 2009, by [section 25(1)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001846) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 19(1): amended, on 1 July 2009, by [section 25(2)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001846) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 19(1): amended, on 1 December 1983, by section 3(1) of the Courts Martial Appeals Amendment Act 1980 (1980 No 38).
+- Section 19(2): amended, on 1 July 2009, by [section 25(1)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001846) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 19(2): amended, on 1 July 2009, by [section 25(3)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001846) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 19(2)(d): amended, on 1 July 2009, by [section 25(4)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001846) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 19(3): repealed, on 1 December 1983, by section 3(2) of the Courts Martial Appeals Amendment Act 1980 (1980 No 38).
 
 </details>
 
@@ -669,39 +782,120 @@ Provided that the presiding Judge may cause the Court to be cleared of all perso
 
 #### 19A Suspension of compensation and restitution orders, etc
 
-(1) Where the Court makes an order for compensation under section [86](../1971/53-armed-forces-discipline-act-1971.md#DLM403020) of the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062), or an order for restitution under section [87](../1971/53-armed-forces-discipline-act-1971.md#DLM403024) of that Act (with or without compensation under subsection [(3)](../1971/53-armed-forces-discipline-act-1971.md#DLM403024) of that section), that order shall be suspended to such extent as may be prescribed by rules of Court pending—
+(1) Where the court makes an order for compensation under [section 86](../1971/53-armed-forces-discipline-act-1971.md#DLM403020) of the Armed Forces Discipline Act 1971, or an order for restitution under [section 87](../1971/53-armed-forces-discipline-act-1971.md#DLM403024) of that Act (with or without compensation under subsection (3) of that section), that order shall be suspended to such extent as may be prescribed by rules of court pending—
 
-- (a) The completion of such proceedings; or
-- (b) The expiration of such period; or
-- (c) The giving of such consent; or
-- (d) The occurrence of such event or circumstance—
+- (a) the completion of such proceedings; or
+- (b) the expiration of such period; or
+- (c) the giving of such consent; or
+- (d) the occurrence of such event or circumstance—
 
 as may be so prescribed.
 
 (2) Where the operation of any such order is so suspended, it shall not take effect if the conviction is quashed on appeal.
 
-(3) Rules of Court may be made—
+(3) Rules of court may be made—
 
-- (a) Specifying any matter referred to in subsection [(1)](#DLM283294) of this section in relation to the suspension of orders for compensation; and providing for the retention of deductions from pay made pursuant to any order for compensation while the order is suspended; and
-- (b) Specifying any matter referred to in subsection [(1)](#DLM283294) of this section in relation to the suspension of orders for restitution; and providing for the retention and safe custody of any property to which any order for restitution applies while the order is suspended.
+- (a) specifying any matter referred to in subsection (1) in relation to the suspension of orders for compensation; and providing for the retention of deductions from pay made pursuant to any order for compensation while the order is suspended; and
+- (b) specifying any matter referred to in subsection (1) in relation to the suspension of orders for restitution; and providing for the retention and safe custody of any property to which any order for restitution applies while the order is suspended.
 
 <details><summary>Amendment history</summary>
 
-- Section 19A was inserted by section 4 Courts Martial Appeals Amendment Act 1980.
+- Section 19A: inserted, on 1 December 1983, by section 4 of the Courts Martial Appeals Amendment Act 1980 (1980 No 38).
 
 </details>
 
 <a id="DLM283296"></a>
 
-#### 20 Person not to be tried again where conviction is quashed
+#### 20 Person not to be tried again if conviction quashed
 
-Except as provided in subsection [(2)](#DLM283241) of section 8 of this Act where the conviction of a person by court martial for an offence has been quashed under this Act, he shall not be liable to be tried again for that offence by a court martial or by any other Court.
+(1) A person whose conviction by the Court Martial for an offence has been quashed under this Act is not liable to be tried again for that offence by the Court Martial or by any other court.
 
-Courts Martial (Appeals) Act 1951, s 16 (UK)
+(2) Subsection (1) is subject to [section 9A(3)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001826).
 
 <details><summary>Amendment history</summary>
 
-- Section 20 was amended by section 3 Courts Martial Appeals Amendment Act 1959 by inserting the words “Except as provided in subsection (2) of section 8 of this Act”.
+- Section 20: substituted, on 1 July 2009, by [section 26](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001847) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+
+</details>
+
+<a id="DLM2094614"></a>
+
+#### 20A Judge may grant bail pending appeal
+
+(1) On an appeal under [section 9(1)](#DLM283242), the appellant—
+
+- (a) is not entitled to bail as of right; and
+- (b) may not go at large without bail.
+
+(2) A Judge of the court may, on an application for bail by the appellant,—
+
+- (a) grant bail to the appellant:
+- (b) impose any conditions of bail that the Judge thinks fit.
+
+(3) In determining whether to grant bail under this section, the Judge—
+
+- (a) must take into account all of the following considerations:
+  - (i) the seriousness of the offence:
+  - (ii) whether there are urgent and exceptional circumstances that favour the granting of bail:
+  - (iii) the effect on service discipline of releasing the person on bail; and
+- (b) may take into account the considerations set out in [section 14(3)](../2000/38-bail-act-2000.md#DLM68919) of the Bail Act 2000; and
+- (c) must not grant bail unless satisfied on the balance of probabilities that it would be in the interests of justice in the particular case to do so.
+
+(4) The onus is on the appellant to show cause why bail should be granted.
+
+<details><summary>Amendment history</summary>
+
+- Section 20A: inserted, on 1 July 2009, by [section 27](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001849) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+
+</details>
+
+<a id="DLM2094615"></a>
+
+#### 20B Issue of warrant to arrest appellant absconding or breaching bail condition
+
+(1) A Judge may issue a warrant in the prescribed form for the arrest of an appellant who has been released on bail under [section 20A](#DLM2094614) if—
+
+- (a) the Judge is satisfied by evidence on oath that—
+  - (i) the appellant has absconded or is about to abscond for the purpose of evading justice; or
+  - (ii) the appellant has contravened or failed to comply with any condition of bail; or
+- (b) the appellant does not attend personally at the time and place specified in the grant of bail.
+
+(2) The warrant—
+
+- (a) must be directed to every provost officer and every constable; and
+- (b) may be executed by—
+  - (i) a provost officer:
+  - (ii) a person lawfully exercising authority under or on behalf of a provost officer:
+  - (iii) a constable.
+
+(3) For the purpose of executing the warrant, a person referred to in subsection (2)(b) may, at any time, enter on to any premises, by force if necessary, if he or she has reasonable grounds to believe that the appellant against whom it is issued is on those premises.
+
+(4) The person executing the warrant—
+
+- (a) must have the warrant with him or her; and
+- (b) must produce it on initial entry and, if requested, at any subsequent time; and
+- (c) must, if he or she is not in uniform, produce evidence that he or she is one of the persons referred to in subsection (2)(b).
+
+<details><summary>Amendment history</summary>
+
+- Section 20B: inserted, on 1 July 2009, by [section 27](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001849) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+
+</details>
+
+<a id="DLM2094616"></a>
+
+#### 20C Appellant arrested under warrant for absconding or breaching bail condition must be brought before Judge
+
+(1) An appellant who is arrested under a warrant issued under [section 20B](#DLM2094615) must be brought before a Judge as soon as possible.
+
+(2) The Judge must reconsider the question of bail if satisfied that the appellant—
+
+- (a) had absconded or was about to abscond; or
+- (b) has contravened or failed to comply with any condition of bail.
+
+<details><summary>Amendment history</summary>
+
+- Section 20C: inserted, on 1 July 2009, by [section 27](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001849) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
 
@@ -711,28 +905,28 @@ Courts Martial (Appeals) Act 1951, s 16 (UK)
 
 Provision may be made—
 
-- (a) By orders made by the Chief of Defence Force; or
-- (b) By regulations made under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848)—
+- (a) by orders made by the Chief of Defence Force; or
+- (b) by regulations made under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848)—
 
-as to the manner in which an appellant, when in custody, is to be taken to, kept in custody at, and brought back from any place at which he is entitled to be present for the purposes of this Act or to any place to which the Court, or any Judge of the Court, may order him to be taken for the purpose of any proceedings of the Court.
+as to the manner in which an appellant, when in custody, is to be taken to, kept in custody at, and brought back from any place at which he is entitled to be present for the purposes of this Act or to any place to which the court, or any Judge of the court, may order him to be taken for the purpose of any proceedings of the court.
 
 <details><summary>Amendment history</summary>
 
-- Section 21 was substituted, as from 1 December 1983 by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
-- Section 21 was amended, as from 1 April 1990, by section [105(1)](../1990/28-defence-act-1990.md#DLM206946) Defence Act 1990 (1990 No 28) by substituting the words “Chief of Defence Force” for the words “Defence Council”.
-- Paragraph (b) was amended, as from 1 June 2005, by section [206](../2004/50-corrections-act-2004.md#DLM297136) Corrections Act 2004 (2004 No 50) by substituting the expression “Corrections Act 2004” for the expression “Penal Institutions Act 1954”. *See* clause [2](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315413) [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+- Section 21: substituted, on 1 December 1983, by [section 208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) of the Armed Forces Discipline Act 1971 (1971 No 53).
+- Section 21(a): amended, on 1 April 1990, by [section 105(1)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
+- Section 21(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
 </details>
 
 <a id="DLM283402"></a>
 
-#### 22 Furnishing, on appeal, of documents relating to trial
+#### 22 Furnishing, on appeal, documents relating to trial
 
-In the case of every appeal, or application for leave to appeal, under this Act to the Court against a conviction by a court martial under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062), it shall be the duty of the Judge Advocate General of the Armed Forces to supply to the Registrar, in accordance with rules of Court, the record of the proceedings of the court martial, together with the record of the review (if any) of those proceedings by the appropriate reviewing authority.
+In every appeal under [section 7](#DLM283240) or [9](#DLM283242), it is the duty of the Judge Advocate General to supply to the Registrar, in accordance with the rules of the court, the record of the proceedings of the Court Martial.
 
 <details><summary>Amendment history</summary>
 
-- Section 22 was substituted by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
+- Section 22: substituted, on 1 July 2009, by [section 28](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001853) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
 
@@ -740,68 +934,103 @@ In the case of every appeal, or application for leave to appeal, under this Act 
 
 #### 23 Duties of Registrar with respect to appeals, etc
 
-(1) The Registrar shall take all necessary steps for obtaining the determination of an appeal or application under this Act, and shall obtain and lay before the Court in proper form all documents, exhibits, and other things relating to the proceedings in the court martial before which the appellant or applicant was tried which appear necessary for the proper determination of the appeal or application.
+(1) The Registrar shall take all necessary steps for obtaining the determination of an appeal or application under this Act, and shall obtain and lay before the court in proper form all documents, exhibits, and other things relating to the proceedings in the Court Martial which appear necessary for the proper determination of the appeal or application.
 
-(2) The Registrar shall furnish the necessary forms and instructions relating to applications for leave to appeal under this Act to any person who demands them, to persons in charge of places where persons sentenced by court martial may lawfully be confined for the purpose of serving their sentences, and to such other persons as he thinks fit; and every person in charge of such a place aforesaid shall cause the forms and instructions to be placed at the disposal of persons confined in that place who desire to make application for leave to appeal under this Act.
+(2) The Registrar shall furnish the necessary forms and instructions relating to applications for leave to appeal under this Act to any person who demands them, to persons in charge of places where persons sentenced by the Court Martial may lawfully be confined for the purpose of serving their sentences, and to such other persons as he thinks fit; and every person in charge of such a place as aforesaid shall cause the forms and instructions to be placed at the disposal of persons confined in that place who desire to make application for leave to appeal under this Act.
 
-Courts Martial (Appeals) Act 1951, s 19 (UK)
-
-<a id="DLM283405"></a>
-
-## Part Special references to the Court
-
-<a id="DLM283406"></a>
-
-#### 24 Special references to the Court
-
-If, in the case of the conviction of a person by a court martial,—
-
-- (a) It appears to the Judge Advocate General of the Armed Forces that the finding of the court martial involves a point of law of exceptional importance which in his opinion should be determined by the Court; or
-- (b) It appears to the Minister, upon consideration of matters appearing to him not to have been brought to the notice of the court martial at the trial, to be expedient that the finding of the court martial should be considered or reconsidered by the Court,—
-
-the Judge Advocate General or the Minister, as the case may be, may refer the finding to the Court, and a reference under this section shall, for the purposes of the foregoing provisions of this Act, be treated as an appeal by the person convicted against his conviction.
-
-Courts Martial (Appeals) Act 1951, s 20 (UK)
+Courts-Martial (Appeals) Act 1951 s 19 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (a) was amended by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971 by substituting the words “Judge Advocate General of the Armed Forces” for the words “Judge Advocate of the Fleet or to the Judge Advocate General of the Army or Air Force”.
-- Section 24 was amended by section [208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) Armed Forces Discipline Act 1971 by substituting the words “the Judge Advocate General or the Minister, as the case may be” for the words “the Judge Advocate of the Fleet, the Judge Advocate General, or the Minister, as the case may be”. *See* [SR 1983/232](../../../secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md#DLM90840).
+- Section 23(1): amended, on 1 July 2009, by [section 29(1)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001855) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 23(2): amended, on 1 July 2009, by [section 29(2)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001855) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
 
-<a id="DLM283409"></a>
+### Special references to the court
 
-## Part Miscellaneous
+<a id="DLM283406"></a>
 
-<a id="DLM283410"></a>
+#### 24 Special references to court
 
-#### 25 Exercise of certain powers of the Court by a Judge thereof
+(1) The Judge Advocate General may refer to the court a finding made, a conviction entered, or a sentence passed in any proceedings in the Court Martial if the Judge Advocate General thinks that it is in the interests of justice or discipline to do so.
 
-The powers of the Court under this Act—
+(2) The Minister may refer to the court a finding made in any proceedings in the Court Martial if the Minister thinks that the court should consider or reconsider that finding because of matters that the Minister considers have not been brought to the notice of the Court Martial.
 
-- (a) To give leave to appeal:
-- (b) To extend the period within which an application for leave to appeal must be lodged:
-- (c) To grant an appellant legal aid:
-- (d) To allow an appellant to be present at any proceedings under this Act—
+(3) A referral under this section must, for the purposes of this Act, be treated as an appeal against conviction by the person convicted.
 
-may be exercised by any Judge of the Court in the same manner as they may be exercised by the Court, and subject to the same provisions; but, if the Judge refuses an application on the part of an appellant to exercise in his favour any of the powers mentioned in this section, the appellant, upon making a requisition in that behalf within the prescribed period and in the prescribed form and manner, shall be entitled to have the application determined by the Court as duly constituted for the hearing and determination of appeals under this Act.
-
-Courts Martial (Appeals) Act 1951, s 21 (UK)
-
-<a id="DLM283411"></a>
-
-#### 26 Rules of Court
-
-(1) Rules of Court may be made in the manner provided by the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) for regulating the procedure and practice to be followed in the Court.
-
-(2) Rules of Court made for the purposes of any provision of this Act may make different provision in relation to different classes of cases and may provide for any incidental or supplementary matters for which it appears to be necessary or expedient for the purposes of that provision to provide.
-
-Courts Martial (Appeals) Act 1951, s 22 (UK)
+(4) In this section, **finding** includes a judgment, decree, order, direction, or determination.
 
 <details><summary>Amendment history</summary>
 
-- In subsection (1) the Judicature Act 1908 was substituted for the Judicature Amendment Act 1930 which was repealed by section 12(1) Judicature Amendment Act (No 2) 1985. Section 4 of that Act substituted new sections 51-54 in the 1908 Act covering the making of Rules of Court.
+- Section 24: substituted, on 1 July 2009, by [section 30](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001856) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+
+</details>
+
+<a id="DLM2094631"></a>
+
+#### 24A Person concerned must be informed of reference and may comment
+
+(1) The Registrar must, as soon as practicable after receiving a reference from the Judge Advocate General or the Minister under [section 24](#DLM283406), send to the person who is the subject of the reference—
+
+- (a) a copy of the reference; and
+- (b) a notice, in the prescribed form, that—
+  - (i) asks for the person’s written views on the finding, conviction, or sentence concerned to be sent to the Registrar within the prescribed period; and
+  - (ii) asks for the person’s written advice as to whether he or she wants to be legally represented at an oral hearing of the matter to be sent to the Registrar within the prescribed period; and
+  - (iii) advises him or her of the effect of subsection (2).
+
+(2) The court may deal with a reference from the Judge Advocate General or the Minister by way of a hearing on the papers if the person who is sent a notice under subsection (1)—
+
+- (a) indicates that he or she does not want to be legally represented at an oral hearing of the matter; or
+- (b) otherwise indicates that he or she does not require an oral hearing of the matter; or
+- (c) does not provide written advice under subsection (1)(b)(ii) within the prescribed period.
+
+(3) In this section, **prescribed period** means a period of 21 days commencing on the day after the day that the notice under subsection (1)(b) is sent.
+
+<details><summary>Amendment history</summary>
+
+- Section 24A: inserted, on 1 July 2009, by [section 30](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001856) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+
+</details>
+
+### Miscellaneous
+
+<a id="DLM283410"></a>
+
+#### 25 Exercise of certain court powers by 1 Judge
+
+(1) A Judge of the court may exercise any of the following powers of the court under this Act in the same manner, and subject to the same provisions, as they may be exercised by the court:
+
+- (a) to give leave to appeal against a ruling under [section 7](#DLM283240):
+- (b) to extend the period within which an application for leave to appeal against a ruling under [section 7](#DLM283240) must be lodged:
+- (c) to allow an appellant to be present at any proceedings under this Act.
+
+(2) However, if the Judge refuses an application for the exercise of any of the powers specified in subsection (1), the appellant or the Director of Military Prosecutions, on making a request to the court, is entitled to have the application determined by the court as duly constituted for the hearing and determination of appeals under this Act.
+
+(3) A request under subsection (2) must be made—
+
+- (a) within the prescribed period; and
+- (b) in the prescribed form and manner.
+
+<details><summary>Amendment history</summary>
+
+- Section 25: substituted, on 1 July 2009, by [section 31](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001861) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+
+</details>
+
+<a id="DLM283411"></a>
+
+#### 26 Rules of court
+
+(1) Rules of court may be made in the manner provided by the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) for regulating the procedure and practice to be followed in the court.
+
+(2) Rules of court made for the purposes of any provision of this Act may make different provision in relation to different classes of cases and may provide for any incidental or supplementary matters for which it appears to be necessary or expedient for the purposes of that provision to provide.
+
+Courts-Martial (Appeals) Act 1951 s 22 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 26(1): amended, on 1 July 2009, by [section 32](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001863) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
 
@@ -811,14 +1040,20 @@ Courts Martial (Appeals) Act 1951, s 22 (UK)
 
 The Governor-General may from time to time, by Order in Council, make regulations, not inconsistent with this Act, for all or any of the following purposes:
 
-- (a) Providing for the payment of such fees, allowances, and expenses as may be fixed or determined by or in accordance with the regulations to the following persons (other than members of the regular forces):
-  - (i) A person appointed under section [3(1)(b)](#DLM283228) to be a Judge of the Courts Martial Appeal Court:
-  - (ii) Solicitors or counsel assigned to an appellant under this Act:
-- (b) Prescribing the fees, allowances, and expenses payable to witnesses, and other expenses referred to in subsection [(2)](#DLM283282) of section 16.
+- (a) providing for the payment of such fees, allowances, and expenses as may be fixed or determined by or in accordance with the regulations to the following persons (other than members of the regular forces):
+  - (i) *\[Repealed\]*
+  - (ii) a person appointed by the court under [section 11(1)(c)](#DLM283273) to conduct the examination of a witness:
+  - (iii) a person appointed by the court under [section 11(1)(e)](#DLM283273) to inquire into, and report on, a question arising on an appeal:
+  - (iv) a person appointed by the court under [section 11(1)(f)](#DLM283273) to be an assessor:
+- (b) prescribing the fees, allowances, and expenses payable to witnesses, and other expenses referred to in subsection (2) of [section 16](#DLM283282).
 
 <details><summary>Amendment history</summary>
 
-- Section 26A was inserted, as from 28 July 1997, by section [7](../1997/39-courts-martial-appeals-amendment-act-1997.md#DLM409994) Courts Martial Appeals Amendment Act 1997 (1997 No 39).
+- Section 26A: inserted, on 28 July 1997, by [section 7](../1997/39-courts-martial-appeals-amendment-act-1997.md#DLM409994) of the Courts Martial Appeals Amendment Act 1997 (1997 No 39).
+- Section 26A(a)(i): repealed, on 1 July 2009, by [section 33(1)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001864) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 26A(a)(ii): substituted, on 1 July 2009, by [section 33(2)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001864) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 26A(a)(iii): added, on 1 July 2009, by [section 33(2)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001864) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 26A(a)(iv): added, on 1 July 2009, by [section 33(2)](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001864) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
 
@@ -826,6 +1061,85 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 27 Saving for prerogative of mercy
 
-Nothing in this Act shall affect Her Majesty's Royal prerogative of mercy.
+Nothing in this Act shall affect Her Majesty’s Royal prerogative of mercy.
 
-Courts Martial (Appeals) Act 1951, s 27 (UK)
+Courts-Martial (Appeals) Act 1951 s 27 (UK)
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Court Martial Appeals Act 1953. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Court Martial Appeals Amendment Act 2007](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001800) (2007 No 99)
+
+Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
+
+Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004.md#DLM297136)
+
+[Courts Martial Appeals Amendment Act 2004](../2004/41-courts-martial-appeals-amendment-act-2004.md#DLM293773) (2004 No 41)
+
+Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115): [section 49(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224531)
+
+[Courts Martial Appeals Amendment Act 2003](../2003/68-courts-martial-appeals-amendment-act-2003.md#DLM216580) (2003 No 68)
+
+Supreme Court Act 2003 (2003 No 53): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
+
+Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
+
+[Courts Martial Appeals Amendment Act 1997](../1997/39-courts-martial-appeals-amendment-act-1997.md#DLM409983) (1997 No 39)
+
+Defence Act 1990 (1990 No 28): [section 105(1)](../1990/28-defence-act-1990.md#DLM206946)
+
+Armed Forces Discipline Amendment Act 1988 (1988 No 89): section 22
+
+State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+Courts Martial Appeals Amendment Act 1985 (1985 No 200)
+
+Courts Martial Appeals Amendment Act 1980 (1980 No 38)
+
+Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
+
+Armed Forces Discipline Act 1971 (1971 No 53): [section 208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242)
+
+Courts Martial Appeals Act Commencement Order 1955 (SR 1955/41)
