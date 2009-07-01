@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2008-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2008
+**Version as at:** 1 July 2009
 
 **Assent:** 26 June 1975
 
@@ -1073,7 +1073,7 @@ Section [13](#DLM431123)
 - The Maori Heritage Council
 - The Maori Purposes Fund Board
 - Maori Television Service and every subsidiary of the Maori Television Service (if any)
-- The Maori Trustee
+- The Māori Trustee
 - Maritime New Zealand
 - The Medicines Classification Committee
 - The Medicines Review Committee
@@ -1284,6 +1284,8 @@ Section [13](#DLM431123)
 - The Maori Education Foundation: this item was omitted, as from 1 January 2003, by clause [4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
 - Maori Heritage Council: this item was inserted, as from 1 July 1993, by section [118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) Historic Places Act 1993 (1993 No 38).
 - Maori Television Service and every subsidiary of the Maori Television Service (if any): this item was inserted, as from 8 May 2003, by section 57 Maori Television Service (Te Aratuku Whakaata Irirangi Maori) Act 2003 (2003 No 21).
+- Schedule 1 Part 2 The Maori Trustee: repealed, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Schedule 1 Part 2 The Māori Trustee: inserted, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Marginal Lands Boards: this item was omitted, as from 1 April 1987, by section [24(3)(d)](../1987/8-official-information-amendment-act-1987.md#DLM101352) Official Information Amendment Act 1987 (1987 No 8).
 - Maritime New Zealand: this item was inserted, as from 1 July 2005, by section [11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) Maritime Transport Amendment Act 2004 (2004 No 98). *See* sections [11](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) and [12](../2004/98-maritime-transport-amendment-act-2004.md#DLM322601) of that Act as to the transitional provisions.
 - Maritime Safety Authority of New Zealand: this item was inserted, as from 20 August 1993, by section 20(1) Maritime Transport Act 1993 (1993 No 89).
@@ -1599,13 +1601,15 @@ Section [33(1)](#DLM431202)
 
 ### 1 General
 
-This is an eprint of the Ombudsmen Act 1975. It incorporates all the amendments to the Act as at 1 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Ombudsmen Act 1975. It incorporates all the amendments to the Act as at 1 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
 Walking Access Act 2008 (2008 No 101): [section 82](../2008/101-walking-access-act-2008.md#DLM1244216)
 
