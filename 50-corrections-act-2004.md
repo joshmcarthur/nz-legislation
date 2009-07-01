@@ -9,19 +9,19 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2009-04-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 April 2009
+**Version as at:** 1 July 2009
 
 **Assent:** 3 June 2004
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 2
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Department of Corrections.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Parliament of New Zealand enacts as follows:
+This Act is administered by the Department of Corrections.
 
 <a id="DLM294852"></a>
 
@@ -45,8 +45,10 @@ This Act is the Corrections Act 2004.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 8 July 2004, by [section 14(1)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67) by inserting “182A to 182E and sections” after “(except sections”.
-- Subsection (1A) was inserted, as from 8 July 2004, by [section 14(2)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 2(1): Corrections Act 2004 (except sections 182A–182E, 200–203) brought into force, on 1 June 2005, by the [Corrections Act Commencement Order 2005](../../../secondary-legislation/pco-drafted/2005/52-corrections-act-commencement-order-2005.md#DLM315408) (SR 2005/52).
+- Section 2(1A): sections 182A–182E brought into force, on 7 July 2004, by the [Parole (Extended Supervision) Amendment Act 2004](67-parole-extended-supervision-amendment-act-2004.md#DLM304060) (2004 No 67).
+- Section 2(1): amended, on 7 July 2004, by [section 14(1)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 2(1A): inserted, on 7 July 2004, by [section 14(2)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 
 </details>
 
@@ -56,15 +58,15 @@ This Act is the Corrections Act 2004.
 
 (1) In this Act, unless the context otherwise requires,—
 
-**attendance for judicial purposes**, in relation to any person, includes the attendance of that person, whether as a party or as a witness, before any of the following tribunals
+**attendance for judicial purposes**, in relation to any person, includes the attendance of that person, whether as a party or as a witness, before any of the following tribunals:
 
 - (a) any court of justice:
 - (b) the House of Representatives or any Committee of that House:
-- (c) any arbitrator or umpire, or any person or body of persons authorised by law to make an inquiry and take, evidence on oath:
+- (c) any arbitrator or umpire, or any person or body of persons authorised by law to make an inquiry and take evidence on oath:
 - (d) any legal tribunal by which any legal right or liability can be established:
 - (e) any person acting as a court or tribunal having the power to hold a judicial proceeding:
 - (f) any family group conference within the meaning of [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989:
-- (g) any court-martial under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062):
+- (g) *\[Repealed\]*
 - (h) any other person or body of persons the proceedings, or any part of the proceedings, of whom or of which are deemed to be a judicial proceeding for the purposes of [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961 (which relates to perjury)
 
 **authorised property** means any property that is—
@@ -92,7 +94,7 @@ This Act is the Corrections Act 2004.
 **corrections prison**—
 
 - (a) includes a prison operated by the department (including a temporary prison) and a contract prison; but
-- (b) does not include a police jail
+- (b) does not include a Police jail
 
 **correspondence**—
 
@@ -136,7 +138,7 @@ This Act is the Corrections Act 2004.
 
 **enforcement officer**—
 
-- (a) means a person who is a member of the police, or who—
+- (a) means a person who is a constable, or who—
   - (i) is an officer or employee of the Public Service (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988) or a local authority; and
   - (ii) is acting in the course of his or her official duties (being duties consisting of or including the detection, investigation, or prosecution of offences); but
 - (b) does not include an officer (as defined in this subsection)
@@ -144,12 +146,12 @@ This Act is the Corrections Act 2004.
 **escort duty**—
 
 - (a) means the transport of persons in custody—
-  - (i) to or from a prison or police station; or
+  - (i) to or from a prison or Police station; or
   - (ii) to or from any place at which their attendance is or has been required for judicial purposes; or
   - (iii) to or from a residence (within the meaning of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)); or
   - (iv) in connection with any temporary removal from custody under [section 62](#DLM295478); or
   - (v) for the purposes of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); and
-- (b) includes their custody, control, and supervision during that transport, and any custody, control, and supervision while they are at any place to or from which they are transported (other than a prison or police station) that is incidental to that transport
+- (b) includes their custody, control, and supervision during that transport, and any custody, control, and supervision while they are at any place to or from which they are transported (other than a prison or Police station) that is incidental to that transport
 
 **escort services** means the provision of persons to undertake escort duties
 
@@ -158,12 +160,6 @@ This Act is the Corrections Act 2004.
 - (a) any person to whom the person is related; and
 - (b) the person's spouse, civil union partner, or de facto partner; and
 - (c) the person's family group
-
-<details><summary>Amendment history</summary>
-
-- family: paragraph (b) of this definition was substituted, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3).
-
-</details>
 
 **family group**, in relation to any person, means a family group or extended family—
 
@@ -178,7 +174,7 @@ This Act is the Corrections Act 2004.
 
 **hearing adjudicator** means a person designated as a hearing adjudicator under [section 15](#DLM295413)
 
-**Independent Police Conduct Authority** includes any employee of the Authority.
+**Independent Police Conduct Authority** includes any employee of the Authority
 
 **inspector of corrections** or **inspector** means a person appointed as an inspector of corrections under [section 28](#DLM295430)
 
@@ -187,7 +183,7 @@ This Act is the Corrections Act 2004.
 **legal adviser**—
 
 - (a) means a lawyer (within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938)) who represents a prisoner; and
-- (b) includes, in relation to any member of the armed forces detained in a prison, any other member of the armed forces responsible for representing that member at a court-martial or other proceedings
+- (b) includes, in relation to any member of the armed forces detained in a prison, any other member of the armed forces responsible for representing that member in the Court Martial or other proceedings
 
 **mail** means any letter, package, parcel, or postcard sent or delivered to or by a prisoner
 
@@ -215,8 +211,8 @@ This Act is the Corrections Act 2004.
   - (i) the manager of a prison:
   - (ii) any person appointed or engaged under [section 11](#DLM295408) to provide custodial services in respect of a prison:
   - (iii) any person appointed under [section 17(1)](#DLM295415):
-  - (iv) any person appointed or engaged under [section 17(2)](#DLM295415) to carry out the obligations of a security contractor under a contract to undertake escort duties or courtroom custodial duties, or both, but only while that person is carrying out functions set out in [section 18(1)](#DLM295416) or the powers and functions referred to in [section 18(2)](#DLM295416):
-  - (v) any employee of the department who the chief executive designates to carry out the powers and functions of an officer in respect of 1 or more prisons
+  - (iv) any person appointed or engaged under [section 17(2)](#DLM295415) to carry out the obligations of a security contractor under a contract to undertake escort duties or courtroom custodial duties, or both, but only while that person is carrying out functions set out in [section 18(1)](#DLM295416) or the powers and functions referred to in section 18(2):
+  - (v) any employee of the department who the chief executive designates to carry out the powers and functions of an officer in respect of 1 or more prisons:
   - (vi) in respect of any provision, any employee of the department whom the chief executive designates to carry out the powers and functions of an officer under that provision in respect of 1 or more prisons; but
 - (b) does not include any employee or independent contractor appointed or engaged to provide non-custodial services in respect of any prison or any prisoner
 
@@ -242,9 +238,9 @@ This Act is the Corrections Act 2004.
 - (b) a person who is subject to a community-based sentence:
 - (c) a person who is subject to a sentence of home detention:
 - (d) a person who is serving a sentence of imprisonment on home detention:
-- (e) a person who is subject to conditions under the Parole Act 2002 or under [section 80N](../2002/9-sentencing-act-2002.md#DLM136414) or [93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002
+- (e) a person who is subject to conditions under the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) or under [section 80N](../2002/9-sentencing-act-2002.md#DLM136414) or [93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002
 
-**police jail** means a prison established or deemed to be established as a police jail under [section 32(l)(b)](#DLM295436)
+**Police jail** means a prison established or deemed to be established as a Police jail under [section 32(1)(b)](#DLM295436)
 
 **prescribed** means prescribed by this Act or by any regulations made under this Act
 
@@ -366,25 +362,25 @@ This Act is the Corrections Act 2004.
 - (b) his or her training, skills, qualifications, or work experience; and
 - (c) other relevant experience.
 
-1954 No 51 s 2; SR 2000/81 r 3
+1954 No 51 s 2; SR 2000/81 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/81-social-security-amendment-act-2000.md)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 15 December 2005, by section [3](../2005/97-corrections-amendment-act-2005.md#DLM361178) Corrections Amendment Act 2005 (2005 No 97) by substituting “Act” for “section” where it first appears.
+- Section 3(1): amended, on 15 December 2005, by [section 3](../2005/97-corrections-amendment-act-2005.md#DLM361178) of the Corrections Amendment Act 2005 (2005 No 97).
+- Section 3(1) **attendance for judicial purposes** paragraph (g): repealed, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 3(1) **electronic communication device**: inserted, on 3 April 2009, by [section 4(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 3(1) **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 3(1) **family** paragraph (b): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(1) **Independent Police Conduct Authority**: inserted, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) **legal adviser** paragraph (a): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 3(1) **legal adviser** paragraph (b): amended, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 3(1) **officer** paragraph (a)(v): amended, on 3 April 2009, by [section 4(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **officer** paragraph (a)(v): amended, on 3 April 2009, by [section 4(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **officer** paragraph (a)(vi): added, on 3 April 2009, by [section 4(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **official agency** paragraph (i): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) **official agency** paragraph (j): amended, on 3 April 2009, by [section 4(4)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **official agency** paragraph (k): added, on 3 April 2009, by [section 4(4)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 3(1) **person under control or supervision** second paragraph (a): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 3(1) **person under control or supervision** second paragraph (b): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 3(1) **person under control or supervision** first paragraph (c): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 3(1) **person under control or supervision** first paragraph (d): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 3(1) **person under control or supervision** paragraph (e): inserted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 3(1) **person under control or supervision**: substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 3(1) **Police Complaints Authority**: repealed, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) **staff member of a prison** or **staff member** paragraph (a)(ii): amended, on 3 April 2009, by [section 4(5)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **staff member of a prison** or **staff member** paragraph (b)(ii): amended, on 3 April 2009, by [section 4(5)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
@@ -482,8 +478,8 @@ This Act binds the Crown.
 (1) The chief executive has the following powers and functions:
 
 - (a) ensuring that the corrections system operates in accordance with the purposes set out in [section 5](#DLM295298) and the principles set out in [section 6](#DLM295299):
-- (b) ensuring the safe custody and welfare of prisoners (other than prisoners detained in police jails or in institutions that are not corrections prisons):
-- (c) ensuring the welfare of offenders serving a sentence of imprisonment on home detention, or subject to community-based sentences or sentences of home detention or conditions imposed under the Parole Act 2002 or Sentencing Act 2002, during periods while, in the presence of any employee of the department, those offenders carry out their sentences or undergo any supervision forming part of the conditions to which they are subject:
+- (b) ensuring the safe custody and welfare of prisoners (other than prisoners detained in Police jails or in institutions that are not corrections prisons):
+- (c) ensuring the welfare of offenders serving a sentence of imprisonment on home detention, or subject to community-based sentences or sentences of home detention or conditions imposed under the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) or [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), during periods while, in the presence of any employee of the department, those offenders carry out their sentences or undergo any supervision forming part of the conditions to which they are subject:
 - (d) exercising the powers conferred by [section 62](#DLM295478) (which relates to the temporary release or removal of prisoners):
 - (e) visiting and inspecting any prison, community work centre, or probation office and, at his or her discretion, interviewing any person under control or supervision:
 - (f) inquiring into the treatment and conduct of persons under control or supervision:
@@ -499,8 +495,8 @@ This Act binds the Crown.
 
 (2) The chief executive must consult with the Commissioner of Police, or any person nominated for the purpose by the Commissioner, about the manner in which powers and functions conferred under this Act or any regulations made under this Act on the chief executive are to be exercised in relation to—
 
-- (a) any police jail; or
-- (b) any prisoner detained in a police jail.
+- (a) any Police jail; or
+- (b) any prisoner detained in a Police jail.
 
 (3) The chief executive must comply with any general direction given by the Minister under [section 7(2)](#DLM295403).
 
@@ -516,9 +512,9 @@ This Act binds the Crown.
 
 #### 9 Powers and functions of Commissioner of Police
 
-The Commissioner of Police has, in relation to every police jail and every prisoner detained in a police jail, the following powers and functions:
+The Commissioner of Police has, in relation to every Police jail and every prisoner detained in a Police jail, the following powers and functions:
 
-- (a) ensuring the safe custody and welfare of prisoners detained in police jails:
+- (a) ensuring the safe custody and welfare of prisoners detained in Police jails:
 - (b) the powers and functions conferred by or under this Act or any regulations made under this Act.
 
 <a id="DLM295406"></a>
@@ -531,7 +527,7 @@ Despite anything in [sections 41](https://github.com/joshmcarthur/nz-legislation
 - (b) the power to make an application under [section 107](../2002/10-parole-act-2002.md#DLM139395) of the Parole Act 2002 (which relates to orders that offenders not be released); or
 - (c) the power to designate employees as hearing adjudicators under [section 15](#DLM295413); or
 - (d) the power to appoint inspectors of corrections under [section 28](#DLM295430); or
-- (e) the power to authorise extended periods of detention in a police jail under [section 34(5)](#DLM295439); or
+- (e) the power to authorise extended periods of detention in a Police jail under [section 34(5)](#DLM295439); or
 - (f) the powers conferred by [section 58](#DLM295473) or [section 59(1)(b)](#DLM295474) (which relate to the segregation of prisoners on the grounds of security, good order, or safety; or for the purpose of protective custody); or
 - (g) the power to grant approvals under [section 66(5)(a)](#DLM295485) (which relates to the types and conditions of work to be provided for prisoners); or
 - (h) the power to appoint security monitors under [section 172](#DLM296562); or
@@ -547,7 +543,7 @@ Despite anything in [sections 41](https://github.com/joshmcarthur/nz-legislation
 
 #### 11 Prison manager and other staff of prisons
 
-(1) For every prison (not being a contract prison or a police jail), the chief executive must appoint under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)—
+(1) For every prison (not being a contract prison or a Police jail), the chief executive must appoint under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)—
 
 - (a) a suitable person as prison manager; and
 - (b) as many other suitable persons as are required as employees.
@@ -557,12 +553,12 @@ Despite anything in [sections 41](https://github.com/joshmcarthur/nz-legislation
 - (a) a suitable person as prison manager; and
 - (b) as many other suitable persons as are required as employees.
 
-(3) For every police jail, the Commissioner of Police must appoint or designate—
+(3) For every Police jail, the Commissioner of Police must appoint or designate—
 
 - (a) a suitable person as prison manager (who may be called the jail manager); and
 - (b) as many other suitable persons as are required as employees.
 
-(4) The chief executive (in the case of a corrections prison), the contractor responsible for managing a contract prison (in the case of a contract prison), or the Commissioner of Police (in the case of a police jail) may, from time to time,—
+(4) The chief executive (in the case of a corrections prison), the contractor responsible for managing a contract prison (in the case of a contract prison), or the Commissioner of Police (in the case of a Police jail) may, from time to time,—
 
 - (a) engage any suitable person as an independent contractor to provide non-custodial services in respect of the prison; or
 - (b) enter into other arrangements to provide access to those services.
@@ -626,7 +622,7 @@ The prison manager has, in relation to the prison for which the manager is appoi
 
 #### 14 Powers and functions of officers
 
-(1) An officer appointed or designated under [section 11(l)(b), (2)(b), or (3)(b)](#DLM295408) to provide custodial services in respect of a prison has the following powers and functions:
+(1) An officer appointed or designated under [section 11(1)(b), (2)(b), or (3)(b)](#DLM295408) to provide custodial services in respect of a prison has the following powers and functions:
 
 - (a) ensuring the safe custody and welfare of prisoners under his or her control:
 - (b) any other powers and functions conferred under this Act or regulations made under this Act.
@@ -637,7 +633,7 @@ The prison manager has, in relation to the prison for which the manager is appoi
 
 #### 15 Hearing adjudicators
 
-(1) The chief executive must designate in respect of each prison (other than a contract prison or a police jail) as many suitable employees of the department as hearing adjudicators as are required for the purposes of this Act.
+(1) The chief executive must designate in respect of each prison (other than a contract prison or a Police jail) as many suitable employees of the department as hearing adjudicators as are required for the purposes of this Act.
 
 (2) The contractor responsible for the management of a contract prison must designate in respect of that prison as many suitable persons as hearing adjudicators as are required for the purposes of this Act.
 
@@ -704,7 +700,7 @@ A hearing adjudicator has the following powers and functions:
 - (g) dealing with offences against discipline in accordance with this Act and any regulations made under this Act:
 - (h) reporting in writing to the chief executive on any of the matters referred to in paragraphs (a) to (g) or on any other matters related to the prison, as often as the Visiting Justice considers appropriate, and whenever requested to do so by the chief executive.
 
-(5) Whenever a Visiting Justice reports to the chief executive under subsection (4)(h) about any matter concerning a police jail or a prisoner detained in a police jail, the Visiting Justice must forward a copy of his or her report to the Commissioner of Police.
+(5) Whenever a Visiting Justice reports to the chief executive under subsection (4)(h) about any matter concerning a Police jail or a prisoner detained in a Police jail, the Visiting Justice must forward a copy of his or her report to the Commissioner of Police.
 
 (6) A Visiting Justice appointed under subsection (2)—
 
@@ -716,7 +712,7 @@ A hearing adjudicator has the following powers and functions:
 
 - (a) may resign from the office by delivering to the Minister of Justice a notice in writing to that effect and stating when the resignation takes effect:
 - (b) ceases to hold office if he or she dies:
-- (c) ceases to hold office if he or she is, under the Insolvency Act 2006, adjudged bankrupt:
+- (c) ceases to hold office if he or she is, under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298), adjudged bankrupt:
 - (d) may, at any time, be removed from the office by the Governor-General for inability to perform the functions of office, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General:
 - (e) has and enjoys, in the performance of his or her duties under this Act, the same protection as a Justice of the Peace acting in his or her criminal jurisdiction has and enjoys under [Part 7](../1957/87-summary-proceedings-act-1957.md#DLM313779) of the Summary Proceedings Act 1957.
 
@@ -732,7 +728,7 @@ A hearing adjudicator has the following powers and functions:
 
 #### 20 Medical officers
 
-(1) For every prison (other than a police jail), there must be 1 or more medical officers responsible for providing medical care and medical treatment to prisoners.
+(1) For every prison (other than a Police jail), there must be 1 or more medical officers responsible for providing medical care and medical treatment to prisoners.
 
 (2) Each medical officer must be a medical practitioner.
 
@@ -747,7 +743,7 @@ A hearing adjudicator has the following powers and functions:
 
 #### 21 Protection of officers in discharge of functions
 
-Every officer, while acting in that capacity, has all the powers, authority, protections, and privileges of a member of the police (including a constable).
+Every officer, while acting in that capacity, has all the powers, authority, protections, and privileges of a member of the Police (including a constable).
 
 1954 No 51 s 8
 
@@ -758,7 +754,7 @@ Every officer, while acting in that capacity, has all the powers, authority, pro
 If, in accordance with [section 9](../1990/28-defence-act-1990.md#DLM205887) of the Defence Act 1990, any part of the Armed Forces (within the meaning of [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of that Act) is performing any public service in, or in connection with, a prison, every member of that part of the Armed Forces has, while performing that service,—
 
 - (a) all the powers and functions of an officer; and
-- (b) all the powers, authority, protections, and privileges of a member of the police (including a constable).
+- (b) all the powers, authority, protections, and privileges of a member of the Police (including a constable).
 
 1954 No 51 s 8A
 
@@ -766,11 +762,11 @@ If, in accordance with [section 9](../1990/28-defence-act-1990.md#DLM205887) of 
 
 #### 23 Restrictions on exercise of certain powers
 
-(1) Despite [sections 21](#DLM295419) and [22](#DLM295420), [sections 314A to 314D](../1961/43-crimes-act-1961.md#DLM331219) of the Crimes Act 1961 (which relate to a general power to stop vehicles) do not apply to a member of the armed forces, or an officer who is not also a member of the police.
+(1) Despite [sections 21](#DLM295419) and [22](#DLM295420), [sections 314A to 314D](../1961/43-crimes-act-1961.md#DLM331219) of the Crimes Act 1961 (which relate to a general power to stop vehicles) do not apply to a member of the armed forces, or an officer who is not also a constable.
 
-(2) Despite [sections 21](#DLM295419) and [22](#DLM295420), [section 3(2)(a)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 (which authorises the possession of firearms and restricted weapons by members of the police) does not apply to a member of the armed forces, or an officer who is not also a member of the police.
+(2) Despite [sections 21](#DLM295419) and [22](#DLM295420), [section 3(2)(a)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 (which authorises the possession of firearms and restricted weapons by constables) does not apply to a member of the armed forces, or an officer who is not also a constable.
 
-(3) Despite [sections 21](#DLM295419) and [22](#DLM295420), the following provisions do not apply to a member of the armed forces, or an officer who is not also a member of the police:
+(3) Despite [sections 21](#DLM295419) and [22](#DLM295420), the following provisions do not apply to a member of the armed forces, or an officer who is not also a constable:
 
 - (a) [sections 18](../1975/116-misuse-of-drugs-act-1975.md#DLM436426) and [18A](../1975/116-misuse-of-drugs-act-1975.md#DLM436435) of the Misuse of Drugs Act 1975 (which confer powers of search and seizure):
 - (b) [section 13A](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23471) of the Misuse of Drugs Amendment Act 1978 (which confers powers in relation to internal concealment):
@@ -781,7 +777,10 @@ If, in accordance with [section 9](../1990/28-defence-act-1990.md#DLM205887) of 
 
 <details><summary>Amendment history</summary>
 
+- Section 23(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 23(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 23(3): substituted, on 3 April 2009, by [section 5](../2009/3-corrections-amendment-act-2009.md#DLM1098322) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 23(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -843,8 +842,9 @@ If, in accordance with [section 9](../1990/28-defence-act-1990.md#DLM205887) of 
 <details><summary>Amendment history</summary>
 
 - Section 25(1)(a): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (1)(ab) was inserted, as from 8 July 2004, by [section 14(3)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Subsection (1)(ac) and (ad) were inserted, as from 15 December 2005, by [section 4](../2005/97-corrections-amendment-act-2005.md#DLM361179) Corrections Amendment Act 2005 (2005 No 97).
+- Section 25(1)(ab): inserted, on 7 July 2004, by [section 14(3)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 25(1)(ac): inserted, on 15 December 2005, by [section 4](../2005/97-corrections-amendment-act-2005.md#DLM361179) of the Corrections Amendment Act 2005 (2005 No 97).
+- Section 25(1)(ad): inserted, on 15 December 2005, by [section 4](../2005/97-corrections-amendment-act-2005.md#DLM361179) of the Corrections Amendment Act 2005 (2005 No 97).
 - Section 25(1)(b): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 25(1)(c): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
@@ -907,7 +907,7 @@ The chief executive must appoint as many suitable employees of the department as
 - (g) reporting in writing to the chief executive on any of the matters outlined above, or any other matter relating to any prison, community work centre, probation office, or any other place (including a dwellinghouse) at which a person under control or supervision is required to attend, work, or live, as often as he or she sees fit, and whenever he or she is requested to do so by the chief executive:
 - (h) any other powers and functions conferred under this Act or any other enactment.
 
-(2) Whenever an inspector of corrections reports to the chief executive under subsection (1)(g) about any matter concerning a police jail or a prisoner detained in a police jail, the inspector must forward a copy of his or her report to the Commissioner of Police.
+(2) Whenever an inspector of corrections reports to the chief executive under subsection (1)(g) about any matter concerning a Police jail or a prisoner detained in a Police jail, the inspector must forward a copy of his or her report to the Commissioner of Police.
 
 1954 No 51 s 5(2)
 
@@ -956,7 +956,7 @@ The chief executive must appoint as many suitable employees of the department as
 (1) The Minister may, by notice in the *Gazette*, declare any land or building or any part of any land or building to be either or both of the following kinds of prison:
 
 - (a) a corrections prison:
-- (b) a police jail.
+- (b) a Police jail.
 
 (2) The Minister may, in the same way, declare any land or building or any part of any land or building to be added to, or excluded from, any prison.
 
@@ -982,7 +982,7 @@ The chief executive must appoint as many suitable employees of the department as
 
 (1) The chief executive may authorise the manager of a corrections prison to make rules that the manager considers appropriate for the management of the prison and for the conduct and safe custody of the prisoners.
 
-(2) The Commissioner of Police may authorise the manager of a police jail to make rules that the manager considers appropriate for the management of the prison and for the conduct and safe custody of the prisoners.
+(2) The Commissioner of Police may authorise the manager of a Police jail to make rules that the manager considers appropriate for the management of the prison and for the conduct and safe custody of the prisoners.
 
 (3) An authorisation given by the chief executive or the Commissioner of Police under subsection (1) or subsection (2) may be subject to—
 
@@ -992,7 +992,7 @@ The chief executive must appoint as many suitable employees of the department as
 (4) Any rules made under subsection (1) or subsection (2) may be revoked at any time by the prison manager and,—
 
 - (a) in the case of rules made by the manager of a corrections prison, by the chief executive:
-- (b) in the case of rules made by the manager of a police jail, by the Commissioner of Police.
+- (b) in the case of rules made by the manager of a Police jail, by the Commissioner of Police.
 
 (5) Any rules made under subsection (1) or subsection (2) must not be inconsistent with this Act, the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), or any regulations made under any of those Acts.
 
@@ -1006,16 +1006,16 @@ The chief executive must appoint as many suitable employees of the department as
 
 (1) A person who is sentenced to imprisonment (other than a person who is serving a sentence of imprisonment on home detention) must serve the sentence in a corrections prison.
 
-(2) Despite subsection (1), any person sentenced to imprisonment may be detained in a police jail on 1 or more occasions for a period not exceeding—
+(2) Despite subsection (1), any person sentenced to imprisonment may be detained in a Police jail on 1 or more occasions for a period not exceeding—
 
 - (a) the maximum period of detention; or
-- (b) any longer period required for the purposes of [section 65(1)](#DLM295481) or for the purposes of giving effect to an order under [section 65(3)](#DLM295481).
+- (b) any longer period required for the purposes of [section 65(1)](#DLM295481) or for the purposes of giving effect to an order under section 65(3).
 
 (3) A person may be held in custody on remand in—
 
-- (a) any police jail on 1 or more occasions for a period not exceeding—
+- (a) any Police jail on 1 or more occasions for a period not exceeding—
   - (i) the maximum period of detention; or
-  - (ii) any longer period required for the purposes of [section 65(1)(a)](#DLM295481) or for giving effect to an order under [section 65(3)](#DLM295481); or
+  - (ii) any longer period required for the purposes of [section 65(1)(a)](#DLM295481) or for giving effect to an order under section 65(3); or
 - (b) any corrections prison designated for the purpose by the chief executive.
 
 (4) Subsections (1) to (3) are subject to the provisions of this Act and any other enactment.
@@ -1023,12 +1023,12 @@ The chief executive must appoint as many suitable employees of the department as
 (5) In this section, **maximum period of detention**, in relation to any prisoner, means—
 
 - (a) a period of detention not exceeding 7 days; or
-- (b) if the chief executive considers that there is a shortage of accommodation in corrections prisons in the relevant area, or that the safety of the prisoner is in danger, one period of detention not exceeding 14 days after the date on which the chief executive authorises that extended period of detention in a police jail; or
+- (b) if the chief executive considers that there is a shortage of accommodation in corrections prisons in the relevant area, or that the safety of the prisoner is in danger, one period of detention not exceeding 14 days after the date on which the chief executive authorises that extended period of detention in a Police jail; or
 - (c) if a Visiting Justice is satisfied, on application by the chief executive after the chief executive has given an authorisation under paragraph (b), that—
   - (i) there is a shortage of accommodation in corrections prisons in the relevant area or that the safety of the prisoner is in danger; and
-  - (ii) a further period of detention in a police jail that extends beyond the period authorised under paragraph (b) is justified,—
+  - (ii) a further period of detention in a Police jail that extends beyond the period authorised under paragraph (b) is justified,—
 
-  a period of detention not exceeding 14 days after the date on which the Visiting Justice authorises that extended period of detention in a police jail.
+  a period of detention not exceeding 14 days after the date on which the Visiting Justice authorises that extended period of detention in a Police jail.
 
 (6) The chief executive must consult with the Commissioner of Police before exercising the power conferred by subsection (5)(b).
 
@@ -1046,12 +1046,12 @@ The chief executive must appoint as many suitable employees of the department as
 
 #### 35 Detention during transit
 
-(1) While any prisoner or other person in custody is being taken to or from any prison, he or she may be detained in any other prison or in a police station or hospital.
+(1) While any prisoner or other person in custody is being taken to or from any prison, he or she may be detained in any other prison or in a Police station or hospital.
 
-(2) A prisoner may, for the purposes of [section 65(1)](#DLM295481) or for the purposes of giving effect to an order under [section 65(3)](#DLM295481) be held in—
+(2) A prisoner may, for the purposes of [section 65(1)](#DLM295481) or for the purposes of giving effect to an order under section 65(3) be held in—
 
 - (a) any prison; or
-- (b) a hospital, police station, or other place authorised by the court or Judge or Registrar—
+- (b) a hospital, Police station, or other place authorised by the court or Judge or Registrar—
   - (i) for not more than 7 days; or
   - (ii) for any longer period that the court or Judge or Registrar considers necessary or appropriate and specifies in the order.
 
@@ -1059,11 +1059,17 @@ The chief executive must appoint as many suitable employees of the department as
 
 <a id="DLM295442"></a>
 
-#### 36 Police station deemed police jail for certain purposes
+#### 36 Police station deemed Police jail for certain purposes
 
-While any person is detained in a police station under [section 35](#DLM295441), the police station is deemed to be a police jail and the member of the police in charge of the station is deemed to be the prison manager within the meaning of this Act.
+While any person is detained in a Police station under [section 35](#DLM295441), the Police station is deemed to be a Police jail and the constable in charge of the station is deemed to be the prison manager within the meaning of this Act.
 
 1954 No 51 s 14
+
+<details><summary>Amendment history</summary>
+
+- Section 36: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM295443"></a>
 
@@ -1091,8 +1097,8 @@ While any person is detained in a police station under [section 35](#DLM295441),
 (2) The Commissioner of Police has the legal custody of—
 
 - (a) every person lawfully detained in—
-  - (i) a police jail; or
-  - (ii) if [section 35](#DLM295441) applies, a police station:
+  - (i) a Police jail; or
+  - (ii) if [section 35](#DLM295441) applies, a Police station:
 - (b) every person under the control of a Police employee, while that person carries out courtroom custodial duties or escort duties.
 
 (3) Legal custody under subsection (1) commences as soon as the person is received within a corrections prison or placed under the control of any security officer or officer of a corrections prison and continues while the person—
@@ -1100,7 +1106,7 @@ While any person is detained in a police station under [section 35](#DLM295441),
 - (a) is detained in the prison; or
 - (b) is for any reason outside the prison under the control or supervision of any security officer or officer of a corrections prison, staff member of a corrections prison, or probation officer, under the authority of this Act.
 
-(4) Legal custody under subsection (2) commences as soon as the person is received within a police jail or is placed under the control of a Police employee and continues while the person—
+(4) Legal custody under subsection (2) commences as soon as the person is received within a Police jail or is placed under the control of a Police employee and continues while the person—
 
 - (a) is detained in the prison; or
 - (b) is for any reason outside the prison under the control of any Police employee, under the authority of this Act.
@@ -1218,9 +1224,9 @@ SR 2000/81 r 34
 
 - (a) if the prisoner is—
   - (i) subject to a penalty of forfeiture of privileges imposed under [subpart 5](#DLM296501) of Part 2; or
-  - (ii) the subject of a direction under [section 60](#DLM295475) for the reason described in [section 60(l)(b)](#DLM295475) (which relates to assessing or ensuring the prisoner's mental health); or
+  - (ii) the subject of a direction under [section 60](#DLM295475) for the reason described in section 60(1)(b) (which relates to assessing or ensuring the prisoner's mental health); or
   - (iii) subject to cell confinement imposed as a penalty under [subpart 5](#DLM296501) of Part 2; or
-- (b) if the prisoner is detained in a police jail and, in the opinion of the manager, having regard to the facilities available at the police jail and the resources available, it is not practicable to allow the prisoner to keep the item; or
+- (b) if the prisoner is detained in a Police jail and, in the opinion of the manager, having regard to the facilities available at the Police jail and the resources available, it is not practicable to allow the prisoner to keep the item; or
 - (c) in any other circumstances specified in regulations made under this Act.
 
 SR 2000/81 r 113
@@ -1241,17 +1247,25 @@ SR 2000/81 r 113
 - (a) apply to any item of property declared by regulations made under this Act as prison property to which this section does not apply; or
 - (b) apply to any property while it is under the immediate control and supervision of any of the corrections authorities; or
 - (c) limit any conditions set out in regulations made under this Act relating to the issue, keeping, or transfer of authorised property.
-- (3) In this section, **the corrections authorities** include the following:
-  - (a) the Crown:
-  - (b) a staff member:
-  - (c) a contractor:
-  - (d) an employee of a contractor:
-  - (e) a security contractor:
-  - (f) an employee of a security contractor:
-  - (g) a member of the police:
-  - (h) a security officer.
+
+(3) In this section, **the corrections authorities** include the following:
+
+- (a) the Crown:
+- (b) a staff member:
+- (c) a contractor:
+- (d) an employee of a contractor:
+- (e) a security contractor:
+- (f) an employee of a security contractor:
+- (g) a constable:
+- (h) a security officer.
 
 SR 2000/81 r 114
+
+<details><summary>Amendment history</summary>
+
+- Section 44(3)(g): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM295454"></a>
 
@@ -1483,7 +1497,7 @@ SR 2000/81 r 37
 
 (2) A request under subsection (1) must—
 
-- (a) be in writing, and
+- (a) be in writing; and
 - (b) be forwarded to the manager within 1 month after the prisoner has been transferred to the other prison.
 
 (3) Reasonably promptly, and in any case no later than 1 month, after receiving a request under subsection (1), the manager must inform the prisoner, in writing, of the reasons for the prisoner's transfer.
@@ -1670,7 +1684,7 @@ Any temporary removal from prison under [section 62](#DLM295478)—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(ab) was inserted, as from 8 July 2004, by [section 14(4)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 65(2)(ab): inserted, on 7 July 2004, by [section 14(4)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 
 </details>
 
@@ -1761,7 +1775,7 @@ Any money paid to the chief executive under [section 67](#DLM295486) to the cred
 - (b) the security of the prison is threatened; or
 - (c) the health or safety of any person is threatened.
 
-(3) A prisoner detained in a police jail may be denied 1 or more of the minimum entitlements set out in subsection (1) (other than the entitlements referred to in subsection (1)(b), (c), (f), and (g), and the entitlement under subsection (1)(e) of access to statutory visitors) if, in the opinion of the prison manager or other person in charge, it is not practicable to provide those entitlements, having regard to the facilities available at the police jail and the resources available.
+(3) A prisoner detained in a Police jail may be denied 1 or more of the minimum entitlements set out in subsection (1) (other than the entitlements referred to in subsection (1)(b), (c), (f), and (g), and the entitlement under subsection (1)(e) of access to statutory visitors) if, in the opinion of the prison manager or other person in charge, it is not practicable to provide those entitlements, having regard to the facilities available at the Police jail and the resources available.
 
 (4) A prisoner—
 
@@ -1888,7 +1902,7 @@ SR 2000/81 r 97(1)
 
 (1) The chief executive must ensure that every corrections prison has telephone facilities for prisoners to make outgoing telephone calls.
 
-(2) The Commissioner of Police must ensure that every police jail has telephone facilities for prisoners to make outgoing telephone calls.
+(2) The Commissioner of Police must ensure that every Police jail has telephone facilities for prisoners to make outgoing telephone calls.
 
 (3) Every prisoner is entitled to make at least 1 outgoing telephone call of up to 5 minutes' duration per week.
 
@@ -1897,7 +1911,7 @@ SR 2000/81 r 97(1)
 - (a) an official agency; or
 - (b) the prisoner's legal adviser.
 
-(5) The chief executive (in the case of a corrections prison) or the Commissioner of Police (in the case of a police jail) may impose conditions on, and maintain records of, the use of telephone facilities by prisoners.
+(5) The chief executive (in the case of a corrections prison) or the Commissioner of Police (in the case of a Police jail) may impose conditions on, and maintain records of, the use of telephone facilities by prisoners.
 
 (6) Every prisoner who makes an outgoing telephone call must meet the cost of that call, except where this Act, or any regulations made under this Act, provide otherwise.
 
@@ -2029,7 +2043,7 @@ SR 2000/81 r 50
 (2) The use of a non-lethal weapon by an officer or a staff member—
 
 - (a) is subject to any conditions or restrictions specified in regulations made under this Act; and
-- (b) must, if the weapon is used in any situation described in [section 83(1)](#DLM296018), be in accordance with [section 83(2)](#DLM296018).
+- (b) must, if the weapon is used in any situation described in [section 83(1)](#DLM296018), be in accordance with section 83(2).
 
 (3) Regulations may not be made authorising the use of any kind of non-lethal weapon unless the Minister is satisfied that—
 
@@ -2041,7 +2055,13 @@ SR 2000/81 r 50
 - (a) to temporarily disable a person against whom it is used; or
 - (b) to incapacitate a person against whom it is used.
 
-(5) This section does not limit the powers of a member of the police under any other enactment.
+(5) This section does not limit the powers of a constable under any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 85(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM296022"></a>
 
@@ -2049,7 +2069,7 @@ SR 2000/81 r 50
 
 (1) No officer or staff member may possess, carry, or use any firearm within a prison except as provided under subsection (3).
 
-(2) This section does not limit the powers of a member of the police under any other enactment.
+(2) This section does not limit the powers of a constable under any other enactment.
 
 (3) The chief executive may, in writing, authorise an officer or staff member to possess, carry, or use a firearm within a prison, but only in a specified area of the prison for 1 or more of the following purposes:
 
@@ -2069,6 +2089,7 @@ SR 2000/81 r 50
 
 - Section 86 heading: amended, on 3 April 2009, by [section 7(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098323) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 86(1): substituted, on 3 April 2009, by [section 7(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098323) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 86(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 86(3): added, on 3 April 2009, by [section 7(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098323) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 86(4): added, on 3 April 2009, by [section 7(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098323) of the Corrections Amendment Act 2009 (2009 No 3).
 
@@ -2083,7 +2104,7 @@ SR 2000/81 r 50
 (2) The use of a mechanical restraint by an officer or staff member—
 
 - (a) is subject to any conditions or restrictions specified in regulations made under this Act; and
-- (b) must, if the restraint is used in any situation described in [section 83(1)](#DLM296018), be in accordance with [section 83(2)](#DLM296018).
+- (b) must, if the restraint is used in any situation described in [section 83(1)](#DLM296018), be in accordance with section 83(2).
 
 (3) Regulations may not be made authorising the use of any kind of mechanical restraint unless the Minister is satisfied that—
 
@@ -2122,7 +2143,7 @@ Particulars of the use of force, non-lethal weapons, and mechanical restraints m
 
 #### 89 Definition of rub-down search
 
-(1) For the purposes of this Act, a rub-down search means a search of a clothed person in which the person conducting the search may do all or any of the following:
+(1) For the purposes of this Act, a **rub-down search** means a search of a clothed person in which the person conducting the search may do all or any of the following:
 
 - (a) run or pat his or her hand over the body of the person being searched, whether outside or inside the clothing (other than any underclothing) of that person:
 - (b) insert his or her hand inside any pocket or pouch in the clothing (other than any underclothing) of the person being searched:
@@ -2154,7 +2175,7 @@ Particulars of the use of force, non-lethal weapons, and mechanical restraints m
 - (c) display the soles of his or her feet:
 - (d) lift or rub his or her hair:
 - (e) raise his or her arms to expose his or her armpits:
-- (f) with his or her legs spread apart, bend his or her knees.
+- (f) with his or her legs spread apart, bend his or her knees:
 - (g) lift or raise any part of his or her body (including, for example, rolls of fat, genitalia, and breasts).
 
 (3) Authority to conduct a strip search includes the authority to conduct a visual examination (whether or not facilitated by any instrument or device designed to illuminate or magnify) of the mouth, nose, and ears, and to conduct a visual examination of the anal and genital areas (without the use of any instrument or device designed to illuminate or magnify), but does not authorise the insertion of any instrument, device, or thing into any orifice of those kinds.
@@ -2209,16 +2230,23 @@ Nothing in this Act authorises or permits the internal examination of any body o
 (3) No officer may conduct a strip search unless one of the following persons is also present:
 
 - (a) another officer:
-- (b) a member of the police.
+- (b) a constable.
 
 (4) A strip search of a prisoner must not be carried out in view of another prisoner.
 
 (5) No officer may conduct a rub-down search of any person (other than a prisoner) unless one of the following persons is also present:
 
 - (a) another officer:
-- (b) a member of the police.
+- (b) a constable.
 
 1954 No 51 s 21G
+
+<details><summary>Amendment history</summary>
+
+- Section 94(3)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 94(5)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM296035"></a>
 
@@ -2270,13 +2298,19 @@ Authority conferred by this Act to search any person includes the authority to d
 (2) Any dog used for searching may be under the control of—
 
 - (a) the officer conducting the search; or
-- (b) any other person (being a member of the police, an officer of Customs, or any member of the armed forces) who may accompany the officer for the purposes of the search.
+- (b) any other person (being a constable, an officer of Customs, or any member of the armed forces) who may accompany the officer for the purposes of the search.
 
 (3) While any officer is using a dog for the purposes of searching any person, the person who has control of the dog must not allow that dog to come into physical contact with the person being searched.
 
 (4) Any officer who uses a dog for the purposes of searching any person must conduct the search with decency and sensitivity and in a manner that affords to the person being searched the greatest degree of dignity consistent with the purpose of the search.
 
 1954 No 51 s 21J
+
+<details><summary>Amendment history</summary>
+
+- Section 97(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM296038"></a>
 
@@ -2318,7 +2352,7 @@ Authority conferred by this Act to search any person includes the authority to d
   - (iii) any tribunal or court:
   - (iv) any hearing before the New Zealand Parole Board:
 - (h) immediately before any person visits the prisoner:
-- (i) immediately after any person has visited the prisoner.
+- (i) immediately after any person has visited the prisoner:
 - (j) if the prisoner is required under [section 124](#DLM296097) to submit to a prescribed procedure in the situation referred to in section 124(2)(d), immediately before the prisoner submits to that procedure.
 
 (7) Every prisoner must be required to undergo a strip search conducted by an officer—
@@ -2421,7 +2455,7 @@ Authority conferred by this Act to search any person includes the authority to d
 
 (1) If any unauthorised item is discovered by any officer or staff member, whether as a consequence of a search under any of [sections 98 to 101](#DLM296038) or otherwise, the officer or staff member must, promptly after the discovery, report the details of the discovery to the prison manager concerned or to the supervisor of the security officer who discovered the item, as the case requires.
 
-(2) Every officer who conducts a strip search of any person in the circumstances described in [section 98(3)(a)](#DLM296038) (whether or not the approval of a prison manager is required to undertake that search) or a search under [section 98(9)](#DLM296038), [section 99(5)](#DLM296039), or [section 100](#DLM296041) must, promptly after the search,—
+(2) Every officer who conducts a strip search of any person in the circumstances described in [section 98(3)(a)](#DLM296038) (whether or not the approval of a prison manager is required to undertake that search) or a search under section 98(9), [section 99(5)](#DLM296039), or [section 100](#DLM296041) must, promptly after the search,—
 
 - (a) if the officer is not a security officer, report the details of the search to the prison manager concerned:
 - (b) if the officer is a security officer, report the details of the search to the supervisor of the security officer.
@@ -2440,23 +2474,31 @@ Authority conferred by this Act to search any person includes the authority to d
 
 <a id="DLM296044"></a>
 
-#### 103 Detention pending investigation by police
+#### 103 Detention pending investigation by Police
 
 (1) If an officer has reasonable grounds to believe (whether as a consequence of a search under [sections 99 to 101](#DLM296039) or otherwise) that a person in a prison (other than a prisoner) is in possession of a controlled drug within the meaning of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100), the officer may—
 
 - (a) detain that person; and
 - (b) for the purposes of paragraph (a), use any physical force (and no more) that is reasonably necessary in the circumstances.
 
-(2) An officer may detain a person under this section only for the purpose of obtaining the attendance of a member of the police who is entitled to exercise any power conferred by [section 18](../1975/116-misuse-of-drugs-act-1975.md#DLM436426) or [section 18A](../1975/116-misuse-of-drugs-act-1975.md#DLM436435) of the Misuse of Drugs Act 1975 or [section 13](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23462) or [section 13A](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23471) of the Misuse of Drugs Amendment Act 1978.
+(2) An officer may detain a person under this section only for the purpose of obtaining the attendance of a constable who is entitled to exercise any power conferred by [section 18](../1975/116-misuse-of-drugs-act-1975.md#DLM436426) or [section 18A](../1975/116-misuse-of-drugs-act-1975.md#DLM436435) of the Misuse of Drugs Act 1975 or [section 13](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23462) or [section 13A](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23471) of the Misuse of Drugs Amendment Act 1978.
 
 (3) An officer who detains a person under this section must—
 
-- (a) promptly contact the police to arrange the attendance of a member of the police; and
-- (b) if advised that a member of the police will not attend before the expiry of the period in subsection (4), immediately release the person from detention under this section.
+- (a) promptly contact the Police to arrange the attendance of a constable; and
+- (b) if advised that a constable will not attend before the expiry of the period in subsection (4), immediately release the person from detention under this section.
 
 (4) A person must not be detained under this section for a period exceeding 4 hours.
 
 (5) A person who is detained under this section is not a **prisoner** (within the meaning of section (3)(1)).
+
+<details><summary>Amendment history</summary>
+
+- Section 103(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 103(3)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 103(3)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 ### Opening and reading of mail and withholding of correspondence
 
@@ -2511,7 +2553,7 @@ SR 2000/81 r 98
 
 - (a) mail to or from a prisoner may be opened:
 - (b) mail to or from a prisoner may be examined for unauthorised items:
-- (c) any unauthorised item found in , any mail to a prisoner may be withheld from the prisoner, with the authority of the prison manager.
+- (c) any unauthorised item found in any mail to a prisoner may be withheld from the prisoner, with the authority of the prison manager.
 
 (2) Any mail to or from a prisoner that is to be opened or examined must be opened or examined by an authorised officer in the presence of 1 other authorised officer.
 
@@ -2533,7 +2575,7 @@ SR 2000/81 r 100
 (2) For the purposes of subsection (1), the authorised officer may—
 
 - (a) have translated into English any correspondence not written in English; or
-- (b) have translated into te reo Maori any correspondence not written in te reo Maori.
+- (b) have translated into te reo Māori any correspondence not written in te reo Māori.
 
 (3) This section is subject to [sections 109](#DLM296052) and [110](#DLM296053).
 
@@ -2912,7 +2954,7 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 - (a) not been proceeded with; or
 - (b) been finally disposed of.
 
-(3) The Commissioner of Police or, as the case may be, the chief executive of a department of State specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 must take all practicable steps to ensure that every recording of a prisoner call held by the police or that department that was obtained by the monitoring of the call under this Act is destroyed, or completely erased, as soon as it appears that no proceedings or disciplinary proceedings (or no further proceedings or disciplinary proceedings) will be taken in which any information contained in it would be likely to be required to be produced in evidence.
+(3) The Commissioner of Police or, as the case may be, the chief executive of a department of State specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 must take all practicable steps to ensure that every recording of a prisoner call held by the Police or that department that was obtained by the monitoring of the call under this Act is destroyed, or completely erased, as soon as it appears that no proceedings or disciplinary proceedings (or no further proceedings or disciplinary proceedings) will be taken in which any information contained in it would be likely to be required to be produced in evidence.
 
 (4) Nothing in subsections (1) and (3) applies to any record of any information adduced in proceedings in any court or tribunal.
 
@@ -2985,8 +3027,8 @@ Particulars of a recording of a prisoner call must not be received in evidence b
 - (a) if the prison manager believes, on reasonable grounds, that the prisoner has committed an offence against [section 129](#DLM296504) or [section 130(1)](#DLM296505):
 - (b) if the prisoner's name has been selected under a random-testing programme established by regulations made under this Act for purposes set out in those regulations:
 - (c) if the prisoner is a voluntary participant in any programme, regime, or custodial arrangement—
-  - (i) that that has as one of its aims the reduction of drug and alcohol use among prisoners; and
-  - (ii) under which the prisoner agrees to submit, on demand made under this section, to any prescribed procedure.
+  - (i) that has as one of its aims the reduction of drug and alcohol use among prisoners; and
+  - (ii) under which the prisoner agrees to submit, on demand made under this section, to any prescribed procedure:
 - (d) if the prisoner has submitted to a prescribed procedure under this section by supplying a sample and the prison manager believes, on reasonable grounds, that the sample supplied is dilute, tainted, or otherwise contaminated.
 
 (3) Despite subsection (1), a person may not be required to submit to a prescribed procedure under this section if he or she is for the time being temporarily released from custody under [section 62](#DLM295478).
@@ -3066,9 +3108,9 @@ If, under [section 124](#DLM296097), a prisoner submits to a prescribed procedur
 - (k) combines with other prisoners for a purpose that is likely to endanger the security or good order of the prison:
 - (l) escapes from any prison or from lawful custody:
 - (m) contrary to a direction given under [section 41](#DLM295448), refuses to submit to being photographed or to having his or her measurements or fingerprints taken, or to undergo a prescribed identification procedure:
-- (n) being a prisoner who is temporarily removed from prison under section [62](#DLM295478), is in breach of any condition imposed under [section 64](#DLM295480).
+- (n) being a prisoner who is temporarily removed from prison under [section 62](#DLM295478), is in breach of any condition imposed under [section 64](#DLM295480).
 
-(2) If an allegation referred to in subsection (l)(j) is against a staff member of a prison or a security officer,—
+(2) If an allegation referred to in subsection (1)(j) is against a staff member of a prison or a security officer,—
 
 - (a) a charge alleging an offence under that provision may only be laid,—
   - (i) in the case of a staff member, if the supervisor of that staff member or the prison manager gives his or her written approval to the laying of the charge:
@@ -3232,7 +3274,7 @@ SR 2000/81 r 143
 
 (4) If the appeal to the Visiting Justice relates to any finding of the hearing adjudicator, the Visiting Justice must rehear the whole case, and may—
 
-- (a) either reverse that finding or confirm it, and
+- (a) either reverse that finding or confirm it; and
 - (b) either confirm the penalty or, if in his or her opinion the circumstances require it, impose in its place any penalty that could have been imposed by the hearing adjudicator.
 
 (5) If the appeal to the Visiting Justice relates only to a penalty imposed by the hearing adjudicator, the Visiting Justice must consider only the question of the penalty, and may either—
@@ -3264,10 +3306,10 @@ SR 2000/81 r 143
 - (b) an offence against [section 128(1)(h)](#DLM296503), the Visiting Justice may, whether or not he or she imposes any penalty under subsection (3), order that a specified amount (not exceeding the lesser of the value of the damage to, or loss of, property involved or $500) be withdrawn or withheld from the earnings payable under [section 66](#DLM295485) or [section 67](#DLM295486) and credited to the prisoner:
 - (c) an offence against [section 130(1) or (2)](#DLM296505), the Visiting Justice may, after giving the prisoner an opportunity to provide reasons why the order should not be made, and whether or not he or she imposes any penalty under subsection (3), order the forfeiture to the Crown of any specified amount not exceeding $500 from earnings payable under [section 67](#DLM295486) and credited to the prisoner.
 
-(5) Despite subsections (3) and (4), if the case was referred to the Visiting Justice for hearing under [section 134(2)(b)](#DLM296509) or [section 135(3)](#DLM296510), the Visiting Justice may only impose 1 or more of the penalties set out in [section 133(3)](#DLM296508) and any applicable penalty set out in [section 133(4)](#DLM296508), unless—
+(5) Despite subsections (3) and (4), if the case was referred to the Visiting Justice for hearing under [section 134(2)(b)](#DLM296509) or [section 135(3)](#DLM296510), the Visiting Justice may only impose 1 or more of the penalties set out in [section 133(3)](#DLM296508) and any applicable penalty set out in section 133(4), unless—
 
 - (a) the case was also referred to the Visiting Justice for hearing under [section 134(2)(a) or (c)](#DLM296509); or
-- (b) the Visiting Justice considers that the case could have been referred to him or her for hearing under [section 134(2)(a)](#DLM296509), instead of under [section 134(2)(b)](#DLM296509) or [section 135(3)](#DLM296510).
+- (b) the Visiting Justice considers that the case could have been referred to him or her for hearing under [section 134(2)(a)](#DLM296509), instead of under section 134(2)(b) or [section 135(3)](#DLM296510).
 
 (6) If the Visiting Justice considers that, in the circumstances of the case, the prisoner should be charged before a court with an offence (other than an offence against [section 128](#DLM296503), [section 129](#DLM296504), or [section 130](#DLM296505)) instead of being dealt with under this section, the Visiting Justice may, at his or her discretion, at any time before making a decision as to whether the charge is proved,—
 
@@ -3394,7 +3436,13 @@ Any hearing or application under any of [sections 133 to 138](#DLM296508) may be
 Every person commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months, to a fine not exceeding $2,000, or to both who,—
 
 - (a) without reasonable excuse, deliberately trespasses on any land, knowing or having reasonable cause to believe that it is part of a prison; or
-- (b) loiters about a place where prisoners are detained or employed, and refuses or fails to leave after being warned by a member of the police or a staff member of the prison.
+- (b) loiters about a place where prisoners are detained or employed, and refuses or fails to leave after being warned by a constable or a staff member of the prison.
+
+<details><summary>Amendment history</summary>
+
+- Section 142(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM296520"></a>
 
@@ -3450,7 +3498,7 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 #### 146 Contravention of section 110A or 118
 
-Every person who acts in contravention of section [110A](#DLM1955267) or [118](#DLM296090) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+Every person who acts in contravention of [section 110A](#DLM1955267) or [118](#DLM296090) commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
 
 1954 s 21U(5)
 
@@ -3494,15 +3542,21 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 
 #### 149 Power of arrest
 
-Any member of the police or officer who has reasonable grounds to believe that any person has committed an offence against any of [sections 141 to 145](#DLM296517), or [section 147](#DLM296525) or [section 148](#DLM296526) may arrest that person without warrant.
+Any constable or officer who has reasonable grounds to believe that any person has committed an offence against any of [sections 141 to 145](#DLM296517), or [section 147](#DLM296525) or [section 148](#DLM296526) may arrest that person without warrant.
 
 1954 No 51 s 44(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 149: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 <a id="DLM296528"></a>
 
 #### 150 Power of seizure
 
-(1) Any member of the police or officer who has reasonable grounds to believe that there is any breach by any person of any of [sections 141 to 145](#DLM296517), or [section 147](#DLM296525) or [section 148](#DLM296526) may—
+(1) Any constable or officer who has reasonable grounds to believe that there is any breach by any person of any of [sections 141 to 145](#DLM296517), or [section 147](#DLM296525) or [section 148](#DLM296526) may—
 
 - (a) seize any thing in respect of which he or she has reasonable grounds to believe that the breach has occurred; and
 - (b) for the purpose of seizing any photographic film, videotape, other visual recording, or a sound recording, temporarily take possession of any article in which it is contained.
@@ -3518,6 +3572,7 @@ Any member of the police or officer who has reasonable grounds to believe that a
 
 <details><summary>Amendment history</summary>
 
+- Section 150(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 150(3): added, on 3 April 2009, by [section 29](../2009/3-corrections-amendment-act-2009.md#DLM1098350) of the Corrections Amendment Act 2009 (2009 No 3).
 
 </details>
@@ -3602,7 +3657,7 @@ A person who is or was under control or supervision may, at any time, seek assis
 
 (2) While investigating a complaint, an inspector must be given access to—
 
-- (a) any person within the prison (including any police station to which [section 36](#DLM295442) applies), community work centre, or probation office, or to any person at any other place (including a dwellinghouse) at which the complainant is or was detained or required to attend, work, or live; and
+- (a) any person within the prison (including any Police station to which [section 36](#DLM295442) applies), community work centre, or probation office, or to any person at any other place (including a dwellinghouse) at which the complainant is or was detained or required to attend, work, or live; and
 - (b) any contractor, security contractor, or other person who is or has been responsible for—
   - (i) the supervision or oversight of a complainant while the complainant carries or carried out his or her sentence or order; or
   - (ii) the monitoring of a complainant while the complainant is or was—
@@ -3611,7 +3666,7 @@ A person who is or was under control or supervision may, at any time, seek assis
     - (C) serving a sentence of community detention:
     - (D) on parole subject to residential restrictions imposed under [section 15](../2002/10-parole-act-2002.md#DLM138471) of the Parole Act 2002; or
   - (iii) the performance of any escort or courtroom custodial duties in relation to the complainant; and
-- (c) any records held by an employee of the department or any other person referred to in paragraph (a) or paragraph (b) that are relevant to the complaint (other than personnel records relating to a member or members of the police).
+- (c) any records held by an employee of the department or any other person referred to in paragraph (a) or paragraph (b) that are relevant to the complaint (other than personnel records relating to a constable or constables).
 
 (3) If an inspector investigates a complaint, the inspector must conduct the investigation reasonably promptly, and must inform the complainant and the other persons concerned, promptly after the conclusion of the investigation and in a manner that the inspector considers appropriate, of—
 
@@ -3623,6 +3678,7 @@ A person who is or was under control or supervision may, at any time, seek assis
 <details><summary>Amendment history</summary>
 
 - Section 156(2)(b)(ii): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 156(2)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -3630,12 +3686,12 @@ A person who is or was under control or supervision may, at any time, seek assis
 
 #### 157 Powers of entry and access by inspectors of corrections
 
-(1) For the purpose of performing any functions as an inspector, an inspector of corrections may, at any time, enter a prison (including any police station to which [section 36](#DLM295442) applies), community work centre, probation office, or any other place (including a dwellinghouse) at which a person under control or supervision is or was detained or required to attend, work, live, or from which his or her sentence or any condition of that sentence is or was monitored, and gain access to—
+(1) For the purpose of performing any functions as an inspector, an inspector of corrections may, at any time, enter a prison (including any Police station to which [section 36](#DLM295442) applies), community work centre, probation office, or any other place (including a dwellinghouse) at which a person under control or supervision is or was detained or required to attend, work, live, or from which his or her sentence or any condition of that sentence is or was monitored, and gain access to—
 
 - (a) all parts of that place:
 - (b) all persons under control or supervision in that place:
 - (c) all persons with responsibility for the control or supervision of those persons in that place, other persons employed in that place, and visitors in that place:
-- (d) if the place is a prison, community work centre, or probation office, all records stored in that place (other than personnel records relating to a member or members of the police) that relate to—
+- (d) if the place is a prison, community work centre, or probation office, all records stored in that place (other than personnel records relating to a constable or constables) that relate to—
   - (i) the place; or
   - (ii) a person who is or was under control or supervision; or
   - (iii) a staff member employed at that place.
@@ -3651,6 +3707,7 @@ A person who is or was under control or supervision may, at any time, seek assis
 <details><summary>Amendment history</summary>
 
 - Section 157(1): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 157(1)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
@@ -3736,7 +3793,7 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 
 <details><summary>Amendment history</summary>
 
-- Section 162A was inserted, as from 5 December 2006, by [section 9](../2006/68-crimes-of-torture-amendment-act-2006.md#DLM393148) Crimes of Torture Amendment Act 2006 (2006 No 68).
+- Section 162A: inserted, on 5 December 2006, by [section 9](../2006/68-crimes-of-torture-amendment-act-2006.md#DLM393148) of the Crimes of Torture Amendment Act 2006 (2006 No 68).
 
 </details>
 
@@ -3816,14 +3873,14 @@ SR 2000/81 r 68
 - (c) the training to be provided, at the expense of the security contractor, to security officers employed by the security contractor, which training must be—
   - (i) to the standard appropriate for the particular position; and
   - (ii) to a standard no lower than the standard of training received by any security officers employed by the chief executive; and
-- (d) the co-ordination of services and processes of the security contractor with those of the department, the police, other government agencies, and other security contractors; and
+- (d) the co-ordination of services and processes of the security contractor with those of the department, the Police, other government agencies, and other security contractors; and
 - (e) the arranging and maintenance, by the security contractor, of adequate insurance against the security contractor's liability for claims arising out of, or in connection with, the security contract; and
 - (f) the termination of the contract for breach of contract; and
 - (g) the avoidance of conflicts of interest that might arise in relation to the exercise or performance, by the security contractor or any security officer employed by the security contractor, of any power, duty, or function conferred or imposed by or under the security contract or by or under this Act or by or under any regulations made under this Act.
 
 (3) Every security contract must impose on the security contractor, in relation to the provision of services under the contract, a duty to—
 
-- (a) comply with the requirements of this Act, any regulations made under this Act, and any instructions issued under [section 196](#DLM297114) in so far as those requirements are applicable to the services to be provided by the security contractor under the contract, and take into account any guidelines issued under [section 196](#DLM297114); and
+- (a) comply with the requirements of this Act, any regulations made under this Act, and any instructions issued under [section 196](#DLM297114) in so far as those requirements are applicable to the services to be provided by the security contractor under the contract, and take into account any guidelines issued under section 196; and
 - (b) comply with the requirements of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), as if the security contractor and any security officers employed by the security contractor were employees of the chief executive; and
 - (c) comply with the requirements of [sections 56(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [58(1) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (which relate to personnel and equal employment policies), as if the security contractor were the chief executive of a department within the meaning of that Act.
 
@@ -3904,7 +3961,7 @@ SR 2000/81 r 68
 - (a) is responsible to the chief executive for the assessment and review of the carrying out, by that security contractor, of that contractor's obligations under the security contract; and
 - (b) must report to the chief executive at the intervals (not exceeding 3 months) that the chief executive determines, and at any other time that the security monitor considers appropriate, on—
   - (i) the carrying out, by that security contractor, of that contractor's obligations under the security contract; and
-  - (ii) whether or not that security contractor is complying with that contractor's security contract and with the provisions of this Act, any regulations made under this Act, and any instructions issued under [section 196](#DLM297114) and is taking into account any guidelines issued under [section 196](#DLM297114).
+  - (ii) whether or not that security contractor is complying with that contractor's security contract and with the provisions of this Act, any regulations made under this Act, and any instructions issued under [section 196](#DLM297114) and is taking into account any guidelines issued under section 196.
 
 (3) Any security monitor may, at any time that he or she considers appropriate, make recommendations to the chief executive on any matters relating to security contracts that the monitor considers appropriate.
 
@@ -3932,14 +3989,14 @@ SR 2000/81 r 68
 
 #### 174 Security monitors must report on certain matters
 
-(1) For the purposes of each report to the chief executive under [section 172(2)](#DLM296562), the security monitor appointed in respect of a security contractor under [section 172(1)](#DLM296562) must review the following matters:
+(1) For the purposes of each report to the chief executive under [section 172(2)](#DLM296562), the security monitor appointed in respect of a security contractor under section 172(1) must review the following matters:
 
 - (a) the procedures in place to assess—
   - (i) the suitability of persons for appointment or engagement under [section 17(2)](#DLM295415) by the security contractor; and
   - (ii) the ongoing suitability of persons so appointed or engaged:
 - (b) the matters in respect of which the security monitor is entitled to receive a report under [section 171(2) or (3)](#DLM296561).
 
-(2) Without limiting [section 172(2)](#DLM296562), the security monitor appointed in respect of a security contractor under [section 172(1)](#DLM296562) may, at the request of the chief executive or on the security monitor's own initiative,—
+(2) Without limiting [section 172(2)](#DLM296562), the security monitor appointed in respect of a security contractor under section 172(1) may, at the request of the chief executive or on the security monitor's own initiative,—
 
 - (a) investigate any matter relating to the carrying out, by that security contractor, of that security contractor's obligations under the relevant security contract; and
 - (b) report to the chief executive the results of that examination.
@@ -3980,7 +4037,7 @@ For the purposes of the [Public Works Act 1981](../1981/35-public-works-act-1981
 
 #### 178 Application of Resource Management Act 1991
 
-For the purposes of [Part 8](../1991/69-resource-management-act-1991.md#DLM236204) of the Resource Management Act 1991, the construction, management, operation, and maintenance of a prison (other than a police jail) or community work centre is to be treated as a public work for which the Minister has financial responsibility, whether or not the prison or community work centre, or proposed prison or community work centre, is, or is to be, constructed, managed, operated, or maintained by the Crown.
+For the purposes of [Part 8](../1991/69-resource-management-act-1991.md#DLM236204) of the Resource Management Act 1991, the construction, management, operation, and maintenance of a prison (other than a Police jail) or community work centre is to be treated as a public work for which the Minister has financial responsibility, whether or not the prison or community work centre, or proposed prison or community work centre, is, or is to be, constructed, managed, operated, or maintained by the Crown.
 
 1954 No 51 s 41F
 
@@ -4126,7 +4183,7 @@ In this section and [sections 179D](#DLM1955940) and [179E](#DLM1955941), unless
 
 (6) Nothing in this section—
 
-- (a) prevents the Crown from making any ex gratia payment it considers justifiable on the basis of hardship or fairness:
+- (a) prevents the Crown from making any *ex gratia* payment it considers justifiable on the basis of hardship or fairness:
 - (b) limits the operation of [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
 - (c) affects any cause of action relating to unlawful arrest or detention.
 
@@ -4291,22 +4348,22 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 (1) The purpose of this section is to facilitate the disclosure of information by the department to the Department of Labour, for the purpose of assisting—
 
 - (a) the Minister of Immigration to exercise any power conferred by the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) to deport any person; or
-- (b) the chief executive of the Department of Labour or an immigration officer to exercise any powers conferred by that Act to revoke a permit or visa or to make or execute a removal order.
+- (b) the Chief Executive of the Department of Labour or an immigration officer to exercise any powers conferred by that Act to revoke a permit or visa or to make or execute a removal order.
 
-(2) For the purpose of this section, the chief executive may from time to time, in accordance with arrangements in writing made from time to time between the chief executive and the chief executive of the Department of Labour,—
+(2) For the purpose of this section, the chief executive may from time to time, in accordance with arrangements in writing made from time to time between the chief executive and the Chief Executive of the Department of Labour,—
 
-- (a) supply to the chief executive of the Department of Labour the information specified in subsection (3) in respect of persons who have been sentenced to imprisonment:
-- (ab) if the chief executive is authorised by regulations made under this Act to do so, supply to the chief executive of the Department of Labour the information specified in subsection (3) in respect of persons who have received a sentence of home detention:
-- (b) if the chief executive is authorised by regulations made under this Act to do so, supply to the chief executive of the Department of Labour the information specified in subsection (3) in respect of persons who have received a community-based sentence.
+- (a) supply to the Chief Executive of the Department of Labour the information specified in subsection (3) in respect of persons who have been sentenced to imprisonment:
+- (ab) if the chief executive is authorised by regulations made under this Act to do so, supply to the Chief Executive of the Department of Labour the information specified in subsection (3) in respect of persons who have received a sentence of home detention:
+- (b) if the chief executive is authorised by regulations made under this Act to do so, supply to the Chief Executive of the Department of Labour the information specified in subsection (3) in respect of persons who have received a community-based sentence.
 
 (3) The information referred to in subsection (2) is as follows:
 
 - (a) identifying information about the person:
 - (b) details of the person's offence and sentence (including relevant dates such as the date on which the person is eligible or entitled to be released).
 
-(4) The chief executive may supply the information specified in subsection (3) to any immigration officer or other officer or employee of the Department of Labour who is authorised in that behalf by the chief executive of the Department of Labour.
+(4) The chief executive may supply the information specified in subsection (3) to any immigration officer or other officer or employee of the Department of Labour who is authorised in that behalf by the Chief Executive of the Department of Labour.
 
-(5) Information supplied under subsection (4) may be supplied in any form that is determined by agreement between the chief executive of the Department of Labour and the chief executive.
+(5) Information supplied under subsection (4) may be supplied in any form that is determined by agreement between the Chief Executive of the Department of Labour and the chief executive.
 
 (6) In this section **identifying information** in relation to any person includes the person's full name, date and place of birth, gender, location, citizenship, unique identifying number used by the department, and any known alias.
 
@@ -4368,16 +4425,16 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 
 (1) The purpose of this section is—
 
-- (a) to facilitate the disclosure of information by the department to the Commissioner of Police, to assist the monitoring of compliance by persons on temporary release with the conditions of their temporary release:
+- (a) to facilitate the disclosure of information by the department to the Commissioner of Police, to assist the monitoring of compliance by persons on temporary release with the conditions of their temporary release.
 - (b) *\[Repealed\]*
 
-(2) For the purpose of this section, the chief executive may, from time to time, in accordance with arrangements made from time to time between the Commissioner of Police and the chief executive, supply the information specified in subsection (3) to any member of the police.
+(2) For the purpose of this section, the chief executive may, from time to time, in accordance with arrangements made from time to time between the Commissioner of Police and the chief executive, supply the information specified in subsection (3) to any constable.
 
 (3) The information referred to in subsection (2) is as follows:
 
 - (a) in the case of any person released on temporary release under [section 62](#DLM295478)—
   - (i) the date of temporary release of the person, and the place from which the person was released:
-  - (ii) the conditions of the person's temporary release (whether imposed on release or imposed subsequently):
+  - (ii) the conditions of the person's temporary release (whether imposed on release or imposed subsequently).
 - (b) *\[Repealed\]*
 
 (4) *\[Repealed\]*
@@ -4390,17 +4447,21 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 
 - Section 182 heading: amended, on 3 April 2009, by [section 32(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098380) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 182(1)(b): repealed, on 3 April 2009, by [section 32(2)](../2009/3-corrections-amendment-act-2009.md#DLM1098380) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 182(1)(b): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 182(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 182(3)(b): repealed, on 3 April 2009, by [section 32(3)](../2009/3-corrections-amendment-act-2009.md#DLM1098380) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 182(3)(b): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 182(4): repealed, on 3 April 2009, by [section 32(4)](../2009/3-corrections-amendment-act-2009.md#DLM1098380) of the Corrections Amendment Act 2009 (2009 No 3).
-- Section 182(4): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 182(5): amended, on 3 April 2009, by [section 32(5)](../2009/3-corrections-amendment-act-2009.md#DLM1098380) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 182(6): repealed, on 3 April 2009, by [section 32(6)](../2009/3-corrections-amendment-act-2009.md#DLM1098380) of the Corrections Amendment Act 2009 (2009 No 3).
 
 </details>
 
 ### Information sharing about child sex offenders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 7 July 2004, by [section 14(5)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+
+</details>
 
 <a id="DLM296579"></a>
 
@@ -4410,7 +4471,7 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 
 (2) Nothing in subsection (1) limits the operation of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or [section 182](#DLM296576) of this Act.
 
-(3) The purposes for which personal information about a child sex offender may be disclosed under an information sharing agreement between specified agencies are:—
+(3) The purposes for which personal information about a child sex offender may be disclosed under an information sharing agreement between specified agencies are:
 
 - (a) to monitor compliance by the child sex offender with his or her release conditions (including conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002), detention conditions (if the offender is serving a sentence of imprisonment on home detention), conditions of a sentence of supervision, intensive supervision, community detention, or home detention (imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002), post-detention conditions of a sentence of home detention, or conditions of an extended supervision order:
 - (b) to manage the risk that the offender may commit further sexual offences against children:
@@ -4421,7 +4482,8 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 
 <details><summary>Amendment history</summary>
 
-- Section 182A and preceding heading were inserted, as from 8 July 2004, by [section 14(5)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67)
+- Section 182A: inserted, on 7 July 2004, by [section 14(5)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 182A heading: amended, on 7 July 2004, by [section 32(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098380) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 182A(3)(a): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 182A(4): added, on 3 April 2009, by [section 33](../2009/3-corrections-amendment-act-2009.md#DLM1098381) of the Corrections Amendment Act 2009 (2009 No 3).
 
@@ -4433,7 +4495,7 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 
 (1) For the purposes of [section 182A](#DLM296579), **child sex offender** means a person who—
 
-- (a) has been convicted of a relevant offence as defined in [section 107B(1)](../2002/10-parole-act-2002.md#DLM139607) of the Parole Act 2002 (other than where the offence is one referred to in [section 107B(3)](../2002/10-parole-act-2002.md#DLM139607) (pornography offences)); and
+- (a) has been convicted of a relevant offence as defined in [section 107B(1)](../2002/10-parole-act-2002.md#DLM139607) of the Parole Act 2002 (other than where the offence is one referred to in section 107B(3) (pornography offences)); and
 - (b) whose sentence for the relevant offence has not been quashed or otherwise set aside; and
 - (c) who is subject to release conditions (including conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002), detention conditions (if the offender is serving a sentence of imprisonment on home detention), conditions of a sentence of supervision, intensive supervision, community detention, or home detention (imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002), post-detention conditions of a sentence of home detention, or conditions of an extended supervision order.
 
@@ -4444,7 +4506,7 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 
 <details><summary>Amendment history</summary>
 
-- Section 182B was inserted, as from 8 July 2004, by [section 14(5)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67)
+- Section 182B: inserted, on 7 July 2004, by [section 14(5)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 182B(1)(c): substituted, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 182B(2)(a): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
@@ -4465,7 +4527,7 @@ For the purposes of [section 182A](#DLM296579), **specified agency** means—
 
 <details><summary>Amendment history</summary>
 
-- Section 182C was inserted, as from 8 July 2004, by [section 14(5)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67)
+- Section 182C: inserted, on 7 July 2004, by [section 14(5)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 
 </details>
 
@@ -4485,7 +4547,7 @@ For the purposes of [section 182A](#DLM296579), **specified agency** means—
 
 <details><summary>Amendment history</summary>
 
-- Section 182D was inserted, as from 8 July 2004, by [section 14(5)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67)
+- Section 182D: inserted, on 7 July 2004, by [section 14(5)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 
 </details>
 
@@ -4497,7 +4559,7 @@ When specified agencies enter into an information sharing agreement, the agreeme
 
 <details><summary>Amendment history</summary>
 
-- Section 182E was inserted, as from 8 July 2004, by [section 14(5)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67)
+- Section 182E: inserted, on 7 July 2004, by [section 14(5)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 
 </details>
 
@@ -4507,9 +4569,15 @@ When specified agencies enter into an information sharing agreement, the agreeme
 
 #### 183 Inquests on prisoners
 
-If any prisoner dies, the prison manager must immediately report the death to a member of the police.
+If any prisoner dies, the prison manager must immediately report the death to a constable.
 
 1954 No 51 s 40
+
+<details><summary>Amendment history</summary>
+
+- Section 183: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 ### Power to arrest persons unlawfully at large
 
@@ -4517,9 +4585,15 @@ If any prisoner dies, the prison manager must immediately report the death to a 
 
 #### 184 Arrest of person unlawfully at large
 
-Any member of the police or officer may arrest without warrant any person who, having been sentenced to imprisonment or having been committed to a prison, is unlawfully at large, and may take him or her to any place where he or she may be lawfully detained.
+Any constable or officer may arrest without warrant any person who, having been sentenced to imprisonment or having been committed to a prison, is unlawfully at large, and may take him or her to any place where he or she may be lawfully detained.
 
 1954 No 51 s 41
+
+<details><summary>Amendment history</summary>
+
+- Section 184: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
 
 ### Property damage caused by escapers
 
@@ -4582,9 +4656,15 @@ Any member of the police or officer may arrest without warrant any person who, h
 
 - (a) if, at the time the escaper escaped, the escaper was a prisoner of a contract prison, by the contractor responsible for managing that prison:
 - (b) despite paragraph (a), if, at the time the escaper escaped, the escaper was under the control of a security officer, by the security contractor by whom that security officer was employed at the time:
-- (c) in any other case, out of the Crown Bank Account from money appropriated by Parliament for the purpose.
+- (c) in any other case, out of a Crown Bank Account from money appropriated by Parliament for the purpose.
 
 1954 No 51 s 41A(8), (10)
+
+<details><summary>Amendment history</summary>
+
+- Section 187(2)(c): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
 
 <a id="DLM297100"></a>
 
@@ -4734,8 +4814,8 @@ If a prison manager believes on reasonable grounds that an unauthorised electron
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 25 January 2005, by [section 37(1)](113-public-finance-amendment-act-2004.md#DLM328867) Public Finance Amendment Act 2004 (2004 No 113) by substituting “section 43 of the Public Finance Act 1989” for “section 30 of the State Sector Act 1988”.
-- Subsection (1)(b)(i) was amended, as from 15 December 2005, by [section 5](../2005/97-corrections-amendment-act-2005.md#DLM361180) Corrections Amendment Act 2005 (2005 No 97) by substituting “control or supervision” for “control and supervision”.
+- Section 190(1): amended, on 25 January 2005, by [section 37(1)](113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 190(1)(b)(i): amended, on 15 December 2005, by [section 5](../2005/97-corrections-amendment-act-2005.md#DLM361180) of the Corrections Amendment Act 2005 (2005 No 97).
 
 </details>
 
@@ -4813,7 +4893,7 @@ No direction may be given under [section 191](#DLM297107) that is inconsistent w
 
 (3) No person is exempted from liability under subsection (1) for any act or omission to act that constitutes bad faith or gross negligence on the part of that person.
 
-(4) Nothing in this section prevents the Crown from making any ex gratia payment it considers justifiable on the basis of hardship or fairness.
+(4) Nothing in this section prevents the Crown from making any *ex gratia* payment it considers justifiable on the basis of hardship or fairness.
 
 2002 No 33 [ss 109(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), [110](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
 
@@ -4831,13 +4911,13 @@ No direction may be given under [section 191](#DLM297107) that is inconsistent w
   - (ii) by security contractors in relation to the provision of courtroom custodial services and escort services:
 - (c) information about official policy and guidance on the interpretation of provisions of this Act, the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), or any regulations made under any of those Acts.
 
-(2) The Commissioner of Police may issue or provide to staff members of police jails, employees of the police, and other persons visiting those prisons—
+(2) The Commissioner of Police may issue or provide to staff members of Police jails, employees of the Police, and other persons visiting those prisons—
 
 - (a) guidelines on the exercise of powers under this Act or regulations made under this Act:
-- (b) instructions or guidelines relating to procedures to be followed or standards to be met in the management of police jails:
+- (b) instructions or guidelines relating to procedures to be followed or standards to be met in the management of Police jails:
 - (c) information about official policy and guidance on the interpretation of provisions of this Act, the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631), or any regulations made under any of those Acts.
 
-(3) Instructions issued under subsection (l)(b) or subsection (2)(b) may not impose obligations on any person other than contractors, security contractors, employees of contractors or security contractors, employees of the department, employees of the police, or staff members of prisons.
+(3) Instructions issued under subsection (1)(b) or subsection (2)(b) may not impose obligations on any person other than contractors, security contractors, employees of contractors or security contractors, employees of the department, employees of the Police, or staff members of prisons.
 
 ### Royal prerogative not affected
 
@@ -4902,7 +4982,7 @@ No prison may be managed by any person except—
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1)(b)(v) was inserted, as from 15 December 2005, by [section 6](../2005/97-corrections-amendment-act-2005.md#DLM361181) Corrections Amendment Act 2005 (2005 No 97).
+- Section 200(1)(b)(v): added, on 15 December 2005, by [section 6](../2005/97-corrections-amendment-act-2005.md#DLM361181) of the Corrections Amendment Act 2005 (2005 No 97).
 
 </details>
 
@@ -4925,7 +5005,9 @@ Regulations made under [section 200(1)(a)](#DLM297121) may include (without limi
 
 <a id="DLM297124"></a>
 
-#### 202 Regulations relating to safe custody of prisoners Regulations made under section 200(1)(c) may include (without limitation) provisions—
+#### 202 Regulations relating to safe custody of prisoners
+
+Regulations made under section 200(1)(c) may include (without limitation) provisions—
 
 - (a) regulating the separation of prisoners, including (without limitation) provisions requiring the separation of—
   - (i) accused and convicted persons:
@@ -4974,58 +5056,21 @@ Regulations made under [section 200(1)(d)](#DLM297121) may include (without limi
 
 1954 No 51 s 45(1)
 
-### Amendments to the Immigration Act 1987
+### Amendment to Immigration Act 1987
 
 <a id="DLM297127"></a>
 
 #### 204 New section 141AC inserted
 
-The Immigration Act 1987 is amended by inserting, after [section 141AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), the following section:
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)*.
 
-> #### 141AC Disclosure of immigration information for Corrections purposes
->
-> (1) The purpose of this section is to facilitate the disclosure of information by the Department of Labour to the Department of Corrections for the purpose of determining the immigration status of any person sentenced to imprisonment.
->
-> (2) For the purpose of this section, the chief executive of the Department of Labour may from time to time, in accordance with arrangements in writing made from time to time between the chief executive of the Department of Labour and the chief executive of the Department of Corrections, supply to that chief executive, in respect of those persons sentenced to imprisonment identified by that chief executive, the information specified in subsection (3).
->
-> (3) The information referred to in subsection (2) is as follows:
->
-> - (a) identifying information about the person:
-> - (b) the prisoner's immigration status under this Act and—
->   - (i) any changes to that status:
->   - (ii) any action taken under this Act in respect of that person.
->
-> (4) The chief executive of the Department of Labour may, for the purpose of this section, supply the information requested to any officer or employee or agent of the Department of Corrections who is authorised for the purpose by the chief executive of that department.
->
-> (5) Information supplied under subsection (2) may be supplied in any form that is determined by agreement between the chief executive of the Department of Labour and the chief executive of the Department of Corrections.
->
-> (6) In this section **identifying information** in relation to any person includes the person's full name, date and place of birth, gender, Corrections unique identifying number, citizenship, and any known alias.
-
-### Amendments to Privacy Act 1993
+### Amendment to Privacy Act 1993
 
 <a id="DLM297131"></a>
 
 #### 205 Amendments to Privacy Act 1993
 
-(1) The definition of **adverse action** in [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 is amended by adding the following paragraph:
-
-> - (g) to deport the individual from New Zealand, or to revoke the individual's permit or visa entitling the individual to enter or remain in New Zealand or to make or execute a removal order.
-
-(2) [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 is amended—
-
-- (a) by omitting the item relating to the Penal Institutions Act 1954 and inserting in its appropriate alphabetical order the following item:
-
-  > |  |  |
-  > | --- | --- |
-  > | Corrections Act 2004 | Sections 180, 181, 182, and 204 |
-
-- (b) by omitting the item relating to the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) and substituting the following item:
-
-  > |  |  |
-  > | --- | --- |
-  > | Immigration Act 1987 | Sections 141AC and 141A |
-
-(3) [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 is amended in the manner set out in [Schedule 1](#DLM297178).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)*.
 
 ### Other amendments and repeals
 
@@ -5319,7 +5364,7 @@ Every security classification assigned to an inmate under section 17A of the Pen
 
 #### 226 Superintendents deemed to be prison managers
 
-Every person who, immediately before the commencement of this section, holds office as a superintendent of a penal institution is, on the commencement of this section, deemed to have been appointed, under [section 11(1), or (2), or (3)](#DLM295408) as the case requires, as the manager of that prison.
+Every person who, immediately before the commencement of this section, holds office as a superintendent of a penal institution is, on the commencement of this section, deemed to have been appointed, under [section 11(1), (2), or (3)](#DLM295408) as the case requires, as the manager of that prison.
 
 <a id="DLM297165"></a>
 
@@ -5361,7 +5406,7 @@ Every person who, immediately before the commencement of this section, holds off
 (2) Every person to whom this section applies is, on the commencement of this section,—
 
 - (a) deemed to have been temporarily released from custody under [section 62](#DLM295478) of this Act, subject to any conditions imposed on that release under section 21 of the Penal Institutions Act 1954; and
-- (b) subject to [section 63](#DLM295479) of this Act, which applies with any necessary modifications.
+- (b) subject to [section 63](#DLM295479), which applies with any necessary modifications.
 
 <a id="DLM297170"></a>
 
@@ -5369,10 +5414,10 @@ Every person who, immediately before the commencement of this section, holds off
 
 (1) This section applies in respect of any direction under section 21A of the Penal Institutions Act 1954 authorising the release of a person to engage in employment that is in force immediately before the commencement of this section.
 
-(2) Every direction referred to in subsection (1) is, on and after the commencement of this section, deemed to be an authority for the temporary release of the person from custody under [section 62](#DLM295478) of this Act, and the person—
+(2) Every direction referred to in subsection (1) is, on and after the commencement of this section, deemed to be an authority for the temporary release of the person from custody under [section 62](#DLM295478), and the person—
 
 - (a) may be temporarily released from custody under [section 62](#DLM295478) of this Act to engage in employment, subject to any conditions imposed on that release under section 21A of the Penal Institutions Act 1954:
-- (b) is subject to [section 63](#DLM295479) of this Act, which applies with any necessary modifications.
+- (b) is subject to [section 63](#DLM295479), which applies with any necessary modifications.
 
 <a id="DLM297171"></a>
 
@@ -5395,7 +5440,7 @@ Every person who, immediately before the commencement of this section, holds off
 
 (2) Every alleged offence to which this section applies may, on and after the commencement of this section, be dealt with under sections 32 to 36 of that Act, despite the repeal of those provisions by this Act, and sections 32 to 32A of the Penal Institutions Act 1954 continue to apply as if—
 
-- (a) for every reference to Superintendent there were substituted the words “prison manager” ; and
+- (a) for every reference to Superintendent there were substituted the words “prison manager”; and
 - (b) for every reference to inmate there were substituted the word “prisoner”.
 
 ### Drug and alcohol strategy
@@ -5421,7 +5466,7 @@ Any drug and alcohol strategy issued under section 36B of the Penal Institutions
 
 - (a) deemed to be established under [section 32](#DLM295436) of this Act as a prison:
 - (b) if declared to be a prison under section 4 of the Penal Institutions Act 1954, deemed to be established under [section 32](#DLM295436) of this Act as a corrections prison:
-- (c) if declared to be a police jail under section 4 of the Penal Institutions Act 1954, deemed to be established under [section 32](#DLM295436) of this Act as a police jail.
+- (c) if declared to be a Police jail under section 4 of the Penal Institutions Act 1954, deemed to be established under [section 32](#DLM295436) of this Act as a Police jail.
 
 (3) In any Act, regulation, rule, order, agreement, deed, instrument, application, notice, or other document of any kind in force at the commencement of this section, every reference to a superintendent of a penal institution or the superintendent of a specified penal institution, must on the commencement of this section, unless the context otherwise requires, be read as a reference to a manager of a prison or the manager of the specified prison, as the case may require.
 
@@ -5429,32 +5474,11 @@ Any drug and alcohol strategy issued under section 36B of the Penal Institutions
 
 <a id="DLM297178"></a>
 
-## Schedule 1 Substantive amendments to Schedule 5 of Privacy Act 1993
+## Schedule 1 Substantive amendments to [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of Privacy Act 1993
 
 [s 205](#DLM297131)
 
-<a id="DLM1831500"></a>
-
-###### Items relating to “Police Records”
-
-Insert after paragraph (a) in the third column in the item relating to the Department of Corrections opposite the item “Offender identity” the following paragraph:
-
-> - (ab) undertaking criminal history checks of persons wishing to visit prisons who have consented to such a check; or
-
-Omit from paragraph (b) in the third column opposite the item “Protection orders” the words “or community programme” and substitute the words “community programme, or community work”.
-
-Omit from paragraph (b) in the third column opposite the item “Restraining orders” the words “or community programme” and substitute the words “community programme, or community work”.
-
-<a id="DLM1831501"></a>
-
-###### Items relating to “Department of Corrections records”
-
-Omit from the third column opposite the item “Community-based sentences and conditions of release” the item relating to Police and substitute the following item:
-
-> Police (access is limited to—
->
-> - (a) the person's area of reporting:
-> - (b) in the case of a person released from a prison, the conditions of the person's release (whether imposed on release or imposed or varied subsequently, and including any direction issued to that person by a probation officer)
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)*.
 
 <a id="DLM1827005"></a>
 
@@ -5466,742 +5490,343 @@ Omit from the third column opposite the item “Community-based sentences and co
 
 #### Alcoholism and Drug Addiction Act 1966 (1966 No 97)
 
-Omit from [sections 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md), and [21(1), (2), and (5)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) the words “penal institution” and substitute in each case the word “prison”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md)*.
 
 <a id="DLM1827007"></a>
 
 #### Armed Forces Discipline Act 1971 (1971 No 53)
 
-Repeal the definition of **penal institution** in [section 2(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM401069).
-
-Insert in [section 2(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM401069) after the definition of **president**:
-
-> **prison** means any prison established or deemed to be established under the Corrections Act 2004
-
-.
-
-Omit from [sections 20(2)](../1971/53-armed-forces-discipline-act-1971.md#DLM402362), [46(2)(c)](../1971/53-armed-forces-discipline-act-1971.md#DLM402724), [93(2)](../1971/53-armed-forces-discipline-act-1971.md#DLM403048), [168(1), (2), and (2A)](../1971/53-armed-forces-discipline-act-1971.md#DLM403808), [169(1)(a) and (3)(a)(i) to (v)](../1971/53-armed-forces-discipline-act-1971.md#DLM403817), [170(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM403822), [171(3) and (4)(a)](../1971/53-armed-forces-discipline-act-1971.md#DLM403825), [173(b)](../1971/53-armed-forces-discipline-act-1971.md#DLM403829), [174](../1971/53-armed-forces-discipline-act-1971.md#DLM403833), [175(2)(g)](../1971/53-armed-forces-discipline-act-1971.md#DLM403836), [177(2)](../1971/53-armed-forces-discipline-act-1971.md#DLM403845), [191(8)](../1971/53-armed-forces-discipline-act-1971.md#DLM404027), and [196(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404071) the words “penal institution” in each place where they appear and substitute in each case the word “prison”.
-
-Omit from [sections 93(2)](../1971/53-armed-forces-discipline-act-1971.md#DLM403048), [170(1) and (2)](../1971/53-armed-forces-discipline-act-1971.md#DLM403822), and [177(2)](../1971/53-armed-forces-discipline-act-1971.md#DLM403845) the word “superintendent” and substitute in each case the words “prison manager”.
-
-Omit from [section 175(3)](../1971/53-armed-forces-discipline-act-1971.md#DLM403836) the expression “Penal Institutions Act 1954” and substitute the expression “Corrections Act 2004”.
-
-Omit from [section 175(3)](../1971/53-armed-forces-discipline-act-1971.md#DLM403836) the word “superintendents” and substitute the words “prison managers”.
+*Amendment(s) incorporated in the [Act(s)](../1971/53-armed-forces-discipline-act-1971.md#DLM401069)*.
 
 <a id="DLM1827008"></a>
 
 #### Bail Act 2000 (2000 No 38)
 
-Omit from [sections 30(3)](../2000/38-bail-act-2000.md#DLM68944), [32(2)](../2000/38-bail-act-2000.md#DLM68950), [33(1)](../2000/38-bail-act-2000.md#DLM68953), [39A(3)(b)](../2000/38-bail-act-2000.md#DLM68967), and [65A(3)(b)](../2000/38-bail-act-2000.md#DLM69617) and [33(1)](../2000/38-bail-act-2000.md#DLM68953) the word “Superintendent” and substitute in each case the words “prison manager”.
-
-Omit from [sections 30(3)](../2000/38-bail-act-2000.md#DLM68944), [32(2)](../2000/38-bail-act-2000.md#DLM68950), [33(1)](../2000/38-bail-act-2000.md#DLM68953), [39A(3)(b)](../2000/38-bail-act-2000.md#DLM68967), [47](../2000/38-bail-act-2000.md#DLM68983), [64](../2000/38-bail-act-2000.md#DLM69611), [65A(3)(b)](../2000/38-bail-act-2000.md#DLM69617), and [69(6)](../2000/38-bail-act-2000.md#DLM69626) the words “penal institution” and substitute in each case the word “prison”.
-
-<details><summary>Amendment history</summary>
-
-- The first item was amended, as from 7 July 2004 by [section 25(a)](68-sentencing-amendment-act-2004.md#DLM304813) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67) by substituting “33(1), 39A(3)(b), and 65A(3)(b)” for “and 33(1)”.
-- The second item was amended, as from 7 July 2004 by [section 25(b)](68-sentencing-amendment-act-2004.md#DLM304813) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67) by inserting “39A(3)(b),” after “33(1),”.
-- The second item was amended, as from 7 July 2004 by [section 25(c)](68-sentencing-amendment-act-2004.md#DLM304813) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67) by inserting “65A(3)(b),” after “64,”.
-
-</details>
+*Amendment(s) incorporated in the [Act(s)](../2000/38-bail-act-2000.md#DLM68944)*.
 
 <a id="DLM1827009"></a>
 
 #### Burial and Cremation Act 1964 (1964 No 75)
 
-Omit from [section 49(1)](../1964/75-burial-and-cremation-act-1964.md#DLM355858) the words “penal institution” and substitute the word “prison”.
+*Amendment(s) incorporated in the [Act(s)](../1964/75-burial-and-cremation-act-1964.md#DLM355858)*.
 
 <a id="DLM1827010"></a>
 
 #### Child Support Act 1991 (1991 No 142)
 
-Repeal the definition of **prison inmate** in [section 73(3)](../1991/142-child-support-act-1991.md#DLM254340) and substitute:
-
-> **prisoner** means a person who is in legal custody for the time being under the Corrections Act 2004
-
-.
-
-Omit from paragraph (a) of the definition of **period of hospitalisation** and **period of imprisonment** in section 73(4) the words “prison inmate” and substitute the word “prisoner”.
-
-Omit from [sections 74(2)](../1991/142-child-support-act-1991.md#DLM254359) and [75(1)(a)](../1991/142-child-support-act-1991.md#DLM254363) the words “prison inmate” and substitute in each case the word “prisoner”.
-
-Omit from the heading to [section 76](../1991/142-child-support-act-1991.md#DLM254374) the words “**Prison inmate**” and substitute the word “**Prisoner**”.
+*Amendment(s) incorporated in the [Act(s)](../1991/142-child-support-act-1991.md#DLM254340)*.
 
 <a id="DLM1827011"></a>
 
 #### Children, Young Persons, and their Families Act 1989 (1989 No 24)
 
-Omit from paragraph (c)(i) of the definition of **residence** in section 2(1) the words “penal institution” and substitute the word “prison”.
-
-Omit from [sections 238(1B)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152948), [239(3) and (3)(f)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152953), and [252(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152990) the words “penal institution” and substitute in each case the word “prison”.
+*Amendment(s) incorporated in the [Act(s)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152948)*.
 
 <a id="DLM1827012"></a>
 
 #### Commissions of Inquiry Act 1908 (1908 No 25)
 
-Omit from [section 13A(2)(b)](../1908/25-commissions-of-inquiry-act-1908.md#DLM139182) the words “Superintendent of any penal institution” and substitute the words “prison manager of any prison”.
+*Amendment(s) incorporated in the [Act(s)](../1908/25-commissions-of-inquiry-act-1908.md#DLM139182)*.
 
 <a id="DLM1827013"></a>
 
 #### Coroners Act 1988 (1988 No 111)
 
-*\[Repealed\]*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)*.
 
 <a id="DLM1827014"></a>
 
 #### Courts Martial Appeals Act 1953 (1953 No 100)
 
-Omit from [section 21(b)](../1953/100-courts-martial-appeals-act-1953.md#DLM283298) the expression “Penal Institutions Act 1954” and substitute the expression “Corrections Act 2004”.
+*Amendment(s) incorporated in the [Act(s)](../1953/100-courts-martial-appeals-act-1953.md#DLM283298)*.
 
 <a id="DLM1827015"></a>
 
 #### Courts Security Act 1999 (1999 No 115)
 
-Omit from [section 25(1)(b)](../1999/115-courts-security-act-1999.md#DLM43435) the expression “Penal Institutions Act 1954” and substitute the expression “Corrections Act 2004”.
+*Amendment(s) incorporated in the [Act(s)](../1999/115-courts-security-act-1999.md#DLM43435)*.
 
 <a id="DLM1827016"></a>
 
 #### Credit (Repossession) Act 1997 (1997 No 85)
 
-Omit from [section 16(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) the words “penal institution” and substitute the word “prison”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md)*.
 
 <a id="DLM1827017"></a>
 
 #### Crimes Act 1961 (1961 No 43)
 
-Insert in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) after the definition of **person, owner**:
-
-> **prison manager** means the manager of a prison
-
-.
-
-Repeal the definition of **Superintendent** in section 2(1).
-
-Omit from [section 17(3)](../1961/43-crimes-act-1961.md#DLM328066) the expression “Penal Institutions Act 1954” and substitute the expression “Corrections Act 2004”.
-
-Omit from [sections 19E(2) and (3)](../1961/43-crimes-act-1961.md#DLM328208), [26(1) to (3)](../1961/43-crimes-act-1961.md#DLM328232), [27](../1961/43-crimes-act-1961.md#DLM328236), [28(1)](../1961/43-crimes-act-1961.md#DLM328238), [30(2)](../1961/43-crimes-act-1961.md#DLM328244), [322(7)](../1961/43-crimes-act-1961.md#DLM331291), and [392(4)](../1961/43-crimes-act-1961.md#DLM332104) the word “Superintendent” in each place where it appears and substitute in each case the words “prison manager”.
-
-Omit from [sections 26(1)](../1961/43-crimes-act-1961.md#DLM328232), [40(2)](../1961/43-crimes-act-1961.md#DLM328256), [119](../1961/43-crimes-act-1961.md#DLM329011), [120(1)(b)](../1961/43-crimes-act-1961.md#DLM329014), [121(1)](../1961/43-crimes-act-1961.md#DLM329019) and [(2)](../1961/43-crimes-act-1961.md#DLM327394), [122(a) and (b)](../1961/43-crimes-act-1961.md#DLM329023), [168(2)(e)](../1961/43-crimes-act-1961.md#DLM329312), [178(4)(a)](../1961/43-crimes-act-1961.md#DLM329332), [322(7)](../1961/43-crimes-act-1961.md#DLM331291), and [392(4)](../1961/43-crimes-act-1961.md#DLM332104) the words “penal institution” in each place where they appear and substitute in each case the word “prison”.
-
-Omit from [section 40(2)](../1961/43-crimes-act-1961.md#DLM328256) the word “inmate” in both places where it appears and substitute in each case the word “prisoner”.
-
-Omit from the heading to [section 119](../1961/43-crimes-act-1961.md#DLM329011) the words “**penal institution**” and substitute the word “**prison**”.
-
-Omit from [sections 121(2)(aa)](../1961/43-crimes-act-1961.md#DLM329019) and [122(b)](../1961/43-crimes-act-1961.md#DLM329023) the words “section 2 of the Penal Institutions Act 1954” and substitute in each case the words “section 3(1) of the Corrections Act 2004”.
-
-Omit from [section 216B(4)](../1961/43-crimes-act-1961.md#DLM329814) the words “an inmate call under section 210 of the Penal Institutions Act 1954” and substitute the words “prisoner call under section 113 of the Corrections Act 2004”.
-
-Omit from [section 392(4)](../1961/43-crimes-act-1961.md#DLM332104) the words “Superintendents of penal institutions” and substitute the words “prison managers of prisons”.
+*Amendment(s) incorporated in the [Act(s)](../1961/43-crimes-act-1961.md#DLM327394)*.
 
 <a id="DLM1827018"></a>
 
 #### Crimes of Torture Act 1989 (1989 No 106)
 
-Omit from paragraph (a) of the definition of **public official** in section 2(1) the expression “Penal Institutions Act 1954” in both places where it appears and substitute in each case the expression “Corrections Act 2004”.
+*Amendment(s) incorporated in the [Act(s)](../1989/106-crimes-of-torture-act-1989.md#DLM192817)*.
 
 <a id="DLM1827019"></a>
 
 #### Criminal Investigations (Bodily Samples) Act 1995 (1995 No 55)
 
-Repeal the definition of **prison officer** in [section 2(1)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) and substitute:
-
-> **prison officer** means an officer as defined in section 3(1) of the Corrections Act 2004
-
-.
-
-Omit from [sections 4A](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369024) and [46(1)(c)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369538) the words “penal institution” in each place where they appear and substitute in each case the word “prison”.
-
-Omit from [section 46(1)(c)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369538) the words “the custody of a Superintendent in” and substitute the word “custody”.
+*Amendment(s) incorporated in the [Act(s)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913)*.
 
 <a id="DLM1827020"></a>
 
 #### Criminal Justice Act 1985 (1985 No 120)
 
-Omit from the definition of **final release date** in section 2(1) the words “penal institution” and substitute the word “prison”.
-
-Repeal the definition of **inmate** in section 2(1).
-
-Repeal the definition of **penal institution** in section 2(1).
-
-Insert after the definition of **periodic detention centre** in section 2(1):
-
-> **prison** means a prison established or deemed to be established under the Corrections Act 2004
-
-.
-
-Omit from the definition of **prison officer** in section 2(1) the words “section 2 of the Penal Institutions Act 1954” and substitute the words “section 3(1) of the Corrections Act 2004”.
-
-Insert in section 2(1) after the definition of **prison officer**:
-
-> **prisoner** means a person who is for the time being in legal custody under the Corrections Act 2004
-
-.
-
-Omit from the definition of **staff member of a penal institution** in section 2(1) the words “section 2 of the Penal Institutions Act 1954” and substitute the words “section 3(1) of the Corrections Act 2004”.
-
-Omit from [sections 142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) and [142AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) the words “penal institution” in each place where they appear and substitute in each case the word “prison”.
-
-Omit from [sections 142(5B)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) and [142AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) and [147(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) the word “Superintendent” in each place where it appears and substitute in each case the word “manager”.
-
-Omit from [section 142A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) the expression “Penal Institutions Act 1954” in each place where it appears and substitute in each case the expression “Corrections Act 2004”.
-
-Omit from [section 147(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) the words “penal institutions” in each place where they appear and substitute in each case the word “prisons”.
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM1827021"></a>
 
 #### Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115)
 
-Omit from [sections 28(3)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223893), [38(2) and (4)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224509), [41](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224514), and [46(1)(b)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224523) the words “penal institution” in each place where they appear and substitute in each case the word “prison”.
-
-Omit from the heading to [section 41](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224514) the words “**penal institutions**” and substitute the word “**prisons**”.
-
-Omit from [section 41(1)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224514) and [46(1)(b)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224523) the word “superintendent” in every place where it appears and substitute in each case the word “manager”.
-
-Omit from [section 41(3)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224514) the words “the legal custody of the superintendent concerned, even though the person is absent from the penal institution” and substitute the words “legal custody under the Corrections Act 2004, even though the person is absent from the prison”.
+*Amendment(s) incorporated in the [Act(s)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM223893)*.
 
 <a id="DLM1827022"></a>
 
 #### Criminal Records (Clean Slate) Act 2004 (2004 No 36)
 
-Omit from the definition of **prison officer** in [section 4](36-criminal-records-clean-slate-act-2004.md#DLM280848) the words “section 2(1) of the Penal Institutions Act 1954” and substitute the words “section 3(1) of the Corrections Act 2004”.
-
-Omit from the definition of **security officer** in section 4 the words “section 2(1) of the Penal Institutions Act 1954” and substitute the words “section 3(1) of the Corrections Act 2004”.
+*Amendment(s) incorporated in the [Act(s)](36-criminal-records-clean-slate-act-2004.md#DLM280848)*.
 
 <a id="DLM1827023"></a>
 
 #### District Courts Act 1947 (1947 No 16)
 
-Omit from [section 11B(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) the words “section 36G of that Act” and substitute the words “section 166 of the Corrections Act 2004”.
-
-Omit from [section 11B(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) the words “section 2(1) of the Penal Institutions Act 1954” and substitute the words “section 3(1) of the Corrections Act 2004”.
-
-Omit from [section 97(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) the words “the Penal Institutions Act 1954, and the Superintendent” and substitute the words “or deemed to be established under the Corrections Act 2004, and the prison manager”.
-
-Omit from [section 109(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) the words “penal institution” and substitute the word “prison”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)*.
 
 <a id="DLM1827024"></a>
 
 #### Electoral Act 1993 (1993 No 87)
 
-Repeal the definition of **penal institution** in [section 3(1)](../1993/87-electoral-act-1993.md#DLM307525).
-
-Insert in [section 3(1)](../1993/87-electoral-act-1993.md#DLM307525) after the definition of **prescribed**:
-
-> **prison** means a prison established or deemed to be established under the Corrections Act 2004
-
-.
-
-Omit from [sections 72(5)](../1993/87-electoral-act-1993.md#DLM308818), [80(1)(d)](../1993/87-electoral-act-1993.md#DLM308839), and [81(1)](../1993/87-electoral-act-1993.md#DLM308846) the words “penal institution” in each place where they appear and substitute in each case the word “prison”.
-
-Omit from the heading to [section 81](../1993/87-electoral-act-1993.md#DLM308846) the words “**penal institution**” and substitute the word “**prison**”.
-
-Omit from [section 81(1)](../1993/87-electoral-act-1993.md#DLM308846) the word “superintendent” and substitute the words “prison manager”.
-
-Omit from [section 81(1)](../1993/87-electoral-act-1993.md#DLM308846) the word “inmate” and substitute the word “prisoner”.
+*Amendment(s) incorporated in the [Act(s)](../1993/87-electoral-act-1993.md#DLM307525)*.
 
 <a id="DLM1827025"></a>
 
 #### Electricity Industry Reform Act 1998 (1998 No 88)
 
-Omit from [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) the words “penal institution of a kind specified in section 4(1) of the Penal Institutions Act 1954” and substitute the words “prison that is a Corrections prison or a police jail”
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md)*.
 
 <a id="DLM1827026"></a>
 
 #### Extradition Act 1999 (1999 No 55)
 
-Repeal the definition of **penal institution** in section 2(1).
-
-Insert in section 2(1) after the definition of **penalty**:
-
-> **prison** means a prison established or deemed to be established under the Corrections Act 2004
-
-.
-
-Omit from [sections 2(4)](../1999/55-extradition-act-1999.md#DLM25635), [26(1)(a)](../1999/55-extradition-act-1999.md#DLM26233), [27](../1999/55-extradition-act-1999.md#DLM26237), [28(2)(a)](../1999/55-extradition-act-1999.md#DLM26241), [32(1)](../1999/55-extradition-act-1999.md#DLM26251), [33(1) and (3)](../1999/55-extradition-act-1999.md#DLM26253), [34(1)(c) and (3)](../1999/55-extradition-act-1999.md#DLM26255), [46(1)(a)](../1999/55-extradition-act-1999.md#DLM26287), [48(1)(c)](../1999/55-extradition-act-1999.md#DLM26292), [51(1)](../1999/55-extradition-act-1999.md#DLM26700), [52](../1999/55-extradition-act-1999.md#DLM26702), [53(2)(b)(i)](../1999/55-extradition-act-1999.md#DLM26706), [54(1), (2)(a), (3), and (6)](../1999/55-extradition-act-1999.md#DLM26710), [55(1)(c) and (4)](../1999/55-extradition-act-1999.md#DLM26714), [62(1)(a)](../1999/55-extradition-act-1999.md#DLM26733), [66(1)(c)](../1999/55-extradition-act-1999.md#DLM26740), [95(4)](../1999/55-extradition-act-1999.md#DLM26784), [96(3)(a) and (6)](../1999/55-extradition-act-1999.md#DLM26786), and [98(1)(a), (2), and (3)](../1999/55-extradition-act-1999.md#DLM26790),  the words “penal institution” in each place where they appear and substitute in each case the word “prison”.
-
-Omit from [section 2(4)(c)](../1999/55-extradition-act-1999.md#DLM25635) the words “under section 21 of the Penal Institutions Act 1954” and substitute the words “under section 62 of the Corrections Act 2004”.
-
-Omit from the headings to [sections 27](../1999/55-extradition-act-1999.md#DLM26237) and [52](../1999/55-extradition-act-1999.md#DLM26702) the words “**penal institution**” and substitute in each case the word “**prison**”.
-
-Omit from [section 66(1)(c)](../1999/55-extradition-act-1999.md#DLM26740) the words “Penal Institutions Act 1954” and substitute the words “Corrections Act 2004”.
-
-Omit from [section 67(b)(i)](../1999/55-extradition-act-1999.md#DLM26744) the words “section 2 of the Penal Institutions Act 1954” and substitute the words “section 3(1) of the Corrections Act 2004”.
-
-Omit from [section 98(1)(a)](../1999/55-extradition-act-1999.md#DLM26790) the word “Superintendent” and substitute the words “prison manager”.
-
-Omit from [section 98(3)](../1999/55-extradition-act-1999.md#DLM26790) the words “section 41 of the Penal Institutions Act 1954” and substitute the words “section 184 of the Corrections Act 2004”.
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM1827027"></a>
 
 #### Government Superannuation Fund Act 1956 (1956 No 47)
 
-Omit from the definition of **member of the Prisons Service** in [section 2(1)](../1956/47-superannuation-act-1956.md#DLM446007) the words “prison inmates” and substitute the word “prisoners”.
+*Amendment(s) incorporated in the [Act(s)](../1956/47-superannuation-act-1956.md#DLM446007)*.
 
 <a id="DLM1827028"></a>
 
 #### Government Superannuation Fund Amendment Act 1962 (1962 No 130)
 
-Omit from the definition of **member of the Prisons Service** in [section 17](../1962/130-superannuation-amendment-act-1962.md#DLM340795) the words “prison inmates” and substitute the word “prisoners”.
+*Amendment(s) incorporated in the [Act(s)](../1962/130-superannuation-amendment-act-1962.md#DLM340795)*.
 
 <a id="DLM1827029"></a>
 
 #### Habeas Corpus Act 2001 (2001 No 31)
 
-Omit from [section 8(a)](../2001/31-habeas-corpus-act-2001.md#DLM91782) the words “Superintendent of a penal institution” and substitute the words “prison manager of a prison”.
+*Amendment(s) incorporated in the [Act(s)](../2001/31-habeas-corpus-act-2001.md#DLM91782)*.
 
 <a id="DLM1827030"></a>
 
 #### Health Act 1956 (1956 No 65)
 
-Omit from [section 22C(2)(a)](../1956/65-health-act-1956.md#DLM306636) the words “penal institution within the meaning of the Penal Institutions Act 1954” and substitute the words “prison within the meaning of the Corrections Act 2004”.
-
-Omit from [section 22C(2)(b)](../1956/65-health-act-1956.md#DLM306636) the expression “Criminal Justice Act 1985” and substitute the words “Corrections Act 2004”.
+*Amendment(s) incorporated in the [Act(s)](../1956/65-health-act-1956.md#DLM306636)*.
 
 <a id="DLM1827031"></a>
 
 #### Health and Disability Services (Safety) Act 2001 (2001 No 93)
 
-Omit paragraph (a) of [section 8(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120536) and substitute:
-
-> - (a) a prison within the meaning of section 3(1) of the Corrections Act 2004; or
-
-.
+*Amendment(s) incorporated in the [Act(s)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120536)*.
 
 <a id="DLM1827032"></a>
 
 #### Human Tissue Act 1964 (1964 No 19)
 
-*\[Repealed\]*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md)*.
 
 <a id="DLM1827033"></a>
 
 #### Immigration Act 1987 (1987 No 74)
 
-Omit from [sections 61(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [62(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [80(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [83(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [85(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [106(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [108(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [128(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [128AA(8)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [128AC(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [128B(7)(b)(iii) and (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [129H(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), and [129P(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) the words “penal institution” in each place where they appear and substitute in each case the word “prison”.
-
-Repeal [section 62(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).
-
-Omit from [sections 85(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [86(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [108(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [109(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [128(9) and (11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), and [128B(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) the word “superintendent” and substitute in each case the word “manager”.
-
-Omit from the headings to [sections 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) and [109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) the words “**penal institution**” and substitute the word “**prison**”.
-
-Omit from [section 102(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) the words “a penal institution, and shall be treated for the purposes of the Penal Institutions Act 1954 as if that person were an inmate awaiting trial” and substitute the words “a prison”.
-
-Omit from [sections 114O(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [128(13)(b) and (14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [129H(3) and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), and [129P(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) the word “Superintendent” and substitute in each case the word “manager”.
-
-Repeal [section 128(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).
-
-Repeal [section 128B(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).
-
-Insert in [section 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) after subsection (4):
-
-> (4A) Where a person is detained under this Act in a prison, that person must be treated, in accordance with the Corrections Act 2004 and any regulations made under that Act, regulating the treatment of prisoners detained in prisons under this Act.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)*.
 
 <a id="DLM1827034"></a>
 
 #### Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49)
 
-Omit from [section 121(1) and (2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101492) the words “an inmate in any penal institution” and substitute in each case the words “a prisoner in any prison”.
-
-Repeal [section 121(3)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101492) and substitute:
-
-> (3) In this section, **prisoner** and **prison** have the same meaning as in section 3(1) of the Corrections Act 2004.
-
-Omit from [section 122(2)(a)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101498) the words “penal institution (as defined in the Penal Institutions Act 1954)” and substitute the words “prison (within the meaning of section 3(1) of the Corrections Act 2004)”.
+*Amendment(s) incorporated in the [Act(s)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101492)*.
 
 <a id="DLM1827035"></a>
 
 #### Intellectual Disability (Compulsory Care and Rehabilitation Act 2003 (2003 No 116)
 
-Omit from [section 4(1) and (4)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224585) the expression “Penal Institutions Act 1954” and substitute the expression “Corrections Act 2004”.
-
-Repeal the definition of **inmate** in section 5(1).
-
-Repeal the definition of **prison** in section 5(1) and substitute: .
-
-> **prison** has the same meaning as in section 3(1) of the Corrections Act 2004
-
-.
-
-Insert after the definition of **prison** the following definition:
-
-> **prisoner** means a person who is liable to be detained in a prison—
->
-> - (a) under a sentence; or
-> - (b) while awaiting or during the course of a hearing or trial before a court or while awaiting sentence by a court or pending the determination of an appeal to a court
-
-.
-
-Omit from [sections 6(2)(e)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225172), [29(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225412), [34(3)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225421), [35(2)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225424), [36](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225432), [39(1)(a)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225443), and [117(1)(f)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225963) the words “an inmate” and substitute the words “a prisoner”.
-
-Omit from [sections 29(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225412), [35(1), (2), and (3)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225424), and [36(a)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225432) the words “the inmate” and substitute the words “the prisoner”.
-
-Omit from the heading to [section 29](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225412) the word “**inmate**” and substitute the word “**prisoner**”.
-
-Omit from the heading to [Part 4](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225408), the headings to [subpart 1](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225410) and [subpart 2](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225440) of Part 4, and the heading to [section 36](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225432) the word “**inmates**” and substitute the word “**prisoners**”.
-
-Omit from [sections 29(1), (3)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225412), [34(2)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225421), [35(1), (2), and (3)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225424), [38(3)(b)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225437), [39(3)(b) and (5)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225443), [42](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225450), and [67(5)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225487) the word “superintendent” in each place where it appears and substitute in each case the word “manager”.
-
-Omit from [section 35(2)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225424) the words “the legal custody of the superintendent concerned” and substitute the words “legal custody under the Corrections Act 2004”.
-
-Omit from [sections 38(3)(b)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225437), [39(5)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225443), [42](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225450), [117(1)(f)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225963) the word “custody” in each place where it appears and substitute in each case the word “control”.
+*Amendment(s) incorporated in the [Act(s)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224585)*.
 
 <a id="DLM1827036"></a>
 
 #### International Crimes and International Criminal Court Act 2000 (2000 No 26)
 
-Omit from the definition of **New Zealand prison** in section 4(1) the words “penal institution within the meaning of section 2 of the Penal Institutions Act 1954” and substitute the words “prison within the meaning of section 3(1) of the Corrections Act 2004”.
-
-Omit from the definition of **New Zealand prisoner** in [section 4(1)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM63098) the words “the legal custody of the Superintendent of” and substitute the words “in legal custody at”.
-
-Omit from the definition of **prison officer** in section 4(1) the words “section 2 of the Penal Institutions Act 1954” and substitute the words “section 3(1) of the Corrections Act 2004”.
-
-Omit from [sections 79(1)and (2)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64460) the word “Superintendent” and substitute in each case the words “prison manager”.
-
-Omit from [section 97(4)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64490) the words “in the legal custody of the superintendent of the penal institution from which he or she is so released” and substitute the words “in legal custody for the time being under the Corrections Act 2004”.
-
-Omit from [sections 97(5)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64490), [141(2)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64959), [142](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64962), and [171(3)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM65501) the expression “Penal Institutions Act 1954” and substitute in each case the expression “Corrections Act 2004”.
-
-Repeal [section 141(3)(c) and (d)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64959) and substitute:
-
-> - (c) the ICC prisoner must not, without the prior agreement of the ICC, be—
->   - (i) temporarily released from custody under section 62 of the Corrections Act 2004; or
->   - (ii) temporarily removed from prison under section 62 of the Corrections Act 2004 unless that removal is to a hospital:
-> - (d) the Minister must advise the ICC if the ICC prisoner is transferred to a hospital under section 62 of the Corrections Act 2004
-
-.
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM1827037"></a>
 
-#### International War Crimes Tribunal Act 199 (1995 No 27)
+#### International War Crimes Tribunal Act 1995 (1995 No 27)
 
-Repeal the definition of **penal institution** in section 2 and substitute:
-
-> **prison** has the same meaning as in section 3(1) of the Corrections Act 2004
-
-.
-
-Omit from the definition of **prisoner** in section 2 the words “legal custody of the Superintendent of any penal institution” and substitute the words “legal custody under the Corrections Act 2004”.
-
-Omit from [sections 10(2)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365062), [13(2)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365068), and [31(5)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365097) the word “Superintendent” and substitute in each case the words “prison manager”.
-
-Omit from [sections 10(2)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365062), [13(2)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365068), [16(3)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365075), [31(3)(a), (4), and (5)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365097), and [32](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365906) the words “penal institution” and substitute in each case the word “prison”.
-
-Omit from [section 31(1)(b)(iv)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365097) the words “section 21 of the Penal Institutions Act 1954” and substitute the words “section 62 of the Corrections Act 2004”.
-
-Omit from [section 31(5)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365097) the words “in the legal custody of the Superintendent of the penal institution from which he or she is so released” and substitute the words “in legal custody for the time being under the Corrections Act 2004”.
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM1827038"></a>
 
 #### Juries Act 1981 (1981 No 23)
 
-Repeal the definition of **penal institution** in section 2.
-
-Insert in [section 2](../1981/23-juries-act-1981.md#DLM44604) before the definition of **probation officer**:
-
-> **prison** has the same meaning as in section 3(1) of the Corrections Act 2004.
-
-Omit from [section 8(d)](../1981/23-juries-act-1981.md#DLM44673) the expression “Penal Institutions Act 1954” and substitute the expression “Corrections Act 2004”.
-
-Omit from [section 8(ha)](../1981/23-juries-act-1981.md#DLM44673) the words “section 36G of that Act” and substitute the words “section 166 of the Corrections Act 2004”.
-
-Omit from [section 8(hb)](../1981/23-juries-act-1981.md#DLM44673) the words “section 2(1) of the Penal Institutions Act 1954” and substitute the words “section 3(1) of the Corrections Act 2004”.
+*Amendment(s) incorporated in the [Act(s)](../1981/23-juries-act-1981.md#DLM44604)*.
 
 <a id="DLM1827039"></a>
 
 #### Law Practitioners Act 1982 (1982 No 123)
 
-Omit from the heading to [section 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) the words “**inmate of penal institution**” and substitute the word “**prisoner**”.
-
-Omit from [section 68(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) the words “an inmate of a penal institution within the meaning of the Penal Institutions Act 1954 shall, while he is such an inmate” and substitute the words “a prisoner within the meaning of the Corrections Act 2004 may, while the person is a prisoner”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)*.
 
 <a id="DLM1827040"></a>
 
-#### Legal-Services Act 2000 (2000 No 42)
+#### Legal Services Act 2000 (2000 No 42)
 
-Omit from [section 125(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) the words “penal institution” and substitute the word “prison”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)*.
 
 <a id="DLM1827041"></a>
 
 #### Medicines Act 1981 (1981 No 118)
 
-Repeal [section 49A(3)(d)](../1981/118-medicines-act-1981.md#DLM55484) and substitute:
-
-> - (d) managers of prisons within the meaning of the Corrections Act 2004:
-
-.
+*Amendment(s) incorporated in the [Act(s)](../1981/118-medicines-act-1981.md#DLM55484)*.
 
 <a id="DLM1827042"></a>
 
 #### Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46)
 
-Repeal the definition of **penal institution** in [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181).
-
-Insert in [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) after the definition of **principal caregiver**:
-
-> **prison** has the same meaning as in section 3(1) of the Corrections Act 2004; and in section 45 of this Act includes a hospital or a police station while it is deemed by section 36 of the Corrections Act 2004 to be a prison
-
-.
-
-Omit from [section 36(2)(b)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263066), [45(4)(c)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090) and [(5)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262785), [46](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263406), [47(2), (3), and (4)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263409), [50(2)(a)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263431), and [52(4)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263435) the words “penal institution” and substitute in each case the word “prison”.
-
-Omit from the headings to [sections 45](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090) and [47](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263409) the words “**penal institutions**” and substitute in each case the word “**prisons**”.
-
-Omit from paragraph (a) of the definition of **institution** in section 45(1) the words “penal institution” and substitute the word “prison”.
-
-Omit from paragraph (a) of the definition of **superintendent** in section 45(1) the words “penal institution, means the Superintendent of that institution” and substitute the words “prison, means the manager of that prison”.
-
-Insert in [section 45(4)(b)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090) after the word “superintendent” the words “or manager”.
-
-Omit from [section 45(4)(c)(ii)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090) the words “of the Superintendent of the penal institution” and substitute the words “of the person in whose custody he or she was under the Corrections Act 2004”.
-
-Omit from [section 45(4)(e)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090) the words “penal institution, that person shall be deemed to have ceased to be in the legal custody of the superintendent of that penal institution” and substitute the words “prison, that person is deemed to have ceased to be in legal custody under the Corrections Act 2004”.
-
-Omit from [section 52(4)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263435) the word “superintendent” and substitute the word “manager”.
+*Amendment(s) incorporated in the [Act(s)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181)*.
 
 <a id="DLM1827043"></a>
 
 #### Misuse of Drugs Act 1975 (1975 No 116)
 
-Omit from [section 7(2)](../1975/116-misuse-of-drugs-act-1975.md#DLM436239) the words “penal institution within the meaning of the Penal Institutions Act 1954” and substitute the words “prison within the meaning of the Corrections Act 2004”.
-
-Repeal [section 20(3)(c)](../1975/116-misuse-of-drugs-act-1975.md#DLM436441) and substitute:
-
-> - (c) managers of prisons within the meaning of the Corrections Act 2004:
-
-.
+*Amendment(s) incorporated in the [Act(s)](../1975/116-misuse-of-drugs-act-1975.md#DLM436239)*.
 
 <a id="DLM1827044"></a>
 
 #### Misuse of Drugs Amendment Act 1978 (1978 No 65)
 
-Omit from [section 43(a)(i) and (c)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025) and [44(b)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24034) the words “penal institution” and substitute in each case the word “prison”.
-
-Omit from [sections 43(c)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025) and [44(b)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24034) the word “inmate” and substitute in each case the word “prisoner”.
+*Amendment(s) incorporated in the [Act(s)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025)*.
 
 <a id="DLM1827045"></a>
 
 #### Motor Vehicle Dealers Act 1975 (1975 No 127)
 
-Omit from paragraph (b) of the definition of **reportable offence** in section 2(1) the words “penal institution” and substitute the word “prison”.
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM1827046"></a>
 
 #### Mutual Assistance in Criminal Matters Act 1992 (1992 No 86)
 
-Repeal the definition of **penal institution** in [section 2(1)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273063).
-
-Insert in [section 2(1)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273063) after the definition of **prescribed foreign country**:
-
-> **prison** has the same meaning as in section 3(1) of the Corrections Act 2004
-
-.
-
-Omit from the definition of **prisoner** in [section 2(1)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273063) the words “legal custody of the Superintendent of any penal institution” and substitute the words “legal custody of any person under the Corrections Act 2004”.
-
-Omit from [sections 15(3)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274059), [38(3)(a)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274427), and [41](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274445) the words “penal institution” and substitute in each case the word “prison”.
-
-Omit from [section 15(3)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274059) the expression “Penal Institutions Act 1954” and substitute the expression “Corrections Act 2004”.
-
-Omit from [section 38(1)(d)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274427) the words “section 21 of the Penal Institutions Act 1954” and substitute the words “section 62 of the Corrections Act 2004”.
-
-Omit from [section 38(5)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM274427) the words “Superintendent of the penal institution” and substitute the words “person in whose custody he or she was when in the prison”.
+*Amendment(s) incorporated in the [Act(s)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273063)*.
 
 <a id="DLM1827047"></a>
 
 #### Parole Act 2002 (2002 No 10)
 
-Repeal the definition of **penal institution** in [section 4(1)](../2002/10-parole-act-2002.md#DLM137641).
-
-Insert in section 4(1), after the definition of **pre-cd sentence**:
-
-> **prison** means a prison established or deemed to be established under the Corrections Act 2004
-
-.
-
-Omit from the definition of **release date** in section 4(1) the words “penal institution” and substitute the word “prison”.
-
-Omit from paragraph (b) of the definition of **statutory release date** in section 4(1) the words “penal institution” and substitute the word “prison”.
-
-Omit from [sections 6(3)](../2002/10-parole-act-2002.md#DLM138437) and [(5)(a)](../2002/10-parole-act-2002.md#DLM138437), [10(2)](../2002/10-parole-act-2002.md#DLM138445), [11](../2002/10-parole-act-2002.md#DLM138453), [17(2)](../2002/10-parole-act-2002.md#DLM138478), [21(1) and (2)](../2002/10-parole-act-2002.md#DLM138485), [30(3)](../2002/10-parole-act-2002.md#DLM138801), [31(1)(b)](../2002/10-parole-act-2002.md#DLM138806), [32(1)(b)](../2002/10-parole-act-2002.md#DLM138808), [35(2)(a)](../2002/10-parole-act-2002.md#DLM138815), [37(3) and (4)](../2002/10-parole-act-2002.md#DLM138822), [40(c)](../2002/10-parole-act-2002.md#DLM138826), [43(1)(c)](../2002/10-parole-act-2002.md#DLM138835), [51(1), (2), and (3)](../2002/10-parole-act-2002.md#DLM138858), [52(1) and (3)](../2002/10-parole-act-2002.md#DLM138860), [53(1)](../2002/10-parole-act-2002.md#DLM138864), [54(1)](../2002/10-parole-act-2002.md#DLM138866), [55(1) and (6)](../2002/10-parole-act-2002.md#DLM138868), [59](../2002/10-parole-act-2002.md#DLM138879), [60(4)(a)](../2002/10-parole-act-2002.md#DLM138882), [63(1) and (2)](../2002/10-parole-act-2002.md#DLM138886), [66(1), (3), and (3A)](../2002/10-parole-act-2002.md#DLM138893), [91(2)(a), (5), and (6)](../2002/10-parole-act-2002.md#DLM139346), [92(1)](../2002/10-parole-act-2002.md#DLM139362), and [94(a)](../2002/10-parole-act-2002.md#DLM139373) and [107P(1)](../2002/10-parole-act-2002.md#DLM139650) the words “penal institution” in each place where they occur and substitute in each case the word “prison”.
-
-Omit from the heading to [section 21](../2002/10-parole-act-2002.md#DLM138485) the words “**penal institution**” and substitute the word “**prison**”.
-
-Omit from [sections 43(2)(c)](../2002/10-parole-act-2002.md#DLM138835) and [55(1) to (6)](../2002/10-parole-act-2002.md#DLM138868) the word “superintendent” in each place where it appears and substitute in each case the word “manager”.
-
-Omit from [section 91(2)(a)](../2002/10-parole-act-2002.md#DLM139346) the words “section 13 or section 26 of the Penal Institutions Act 1954” and substitute the words “section 35 of the Corrections Act 2004”.
-
-<details><summary>Amendment history</summary>
-
-- The fifth item relating to the Parole Act 2002 was amended, as from 8 July 2004 by [section 34(a)](67-parole-extended-supervision-amendment-act-2004.md#DLM304561) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67) by substituting “52(1) and (3)” for “52(1)”.
-- The fifth item relating to the Parole Act 2002 was amended, as from 8 July 2004 by [section 34(b)](67-parole-extended-supervision-amendment-act-2004.md#DLM304561) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67) by substituting “66(1), (3), and (3A)” for “66(1) and (3)”..
-- The fifth item relating to the Parole Act 2002 was amended, as from 8 July 2004 by [section 34(c)](67-parole-extended-supervision-amendment-act-2004.md#DLM304561) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67) by substituting “94(a), and 107P(1)” for “and 94(a)”..
-
-</details>
+*Amendment(s) incorporated in the [Act(s)](../2002/10-parole-act-2002.md#DLM137641)*.
 
 <a id="DLM1827048"></a>
 
 #### Pitcairn Trials Act 2002 (2002 No 83)
 
-Repeal the definition of **prison** in section 4(1) and substitute:
-
-> **prison** means a prison established or deemed to be established under the Corrections Act 2004
-
-.
-
-Omit from [section 41(4)(c)](../2002/83-pitcairn-trials-act-2002.md#DLM170278) the word “Superintendent” and substitute the word “manager”.
-
-Omit from [clause 4(b)](../2002/83-pitcairn-trials-act-2002.md#DLM170857) of Schedule 2 the words “penal institution” and substitute the word “prison”.
-
-Omit from [clause 5(a)](../2002/83-pitcairn-trials-act-2002.md#DLM170859) of Schedule 2 the words “penal institution” and substitute the word “prison”.
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM1827049"></a>
 
 #### Police Act 1958 (1958 No 109)
 
-Omit from [section 55A(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) the words “under this Act or any regulations made under this Act” and substitute the words “under this Act, the Corrections Act 2004, or any regulations made under either of those Acts”.
-
-Omit from [section 57A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) the words “penal institution” in both places where they appear and substitute in each case the word “prison”.
-
-Omit from [section 57A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) the word “Superintendent” and substitute the word “manager”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)*.
 
 <a id="DLM1827050"></a>
 
 #### Privacy Act 1993 (1993 No 28)
 
-Omit from the item in [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) relating to records of inmates the words “penal institutions” in both places where they appear and substitute in each case the word “prison”.
-
-Omit from the item relating to records of inmates in [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) the words “penal institutions” in both places where they appear and substitute in each case the word “prison”.
-
-Omit from the item relating to records of inmates in [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) the word “inmates” in both places where it appears and substitute in each case the word “prisoners”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)*.
 
 <a id="DLM1827051"></a>
 
 #### Private Investigators and Security Guards Act 1974 (1974 No 48)
 
-Omit from [sections 17(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) and [60(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) the words “penal institution” and substitute in each case the word “prison”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md)*.
 
 <a id="DLM1827052"></a>
 
 #### Residential Tenancies Act 1986 (1986 No 120)
 
-Omit from [5section (c)](../1986/120-residential-tenancies-act-1986.md#DLM95000) the words “penal institution of a kind specified in section 4(1) of the Penal Institutions Act 1954” and substitute the words “Corrections prison or police jail”.
+*Amendment(s) incorporated in the [Act(s)](../1986/120-residential-tenancies-act-1986.md#DLM95000)*.
 
 <a id="DLM1827053"></a>
 
 #### Sale of Liquor Act 1989 (1989 No 63)
 
-Repeal the definition of **penal institution** in section 2(1).
-
-Insert in section 2(1) after the definition of **principal entrance**:
-
-> **prison** has the same meaning as in section 3(1) of the Corrections Act 2004
-
-.
-
-Omit from [section 5(3)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) the words “penal institution” and substitute the word “prison”.
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM1827054"></a>
 
 #### Sentencing Act 2002 (2002 No 9)
 
-Repeal the definition of **penal institution** in section 4(1) and substitute:
-
-> **prison** means a prison established or deemed to be established under the Corrections Act 2004
-
-.
-
-Repeal the definition of **staff member of a penal institution** in section 4(1) and substitute:
-
-> **staff member of a prison** means a staff member within the meaning of section 3(1) of the Corrections Act 2004
-
-.
-
-Omit from [sections 29(1)(a) and (c)](../2002/9-sentencing-act-2002.md#DLM135585) and [99(3)(a), (d), and (4)](../2002/9-sentencing-act-2002.md#DLM136486) the words “penal institution” and substitute in each case the word “prison”.
-
-Omit from [section 29(1)(a)](../2002/9-sentencing-act-2002.md#DLM135585) the word “Superintendent” and substitute the word “manager”.
+*Amendment(s) incorporated in the Act(s)*.
 
 <a id="DLM1827055"></a>
 
 #### Smoke-free Environments Act 1990 (1990 No 108)
 
-Omit from the definition of **prison** in [section 2](../1990/108-smoke-free-environments-act-1990.md#DLM223196) the words “penal institution” and substitute the word “prison”.
-
-Omit from the definition of **prison** in [section 2](../1990/108-smoke-free-environments-act-1990.md#DLM223196) the expression “Penal Institutions Act 1954” and substitute the expression “Corrections Act 2004”.
-
-Omit from [section 6(2)](../1990/108-smoke-free-environments-act-1990.md#DLM223927) the word “superintendent” in both places where it appears and substitute in each case the words “prison manager”.
-
-Omit from [section 6](../1990/108-smoke-free-environments-act-1990.md#DLM223927) the word “inmates” wherever it appears and substitute in each case the word “prisoners”.
-
-Omit from [section 6(2)(c)](../1990/108-smoke-free-environments-act-1990.md#DLM223927) the word “inmate” and substitute the word “prisoner”.
+*Amendment(s) incorporated in the [Act(s)](../1990/108-smoke-free-environments-act-1990.md#DLM223196)*.
 
 <a id="DLM1827056"></a>
 
 #### Social Security Act 1964 (1964 No 136)
 
-Omit from [section 27B(1)(e)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the words “penal institution” and substitute the word “prison”.
-
-Omit from the heading to [section 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the words “**penal institution**” and substitute the word “**prison**”.
-
-Omit from [section 76(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the words “penal institution, as defined in the Penal Institutions Act 1954” and substitute the word “prison”.
-
-Omit from [sections 76(5) and (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [80(5)(d)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the words “penal institution” and substitute in each case the word “prison”.
-
-Omit from [sections 76(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [80(5)(d)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the expression “Penal Institutions Act 1954” and substitute in each case the expression “Corrections Act 2004”.
-
-Omit from [section 80(5)(d)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) the word “institution” and substitute the word “prison”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)*.
 
 <a id="DLM1827057"></a>
 
 #### Statistics Act 1975 (1975 No 1)
 
-Omit from paragraph (a) of the definition of **occupier or person in charge** in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) the words “penal institution” and substitute the word “prison”.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md)*.
 
 <a id="DLM1827058"></a>
 
 #### Summary Offences Act 1981 (1981 No 113)
 
-Omit from the definition of **prison officer** in [section 2(1)](../1981/113-summary-offences-act-1981.md#DLM53353) the words “section 2 of the Penal Institutions Act 1954” and substitute the words “section 3(1) of the Corrections Act 2004”.
+*Amendment(s) incorporated in the [Act(s)](../1981/113-summary-offences-act-1981.md#DLM53353)*.
 
 <a id="DLM1827059"></a>
 
 #### Summary Proceedings Act 1957 (1957 No 87)
 
-Omit from [section 20(4B)](../1957/87-summary-proceedings-act-1957.md#DLM311316) and [28(5)](../1957/87-summary-proceedings-act-1957.md#DLM311600) the words “an inmate” and substitute in each case the words “a prisoner”.
-
-Omit from [sections 28(5)](../1957/87-summary-proceedings-act-1957.md#DLM314307), [91(1)](../1957/87-summary-proceedings-act-1957.md#DLM314307), [92](../1957/87-summary-proceedings-act-1957.md#DLM314307), [106E(7)](../1957/87-summary-proceedings-act-1957.md#DLM314307), [115A(3)](../1957/87-summary-proceedings-act-1957.md#DLM314307), [130(2), (4), and (5)](../1957/87-summary-proceedings-act-1957.md#DLM314307), [136(1), (2), and (4)](../1957/87-summary-proceedings-act-1957.md#DLM314307), [177](../1957/87-summary-proceedings-act-1957.md#DLM314307), [208(3)](../1957/87-summary-proceedings-act-1957.md#DLM314307), [Part 1](../1957/87-summary-proceedings-act-1957.md#DLM314307) of Schedule 1, and [Schedule 2A](../1957/87-summary-proceedings-act-1957.md#DLM314533) the words “penal institution” wherever they appear and substitute in each case the word “prison”.
-
-Omit from [sections 28(5)](../1957/87-summary-proceedings-act-1957.md#DLM311600), [91(1)](../1957/87-summary-proceedings-act-1957.md#DLM312516), [115A(3)](../1957/87-summary-proceedings-act-1957.md#DLM312678), [130(2) and (4)](../1957/87-summary-proceedings-act-1957.md#DLM312952), [136(2), (3), and (4)](../1957/87-summary-proceedings-act-1957.md#DLM312974), [177](../1957/87-summary-proceedings-act-1957.md#DLM313594), [208(3)](../1957/87-summary-proceedings-act-1957.md#DLM314087), and [Schedule 2A](../1957/87-summary-proceedings-act-1957.md#DLM314533) the word “Superintendent” wherever it appears and substitute in each case the word “manager”.
+*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM311316)*.
 
 <a id="DLM1827060"></a>
 
 #### Te Ture Whenua Maori Act 1993 (1993 No 4)
 
-Omit from paragraph (c) of the definition of **person under disability** in section 210 the words “penal institution” and substitute the word “prison”.
+*Amendment(s) incorporated in the [Act(s)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)*.
 
 <a id="DLM1827061"></a>
 
 #### Victims' Rights Act 2002 (2002 No 39)
 
-Omit from [sections 33(1)(a), (2)(b), and (3)(b)](../2002/39-victims-rights-act-2002.md#DLM158502), [35(3)(a)](../2002/39-victims-rights-act-2002.md#DLM158514), and [36(1)(b) and (c)](../2002/39-victims-rights-act-2002.md#DLM158520) the words “penal institution” and substitute the word “prison”.
-
-Omit from [section 35(1)(a)(i)](../2002/39-victims-rights-act-2002.md#DLM158514) the words “Superintendent of a penal institution, under section 21 of the Penal Institutions Act 1954” and substitute the words “chief executive of the Department of Corrections, under section 62 of the Corrections Act 2004”.
-
-Omit from [section 35(1)(a)(ii)](../2002/39-victims-rights-act-2002.md#DLM158514) the expression “section 21A” and substitute the expression “section 62”.
-
-Omit from [section 35(3)(a)](../2002/39-victims-rights-act-2002.md#DLM158514) the words “section 13 or section 26 of the Penal Institutions Act 1954” and substitute the words “section 35 of the Corrections Act 2004”.
+*Amendment(s) incorporated in the [Act(s)](../2002/39-victims-rights-act-2002.md#DLM158502)*.
 
 <a id="DLM1827062"></a>
 
 #### War Pensions Act 1954 (1954 No 54)
 
-Omit from [section 87(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) the words “penal institution” and substitute the word “prison”.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 **Coroners Act 1988**: repealed, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38) .
-- Schedule 2 **Human Tissue Act 1964**: repealed, on 1 November 2008, by [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
-
-</details>
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md)*.
 
 <a id="DLM297786"></a>
 
@@ -6211,157 +5836,93 @@ Omit from [section 87(1)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 <a id="DLM1827063"></a>
 
-#### Accident Insurance (Counsellor) Regulations 1999 (SR 1999/166)
+#### Accident Insurance (“Counsellor”) Regulations 1999 (SR 1999/166)
 
-Omit from [clause 4(2)(b)](../../../secondary-legislation/pco-drafted/1999/166-accident-insurance-counsellor-regulations-1999.md#DLM286712) the words “penal institution” and substitute the word “prison”.
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1999/166-accident-insurance-counsellor-regulations-1999.md#DLM286712)*.
 
 <a id="DLM1827064"></a>
 
 #### Arms Regulations 1992 (SR 1992/346)
 
-Revoke [regulation 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md).
+*Amendment(s) incorporated in the [regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md)*.
 
 <a id="DLM1827065"></a>
 
 #### Bail Rules 2000 (SR 2000/248)
 
-Omit from [form 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/248-bail-rules-2000.md) of the Schedule the words “Superintendent of the penal institution” and substitute the words “Manager of the prison”.
-
-Omit from [form 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/248-bail-rules-2000.md) of the Schedule the word “custody” and substitute the word “control”.
-
-Omit from [form 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/248-bail-rules-2000.md) of the Schedule the words “penal institution” and substitute the word “prison”.
-
-Omit from [form 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/248-bail-rules-2000.md) of the Schedule the words “Superintendent of the penal institution” and substitute the words “Manager of the prison”.
-
-Omit from [form 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/248-bail-rules-2000.md) of the Schedule the words “penal institution” and substitute the word “prison”.
-
-Omit from [form 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/248-bail-rules-2000.md) of the Schedule the word “Superintendent” and substitute the word “Manager”.
+*Amendment(s) incorporated in the [rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/248-bail-rules-2000.md)*.
 
 <a id="DLM1827066"></a>
 
 #### Child Support Rules 1992 (SR 1992/58)
 
-Omit from [rule 56(2)](../../../secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md#DLM153293) the words “penal institution” and substitute the word “prison”.
+*Amendment(s) incorporated in the [rules](../../../secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md#DLM153293)*.
 
 <a id="DLM1827067"></a>
 
-#### Children, Young Persons, and Their Families Rules 198 (SR 1989/295)
+#### Children, Young Persons, and Their Families Rules 1989 (SR 1989/295)
 
-Omit from [rule 63(2)](../../../secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132804) the words “penal institution” and substitute the word “prison”.
+*Amendment(s) incorporated in the [rules](../../../secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132804)*.
 
 <a id="DLM1827068"></a>
 
 #### Domestic Violence Rules 1996 (SR 1996/148)
 
-Omit from [rule 98(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) the words “penal institution” and substitute the word “prison”.
+*Amendment(s) incorporated in the [rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)*.
 
 <a id="DLM1827069"></a>
 
 #### Extradition Regulations 1999 (SR 1999/238)
 
-Omit from forms E.A.3, E.A.4, E.A.5, E.A.7, E.A.8, E.A.11, E.A.12, and E.A.15 of the Schedule the words “penal institution” in each place where they appear and substitute in each case the word “prison”
-
-Omit from forms E.A.3 and E.A.4 of the Schedule the word “\*Superintendent” in both places where it appears.
-
-Omit from form E.A.3 of the Schedule the word “\*SUPERINTENDENT”.
-
-Omit from forms E.A.4, E.A.5, E.A.8, and E.A.15 of the Schedule the words “penal institution” in each place where they appear and substitute in each case the word “prison”.
-
-Omit from forms E.A.4, E.A.7, E.A.8, E.A.11, and E.A.15 of the Schedule the word “\*Superintendent” wherever it appears.
-
-Omit from forms E.A.4, E.A.5, E.A.7, and E.A.8 of the Schedule the words “section 2 of the Penal Institutions Act 1954” in each place where they appear and substitute in each case the words “section 3(1) of the Corrections Act 2004”.
-
-Omit from form E.A.5 of the Schedule the word “Superintendent” and substitute the word “Manager”.
-
-Omit from form E.A.5 of the Schedule the word “\*Superintendent” and substitute the word “\*Manager”.
-
-Omit from form E.A.5 of the Schedule the word “inmate” and substitute the word “prisoner”.
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1999/238-extradition-regulations-1999.md#DLM289932)*.
 
 <a id="DLM1827070"></a>
 
 #### Immigration Regulations 1999 (SR 1999/284)
 
-Omit from [form 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of Schedule 2 the words “*penal institution*” in both places where they appear and substitute in each case the word “*prison*”.
-
-Omit from [form 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of Schedule 2 the word “*Superintendent*” in both places where it appears and substitute in each case the word “*Manager*”.
-
-Omit from [forms 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md), and [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of Schedule 2 the words “*penal institution*” wherever they appear and substitute in each case the word “*prison*”.
-
-Omit from [forms 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md), and [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of Schedule 2 the word “Superintendent” in both places where it appears and substitute in each case the word “Manager”.
-
-Omit from [form 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of Schedule 2 the word “*Superintendent*” and substitute the word “*Manager*”.
-
-Omit from [forms 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) and [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of Schedule 2 the words “*penal institution*” in both places where they appear and substitute in each case the word “*prison*”.
-
-Omit from [forms 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) and [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) of Schedule 2 the word “*Superintendent*” in each place where it appears and substitute in each case the word “*Manager*”.
+*Amendment(s) incorporated in the [regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md)*.
 
 <a id="DLM1827071"></a>
 
 #### International War Crimes Tribunals Regulations 1995 (SR 1995/138)
 
-Omit from [form 2](../../../secondary-legislation/pco-drafted/1995/138-international-war-crimes-tribunals-regulations-1995.md#DLM201602) of the Schedule the words “Superintendent of the Penal Institution” and substitute the words “Manager of the Prison”.
-
-Omit from [form 2](../../../secondary-legislation/pco-drafted/1995/138-international-war-crimes-tribunals-regulations-1995.md#DLM201602) of the Schedule the words “*Penal Institution*” and substitute the word “*Prison*”.
-
-Omit from [form 2](../../../secondary-legislation/pco-drafted/1995/138-international-war-crimes-tribunals-regulations-1995.md#DLM201602) of the Schedule the word “*Superintendent*” and substitute the word “*Manager*”.
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1995/138-international-war-crimes-tribunals-regulations-1995.md#DLM201602)*.
 
 <a id="DLM1827072"></a>
 
 #### Parole Regulations 2002 (SR 2002/179)
 
-Omit from [regulation 5(2)](../../../secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md#DLM132917) the words “penal institution” and substitute the word “prison”.
-
-Omit from [regulation 7(2)](../../../secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md#DLM132920) the word “superintendent” and substitute the word “manager”.
-
-Omit from [forms 1](../../../secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md#DLM132925), [2](../../../secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md#DLM132927), [3](../../../secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md#DLM132929), [4](../../../secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md#DLM132931), [5](../../../secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md#DLM132933), [6](../../../secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md#DLM132935), [9](../../../secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md#DLM132939), and [13](../../../secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md#DLM132945) of the Schedule the word “superintendent” wherever it appears and substitute in each case the word “manager”.
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md#DLM132917)*.
 
 <a id="DLM1827073"></a>
 
 #### Private Investigators and Security Guards Regulations 1975 (SR 1975/188)
 
-Omit from [forms 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1975/188-private-investigators-and-security-guards-regulations-1975.md), 2, [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1975/188-private-investigators-and-security-guards-regulations-1975.md), 4, [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1975/188-private-investigators-and-security-guards-regulations-1975.md), [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1975/188-private-investigators-and-security-guards-regulations-1975.md), and [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1975/188-private-investigators-and-security-guards-regulations-1975.md) of Schedule 1 the words “penal institution” wherever they appear and substitute in each case the word “prison”.
+*Amendment(s) incorporated in the [regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1975/188-private-investigators-and-security-guards-regulations-1975.md)*.
 
 <a id="DLM1827074"></a>
 
 #### Protection of Personal and Property Rights Rules 1988 (SR 1988/213)
 
-Omit from rule 49(2) the words “penal institution” and substitute the word “prison”.
+*Amendment(s) incorporated in the rules*.
 
 <a id="DLM1827075"></a>
 
 #### Sentencing Regulations 2002 (SR 2002/178)
 
-Omit from [forms 4](../../../secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md#DLM131787), [5](../../../secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md#DLM131791), and [6](../../../secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md#DLM131793) of the Schedule the word “Superintendent” wherever it appears and substitute in each case the word “manager”.
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md#DLM131787)*.
 
 <a id="DLM1827076"></a>
 
 #### Student Allowances Regulations 1998 (SR 1998/277)
 
-Omit from the heading to [regulation 28](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM260373) the words “**penal institution**” and substitute the word “**prison**”.
-
-Omit from [regulation 28(1)](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM260373) the words “penal institution, as defined in the Penal Institutions Act 1954” and substitute the words “prison, as defined in section 3(1) of the Corrections Act 2004”.
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM260373)*.
 
 <a id="DLM1827077"></a>
 
 #### Summary Proceedings Regulations 1958 (SR 1958/38 and SR 1980/84)
 
-Omit from [regulation 15A(1)](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md#DLM11457) the word “Superintendent” and substitute the word “Manager”.
-
-Omit from the heading to [regulation 15N](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md#DLM11617) the word “**Superintendent's**” and substitute the word “**Manager's**”.
-
-Omit from [section 15N](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md#DLM11617) the word “Superintendent” in both places where it appears and substitute in each case the word “Manager”.
-
-Omit from [regulation 15O](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md#DLM11622) the word “Superintendent” and substitute the word “Manager”.
-
-Omit from [form 7A](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md#DLM11674) of Schedule 1 the word “Superintendent” in both places where it appears and substitute in each case the word “Manager”.
-
-Omit from [forms 9](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md#DLM11682), [11](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md#DLM11716), [24](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md#DLM11761), [28](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md#DLM11782), [43](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md#DLM11956), and [47](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md#DLM11978) of Schedule 1 the word “Superintendent” wherever it appears and substitute in each case the word “Manager”.
-
-Omit from [forms 9](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md#DLM11682) and [11](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md#DLM11716) of Schedule 1 the words “penal institution” wherever they appear and substitute in each case the word “prison”.
-
-Omit from the heading to [form 60](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md#DLM12117) of Schedule 1 the word “**SUPERINTENDENT'S**” and substitute the word “**MANAGER'S**”.
-
-Omit from [form 60](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md#DLM12117) of Schedule 1 the word “Superintendent” and substitute the word “Manager”.
+*Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md#DLM11457)*.
 
 <a id="DLM298002"></a>
 
@@ -6377,71 +5938,65 @@ Omit from [form 60](../../../secondary-legislation/pco-drafted/1958/38-summary-p
 
 #### Coroners Act 1988 (1988 No 111)
 
-*\[Repealed\]*
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)*.
 
 <a id="DLM1827080"></a>
 
 #### Crimes Amendment Act (No 2) 1997 (1997 No 93)
 
-So much of the Schedule as relates to the Penal Institutions Act 1954.
+*Amendment(s) incorporated in the [Act(s)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418002)*.
 
 <a id="DLM1827081"></a>
 
 #### Criminal Justice Act 1985 (1985 No 120)
 
-[Sections 124](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [124A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [125](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [126](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), and [137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md).
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)*.
 
 <a id="DLM1827082"></a>
 
 #### Department of Justice (Restructuring) Act 1995 (1995 No 39)
 
-So much of [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) as relates to the Penal Institutions Act 1954.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)*.
 
 <a id="DLM1827083"></a>
 
 #### Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96)
 
-So much of the Schedule as relates to the Penal Institutions Act 1954.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md)*.
 
 <a id="DLM1827084"></a>
 
 #### Health Practitioners Competence Assurance Act 2003 (2003 No 48)
 
-So much of [Schedule 4](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205262) as relates to the Penal Institutions Act 1954.
+*Amendment(s) incorporated in the [Act(s)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311)*.
 
 <a id="DLM1827085"></a>
 
 #### Human Rights Amendment Act 2001 (2001 No 96)
 
-So much of [Schedule 3](../2001/96-human-rights-amendment-act-2001.md#DLM122903) as relates to the Penal Institutions Act 1954.
+*Amendment(s) incorporated in the [Act(s)](../2001/96-human-rights-amendment-act-2001.md#DLM121284)*.
 
 <a id="DLM1827086"></a>
 
 #### Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49)
 
-So much of [Part 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM106300) of Schedule 6 as relates to the Penal Institutions Act 1954.
+*Amendment(s) incorporated in the [Act(s)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)*.
 
 <a id="DLM1827087"></a>
 
 #### International Crimes and International Criminal Court Act 2000 (2000 No 26)
 
-The heading above [section 186](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM65530) and [section 186](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM65530).
+*Amendment(s) incorporated in the [Act(s)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM63090)*.
 
 <a id="DLM1827088"></a>
 
 #### Parole Act 2002 (2002 No 10)
 
-So much of the Schedule as relates to the Penal Institutions Act 1954.
+*Amendment(s) incorporated in the [Act(s)](../2002/10-parole-act-2002.md#DLM137631)*.
 
 <a id="DLM1827089"></a>
 
 #### Penal Institutions Act 1954 (1954 No 51)
-
-<details><summary>Amendment history</summary>
-
-- Schedule 4 **Coroners Act 1988**: repealed, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
-
-</details>
 
 <a id="DLM1827090"></a>
 
@@ -6455,26 +6010,71 @@ So much of the Schedule as relates to the Penal Institutions Act 1954.
 
 ### 1 General
 
-This is an eprint of the Corrections Act 2004. It incorporates all the amendments to the Act as at 3 April 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Corrections Act 2004. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml.
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Corrections Amendment Act 2009](../2009/3-corrections-amendment-act-2009.md#DLM1098300) (2009 No 3)
 
-Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
-
-Human Tissue Act 2008 (2008 No 28): [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311)
+Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 [Corrections (Social Assistance) Amendment Act 2008](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149884) (2008 No 24)
+
+Court Martial Act 2007 (2007 No 101): [section 87](../2007/101-court-martial-act-2007.md#DLM1002056)
 
 Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
 
+Crimes of Torture Amendment Act 2006 (2006 No 68): [section 9](../2006/68-crimes-of-torture-amendment-act-2006.md#DLM393148)
+
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
+
+[Corrections Amendment Act 2005](../2005/97-corrections-amendment-act-2005.md#DLM361172) (2005 No 97)
+
+Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
+
+Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](113-public-finance-amendment-act-2004.md#DLM328867)
+
+Parole (Extended Supervision) Amendment Act 2004 (2004 No 67): [section 14](67-parole-extended-supervision-amendment-act-2004.md#DLM304525)
+
+Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
