@@ -9,9 +9,9 @@ assent: "1990-04-01"
 
 # Defence Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 July 2009
 
 **Assent:** 1 April 1990
 
@@ -1265,13 +1265,19 @@ Without limiting the power to make regulations under [section 101](#DLM206936), 
 
 #### 49 Redress of complaints
 
-(1) Except in respect of a matter that would properly be the subject of an appeal under the [Courts Martial Appeals Act 1953](../1953/100-courts-martial-appeals-act-1953.md#DLM282966), or a petition under [section 162](../1971/53-armed-forces-discipline-act-1971.md#DLM403690) of the Armed Forces Discipline Act 1971, any member of the Armed Forces who considers that he or she has been wronged in any matter may make a complaint as of right to such Service authority and in such manner as may be prescribed in Defence Force Orders.
+(1) Except in respect of a matter that would properly be the subject of an appeal under the [Court Martial Appeals Act 1953](../1953/100-courts-martial-appeals-act-1953.md#DLM282966) or the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062), any member of the Armed Forces who considers that he or she has been wronged in any matter may make a complaint as of right to such Service authority and in such manner as may be prescribed in Defence Force Orders.
 
 (2) If the complainant is not satisfied with the decision of the authority to whom the complaint was made, and that authority refuses or fails, when requested to do so, to forward the complaint to the next superior authority, the complainant shall be entitled to make a complaint direct to the next superior authority, and, in the case of any further refusal or failure, to the next superior authority, and so on as prescribed.
 
 (3) It is the duty of any authority receiving a complaint under this section to investigate it or have it investigated as soon as practicable and to take such steps for redressing the complaint as appear to that authority to be necessary.
 
 1971 No 52 s 50
+
+<details><summary>Amendment history</summary>
+
+- Section 49(1): amended, on 1 July 2009, by [section 4(1)](../2007/100-defence-amendment-act-no-2-2007.md#DLM1001886) of the Defence Amendment Act (No 2) 2007 (2007 No 100).
+
+</details>
 
 <a id="DLM206086"></a>
 
@@ -2543,11 +2549,45 @@ Defence Amendment Act 1988 (1988 No 30) (RS Vol 23, p 367)
 
 Defence Amendment Act (No 2) 1988 (1988 No 88)
 
+**Defence Amendment Act (No 2) 2007**
+
+2007-11-13
+
+see section 2
+
+<a id="DLM2199201"></a>
+
+#### 1 Title
+
+This Act is the [Defence Amendment Act (No 2) 2007](../2007/100-defence-amendment-act-no-2-2007.md#DLM1001879).
+
+<a id="DLM2199202"></a>
+
+#### 2 Commencement
+
+This Act comes into force on a date to be appointed by the Governor-General by Order in Council, and 1 or more orders may be made appointing different dates for different provisions.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: Defence Amendment Act (No 2) 2007 brought into force, on 1 July 2009, by the [Defence Amendment Act (No 2) 2007 Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/235-defence-amendment-act-no-2-2007-commencement-order-2008.md#DLM1474800) (SR 2008/235).
+
+</details>
+
+<a id="DLM2199205"></a>
+
+#### 4 Redress of complaints
+
+(1) *Amendment(s) incorporated in the Act(s)*.
+
+(2) All complaints under section 49 of the principal Act that have been made before the commencement of this section and that have not been finally dealt with before that commencement are to be dealt with as if that section had not been amended by this section.
+
+(3) Every authority referred to in section 49 of the principal Act continues to have and may exercise all its powers, functions, and duties under that section for the purpose of giving effect to subsection (2).
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Defence Act 1990. It incorporates all the amendments to the Act as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Defence Act 1990. It incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2589,6 +2629,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
+
+[Defence Amendment Act (No 2) 2007](../2007/100-defence-amendment-act-no-2-2007.md#DLM1001879) (2007 No 100)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
