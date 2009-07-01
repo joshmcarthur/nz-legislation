@@ -9,13 +9,21 @@ assent: "1962-12-05"
 
 # Mining Tenures Registration Act 1962
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/48-mining-tenures-registration-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/48-mining-tenures-registration-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/48-mining-tenures-registration-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/48/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/48-mining-tenures-registration-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/48-mining-tenures-registration-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/48-mining-tenures-registration-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/48/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2009
 
 **Assent:** 5 December 1962
 
-This Act is administered in the Ministry of Justice.
+**Commencement:** see section 1(2)
 
-An Act to provide for the registration under the the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of residence site and business site licences, certain special site licences, and leases of land in mining districts, and for matters incidental thereto
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Justice.
+
+An Act to provide for the registration under the Land Transfer Act 1952 of residence site and business site licences, certain special site licences, and leases of land in mining districts, and for matters incidental thereto
 
 <a id="DLM339693"></a>
 
@@ -23,7 +31,7 @@ An Act to provide for the registration under the the [Land Transfer Act 1952](ht
 
 (1) This Act may be cited as the Mining Tenures Registration Act 1962.
 
-(2) This Act shall come into force on the 1st day of April 1963.
+(2) This Act shall come into force on 1 April 1963.
 
 <a id="DLM339694"></a>
 
@@ -31,48 +39,21 @@ An Act to provide for the registration under the the [Land Transfer Act 1952](ht
 
 (1) In this Act, unless the context otherwise requires,—
 
-**Commissioner of Crown Lands** or **Commissioner** means the Director-General of Lands.
-
-<details><summary>Amendment history</summary>
-
-- Commissioner of Crown Lands or Commissioner: this definition was amended by section [65(1)](../1987/65-conservation-act-1987.md#DLM106995) Conservation Act 1987 (1987 No 65) by substituting the words “Director-General of Lands” for the words “Commissioner of Crown Lands for the land district within which any land to be dealt with or affected is situated”.
-
-</details>
+**Commissioner of Crown Lands** or **Commissioner** means the Director-General of Lands
 
 **Director-General of Lands** means the Director-General of Lands constituted under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585)
 
-<details><summary>Amendment history</summary>
-
-- Director-General of Lands: this definition replaced the definition of Land Settlement Board pursuant to section [65(1)](../1987/65-conservation-act-1987.md#DLM106995) Conservation Act 1987 (1987 No 65).
-
-</details>
-
 **District Land Registrar** means the District Land Registrar for the land registration district within which any land to be dealt with or affected is situated
 
-**Land Settlement Board**
+**licence** means—
 
-<details><summary>Amendment history</summary>
-
-- Director-General of Lands: this definition replaced the definition of Land Settlement Board pursuant to section [65(1)](../1987/65-conservation-act-1987.md#DLM106995) Conservation Act 1987 (1987 No 65).
-
-</details>
-
-**Licence** means—
-
-- (a) A business site licence or residence site licence in respect of land in a mining district granted under the Mining Act 1926 or any former Mining Act, or under subsection [(4)](../1948/64-land-act-1948.md#DLM251712) of section 55 of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) or the corresponding provisions of any former Land Act, and registered in the office of the Mining Registrar:
-- (b) A lease of land in any township within a mining district or of any suburban section granted under section 45 or section 47 of the Mining Act 1926 or the corresponding provisions of any former Mining Act and registered in the office of the Mining Registrar:
-- (c) A special site licence in respect of land in a mining district granted under the Mining Act 1926 or any former Mining Act and registered in the office of the Mining Registrar, being land which the Mining Registrar is satisfied is used principally for residential, business, religious, recreational, or other like purposes;—
+- (a) a business site licence or residence site licence in respect of land in a mining district granted under the Mining Act 1926 or any former Mining Act, or under subsection (4) of [section 55](../1948/64-land-act-1948.md#DLM251712) of the Land Act 1948 or the corresponding provisions of any former Land Act, and registered in the office of the Mining Registrar:
+- (b) a lease of land in any township within a mining district or of any suburban section granted under section 45 or section 47 of the Mining Act 1926 or the corresponding provisions of any former Mining Act and registered in the office of the Mining Registrar:
+- (c) a special site licence in respect of land in a mining district granted under the Mining Act 1926 or any former Mining Act and registered in the office of the Mining Registrar, being land which the Mining Registrar is satisfied is used principally for residential, business, religious, recreational, or other like purposes;—
 
 and **licensee** has a corresponding meaning
 
-**territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
-
-<details><summary>Amendment history</summary>
-
-- Territorial authority: this definition was inserted by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) Local Government Amendment Act 1979.
-- Territorial authority: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
-
-</details>
+**territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
 Subject to the provisions of this Act, expressions which are defined in the Mining Act 1926 have the meanings so defined.
 
@@ -82,8 +63,8 @@ Subject to the provisions of this Act, expressions which are defined in the Mini
 
 (4) The provisions of this Act shall apply with respect to every licence granted after the commencement of this Act pursuant to—
 
-- (a) Subsection (1) of section 6 of the Mining Amendment Act 1953; or
-- (b) Subsection (6) of section 6 of the Mining Amendment Act 1953 or subsection (2) of section 2 of the Mining Amendment Act 1961 in renewal of a licence that has not been brought under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act,—
+- (a) subsection (1) of section 6 of the Mining Amendment Act 1953; or
+- (b) subsection (6) of section 6 of the Mining Amendment Act 1953 or subsection (2) of section 2 of the Mining Amendment Act 1961 in renewal of a licence that has not been brought under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act,—
 
 as if the licence or renewal licence, as the case may be, had been registered in the office of the Mining Registrar at the commencement of this Act.
 
@@ -91,7 +72,10 @@ as if the licence or renewal licence, as the case may be, had been registered in
 
 <details><summary>Amendment history</summary>
 
-- The Mining Act 1926 was repealed and replaced by the Mining Act 1971, of which section 247(2) continues in force any provisions of the 1926 Act necessary for the purposes of this Act.
+- Section 2(1) **Commissioner of Crown Lands** or **Commissioner**: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 2(1) **Director-General of Lands**: inserted, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 2(1) **Land Settlement Board**: repealed, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 2(1) **territorial authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
 
@@ -101,65 +85,65 @@ as if the licence or renewal licence, as the case may be, had been registered in
 
 (1) As soon as conveniently may be after the commencement of this Act, every Mining Registrar shall make such inquiry as shall be necessary for the purpose of ascertaining, with respect to every licence registered at the commencement of this Act in any register kept by him under the Mining Act 1926, whether or not at the time of the inquiry, in his opinion,—
 
-- (a) The licence is current:
-- (b) The licence is liable to forfeiture under paragraph (e) of section 190 of the Mining Act 1926 or has been abandoned within the meaning of paragraph (e) of section 194 of that Act:
-- (c) Any person, other than the registered licensee or a tenant of the registered licensee or a person occupying the same with the consent of the registered licensee, is in occupation of the land comprised in the licence or of any part of that land.
+- (a) the licence is current:
+- (b) the licence is liable to forfeiture under paragraph (e) of section 190 of the Mining Act 1926 or has been abandoned within the meaning of paragraph (e) of section 194 of that Act:
+- (c) any person, other than the registered licensee or a tenant of the registered licensee or a person occupying the same with the consent of the registered licensee, is in occupation of the land comprised in the licence or of any part of that land.
 
 (2) Where on any such inquiry the Registrar is satisfied with respect to any licence that at the time of the inquiry—
 
-- (a) It is current; and
-- (b) It is not liable to forfeiture and has not been abandoned as aforesaid; and
-- (c) No person, other than the registered licensee or a tenant of the registered licensee or a person occupying the same with the consent of the registered licensee, is in occupation of the land comprised in the licence or of any part of that land,—
+- (a) it is current; and
+- (b) it is not liable to forfeiture and has not been abandoned as aforesaid; and
+- (c) no person, other than the registered licensee or a tenant of the registered licensee or a person occupying the same with the consent of the registered licensee, is in occupation of the land comprised in the licence or of any part of that land,—
 
-then, subject to the provisions of section [5](#DLM340318) of this Act, the Registrar shall issue in respect of the licence a certificate in the form in Schedule [1](#DLM340361) to this Act.
+then, subject to the provisions of [section 5](#DLM340318), the Registrar shall issue in respect of the licence a certificate in the form in [Schedule 1](#DLM340361).
 
-(3) Where on any such inquiry the Mining Registrar is satisfied that the licence is current at the time of the inquiry but is liable to forfeiture or has been abandoned as aforesaid and that no person, other than the registered licensee or a tenant of the registered licensee or a person occupying the same with the consent of the registered licensee, is in occupation of the land comprised in the licence or of any part of that land, the Registrar shall apply to the Warden under the Mining Act 1926 for a decree of forfeiture or a certificate of abandonment, as the case may be, in respect of the licence. Where the Warden refuses to grant such a decree or certificate, then, subject to the provisions of section [5](#DLM340318) of this Act, the Mining Registrar shall issue in respect of the licence a certificate in the form in Schedule [1](#DLM340361) to this Act.
+(3) Where on any such inquiry the Mining Registrar is satisfied that the licence is current at the time of the inquiry but is liable to forfeiture or has been abandoned as aforesaid and that no person, other than the registered licensee or a tenant of the registered licensee or a person occupying the same with the consent of the registered licensee, is in occupation of the land comprised in the licence or of any part of that land, the Registrar shall apply to the Warden under the Mining Act 1926 for a decree of forfeiture or a certificate of abandonment, as the case may be, in respect of the licence. Where the Warden refuses to grant such a decree or certificate, then, subject to the provisions of [section 5](#DLM340318), the Mining Registrar shall issue in respect of the licence a certificate in the form in [Schedule 1](#DLM340361).
 
-(4) Where under subsection [(3)](#DLM340315) of this section the Warden grants a decree of forfeiture or a certificate of abandonment with respect to any licence, the Mining Registrar shall give notice in writing thereof to the Commissioner of Crown Lands.
+(4) Where under subsection (3) the Warden grants a decree of forfeiture or a certificate of abandonment with respect to any licence, the Mining Registrar shall give notice in writing thereof to the Commissioner of Crown Lands.
 
 <a id="DLM340316"></a>
 
 #### 4 Land occupied by person other than registered licensee
 
-(1) Where on any inquiry under section [3](#DLM340315) of this Act the Mining Registrar is satisfied with respect to any licence that at the time of the inquiry—
+(1) Where on any inquiry under [section 3](#DLM340315) the Mining Registrar is satisfied with respect to any licence that at the time of the inquiry—
 
-- (a) It is current; and
-- (b) It is not liable to forfeiture under paragraph (e) of section 190 of the Mining Act 1926 and has not been abandoned within the meaning of paragraph (e) of section 194 of that Act; and
-- (c) Some person, other than the registered licensee or a tenant of the registered licensee or a person occupying the same with the consent of the registered licensee, is in occupation of the land comprised in the licence or of any part of that land,—
+- (a) it is current; and
+- (b) it is not liable to forfeiture under paragraph (e) of section 190 of the Mining Act 1926 and has not been abandoned within the meaning of paragraph (e) of section 194 of that Act; and
+- (c) some person, other than the registered licensee or a tenant of the registered licensee or a person occupying the same with the consent of the registered licensee, is in occupation of the land comprised in the licence or of any part of that land,—
 
 he shall forthwith apply to the Warden to make such order with respect to the licence as the Warden thinks necessary in the circumstances of the case, either—
 
-- (d) Confirming the title of the registered licensee to the licence; or
-- (e) Cancelling the licence and granting to the licensee a new licence of the same kind as the existing licence of part of the land comprised in the existing licence; or
-- (f) Cancelling the licence and granting to any person occupying the land comprised in the existing licence or any part of that land a new licence of the same kind as the existing licence of the whole or such part as the Warden thinks fit of the land comprised in the existing licence; or
-- (g) Cancelling the licence.
+- (d) confirming the title of the registered licensee to the licence; or
+- (e) cancelling the licence and granting to the licensee a new licence of the same kind as the existing licence of part of the land comprised in the existing licence; or
+- (f) cancelling the licence and granting to any person occupying the land comprised in the existing licence or any part of that land a new licence of the same kind as the existing licence of the whole or such part as the Warden thinks fit of the land comprised in the existing licence; or
+- (g) cancelling the licence.
 
-(2) On any application under subsection [(1)](#DLM340316) of this section, the Warden may make any order specified in paragraphs [(d) to (g)](#DLM340316) of that subsection or such other order as he considers just and equitable in the circumstances of the case.
+(2) On any application under subsection (1), the Warden may make any order specified in paragraphs (d) to (g) of that subsection or such other order as he considers just and equitable in the circumstances of the case.
 
-(3) Any new licence granted under the provisions of subsection [(2)](#DLM340316) of this section shall be for the unexpired term of the cancelled licence, at the rent payable under the cancelled licence at the date of the cancellation, and otherwise upon the conditions of the cancelled licence:
+(3) Any new licence granted under the provisions of subsection (2) shall be for the unexpired term of the cancelled licence, at the rent payable under the cancelled licence at the date of the cancellation, and otherwise upon the conditions of the cancelled licence:
 
-Provided that the term of every renewal to which the licensee is entitled under the new licence shall be the same as the term of every renewal to which the licensee under the cancelled licence was entitled.
+provided that the term of every renewal to which the licensee is entitled under the new licence shall be the same as the term of every renewal to which the licensee under the cancelled licence was entitled.
 
-(4) A new licence may be granted under the provisions of subsection [(2)](#DLM340316) of this section, notwithstanding anything in section 6 of the Mining Amendment Act 1953 or in section 2 of the Mining Amendment Act 1961.
+(4) A new licence may be granted under the provisions of subsection (2), notwithstanding anything in section 6 of the Mining Amendment Act 1953 or in section 2 of the Mining Amendment Act 1961.
 
 (5) Notice of an application to the Warden under this section shall—
 
-- (a) In the case of a licence of unalienated Crown land (not being Maori ceded land), be served by the Mining Registrar on the Commissioner of Crown Lands, on the person in occupation of the land or of any part thereof, and also on such other persons and in such manner as the Warden directs:
-- (b) In the case of a licence of other land, be served by the Mining Registrar on the person in occupation of the land or of any part thereof and also on such other persons and in such manner as the Warden directs.
+- (a) in the case of a licence of unalienated Crown land (not being Maori ceded land), be served by the Mining Registrar on the Commissioner of Crown Lands, on the person in occupation of the land or of any part thereof, and also on such other persons and in such manner as the Warden directs:
+- (b) in the case of a licence of other land, be served by the Mining Registrar on the person in occupation of the land or of any part thereof and also on such other persons and in such manner as the Warden directs.
 
-(6) Without limiting the powers of the Warden to make any order under subsection [(2)](#DLM340316) of this section, the Warden may under that subsection grant a new licence to any person occupying the whole or part of the land comprised in an existing licence, if he is satisfied that—
+(6) Without limiting the powers of the Warden to make any order under subsection (2), the Warden may under that subsection grant a new licence to any person occupying the whole or part of the land comprised in an existing licence, if he is satisfied that—
 
-- (a) The occupier would, if the land were freehold land subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), be entitled if application were made under the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) to an order vesting in him the whole or part of the land; or
-- (b) The occupier had been in possession of the land comprised in the licence, or part of that land, as the case may be, for a period of not less than 12 years and that his possession had been adverse to the title of the registered licensee; or
-- (c) It is just and equitable on any ground whatsoever that a licence be granted to the occupier of the whole or part of the land.
+- (a) the occupier would, if the land were freehold land subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), be entitled if application were made under the [Trustee Act 1957](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) to an order vesting in him the whole or part of the land; or
+- (b) the occupier had been in possession of the land comprised in the licence, or part of that land, as the case may be, for a period of not less than 12 years and that his possession had been adverse to the title of the registered licensee; or
+- (c) it is just and equitable on any ground whatsoever that a licence be granted to the occupier of the whole or part of the land.
 
-(7) On any application to the Warden under subsection [(1)](#DLM340316) of this section, the Warden may receive as evidence any statement, document, information, or matter that may in his opinion assist him to deal effectually with the application, whether or not the same would be otherwise admissible in a Court of law.
+(7) On any application to the Warden under subsection (1), the Warden may receive as evidence any statement, document, information, or matter that may in his opinion assist him to deal effectually with the application, whether or not the same would be otherwise admissible in a court of law.
 
-(8) On any application to the Warden under subsection [(1)](#DLM340316) of this section, the Warden may make such inquiries, interview such persons, and take such other steps as he considers necessary or expedient for the purpose of resolving by the agreement of all the persons concerned any question arising in the proceedings.
+(8) On any application to the Warden under subsection (1), the Warden may make such inquiries, interview such persons, and take such other steps as he considers necessary or expedient for the purpose of resolving by the agreement of all the persons concerned any question arising in the proceedings.
 
-(9) Where a licence in respect of which an application is made to the Warden under subsection [(1)](#DLM340316) of this section confers on the licensee a right of renewal and the licence expires before the making of an order under subsection [(2)](#DLM340316) of this section, the licence shall be deemed to continue in force until the expiration of the time for appealing against the decision of the Warden or, in the event of an appeal against that decision, until the appeal has been determined. Where as a result of the decision of the Warden or, as the case may be, the decision on appeal a new licence is to be granted, that licence shall be for the same term as the renewal term provided in the expired licence and at the same rent and otherwise on the same conditions as the expired licence.
+(9) Where a licence in respect of which an application is made to the Warden under subsection (1) confers on the licensee a right of renewal and the licence expires before the making of an order under subsection (2), the licence shall be deemed to continue in force until the expiration of the time for appealing against the decision of the Warden or, in the event of an appeal against that decision, until the appeal has been determined. Where as a result of the decision of the Warden or, as the case may be, the decision on appeal a new licence is to be granted, that licence shall be for the same term as the renewal term provided in the expired licence and at the same rent and otherwise on the same conditions as the expired licence.
 
-(10) The provisions of this Act shall apply with respect to every licence granted under this section as if it were registered at the commencement of this Act, and, subject to the provisions of section [5](#DLM340318) of this Act, the Mining Registrar shall, without further inquiry, issue in respect of the licence a certificate in the form in Schedule [1](#DLM340361) to this Act.
+(10) The provisions of this Act shall apply with respect to every licence granted under this section as if it were registered at the commencement of this Act, and, subject to the provisions of [section 5](#DLM340318), the Mining Registrar shall, without further inquiry, issue in respect of the licence a certificate in the form in [Schedule 1](#DLM340361).
 
 (11) Notwithstanding anything in the Mining Act 1926, the consent of the Minister of Energy shall not be required to the grant of any licence under this section.
 
@@ -169,7 +153,7 @@ Provided that the term of every renewal to which the licensee is entitled under 
 
 <details><summary>Amendment history</summary>
 
-- In subsection (11) the words “Minister of Energy” were substituted for the words “Minister of Mines” by section 23 of the Ministry of Energy Act 1977.
+- Section 4(11): amended, on 1 April 1978, by section 23 of the Ministry of Energy Act 1977 (1977 No 33).
 
 </details>
 
@@ -177,7 +161,7 @@ Provided that the term of every renewal to which the licensee is entitled under 
 
 #### 5 Description of land and diagrams
 
-(1) Before the Mining Registrar issues a certificate in the form in Schedule [1](#DLM340361) to this Act with respect to any licence, the Chief Surveyor of the land district in which the land comprised in the licence is situated shall make such investigations as he thinks necessary for the purpose of determining whether or not in his opinion the description of the land comprised in the licence and any diagram of the land endorsed on or attached to the original licence or duplicate original licence or certified copy licence, as the case may be, registered in the office of the Mining Registrar are reasonably sufficient to identify the land.
+(1) Before the Mining Registrar issues a certificate in the form in [Schedule 1](#DLM340361) with respect to any licence, the Chief Surveyor of the land district in which the land comprised in the licence is situated shall make such investigations as he thinks necessary for the purpose of determining whether or not in his opinion the description of the land comprised in the licence and any diagram of the land endorsed on or attached to the original licence or duplicate original licence or certified copy licence, as the case may be, registered in the office of the Mining Registrar are reasonably sufficient to identify the land.
 
 (2) Where the Chief Surveyor is satisfied that the description and diagram as aforesaid are reasonably sufficient to identify the land, he shall endorse on or attach to the original licence or duplicate original licence or certified copy licence, as the case may be, registered in the office of the Mining Registrar, so as to be identifiable therewith, a certificate to that effect.
 
@@ -185,17 +169,17 @@ Provided that the term of every renewal to which the licensee is entitled under 
 
 (4) For the purposes of this section, the Chief Surveyor may, by notice in writing served on the licensee, call upon him to produce for inspection by the Chief Surveyor any plan, search notes, or other document in his possession or under his control evidencing or tending to evidence in any manner the description, boundaries, extent, or position of the land comprised in the licence.
 
-(5) Subject to the provisions of sections [10](#DLM340326) and [22](#DLM340353) of this Act, the description and diagram of the land comprised in any licence as certified by the Chief Surveyor under this section shall for the purposes of this Act and the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) be deemed to be the correct description of the land for which the licence was granted.
+(5) Subject to the provisions of [sections 10](#DLM340326) and [22](#DLM340353), the description and diagram of the land comprised in any licence as certified by the Chief Surveyor under this section shall for the purposes of this Act and the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) be deemed to be the correct description of the land for which the licence was granted.
 
 <a id="DLM340319"></a>
 
 #### 6 Power to compel production of licences, etc
 
-(1) Where on making an inquiry under section [3](#DLM340315) of this Act with respect to any licence the Mining Registrar is satisfied that—
+(1) Where on making an inquiry under [section 3](#DLM340315) with respect to any licence the Mining Registrar is satisfied that—
 
-- (a) The original licence is not filed in the office of the Mining Registrar and no duplicate original or certified copy of the licence is filed in that office; or
-- (b) The original of any instrument referred to in paragraph [(c)](#DLM340319) of subsection (1) of section 9 of this Act is not filed in the office of the Mining Registrar and no duplicate original or certified copy of the instrument is filed in that office; or
-- (c) No sketch plan or diagram reasonably sufficient to identify the land is held in the office of the Mining Registrar,—
+- (a) the original licence is not filed in the office of the Mining Registrar and no duplicate original or certified copy of the licence is filed in that office; or
+- (b) the original of any instrument referred to in paragraph (c) of subsection (1) of [section 9](#DLM340325) is not filed in the office of the Mining Registrar and no duplicate original or certified copy of the instrument is filed in that office; or
+- (c) no sketch plan or diagram reasonably sufficient to identify the land is held in the office of the Mining Registrar,—
 
 the Mining Registrar may require any person having in his possession or under his control the original licence or instrument, as the case may be, or any duplicate original or certified copy of the licence or instrument, or any written or printed document evidencing or tending to evidence in any manner the licence or instrument, or any sketch plan or diagram or other document evidencing or tending to evidence in any manner the boundaries or extent or position of the land, to produce the same within a reasonable time to be fixed by a notice requiring that production and indicating the particular documents or kind of documents or plans or diagrams required, and to deposit the same in the office of the Mining Registrar for such time as may be necessary to enable the Mining Registrar to make copies thereof.
 
@@ -203,50 +187,44 @@ the Mining Registrar may require any person having in his possession or under hi
 
 (3) The Mining Registrar may require any person of any of the classes hereinafter mentioned to give any information, explanation, or evidence, in writing upon oath or otherwise, concerning the licence or instrument, or to attend at the time specified in the notice at the office of the Mining Registrar nearest to the place where that person resides, and give to the Mining Registrar that information, explanation, or evidence orally upon oath or otherwise. The classes of persons referred to in this subsection are the following:
 
-- (a) Any person appearing from the register kept in the office of the Mining Registrar to be the owner of, or of any estate or interest in, the licence or claiming to be the owner of the licence or of any estate or interest therein:
-- (b) Any person being the solicitor or agent of, and acting on behalf of, any of the aforesaid persons.
+- (a) any person appearing from the register kept in the office of the Mining Registrar to be the owner of, or of any estate or interest in, the licence or claiming to be the owner of the licence or of any estate or interest therein:
+- (b) any person being the solicitor or agent of, and acting on behalf of, any of the aforesaid persons.
 
-(4) If upon a requisition in writing made by the Mining Registrar for any purpose mentioned in the foregoing provisions of this section any person without reasonable cause refuses or neglects to comply with the requisition, he commits an offence, and is liable on summary conviction to a fine not exceeding $10 for every day during which the refusal or neglect has continued.
-
-<details><summary>Amendment history</summary>
-
-- In subsection (4) the expression “$10” was substituted for the expression “£5” by section [7](../1964/27-decimal-currency-act-1964.md#DLM351265) of the Decimal Currency Act 1964.
-
-</details>
+(4) If upon a requisition in writing made by the Mining Registrar for any purpose mentioned in the foregoing provisions of this section any person without reasonable cause refuses or neglects to comply with the requisition, he commits an offence, and is liable on summary conviction to a fine not exceeding 5 pounds for every day during which the refusal or neglect has continued.
 
 <a id="DLM340321"></a>
 
 #### 7 Provisions as to lost or destroyed licences
 
-(1) Where on making an inquiry under section [3](#DLM340315) of this Act with respect to any licence the Mining Registrar is satisfied that—
+(1) Where on making an inquiry under [section 3](#DLM340315) with respect to any licence the Mining Registrar is satisfied that—
 
-- (a) The licence is current; and
-- (b) The original of the licence is not filed in the office of the Mining Registrar and no duplicate original or certified copy of the licence is filed in that office; and
-- (c) The Mining Registrar is satisfied that by reason of the loss or destruction of the original licence and of all duplicate originals and certified copies of the licence a duplicate thereof cannot be issued under the provisions of subsection (2) of section 433 of the Mining Act 1926,—
+- (a) the licence is current; and
+- (b) the original of the licence is not filed in the office of the Mining Registrar and no duplicate original or certified copy of the licence is filed in that office; and
+- (c) the Mining Registrar is satisfied that by reason of the loss or destruction of the original licence and of all duplicate originals and certified copies of the licence a duplicate thereof cannot be issued under the provisions of subsection (2) of section 433 of the Mining Act 1926,—
 
 the Mining Registrar shall serve notice on the person appearing to him to be the licensee requiring him within 3 months after service on him of the notice to apply to the Warden for the grant of a licence of the land comprised in the original licence, and advising him that if he fails to do so the licence will be cancelled at the expiration of that period.
 
-(2) Notwithstanding anything in section 6 of the Mining Amendment Act 1953 or in section 2 of the Mining Amendment Act 1961, the Warden, on the application of the person appearing to him to be the licensee, made within 3 months after service on that person of the notice referred to in subsection [(1)](#DLM340321) of this section, or within such further period as the Warden in any special case may allow, may grant to that person a new licence of the land comprised in the original licence for the unexpired term of the original licence, at the rent payable under the original licence at the date of the application, and otherwise upon the conditions of the original licence:
+(2) Notwithstanding anything in section 6 of the Mining Amendment Act 1953 or in section 2 of the Mining Amendment Act 1961, the Warden, on the application of the person appearing to him to be the licensee, made within 3 months after service on that person of the notice referred to in subsection (1), or within such further period as the Warden in any special case may allow, may grant to that person a new licence of the land comprised in the original licence for the unexpired term of the original licence, at the rent payable under the original licence at the date of the application, and otherwise upon the conditions of the original licence:
 
-Provided that the term of every renewal to which the licensee is entitled under the new licence shall be the same as the term of every renewal to which the licensee under the original licence was entitled.
+provided that the term of every renewal to which the licensee is entitled under the new licence shall be the same as the term of every renewal to which the licensee under the original licence was entitled.
 
-(3) Subject to the provisions of subsection [(2)](#DLM340321) of this section, if no such application is made within the said period of 3 months, the licence shall be deemed to be cancelled at the expiration of that period, and the Mining Registrar shall make an entry in his register that the licence has been cancelled under this subsection:
+(3) Subject to the provisions of subsection (2), if no such application is made within the said period of 3 months, the licence shall be deemed to be cancelled at the expiration of that period, and the Mining Registrar shall make an entry in his register that the licence has been cancelled under this subsection:
 
-Provided that, if under subsection [(2)](#DLM340321) of this section the Warden extends the time within which an application may be made under that subsection, the licence shall thereupon be deemed to be revived.
+provided that, if under subsection (2) the Warden extends the time within which an application may be made under that subsection, the licence shall thereupon be deemed to be revived.
 
 (4) If on any such application the Warden refuses to grant a new licence, the original licence shall thereupon be deemed to be cancelled. The Registrar of the Warden's Court shall notify the Mining Registrar of the refusal of the Warden to grant a new licence, and the Mining Registrar shall make an entry in his register that the licence has been cancelled under this subsection.
 
-(5) Where a licence in respect of which an application is made to the Warden under subsection [(2)](#DLM340321) of this section confers on the licensee a right of renewal and the licence expires before the making of an order under that subsection, the licence shall be deemed to continue in force until the expiration of the time for appealing against the decision of the Warden or, in the event of an appeal against that decision, until the appeal has been determined. Where as a result of the decision of the Warden or, as the case may be, the decision on appeal a new licence is to be granted to the applicant, that licence shall be for the same term as the renewal term provided in the expired licence and at the same rent and otherwise on the same conditions as the expired licence.
+(5) Where a licence in respect of which an application is made to the Warden under subsection (2) confers on the licensee a right of renewal and the licence expires before the making of an order under that subsection, the licence shall be deemed to continue in force until the expiration of the time for appealing against the decision of the Warden or, in the event of an appeal against that decision, until the appeal has been determined. Where as a result of the decision of the Warden or, as the case may be, the decision on appeal a new licence is to be granted to the applicant, that licence shall be for the same term as the renewal term provided in the expired licence and at the same rent and otherwise on the same conditions as the expired licence.
 
 (6) Every new licence granted under this section shall be deemed to be subject to all registered encumbrances, liens, and other interests to which the original licence was subject at the date of the granting of the new licence, and for the unexpired term of the original licence shall be entitled to the benefit of all interests to which the former licence was entitled at that date, and all such encumbrances, liens, and other interests shall be preserved in the order of their existing priority.
 
 (7) Notwithstanding anything in the Mining Act 1926, the consent of the Minister of Energy shall not be required to the grant of a licence under this section.
 
-(8) The provisions of this Act shall apply with respect to every licence issued under this section as if it were registered at the commencement of this Act, and, subject to the provisions of section [5](#DLM340318) of this Act, the Mining Registrar shall, without further inquiry, issue in respect of the licence a certificate in the form in Schedule [1](#DLM340361) to this Act.
+(8) The provisions of this Act shall apply with respect to every licence issued under this section as if it were registered at the commencement of this Act, and, subject to the provisions of [section 5](#DLM340318), the Mining Registrar shall, without further inquiry, issue in respect of the licence a certificate in the form in [Schedule 1](#DLM340361).
 
 <details><summary>Amendment history</summary>
 
-- In subsection (7) the words “Minister of Energy” were substituted for the words “Minister of Mines” by section 23 of the Ministry of Energy Act 1977.
+- Section 7(7): amended, on 1 April 1978, by section 23 of the Ministry of Energy Act 1977 (1977 No 33).
 
 </details>
 
@@ -254,11 +232,11 @@ Provided that, if under subsection [(2)](#DLM340321) of this section the Warden 
 
 #### 8 Appeal against Warden's decision
 
-Any person aggrieved by a decision of the Warden under section [4](#DLM340316) or section [7](#DLM340321) of this Act may appeal against that decision to the High Court. The provisions of the Mining Act 1926, as far as they are applicable and with the necessary modifications, shall apply with respect to every such appeal as if it were an appeal to which section 366 of that Act applied.
+Any person aggrieved by a decision of the Warden under [section 4](#DLM340316) or [section 7](#DLM340321) may appeal against that decision to the High Court. The provisions of the Mining Act 1926, as far as they are applicable and with the necessary modifications, shall apply with respect to every such appeal as if it were an appeal to which section 366 of that Act applied.
 
 <details><summary>Amendment history</summary>
 
-- The reference to the High Court was substituted for a reference to the Supreme Court by section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979.
+- Section 8: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -266,34 +244,34 @@ Any person aggrieved by a decision of the Warden under section [4](#DLM340316) o
 
 #### 9 Mining Registrar to forward licences, etc, to District Land Registrar
 
-(1) Where a certificate in the form in Schedule [1](#DLM340361) to this Act has been issued in respect of any licence under section [3](#DLM340315) of this Act, the Mining Registrar shall forward to the District Land Registrar—
+(1) Where a certificate in the form in [Schedule 1](#DLM340361) has been issued in respect of any licence under [section 3](#DLM340315), the Mining Registrar shall forward to the District Land Registrar—
 
-- (a) The licence or, as the case may require, the duplicate original or certified copy thereof filed in the office of the Mining Registrar; and
-- (b) The certificate in the form in Schedule [1](#DLM340361) to this Act issued in respect of the licence; and
-- (c) All original instruments, duplicate original instruments, or certified copies of instruments held in the office of the Mining Registrar pursuant to the Mining Act 1926 or any former Mining Act, being current transfers or transmissions or leases or mortgages or encumbrances or other dispositions of or dealings with the licence or any interest therein or any part thereof:
+- (a) the licence or, as the case may require, the duplicate original or certified copy thereof filed in the office of the Mining Registrar; and
+- (b) the certificate in the form in [Schedule 1](#DLM340361) issued in respect of the licence; and
+- (c) all original instruments, duplicate original instruments, or certified copies of instruments held in the office of the Mining Registrar pursuant to the Mining Act 1926 or any former Mining Act, being current transfers or transmissions or leases or mortgages or encumbrances or other dispositions of or dealings with the licence or any interest therein or any part thereof:
 
-  Provided that, where any such document is also a grant of a mining privilege that is not a licence within the meaning of this Act or is also a disposition of or dealing with any such mining privilege, the Mining Registrar, instead of forwarding to the District Land Registrar the document filed in the office of the Mining Registrar, shall forward a copy thereof certified by him to be a true copy.
+provided that, where any such document is also a grant of a mining privilege that is not a licence within the meaning of this Act or is also a disposition of or dealing with any such mining privilege, the Mining Registrar, instead of forwarding to the District Land Registrar the document filed in the office of the Mining Registrar, shall forward a copy thereof certified by him to be a true copy.
 
-(2) Where the Mining Registrar has, under the provisions of subsection [(1)](#DLM340325) of this section, forwarded to the District Land Registrar any original licence or duplicate original licence or certified copy of a licence,—
+(2) Where the Mining Registrar has, under the provisions of subsection (1), forwarded to the District Land Registrar any original licence or duplicate original licence or certified copy of a licence,—
 
-- (a) He shall give to the licensee written notice thereof and of the provisions of sections [15](#DLM340333) and [16](#DLM340339) of this Act, and also, in the case of a licence comprising any unalienated Crown land (not being Maori ceded land), of section [18](#DLM340343) of the Act; and
-- (b) He shall give written notice thereof to the Commissioner of Crown Lands and to every person having any estate or interest in the land comprised in the licence that is evidenced by the licence or by any memorial endorsed thereon.
+- (a) he shall give to the licensee written notice thereof and of the provisions of [sections 15](#DLM340333) and [16](#DLM340339), and also, in the case of a licence comprising any unalienated Crown land (not being Maori ceded land), of [section 18](#DLM340343); and
+- (b) he shall give written notice thereof to the Commissioner of Crown Lands and to every person having any estate or interest in the land comprised in the licence that is evidenced by the licence or by any memorial endorsed thereon.
 
 <a id="DLM340326"></a>
 
 #### 10 Registration of licences under Land Transfer Act
 
-(1) Notwithstanding anything in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the District Land Registrar shall, without fee, register under that Act every licence forwarded to him by the Mining Registrar under the provisions of section [9](#DLM340325) of this Act by constituting as a folium in the register book the original or duplicate original or certified copy thereof, as the case may be, so forwarded to him.
+(1) Notwithstanding anything in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the District Land Registrar shall, without fee, register under that Act every licence forwarded to him by the Mining Registrar under the provisions of [section 9](#DLM340325) by constituting as a folium in the register book the original or duplicate original or certified copy thereof, as the case may be, so forwarded to him.
 
-(2) Every licence brought under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act shall continue to be subject to all registered encumbrances, liens, and other interests subsisting at the date when the licence is brought under that Act, and shall continue to be entitled to the benefit of all interests to which the licence was entitled at that date; and all such encumbrances, liens, and other interests shall be preserved in the order of their existing priority, and shall thereafter, notwithstanding variation in form, be dealt with as if the same or corresponding interests had been originally created under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and every dealing therewith shall imply all powers, conditions, and covenants incidental to dealings in the like form with land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(2) Every licence brought under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act shall continue to be subject to all registered encumbrances, liens, and other interests subsisting at the date when the licence is brought under that Act, and shall continue to be entitled to the benefit of all interests to which the licence was entitled at that date; and all such encumbrances, liens, and other interests shall be preserved in the order of their existing priority, and shall thereafter, notwithstanding variation in form, be dealt with as if the same or corresponding interests had been originally created under the Land Transfer Act 1952; and every dealing therewith shall imply all powers, conditions, and covenants incidental to dealings in the like form with land under the Land Transfer Act 1952.
 
-(3) Where any licence has been brought under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act, all dealings with or transmissions of the licence shall be made in a form acceptable for registration under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and shall in all respects be subject thereto:
+(3) Where any licence has been brought under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act, all dealings with or transmissions of the licence shall be made in a form acceptable for registration under the Land Transfer Act 1952, and shall in all respects be subject thereto:
 
-Provided that any instrument (being a dealing with or transmission of any such licence) that might have been registered in the office of the Mining Registrar under the provisions of the Mining Act 1926 and the regulations thereunder if this Act had not been passed may, if the instrument bears date before, or within 6 months after, the date on which the licence is brought under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act, be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), notwithstanding that it is not an instrument in one of the forms prescribed by the last-mentioned Act.
+provided that any instrument (being a dealing with or transmission of any such licence) that might have been registered in the office of the Mining Registrar under the provisions of the Mining Act 1926 and the regulations thereunder if this Act had not been passed may, if the instrument bears date before, or within 6 months after, the date on which the licence is brought under the Land Transfer Act 1952 pursuant to this Act, be registered under the Land Transfer Act 1952, notwithstanding that it is not an instrument in one of the forms prescribed by the last-mentioned Act.
 
-(4) Where the District Land Registrar has constituted any licence a folium of the register book, he may, if the land is not properly defined by survey or cannot for any other reason be fully described endorse on the licence the words **Limited as to parcels**.
+(4) Where the District Land Registrar has constituted any licence a folium of the register book, he may, if the land is not properly defined by survey or cannot for any other reason be fully described, endorse on the licence the words “Limited as to parcels”.
 
-(5) Where a licence is endorsed as provided in subsection [(4)](#DLM340326) of this section, the licence shall be limited as to parcels, and the provisions of Part [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), as far as they are applicable and with the necessary modifications, shall apply to the licence as if it were a certificate of title limited as to parcels issued under that Part of that Act.
+(5) Where a licence is endorsed as provided in subsection (4), the licence shall be limited as to parcels, and the provisions of [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, as far as they are applicable and with the necessary modifications, shall apply to the licence as if it were a certificate of title limited as to parcels issued under that Part.
 
 (6) No person claiming any estate or interest in any licence by virtue of any instrument that might have been registered against that licence under the Mining Act 1926 or any former Mining Act shall have any claim or action against the Crown by reason of the deprivation of that estate or interest consequent upon the bringing of that licence under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act, unless that instrument had been so registered or unless the Mining Registrar has been served personally with notice in writing of the estate or interest claimed, or has had actual personal knowledge thereof, and has omitted to recognise the same.
 
@@ -305,10 +283,10 @@ Provided that any instrument (being a dealing with or transmission of any such l
 
 Where after the commencement of this Act new licences are issued under the provisions of section 4 of the Mining Amendment Act 1941 on a subdivision of the land comprised in any licence, then—
 
-- (a) In any case where at the time of the issue of the new licences the original licence had not been registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act,—
-  - (i) The provisions of this Act shall apply with respect to the new licences as if they had been registered in the office of the Mining Registrar at the commencement of this Act; and
-  - (ii) Subject to the provisions of section [5](#DLM340318) of this Act, the Mining Registrar shall, without further inquiry, issue in respect of each of the new licences a certificate in the form in Schedule [1](#DLM340361) to this Act:
-- (b) In any case where at the time of the issue of the new licences the original licence had been registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act, the new licences shall be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and section 4 of the Mining Amendment Act 1941 shall apply as if the reference in subsection (7) to the Mining Registrar were a reference to the District Land Registrar.
+- (a) in any case where at the time of the issue of the new licences the original licence had not been registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act,—
+  - (i) the provisions of this Act shall apply with respect to the new licences as if they had been registered in the office of the Mining Registrar at the commencement of this Act; and
+  - (ii) subject to the provisions of [section 5](#DLM340318), the Mining Registrar shall, without further inquiry, issue in respect of each of the new licences a certificate in the form in [Schedule 1](#DLM340361):
+- (b) in any case where at the time of the issue of the new licences the original licence had been registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act, the new licences shall be registered under the Land Transfer Act 1952, and section 4 of the Mining Amendment Act 1941 shall apply as if the reference in subsection (7) to the Mining Registrar were a reference to the District Land Registrar.
 
 <a id="DLM340328"></a>
 
@@ -316,15 +294,15 @@ Where after the commencement of this Act new licences are issued under the provi
 
 (1) Notwithstanding anything in the Mining Act 1926, where any residence site licence or business site licence is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act,—
 
-- (a) The licensee shall be entitled, on making application therefor in accordance with the provisions of section 176 of the Mining Act 1926, to a renewal or to a further renewal, as the case may be, of the licence for the same term as the term of the licence being renewed, subject, in the case of a licence granted under the provisions of subsection [(2)](#DLM340316) of section 4 of this Act, to the provisions of subsection [(3)](#DLM340316) of that section and, in the case of a licence granted under the provisions of subsection [(2)](#DLM340321) of section 7 of this Act, to the provisions of that subsection:
-- (b) The licence may be renewed in accordance with the provisions of the Mining Act 1926 or by a memorandum of renewal in the form and in the manner prescribed by regulations made under this Act:
-- (c) The consent of the Minister of Energy shall not be required to any such renewal.
+- (a) the licensee shall be entitled, on making application therefor in accordance with the provisions of section 176 of the Mining Act 1926, to a renewal or to a further renewal, as the case may be, of the licence for the same term as the term of the licence being renewed, subject, in the case of a licence granted under the provisions of subsection (2) of [section 4](#DLM340316), to the provisions of subsection (3) of that section and, in the case of a licence granted under the provisions of subsection (2) of [section 7](#DLM340321), to the provisions of that subsection:
+- (b) the licence may be renewed in accordance with the provisions of the Mining Act 1926 or by a memorandum of renewal in the form and in the manner prescribed by regulations made under this Act:
+- (c) the consent of the Minister of Energy shall not be required to any such renewal.
 
-(2) On the registration with the District Land Registrar of any memorandum of renewal under subsection [(1)](#DLM340328) of this section, the licence shall be deemed to have been renewed in the same way as if a new licence for the term and subject to the conditions set out in the memorandum of renewal had been duly executed and registered, and shall continue to be subject to the same encumbrances, liens, and other interests to which the licence was subject immediately before the registration of the memorandum of renewal.
+(2) On the registration with the District Land Registrar of any memorandum of renewal under subsection (1), the licence shall be deemed to have been renewed in the same way as if a new licence for the term and subject to the conditions set out in the memorandum of renewal had been duly executed and registered, and shall continue to be subject to the same encumbrances, liens, and other interests to which the licence was subject immediately before the registration of the memorandum of renewal.
 
 <details><summary>Amendment history</summary>
 
-- In subsection (1)(c) the words “Minister of Energy” were substituted for the words “Minister of Mines” by section 23 of the Ministry of Energy Act 1977.
+- Section 12(1)(c): amended, on 1 April 1978, by section 23 of the Ministry of Energy Act 1977 (1977 No 33).
 
 </details>
 
@@ -334,11 +312,14 @@ Where after the commencement of this Act new licences are issued under the provi
 
 (1) Notwithstanding anything in the Mining Act 1926, but subject to the provisions of this Act, the Director-General of Lands shall exercise with respect to licences brought under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act all the powers of the Warden or the Mining Registrar conferred by the Mining Act 1926, as if references in the Mining Act 1926 to the Warden or the Mining Registrar were references to the Director-General of Lands.
 
-(2) The provisions of section [15](../1948/64-land-act-1948.md#DLM251161) of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) (which authorises the Director-General of Lands to delegate its powers) shall apply with respect to any powers conferred on the Board under subsection [(1)](#DLM340330) of this section.
+(2) The provisions of [section 15](../1948/64-land-act-1948.md#DLM251161) of the Land Act 1948 (which authorises the Director-General of Lands to delegate its powers) shall apply with respect to any powers conferred on the Director-General under subsection (1).
 
 <details><summary>Amendment history</summary>
 
-- Director-General of Lands: this reference replaced the reference to “Land Settlement Board” pursuant to section [65(1)](../1987/65-conservation-act-1987.md#DLM106995) Conservation Act 1987 (1987 No 65).
+- Section 13 heading: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 13(1): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 13(2): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 13(2): amended, on 1 April 1987, pursuant to [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 
 </details>
 
@@ -348,33 +329,40 @@ Where after the commencement of this Act new licences are issued under the provi
 
 (1) Where any licence of unalienated Crown land (not being Maori ceded land) has been registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act,—
 
-- (a) The provisions of the Mining Act 1926 and its amendments which are specified in Schedule [2](#DLM340364) to this Act shall not apply with respect to that licence:
-- (b) The provisions of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) which are specified in Schedule [3](#DLM340366) to this Act shall, as far as they are applicable and with the necessary modifications, apply with respect to that licence as if it were a renewable lease under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
+- (a) the provisions of the Mining Act 1926 and its amendments which are specified in [Schedule 2](#DLM340364) shall not apply with respect to that licence:
+- (b) the provisions of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) which are specified in [Schedule 3](#DLM340366) shall, as far as they are applicable and with the necessary modifications, apply with respect to that licence as if it were a renewable lease under the Land Act 1948.
 
-(2) Where any licence of Maori land (including Maori ceded land) or private General land has been brought under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act, the provisions of the Mining Act 1926 and its amendments which are specified in Schedule [4](#DLM340368) to this Act shall not apply with respect to that licence.
+(2) Where any licence of Maori land (including Maori ceded land) or private General land has been brought under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act, the provisions of the Mining Act 1926 and its amendments which are specified in [Schedule 4](#DLM340368) shall not apply with respect to that licence.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(2): amended, on 10 October 1975, pursuant to [section 16(2)](../1975/135-maori-purposes-act-1975.md#DLM437772) of the Maori Purposes Act 1975 (1975 No 135).
+
+</details>
 
 <a id="DLM340333"></a>
 
 #### 15 Rent, etc, under licences to be paid to Land Information New Zealand
 
-(1) Subject to the provisions of subsection [(2)](#DLM340333) of this section, as from the date when any licence is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act, all rent, licence fees, and other money (not being registration fees) which if this Act had not been passed would have been payable by the licensee to the Mining Registrar or to the Receiver of Gold Revenue in respect of the licence shall be payable to Land Information New Zealand at the Principal Land Office for the land district in which the land is situated, and shall be paid into the Public Account to the credit of the Consolidated Account:
+(1) Subject to the provisions of subsection (2), as from the date when any licence is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act, all rent, licence fees, and other money (not being registration fees) which if this Act had not been passed would have been payable by the licensee to the Mining Registrar or to the Receiver of Gold Revenue in respect of the licence shall be payable to Land Information New Zealand at the Principal Land Office for the land district in which the land is situated, and shall be paid into a Crown Bank Account to the credit of a Crown Bank Account:
 
-Provided that the provisions of the Mining Act 1926 shall continue to apply, as if this Act had not been passed, with respect to all rent, licence fees, and other money which became due in respect of the licence before the date when it was so registered, and all such rent, licence fees, and other money shall be paid to the Mining Registrar or to the Receiver of Gold Revenue, as the case may require, and shall be disbursed by him accordingly under the provisions of the Mining Act 1926.
+provided that the provisions of the Mining Act 1926 shall continue to apply, as if this Act had not been passed, with respect to all rent, licence fees, and other money which became due in respect of the licence before the date when it was so registered, and all such rent, licence fees, and other money shall be paid to the Mining Registrar or to the Receiver of Gold Revenue, as the case may require, and shall be disbursed by him accordingly under the provisions of the Mining Act 1926.
 
 (2) Where any money paid to Land Information New Zealand is in respect of a licence of land other than unalienated Crown land or of any Maori ceded land, that money shall be paid into a deposit account, and, after deducting therefrom such amount as the Minister of Finance from time to time approves for the expenses incidental to the collection thereof, shall be paid by the Department,—
 
-- (a) In the case of land other than Maori land, to the person lawfully entitled to the land from which the revenues accrue by virtue of the payment:
-- (b) In the case of Maori land (including Maori ceded land) to the Maori Trustee for distribution to the persons entitled to receive the same, and the provisions of section [45](../1953/95-maori-trustee-act-1953.md#DLM282933) of the [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037) shall thereupon apply to the same.
+- (a) in the case of land other than Maori land, to the person lawfully entitled to the land from which the revenues accrue by virtue of the payment:
+- (b) in the case of Maori land (including Maori ceded land) to the Māori Trustee for distribution to the persons entitled to receive the same, and the provisions of [section 45](../1953/95-maori-trustee-act-1953.md#DLM282933) of the Maori Trustee Act 1953 shall thereupon apply to the same.
 
-(3) All amounts deducted under the provisions of this section in respect of expenses incidental to the collection of the money shall be paid into the Public Account to the credit of the Consolidated Account.
+(3) All amounts deducted under the provisions of this section in respect of expenses incidental to the collection of the money shall be paid into a Crown Bank Account to the credit of a Crown Bank Account.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) the reference to the Consolidated Account was substituted for a reference to the Works and Trading Account (as substituted for a reference to the Land Settlement Account by section 6(6) of the Public Revenues Amendment Act 1963) by section 114(6) of the Public Finance Act 1977.
-- Subsection (1) was amended, as from 1 July 1996, by section 5 Survey Amendment Act 1996 (1996 No 55) by substituting the words “Land Information New Zealand” for the words “the Department of Lands and Survey”.
-- Subsection (2) was amended, as from 1 July 1996, by section 5 Survey Amendment Act 1996 (1996 No 55) by substituting the words “Land Information New Zealand” for the words “the Department of Lands and Survey”.
-- Section 247(3) of the Mining Act 1971 required all rent and other money payable to the Mining Registrar under this Act to be paid to the Department of Lands and Survey notwithstanding the proviso to subsection (1) of this section, as if they were payable under this section.
-- In subsection (3) the reference to the Consolidated Account was substituted for a reference to the Consolidated Revenue Account (as substituted by section 4(4) of the Public Revenues Amendment Act 1963 for a reference to the Consolidated Fund) by section 114(6) of the Public Finance Act 1977.
+- Section 15 heading: amended, on 1 July 1996, pursuant to section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 15(1): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
+- Section 15(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 15(2): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 15(2)(b): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 15(3): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -386,16 +374,18 @@ Any licensee who transfers to any other person any licence that has been brought
 
 <a id="DLM340340"></a>
 
-#### 17 Payments to local authorities
+#### 17 Payments to territorial authorities
 
-(1) Where the Minister of Finance is satisfied that, because of the registration of any licences under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act, any territorial authority has suffered an undue loss of the revenue which it would otherwise have received under the provisions of section 447 of the Mining Act 1926, there shall from time to time be paid to the territorial authority out of the Consolidated Account, from money in that Account appropriated by Parliament, such sums as the Minister of Finance determines.
+(1) Where the Minister of Finance is satisfied that, because of the registration of any licences under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act, any territorial authority has suffered an undue loss of the revenue which it would otherwise have received under the provisions of section 447 of the Mining Act 1926, there shall from time to time be paid to the territorial authority out of a Crown Bank Account, from money in that account appropriated by Parliament, such sums as the Minister of Finance determines.
 
 (2) Money paid to a territorial authority under this section shall be deemed to be goldfields revenue for the purposes of any enactment.
 
 <details><summary>Amendment history</summary>
 
-- In subsections (1) and (2) the words “territorial authority” wherever they occur were substituted for the words “local authority” by section [8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979.
-- In subsection (1) the reference to the Consolidated Account was substituted for a reference to the Works and Trading Account (as substituted for a reference to the Land Settlement Account by section 6(6) of the Public Revenues Amendment Act 1963) by section 114(6) of the Public Finance Act 1977.
+- Section 17 heading: amended, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 17(1): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
+- Section 17(1): amended, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 17(2): amended, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
 
 </details>
 
@@ -403,28 +393,28 @@ Any licensee who transfers to any other person any licence that has been brought
 
 #### 18 Licensees of Crown land may acquire fee simple
 
-(1) Subject to the provisions of sections [21](#DLM340352) and [23](#DLM340354) of this Act, the licensee under a licence that includes any unalienated Crown land (not being Maori ceded land) and is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act (not being a licence of land that is subject to the [Westland and Nelson Coal Fields Administration Act 1877](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13550)) who has paid all rent, licence fees, and other money for the time being payable in respect of his licence may at any time during the currency of that licence acquire the fee simple of any unalienated Crown land (not being Maori ceded land) described in the licence in accordance with the provisions of this section.
+(1) Subject to the provisions of [sections 21](#DLM340352) and [23](#DLM340354), the licensee under a licence that includes any unalienated Crown land (not being Maori ceded land) and is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act (not being a licence of land that is subject to the [Westland and Nelson Coal Fields Administration Act 1877](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13550)) who has paid all rent, licence fees, and other money for the time being payable in respect of his licence may at any time during the currency of that licence acquire the fee simple of any unalienated Crown land (not being Maori ceded land) described in the licence in accordance with the provisions of this section.
 
-(2) Subject to subsection [(2A)](#DLM340343) of this section, the purchase price of the land shall be as follows:
+(2) Subject to subsection (2A), the purchase price of the land shall be as follows:
 
-- (a) Where the licensee acquires the fee simple of the whole of the land comprised in the licence, an amount equal to 20 times the rent, licence fees, or other money payable annually under the licence; or
-- (b) Where the licensee acquires the fee simple of part only of the land comprised in the licence, or where no rent, licence fees, or other money are payable annually under the licence, such amount as the Director-General of Lands fixes.
+- (a) where the licensee acquires the fee simple of the whole of the land comprised in the licence, an amount equal to 20 times the rent, licence fees, or other money payable annually under the licence; or
+- (b) where the licensee acquires the fee simple of part only of the land comprised in the licence, or where no rent, licence fees, or other money are payable annually under the licence, such amount as the Director-General of Lands fixes.
 
 (2A) The purchase price of any land acquired by the Crown on or after the date of commencement of this subsection shall be as follows:
 
-- (a) If the licensee gives notice under subsection [(5)](#DLM340343) of this section within 5 years after the Crown acquired the fee simple, the purchase price shall be an amount equal to the amount expended by the Crown in acquiring the fee simple, including—
-  - (i) Such costs, charges, expenses, and other payments as the Director-General of Lands considers reasonable to include in the purchase price; and
-  - (ii) The value or purchase price, or an appropriate proportion thereof, of any land granted by the Crown by way of exchange or part exchange for the land acquired by the Crown and being purchased by the licensee:
-- (b) If the licensee gives such notice on or after the expiry of that period of 5 years, the purchase price shall be the market value of the land, exclusive of improvements, on the date of such notice.
+- (a) if the licensee gives notice under subsection (5) within 5 years after the Crown acquired the fee simple, the purchase price shall be an amount equal to the amount expended by the Crown in acquiring the fee simple, including—
+  - (i) such costs, charges, expenses, and other payments as the Director-General of Lands considers reasonable to include in the purchase price; and
+  - (ii) the value or purchase price, or an appropriate proportion thereof, of any land granted by the Crown by way of exchange or part exchange for the land acquired by the Crown and being purchased by the licensee:
+- (b) if the licensee gives such notice on or after the expiry of that period of 5 years, the purchase price shall be the market value of the land, exclusive of improvements, on the date of such notice.
 
-(2B) The provisions of section [122](../1948/64-land-act-1948.md#DLM252438) of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), so far as they are applicable and with the necessary modifications, shall apply in respect of the fixing of the purchase price under subsection [(2A)(b)](#DLM340343) of this section.
+(2B) The provisions of [section 122](../1948/64-land-act-1948.md#DLM252438) of the Land Act 1948, so far as they are applicable and with the necessary modifications, shall apply in respect of the fixing of the purchase price under subsection (2A)(b).
 
 (3) In fixing the purchase price of any land in any case where no rent, licence fees, or other money are payable annually under the licence, the Director-General of Lands shall—
 
-- (a) In the case of land used principally for residential, farming, agricultural, or horticultural purposes, fix a price not exceeding the price that would be payable if the land were held under a residence site licence granted when the first-mentioned licence was granted:
-- (b) In the case of land used principally for any other purposes, fix a price not exceeding the price that would be payable if the land were held under a business site licence granted when the first-mentioned licence was granted.
+- (a) in the case of land used principally for residential, farming, agricultural, or horticultural purposes, fix a price not exceeding the price that would be payable if the land were held under a residence site licence granted when the first-mentioned licence was granted:
+- (b) in the case of land used principally for any other purposes, fix a price not exceeding the price that would be payable if the land were held under a business site licence granted when the first-mentioned licence was granted.
 
-(4) Where under paragraph [(b)](#DLM340343) of subsection (2) of this section the Director-General of Lands fixes the purchase price of any land, the licensee may within one month after notice of the decision of the Board has been given to him appeal against that decision to the Land Valuation Tribunal, and the decision of that Tribunal shall be binding on the licensee and the Board.
+(4) Where under paragraph (b) of subsection (2) the Director-General of Lands fixes the purchase price of any land, the licensee may within 1 month after notice of the decision of the Director-General has been given to him appeal against that decision to the Land Valuation Tribunal, and the decision of that Tribunal shall be binding on the licensee and the Director-General.
 
 (5) The licensee may exercise the right of acquisition of the fee simple hereby conferred by giving notice to the Commissioner of Crown Lands that he desires to acquire the fee simple of the land.
 
@@ -434,14 +424,19 @@ Any licensee who transfers to any other person any licence that has been brought
 
 (8) Where under this section the licensee acquires the fee simple of any unalienated Crown land comprised in a licence, then, as from the date of the issue of a certificate of title for that land, the licence shall be deemed to be cancelled in respect of that land.
 
-(9) the Te Aroha Crown Leases Act 1920 is hereby repealed.
+(9) The Te Aroha Crown Leases Act 1920 is hereby repealed.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was amended by section 2(1) of 1983 No 26 by inserting the words “Subject to subsection (2A) of this section,”.
-- Subsections (2A) and (2B) were inserted by section 2(2) of 1983 No 26.
-- In subsection (4) the reference to the Land Valuation Tribunal was substituted for a reference to the Administrative Division of the Supreme Court (as substituted by section [2(4)](../1968/42-land-valuation-proceedings-amendment-act-1968.md#DLM388230) of the Land Valuation Proceedings Amendment Act 1968 for a reference to the Land Valuation Court) by section [6(7A)](../1977/15-land-valuation-proceedings-amendment-act-1977.md#DLM442575) of the Land Valuation Proceedings Amendment Act 1977 (as inserted by section 2 of the Land Valuation Proceedings Amendment Act (No 2) 1977); and the word “Tribunal” consequentially has been substituted for the word “Court”.
-- Director-General of Lands: these references replaced references to “Land Settlement Board” pursuant to section [65(1)](../1987/65-conservation-act-1987.md#DLM106995) Conservation Act 1987 (1987 No 65).
+- Section 18(2): amended, on 7 October 1983, by section 2(1) of the Mining Tenures Registration Amendment Act 1983 (1983 No 26).
+- Section 18(2)(b): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 18(2A): inserted, on 7 October 1983, by section 2(2) of the Mining Tenures Registration Amendment Act 1983 (1983 No 26).
+- Section 18(2A)(a)(i): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 18(2B): inserted, on 7 October 1983, by section 2(2) of the Mining Tenures Registration Amendment Act 1983 (1983 No 26).
+- Section 18(3): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 18(4): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 18(4): amended, on 1 April 1987, pursuant to [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 18(4): amended, on 23 December 1977, pursuant to [section 6(7A)](../1977/15-land-valuation-proceedings-amendment-act-1977.md#DLM442575) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
 
 </details>
 
@@ -459,33 +454,36 @@ Any licensee who transfers to any other person any licence that has been brought
 
 (1) In this section the term **residence area grant** means a grant of the right to take possession of and occupy Crown land for the purpose of residence or cultivation made under the provisions of section 20 of the Mines Act 1877 or the corresponding provisions of any former Act.
 
-(2) Subject to the provisions of sections [21](#DLM340352) and [23](#DLM340354) of this Act, the proprietor of any residence area grant (not being a grant of land that is subject to the [Westland and Nelson Coal Fields Administration Act 1877](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13550)) shall be entitled at any time before the 1st day of April 1968 to acquire the fee simple of the land comprised in the grant at a purchase price fixed by the Director-General of Lands.
+(2) Subject to the provisions of [sections 21](#DLM340352) and [23](#DLM340354), the proprietor of any residence area grant (not being a grant of land that is subject to the [Westland and Nelson Coal Fields Administration Act 1877](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13550)) shall be entitled at any time before 1 April 1968 to acquire the fee simple of the land comprised in the grant at a purchase price fixed by the Director-General of Lands.
 
-(3) The provisions of subsections [(4) to (8)](#DLM340343) of section 18 of this Act shall apply with respect to the acquisition under this section of the fee simple of the land comprised in a residence area grant as if references in those subsections to a licence and to the licensee were references to a residence area grant and to the proprietor of a residence area grant, respectively.
+(3) The provisions of subsections (4) to (8) of [section 18](#DLM340343) shall apply with respect to the acquisition under this section of the fee simple of the land comprised in a residence area grant as if references in those subsections to a licence and to the licensee were references to a residence area grant and to the proprietor of a residence area grant, respectively.
 
 (4) Where—
 
-- (a) The proprietor of any residence area grant to which subsection [(2)](#DLM340349) of this section applies has not before the 1st day of April 1968 exercised the right of acquisition of the fee simple of the land conferred by that subsection; or
-- (b) The land comprised in any residence area grant is subject to the [Westland and Nelson Coal Fields Administration Act 1877](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13550),—
+- (a) the proprietor of any residence area grant to which subsection (2) applies has not before 1 April 1968 exercised the right of acquisition of the fee simple of the land conferred by that subsection; or
+- (b) the land comprised in any residence area grant is subject to the [Westland and Nelson Coal Fields Administration Act 1877](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13550),—
 
-then, notwithstanding anything to the contrary in the grant or in any other enactment, the grant shall be deemed to have expired on that date and, subject to the provisions of sections [21](#DLM340352) and [24](#DLM340355) of this Act, the proprietor of the grant shall be deemed to be the lessee of the land or of such part thereof as the Director-General of Lands determines, as if a renewable lease of the land under the Land Act 1948 commencing on that date had been granted to him, and he shall be entitled on making application to the Director-General of Lands to the grant of a renewable lease accordingly:
+then, notwithstanding anything to the contrary in the grant or in any other enactment, the grant shall be deemed to have expired on that date and, subject to the provisions of [sections 21](#DLM340352) and [24](#DLM340355), the proprietor of the grant shall be deemed to be the lessee of the land or of such part thereof as the Director-General of Lands determines, as if a renewable lease of the land under the Land Act 1948 commencing on that date had been granted to him, and he shall be entitled on making application to the Director-General of Lands to the grant of a renewable lease accordingly:
 
-Provided that the rental value of the land for the purposes of the renewable lease and of each renewal thereof and the rent payable thereunder shall be fixed by the Director-General of Lands.
+provided that the rental value of the land for the purposes of the renewable lease and of each renewal thereof and the rent payable thereunder shall be fixed by the Director-General of Lands.
 
 (5) In fixing for the purposes of this section the purchase price of any land comprised in a residence area grant or the rental value and rent for the purposes of a renewable lease of any such land, the Director-General of Lands shall—
 
-- (a) In the case of land used principally for residential, farming, agricultural, or horticultural purposes, fix a purchase price or rental value at an amount not exceeding the purchase price that would be payable under section [18](#DLM340343) of this Act if the land were held under a residence site licence granted when the residence area grant was granted, and a rent not exceeding the amount of the licence fees that would be payable annually under a residence site licence of the same land granted when the residence area grant was granted:
-- (b) In the case of land used principally for any other purposes, fix a purchase price or rental value at an amount not exceeding the purchase price that would be payable under section [18](#DLM340343) of this Act if the land were held under a business site licence granted when the residence area grant was granted, and a rent not exceeding the amount of the licence fees that would be payable annually under a business site licence of the same land granted when the residence area grant was granted.
+- (a) in the case of land used principally for residential, farming, agricultural, or horticultural purposes, fix a purchase price or rental value at an amount not exceeding the purchase price that would be payable under [section 18](#DLM340343) if the land were held under a residence site licence granted when the residence area grant was granted, and a rent not exceeding the amount of the licence fees that would be payable annually under a residence site licence of the same land granted when the residence area grant was granted:
+- (b) in the case of land used principally for any other purposes, fix a purchase price or rental value at an amount not exceeding the purchase price that would be payable under [section 18](#DLM340343) if the land were held under a business site licence granted when the residence area grant was granted, and a rent not exceeding the amount of the licence fees that would be payable annually under a business site licence of the same land granted when the residence area grant was granted.
 
-(6) The Commissioner shall, as soon as possible after the commencement of this Act, cause notice of the provisions of subsections [(2) to (4)](#DLM340343) of this section and of section 18 of this Act, to be given to the proprietor of every residence area grant to which subsection [(2)](#DLM340349) of this section applies, either by advertisement published 3 times at an interval of not less than one month between each advertisement in one or more newspapers circulating in the mining district in which the land comprised in the residence area grant is situated or by serving the notice on each proprietor of such a grant.
+(6) The Commissioner shall, as soon as possible after the commencement of this Act, cause notice of the provisions of subsections (2) to (4) and of [section 18](#DLM340343), to be given to the proprietor of every residence area grant to which subsection (2) applies, either by advertisement published 3 times at an interval of not less than 1 month between each advertisement in 1 or more newspapers circulating in the mining district in which the land comprised in the residence area grant is situated or by serving the notice on each proprietor of such a grant.
 
-(7) Where before the commencement of this Act the proprietor for the time being of a residence area grant has (whether as of right or not) subdivided the land comprised in the grant and has transferred to any other person his interest in part of the land comprised in the grant, that person shall be deemed for the purposes of this section to be the proprietor of a residence area grant in respect of that part of the land as if such a grant had been duly made to him, and shall be entitled to exercise the powers conferred by subsections [(2)](#DLM340349) and [(4)](#DLM340349) of this section in respect of that part accordingly.
+(7) Where before the commencement of this Act the proprietor for the time being of a residence area grant has (whether as of right or not) subdivided the land comprised in the grant and has transferred to any other person his interest in part of the land comprised in the grant, that person shall be deemed for the purposes of this section to be the proprietor of a residence area grant in respect of that part of the land as if such a grant had been duly made to him, and shall be entitled to exercise the powers conferred by subsections (2) and (4) in respect of that part accordingly.
 
 (8) Where the proprietor for the time being of a residence area grant, instead of taking out a miner's right in any year, has paid to the Mining Registrar an amount by way of rent for that year in respect of the grant equal to the amount that would have been payable in respect of a miner's right and has continued those payments up to the date of the commencement of this Act, he shall be deemed to have complied with the conditions of the grant requiring him to be the holder of a miner's right throughout the term of the grant, and the grant shall be deemed to continue in force at the date of the commencement of this Act accordingly.
 
 <details><summary>Amendment history</summary>
 
-- Director-General of Lands: these references replaced the references to “Land Settlement Board” pursuant to section [65(1)](../1987/65-conservation-act-1987.md#DLM106995) Conservation Act 1987 (1987 No 65).
+- Section 20(2): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 20(4): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 20(4) proviso: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 20(5): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 
 </details>
 
@@ -495,10 +493,10 @@ Provided that the rental value of the land for the purposes of the renewable lea
 
 Where—
 
-- (a) The land comprised in any licence or residence area grant, or any part of that land, forms part of a road or street or public reserve; or
-- (b) The land comprised in any licence or residence area grant, or any part of that land, was land that was reserved from alienation by section [58](../1948/64-land-act-1948.md#DLM251718) of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) or the corresponding provisions of any former Land Act,—
+- (a) the land comprised in any licence or residence area grant, or any part of that land, forms part of a road or street or public reserve; or
+- (b) the land comprised in any licence or residence area grant, or any part of that land, was land that was reserved from alienation by [section 58](../1948/64-land-act-1948.md#DLM251718) of the Land Act 1948 or the corresponding provisions of any former Land Act,—
 
-the licensee or proprietor of the residence area grant shall not be entitled under this Act to acquire the fee simple of the land or of that part, as the case may be, and, in the case of land comprised in a residence area grant, any renewable lease granted under subsection [(4)](#DLM340349) of section 20 of this Act shall confer no right on the lessee to acquire the fee simple of the land or of that part, as the case may be.
+the licensee or proprietor of the residence area grant shall not be entitled under this Act to acquire the fee simple of the land or of that part, as the case may be, and, in the case of land comprised in a residence area grant, any renewable lease granted under subsection (4) of [section 20](#DLM340349) shall confer no right on the lessee to acquire the fee simple of the land or of that part, as the case may be.
 
 <a id="DLM340353"></a>
 
@@ -506,16 +504,16 @@ the licensee or proprietor of the residence area grant shall not be entitled und
 
 (1) Where under the provisions of this Act the licensee under any licence of unalienated Crown land or the proprietor of a residence area grant acquires the fee simple, or the proprietor of a residence area grant acquires a renewable lease, of the whole or part of the land comprised in the licence or grant, and the land is not properly defined by survey or cannot for any other reason be fully described, then—
 
-- (a) Where the fee simple is so acquired, the District Land Registrar may issue to the licensee or to the proprietor of the grant, as the case may be, a certificate of title limited as to parcels, and thereupon the provisions of Part [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), as far as they are applicable and with the necessary modifications, shall apply as if it were a certificate of title limited as to parcels issued under that Part of that Act:
-- (b) Where a renewable lease is so acquired, the District Land Registrar may accept the lease for registration, but in such a case he shall endorse on the registered copy of the lease and on the outstanding copy thereof the words **Limited as to parcels**, and thereupon the provisions of Part [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), as far as they are applicable and with the necessary modifications, shall apply to the lease as if it were a certificate of title limited as to parcels issued under that Part of that Act.
+- (a) where the fee simple is so acquired, the District Land Registrar may issue to the licensee or to the proprietor of the grant, as the case may be, a certificate of title limited as to parcels, and thereupon the provisions of [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, as far as they are applicable and with the necessary modifications, shall apply as if it were a certificate of title limited as to parcels issued under that Part of that Act:
+- (b) where a renewable lease is so acquired, the District Land Registrar may accept the lease for registration, but in such a case he shall endorse on the registered copy of the lease and on the outstanding copy thereof the words “Limited as to parcels”, and thereupon the provisions of [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, as far as they are applicable and with the necessary modifications, shall apply to the lease as if it were a certificate of title limited as to parcels issued under that Part of that Act.
 
-(2) Nothing in subsection [(1B)](../1948/64-land-act-1948.md#DLM252109) of section 82 of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) (as inserted by section 5 of the Land Amendment Act 1954) shall apply with respect to any lease that is limited as to parcels under paragraph [(b)](#DLM340353) of subsection (1) of this section.
+(2) Nothing in subsection (1B) of [section 82](../1948/64-land-act-1948.md#DLM252109) of the Land Act 1948 (as inserted by section 5 of the Land Amendment Act 1954) shall apply with respect to any lease that is limited as to parcels under paragraph (b) of subsection (1) of this section.
 
 <a id="DLM340354"></a>
 
 #### 23 Provisions of Land Act 1948 as to land on seashore, lakes, and rivers, and as to minerals reserved from sale, to apply to dispositions under this Act
 
-Where under the provisions of this Act the licensee under any licence of unalienated Crown land or the proprietor of a residence area grant acquires the fee simple, or the proprietor of a residence area grant acquires a renewable lease, of the whole or part of the land comprised in his licence or grant, the provisions of sections [58](../1948/64-land-act-1948.md#DLM251718) and [59](../1948/64-land-act-1948.md#DLM251726) of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) shall apply with respect to the acquisition of the fee simple or the granting of the lease as if it were a disposition of Crown land under that Act.
+Where under the provisions of this Act the licensee under any licence of unalienated Crown land or the proprietor of a residence area grant acquires the fee simple, or the proprietor of a residence area grant acquires a renewable lease, of the whole or part of the land comprised in his licence or grant, the provisions of [sections 58](../1948/64-land-act-1948.md#DLM251718) and [59](../1948/64-land-act-1948.md#DLM251726) of the Land Act 1948 shall apply with respect to the acquisition of the fee simple or the granting of the lease as if it were a disposition of Crown land under that Act.
 
 <a id="DLM340355"></a>
 
@@ -523,13 +521,12 @@ Where under the provisions of this Act the licensee under any licence of unalien
 
 Where under the provisions of this Act the licensee under any licence of unalienated Crown land, or the proprietor of a residence area grant applies for the fee simple of the whole or part of the land comprised in the licence or grant or the proprietor of a residence area grant applies to the Commissioner for a renewable lease of the whole or part of that land, and the land does not have a frontage to an existing road or street or private street,—
 
-- (a) Nothing in this Act or in the Land Act 1948 or in section 124 of the Public Works Act 1928 or in any other Act or in any rule of law shall impose any obligation on the Crown or the Director-General of Lands to provide road or street access to the land:
-- (b) In the case of an application for a renewable lease by the proprietor of a residence area grant, the provisions of subsection [(2)](../1948/64-land-act-1948.md#DLM251778) of section 67 of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) (as substituted by section [6](../1951/60-land-amendment-act-1951.md#DLM263686) of the [Land Amendment Act 1951](../1951/60-land-amendment-act-1951.md#DLM263674)) shall apply with respect to the land as if it were Crown land available for disposal under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
+- (a) nothing in this Act or in the Land Act 1948 or in section 124 of the Public Works Act 1928 or in any other Act or in any rule of law shall impose any obligation on the Crown or the Director-General of Lands to provide road or street access to the land:
+- (b) in the case of an application for a renewable lease by the proprietor of a residence area grant, the provisions of subsection (2) of [section 67](../1948/64-land-act-1948.md#DLM251778) of the Land Act 1948 (as substituted by [section 6](../1951/60-land-amendment-act-1951.md#DLM263686) of the Land Amendment Act 1951) shall apply with respect to the land as if it were Crown land available for disposal under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
 
 <details><summary>Amendment history</summary>
 
-- The Public Works Act 1928 was repealed and replaced by the Public Works Act 1981.
-- Director-General of Lands: this reference replaced the reference to “Land Settlement Board” pursuant to section [65(1)](../1987/65-conservation-act-1987.md#DLM106995) Conservation Act 1987 (1987 No 65).
+- Section 24(a): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 
 </details>
 
@@ -539,7 +536,7 @@ Where under the provisions of this Act the licensee under any licence of unalien
 
 Where the District Land Registrar has notice that the land included in a certificate of title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is subject to a licence that is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act, he may, without payment of any fee, enter on the certificate of title a memorial of the existence of the licence:
 
-Provided that the failure to enter such a memorial shall not affect the validity of the licence.
+provided that the failure to enter such a memorial shall not affect the validity of the licence.
 
 <a id="DLM340359"></a>
 
@@ -555,93 +552,199 @@ The Governor-General may from time to time, by Order in Council, make all such r
 
 <a id="DLM340361"></a>
 
-## Schedule 1 Mining Registrar's certificate as to title and occupations
+## Schedule 1
 
-Sections [3(2)](#DLM340315), [(3)](#DLM340315), [4(10)](#DLM340316), [7(8)](#DLM340321), [11(a)(ii)](#DLM340327)
+[ss 3(2), (3)](#DLM340315), [4(10)](#DLM340316), [7(8)](#DLM340321), [11(a)(ii)](#DLM340327)
 
 <a id="DLM340362"></a>
 
-### The Mining Tenures Registration Act 1962
+### Mining Registrar's certificate as to title and occupation
 
-![Image](48-mining-tenures-registration-act-1962/act_nzl_pub.1962_048_end_sch.first_frm.33_gph.34_v1.jpg) \[Name\] Mining Registry. Registered No: Full name of Licensee: Address of Licensee: Occupation of Licensee: Nature of Licence: Residence site licence (business site licence) (special site licence) (lease under section 45 of Mining Act 1926) (lease under section 47 of Mining Act 1926) Rent, licence fees, or other money payable annually under the licence Date to which paid To the District Land Registrar at 1. I hereby certify that due inquiry has been made with respect to the above-mentioned licence as required by section 3 of the Mining Tenures Registration Act 1962, and the licence is in order for registration under the Land Transfer Act 1952. 2. Forwarded herewith are the following instruments held in this registry, being current dispositions of or dealings with the licence or any interest therein or any part thereof: \[Set out details, giving registered number in each case\] Dated this day of 19 Mining Registrar.
+Mining Tenures Registration Act 1962
+
+\[*Name*\] Mining Registry
+
+Registered No:
+
+Full name of Licensee:
+
+Address of Licensee:
+
+Occupation of Licensee:
+
+Nature of Licence: Residence site licence (business site licence) (special site licence) (lease under section 45 of Mining Act 1926) (lease under section 47 of Mining Act 1926)
+
+Rent, licence fees, or other money payable annually under the licence:
+
+Date to which paid:
+
+**To** the District Land Registrar at \[*specify*\]
+
+- (1) I hereby certify that due inquiry has been made with respect to the above-mentioned licence as required by [section 3](#DLM340315) of the Mining Tenures Registration Act 1962, and the licence is in order for registration under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+- (2) Forwarded herewith are the following instruments held in this registry, being current dispositions of or dealings with the licence or any interest therein or any part thereof:
+
+  \[*Set out details, giving registered number in each case*\]
+
+Date:<br>Signature:<br>(Mining Registrar)
 
 <a id="DLM340364"></a>
 
-## Schedule 2 Provisions of Mining Act 1926 and its amendments that do not apply to licences of unalienated Crown land (not being Maori ceded land) registered under [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+## Schedule 2 Provisions of Mining Act 1926 and its amendments that do not apply to licences of unalienated Crown land (not being Maori ceded land) registered under Land Transfer Act 1952
 
-Section [14(1)(a)](#DLM340332)
+[s 14(1)(a)](#DLM340332)
 
-| Number of Section | Subject-matter |
+| **Number of section** | **Subject matter** |
 | --- | --- |
-| *The Mining Act 1926* |  |
-| 149 (b) and (c) | Acquisition of several residence site licences, and amalgamation of residence site licences. |
-| 155 | Surrender of mining privileges, etc. |
-| 156 | Substitution of titles under Mining Act 1926 for titles under former Act. |
-| 157 | When area of exchanged land may exceed limit. |
-| 158 | Provisions where roads excluded from surrendered area. |
-| 178 | Mining privilege to be deemed a chattel interest. |
-| 179 | Registration of transfers. |
-| 180 | Licence or renewal to be sent to Registrar. |
-| 183 | Other interests which may be registered. |
-| 184 | Several rights may be transferred in same instrument. |
-| 185 | Effect of registration. |
-| 186 | Registration fee. |
-| 188 | Power of Registrar to revise register. |
-| 189 | Effect of removal from register. |
-| 190-193 | Forfeiture of mining privileges by decree of Warden's Court. |
-| 194 | When mining privilege deemed abandoned. |
-| 198-200 | Miscellaneous provisions as to abandonment. |
-| 201-207 | General provisions as to forfeiture and abandonment. |
-| 209 | Grant of easements to holder of mining privilege. |
-| 217 | Reduction of rent or suspension of labour conditions. |
-| 336-339 | Jurisdiction of Warden's Court. |
-| 353 | Supplementary powers of the Court. |
-| 433(2) | Provisions as to lost or destroyed licences. |
-| 447 | Application of gold revenue. |
-| *The Mining Amendment Act 1927* |  |
-| 2 | Surrender of business site and residence site licences. |
-| *The Mining Amendment Act 1941* |  |
-| 5 | Provisions as to defaced or dilapidated licences. |
+|  | *Mining Act 1926* |
+| 149(b) and (c) | Acquisition of several residence site licences, and amalgamation of residence site licences |
+| 155 | Surrender of mining privileges, etc |
+| 156 | Substitution of titles under Mining Act 1926 for titles under former Act |
+| 157 | When area of exchanged land may exceed limit |
+| 158 | Provisions where roads excluded from surrendered area |
+| 178 | Mining privilege to be deemed a chattel interest |
+| 179 | Registration of transfers |
+| 180 | Licence or renewal to be sent to Registrar |
+| 183 | Other interests which may be registered |
+| 184 | Several rights may be transferred in same instrument |
+| 185 | Effect of registration |
+| 186 | Registration fee |
+| 188 | Power of Registrar to revise register |
+| 189 | Effect of removal from register |
+| 190–193 | Forfeiture of mining privileges by decree of Warden's Court |
+| 194 | When mining privilege deemed abandoned |
+| 198–200 | Miscellaneous provisions as to abandonment |
+| 201–207 | General provisions as to forfeiture and abandonment |
+| 209 | Grant of easements to holder of mining privilege |
+| 217 | Reduction of rent or suspension of labour conditions |
+| 336–339 | Jurisdiction of Warden's Court |
+| 353 | Supplementary powers of the court |
+| 433(2) | Provisions as to lost or destroyed licences |
+| 447 | Application of gold revenue |
+|  | *Mining Amendment Act 1927* |
+| 2 | Surrender of business site and residence site licences |
+|  | *Mining Amendment Act 1941* |
+| 5 | Provisions as to defaced or dilapidated licences |
 
 <a id="DLM340366"></a>
 
-## Schedule 3 Provisions of [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) that apply to licences of unalienated Crown land (not being Maori ceded land) registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+## Schedule 3 Provisions of Land Act 1948 that apply to licences of unalienated Crown land (not being Maori ceded land) registered under the Land Transfer Act 1952
 
-Section [14(1)(b)](#DLM340332)
+[s 14(1)(b)](#DLM340332)
 
-| Number of Section | Subject-matter |
+| **Number of section** | **Subject matter** |
 | --- | --- |
-| 15 | Director-General of Lands may delegate its powers. |
-| 18 | Appeals to High Court against decisions of Director-General of Lands. |
-| 19 | Questions of law may be submitted to Judge. |
-| 20 | Procedure on appeals and on questions submitted to High Court. |
-| 21 | No appeal affecting title of Crown. |
-| 95 | Encumbrances not to affect Board's power of forfeiture for breach of conditions. |
-| 114 | Bringing down encumbrances registered against lease or licence where fee simple or renewable lease acquired in exchange. |
-| 116 | Title to issue on payment of the purchase price. |
-| 145 | Surrender of lease or licence. |
-| 146 | Lease or licence may be forfeited. |
-| 147 | Correction of register after forfeiture. |
-| 148 | Liability for rent up to time of forfeiture. |
-| 149 | Reoffering of land after forfeiture. |
-| 150 | Improvements to be purchased by incoming lessee or licensee. |
-| 151 | Provision where land not again opened for acquisition. |
-| 171(1), (2) | Issue of certificate of title where fee simple of several leases acquired; and amalgamation of leases. |
+| 15 | Director-General of Lands may delegate its powers |
+| 18 | Appeals to High Court against decisions of Director-General of Lands |
+| 19 | Questions of law may be submitted to Judge |
+| 20 | Procedure on appeals and on questions submitted to High Court |
+| 21 | No appeal affecting title of Crown |
+| 95 | Encumbrances not to affect Director-General's power of forfeiture for breach of conditions |
+| 114 | Bringing down encumbrances registered against lease or licence where fee simple or renewable lease acquired in exchange |
+| 116 | Title to issue on payment of the purchase price |
+| 145 | Surrender of lease or licence |
+| 146 | Lease or licence may be forfeited |
+| 147 | Correction of register after forfeiture |
+| 148 | Liability for rent up to time of forfeiture |
+| 149 | Reoffering of land after forfeiture |
+| 150 | Improvements to be purchased by incoming lessee or licensee |
+| 151 | Provision where land not again opened for acquisition |
+| 171(1) (2) | Issue of certificate of title where fee simple of several leases acquired; and amalgamation of leases |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Schedule 3: amended, on 1 April 1987, pursuant to [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Schedule 3: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+
+</details>
 
 <a id="DLM340368"></a>
 
-## Schedule 4 Provisions of Mining Act 1926 that do not apply to licences of Maori land (including Maori ceded land) or private general land registered under [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+## Schedule 4 Provisions of Mining Act 1926 that do not apply to licences of Maori land (including Maori ceded land) or private General land registered under Land Transfer Act 1952
 
-Section [14 (2)](#DLM340332)
+[s 14(2)](#DLM340332)
 
-| Number of Section | Subject-matter |
+<details><summary>Amendment history</summary>
+
+- Schedule 4 heading: amended, on 10 October 1975, pursuant to [section 16(2)](../1975/135-maori-purposes-act-1975.md#DLM437772) of the Maori Purposes Act 1975 (1975 No 135).
+
+</details>
+
+| **Number of section** | **Subject matter** |
 | --- | --- |
-| 178 | Mining privilege to be deemed a chattel interest. |
-| 179 | Registration of transfers. |
-| 180 | Licence or renewal to be sent to Registrar. |
-| 183 | Other interests which may be registered. |
-| 184 | Several rights may be transferred in same instrument. |
-| 185 | Effect of registration. |
-| 186 | Registration fee. |
-| 336-339 | Jurisdiction of Warden's Court. |
-| 353 | Supplementary powers of the Court. |
+| 178 | Mining privilege to be deemed a chattel interest |
+| 179 | Registration of transfers |
+| 180 | Licence or renewal to be sent to Registrar |
+| 183 | Other interests which may be registered |
+| 184 | Several rights may be transferred in same instrument |
+| 185 | Effect of registration |
+| 186 | Registration fee |
+| 336–339 | Jurisdiction of Warden's Court |
+| 353 | Supplementary powers of the court |
+
+**Notes**
+
+### 1 General
+
+This is a reprint of the Mining Tenures Registration Act 1962. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 Status of reprints
+
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
+
+Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
+
+Survey Amendment Act 1996 (1996 No 55): section 5
+
+Public Finance Act 1989 (1989 No 44): [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167)
+
+Conservation Act 1987 (1987 No 65): [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995)
+
+Mining Tenures Registration Amendment Act 1983 (1983 No 26)
+
+Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
+
+Local Government Amendment Act 1979 (1979 No 59): [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672)
+
+Ministry of Energy Act 1977 (1977 No 33): section 23
+
+Land Valuation Proceedings Amendment Act 1977 (1977 No 15): [section 6(7A)](../1977/15-land-valuation-proceedings-amendment-act-1977.md#DLM442575)
+
+Maori Purposes Act 1975 (1975 No 135): [section 16(2)](../1975/135-maori-purposes-act-1975.md#DLM437772)
