@@ -10,11 +10,25 @@ gazetted: "1999-11-04"
 
 # Securities Act (Macquarie Investment Services Limited Gilt Edge Access Account) Exemption Notice 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/387-securities-act-macquarie-investment-services-limited-gilt-edge-access-account.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/387-securities-act-macquarie-investment-services-limited-gilt-edge-access-account.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/387-securities-act-macquarie-investment-services-limited-gilt-edge-access-account.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/387/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/387-securities-act-macquarie-investment-services-limited-gilt-edge-access-account.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/387-securities-act-macquarie-investment-services-limited-gilt-edge-access-account.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/387-securities-act-macquarie-investment-services-limited-gilt-edge-access-account.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/387/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This notice is administered in the Securities Commission.
 
-PURSUANT to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice.
+<details><summary>Amendment history</summary>
+
+- Securities Act (Macquarie Investment Services Limited Gilt Edge Access Account) Exemption Notice 1999: expired, on 1 July 2009, by [clause 1(3)](#DLM1004).
+
+</details>
+
+Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice.
+
+**Notice**
 
 <a id="DLM1004"></a>
 
@@ -32,7 +46,7 @@ PURSUANT to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legisla
 
 <details><summary>Amendment history</summary>
 
-- Subclause (3) was amended, as from 30 June 2004, by clause [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/193-securities-act-macquarie-investment-services-limited-gilt-edge-access-account.md) Securities Act (Macquarie Investment Services Limited Gilt Edge Access Account) Exemption Amendment Notice 2004 (SR 2004/193) by substituting the expression “30 June 2009” for the expression “30 June 2004”.
+- Subclause (3) was amended, as from 30 June 2004, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/193-securities-act-macquarie-investment-services-limited-gilt-edge-access-account.md) Securities Act (Macquarie Investment Services Limited Gilt Edge Access Account) Exemption Amendment Notice 2004 (SR 2004/193) by substituting the expression “30 June 2009” for the expression “30 June 2004”.
 
 </details>
 
@@ -44,17 +58,17 @@ PURSUANT to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legisla
 
 **Act** means the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
-**Constitution**—
+**constitution**—
 
-- (a) Means the deed called the Trust Deed and Deed of Participation for Macquarie's Australasian Trusts dated 17 May 1996; and
-- (b) Includes every amendment to that document:
+- (a) means the deed called the Trust Deed and Deed of Participation for Macquarie's Australasian Trusts dated 17 May 1996; and
+- (b) includes every amendment to that document
 
 **Corporations Law** means the Corporations Law of New South Wales, Australia
 
-**Effective date** means the earlier of—
+**effective date** means the earlier of—
 
-- (a) The date on which the Macquarie Gilt Edge Access Account is registered with the Australian Securities and Investments Commission as a managed investment scheme under the Corporations Law; or
-- (b) 30 June 2000:
+- (a) the date on which the Macquarie Gilt Edge Access Account is registered with the Australian Securities and Investments Commission as a managed investment scheme under the Corporations Law; or
+- (b) 30 June 2000
 
 **Regulations** means the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
 
@@ -62,30 +76,30 @@ PURSUANT to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legisla
 
 **Scheme** means the Macquarie Gilt Edge Access Account to which the constitution applies
 
-**Specified participatory securities** means participatory securities in respect of the scheme.
+**specified participatory securities** means participatory securities in respect of the scheme.
 
 (2) Any term or expression that is not defined in this notice, but that is defined in the Act or the Regulations, has the meaning given to it by the Act or the Regulations.
 
 <a id="DLM1023"></a>
 
-#### 3 Exemption from section [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+#### 3 Exemption from section 51
 
-(1) The responsible entity and every person acting on its behalf are exempted from section [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of any specified participatory securities.
+(1) The responsible entity and every person acting on its behalf are exempted from [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of any specified participatory securities.
 
-(2) The exemption granted by subclause [(1)](#DLM1023) is subject to the condition that—
+(2) The exemption granted by subclause (1) is subject to the condition that—
 
-- (a) The responsible entity keeps, or causes to be kept, a register of holders of all specified participatory securities at its registered office in Australia containing the information that would otherwise be required by section [51(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and keeps or causes a copy of that register to be kept at its office in New Zealand; and
-- (b) Every holder of a specified participatory security is entitled to inspect and take copies of the register at the office of the responsible entity in New Zealand during normal office hours without payment of any fee; and
-- (c) Every registered prospectus relating to the specified participatory securities specifies the office of the responsible entity in New Zealand at which a copy of the register may be inspected; and
-- (d) The constitution contains a covenant to the effect that the responsible entity must provide the statutory supervisor with a copy of the register maintained under paragraph [(a)](#DLM1023).
+- (a) the responsible entity keeps, or causes to be kept, a register of holders of all specified participatory securities at its registered office in Australia containing the information that would otherwise be required by [section 51(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and keeps or causes a copy of that register to be kept at its office in New Zealand; and
+- (b) every holder of a specified participatory security is entitled to inspect and take copies of the register at the office of the responsible entity in New Zealand during normal office hours without payment of any fee; and
+- (c) every registered prospectus relating to the specified participatory securities specifies the office of the responsible entity in New Zealand at which a copy of the register may be inspected; and
+- (d) the constitution contains a covenant to the effect that the responsible entity must provide the statutory supervisor with a copy of the register maintained under paragraph (a).
 
 <a id="DLM1024"></a>
 
-#### 4 Exemption from section [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+#### 4 Exemption from section 54
 
-(1) The responsible entity and every person acting on its behalf are exempted from section [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of any specified participatory securities.
+(1) The responsible entity and every person acting on its behalf are exempted from [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of any specified participatory securities.
 
-(2) The exemption granted by subclause [(1)](#DLM1024) is subject to the condition that the responsible entity sends, or causes to be sent, to every holder of a specified participatory security on request and at least once every 6 months, a written statement that properly evidences the nature and ownership of the specified participatory security.
+(2) The exemption granted by subclause (1) is subject to the condition that the responsible entity sends, or causes to be sent, to every holder of a specified participatory security on request and at least once every 6 months, a written statement that properly evidences the nature and ownership of the specified participatory security.
 
 <a id="DLM1025"></a>
 
@@ -97,11 +111,9 @@ Dated at Wellington this 2nd day of November 1999.
 
 The Common Seal of the Securities Commission was affixed in the presence of:
 
-EH ABERNETHY,
+\[Seal\]
 
-Chairman.
-
-\[LS\]
+EH ABERNETHY,<br>Chairman.
 
 <a id="DLM1027"></a>
 
@@ -111,7 +123,7 @@ Chairman.
 
 This notice, which comes into force on the effective date and expires on 30 June 2004, replaces the Securities Act (Macquarie Investment Services Limited Gilt Edge Access Account) Exemption Notice 1997.
 
-The notice continues to exempt Macquarie Investment Services Limited, subject to conditions, from compliance with sections [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) in respect of participatory securities issued under the Macquarie Gilt Edge Access Account.
+The notice continues to exempt Macquarie Investment Services Limited, subject to conditions, from compliance with [sections 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 in respect of participatory securities issued under the Macquarie Gilt Edge Access Account.
 
 The notice is required as a result of changes to the Australian funds management industry effected by the Australian Managed Investment Act 1998.
 
@@ -120,3 +132,17 @@ Under that Act, the roles of manager and trustee in respect of managed investmen
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 4 November 1999.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Securities Act (Macquarie Investment Services Limited Gilt Edge Access Account) Exemption Notice 1999. It incorporates all the amendments to the notice as at 1 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Securities Act (Macquarie Investment Services Limited Gilt Edge Access Account) Exemption Notice 1999 (SR 1999/387): [clause 1(3)](#DLM1004)
