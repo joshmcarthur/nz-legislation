@@ -9,17 +9,17 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 June 2009
+**Version as at:** 1 July 2009
 
 **Assent:** 1 November 1961
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This Act is administered by the Ministry of Justice.
 
@@ -136,7 +136,7 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 **offence** means any act or omission for which any one can be punished under this Act or under any other enactment, whether on conviction on indictment or on summary conviction
 
-**penis** includes a surgically constructed or reconstructed organ analogous to a naturally occurring penis (whether the person concerned is male. female, or of indeterminate sex)
+**penis** includes a surgically constructed or reconstructed organ analogous to a naturally occurring penis (whether the person concerned is male, female, or of indeterminate sex)
 
 **person**, **owner**, and other words and expressions of the like kind, include the Crown and any public body or local authority, and any board, society, or company, and any other body of persons, whether incorporated or not, and the inhabitants of the district of any local authority, in relation to such acts and things as it or they are capable of doing or owning
 
@@ -178,7 +178,7 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 - (a) if the accused has been committed to the High Court for trial and the case has not been transferred to the District Court for trial under section 184Q of the Summary Proceedings Act 1957, a High Court Judge:
 - (b) if the accused has been committed to the District Court for trial or the case has been transferred to that court for trial under section 184Q of the Summary Proceedings Act 1957, and the court has jurisdiction in the matter under [section 28A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, a District Court Judge.
 
-(1A) For the purposes of paragraph (a) of the definition in subsection (1) of **sexual connection**, introduction to the slightest degree is enough to effect a connection.
+(1A) For the purposes of paragraph (a) of the definition in subsection (1) of sexual connection, introduction to the slightest degree is enough to effect a connection.
 
 (1B) For the purposes of this Act, one person does an indecent act on another person whether he or she—
 
@@ -460,9 +460,15 @@ No one shall be convicted of any offence at common law, or of any offence agains
 provided that—
 
 - (a) nothing in this section shall limit or affect the power or authority of the House of Representatives or of any court to punish for contempt:
-- (b) nothing in this section shall limit or affect the jurisdiction or powers of any Court Martial, or of any officer in any of the New Zealand forces.
+- (b) nothing in this section shall limit or affect the jurisdiction or powers of the Court Martial, or of any officer in any of the New Zealand forces.
 
 1908 No 32 s 5; Criminal Code (1954) s 8 (Canada)
+
+<details><summary>Amendment history</summary>
+
+- Section 9 proviso paragraph (b): amended, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
+
+</details>
 
 <a id="DLM328049"></a>
 
@@ -545,6 +551,12 @@ Nothing in this Act shall be construed to limit or affect in any way any provisi
 
 ### Death
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 26 December 1989, pursuant to [section 3(1)(a)](../1989/119-abolition-of-the-death-penalty-act-1989.md#DLM193579) of the Abolition of the Death Penalty Act 1989 (1989 No 119).
+
+</details>
+
 <a id="DLM328059"></a>
 
 #### 14 Form of sentence in capital cases
@@ -605,7 +617,7 @@ Nothing in this Act shall be construed to limit or affect in any way any provisi
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 2 July 1999, by [section 2](../1999/75-crimes-home-invasion-amendment-act-1999.md#DLM30847) of the Crimes (Home Invasion) Amendment Act 1999 (1999 No 75).
+- Heading: repealed, on 30 June 2002, pursuant to [section 164(a)](../2002/9-sentencing-act-2002.md#DLM137219) of the Sentencing Act 2002 (2002 No 9).
 
 </details>
 
@@ -1623,7 +1635,7 @@ Every one owing allegiance to Her Majesty the Queen in right of New Zealand comm
 
 <details><summary>Amendment history</summary>
 
-- Section 74(1): amended, on 26 December 1969, by [section 3(2)](../1989/119-abolition-of-the-death-penalty-act-1989.md#DLM193579) of the Abolition of the Death Penalty Act 1989 (1989 No 119).
+- Section 74(1): amended, on 26 December 1989, by [section 3(2)](../1989/119-abolition-of-the-death-penalty-act-1989.md#DLM193579) of the Abolition of the Death Penalty Act 1989 (1989 No 119).
 
 </details>
 
@@ -1701,7 +1713,7 @@ if the communication or delivery or intended communication or intended delivery 
 
 (2) In this section,—
 
-**department** means a government department named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 to the Ombudsmen Act 1975
+**department** means a government department named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 of the Ombudsmen Act 1975
 
 **object** means any object which—
 
@@ -1936,7 +1948,7 @@ provided that no one shall be deemed to provoke other persons needlessly and wit
 
 (2) Persons lawfully assembled may become an unlawful assembly if, with a common purpose, they conduct themselves in such a manner that their assembling would have been unlawful if they had assembled in that manner for that purpose.
 
-(3) An assembly of 3 or more persons for the purpose of protecting the house of any 1 of their number against persons threatening to break and enter that house in order to commit a crime therein is not unlawful.
+(3) An assembly of 3 or more persons for the purpose of protecting the house of any one of their number against persons threatening to break and enter that house in order to commit a crime therein is not unlawful.
 
 (4) Every member of an unlawful assembly is liable to imprisonment for a term not exceeding 1 year.
 
@@ -1955,8 +1967,6 @@ provided that no one shall be deemed to provoke other persons needlessly and wit
 (1) A riot is a group of 6 or more persons who, acting together, are using violence against persons or property to the alarm of persons in the neighbourhood of that group.
 
 (2) Every member of a riot is liable to imprisonment for a term not exceeding 2 years.
-
-1908 No 32 s 102
 
 <details><summary>Amendment history</summary>
 
@@ -2396,7 +2406,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 99 **judicial officer**: amended, on 30 June 1998, by [section 4](../1998/79-crimes-amendment-act-no-2-1998.md#DLM428122) of the Crimes Amendment Act (No 2) 1998 (1998 No 79).
-- Section 99 **judicial officer**: amended, on 1 April 1980, pursuant to [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 99 **judicial officer**: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 99 **official**: amended, on 3 May 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/8-state-sector-amendment-act-1997.md) of the State Sector Amendment Act 1997 (1997 No 8).
 
 </details>
@@ -2696,7 +2706,7 @@ uses or discloses that information to obtain, directly or indirectly, an advanta
 - (c) any arbitrator or umpire, or any person or body of persons authorised by law to make an inquiry and take evidence therein upon oath:
 - (d) any legal tribunal by which any legal right or liability can be established:
 - (e) any person acting as a court or tribunal having power to hold a judicial proceeding:
-- (f) any court-martial held under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062).
+- (f) a disciplinary officer, the Summary Appeal Court of New Zealand, or the Court Martial of New Zealand acting under the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062).
 
 (5) Every such proceeding is judicial within the meaning of this section whether the tribunal was duly constituted or appointed or not, and whether the proceeding was duly instituted or not, and whether the proceeding was invalid or not.
 
@@ -2704,7 +2714,7 @@ uses or discloses that information to obtain, directly or indirectly, an advanta
 
 <details><summary>Amendment history</summary>
 
-- Section 108(4)(f): added, on 1 December 1983, by [section 208(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM404242) of the Armed Forces Discipline Act 1971 (1971 No 53).
+- Section 108(4)(f): substituted, on 1 July 2009, by [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 
 </details>
 
@@ -2891,7 +2901,9 @@ Every one is liable to imprisonment for a term not exceeding 7 years who by forc
 
 <details><summary>Amendment history</summary>
 
-- Section 121(1): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 121(1)(a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 121(1)(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 121(1)(c): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 121(2)(aa): inserted, on 1 March 1995, by section 27(1) of the Penal Institutions Amendment Act 1994 (1994 No 120).
 - Section 121(2)(aa): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 121(2)(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
@@ -3249,7 +3261,7 @@ There is no presumption of law that a person is incapable of sexual connection b
 
 (3) Every one who does an indecent act on a child is liable to imprisonment for a term not exceeding 10 years.
 
-(4) It is not a defence to a charge under this section that the person charged, believed that the child was of or over the age of 12 years.
+(4) It is not a defence to a charge under this section that the person charged believed that the child was of or over the age of 12 years.
 
 (5) It is not a defence to a charge under this section that the child consented.
 
@@ -4503,7 +4515,9 @@ and in any such case the constable may take possession of any knife, offensive w
 <details><summary>Amendment history</summary>
 
 - Section 202B: inserted, on 1 February 1982, by [section 48(1)](../1981/113-summary-offences-act-1981.md#DLM53746) of the Summary Offences Act 1981 (1981 No 113).
-- Section 202B(1): amended, on 1 August 1987, by section 2(2) of the Crimes Amendment Act (No 2) 1987 (1987 No 167).
+- Section 202B(1): amended, on 1 August 1987, by section 2(2)(c) of the Crimes Amendment Act (No 2) 1987 (1987 No 167).
+- Section 202B(1)(a): amended, on 1 August 1987, by section 2(2)(a) of the Crimes Amendment Act (No 2) 1987 (1987 No 167).
+- Section 202B(1)(b): amended, on 1 August 1987, by section 2(2)(c) of the Crimes Amendment Act (No 2) 1987 (1987 No 167).
 - Section 202B(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 202B(2A): inserted, on 1 January 1998, by [section 3](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418009) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
 - Section 202B(2B): inserted, on 1 January 1998, by [section 3](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418009) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
@@ -4712,8 +4726,8 @@ provided that if the Judge is satisfied that the person with whom the offender w
 
 <details><summary>Amendment history</summary>
 
-- Section 206: amended, on 26 April 2005, by [section 42(a)](../2004/102-civil-union-act-2004.md#DLM323478) of the Civil Union Act 2004 (2004 No 102).
-- Section 206: amended, on 26 April 2005, by [section 42(b)](../2004/102-civil-union-act-2004.md#DLM323478) of the Civil Union Act 2004 (2004 No 102).
+- Section 206 proviso: amended, on 26 April 2005, by [section 42(a)](../2004/102-civil-union-act-2004.md#DLM323478) of the Civil Union Act 2004 (2004 No 102).
+- Section 206 proviso: amended, on 26 April 2005, by [section 42(b)](../2004/102-civil-union-act-2004.md#DLM323478) of the Civil Union Act 2004 (2004 No 102).
 
 </details>
 
@@ -4723,7 +4737,7 @@ provided that if the Judge is satisfied that the person with whom the offender w
 
 (1) Everyone is liable to imprisonment for a term not exceeding 7 years who goes through a form of marriage or civil union with any other person, knowing that the marriage or civil union will be void for any reason other than that one of the parties is already married or in a civil union.
 
-(2) Provided that if the Judge is satisfied that the other person knew, at the time when the offence was committed, that the marriage or civil union would be void, the offender is liable to imprisonment for a term not exceeding 2 years.
+(2) Provided that if the Judge is satisfied that that other person knew, at the time when the offence was committed, that the marriage or civil union would be void, the offender is liable to imprisonment for a term not exceeding 2 years.
 
 <details><summary>Amendment history</summary>
 
@@ -5052,10 +5066,8 @@ if he knows that it has come to his knowledge as a direct or indirect result of 
 
 any interception device—
 
-|  |  |
-| --- | --- |
-| (i) | the sole or principal purpose of which he knows to be the surreptitious interception of private communications; or |
-| (ii) | that he holds out as being useful for the surreptitious interception of private communications (whether or not he also holds it out as being useful for any other purpose). |
+- (i) the sole or principal purpose of which he knows to be the surreptitious interception of private communications; or
+- (ii) that he holds out as being useful for the surreptitious interception of private communications (whether or not he also holds it out as being useful for any other purpose).
 
 (2) It is a defence to a charge under this section if the person charged proves either—
 
@@ -5361,7 +5373,7 @@ In this Part, unless the context otherwise requires,—
 
 **obtain**, in relation to any person, means obtain or retain for himself or herself or for any other person.
 
-1961 No 43 [ss 217](#DLM329886), [218](#DLM329895), [263](#DLM330476)
+1961 No 43 ss 217, [218](#DLM329895), [263](#DLM330476)
 
 <details><summary>Amendment history</summary>
 
@@ -5460,7 +5472,7 @@ In this Part, unless the context otherwise requires,—
 
 Every one commits theft if he or she kills any animal that is the property of any other person with intent to steal the carcass, skin, or plumage, or any other part, of the animal.
 
-1961 No 43 [s 221](#DLM330203)
+1961 No 43 s 221
 
 <details><summary>Amendment history</summary>
 
@@ -5722,7 +5734,7 @@ Every one is liable to imprisonment for a term not exceeding 7 years who, with i
 - (a) entrance into a building or ship is made as soon as any part of the body of the person making the entrance, or any part of any instrument used by that person, is within the building or ship; and
 - (b) every one who gains entrance to a building or ship by any threat or artifice used for that purpose is to be treated as having entered without authority.
 
-1961 No 43 [ss 240](#DLM330275), [241](#DLM330283), [242](#DLM330285)
+161 No 43 ss 240, 241, 242
 
 <details><summary>Amendment history</summary>
 
@@ -5784,7 +5796,7 @@ Every one is liable to imprisonment for a term not exceeding 7 years who, with i
 
 (2) Every one who commits robbery is liable to imprisonment for a term not exceeding 10 years.
 
-1961 No 43 [s 234](#DLM330250)
+1961 No 43 s 234
 
 <details><summary>Amendment history</summary>
 
@@ -5802,7 +5814,7 @@ Every one is liable to imprisonment for a term not exceeding 14 years who—
 - (b) being together with any other person or persons, robs any person; or
 - (c) being armed with any offensive weapon or instrument, or any thing appearing to be such a weapon or instrument, robs any other person.
 
-1961 No 43 [s 235](#DLM330254)
+1961 No 43 s 235
 
 <details><summary>Amendment history</summary>
 
@@ -5857,7 +5869,7 @@ Every one is liable to imprisonment for a term not exceeding 14 years who—
 
 Every one who commits blackmail is liable to imprisonment for a term not exceeding 14 years.
 
-1961 No 43 [s 238(1)](#DLM330268)
+1961 No 43 s 238(1)
 
 <details><summary>Amendment history</summary>
 
@@ -5873,7 +5885,7 @@ Every one who commits blackmail is liable to imprisonment for a term not exceedi
 
 (2) Every one is liable to imprisonment for a term not exceeding 7 years who, with menaces or by any threat, demands any property from any persons with intent to steal it.
 
-1961 No 43 [ss 236](#DLM330259), [239](#DLM330270)
+1961 No 43 [ss 236](#DLM330259), 239
 
 <details><summary>Amendment history</summary>
 
@@ -6169,7 +6181,7 @@ For the purposes of this section and [sections 249](#DLM330422) and [250](#DLM33
 - (a) to obtain any property, privilege, service, pecuniary advantage, benefit, or valuable consideration; or
 - (b) to cause loss to any other person.
 
-(3) In this section, deception has the same meaning as in [section 240(2)](#DLM330275).
+(3) In this section, **deception** has the same meaning as in [section 240(2)](#DLM330275).
 
 <details><summary>Amendment history</summary>
 
@@ -7341,7 +7353,7 @@ Every one who is accessory after the fact to any crime punishable by imprisonmen
 - Section 312A(1) **specified offence** paragraph (e): substituted, on 1 October 2003, by [section 18(4)](../2003/39-crimes-amendment-act-2003.md#DLM200410) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 312A(1) **specified offence** paragraph (f): substituted, on 1 October 2003, by [section 18(4)](../2003/39-crimes-amendment-act-2003.md#DLM200410) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 312A(1) **terrorist offence**: added, on 31 October 2003, by [section 7](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219423) of the Crimes Amendment Act (No 2) 2003 (2003 No 105).
-- Section 312A(1) **terrorist offence**: amended, on 20 November 2007, by [section 47](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034486) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 312A(1) **terrorist offence**: amended, on 20 November 2007, by [section 47(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034486) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
 </details>
 
@@ -7875,7 +7887,7 @@ such evidence shall remain privileged and shall not be given in any court, excep
 
 (1) As soon as practicable after an interception warrant or an emergency permit has expired, the constable who applied for it, or (if that constable is unable to act) another constable who is of or above the level of position of inspector, shall make a written report to the Judge who granted the warrant or permit, or (if that Judge is unable to act) to another Judge, on the manner in which the power conferred by the warrant or permit has been exercised and the results obtained by the exercise of that power.
 
-(2) Notwithstanding anything in [section 312H](#DLM330979), the Judge who receives a report under subsection (1) shall be entitled to inspect any relevant document held under subsection (1) of that section.
+(2) Notwithstanding anything in [section 312H](#DLM330979), the Judge who receives a report under subsection (1) of this section shall be entitled to inspect any relevant document held under subsection (1) of that section.
 
 (3) Without limiting the generality of subsection (1), every report made for the purposes of that subsection shall contain the following information:
 
@@ -8241,6 +8253,7 @@ Where any one is charged with any offence in respect of which the leave or conse
 - Section 317AA: inserted, on 1 January 1998, by [section 22](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418030) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
 - Section 317AA(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 317AA(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 317AA(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 317AA(1)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 317AA(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -8324,12 +8337,12 @@ Police and Criminal Evidence Act 1984 s 4 (UK)
 <details><summary>Amendment history</summary>
 
 - Section 317B: inserted, on 1 September 1993, by section 3 of the Crimes Amendment Act (No 2) 1993 (1993 No 46).
+- Section 317B(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 317B(1): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 317B(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 317B(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 317B(4): amended, on 1 January 1998, by [section 23(1)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418031) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
-- Section 317B(4)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 317B(4)(c): substituted, on 1 January 1998, by [section 23(2)](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418031) of the Crimes Amendment Act (No 2) 1997 (1997 No 93).
+- Section 317B(4)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 317B(4)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 317B(4)(e): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 317B(4)(f): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -8344,6 +8357,12 @@ Police and Criminal Evidence Act 1984 s 4 (UK)
 </details>
 
 ### Bail
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 January 2001, pursuant to [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+
+</details>
 
 <a id="DLM331254"></a>
 
@@ -8447,7 +8466,7 @@ Police and Criminal Evidence Act 1984 s 4 (UK)
 
 #### 321 Person committed for trial may plead guilty before trial
 
-(1) Where any person charged with any crime has been committed for trial, and, at any time before the commencement of the sittings to which he is committed for trial, desires to plead guilty to the crime, he shall sign a request in that behalf in [form 3](#DLM332411) in Schedule 2.
+(1) Where any person charged with any crime has been committed for trial, and, at any time before the commencement of the sittings to which he is committed for trial, desires to plead guilty to the crime, he shall sign a request in that behalf in [form 3](#DLM332411) of Schedule 2.
 
 (2) The request shall be sent to the Registrar of the court in the place to which the accused was committed for trial, and he shall as soon as practicable be brought before a Judge sitting in open court to be dealt with under this section.
 
@@ -8588,8 +8607,8 @@ Where on the application of the prosecutor an order is made for the trial of any
 
 <details><summary>Amendment history</summary>
 
-- Section 327: amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 327: amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 327: amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 </details>
 
@@ -8599,7 +8618,7 @@ Where on the application of the prosecutor an order is made for the trial of any
 
 #### 328 Form of indictment
 
-(1) Every indictment shall be in [form 4](#DLM332418) in Schedule 2, or to the like effect.
+(1) Every indictment shall be in [form 4](#DLM332418) of Schedule 2, or to the like effect.
 
 (2) Any mistake in the heading shall upon being discovered be forthwith amended, and whether amended or not shall be immaterial.
 
@@ -8783,7 +8802,7 @@ but shall not on that count, except in accordance with subsection (2) of [sectio
 
 #### 340 Joinder of counts
 
-(1) Any number of counts for any crimes whatever may be joined in the same indictment, and shall be distinguished in the manner shown in [form 4](#DLM332418) in Schedule 2, or to the like effect.
+(1) Any number of counts for any crimes whatever may be joined in the same indictment, and shall be distinguished in the manner shown in [form 4](#DLM332418) of Schedule 2, or to the like effect.
 
 (2) Where there are more counts than 1 in an indictment each count may be treated as a separate indictment.
 
@@ -8998,6 +9017,7 @@ he may at any time before the trial apply to a Judge of the court by or before w
 - Section 345(1): substituted, on 23 October 1963, by section 3 of the Crimes Amendment Act 1963 (1963 No 120).
 - Section 345(1): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
 - Section 345(1): amended, on 1 May 1981, by section 8 of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
+- Section 345(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 345(2): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
 - Section 345(3): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
 - Section 345(3): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
@@ -9128,7 +9148,7 @@ he may at any time before the trial apply to a Judge of the court by or before w
 <details><summary>Amendment history</summary>
 
 - Section 345D: inserted, on 1 March 1996, by [section 3](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371233) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
-- Section 345D(4)(a): amended, on29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 345D(4)(a): amended, on 29 June 2009, by [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
 </details>
 
@@ -9179,7 +9199,7 @@ direct that no indictment shall be filed, or, if an indictment has been filed, d
 - Section 347(1): substituted, on 17 December 1976, by [section 19(1)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442161) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
 - Section 347(1): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
 - Section 347(2): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
-- Section 347(3A): inserted, on 19 December ay 1976, by [section 19(2)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442161) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
+- Section 347(3A): inserted, on 17 December 1976, by [section 19(2)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442161) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
 - Section 347(5): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 
 </details>
@@ -9285,7 +9305,7 @@ provided that the absence of such a statement, or any mistake therein, shall not
 <details><summary>Amendment history</summary>
 
 - Section 353(2)(a): amended, on 30 June 1998, by [section 6](../1998/79-crimes-amendment-act-no-2-1998.md#DLM428125) of the Crimes Amendment Act (No 2) 1998 (1998 No 79).
-- Section 353(2)(a): amended, on 1 April 1980, pursuant to [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 353(2)(a): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 353(2)(b): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
 - Section 353(7): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
 
@@ -9387,7 +9407,7 @@ Every accused person shall, upon being called upon to plead, be entitled to have
 - Section 360(1): amended, on 1 May 1981, by section 11(1) of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
 - Section 360(2): amended, on 30 June 1998, by [section 7](../1998/79-crimes-amendment-act-no-2-1998.md#DLM428126) of the Crimes Amendment Act (No 2) 1998 (1998 No 79).
 - Section 360(2): amended, on 1 May 1981, by section 11(2) of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
-- Section 360(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the Crimes Amendment Act (No 2) 1979 (1979 No 125).
+- Section 360(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -9861,7 +9881,7 @@ Nothing in this Act affects the powers of a court or Judge or Registrar to disch
 
 (5) The breach of any order made under subsection (4), or any evasion or attempted evasion of it, may be dealt with as contempt of court.
 
-(6) Nothing in this section shall limit or affect the powers of the court to exclude any person or forbid any report or account of any evidence under [section 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 or [section 401](#DLM332173) or any other enactment.
+(6) Nothing in this section shall limit or affect the powers of the court to exclude any person or forbid any report or account of any evidence under [section 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 or [section 401](#DLM332173) of this Act or any other enactment.
 
 <details><summary>Amendment history</summary>
 
@@ -10154,7 +10174,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 January 1967, by section 8 of the Crimes Amendment Act 1966 (1966 No 98).
+- Heading: inserted, on 1 January 1967, by section 8(1) of the Crimes Amendment Act 1966 (1966 No 98).
 
 </details>
 
@@ -10178,7 +10198,7 @@ In this Part, unless the context otherwise requires,—
 - (db) against the making of an order under [section 361E(1)](#DLM1782101) (Judge may order trial without a jury in cases involving intimidation of jurors), or against a refusal to make such an order:
 - (e) against the granting of leave on an application under [section 109(1)(d)](../2006/69-evidence-act-2006.md#DLM393945) of the Evidence Act 2006 relating to the identity of a witness, or against the refusal of a Judge to grant such leave:
 - (f) against the making of an anonymity order under [sections 112](../2006/69-evidence-act-2006.md#DLM393949) and [113](../2006/69-evidence-act-2006.md#DLM393950) of the Evidence Act 2006, or against the refusal of a Judge to make an anonymity order under that section:
-- (g) against the making of an order under [section 44](../2006/69-evidence-act-2006.md#DLM393635) of the Evidence Act 2006 relating to the cross examination of a complainant, or against the refusal to make such an order:
+- (g) against the making of an order under [section 44](../2006/69-evidence-act-2006.md#DLM393635) of the Evidence Act 2006 relating to the cross-examination of a complainant, or against the refusal to make such an order:
 - (ga) against the making of an order under [section 378A](#DLM1399224) for a person to be retried or against the refusal to make such an order.
 
 (2) At any time before the trial, the accused person, with the leave of the court appealed to, may appeal to the Court of Appeal or the Supreme Court—
@@ -10749,7 +10769,7 @@ provided that in no case shall any sentence be increased by reason of or in cons
 - Section 392(1A): inserted, on 10 December 2001, by [section 7(1)](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119959) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
 - Section 392(1B): inserted, on 10 December 2001, by [section 7(1)](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119959) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
 - Section 392(2): repealed, on 10 December 2001, by [section 7(2)](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119959) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
-- Section 392(3): amended, on 1 May 1981, by section 19 of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
+- Section 392(3): amended, on 1 May 1981, by section 17 of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
 - Section 392(4): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 392(5): repealed, on 1 February 2001, by [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 (2000 No 42).
 - Section 392(6): added, on 10 December 2001, by [section 7(3)](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119959) of the Crimes (Criminal Appeals) Amendment Act 2001 (2001 No 92).
@@ -11033,10 +11053,10 @@ provided that a person alleged to have committed any such offence may be arreste
 - Section 400 heading: substituted, on 1 January 1981, by section 4 of the Crimes Amendment Act 1980 (1980 No 63).
 - Section 400(1): amended, on 1 January 1981, by section 4(1)(a) of the Crimes Amendment Act 1980 (1980 No 63).
 - Section 400(1): amended, on 1 January 1981, by section 4(1)(c) of the Crimes Amendment Act 1980 (1980 No 63).
-- Section 400(1) proviso: amended, on 1 January 1981, by section 4(1)(d) of the Crimes Amendment Act 1980 (1980 No 63).
-- Section 400(1) proviso: amended, on 1 January 1981, by section 4(1)(e) of the Crimes Amendment Act 1980 (1980 No 63).
 - Section 400(1)(a): amended, on 1 January 1981, by section 4(1)(b) of the Crimes Amendment Act 1980 (1980 No 63).
 - Section 400(1)(b): amended, on 1 January 1981, by section 4(1)(b) of the Crimes Amendment Act 1980 (1980 No 63).
+- Section 400(1) proviso: amended, on 1 January 1981, by section 4(1)(d) of the Crimes Amendment Act 1980 (1980 No 63).
+- Section 400(1) proviso: amended, on 1 January 1981, by section 4(1)(e) of the Crimes Amendment Act 1980 (1980 No 63).
 - Section 400(2): amended, on 1 June 2004, by [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 400(2): amended, on 1 February 1995, pursuant to [section 202(1)](../1994/104-maritime-transport-act-1994.md#DLM336918) of the Maritime Transport Act 1994 (1994 No 104).
 
@@ -11144,7 +11164,8 @@ Nothing in this Act shall affect the prerogative of mercy, but the Governor-Gene
 
 - Section 406(a): amended, on 26 June 2008, by [section 16](../2008/37-crimes-amendment-act-no-2-2008.md#DLM1378648) of the Crimes Amendment Act (No 2) 2008 (2008 No 37).
 - Section 406(a): amended, on 1 May 1981, by section 22 of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
-- Section 406(a): amended, on 1 April 1980, pursuant to [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 406(a): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 406(a): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -11244,7 +11265,7 @@ shall, unless the context otherwise requires, be read as a reference to a crime 
 <details><summary>Amendment history</summary>
 
 - Section 411(3): amended, on 1 March 1996, by [section 4(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
-- Section 411(3): amended, on 1 May 1985, by section 24 of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
+- Section 411(3): amended, on 1 May 1981, by section 24 of the Crimes Amendment Act (No 2) 1980 (1980 No 85).
 - Section 411(3): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
@@ -11328,7 +11349,7 @@ If [sections 413](#DLM1402155) and [414](#DLM1402156) are inconsistent with any 
 
 ### 1 Certificate of execution of sentence of death
 
-[Schedule 1 cl 4](#DLM332404)
+Schedule 1 cl 4
 
 <details><summary>Amendment history</summary>
 
@@ -11340,7 +11361,7 @@ If [sections 413](#DLM1402155) and [414](#DLM1402156) are inconsistent with any 
 
 ### 2 Declaration of execution of sentence of death
 
-[Schedule 1 cl 5](#DLM332404)
+Schedule 1 cl 5
 
 <details><summary>Amendment history</summary>
 
@@ -11394,7 +11415,9 @@ The Attorney-General \[*or* The Solicitor-General *or* The Crown Solicitor at  \
 
 The said  \_\_\_\_  further charges that  \_\_\_\_ \]
 
-###### *Charge* *Examples of the manner of stating offences*
+###### *Charge*
+
+###### *Examples of the manner of stating offences*
 
 - (a) A murdered B at  \_\_\_\_ , on  \_\_\_\_
 - (b) A stole a sack of flour from a ship called the “ \_\_\_\_ ”, at  \_\_\_\_  on  \_\_\_\_
@@ -11403,9 +11426,7 @@ The said  \_\_\_\_  further charges that  \_\_\_\_ \]
 
   First, that he, A, saw B at  \_\_\_\_  on the  \_\_\_\_  day of  \_\_\_\_ ; secondly, that B asked A to lend B money on a watch belonging to C; thirdly, etc.
 
-|  |
-| --- |
-| *Or*, |
+###### *Or*,
 
 - (e) A committed perjury on the trial of B at a sitting of the  \_\_\_\_  Court held at  \_\_\_\_  on  \_\_\_\_ , for an assault alleged to have been committed by B on C at  \_\_\_\_  on the  \_\_\_\_  day of  \_\_\_\_  by swearing to the effect that B could not have been at  \_\_\_\_  at the time of the alleged assault, inasmuch as A, had seen him at that time in  \_\_\_\_
 - (f) A, with intent to cause grievous bodily harm to B, \[*or* with intent to avoid the arrest of A, *or* C\], injured \[*or* caused grievous bodily harm to\] B \[*or* D\].
@@ -12127,7 +12148,7 @@ This Act may be cited as the Crimes Amendment Act (No 2) 1979, and shall be read
 
 (1) *Amendment(s) incorporated in the [Act(s)](#DLM331720).*
 
-(2) [Sections 361B](#DLM331722) and [361C](#DLM331729) of the principal Act (as inserted by subsection (1)) shall not apply in respect of any accused person who has been committed for trial before the commencement of this Act if the trial of the accused has commenced before the commencement of this Act; but, in respect of any accused person who has been committed for trial, and whose trial has not commenced before the commencement of this Act, the said provisions shall apply as if for the words “in which he is so committed” in subsection (1) of the said section 361B there were substituted the words “of the commencement of the Crimes Amendment Act (No 2) 1979”.
+(2) Sections 361B and 361C of the principal Act (as inserted by subsection (1)) shall not apply in respect of any accused person who has been committed for trial before the commencement of this Act if the trial of the accused has commenced before the commencement of this Act; but, in respect of any accused person who has been committed for trial, and whose trial has not commenced before the commencement of this Act, the said provisions shall apply as if for the words “in which he is so committed” in subsection (1) of the said section 361B there were substituted the words “of the commencement of the Crimes Amendment Act (No 2) 1979”.
 
 **Crimes Amendment Act (No 3) 1985**
 
@@ -12169,7 +12190,40 @@ in respect of any act done before 1 February 1986.
 - (d) being a party to the commission of any offence referred to in paragraphs (a) to (c):
 - (e) conspiring with any person to commit any such offence.
 
-(4) Notwithstanding anything in [section 1(2)](#DLM2046021) or in subsection (2), where the trial of any person for an offence specified in subsection (3) commences on or after the 28th day after the date on which this Act receives the Governor-General's assent, the provisions of [section 375A](#DLM331778) of the principal Act (as inserted by [section 5](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87393) of this Act) shall apply with all necessary modifications.
+(4) Notwithstanding anything in [section 1(2)](#DLM2046021) or in subsection (2), where the trial of any person for an offence specified in subsection (3) commences on or after the 28th day after the date on which this Act receives the Governor-General's assent, the provisions of [section 375A](#DLM331778) of the principal Act (as inserted by [section 5](../1985/160-crimes-amendment-act-no-3-1985.md#DLM87393)) shall apply with all necessary modifications.
+
+**Homosexual Law Reform Act 1986**
+
+1986-07-11
+
+see section 1(2)
+
+<a id="DLM2179600"></a>
+
+#### 1 Short Title and commencement
+
+(1) This Act may be cited as the Homosexual Law Reform Act 1986.
+
+(2) This Act shall come into force on the 28th day after the date on which it receives the Governor-General's assent.
+
+### Amendments of Crimes Act 1961
+
+<a id="DLM2179602"></a>
+
+#### 2 Act to be read with Crimes Act 1961
+
+This Act shall be read together with and deemed part of the Crimes Act 1961 (hereinafter referred to as “the principal Act”).
+
+<a id="DLM2179605"></a>
+
+#### 7 Past offences
+
+(1) No person shall be liable to be convicted of an offence against any of sections 140, 141, or 142 of the principal Act committed before the commencement of this Act if the act that constituted the offence does not constitute an offence after the commencement of this Act.
+
+(2) Subject to subsection (1), where, before the commencement of this Act, any person has been charged with any offence against section 140 or section 141 or section 142 of the principal Act, the proceedings in respect of the charge shall continue as if this Act had not been passed, except that—
+
+- (a) where the person is charged with an offence against section 141 of the principal Act and the charge relates to a boy of or over the age of 12 years and under the age of 16 years, he shall be entitled to raise any defence that he would have been entitled to raise if the charge had been brought under section 140A of the principal Act (as substituted by section 3 of this Act); and
+- (b) where the person is charged with an offence against section 142 of the principal Act, he shall be entitled to raise any defence that he would have been entitled to raise if the charge had been brought under section 142 of the principal Act (as substituted by section 5 of this Act).
 
 **Crimes Amendment Act (No 2) 1989**
 
@@ -12189,7 +12243,7 @@ see section 1(2)
 
 #### 3 Transitional provision
 
-[Section 2](../1989/103-crimes-amendment-act-no-2-1989.md#DLM192803) of this Act shall not apply in respect of any hearing or trial that has commenced before the commencement of this Act; and in respect of any such trial, [section 375A](#DLM331778) of the principal Act (as originally enacted) shall continue to apply as if [section 2](../1989/103-crimes-amendment-act-no-2-1989.md#DLM192803) of this Act had not been enacted.
+[Section 2](../1989/103-crimes-amendment-act-no-2-1989.md#DLM192803) shall not apply in respect of any hearing or trial that has commenced before the commencement of this Act; and in respect of any such trial, [section 375A](#DLM331778) of the principal Act (as originally enacted) shall continue to apply as if section 2 had not been enacted.
 
 **Crimes Amendment Act (No 2) 1995**
 
@@ -12201,13 +12255,13 @@ see section 1(2)
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Crimes Amendment Act (No 2) 1995, and shall be read together with and deemed part of the Crimes Act 1961 (hereinafter referred to as the principal Act).
+(1) This Act may be cited as the Crimes Amendment Act (No 2) 1995, and shall be read together with and deemed part of the Crimes Act 1961 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall come into force on a date to be appointed by the Governor-General by Order in Council.
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): Crimes Amendment Act (No 2) 1995 brought into force, on 1 March 1996, by [clause 2](../../../secondary-legislation/pco-drafted/1996/1-crimes-amendment-act-commencement-order-1996.md#DLM207764) of the Crimes Amendment Act Commencement Order 1996 (SR 1996/1).
+- Section 1(2): Crimes Amendment Act (No 2) 1995 brought into force, on 1 March 1996, by the [Crimes Amendment Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/1-crimes-amendment-act-commencement-order-1996.md#DLM207759) (SR 1996/1).
 
 </details>
 
@@ -12223,7 +12277,7 @@ Nothing in [section 3](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371233) a
 
 (1) Nothing effected by [section 4](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of this Act in relation to [section 28D(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 or [section 168C](../1957/87-summary-proceedings-act-1957.md#DLM313546) of the Summary Proceedings Act 1957 or [section 361B(1)](#DLM331722) or [section 361C(2)(a)](#DLM331729) of the Crimes Act 1961 applies in relation to any accused committed for trial before the date of commencement of that section if the trial of the accused has commenced before that date.
 
-(2) Where the accused has been committed for trial before the date of commencement of [section 4](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of this Act, but the trial of the accused has not commenced before that date, [section 361B(1)](#DLM331722) of the Crimes Act 1961 (as amended by section 4 of this Act) shall, so far as it is applicable, apply as if for the words “date on which he is so committed” there were substituted the words “commencement of section 4 of the Crimes Amendment Act (No 2) 1995”.
+(2) Where the accused has been committed for trial before the date of commencement of [section 4](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371234) of this Act, but the trial of the accused has not commenced before that date, [section 361B(1)](#DLM331722) of the Crimes Act 1961 (as amended by section 4) shall, so far as it is applicable, apply as if for the words “date on which he is so committed” there were substituted the words “commencement of section 4 of the Crimes Amendment Act (No 2) 1995”.
 
 **Crimes (Bribery of Foreign Public Officials) Amendment Act 2001**
 
@@ -12244,12 +12298,6 @@ see section 2
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
-
-<a id="DLM2046080"></a>
-
-#### 3 Purpose
-
-The purpose of this Act is to implement the Convention on Combating Bribery of Foreign Public Officials in International Business Transactions.
 
 ### Extradition of offenders
 
@@ -12293,7 +12341,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Crimes (Criminal Appeals) Amendment Act 2001 brought into force, on 10 December 2001, by [clause 2](../../../secondary-legislation/pco-drafted/2001/370-crimes-criminal-appeals-amendment-act-commencement-order-2001.md#DLM95705) of the Crimes (Criminal Appeals) Amendment Act Commencement Order 2001 (SR 2001/370).
+- Section 2: Crimes (Criminal Appeals) Amendment Act 2001 brought into force, on 10 December 2001, by the [Crimes (Criminal Appeals) Amendment Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/370-crimes-criminal-appeals-amendment-act-commencement-order-2001.md#DLM95700) (SR 2001/370).
 
 </details>
 
@@ -12449,7 +12497,7 @@ see section 2
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): sections 6 and 8 brought into force, on 14 June 2006, by [clause 3](../../../secondary-legislation/pco-drafted/2006/121-crimes-amendment-act-commencement-order-2006.md#DLM382002) of the Crimes Amendment Act Commencement Order 2006 (SR 2006/121).
+- Section 2(1): sections 6 and 8 brought into force, on 14 June 2006, by the [Crimes Amendment Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/121-crimes-amendment-act-commencement-order-2006.md#DLM381594) (SR 2006/121).
 
 </details>
 
@@ -12465,7 +12513,7 @@ see section 2
 
 (2) Every enactment amended or repealed by section 10 or section 11 applies to an act or omission occurring before the commencement of those sections as if those sections had not been enacted.
 
-(3) Subsections (1) and (2) are subject to [section 13](#DLM2047903), the [District Courts Amendment Act (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/39-district-courts-amendment-act-no-2-2008.md), and the [Summary Proceedings Amendment Act (No 2) 2008](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1379706).
+(3) Subsections (1) and (2) are subject to section 13, the District Courts Amendment Act (No 2) 2008, and the Summary Proceedings Amendment Act (No 2) 2008.
 
 <details><summary>Amendment history</summary>
 
@@ -12513,7 +12561,7 @@ This Act comes into force one month after the date on which it receives the Roya
 
 (3) As soon as practicable after receiving the report under subsection (2), the Minister must present a copy of that report to the House of Representatives.
 
-(4) In this section, chief executive and Minister have the same meanings as in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989.
+(4) In this section, **chief executive** and **Minister** have the same meanings as in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989.
 
 **Crimes Amendment Act (No 2) 2008**
 
@@ -12535,11 +12583,27 @@ This Act is the Crimes Amendment Act (No 2) 2008.
 
 (2) The rest of this Act comes into force on the day after the date on which this Act receives the Royal assent.
 
-<a id="DLM2106103"></a>
+<a id="DLM2176100"></a>
 
-#### 3 Principal Act amended
+#### 4 New sections 361D and 361E inserted
 
-This Act amends the Crimes Act 1961.
+(1)–(5) *Amendment(s) incorporated in the [Act(s)](#DLM331729).*
+
+(6) This section applies in respect of an accused person only if—
+
+- (a) the accused person is committed for trial on or after the date on which this section comes into force; or
+- (b) the accused person is committed for trial before the date on which this section comes into force and the trial has not commenced before that date.
+
+<a id="DLM2176103"></a>
+
+#### 5 Evidence and addresses
+
+(1), (2) *Amendment(s) incorporated in the [Act(s)](#DLM331744).*
+
+(3) This section applies in respect of an accused person only if—
+
+- (a) the accused person is committed for trial on or after the date on which this section comes into force; or
+- (b) the accused person is committed for trial before the date on which this section comes into force and the trial has not commenced before that date.
 
 ### Amendment to Crimes Amendment Act 2005
 
@@ -12553,17 +12617,50 @@ Despite [section 384A](#DLM1402138) of the Crimes Act 1961, every appeal filed b
 
 ### 1 General
 
-This is an eprint of the Crimes Act 1961. It incorporates all the amendments to the Act as at 29 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Crimes Act 1961. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
 
 Corrections Amendment Act 2009 (2009 No 3): [section 35](../2009/3-corrections-amendment-act-2009.md#DLM1098397)
 
-Policing Act 2008 (2008 No 72): [sections 116(a), (b)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
+Policing Act 2008 (2008 No 72): [sections 116(a)(ii), (iv), (b)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050)
 
@@ -12577,6 +12674,10 @@ Criminal Disclosure Act 2008 (2008 No 38): [section 40(1)](../2008/38-criminal-d
 
 Terrorism Suppression Amendment Act 2007 (2007 No 102): [section 47](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034486)
 
+Court Martial Act 2007 (2007 No 101): [section 87](../2007/101-court-martial-act-2007.md#DLM1002056)
+
+Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98): [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362)
+
 [Crimes (Repeal of Seditious Offences) Amendment Act 2007](../2007/96-crimes-repeal-of-seditious-offences-amendment-act-2007.md#DLM981000) (2007 No 96)
 
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
@@ -12587,9 +12688,9 @@ Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-a
 
 Evidence Act 2006 (2006 No 69): [sections 215](../2006/69-evidence-act-2006.md#DLM394551), [216](../2006/69-evidence-act-2006.md#DLM394552)
 
-[Crimes Amendment Act 2006](../2006/6-crimes-amendment-act-2006.md#DLM371816) (2006 No 6)
-
 [Crimes Amendment Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/121-crimes-amendment-act-commencement-order-2006.md#DLM381594) (SR 2006/121)
+
+[Crimes Amendment Act 2006](../2006/6-crimes-amendment-act-2006.md#DLM371816) (2006 No 6)
 
 [Crimes Amendment Act 2005](../2005/41-crimes-amendment-act-2005.md#DLM346154)(2005 No 41)
 
@@ -12609,7 +12710,7 @@ Supreme Court Act 2003 (2003 No 53): [sections 47](https://github.com/joshmcarth
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
 
-State Sector Amendment Act 2003 (2003 No 41): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
+State Sector Amendment Act 2003 (2003 No 41): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
 
 [Crimes Amendment Act 2003](../2003/39-crimes-amendment-act-2003.md#DLM199765) (2003 No 39)
 
@@ -12623,13 +12724,13 @@ Government Communications Security Bureau Act 2003 (2003 No 9): [section 26](htt
 
 Sentencing Act 2002 (2002 No 9): [sections 164](../2002/9-sentencing-act-2002.md#DLM137219), [165](../2002/9-sentencing-act-2002.md#DLM137220), [186](../2002/9-sentencing-act-2002.md#DLM137267)
 
+[Crimes (Criminal Appeals) Amendment Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/370-crimes-criminal-appeals-amendment-act-commencement-order-2001.md#DLM95700) (SR 2001/370)
+
 [Crimes (Criminal Appeals) Amendment Act 2001](../2001/92-crimes-criminal-appeals-amendment-act-2001.md#DLM119947) (2001 No 92)
 
 [Crimes (Bribery of Foreign Public Officials) Amendment Act 2001](../2001/28-crimes-bribery-of-foreign-public-officials-amendment-act-2001.md#DLM91241) (2001 No 28)
 
 [Crimes Amendment Act 2001](../2001/9-crimes-amendment-act-2001.md#DLM88521) (2001 No 9)
-
-[Crimes (Criminal Appeals) Amendment Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/370-crimes-criminal-appeals-amendment-act-commencement-order-2001.md#DLM95700) (SR 2001/370)
 
 [Crimes Amendment Act 2000](../2000/57-crimes-amendment-act-2000.md#DLM75786) (2000 No 57)
 
@@ -12640,8 +12741,6 @@ Bail Act 2000 (2000 No 38): [section 74(2)](../2000/38-bail-act-2000.md#DLM69643
 International Crimes and International Criminal Court Act 2000 (2000 No 26): [section 181](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM65516)
 
 Penal Institutions Amendment Act 1999 (1999 No 114): section 10
-
-[Crimes (Home Invasion) Amendment Act 1999](../1999/75-crimes-home-invasion-amendment-act-1999.md#DLM30841) (1999 No 75)
 
 [Crimes Amendment Act (No 2) 1998](../1998/79-crimes-amendment-act-no-2-1998.md#DLM428114) (1998 No 79)
 
@@ -12717,7 +12816,7 @@ Crimes Amendment Act (No 4) 1985 (1985 No 171)
 
 Crimes Amendment Act (No 2) 1985 (1985 No 121)
 
-Foreign Affairs and Overseas Service Act 1983 (1983 No 128): section 30
+Foreign Affairs Act 1983 (1983 No 128): section 30
 
 Crimes Amendment Act (No 2) 1982 (1982 No 157)
 
@@ -12733,7 +12832,7 @@ Crimes Amendment Act 1980 (1980 No 63)
 
 [Crimes Amendment Act (No 2) 1979](../1979/127-crimes-amendment-act-no-2-1979.md#DLM35088) (1979 No 127)
 
-District Courts Amendment Act 1979 (1979 No 125): [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
+District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
 Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
 
@@ -12747,7 +12846,7 @@ Judicature Amendment Act 1977 (1977 No 32): [section 15(1)](https://github.com/j
 
 Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28): [section 33(1)](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442752)
 
-Summary Proceedings Amendment Act 1976 (1976 No 169): [sections 19](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442161), [20(2)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442162)
+Summary Proceedings Amendment Act 1976 (1976 No 169): [sections 19(1), (2)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442161), [20(2)](../1976/169-summary-proceedings-amendment-act-1976.md#DLM442162)
 
 Crimes Amendment Act 1973 (1973 No 118)
 
