@@ -2,6 +2,7 @@
 title: "Armed Forces Discipline Regulations 1990"
 work: "secondary-legislation/pco-drafted/1990/79"
 number: "SR 1990/79"
+made: "1990-04-02"
 gazetted: "1990-04-05"
 ---
 
@@ -9,9 +10,21 @@ gazetted: "1990-04-05"
 
 # Armed Forces Discipline Regulations 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/79-armed-forces-discipline-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/79-armed-forces-discipline-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/79-armed-forces-discipline-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/79/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/79-armed-forces-discipline-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/79-armed-forces-discipline-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/79-armed-forces-discipline-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/79/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These regulations are administered in the Ministry of Defence.
+
+<details><summary>Amendment history</summary>
+
+- Armed Forces Discipline Regulations 1990: revoked, on 1 July 2009, by [regulation 30(1)(a)](../2008/236-armed-forces-discipline-regulations-2008.md#DLM1454656) of the Armed Forces Discipline Regulations 2008 (SR 2008/236).
+
+</details>
 
 PURSUANT to section [205](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM404217) of the [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM401062), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -43,18 +56,18 @@ In these regulations, unless the context other requires,—
 
 #### 3 Reduction in rank
 
-(1) If a court-martial sentences an officer of any Service to reduction in rank, it may reduce the officer's rank to any lower commissioned rank in that Service.
+(1) If the Court Martial sentences an officer of any Service to reduction in rank, it may reduce the officer's rank to any lower commissioned rank in that Service.
 
-(2) Subject to subclause [(3)](#DLM137705) of this regulation, if a court-martial sentences a rating to reduction in rank, or an officer exercising summary powers imposes a punishment of reduction in rank on a rating, the court-martial or officer may reduce the rating's rank—
+(2) If the Court Martial sentences a rating to reduction in rank, or a disciplinary officer imposes a punishment of reduction in rank on a rating, the Court Martial or officer may reduce the rating's rank—
 
-- (a) To any lower rank, not below able rank, in the rating's present branch; or
-- (b) In the case of the Regulating Branch or the Physical Training Branch, to any lower rank, not below able rank, in the rating's former branch for which the rating is qualified.
+- (a) to any lower rank, not below able rank, in the rating's present branch; or
+- (b) in the case of the Naval Police Branch or the Physical Training Branch, to any lower rank, not below able rank, in the rating's former branch for which the rating is qualified.
 
-(3) No rating of a branch or specialisation specified in the first column of the [Schedule](#DLM137718) to these regulations may be reduced in rank to a rank below that specified in the second column of that [Schedule](#DLM137718) in respect of that branch or specialisation.
+(3) If the Court Martial sentences a soldier to reduction in rank, or a disciplinary officer imposes a punishment of reduction in rank on a soldier, the Court Martial or officer may reduce the soldier's rank to any lower rank, not below private, in the Army.
 
-(4) If a court-martial sentences a soldier to reduction in rank, or an officer exercising summary powers imposes a punishment of reduction in rank on a soldier, the court-martial or officer may reduce the soldier's rank to any lower rank, not below private, in the Army.
+(4) If the Court Martial sentences an airman to reduction in rank, or a disciplinary officer imposes a punishment of reduction in rank on an airman, the Court Martial or officer may reduce the airman's rank to any lower rank, not below leading aircraftman, in the Air Force.
 
-(5) If a court-martial sentences an airman to reduction in rank, or an officer exercising summary powers imposes a punishment of reduction in rank on an airman, the court-martial or officer may reduce the airman's rank to any lower rank, not below leading aircraftman, in the Air Force.
+(5) *\[Revoked\]*
 
 (6) Subject to subclauses [(7)](#DLM137705) and [(8)](#DLM137705) of this regulation, if a punishment of reduction in rank is imposed on a member of the Armed Forces, that member shall, notwithstanding the period of seniority credited to the member in the rank to which the member is reduced, serve a minimum of 1 year in that rank before the member is eligible for promotion to the next higher rank.
 
@@ -67,6 +80,16 @@ In these regulations, unless the context other requires,—
 
 the superior commander may authorise such earlier promotion of the member as, in the superior commander's opinion, the exigencies of the service require.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1): substituted, on 1 July 2009, by [section 81](../../../act/public/2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Regulation 3(2): substituted, on 1 July 2009, by [section 81](../../../act/public/2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Regulation 3(3): substituted, on 1 July 2009, by [section 81](../../../act/public/2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Regulation 3(4): substituted, on 1 July 2009, by [section 81](../../../act/public/2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Regulation 3(5): revoked, on 1 July 2009, by [section 81](../../../act/public/2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+</details>
+
 <a id="DLM137706"></a>
 
 #### 4 Forfeiture of seniority
@@ -77,35 +100,70 @@ If a court-martial sentences a member of the Armed Forces to forfeiture of senio
 
 #### 5 Stay of seniority
 
-(1) If a court-martial sentences a member of the Armed Forces to a stay of seniority, the member shall remain in the rank and retain the amount of seniority that the member has on the day on which the sentence is passed for such period, not exceeding 2 years, as the court-martial specifies.
+(1) If the Court Martial sentences a member of the Armed Forces to a stay of seniority, the member must remain in the rank and retain the amount of seniority that the member has on the day on which the sentence is passed for the period, not exceeding 2 years, as the Court Martial specifies.
 
-(2) If an officer exercising summary powers imposes a punishment of a stay of seniority on a member of the Armed Forces, the member shall remain in the rank and retain the amount of seniority that the member has on the day on which the punishment is imposed for such period, not exceeding 1 year, as the officer specifies.
+(2) If a disciplinary officer imposes a punishment of a stay of seniority on a member of the Armed Forces, the member must remain in the rank and retain the amount of seniority that the member has on the day on which the punishment is imposed for the period, not exceeding 1 year, as the officer specifies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: substituted, on 1 July 2009, by [section 81](../../../act/public/2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+</details>
 
 <a id="DLM137708"></a>
 
 #### 6 Forfeiture of pay on civil conviction
 
-(1) Where a member of the Armed Forces is convicted of an offence by a civil court, the member shall forfeit 1 day's basic pay and allowances for each day during which the member is in civil custody, or in close arrest, or suspended from duty, in respect of any such offence, whether before or after conviction or both.
+(1) If a member of the Armed Forces is convicted of an offence by a civil court, the member forfeits—
 
-(2) Notwithstanding subclause [(1)](#DLM137708) of this regulation but subject to subclause [(3)](#DLM137708) of this regulation, in any case to which subclause [(1)](#DLM137708) of this regulation applies the member's commanding officer may cancel the forfeiture in whole or in part in respect of the period preceding the conviction.
+- (a) 1 day's basic pay and allowances for—
+  - (i) each day during which the member is in civil custody in respect of the offence, whether before or after conviction, or both; and
+  - (ii) each day after conviction during which the member is in close arrest in respect of the offence; and
+- (b) 1 day's allowances for each day during which the member is suspended from duty in respect of the offence, whether before or after conviction, or both.
 
-(3) The commanding officer shall not cancel a forfeiture that exceeds 3 days' basic pay and allowances without the prior approval of the Chief of Staff of the Service to which the member belongs or is attached.
+(2) In any case to which subclause (1) applies, the member's commanding officer may cancel the forfeiture in whole or in part in respect of the period preceding the conviction.
+
+(3) However, the commanding officer must not cancel a forfeiture that exceeds 3 days' basic pay and allowances without the prior approval of the Chief of the Service to which the member belongs or is attached.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: substituted, on 1 July 2009, by [section 81](../../../act/public/2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+</details>
 
 <a id="DLM137709"></a>
 
 #### 7 Forfeiture of pay on service conviction for period before conviction
 
-(1) Where a member of the Armed Forces is convicted of an offence by a court-martial or is found guilty of an offence by an officer exercising summary powers, the member shall forfeit 1 day's basic pay and allowances for each day during which the member is in civil custody, or in close arrest, or suspended from duty, in respect of such offence, before conviction or the finding of guilty.
+(1) If a member of the Armed Forces is convicted of an offence by the Court Martial or is found guilty of an offence by a disciplinary officer, the member forfeits—
 
-(2) Notwithstanding subclause [(1)](#DLM137709) of this regulation, in any case to which that subclause applies the court-martial that convicted the member or the officer who found him guilty may cancel the forfeiture in whole or in part.
+- (a) 1 day's basic pay and allowances for each day during which the member is in civil custody in respect of the offence before conviction or the finding of guilty; and
+- (b) 1 day's allowances for each day during which the member is suspended from duty in respect of the offence before conviction or the finding of guilty.
+
+(2) In any case to which subclause (1) applies, the Court Martial or the officer who found him or her guilty may cancel the forfeiture in whole or in part.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: substituted, on 1 July 2009, by [section 81](../../../act/public/2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+</details>
 
 <a id="DLM137710"></a>
 
 #### 8 Forfeiture of pay on service conviction for period after conviction
 
-(1) Where a member of the Armed Forces is convicted of an offence by a court-martial and is sentenced to imprisonment, or to dismissal from Her Majesty's Service, the member shall forfeit 1 days's basic pay and allowances for each day during which the member is in civil or service custody or suspended from duty in respect of such offence after conviction.
+(1) If a member of the Armed Forces is convicted of an offence by the Court Martial and is sentenced to imprisonment, or to dismissal from Her Majesty's Service, the member forfeits—
 
-(2) Where a member of the Armed Forces is convicted of an offence by a court-martial or is found guilty of an offence by an officer exercising summary powers and is sentenced to detention, the member shall forfeit 1 half-day's basic pay for each during which the member is in civil or service custody in respect of such offence after conviction.
+- (a) 1 day's basic pay and allowances for each day during which the member is in civil custody or service custody in respect of the offence after conviction; and
+- (b) 1 day's allowances for each day during which the member is suspended from duty in respect of the offence after conviction.
+
+(2) If a member of the Armed Forces is convicted of an offence by the Court Martial or is found guilty of an offence by a disciplinary officer and is sentenced to detention, the member must forfeit 1 half-day's basic pay for each day during which the member is in civil or service custody in respect of the offence after conviction.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8: substituted, on 1 July 2009, by [section 81](../../../act/public/2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+</details>
 
 <a id="DLM137711"></a>
 
@@ -128,7 +186,15 @@ If a court-martial sentences a member of the Armed Forces to forfeiture of senio
 
 (3) Where the period of custody or suspension from duty exceeds 14 days, the member's commanding officer shall, unless the Chief of Defence Force otherwise directs, order the withholding of any further pay and allowances to which the member would otherwise be entitled during that period pending conviction or acquittal.
 
+(3A) The amount of pay and allowances that is ordered to be withheld under this regulation must not exceed the amount that may be subject to forfeiture under [regulations 6 to 8](#DLM137708).
+
 (4) All pay and allowances withheld under this regulation shall, subject to regulation [11](#DLM137713) of these regulations, be credited to the member on conviction or acquittal, or as soon thereafter as is reasonably practicable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(3A): inserted, on 1 July 2009, by [section 81](../../../act/public/2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+</details>
 
 <a id="DLM137713"></a>
 
@@ -143,9 +209,15 @@ Subject to regulation [13](#DLM137715) of these regulations, where a member of t
 
 #### 12 Recovery of fines, compensation, etc
 
-(1) Subject to subclause [(2)](#DLM137714) of this regulation and regulation [13](#DLM137715) of these regulations, where a person subject to this Act has been convicted by a court-martial or found guilty by an officer exercising summary powers of an offence against the Act and has been fined or ordered to pay compensation or make some other payment for which the person may be liable under the Act, such fine, compensation, or other payment may be recovered by deduction from, or withholding or delaying payment of, any money due, owing, or payable to the person by the Crown in relation to his or her service in the Armed Forces.
+(1) Subject to subclause [(2)](#DLM137714) of this regulation and regulation [13](#DLM137715) of these regulations, where a person subject to this Act has been convicted by the Court Martial or found guilty by a disciplinary officer of an offence against the Act and has been fined or ordered to pay compensation or make some other payment for which the person may be liable under the Act, such fine, compensation, or other payment may be recovered by deduction from, or withholding or delaying payment of, any money due, owing, or payable to the person by the Crown in relation to his or her service in the Armed Forces.
 
 (2) No deduction from, or withholding or delaying payment of, any money pursuant to subclause [(1)](#DLM137714) of this regulation shall exceed such sum as will allow the person to draw a minimum of 20 percent of his or her basic pay per day.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1): amended, on 1 July 2009, by [section 81](../../../act/public/2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+</details>
 
 <a id="DLM137715"></a>
 
@@ -165,17 +237,11 @@ The Armed Forces Discipline Regulations 1983 (footnote: SR 1983/235) are hereby 
 
 Reg [3(3)](#DLM137705)
 
-| Branch or Specialisation | Lowest Rank to which Rating may be Reduced |
-| --- | --- |
-| Marine Engineering Artificer | Petty Officer Marine Engineering Artificer |
-| Marine Engineering Mechanician | Petty Officer Marine Engineering Mechanician |
-| Shipwright | Petty Officer Shipwright |
-| Control Electrical Artificer | Petty Officer Control Electrical Artificer |
-| Control Electrical Mechanician | Petty Officer Control Electrical Mechanician |
-| Radio Electrical Artificer | Petty Officer Radio Electrical Artificer |
-| Radio Electrical Mechanician | Petty Officer Radio Electrical Mechanician |
-| Weapon Electrical Artificer | Petty Officer Weapon Electrical Artificer |
-| Weapon Electrical Mechanician | Petty Officer Weapon Mechanician. |
+<details><summary>Amendment history</summary>
+
+- Schedule: revoked, on 1 July 2009, by [section 81](../../../act/public/2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+
+</details>
 
 C J HILL,
 
@@ -192,3 +258,19 @@ These regulations are consequential upon the enactment of the [Defence Act 1990]
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 5 April 1990.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Armed Forces Discipline Regulations 1990. It incorporates all the amendments to the regulations as at 1 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Armed Forces Discipline Regulations 2008 (SR 2008/236): [regulation 30(1)(a)](../2008/236-armed-forces-discipline-regulations-2008.md#DLM1454656)
+
+Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98): [section 81](../../../act/public/2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362)
