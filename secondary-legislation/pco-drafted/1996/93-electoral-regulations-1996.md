@@ -10,9 +10,9 @@ gazetted: "1996-05-09"
 
 # Electoral Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2008-09-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 September 2008
+**Version as at:** 1 July 2009
 
 Michael Hardie Boys, Governor-General
 
@@ -1104,7 +1104,7 @@ the Overseas Returning Officer or Overseas Issuing Officer may, subject to [regu
 
 (4) A person to whom subclause (3) applies shall be deemed to have complied with the requirements of that subclause if that person's name is included in a certificate in the required terms that is delivered to the Issuing Officer by the officer commanding that person's unit.
 
-(5) Every person who knowingly and wilfully makes a false statement for the purpose of voting under [section 60(f)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act, or who votes under that provision when that person has already received a ballot paper for the same election, shall be liable on summary conviction or on conviction by court martial to a fine not exceeding $1,000.
+(5) Every person who knowingly and wilfully makes a false statement for the purpose of voting under [section 60(f)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act, or who votes under that provision when that person has already received a ballot paper for the same election, shall be liable on summary conviction or on conviction by the Court Martial to a fine not exceeding $1,000.
 
 (6) Every Issuing Officer shall, where possible, be supplied with a sufficient number of ballot papers, envelopes, forms and all other materials for taking the votes of any members of the Defence Force who apply to that Issuing Officer.
 
@@ -1120,6 +1120,7 @@ the votes of members of the Defence Force comprised in any unit may be cast at a
 <details><summary>Amendment history</summary>
 
 - Regulation 46(3): revoked, on 16 May 2002, by [regulation 24](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120242) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 46(5): amended, on 1 July 2009, by [section 87](../../../act/public/2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 
 </details>
 
@@ -2017,71 +2018,11 @@ Issued under the authority of the [Acts and Regulations Publication Act 1989](ht
 
 Date of notification in *Gazette*: 9 May 1996.
 
-**Court Martial Act 2007**
-
-13 November 2007
-
-see section 2
-
-#### 1 Title
-
-This Act is the Court Martial Act 2007.
-
-#### 2 Commencement
-
-This Act comes into force on a date to be appointed by the Governor-General by Order in Council, and 1 or more orders may be made appointing different dates for different provisions.
-
-### Consequential amendments
-
-#### 87 Consequential amendments to other enactments
-
-The enactments specified in Schedule 2 are amended in the manner indicated in that schedule.
-
-## Schedule 2 Consequential amendments to other enactments
-
-s 87
-
-### Part 2 Amendments to regulations
-
-#### Electoral Regulations 1996 (SR 1996/93)
-
-[Regulation 46(5)](../2005/53-corrections-regulations-2005.md#DLM315847): insert “the” before “court martial”.
-
-**Court Martial Act Commencement Order 2008**
-
-Anand Satyanand, Governor-General
-
-**Order in Council**
-
-At Wellington this 4th day of August 2008
-
-Present:<br>His Excellency the Governor-General in Council
-
-Pursuant to [section 2](../../../act/public/2007/101-court-martial-act-2007.md#DLM1001894) of the Court Martial Act 2007, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
-
-**Order**
-
-<a id="DLM1483601"></a>
-
-#### 1 Title
-
-This order is the Court Martial Act Commencement Order 2008.
-
-<a id="DLM1483602"></a>
-
-#### 2 Commencement of Court Martial Act 2007
-
-The Court Martial Act 2007 comes into force on 1 July 2009.
-
-Michael Webster,<br>for Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 7 August 2008.
-
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Electoral Regulations 1996. The reprint incorporates all the amendments to the Electoral Regulations 1996 as at 12 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electoral Regulations 1996. The reprint incorporates all the amendments to the regulations as at 1 July 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2093,7 +2034,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2123,6 +2064,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
 [Electoral Amendment Regulations 2008](../2008/296-electoral-amendment-regulations-2008.md#DLM1595300) (SR 2008/296)
+
+Court Martial Act 2007 (2007 No 101): [section 87](../../../act/public/2007/101-court-martial-act-2007.md#DLM1002056)
 
 [Electoral Amendment Regulations 2007](../2007/260-electoral-amendment-regulations-2007.md#DLM972338) (SR 2007/260)
 
