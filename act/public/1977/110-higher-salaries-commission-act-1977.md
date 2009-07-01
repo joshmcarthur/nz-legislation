@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2007-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2007
+**Version as at:** 1 July 2009
 
 **Assent:** 23 December 1977
 
@@ -394,7 +394,9 @@ There shall from time to time be appointed by the chief executive of the Departm
 (1) The Authority shall have the function of considering and determining the salaries and principal allowances of—
 
 - (a) the Chief Justice, the other Judges of the Supreme Court, the President of the Court of Appeal, the other Judges of the Court of Appeal, the Chief High Court Judge, and the other Judges of the High Court; and
+- (aa) the appointed Judges of the Court Martial Appeal Court; and
 - (b) The Chief District Court Judge, the Principal Family Court Judge, the Principal Youth Court Judge, the Principal Environment Judge, and the other District Court Judges; and
+- (ba) the Chief Judge of the Court Martial and the other Judges of the Court Martial; and
 - (c) The Chief Judge of the Employment Court and the other Judges of the Employment Court; and
 - (d) The Chief Judge and the Deputy Chief Judge of the Maori Land Court and the other Judges of the Maori Land Court; and
 - (e) the Associate Judges of the High Court; and
@@ -432,7 +434,9 @@ There shall from time to time be appointed by the chief executive of the Departm
 - Section 12B was substituted, as from 1 July 1992, by section 3(1) Higher Salaries Commission Amendment Act 1992 (1992 No 66).
 - Section 12B was amended, as from 1 April 2003, by section [3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the word “Authority” for the word “Commission” wherever it appears.
 - Subsection (1)(a) was substituted, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53). *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act for the transitional and savings provisions.
+- Section 12B(1)(aa): inserted, on 1 July 2009, by [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Subsection (1)(b) was amended, as from 2 September 1996, pursuant to section [6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) Resource Management Amendment Act 1996 (1996 No 160) by substituting the words “Environment Judge” for the words “Planning Judge”
+- Section 12B(1)(ba): inserted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 12B(1)(e): substituted, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 - Section 12B(1)(f): inserted, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 - Subsection (2)(b) was substituted, as from 1 October 1995, by section [32(2)](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366272) Government Superannuation Fund Amendment Act 1995.
@@ -1063,11 +1067,17 @@ Section [12(1)(a)(v)](#DLM15697)
 - The Chief of Army.
 - The Chief of Air Force.
 - The adjudicator of the Motor Vehicle Disputes Tribunal appointed under section [83](../2003/12-motor-vehicle-sales-act-2003.md#DLM188858) of the [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103).
+- Māori Trustee
+- The Registrar of the Summary Appeal Court of New Zealand.
+- The Registrar of the Court Martial
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 The Police Complaints Authority and the Deputy Police Complaints Authority: repealed, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Schedule 4 Māori Trustee: inserted, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Schedule 4 The members of the Independent Police Conduct Authority: inserted, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Schedule 4 The Police Complaints Authority and the Deputy Police Complaints Authority: repealed, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Schedule 4 The Registrar of the Summary Appeal Court of New Zealand: added, on 1 July 2009, by [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Schedule 4 The Registrar of the Court Martial: added, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 
 </details>
 
@@ -1105,12 +1115,20 @@ Section [33(1)](#DLM16424)
 
 ### 1 General
 
-This is an eprint of the Remuneration Authority Act 1977. It incorporates all the amendments to the Remuneration Authority Act 1977 as at 29 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Remuneration Authority Act 1977. It incorporates all the amendments to the Act as at 1 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
+
+Court Martial Act 2007 (2007 No 101): [section 87](../2007/101-court-martial-act-2007.md#DLM1002056)
+
+Court Martial Appeals Amendment Act 2007 (2007 No 99): [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866)
+
+Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98): [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362)
 
 Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974)
