@@ -9,9 +9,9 @@ assent: "1956-10-25"
 
 # Trustee Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/61-trustee-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/61-trustee-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/61/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/61-trustee-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/61-trustee-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/61/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2008
+**Version as at:** 1 July 2009
 
 **Assent:** 25 October 1956
 
@@ -1731,7 +1731,7 @@ Provided that—
 
 (5) Subject to the provisions of the instrument (if any) creating the trust and to any order made by the Court, in any case where remuneration is payable to the trustee of any trust property, remuneration or commission may be paid to both the responsible trustee and the advisory trustee, and subject as aforesaid the amount thereof shall be determined,—
 
-- (a) where the responsible trustee is the Maori Trustee, by or under regulations made under the [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037):
+- (a) where the responsible trustee is the Māori Trustee, by or under regulations made under the [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037):
 - (aa) where the responsible trustee is Public Trust, in accordance with Public Trust's scale of charges:
 - (b) In any other case, by the responsible trustee if he is entitled to fix his own remuneration, or by the Court.
 
@@ -1746,6 +1746,7 @@ Provided that—
 - In subsection (2)(d) the Mental Health Act 1969 has been substituted for the repealed Mental Health Act 1911.
 - In subsection (3) the word “hereafter” was omitted by section 14(b) of the Trustee Amendment Act 1968.
 - Subsection (5)(a) was substituted, and subsection (5)(aa) was inserted, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 49(5)(a): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - In the original subsection (5)(a) the Public Trust Office Act 1957 was substituted for the repealed Public Trust Office Act 1908.
 - Subsection (6) was repealed by section 11(a) Public Trust Office Amendment Act 1968.
 
@@ -1776,7 +1777,7 @@ Provided that—
 
 (4) Subject to the provisions of the instrument (if any) creating the trust and to any order made by the Court, in any case where remuneration or commission is payable to the trustee of any trust property, remuneration may be paid to both the custodian trustee and the managing trustees, and subject as aforesaid the amount thereof shall be determined,—
 
-- (a) as regards the custodian trustee in any case where the custodian trustee is the Maori Trustee, by or under regulations made under the [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037):
+- (a) as regards the custodian trustee in any case where the custodian trustee is the Māori Trustee, by or under regulations made under the [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037):
 - (aa) as regards the custodian trustee in any case where the custodian trustee is Public Trust, in accordance with Public Trust's scale of charges:
 - (b) As regards the custodian trustee in any case where the custodian trustee is a trustee company within the meaning of the [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179), in accordance with the scale of charges for the time being of the trustee company:
 - (c) Except as provided in paragraphs [(a)](#DLM305520) and [(b)](#DLM305520) of this subsection, by the managing trustees if they are entitled to fix their own remuneration, or by the Court.
@@ -1788,6 +1789,7 @@ Provided that—
 <details><summary>Amendment history</summary>
 
 - Subsection (4)(a) was substituted, and subsection (4)(aa) was inserted, as from 1 March 2002, by section [170(1)](../2001/100-public-trust-act-2001.md#DLM124529) Public Trust Act 2001 (2001 No 100). *See* clause [2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
+- Section 50(4)(a): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - In the original subsection (4)(a) the Public Trust Office Act 1957 was substituted for the repealed Public Trust Office Act 1908.
 - Subsection (4)(b) was substituted, and subsection (4)(c) was inserted, by section 15 Trustee Amendment Act 1968.
 - Subsection (5) was repealed by section 11(a) Public Trust Office Amendment Act 1968.
@@ -2720,13 +2722,15 @@ Section [89(2)](#DLM305825)
 
 ### 1 General
 
-This is an eprint of the Trustee Act 1956. It incorporates all the amendments to the Trustee Act 1956 as at 10 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Trustee Act 1956. It incorporates all the amendments to the Act as at 1 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 22(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404072)
 
