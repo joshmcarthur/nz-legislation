@@ -2,6 +2,7 @@
 title: "Armed Forces Discipline Rules of Procedure Amendment Rules 2004"
 work: "secondary-legislation/pco-drafted/2004/27"
 number: "SR 2004/27"
+made: "2004-03-01"
 gazetted: "2004-03-04"
 ---
 
@@ -9,11 +10,25 @@ gazetted: "2004-03-04"
 
 # Armed Forces Discipline Rules of Procedure Amendment Rules 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/27-armed-forces-discipline-rules-of-procedure-amendment-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/27-armed-forces-discipline-rules-of-procedure-amendment-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/27-armed-forces-discipline-rules-of-procedure-amendment-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/27/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/27-armed-forces-discipline-rules-of-procedure-amendment-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/27-armed-forces-discipline-rules-of-procedure-amendment-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/27-armed-forces-discipline-rules-of-procedure-amendment-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/27/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2009
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 These rules are administered by the New Zealand Defence Force.
 
-Pursuant to section [150](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403659) of the [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM401062), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following rules.
+<details><summary>Amendment history</summary>
+
+- Armed Forces Discipline Rules of Procedure Amendment Rules 2004: revoked, on 1 July 2009, pursuant to [rule 164](../2008/237-armed-forces-discipline-rules-of-procedure-2008.md#DLM1462657) of the Armed Forces Discipline Rules of Procedure 2008 (SR 2008/237).
+
+</details>
+
+Pursuant to [section 150](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403659) of the Armed Forces Discipline Act 1971, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following rules.
+
+**Rules**
 
 <a id="DLM241153"></a>
 
@@ -31,9 +46,9 @@ These rules come into force on 1 April 2004.
 
 <a id="DLM241156"></a>
 
-#### 3 New rules [161 to 163B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/236-armed-forces-discipline-rules-of-procedure-1983.md) substituted
+#### 3 New rules 161 to 163B substituted
 
-The principal rules are amended by revoking rules [161 to 163](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/236-armed-forces-discipline-rules-of-procedure-1983.md), and substituting the following rules:
+The principal rules are amended by revoking [rules 161 to 163](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/236-armed-forces-discipline-rules-of-procedure-1983.md), and substituting the following rules:
 
 > #### 161 Order for compensation
 >
@@ -160,11 +175,9 @@ The principal rules are amended by revoking rules [161 to 163](https://github.co
 
 #### 4 Revocation
 
-The Armed Forces Discipline Rules of Procedure 1983, Amendment No 2 (SR 1990/80) is amended by revoking so much of the Schedule as relates to rule [162](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/236-armed-forces-discipline-rules-of-procedure-1983.md) of the principal rules.
+The Armed Forces Discipline Rules of Procedure 1983, Amendment No 2 (SR 1990/80) is amended by revoking so much of the Schedule as relates to [rule 162](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/236-armed-forces-discipline-rules-of-procedure-1983.md) of the principal rules.
 
-Diane Morcom,
-
-Clerk of the Executive Council.
+Diane Morcom,<br>Clerk of the Executive Council.
 
 <a id="DLM241170"></a>
 
@@ -172,10 +185,24 @@ Clerk of the Executive Council.
 
 *This note is not part of the rules, but is intended to indicate their general effect.*
 
-These rules, which come into force on 1 April 2004, revoke rules [161 to 163](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/236-armed-forces-discipline-rules-of-procedure-1983.md) of the Armed Forces Discipline Rules of Procedure 1983, and substitute new rules [161 to 163B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/236-armed-forces-discipline-rules-of-procedure-1983.md). Rules [161 to 161C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/236-armed-forces-discipline-rules-of-procedure-1983.md) relate to orders for compensation. Rules [162 to 162C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/236-armed-forces-discipline-rules-of-procedure-1983.md) relate to orders for restitution. Rules [163 to 163B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/236-armed-forces-discipline-rules-of-procedure-1983.md) relate to the revesting of stolen property.
+These rules, which come into force on 1 April 2004, revoke [rules 161 to 163](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/236-armed-forces-discipline-rules-of-procedure-1983.md) of the Armed Forces Discipline Rules of Procedure 1983, and substitute new [rules 161 to 163B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/236-armed-forces-discipline-rules-of-procedure-1983.md). [Rules 161 to 161C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/236-armed-forces-discipline-rules-of-procedure-1983.md) relate to orders for compensation. [Rules 162 to 162C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/236-armed-forces-discipline-rules-of-procedure-1983.md) relate to orders for restitution. [Rules 163 to 163B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/236-armed-forces-discipline-rules-of-procedure-1983.md) relate to the revesting of stolen property.
 
-The substitution ensures that the rules cover the circumstances that will arise in relation to the suspension of orders for compensation and orders for restitution and the operation of certain provisions of section [26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) (which relate to the revesting of stolen property) where an application is made to the Supreme Court for leave to appeal to the Supreme Court.
+The substitution ensures that the rules cover the circumstances that will arise in relation to the suspension of orders for compensation and orders for restitution and the operation of certain provisions of [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) (which relate to the revesting of stolen property) where an application is made to the Supreme Court for leave to appeal to the Supreme Court.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 4 March 2004.
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Armed Forces Discipline Rules of Procedure Amendment Rules 2004. It incorporates all the amendments to the rules as at 1 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Armed Forces Discipline Rules of Procedure 2008 (SR 2008/237): [rule 164](../2008/237-armed-forces-discipline-rules-of-procedure-2008.md#DLM1462657)
