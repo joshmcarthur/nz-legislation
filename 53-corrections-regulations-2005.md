@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2008-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2008
+**Version as at:** 1 July 2009
 
 Silvia Cartwright, Governor-General
 
@@ -476,12 +476,19 @@ SR 2000/81 r 40
 - (a) be escorted by an officer; and
 - (b) unless his or her release is ordered by the Court of Appeal or the Supreme Court, remain in the control and supervision of the officer while he or she is absent from the prison.
 
-(2) A prisoner who is a service prisoner and is granted leave to attend proceedings before the Courts Martial Appeal Court, wherever those proceedings might be, must—
+(2) A prisoner who is a service prisoner and is granted leave to attend proceedings before the Court Martial Appeal Court, wherever those proceedings might be, must—
 
 - (a) be escorted by a service escort appointed by the service prisoner's commanding officer for that purpose; and
-- (b) unless his or her release is ordered by the Courts Martial Appeal Court, remain in the control and supervision of that service escort while he or she is absent from the prison.
+- (b) unless his or her release is ordered by the Court Martial Appeal Court, remain in the control and supervision of that service escort while he or she is absent from the prison.
 
 SR 2000/81 r 41
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25(2): amended, on 1 July 2009, by [section 35](../../../act/public/2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Regulation 25(2)(b): amended, on 1 July 2009, by [section 35](../../../act/public/2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+
+</details>
 
 ### Temporary release and temporary removal from prison
 
@@ -3378,7 +3385,13 @@ Where the chief executive is satisfied that a transgender prisoner has completed
 
 (1) On receiving a request from a service prisoner's commanding officer or competent service authority, the chief executive must promptly provide any information about that prisoner that is reasonably necessary for the administration of sentences under the [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM401062).
 
-(2) Any information provided under subclause (1) must include, without limitation, information on the conduct of that prisoner that is required for the reconsideration of a sentence under [section 166](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403696) of the Armed Forces Discipline Act 1971.
+(2) Any information provided under subclause (1) must include, without limitation, information on the conduct of that prisoner that is required for the reconsideration of a sentence under [Part 8](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM403664) of the Armed Forces Discipline Act 1971.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 191(2): amended, on 1 July 2009, by [section 87](../../../act/public/2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
+
+</details>
 
 <a id="DLM317079"></a>
 
@@ -4874,7 +4887,7 @@ Date of notification in *Gazette*: 10 March 2005.
 
 ### 1 General
 
-This is a reprint of the Corrections Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 December 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Corrections Regulations 2005. The reprint incorporates all the amendments to the regulations as at 1 July 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -4918,6 +4931,10 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Corrections Amendment Regulations 2008](../2008/371-corrections-amendment-regulations-2008.md#DLM1659000) (SR 2008/371)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349), [130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383)
+
+Court Martial Act 2007 (2007 No 101): [section 87](../../../act/public/2007/101-court-martial-act-2007.md#DLM1002056)
+
+Court Martial Appeals Amendment Act 2007 (2007 No 99): [section 35](../../../act/public/2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866)
 
 Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 27(2)](../../../act/public/2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967975)
 
