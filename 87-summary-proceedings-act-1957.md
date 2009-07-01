@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 June 2009
+**Version as at:** 1 July 2009
 
 **Assent:** 24 October 1957
 
@@ -8136,6 +8136,7 @@ Section [6](#DLM311147)
 |  | 32 | Offences in connection with false statements relating to civil union |
 | The Citizens Initiated Referenda Act 1993 | [43(4)(a)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318680) | Making false returns |
 |  | [43(4)(b)](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318680) | Illegal practice regarding returns |
+| Climate Change Response Act 2002 | [133](../2002/40-climate-change-response-act-2002.md#DLM1662702) | Evasion or similar offences |
 | The Commerce Act 1975 | 81F | Offences in relation to monopolies, mergers, and takeovers |
 |  | 81H(4) | Contravention of order restraining proposed transaction or sale of assets |
 | The Companies Act 1955 | 188A | Certain persons prohibited from managing companies |
@@ -8375,6 +8376,9 @@ Section [6](#DLM311147)
 - Schedule 1 Part 2 Citizens Initiated Referenda Act 1993: inserted, on 26 June 2008, by [section 14(5)(b)](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380027) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - The item relating to the Citizenship Act 1977 was inserted, as from 21 April 2005, by section [16](../2005/43-citizenship-amendment-act-2005.md#DLM346765) Citizenship Amendment Act 2005 (2005 No 43).
 - The item relating to the Civil Union Act 2004 was inserted, as from 26 April 2005, by section [46](../2004/102-civil-union-act-2004.md#DLM323483) Civil Union Act 2004 (2004 No 102).
+- Schedule 1 Part 2 Climate Change Response Act 2002: inserted, on 26 September 2008, by [section 56(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1370226) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Schedule 1 Part 2 Climate Change Response Act 2002: amended, on 1 July 2009, by [section 11(2)(a)](../2009/19-climate-change-response-emissions-trading-forestry-sector-amendment-act-2009.md#DLM2155120) of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).
+- Schedule 1 Part 2 Climate Change Response Act 2002: amended, on 1 July 2009, by [section 11(2)(b)](../2009/19-climate-change-response-emissions-trading-forestry-sector-amendment-act-2009.md#DLM2155120) of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).
 - The reference to the Commerce Act 1975 was substituted for the previous reference (as inserted by section 133(1) of that Act) by section 23(2) Commerce Amendment Act 1976.
 - The reference to the Companies Act 1955 was inserted, as from 1 July 1994, by section 64 Companies Amendment Act 1993 (1993 No 108).
 - The reference to the Companies Act 1955 was amended, as from 3 June 1998, by section [5](../1998/61-summary-proceedings-amendment-act-1998.md#DLM426865) Summary Proceedings Amendment Act 1998 (1998 No 61) by inserting items relating to sections 188A and 189A.
@@ -8918,7 +8922,7 @@ This Act is the Summary Proceedings Amendment Act (No 2) 2008.
 
 ### 1 General
 
-This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 29 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Summary Proceedings Act 1957. It incorporates all the amendments to the Act as at 1 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -8926,7 +8930,11 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19): [section 11](../2009/19-climate-change-response-emissions-trading-forestry-sector-amendment-act-2009.md#DLM2155120)
+
 Electoral Amendment Act 2009 (2009 No 1): [section 16](../2009/1-electoral-amendment-act-2009.md#DLM1833700)
+
+Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): [section 56(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1370226)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
