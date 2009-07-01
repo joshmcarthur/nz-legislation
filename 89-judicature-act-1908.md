@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 June 2009
+**Version as at:** 1 July 2009
 
 **Assent:** 4 August 1908
 
@@ -2850,12 +2850,13 @@ it is not necessary for that proceeding to be reheard, and the remaining members
 
 - (a) Cases that are considered, in accordance with the procedure adopted under section [58E](#DLM146978), to be of sufficient significance to warrant the consideration of a Full Court:
 - (b) Any proceeding, case, or question referred under section [58(6)](#DLM146949) for hearing and determination by a Full Court:
-- (c) Any appeal from a decision of the Courts Martial Appeal Court under section [10](../1953/100-courts-martial-appeals-act-1953.md#DLM283262) of the [Courts Martial Appeals Act 1953](../1953/100-courts-martial-appeals-act-1953.md#DLM282966).
+- (c) Any appeal from a decision of the Court Martial Appeal Court under section [10](../1953/100-courts-martial-appeals-act-1953.md#DLM283262) of the [Court Martial Appeals Act 1953](../1953/100-courts-martial-appeals-act-1953.md#DLM282966).
 
 <details><summary>Amendment history</summary>
 
 - Sections 58C to 58G were inserted, as from 1 August 1998, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/52-judicature-amendment-act-1998.md) Judicature Amendment Act 1998 (1998 No 52). *See* clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) [Judicature Amendment Act Commencement Order (No 2) 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/184-judicature-amendment-act-1998-commencement-order-no-2-1998.md) (SR 1998/184).
 - Subsection (1) was amended, as from 1 January 2004, by section [48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) Supreme Court Act 2003 (2003 No 53) by omitting the words “or 7”. *See* sections [50 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of that Act as to the transitional and savings provisions.
+- Section 58D(4)(c): amended, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 
 </details>
 
@@ -27828,7 +27829,7 @@ Date of notification in *Gazette*: 14 May 2009.
 
 ### 1 General
 
-This is an eprint of the Judicature Act 1908. It incorporates all the amendments to the Act as at 29 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Judicature Act 1908. It incorporates all the amendments to the Act as at 1 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -27847,6 +27848,8 @@ This eprint has not been officialised. For more information about officialisatio
 Juries Amendment Act 2008 (2008 No 40): [sections 16(2)](../2008/40-juries-amendment-act-2008.md#DLM1379238), [19(3)](../2008/40-juries-amendment-act-2008.md#DLM1379248)
 
 [High Court (Property Law Act 2007) Amendment Rules 2007](../../../secondary-legislation/pco-drafted/2007/386-high-court-property-law-act-2007-amendment-rules-2007.md#DLM1061639) (SR 2007/386)
+
+Court Martial Act 2007 (2007 No 101): [section 87](../2007/101-court-martial-act-2007.md#DLM1002056)
 
 [High Court Amendment Rules (No 4) 2007](../../../secondary-legislation/pco-drafted/2007/325-high-court-amendment-rules-no-4-2007.md#DLM974332) (SR 2007/325)
 
