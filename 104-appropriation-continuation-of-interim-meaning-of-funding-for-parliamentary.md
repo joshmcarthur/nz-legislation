@@ -9,9 +9,9 @@ assent: "2007-11-26"
 
 # Appropriation (Continuation of Interim Meaning of Funding for Parliamentary Purposes) Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/104-appropriation-continuation-of-interim-meaning-of-funding-for-parliamentary.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/104-appropriation-continuation-of-interim-meaning-of-funding-for-parliamentary.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/104-appropriation-continuation-of-interim-meaning-of-funding-for-parliamentary.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/104/en/2008-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/104-appropriation-continuation-of-interim-meaning-of-funding-for-parliamentary.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/104-appropriation-continuation-of-interim-meaning-of-funding-for-parliamentary.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/104-appropriation-continuation-of-interim-meaning-of-funding-for-parliamentary.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/104/en/2009-07-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2008
+**Version as at:** 2 July 2009
 
 **Assent:** 26 November 2007
 
@@ -21,7 +21,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Appropriation (Continuation of Interim Meaning of Funding for Parliamentary Purposes) Act 2007 is administered by the Treasury.
+This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Appropriation (Continuation of Interim Meaning of Funding for Parliamentary Purposes) Act 2007: expired, on 2 July 2009, by [section 4](#DLM1034652).
+
+</details>
 
 <a id="DLM1034647"></a>
 
@@ -88,7 +94,7 @@ This Act expires with the close of 1 July 2009.
 
 ### 1 General
 
-This is a reprint of the Appropriation (Continuation of Interim Meaning of Funding for Parliamentary Purposes) Act 2007. The reprint incorporates all the amendments to the Appropriation (Continuation of Interim Meaning of Funding for Parliamentary Purposes) Act 2007 as at 26 March 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Appropriation (Continuation of Interim Meaning of Funding for Parliamentary Purposes) Act 2007. The reprint incorporates all the amendments to the Act as at 2 July 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -100,7 +106,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -128,3 +134,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Appropriation (Continuation of Interim Meaning of Funding for Parliamentary Purposes) Act 2007 (2007 No 104): [section 4](#DLM1034652)
