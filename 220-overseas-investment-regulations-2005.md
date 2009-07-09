@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2008-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2009-07-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 September 2008
+**Version as at:** 9 July 2009
 
 Silvia Cartwright, Governor-General
 
@@ -59,7 +59,7 @@ These regulations come into force on 25 August 2005.
 **owner**, in relation to relevant land,—
 
 - (a) means the owner of that land; and
-- (b) includes any person authorised in writing by the owner to act as the owner's agent
+- (b) includes any person authorised in writing by the owner to act as the owner’s agent
 
 **requirement for consent** means the requirement to obtain consent under all or any of the following provisions:
 
@@ -95,10 +95,10 @@ These regulations come into force on 25 August 2005.
   - (ii) the person had complied with all the conditions of any consent granted for that land under the Act; and
   - (iii) the reacquisition of the land occurs, or is to occur, within 2 years of the person selling or transferring the land to another person:
 - (c) the acquisition by an overseas person of securities or rights or interests in securities of any person that owns or controls, directly or indirectly, any land or any estate or interest in land where—
-  - (i) the acquisition will result in an increase of less than 5% to the overseas person's beneficial entitlement to, or beneficial interest in, the securities of the other person; and
-  - (ii) the overseas person's beneficial entitlement to, or beneficial interest in, the securities of the other person remains,—
-    - (A) if the overseas person's beneficial entitlement to, or beneficial interest in, the securities of the other person is less than 50%, at less than 50%; or
-    - (B) if the overseas person's beneficial entitlement to, or beneficial interest in, the securities of the other person is between 50% and 75%, at less than 75%.
+  - (i) the acquisition will result in an increase of less than 5% to the overseas person’s beneficial entitlement to, or beneficial interest in, the securities of the other person; and
+  - (ii) the overseas person’s beneficial entitlement to, or beneficial interest in, the securities of the other person remains,—
+    - (A) if the overseas person’s beneficial entitlement to, or beneficial interest in, the securities of the other person is less than 50%, at less than 50%; or
+    - (B) if the overseas person’s beneficial entitlement to, or beneficial interest in, the securities of the other person is between 50% and 75%, at less than 75%.
 
 (3) Examples used in these regulations have the following status:
 
@@ -242,7 +242,7 @@ A notice under [regulation 13](#DLM341906) must—
   - (i) whether the special land needs to be surveyed before its market value can be determined and before it can be acquired by the Crown; or
   - (ii) whether the special land has previously been surveyed; and
 - (h) if paragraph (g)(ii) applies, be accompanied by a copy of the plan of survey of the special land (if a copy of the plan is available); and
-- (i) state the owner's intention to offer to the Crown the right to acquire the special land; and
+- (i) state the owner’s intention to offer to the Crown the right to acquire the special land; and
 - (j) state the contact details of the owner.
 
 <a id="DLM341909"></a>
@@ -403,7 +403,7 @@ If the owner makes the offer under [regulation 22](#DLM341925), the factor set o
 (2) The actions are—
 
 - (a) to accept the offer for the consideration, and on the terms and conditions, stated or referred to in the offer; or
-- (b) to waive the Crown's right to acquire the special land in accordance with [regulation 15](#DLM341909).
+- (b) to waive the Crown’s right to acquire the special land in accordance with [regulation 15](#DLM341909).
 
 <details><summary>Amendment history</summary>
 
@@ -455,7 +455,7 @@ The other factors that are referred to in [section 17(2)(g)](../../../act/public
 - (a) whether the overseas investment will, or is likely to, result in other consequential benefits to New Zealand (whether tangible or intangible benefits (such as, for example, additional investments in New Zealand or sponsorship of community projects)):
 - (b) whether the relevant overseas person is a key person in a key industry of a country with which New Zealand will, or is likely to, benefit from having improved relations:
 - (c) whether refusing the application for consent will, or is likely to,—
-  - (i) adversely affect New Zealand's image overseas or its trade or international relations:
+  - (i) adversely affect New Zealand’s image overseas or its trade or international relations:
   - (ii) result in New Zealand breaching any of its international obligations:
 - (d) whether granting the application for consent will, or is likely to, result in the owner of the relevant land undertaking other significant investment in New Zealand:
 - (e) whether the relevant overseas person has previously undertaken investments that have been, or are, of benefit to New Zealand:
@@ -517,8 +517,8 @@ For the purposes of [section 52](../../../act/public/2005/82-overseas-investment
 (1) The requirement for consent does not apply to the extent that giving effect to a transaction has any of the following effects:
 
 - (a) the acquisition by an overseas person of the securities or rights or interests in securities or property—
-  - (i) from another member of the same group, being a group that comprises an overseas person and persons that are directly or indirectly wholly owned by that overseas person, as part of a reconstruction or reorganisation of that group; or
-  - (ii) from an overseas person that directly or indirectly wholly owns that overseas person:
+  - (i) from another member of the same group, being a group that comprises an overseas person and persons that are directly or indirectly at least 95% owned by that overseas person, as part of a reconstruction or reorganisation of that group; or
+  - (ii) from an overseas person that directly or indirectly owns at least 95% of that overseas person:
 - (b) the acquisition by a company incorporated under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569) of its own shares if—
   - (i) the acquisition does not alter the proportions in which shares in the company are held by the shareholders or the relative voting rights of the shareholders; or
   - (ii) the shares are acquired under [sections 112 to 112C](../../../act/public/1993/105-companies-act-1993.md#DLM320498) or [section 118](../../../act/public/1993/105-companies-act-1993.md#DLM320611) of that Act:
@@ -536,20 +536,39 @@ For the purposes of [section 52](../../../act/public/2005/82-overseas-investment
   - (iii) requires that the securities or rights or interests be retransferred to the original transferor or extinguished on the payment or performance of the obligation:
 - (i) the acquisition by an overseas person of securities or rights or interests in securities or property as a result of the overseas person enforcing a security arrangement in good faith:
 - (j) the reacquisition by an overseas person of securities or rights or interests in securities or property as a result of the discharge of a security arrangement:
+- (ja) the acquisition by an overseas person of 2 or more security arrangements to which paragraph (h) applies—
+  - (i) that are acquired together as a portfolio or bundle; and
+  - (ii) if the total value of consideration provided for that portfolio or bundle is $100 million or less:
 - (k) the acquisition of securities or rights or interests in securities or property from the investment of funds by an overseas person carrying on in New Zealand the business of life insurance if—
   - (i) the investment of the funds is made for the benefit of policy holders at least 75% of whom are New Zealand citizens or persons ordinarily resident in New Zealand; and
-  - (ii) the investment is of funds held in the overseas person's Life Insurance Fund within the meaning of [section 15](../../../act/public/1908/105-life-insurance-act-1908.md#DLM169746) of the Life Insurance Act 1908 if the overseas person carries on any other business:
+  - (ii) the investment is of funds held in the overseas person’s Life Insurance Fund within the meaning of [section 15](../../../act/public/1908/105-life-insurance-act-1908.md#DLM169746) of the Life Insurance Act 1908 if the overseas person carries on any other business:
 - (l) the acquisition of securities or rights or interests in securities or property by or on behalf of an overseas person that is the trustee of a superannuation scheme registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) from the investment of all or part of the assets of the scheme for the benefit of members at least 75% of whom are New Zealand citizens or persons ordinarily resident in New Zealand:
 - (m) the acquisition by an overseas person of securities or rights or interests in securities or property if—
-  - (i) the securities or rights or interests are, or will be as a result of the acquisition, relationship property (as defined in [section 8](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441170) of the Property (Relationships) Act 1976) of the overseas person and the overseas person's spouse, civil union partner, or de facto partner; and
-  - (ii) the overseas person's spouse, civil union partner, or de facto partner is not an overseas person:
-- (n) the acquisition by an overseas person of securities or rights or interests in securities or property as a result of a division of relationship property under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944).
+  - (i) the securities or rights or interests are, or will be as a result of the acquisition, relationship property (as defined in [section 8](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441170) of the Property (Relationships) Act 1976) of the overseas person and the overseas person’s spouse, civil union partner, or de facto partner; and
+  - (ii) the overseas person’s spouse, civil union partner, or de facto partner is not an overseas person:
+- (n) the acquisition by an overseas person of securities or rights or interests in securities or property as a result of a division of relationship property under the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944):
+- (o) the underwriting by an overseas person of an issue of securities if that person—
+  - (i) is a person whose ordinary business includes entering into bona fide underwriting or subunderwriting contracts with respect to offers of securities; and
+  - (ii) acquires the securities as a result of entering into a bona fide underwriting or subunderwriting contract in the course of that person’s ordinary business; and
+  - (iii) holds the securities for less than 6 months; and
+  - (iv) does not exercise any voting rights attached to those securities:
+- (p) the acquisition by an overseas person of securities or rights or interests in securities (the **further securities**) if—
+  - (i) consent for the acquisition of securities or rights or interests in securities (the **initial securities**) has previously been granted to the overseas person by the relevant Minister or Ministers; and
+  - (ii) the rights, privileges, limitations, and conditions attached to the further securities are identical to those attached to the initial securities; and
+  - (iii) the further securities are acquired by the overseas person in 1 or more transactions, all of which are completed within 5 years of the date on which consent for the acquisition of the initial securities was granted to that person by the relevant Minister or Ministers; and
+  - (iv) the total number of further securities acquired by the overseas person is less than 5% of the total number of initial securities acquired by that person.
 
-(2) The exemption under subclause (1)(a) also applies if the overseas person acquires less than 100% of the securities or rights or interests in securities or property referred to in that subclause, so long as at least 95% of those securities or rights or interests are acquired by that overseas person at any one time.
+(2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
+- Regulation 33(1)(a)(i): amended, on 9 July 2009, by [regulation 4(1)](../2009/162-overseas-investment-amendment-regulations-2009.md#DLM2092907) of the Overseas Investment Amendment Regulations 2009 (SR 2009/162).
+- Regulation 33(1)(a)(ii): amended, on 9 July 2009, by [regulation 4(2)](../2009/162-overseas-investment-amendment-regulations-2009.md#DLM2092907) of the Overseas Investment Amendment Regulations 2009 (SR 2009/162).
 - Regulation 33(1)(b)(ii): amended, on 17 September 2008, by [section 13(2)](../../../act/public/2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036539) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
+- Regulation 33(1)(ja): inserted, on 9 July 2009, by [regulation 4(3)](../2009/162-overseas-investment-amendment-regulations-2009.md#DLM2092907) of the Overseas Investment Amendment Regulations 2009 (SR 2009/162).
+- Regulation 33(1)(o): added, on 9 July 2009, by [regulation 4(4)](../2009/162-overseas-investment-amendment-regulations-2009.md#DLM2092907) of the Overseas Investment Amendment Regulations 2009 (SR 2009/162).
+- Regulation 33(1)(p): added, on 9 July 2009, by [regulation 4(4)](../2009/162-overseas-investment-amendment-regulations-2009.md#DLM2092907) of the Overseas Investment Amendment Regulations 2009 (SR 2009/162).
+- Regulation 33(2): revoked, on 9 July 2009, by [regulation 4(5)](../2009/162-overseas-investment-amendment-regulations-2009.md#DLM2092907) of the Overseas Investment Amendment Regulations 2009 (SR 2009/162).
 
 </details>
 
@@ -576,7 +595,7 @@ For the purposes of [section 52](../../../act/public/2005/82-overseas-investment
 
 **Example 1**
 
-Company A holds 20% and Company B holds 5% of Company X's shares. Both Company A and Company B are overseas persons but Company A is listed in Schedule 3.
+Company A holds 20% and Company B holds 5% of Company X’s shares. Both Company A and Company B are overseas persons but Company A is listed in Schedule 3.
 
 So Company X is exempt under regulation 34 (if there is no other reason why Company X is an overseas person).
 
@@ -584,7 +603,7 @@ So Company X is exempt under regulation 34 (if there is no other reason why Comp
 
 **Example 2**
 
-Company C buys 25% of Company X's shares. Company C is an overseas person because it is a subsidiary of a company listed in Schedule 4 (and is not an overseas person for any other reason).
+Company C buys 25% of Company X’s shares. Company C is an overseas person because it is a subsidiary of a company listed in Schedule 4 (and is not an overseas person for any other reason).
 
 So Company X is still exempt under regulation 34 (if there is no other reason why Company X is an overseas person).
 
@@ -592,7 +611,7 @@ So Company X is still exempt under regulation 34 (if there is no other reason wh
 
 **Example 3**
 
-Company D buys 25% of Company X's shares. Company D is an overseas person and is not listed in Schedule 3 or 4.
+Company D buys 25% of Company X’s shares. Company D is an overseas person and is not listed in Schedule 3 or 4.
 
 So Company X no longer qualifies for the exemption under regulation 34.
 
@@ -672,9 +691,9 @@ Every person listed in [Schedule 4](#DLM341980) is exempted from the requirement
 (1) A notice or other document required to be served on, or given to, any person under the Act or these regulations is sufficiently served if it is—
 
 - (a) delivered personally to the person; or
-- (b) delivered to the person at the person's usual or last known place of residence or business; or
-- (c) sent by fax or email to the person's fax number or email address; or
-- (d) posted in a letter addressed to the person at the person's usual or last known place of residence or business.
+- (b) delivered to the person at the person’s usual or last known place of residence or business; or
+- (c) sent by fax or email to the person’s fax number or email address; or
+- (d) posted in a letter addressed to the person at the person’s usual or last known place of residence or business.
 
 (2) If a notice or other document is to be served on a body (whether incorporated or not), service on an officer of the body in accordance with subclause (1) is taken to be service on the body.
 
@@ -693,7 +712,7 @@ Every person listed in [Schedule 4](#DLM341980) is exempted from the requirement
 | **Medium** | **Minimum requirements** |
 | Internet | Must be of usual prominence on an Internet site generally used for advertising acquisition of land on the open market for 20 working days |
 | Newspaper | Must be of usual prominence in the property section of 1 edition |
-| Notice or sign | Must be of usual prominence at the real estate agent's office for 20 working days |
+| Notice or sign | Must be of usual prominence at the real estate agent’s office for 20 working days |
 | Placard | Must be displayed on the relevant land for 20 working days and in a manner that ensures, as far as is reasonably practicable, that it attracts the attention of the persons to whom the advertisement is directed |
 | Real estate sales publication | Must be of usual prominence in 1 edition |
 
@@ -789,7 +808,7 @@ Every person listed in [Schedule 4](#DLM341980) is exempted from the requirement
 |  |  |
 | --- | --- |
 | **Service** | **$** |
-| For a copy of a document containing any consent, or a copy of a decision sheet, previously given to an applicant or the applicant's agent | 30 |
+| For a copy of a document containing any consent, or a copy of a decision sheet, previously given to an applicant or the applicant’s agent | 30 |
 | For an annual subscription for monthly decision sheets compiled by the regulator | 180 |
 | For providing monthly sets of decision sheets compiled by the regulator | 30 |
 | For a set of annual statistics compiled by the regulator | 30 |
@@ -918,7 +937,7 @@ Date of notification in *Gazette*: 4 March 2008.
 
 ### 1 General
 
-This is a reprint of the Overseas Investment Regulations 2005. The reprint incorporates all the amendments to the regulations as at 17 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Overseas Investment Regulations 2005. The reprint incorporates all the amendments to the regulations as at 9 July 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -958,6 +977,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Overseas Investment Amendment Regulations 2009](../2009/162-overseas-investment-amendment-regulations-2009.md#DLM2092900) (SR 2009/162)
 
 Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69): [section 13(2)](../../../act/public/2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036539)
 
