@@ -10,9 +10,9 @@ gazetted: "2005-06-30"
 
 # Human Assisted Reproductive Technology Order 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/181-human-assisted-reproductive-technology-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/181-human-assisted-reproductive-technology-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/181-human-assisted-reproductive-technology-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/181/en/2005-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/181-human-assisted-reproductive-technology-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/181-human-assisted-reproductive-technology-order-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/181-human-assisted-reproductive-technology-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/181/en/2009-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2005
+**Version as at:** 10 July 2009
 
 Silvia Cartwright, Governor-General
 
@@ -264,44 +264,112 @@ A procedure in which sperm are maintained as potentially viable over a period of
 
 ### Part 2 Provisions applicable to procedures generally
 
-- (1) Despite the descriptions of established procedures in [Part 1](#DLM336020), a procedure is not an established procedure if it involves the use of donated eggs that—
-  - (a) have been donated by a family member of the patient other than a sister or a cousin of the patient; or
-  - (b) have been donated by a sister or cousin of the patient if, at the time of donation, either the donor or the patient was under 20; or
-  - (c) are used in conjunction with donated sperm.
-- (2) Despite the descriptions of established procedures in [Part 1](#DLM336020), a procedure is not an established procedure if it involves the use of donated sperm that—
-  - (a) has been donated by a family member of the patient other than a brother or cousin of the patient; or
-  - (b) has been donated by a brother or cousin of the patient if, at the time of donation, either the donor or the patient was under 20; or
-  - (c) is used in conjunction with donated eggs.
-- (3) Despite the descriptions of established procedures in [Part 1](#DLM336020), a procedure is not an established procedure if it involves the use of ovarian tissue or eggs that have previously undergone cryopreservation.
-- (4) Despite the descriptions of established procedures in [Part 1](#DLM336020), a procedure is not an established procedure if it involves the collection of immature eggs or the use of eggs that have been matured by in vitro maturation.
-- (5) Despite the descriptions of established procedures in [Part 1](#DLM336020), a procedure is not an established procedure if it involves the use of sperm that was collected from a person, who has since died, who did not give consent to the specific use of the sperm before that person’s death.
-- (6) Despite the descriptions of established procedures in [Part 1](#DLM336020), a procedure is not an established procedure if it involves the use of pre-implantation genetic diagnosis for purposes other than the prevention or treatment of a genetic disorder or disease by—
-  - (a) diagnosis of familial single-gene disorders where—
-    - (i) the disorder has been identified in the family or whānau; and
-    - (ii) there is a 25% or greater risk of an affected pregnancy; and
-    - (iii) there is evidence that the future individual may be seriously impaired as a result of the disorder; or
-  - (b) sex determination where—
-    - (i) a familial sex-linked disorder has been identified in the family or whānau; and
-    - (ii) there is a 25% or greater risk of an affected pregnancy; and
-    - (iii) no specific test for the particular mutation that causes the disorder is available; and
-    - (iv) there is evidence that the future individual may be seriously impaired as a result of the disorder; or
-  - (c) diagnosis of familial chromosomal disorders where—
-    - (i) the disorder has been identified in the family or whānau; and
-    - (ii) there is a 25% or greater risk of an affected pregnancy; and
-    - (iii) there is evidence that the future individual may be seriously impaired as a result of the disorder; or
-  - (d) diagnosis of non-familial chromosomal disorders (aneuploidy testing) where—
-    - (i) the woman is of advanced reproductive age; or
-    - (ii) the woman has had recurrent implantation failure or recurrent miscarriage.
+<a id="DLM2215819"></a>
+
+#### 1
+
+Despite the descriptions of established procedures in [Part 1](#DLM336020), a procedure is not an established procedure if it involves the use of donated eggs or donated sperm, and—
+
+- (a) the donor is a family member of the patient; or
+- (b) the donated eggs or donated sperm are used in conjunction with any other donated gametes.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 1: substituted, on 10 July 2009, by [clause 4](../2009/195-human-assisted-reproductive-technology-amendment-order-2009.md#DLM2185705) of the Human Assisted Reproductive Technology Amendment Order 2009 (SR 2009/195).
+
+</details>
+
+<a id="DLM2215820"></a>
+
+#### 2
+
+For the purpose of clause 1(a), a donation of eggs or sperm is not regarded as being a donation made by a family member if,—
+
+- (a) in the case of donated eggs, the donor is a sister or cousin of the patient:
+- (b) in the case of donated sperm, the donor is a brother or cousin of the patient’s spouse or partner:
+- (c) in the case of a procedure that involves the use of eggs donated by the patient's partner and also involves donated sperm, the donor of the sperm is a brother or cousin of the patient.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 2: substituted, on 10 July 2009, by [clause 4](../2009/195-human-assisted-reproductive-technology-amendment-order-2009.md#DLM2185705) of the Human Assisted Reproductive Technology Amendment Order 2009 (SR 2009/195).
+
+</details>
+
+<a id="DLM2215821"></a>
+
+#### 2A
+
+Despite the descriptions of established procedures in [Part 1](#DLM336020), a procedure is not an established procedure if it involves the use of donated eggs or donated sperm, and—
+
+- (a) the donor is a family member of the patient; and
+- (b) at the time of the donation, the donor or the patient is under 20.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 2A: inserted, on 10 July 2009, by [clause 4](../2009/195-human-assisted-reproductive-technology-amendment-order-2009.md#DLM2185705) of the Human Assisted Reproductive Technology Amendment Order 2009 (SR 2009/195).
+
+</details>
+
+<a id="DLM2215822"></a>
+
+#### 3
+
+Despite the descriptions of established procedures in [Part 1](#DLM336020), a procedure is not an established procedure if it involves the use of ovarian tissue that has previously undergone cryopreservation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 3: amended, on 10 July 2009, by [clause 4](../2009/195-human-assisted-reproductive-technology-amendment-order-2009.md#DLM2185705) of the Human Assisted Reproductive Technology Amendment Order 2009 (SR 2009/195).
+
+</details>
+
+<a id="DLM2215823"></a>
+
+#### 4
+
+Despite the descriptions of established procedures in [Part 1](#DLM336020), a procedure is not an established procedure if it involves the collection of immature eggs or the use of eggs that have been matured by in vitro maturation.
+
+<a id="DLM2215824"></a>
+
+#### 5
+
+Despite the descriptions of established procedures in [Part 1](#DLM336020), a procedure is not an established procedure if it involves the use of sperm that was collected from a person, who has since died, who did not give consent to the specific use of the sperm before that person’s death.
+
+<a id="DLM2215825"></a>
+
+#### 6
+
+Despite the descriptions of established procedures in [Part 1](#DLM336020), a procedure is not an established procedure if it involves the use of pre-implantation genetic diagnosis for purposes other than the prevention or treatment of a genetic disorder or disease by—
+
+- (a) diagnosis of familial single-gene disorders where—
+  - (i) the disorder has been identified in the family or whānau; and
+  - (ii) there is a 25% or greater risk of an affected pregnancy; and
+  - (iii) there is evidence that the future individual may be seriously impaired as a result of the disorder; or
+- (b) sex determination where—
+  - (i) a familial sex-linked disorder has been identified in the family or whānau; and
+  - (ii) there is a 25% or greater risk of an affected pregnancy; and
+  - (iii) no specific test for the particular mutation that causes the disorder is available; and
+  - (iv) there is evidence that the future individual may be seriously impaired as a result of the disorder; or
+- (c) diagnosis of familial chromosomal disorders where—
+  - (i) the disorder has been identified in the family or whānau; and
+  - (ii) there is a 25% or greater risk of an affected pregnancy; and
+  - (iii) there is evidence that the future individual may be seriously impaired as a result of the disorder; or
+- (d) diagnosis of non-familial chromosomal disorders (aneuploidy testing) where—
+  - (i) the woman is of advanced reproductive age; or
+  - (ii) the woman has had recurrent implantation failure or recurrent miscarriage.
+
+<a id="DLM2215826"></a>
+
+#### 7
+
+Despite the descriptions of established procedures in [Part 1](#DLM336020), a procedure is not an established procedure if it involves the use of eggs collected from a person who is dead when the eggs are collected or who dies before the procedure is carried out.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 7: added, on 10 July 2009, by [clause 4](../2009/195-human-assisted-reproductive-technology-amendment-order-2009.md#DLM2185705) of the Human Assisted Reproductive Technology Amendment Order 2009 (SR 2009/195).
+
+</details>
 
 Diane Morcom,<br>Clerk of the Executive Council.
-
-<a id="DLM336023"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 22 August 2005, is made under [section 6](../../../act/public/2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319306) of the Human Assisted Reproductive Technology Act 2004 (the **Act**). It declares various medical procedures to be established procedures for the purposes of the definition of assisted reproductive procedure in [section 5](../../../act/public/2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319249) of the Act. The broad effect of this is that the requirement under the Act for the approval of the ethics committee will not apply to those established procedures.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -311,7 +379,7 @@ Date of notification in *Gazette*: 30 June 2005.
 
 ### 1 General
 
-This is a reprint of the Human Assisted Reproductive Technology Order 2005. The reprint incorporates all the amendments to the order as at 1 July 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Human Assisted Reproductive Technology Order 2005. The reprint incorporates all the amendments to the order as at 10 July 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -323,7 +391,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -351,3 +419,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Human Assisted Reproductive Technology Amendment Order 2009](../2009/195-human-assisted-reproductive-technology-amendment-order-2009.md#DLM2185707) (SR 2009/195)
