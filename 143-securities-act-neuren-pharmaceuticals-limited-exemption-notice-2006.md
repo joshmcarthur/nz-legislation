@@ -10,15 +10,15 @@ gazetted: "2006-06-15"
 
 # Securities Act (Neuren Pharmaceuticals Limited) Exemption Notice 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/143-securities-act-neuren-pharmaceuticals-limited-exemption-notice-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/143-securities-act-neuren-pharmaceuticals-limited-exemption-notice-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/143-securities-act-neuren-pharmaceuticals-limited-exemption-notice-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/143/en/2006-06-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/143-securities-act-neuren-pharmaceuticals-limited-exemption-notice-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/143-securities-act-neuren-pharmaceuticals-limited-exemption-notice-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/143-securities-act-neuren-pharmaceuticals-limited-exemption-notice-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/143/en/2009-07-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 June 2006
+**Version as at:** 17 July 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Securities Act (Neuren Pharmaceuticals Limited) Exemption Notice 2006 is administered by the Securities Commission.
+This notice is administered by the Securities Commission.
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -97,18 +97,27 @@ This notice expires on the close of 30 June 2011.
   - (ii) the data of the issue of the specified securities; and
 - (f) the subscription price must be fixed before allotment of the specified securities; and
 - (g) the subscription price must be disclosed in accordance with [clause 7(2)](#DLM384787) before allotment of the specified securities; and
-- (h) in any 12-month period, the total issue price of the specified securities issued to a security holder must not be more than A$5,000.
+- (h) in any 12-month period, the total issue price of the specified securities issued to a security holder must not be more than A$15,000.
 
-(2) Despite subclause (1)(h), Neuren may issue to a custodian in any 12-month period specified securities the total issue price of which is more than A$5,000 if—
+(2) Despite subclause (1)(h), Neuren may issue to a custodian in any 12-month period specified securities the total issue price of which is more than A$15,000 if—
 
 - (a) the custodian certifies the following in writing to Neuren:
   - (i) that the custodian holds securities of the same class as the specified securities directly or indirectly as a custodian for beneficial owners; and
   - (ii) the number of those beneficial owners; and
   - (iii) in respect of each of the beneficial owners, how many specified securities the beneficial owner, or its agent, has instructed the custodian to accept on behalf of that beneficial owner; and
-  - (iv) that the custodian undertakes not to accept on behalf of any of those beneficial owners for which it acts directly or indirectly as a custodian, in any 12-month period, specified securities the total issue price of which is more than A$5,000; and
-- (b) Neuren is reasonably satisfied that in any 12-month period the total issue price of the specified securities issued to any beneficial owner is not more than A$5,000, whether those specified securities are issued—
+  - (iv) that the custodian undertakes not to accept on behalf of any of those beneficial owners for which it acts directly or indirectly as a custodian, in any 12-month period, specified securities the total issue price of which is more than A$15,000; and
+- (b) Neuren is reasonably satisfied that in any 12-month period the total issue price of the specified securities issued to any beneficial owner is not more than A$15,000, whether those specified securities are issued—
   - (i) through any custodian; or
   - (ii) if the beneficial owner is also a security holder, in their own right as a security holder.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(1)(h): amended, on 17 July 2009, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/200-securities-act-neuren-pharmaceuticals-limited-exemption-amendment-notice-2009.md) of the Securities Act (Neuren Pharmaceuticals Limited) Exemption Amendment Notice 2009 (SR 2009/200).
+- Clause 5(2): amended, on 17 July 2009, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/200-securities-act-neuren-pharmaceuticals-limited-exemption-amendment-notice-2009.md) of the Securities Act (Neuren Pharmaceuticals Limited) Exemption Amendment Notice 2009 (SR 2009/200).
+- Clause 5(2)(a)(iv): amended, on 17 July 2009, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/200-securities-act-neuren-pharmaceuticals-limited-exemption-amendment-notice-2009.md) of the Securities Act (Neuren Pharmaceuticals Limited) Exemption Amendment Notice 2009 (SR 2009/200).
+- Clause 5(2)(b): amended, on 17 July 2009, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/200-securities-act-neuren-pharmaceuticals-limited-exemption-amendment-notice-2009.md) of the Securities Act (Neuren Pharmaceuticals Limited) Exemption Amendment Notice 2009 (SR 2009/200).
+
+</details>
 
 <a id="DLM384786"></a>
 
@@ -177,7 +186,7 @@ Date of notification in *Gazette*: 15 June 2006.
 
 ### 1 General
 
-This is a reprint of the Securities Act (Neuren Pharmaceuticals Limited) Exemption Notice 2006. The reprint incorporates all the amendments to the Securities Act (Neuren Pharmaceuticals Limited) Exemption Notice 2006 as at 16 June 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (Neuren Pharmaceuticals Limited) Exemption Notice 2006. The reprint incorporates all the amendments to the notice as at 17 July 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -217,3 +226,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Securities Act (Neuren Pharmaceuticals Limited) Exemption Amendment Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/200-securities-act-neuren-pharmaceuticals-limited-exemption-amendment-notice-2009.md) (SR 2009/200)
