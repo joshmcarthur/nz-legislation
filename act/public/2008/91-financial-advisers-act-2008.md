@@ -9,9 +9,9 @@ assent: "2008-09-27"
 
 # Financial Advisers Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2008-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2009-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2008
+**Version as at:** 28 July 2009
 
 **Assent:** 27 September 2008
 
@@ -22,8 +22,6 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
 This Act is administered by the Ministry of Economic Development.
-
-The Parliament of New Zealand enacts as follows:
 
 <a id="DLM1584206"></a>
 
@@ -41,7 +39,7 @@ This Act is the Financial Advisers Act 2008.
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Part 1 and sections 7-13, 78-95, 152-155, and 163(1)-(6) brought into force, on 5 December 2008, by the [Financial Advisers Act Commencement Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/412-financial-advisers-act-commencement-order-2008.md) (SR 2008/412).
+- Section 2: Part 1 and sections 7–13, 78–95, 152–155, and 163(1)–(6) brought into force, on 5 December 2008, by the [Financial Advisers Act Commencement Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/412-financial-advisers-act-commencement-order-2008.md) (SR 2008/412).
 
 </details>
 
@@ -122,7 +120,7 @@ In this Act, unless the context otherwise requires,—
 
 **college of education** has the same meaning as in [section 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
-**Commission** means the Securities Commission established under the Securities Act 1978
+**Commission** means the Securities Commission established under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
 **Commissioner for Financial Advisers**  or **Commissioner** means the person appointed under [section 79(3)](#DLM1584728)
 
@@ -159,7 +157,7 @@ In this Act, unless the context otherwise requires,—
 
 **financial product** means a category 1 product or a category 2 product
 
-**FSP Act** means the Financial Service Providers (Registration and Dispute Resolution) Act 2008
+**FSP Act** means the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
 
 **futures contract** has the same meaning as in [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
 
@@ -177,7 +175,7 @@ In this Act, unless the context otherwise requires,—
 
 **lecturer** means a person who is employed by a university, polytechnic, or college of education to teach or instruct students of the university, polytechnic, or college of education
 
-**licensed service** has the same meaning as in section 4 of the **FSP Act**
+**licensed service** has the same meaning as in [section 4](97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109434) of the FSP Act
 
 **life insurance policy** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978
 
@@ -197,7 +195,7 @@ In this Act, unless the context otherwise requires,—
 
 **qualifying financial entity** or **QFE** means an entity described in [section 63](#DLM1584706)
 
-**real estate agent** means a person who is a licensee under the Real Estate Agents Act 2008
+**real estate agent** means a person who is a licensee under the [Real Estate Agents Act 2008](66-real-estate-agents-act-2008.md#DLM1151900)
 
 **record** includes—
 
@@ -213,7 +211,7 @@ In this Act, unless the context otherwise requires,—
 
 **registered exchange** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988
 
-**registered valuer** has the same meaning as in section 2 of the Valuers Act 1948
+**registered valuer** has the same meaning as in [section 2](../1948/63-valuers-act-1948.md#DLM249947) of the Valuers Act 1948
 
 **Registrar** means the Registrar of Financial Service Providers
 
@@ -233,7 +231,7 @@ In this Act, unless the context otherwise requires,—
 
 **State services employee** means an employee or chief executive in any part of the State services, whether paid by salary, wages, or otherwise
 
-**Takeovers Code** means the takeovers code in force under the Takeovers Act 1993
+**Takeovers Code** means the [takeovers code](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10106) in force under the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508)
 
 **tax agent** has the same meaning as in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
 
@@ -324,21 +322,21 @@ A person does not perform a financial adviser service in the following cases:
 - (g) a real estate agent giving advice or making an investment transaction in the course of his or her occupation as a real estate agent if the advice or transaction is a necessary incident of working as a real estate agent; or
 - (h) a registered valuer giving advice in the course of his or her professional practice as a registered valuer if the advice is a necessary incident of the professional practice of a registered valuer; or
 - (i) any of the following persons making an investment transaction in relation to a security:
-  - (i) an issuer or a trustee (within the meaning of the Securities Act 1978 or the Unit Trusts Act 1960):
-  - (ii) a nominated person of a trustee (within the meaning of the Unit Trusts Act 1960):
-  - (iii) a nominee of a nominated person of a trustee (within the meaning of the Unit Trusts Act 1960):
-  - (iv) a statutory supervisor (within the meaning of the Securities Act 1978):
+  - (i) an issuer or a trustee (within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md)):
+  - (ii) a nominated person of a trustee (within the meaning of the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md)):
+  - (iii) a nominee of a nominated person of a trustee (within the meaning of the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md)):
+  - (iv) a statutory supervisor (within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)):
   - (v) a security registrar appointed by the issuer; or
 - (j) a person who only transmits money or other property without being able to apply the money or property for any other purpose; or
-- (k) a member of the board of a Crown entity under the Crown Entities Act 2004 giving advice in the course of his or her duties as a member of the board and in accordance with the Crown Entities Act 2004 and the Crown entity’s own Act; or
+- (k) a member of the board of a Crown entity under the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) giving advice in the course of his or her duties as a member of the board and in accordance with the Crown Entities Act 2004 and the Crown entity’s own Act; or
 - (l) a Crown organisation giving advice or making an investment transaction or providing a financial planning service in the course of its functions; or
 - (m) the Reserve Bank of New Zealand (the **Reserve Bank**), a member of the board of the Reserve Bank, or an employee of the Reserve Bank, giving advice or making an investment transaction in the course of the functions of the Reserve Bank; or
 - (n) a person giving advice, or making an investment transaction, in relation to a category 2 product or providing a financial planning service, if the advice is given, or the transaction is made, or the planning service is provided without charge in the course of a service offered by a non-profit organisation; or
 - (o) an employee giving advice to, or making an investment transaction on behalf of, his or her employer in the course of his or her employment; or
 - (p) an employer providing assistance to an employee with the implementation of a decision to acquire or dispose of a financial product made available through the employee's workplace unless the assistance includes or is accompanied by a recommendation or opinion as to the suitability of the financial product; or
 - (q) a company giving advice to, or making an investment transaction on behalf of, a related company; or
-- (r) the offeror or target company giving advice in the course of a takeover offer made under the Takeovers Code; or
-- (s) an independent adviser giving advice in the exercise of that person’s functions under the Takeovers Code; or
+- (r) the offeror or target company giving advice in the course of a takeover offer made under the [Takeovers Code](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10106); or
+- (s) an independent adviser giving advice in the exercise of that person’s functions under the [Takeovers Code](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10106); or
 - (t) a person giving general commentary relating to a financial market if that commentary is not directed to a specific person or persons; or
 - (u) any other person or class of persons specified in the regulations giving advice or making an investment transaction or providing a financial planning service in circumstances specified in the regulations.
 
@@ -352,12 +350,20 @@ A person does not perform a financial adviser service in the following cases:
 - (b) an investment statement; or
 - (c) an authorised advertisement; or
 - (d) a bank disclosure statement; or
-- (e) a document or documents issued in lieu of a prospectus or investment statement in accordance with an exemption under the Securities Act 1978; or
-- (f) a disclosure statement that is required under the Credit Contracts and Consumer Finance Act 2003.
+- (e) a document or documents issued in lieu of a prospectus or investment statement in accordance with an exemption under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); or
+- (f) a disclosure statement that is required under the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511); or
+- (g) a disclosure statement for the purposes of the [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364).
 
 (2) Whether advice is financial advice for the purposes of this Act is not affected by how the advice is given or communicated.
 
 (3) For the avoidance of doubt, the provision of information, whether orally or in writing, is not financial advice unless accompanied by a recommendation, an opinion, or guidance.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1)(f): amended, on 28 July 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/24-financial-advisers-amendment-act-2009.md) of the Financial Advisers Amendment Act 2009 (2009 No 24).
+- Section 13(1)(g): added, on 28 July 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/24-financial-advisers-amendment-act-2009.md) of the Financial Advisers Amendment Act 2009 (2009 No 24).
+
+</details>
 
 ### Restriction on performing financial adviser service
 
@@ -365,7 +371,7 @@ A person does not perform a financial adviser service in the following cases:
 
 #### 14 Who may perform financial adviser service
 
-Only the persons described in [sections 15](#DLM1584651) to 17 may perform a financial adviser service.
+Only the persons described in [sections 15 to 17](#DLM1584651) may perform a financial adviser service.
 
 <a id="DLM1584651"></a>
 
@@ -390,7 +396,7 @@ An individual who is registered may—
 
 #### 17 Individual who is QFE employee or agent
 
-(1) An individual (whether registered or not) who is an employee or agent of a qualified financial entity (the **QFE**) may, in the course of the QFE’s business,—
+(1) An individual (whether registered or not) who is an employee or agent of a QFE may, in the course of the QFE’s business,—
 
 - (a) give financial advice in relation to a category 2 product; or
 - (b) make an investment transaction in relation to a category 2 product.
@@ -400,13 +406,19 @@ An individual who is registered may—
 - (a) give financial advice in relation to a category 1 product of which the QFE is the issuer; or
 - (b) make an investment transaction in relation to a category 1 product of which the QFE is the issuer.
 
+<details><summary>Amendment history</summary>
+
+- Section 17(1): amended, on 28 July 2009, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/24-financial-advisers-amendment-act-2009.md) of the Financial Advisers Amendment Act 2009 (2009 No 24).
+
+</details>
+
 ### Provisions relating to employer or principal of financial adviser
 
 <a id="DLM1584654"></a>
 
 #### 18 Employer or principal of financial adviser must be registered
 
-(1) This section applies where one person (**A**) employs another person (**B**) as employee or agent to perform a financial adviser service in the course of A’s business for A’s client or clients (the **financial adviser service**).
+(1) This section applies where one person (**A**) employs or engages another person (**B**) as employee or agent to perform a financial adviser service in the course of A’s business for A’s client or clients (the **financial adviser service**).
 
 (2) In any case to which this section applies,—
 
@@ -414,6 +426,12 @@ An individual who is registered may—
 - (b) B must not perform the financial adviser service if B knows or ought to know that A is not currently registered.
 
 (3) A person who contravenes subsection (2) commits an offence (*see* [section 116](#DLM1584772)).
+
+<details><summary>Amendment history</summary>
+
+- Section 18(1): amended, on 28 July 2009, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/24-financial-advisers-amendment-act-2009.md) of the Financial Advisers Amendment Act 2009 (2009 No 24).
+
+</details>
 
 <a id="DLM1629607"></a>
 
@@ -441,7 +459,7 @@ Nothing in this Act affects the rights of a person for whom a financial adviser 
 
 #### 21 What is disclosure obligation
 
-A disclosure obligation is an obligation to make disclosure under or in accordance with [sections 22](#DLM1584659) to 31.
+A disclosure obligation is an obligation to make disclosure under or in accordance with [sections 22 to 31](#DLM1584659).
 
 <a id="DLM1584659"></a>
 
@@ -509,10 +527,21 @@ Subject to [section 26](#DLM1584663), a financial adviser who performs a financi
 
 #### 26 Disclosure by qualifying financial entity
 
-(1) This section applies if a financial adviser (**A**)—
+(1) This section applies—
 
-- (a) is an employee or agent of a QFE; and
-- (b) performs a financial adviser service in relation to a category 2 product in the course of the QFE’s business (the **financial adviser service**).
+- (a) if a financial adviser (**A**)—
+  - (i) is not an authorised financial adviser; and
+  - (ii) is an employee or agent of a QFE; and
+  - (iii) performs a financial adviser service in relation to a category 2 product in the course of the QFE's business; or
+- (b) if a financial adviser (**A**)—
+  - (i) is not an authorised financial adviser; and
+  - (ii) is an employee of a QFE; and
+  - (iii) performs a financial adviser service in relation to a category 1 product of which the QFE is the issuer in the course of the QFE's business.
+
+(1A) In this section, **the financial adviser service** means a financial adviser service referred to in—
+
+- (a) subsection (1)(a)(iii); or
+- (b) subsection (1)(b)(iii).
 
 (2) In any case to which this section applies,—
 
@@ -526,6 +555,13 @@ Subject to [section 26](#DLM1584663), a financial adviser who performs a financi
 - (c) whether the QFE provides any other licensed service.
 
 (4) Regulations may prescribe the form of disclosure.
+
+<details><summary>Amendment history</summary>
+
+- Section 26(1): substituted, on 28 July 2009, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/24-financial-advisers-amendment-act-2009.md) of the Financial Advisers Amendment Act 2009 (2009 No 24).
+- Section 26(1A): inserted, on 28 July 2009, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/24-financial-advisers-amendment-act-2009.md) of the Financial Advisers Amendment Act 2009 (2009 No 24).
+
+</details>
 
 <a id="DLM1584664"></a>
 
@@ -592,7 +628,7 @@ Any advertisement advertising financial adviser services by an authorised financ
 
 #### 32 What is conduct obligation
 
-A conduct obligation is an obligation under [sections 33](#DLM1584672) to 48.
+A conduct obligation is an obligation under [sections 33 to 48](#DLM1584672).
 
 ### Conduct obligations that apply to all financial advisers
 
@@ -608,9 +644,9 @@ A financial adviser, when performing a financial adviser service, must exercise 
 
 (1) A financial adviser must not engage in conduct in relation to the performance of a financial adviser service that is misleading or deceptive or likely to mislead or deceive.
 
-(2) A person who knowingly or recklessly contravenes subsection (1) commits an offence (*see* section 118).
+(2) A person who knowingly or recklessly contravenes subsection (1) commits an offence (*see* [section 118](#DLM1584776)).
 
-1988 No 234 s 13(1)
+1988 No 234 [s 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <a id="DLM1584674"></a>
 
@@ -648,7 +684,7 @@ An authorised financial adviser must comply with the code.
 
 (2) A person who contravenes subsection (1) commits an offence (*see* [section 121](#DLM1584779)).
 
-1988 No 234 s 41S
+1988 No 234 [s 41S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <a id="DLM1584678"></a>
 
@@ -658,7 +694,7 @@ An authorised financial adviser must comply with the code.
 
 (2) A person who contravenes subsection (1) commits an offence (*see* [section 122](#DLM1584780)).
 
-2006 No 1 s 110(1)
+2006 No 1 [s 110(1)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366140)
 
 <a id="DLM1584679"></a>
 
@@ -684,7 +720,7 @@ An authorised financial adviser must comply with the code.
 
 (4) A person who contravenes any of subsections (1) to (3) commits an offence (*see* [section 124](#DLM1584782)).
 
-2006 No 1 s 112(1)
+2006 No 1 [s 112(1)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366142)
 
 <a id="DLM1584681"></a>
 
@@ -706,7 +742,7 @@ The money or other property of a client that is received or held by an authorise
 - (a) must not be used to pay the debts of any other creditor of the authorised financial adviser or of the authorised financial adviser's employer or principal; and
 - (b) must not be attached or taken in execution under the order or process of any court at the instance of another creditor of the authorised financial adviser or of the authorised financial adviser's employer or principal.
 
-2006 No 1 s 113(1)
+2006 No 1 [s 113(1)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366143)
 
 <a id="DLM1584683"></a>
 
@@ -819,7 +855,7 @@ An application to be authorised must be—
 A person (**A**) is eligible to be authorised if—
 
 - (a) the Commission is satisfied that—
-  - (i) A is registered or complies with section 13(a) and (b) of the FSP Act; and
+  - (i) A is registered or complies with [section 13(a) and (b)](97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109510) of the FSP Act; and
   - (ii) A is a person of good character; and
   - (iii) A meets the levels of competency, knowledge, and skills specified in the code for an authorised financial adviser; and
   - (iv) A is not debarred from applying for authorisation; and
@@ -888,7 +924,7 @@ A person (**A**) is eligible to be authorised if—
 - (a) made in the prescribed form (if any); and
 - (b) accompanied by the prescribed fee (if any).
 
-(3) Subject to subsection (4), [sections 52](#DLM1584693) to 56 apply, with any necessary modifications, to an application for renewal of authorisation.
+(3) Subject to subsection (4), [sections 52 to 56](#DLM1584693) apply, with any necessary modifications, to an application for renewal of authorisation.
 
 (4) In addition to the matters specified in [section 54](#DLM1584695), the Commission must be satisfied that the applicant for renewal has complied with the minimum professional standards for authorised financial advisers prescribed by the code.
 
@@ -907,7 +943,7 @@ A person (**A**) is eligible to be authorised if—
 - (a) has ceased to be eligible for authorisation; or
 - (b) has breached or is in breach of this Act (excluding [section 37](#DLM1584676)) or the regulations; or
 - (c) has breached or is in breach of a term or condition of his or her authorisation; or
-- (d) is the subject of a recommendation by the disciplinary committee under [section 101(3)(a)](#DLM1584755), (b), or (c); or
+- (d) is the subject of a recommendation by the disciplinary committee under [section 101(3)(a), (b), or (c)](#DLM1584755); or
 - (e) has failed to pay a fee or levy as required by this Act or the regulations.
 
 (2) In any case to which this section applies, the Commission may, after following the procedure set out in [section 60](#DLM1584702) and subject to subsection (3),—
@@ -1054,7 +1090,7 @@ An entity is eligible for QFE status if the Commission is satisfied that—
 - (a) made in the prescribed form (if any); and
 - (b) accompanied by the prescribed fee (if any).
 
-(3) [Sections 64](#DLM1584707) to 68 apply, with any necessary modifications, to an application for renewal of QFE status.
+(3) [Sections 64 to 68](#DLM1584707) apply, with any necessary modifications, to an application for renewal of QFE status.
 
 (4) If an application for renewal of QFE status has been made but not determined before the date on which the QFE status is due to expire, the QFE status continues until the application is determined.
 
@@ -1135,7 +1171,24 @@ The Commission must not take any of the actions specified in [section 71(2)](#DL
 
 #### 75 Exemption from liability for employee or agent of QFE
 
-A financial adviser who performs a financial adviser service in relation to a category 2 product in his or her capacity as an employee or agent of a QFE is exempt from any liability under this Act for contravention of a financial adviser obligation.
+(1) This section applies to—
+
+- (a) a financial adviser who—
+  - (i) is not an authorised financial adviser; and
+  - (ii) is an employee or agent of a QFE; and
+  - (iii) performs a financial adviser service in relation to a category 2 product in the course of the QFE's business; and
+- (b) a financial adviser who—
+  - (i) is not an authorised financial adviser; and
+  - (ii) is an employee of a QFE; and
+  - (iii) performs a financial adviser service in relation to a category 1 product of which the QFE is the issuer in the course of the QFE's business.
+
+(2) A financial adviser to whom this section applies is exempt from liability under this Act for contravention of a financial adviser obligation.
+
+<details><summary>Amendment history</summary>
+
+- Section 75: substituted, on 28 July 2009, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/24-financial-advisers-amendment-act-2009.md) of the Financial Advisers Amendment Act 2009 (2009 No 24).
+
+</details>
 
 ### QFE’s obligations
 
@@ -1226,7 +1279,7 @@ A financial adviser who performs a financial adviser service in relation to a ca
 - (b) subsection (4) applies despite [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978; and
 - (c) subsections (4) and (5) do not limit [section 29](../2004/115-crown-entities-act-2004.md#DLM329955) of the Crown Entities Act 2004.
 
-2001 No 103 s 9
+2001 No 103 [s 9](../2001/103-telecommunications-act-2001.md#DLM125747)
 
 <a id="DLM1584729"></a>
 
@@ -1293,7 +1346,7 @@ The functions of the code committee are—
 
 (6) Except as provided in this section and in any regulations made under this Act, the code committee may regulate its own procedure.
 
-2006 No 60 s 56
+2006 No 60 [s 56](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390885)
 
 <a id="DLM1629611"></a>
 
@@ -1345,9 +1398,15 @@ The functions of the code committee are—
 - (b) the code committee has complied with its obligations under [section 87(2)](#DLM1584737); and
 - (c) the draft code is consistent with this Act.
 
-(3) A failure by the code committee to comply with its obligations under [subsection 87(2)](#DLM1584737) does not affect the validity of the code.
+(3) A failure by the code committee to comply with its obligations under [section 87(2)](#DLM1584737) does not affect the validity of the code.
 
 (4) This section is subject to [section 89](#DLM1584739).
+
+<details><summary>Amendment history</summary>
+
+- Section 88(3): amended, on 28 July 2009, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/24-financial-advisers-amendment-act-2009.md) of the Financial Advisers Amendment Act 2009 (2009 No 24).
+
+</details>
 
 <a id="DLM1584739"></a>
 
@@ -1409,7 +1468,7 @@ The Minister must approve the draft code within 90 days of receiving the draft c
 
 (2) The date on which the code comes into force must not be less than 28 days after the date of notification in the *Gazette*.
 
-(3) The code is a regulation for the purposes of the Regulations (Disallowance) Act 1989.
+(3) The code is a regulation for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
 ### Changes to code
 
@@ -1423,7 +1482,7 @@ The Minister must approve the draft code within 90 days of receiving the draft c
 - (b) the Commissioner; or
 - (c) the Minister.
 
-(2) The procedure for changing the code is the same as the procedure set out in [sections 87](#DLM1584737) to 94 for the preparation and approval of the draft code.
+(2) The procedure for changing the code is the same as the procedure set out in [sections 87 to 94](#DLM1584737) for the preparation and approval of the draft code.
 
 <a id="DLM1584747"></a>
 
@@ -1449,10 +1508,16 @@ The Minister must approve the draft code within 90 days of receiving the draft c
 - (b) the Commission's regulatory priorities as reflected in its statement of intent; and
 - (c) the Commission's available resources.
 
-(2) The Commission need not investigate a complaint if is satisfied that—
+(2) The Commission need not investigate a complaint if it is satisfied that—
 
 - (a) the complaint is vexatious; or
 - (b) the complaint is not sufficiently serious to warrant investigation.
+
+<details><summary>Amendment history</summary>
+
+- Section 97(2): amended, on 28 July 2009, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/24-financial-advisers-amendment-act-2009.md) of the Financial Advisers Amendment Act 2009 (2009 No 24).
+
+</details>
 
 ### Complaint about authorised financial adviser
 
@@ -1472,11 +1537,17 @@ If the Commission refers a complaint about an authorised financial adviser to th
 
 #### 100 Content of disciplinary committee's notice of complaint
 
-The Commission’s notice of complaint to the financial adviser concerned (**A**) must—
+The disciplinary committee's notice of complaint to the financial adviser concerned (**A**) must—
 
 - (a) state that the disciplinary committee considers that there is reason to believe that A may have breached the code; and
 - (b) contain the particulars that are reasonably necessary to clearly inform A of the nature of the contravention; and
 - (c) specify a date, which must not be sooner than 20 working days after the date of service of the notice, on which the disciplinary committee intends to hear the matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 100: amended, on 28 July 2009, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/24-financial-advisers-amendment-act-2009.md) of the Financial Advisers Amendment Act 2009 (2009 No 24).
+
+</details>
 
 <a id="DLM1584755"></a>
 
@@ -1531,7 +1602,7 @@ The Minister must establish a disciplinary committee.
 The functions of the disciplinary committee are to—
 
 - (a) conduct disciplinary proceedings arising out of complaints regarding authorised financial advisers referred to it by the Commission; and
-- (b) take any of the actions referred to in [section 101(3)](#DLM1584755)as a result of disciplinary proceedings.
+- (b) take any of the actions referred to in [section 101(3)](#DLM1584755) as a result of disciplinary proceedings.
 
 <a id="DLM1584760"></a>
 
@@ -1567,7 +1638,7 @@ The functions of the disciplinary committee are to—
 
 (5) Except as provided for in this Act and in any regulations made under this Act, the disciplinary committee may regulate its own procedure.
 
-2006 No 60 s 56
+2006 No 60 [s 56](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390885)
 
 <a id="DLM1584762"></a>
 
@@ -1580,7 +1651,7 @@ The functions of the disciplinary committee are to—
 
 (2) A hearing before the disciplinary committee in a disciplinary proceeding is a judicial proceeding for the purposes of [sections 108](../1961/43-crimes-act-1961.md#DLM328793) and [109](../1961/43-crimes-act-1961.md#DLM328796) of the Crimes Act 1961.
 
-2005 No 38 s 30
+2005 No 38 [s 30](../2005/38-registered-architects-act-2005.md#DLM344029)
 
 <a id="DLM1584763"></a>
 
@@ -1593,7 +1664,7 @@ The functions of the disciplinary committee are to—
 - (a) the evidence of the witness is or may be material to the hearing of a disciplinary matter by the disciplinary committee; and
 - (b) it is necessary or desirable that the summons be issued to compel the attendance of the witness at the hearing.
 
-2005 No 38 s 31
+2005 No 38 [s 31](../2005/38-registered-architects-act-2005.md#DLM344030)
 
 <a id="DLM1584764"></a>
 
@@ -1614,7 +1685,7 @@ The functions of the disciplinary committee are to—
 
 (3) The disciplinary committee may require that any documents, things, or information produced under this section be verified by oath, statutory declaration, or otherwise.
 
-2005 No 38 s 32
+2005 No 38 [s 32](../2005/38-registered-architects-act-2005.md#DLM344031)
 
 <a id="DLM1584765"></a>
 
@@ -1632,17 +1703,17 @@ The functions of the disciplinary committee are to—
 
 (3) A summons that is posted is treated as having been served when it would have been delivered in the ordinary course of post.
 
-2005 No 38 s 33
+2005 No 38 [s 33](../2005/38-registered-architects-act-2005.md#DLM344032)
 
 <a id="DLM1584766"></a>
 
 #### 111 Witnesses' fees, allowances, and expenses
 
-(1) A witness appearing before the disciplinary committee under a summons is entitled to be paid witnesses' fees, allowances, and expenses in accordance with the scales prescribed by regulations under the Summary Proceedings Act 1957.
+(1) A witness appearing before the disciplinary committee under a summons is entitled to be paid witnesses' fees, allowances, and expenses in accordance with the scales prescribed by regulations under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
 
 (2) The person requiring attendance of the witness must pay or tender to the witness the fees, allowances, and expenses at the time the summons is served or at some other reasonable time before the hearing.
 
-2005 No 38 s 34
+2005 No 38 [s 34](../2005/38-registered-architects-act-2005.md#DLM344033)
 
 <a id="DLM1584767"></a>
 
@@ -1655,7 +1726,7 @@ The functions of the disciplinary committee are to—
 
 (2) Every counsel appearing before the disciplinary committee in relation to a disciplinary matter has the same privileges and immunities as counsel in a court.
 
-2005 No 38 s 36
+2005 No 38 [s 36](../2005/38-registered-architects-act-2005.md#DLM344035)
 
 <a id="DLM1629614"></a>
 
@@ -1673,7 +1744,7 @@ The functions of the disciplinary committee are to—
 
 #### 114 Offence of performing financial adviser service without being registered
 
-(1) A person who performs a financial adviser service without being registered commits an offence and is liable on summary conviction,—
+(1) A person who, without being registered, performs a financial adviser service that under this Act only a registered financial adviser may perform commits an offence and is liable on summary conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000:
 - (b) in the case of an entity, to a fine not exceeding $10,000.
@@ -1684,7 +1755,13 @@ The functions of the disciplinary committee are to—
 - (b) A performs the financial adviser service as the employee or agent of a former QFE and A does not know, and ought not reasonably to know, that the former QFE has ceased to be a QFE; or
 - (c) the financial adviser service is performed by A's employee or agent, and the employee or agent is registered.
 
-(3) A person who performs a financial adviser service without being registered does not commit an offence under section 11(2) of the FSP Act.
+(3) A person who performs a financial adviser service without being registered does not commit an offence under [section 11(2)](97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109507) of the FSP Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 114(1): amended, on 28 July 2009, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/24-financial-advisers-amendment-act-2009.md) of the Financial Advisers Amendment Act 2009 (2009 No 24).
+
+</details>
 
 <a id="DLM1584771"></a>
 
@@ -1762,7 +1839,7 @@ A person who contravenes [section 40(1)](#DLM1584679) commits an offence and is 
 
 #### 124 Offence in relation to records of client’s money or property
 
-A person who contravenes any of [section 41(1)](#DLM1584680) to (3) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+A person who contravenes any of [section 41(1) to (3)](#DLM1584680) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
 
 <a id="DLM1584783"></a>
 
@@ -1870,7 +1947,7 @@ A person who fails to comply with a direction of the Commission given under [sec
 
 (3) A person must not be convicted of an offence under this section if witnesses' fees, allowances, and expenses to which the person is entitled under [section 111](#DLM1584766) have not been paid or tendered to him or her.
 
-2005 No 38 s 35
+2005 No 38 [s 35](../2005/38-registered-architects-act-2005.md#DLM344034)
 
 <a id="DLM1584797"></a>
 
@@ -1886,17 +1963,23 @@ A person who fails to comply with a direction of the Commission given under [sec
 
 - (a) the Commission to—
   - (i) decline authorisation under [section 55(4)](#DLM1584696); or
-  - (ii) decline QFE status under [section 67(4)](#DLM1584710): or
+  - (ii) decline QFE status under [section 67(4)](#DLM1584710); or
   - (iii) take any action referred to in [section 59(2)](#DLM1584701) or [71(2)](#DLM1584715); or
   - (iv) give a direction under [section 61](#DLM1584703) or [73](#DLM1584717); or
-- (b) the disciplinary committee to take any action referred to in [section 101(3)](#DLM1584755) or (5).
+- (b) the disciplinary committee to take any action referred to in [section 101(3) or (5)](#DLM1584755).
 
 (2) An appeal—
 
 - (a) must be brought to the District Court by way of notice of appeal in accordance with the rules of court; and
 - (b) must be lodged within 20 working days after notice of the decision is communicated to the appellant, or within any further time a District Court Judge allows on application made before or after the period expires.
 
-2005 No 38 s 38
+2005 No 38 [s 38](../2005/38-registered-architects-act-2005.md#DLM344038)
+
+<details><summary>Amendment history</summary>
+
+- Section 138(1)(a)(ii): amended, on 28 July 2009, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/24-financial-advisers-amendment-act-2009.md) of the Financial Advisers Amendment Act 2009 (2009 No 24).
+
+</details>
 
 <a id="DLM1584800"></a>
 
@@ -1904,7 +1987,7 @@ A person who fails to comply with a direction of the Commission given under [sec
 
 When notifying a person under this Act of any decision against which [section 138](#DLM1584799) gives him or her a right of appeal, the Commission or the disciplinary committee must also notify the person in writing of the right of appeal and the time within which an appeal must be lodged.
 
-2005 No 38 s 39
+2005 No 38 [s 39](../2005/38-registered-architects-act-2005.md#DLM344039)
 
 <a id="DLM1584801"></a>
 
@@ -1912,7 +1995,7 @@ When notifying a person under this Act of any decision against which [section 13
 
 A decision against which an appeal is lodged under this Part continues in force unless the District Court orders otherwise.
 
-2005 No 38 s 40
+2005 No 38 [s 40](../2005/38-registered-architects-act-2005.md#DLM344040)
 
 <a id="DLM1584802"></a>
 
@@ -1932,7 +2015,7 @@ A decision against which an appeal is lodged under this Part continues in force 
 - (a) any part of a decision not appealed against; or
 - (b) any decision not appealed against at all.
 
-2005 No 38 s 41
+2005 No 38 [s 41](../2005/38-registered-architects-act-2005.md#DLM344041)
 
 <a id="DLM1584803"></a>
 
@@ -1940,7 +2023,7 @@ A decision against which an appeal is lodged under this Part continues in force 
 
 Except as provided in [section 146](#DLM1584807), the decision of the District Court on an appeal under this Part is final.
 
-2005 No 38 s 42
+2005 No 38 [s 42](../2005/38-registered-architects-act-2005.md#DLM344042)
 
 <a id="DLM1584804"></a>
 
@@ -1960,7 +2043,7 @@ Except as provided in [section 146](#DLM1584807), the decision of the District C
   - (i) take the court's reasons into account; and
   - (ii) give effect to the court's directions.
 
-2005 No 38 s 43
+2005 No 38 [s 43](../2005/38-registered-architects-act-2005.md#DLM344043)
 
 <a id="DLM1584805"></a>
 
@@ -1968,7 +2051,7 @@ Except as provided in [section 146](#DLM1584807), the decision of the District C
 
 On an appeal under this Part, the District Court may order any party to the appeal to pay to any other party to the appeal any or all of the costs incurred by the other party in respect of the appeal.
 
-2005 No 38 s 44
+2005 No 38 [s 44](../2005/38-registered-architects-act-2005.md#DLM344044)
 
 <a id="DLM1584806"></a>
 
@@ -1981,7 +2064,7 @@ On an appeal under this Part, the District Court may order any party to the appe
 - (a) the interests of any person (including, without limitation, the privacy of any complainant); and
 - (b) the public interest.
 
-2005 No 38 s 45(1), (2)
+2005 No 38 [s 45(1), (2)](../2005/38-registered-architects-act-2005.md#DLM344045)
 
 <a id="DLM1584807"></a>
 
@@ -1998,7 +2081,7 @@ On an appeal under this Part, the District Court may order any party to the appe
 
 (4) Subsection (3) overrides subsection (2).
 
-2005 No 38 s 46
+2005 No 38 [s 46](../2005/38-registered-architects-act-2005.md#DLM344046)
 
 ### Securities Commission: general powers
 
@@ -2006,11 +2089,11 @@ On an appeal under this Part, the District Court may order any party to the appe
 
 #### 147 Commission may exercise powers under Securities Act 1978
 
-(1) The Commission may exercise any of its powers under the Securities Act 1978 in performing its functions under this Act.
+(1) The Commission may exercise any of its powers under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) in performing its functions under this Act.
 
-(2) [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 applies to the exercise by the Commission of any of its powers under the Securities Act 1978 in the performance of its functions under this Act.
+(2) [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 applies to the exercise by the Commission of any of its powers under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) in the performance of its functions under this Act.
 
-1988 No 234 s 44
+1988 No 234 [s 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 ### Exemptions
 
@@ -2033,7 +2116,7 @@ On an appeal under this Part, the District Court may order any party to the appe
 
 (2) However, the Commission may defer notifying or not notify the reasons for granting an exemption if the Commission is satisfied that it is proper to do so on the ground of commercial confidentiality.
 
-1988 No 234 s 48A
+1988 No 234 [s 48A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <a id="DLM1584813"></a>
 
@@ -2043,7 +2126,7 @@ On an appeal under this Part, the District Court may order any party to the appe
 
 (2) The Commission may revoke the exemption by notice in the *Gazette*.
 
-1988 No 234 s 48B
+1988 No 234 [s 48B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 ### Information sharing
 
@@ -2066,12 +2149,12 @@ On an appeal under this Part, the District Court may order any party to the appe
 - (b) the Commerce Commission:
 - (c) the New Zealand Police:
 - (d) an approved dispute resolution scheme:
-- (e) a licensing authority listed in Schedule 2 of the FSP Act:
+- (e) a licensing authority listed in [Schedule 2](97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1585437) of the FSP Act:
 - (f) an overseas regulator.
 
 (5) The Commission may impose any conditions in relation to communicating information to an agency to which this section applies, including (without limitation) conditions relating to—
 
-- (a) maintaining the confidentiality of the information (in particular, information that is personal information within the meaning of the Privacy Act 1993):
+- (a) maintaining the confidentiality of the information (in particular, information that is personal information within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)):
 - (b) the storing of, use of, or access to the information:
 - (c) the copying, returning, or disposing of the information:
 - (d) payment of the costs incurred by the Commission in communicating the information.
@@ -2108,13 +2191,13 @@ On an appeal under this Part, the District Court may order any party to the appe
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister in accordance with subsections (3) and (4), make regulations—
 
 - (a) defining the meaning of **call debt security** (*see* [section 5](#DLM1584508)):
-- (b) specifying a product as a category 1 product (*see* section 5):
-- (c) specifying a product as a category 2 product (*see* section 5):
-- (d) prescribing an entity for the purposes of the definition of trust account (*see* section 5):
+- (b) specifying a product as a category 1 product (*see* [section 5](#DLM1584797)):
+- (c) specifying a product as a category 2 product (*see* [section 5](#DLM1584797)):
+- (d) prescribing an entity for the purposes of the definition of trust account (*see* [section 5](#DLM1584797)):
 - (e) for the purpose of determining when a person does not perform a financial adviser service under[section 12](#DLM1584647), specifying a person or class of persons and the circumstances in which they do not perform a financial adviser service:
 - (f) prescribing the information that must be disclosed by an authorised financial adviser and the form of an authorised financial adviser’s disclosure statement (*see* [sections 23(2)](#DLM1584660) and [24(3)](#DLM1584661)):
-- (g) prescribing the information that must be disclosed by a financial adviser performing a financial adviser service in relation to a category 2 product and the form of disclosure (*see* [section 25(2)](#DLM1584662) and (3)):
-- (h) prescribing the information that must be disclosed by a QFE and the form of disclosure (*see* [section 26(2)(a)](#DLM1584663) and (4)):
+- (g) prescribing the information that must be disclosed by a financial adviser performing a financial adviser service in relation to a category 2 product and the form of disclosure (*see* [section 25(2) and (3)](#DLM1584662)):
+- (h) prescribing the information that must be disclosed by a QFE and the form of disclosure (*see* [section 26(2)(a) and (4)](#DLM1584663)):
 - (i) prescribing when, and subject to what terms and conditions, disclosure may be made in a joint disclosure document, and prescribing the form of a joint disclosure statement (*see* [section 31(3)](#DLM1584668)):
 - (j) prescribing the form of an application for authorisation (*see* [section 53(a)](#DLM1584694)):
 - (k) prescribing the form of an application for the grant of QFE status (*see* [section 65(a)](#DLM1584708)):
@@ -2151,13 +2234,19 @@ On an appeal under this Part, the District Court may order any party to the appe
 
 The provisions of this Act have effect no matter what any agreement may say.
 
-1988 No 234 s 41V
+1988 No 234 [s 41V](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <a id="DLM1584825"></a>
 
 #### 157 Territorial scope
 
-This Act applies to a financial adviser service performed in New Zealand by a person in New Zealand, regardless of where the person performing the financial adviser service is resident, is incorporated, or carries on business.
+This Act applies to a financial adviser service performed in New Zealand, regardless of where the person performing the financial adviser service is resident, is incorporated, or carries on business.
+
+<details><summary>Amendment history</summary>
+
+- Section 157: amended, on 28 July 2009, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/24-financial-advisers-amendment-act-2009.md) of the Financial Advisers Amendment Act 2009 (2009 No 24).
+
+</details>
 
 <a id="DLM1584826"></a>
 
@@ -2165,7 +2254,7 @@ This Act applies to a financial adviser service performed in New Zealand by a pe
 
 The breach of a term or condition of an exemption provided by regulations made under this Act or by notice under [section 148](#DLM1584811) is a breach of the obligation to which the exemption applies.
 
-1988 No 234 s 49E
+1988 No 234 [s 49E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <a id="DLM1584827"></a>
 
@@ -2173,7 +2262,7 @@ The breach of a term or condition of an exemption provided by regulations made u
 
 Without limiting [section 148](#DLM1584811), an exemption made under section 148 may extend, to all, or classes of, person, transaction, or other matters in relation to specified overseas jurisdictions.
 
-1988 No 234 s 41V
+1988 No 234 [s 41V](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <a id="DLM1584828"></a>
 
@@ -2183,7 +2272,7 @@ Without limiting [section 148](#DLM1584811), an exemption made under section 148
 
 (2) Subsection (1) applies despite [section 14](../1957/87-summary-proceedings-act-1957.md#DLM311191) of, or anything else to the contrary in, the Summary Proceedings Act 1957.
 
-1988 No 234 s 43U
+1988 No 234 [s 43U](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
 <a id="DLM1584829"></a>
 
@@ -2200,11 +2289,29 @@ Without limiting [section 148](#DLM1584811), an exemption made under section 148
 
 ### Other legislation affected
 
+<a id="DLM2247246"></a>
+
+#### 161A Financial Service Providers (Registration and Dispute Resolution) Act 2008 amended
+
+(1) This section amends the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400).
+
+(2) [Section 7(2)(m)](97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109501) is amended by adding “, except to the extent that an individual may be required to be registered in order to perform a financial adviser service under the Financial Advisers Act 2008”.
+
+OIC
+
+[Financial Service Providers (Registration and Dispute Resolution) Act 2008](97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
+
+<details><summary>Amendment history</summary>
+
+- Section 161A: inserted, on 28 July 2009, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/24-financial-advisers-amendment-act-2009.md) of the Financial Advisers Amendment Act 2009 (2009 No 24).
+
+</details>
+
 <a id="DLM1584831"></a>
 
 #### 162 KiwiSaver Act 2006 amended
 
-(1) This section amends the KiwiSaver Act 2006.
+(1) This section amends the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371).
 
 (2) The heading to [section 206](../2006/40-kiwisaver-act-2006.md#DLM379446) is amended by omitting “**investment advice**” and substituting “**financial adviser service**”.
 
@@ -2218,7 +2325,7 @@ OIC
 
 #### 163 Securities Act 1978 amended
 
-(1) This section amends the Securities Act 1978.
+(1) This section amends the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).
 
 (2) [Section 10(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) is amended by inserting “financial advisers,” after “securities,” in the first place where it appears.
 
@@ -2246,7 +2353,7 @@ OIC
 
 #### 164 Securities Markets Act 1988 amended
 
-(1) This section amends the Securities Markets Act 1988.
+(1) This section amends the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md).
 
 (2) [Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) is amended by repealing the following definitions: **advertisement**, **advice advertisement**, **broker advertisement**, **investment advice** and **advice**, **investment adviser** and **adviser**, **investment advisers' disclosure obligations** and **investment advisers’ obligations**, **investment broker** and **broker**, **investment brokers’ disclosure obligations** and **investment brokers’ obligations**, **investment brokers' service**,  **investment money** and **money**, and **investment property** and **property**.
 
@@ -2254,11 +2361,9 @@ OIC
 
 (4) [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) is repealed.
 
-(5) Sections [42B(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [42D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [42E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [42G(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [42N(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [42P(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [42S(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [42T(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [42ZC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [42ZD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [43D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [43E(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), 43E(3)(a) and (b), and [43K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) to 43N are repealed.
+(5) [Sections 42B(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [42D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [42E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [42G(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [42N(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [42P(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [42S(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [42T(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [42ZC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [42ZD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [43D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), [43E(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), 43E(3)(a) and (b), and [43K to 43N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) are repealed.
 
-(6) [Section 42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) is repealed and the following subsection substituted:
-
-> (2) However, the Court must not make a declaration of contravention or a pecuniary penalty order under this section for a contravention of section 13 (general dealing misconduct prohibition).
+(6) *\[Repealed\]*
 
 (7) [Sections 48(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) and [49C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) are repealed.
 
@@ -2266,11 +2371,19 @@ OIC
 
 [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
+The Securities Markets Act (New Zealand Post Limited Bonus Bonds) Exemption Notice 2009 is to expire on the day after Part 4 of the Securities Markets Act is repealed. Amends-note in that notice needs to be completed once commencement of subsection (4) is known.
+
+<details><summary>Amendment history</summary>
+
+- Section 164(6): repealed (without coming into force), on 28 July 2009, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/24-financial-advisers-amendment-act-2009.md) of the Financial Advisers Amendment Act 2009 (2009 No 24).
+
+</details>
+
 <a id="DLM1584834"></a>
 
 #### 165 Sharebrokers Act 1908 repealed
 
-The Sharebrokers Act 1908 (1908 No 176) is repealed.
+The [Sharebrokers Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/176-sharebrokers-act-1908.md) (1908 No 176) is repealed.
 
 OIC
 
@@ -2280,7 +2393,7 @@ OIC
 
 #### 166 Securities Markets (Investment Advisers and Brokers) Regulations 2007 revoked
 
-The Securities Markets (Investment Advisers and Brokers) Regulations 2007 (SR 2007/374) are revoked.
+The [Securities Markets (Investment Advisers and Brokers) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/374-securities-markets-investment-advisers-and-brokers-regulations-2007.md) (SR 2007/374) are revoked.
 
 OIC
 
@@ -2292,9 +2405,9 @@ OIC
 
 #### 167 Transitional provisions for existing offences and contravention under Securities Markets Act 1988
 
-(1) This section applies to an offence committed under, or a contravention of, the Securities Markets Act 1988 before [section 164](#DLM1584833) comes into force.
+(1) This section applies to an offence committed under, or a contravention of, the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) before [section 164](#DLM1584833) comes into force.
 
-(2) The Securities Markets Act 1988 continues to have effect as if it had not been amended by this Act for the purpose of—
+(2) The [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) continues to have effect as if it had not been amended by this Act for the purpose of—
 
 - (a) investigating an offence or contravention to which this section applies:
 - (b) commencing or completing proceedings for an offence or contravention to which this section applies:
@@ -2304,7 +2417,7 @@ OIC
 
 ### 1 General
 
-This is a reprint of the Financial Advisers Act 2008. The reprint incorporates all the amendments to the Act as at 5 December 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Financial Advisers Act 2008. The reprint incorporates all the amendments to the Act as at 28 July 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2344,5 +2457,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Financial Advisers Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/24-financial-advisers-amendment-act-2009.md) (2009 No 24)
 
 [Financial Advisers Act Commencement Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/412-financial-advisers-act-commencement-order-2008.md) (SR 2008/412)
