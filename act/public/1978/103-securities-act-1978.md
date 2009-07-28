@@ -9,9 +9,9 @@ assent: "1978-10-20"
 
 # Securities Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2009-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/103-securities-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/103-securities-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/103/en/2009-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 March 2009
+**Version as at:** 28 July 2009
 
 **Assent:** 20 October 1978
 
@@ -241,6 +241,8 @@ but does not include—
 
 </details>
 
+**delayed allotment order** means an order made by the Commission under [section 44A(2)](#DLM28858) or (3) that delays the date of allotment of a security that is offered in a simplified disclosure prospectus
+
 **Director** means—
 
 - (a) In relation to a company, any person occupying the position of a director of the company by whatever name called:
@@ -248,6 +250,14 @@ but does not include—
 - (c) In relation to a special partnership or limited partnership, any general partner:
 - (d) In relation to a body corporate or unincorporate, other than a company, partnership, or special partnership or limited partnership, any person occupying a position in the body that is comparable with that of a director of a company:
 - (e) In relation to any other person, that person:
+
+**disclosure obligation** means—
+
+- (a) the requirements of the continuous disclosure provisions as defined in [section 19D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988; and
+- (b) any obligation that—
+  - (i) requires ongoing disclosure of information to the public or to a person who has a role in monitoring the person who disclosed the information; and
+  - (ii) is imposed by an enactment; and
+  - (iii) is specified in the regulations
 
 **Distribute** includes—
 
@@ -407,6 +417,11 @@ but does not include any such policy, or a security referred to in paragraph (b)
 
 **Offer** includes an invitation, and any proposal or invitation to make an offer; and **to offer** has a corresponding meaning
 
+**offered in a simplified disclosure prospectus** means an offer of securities to the public for subscription that is made—
+
+- (a) by or on behalf of an issuer; and
+- (b) in, or accompanied by, a simplified disclosure prospectus
+
 **overseas regulator** means a body in another country with functions corresponding to those of the Commission
 
 <details><summary>Amendment history</summary>
@@ -458,6 +473,8 @@ but does not include any such policy, or a security referred to in paragraph (b)
 - Principal officer: this definition was amended, as from 3 May 2001, pursuant to section [5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) Securities Amendment Act 2001 (2001 No 25) by inserting after the word “him” the words “or her”.
 
 </details>
+
+**prohibition order** means an order made by the Commission under [section 44AE(1)](#DLM2245925) that prohibits a person from using a simplified disclosure prospectus
 
 **Promoter**, in relation to securities offered to the public for subscription,—
 
@@ -576,6 +593,11 @@ but does not include any such policy, or a security referred to in paragraph (b)
 
 </details>
 
+**simplified disclosure prospectus** means a registered prospectus that may be used only if—
+
+- (a) the issuer is subject to a disclosure obligation; and
+- (b) the regulations provide for the use of a simplified disclosure prospectus by a person who is subject to that type of disclosure obligation
+
 **Statutory supervisor** means a person appointed as a statutory supervisor in respect of participatory securities for the purposes of, and in accordance with, this Act
 
 **Subscribe** includes purchase and contribute to, whether by way of cash or otherwise; and **subscription** and **subscriber** have corresponding meanings
@@ -691,20 +713,25 @@ and **written** has a corresponding meaning.
 - Convertible note: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section FZ 2 of the Income Tax Act 1994” for the words “section 196 of the Income Tax Act 1976”.
 - Convertible note: this definition was amended, as from 15 April 2004, by section [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31) by substituting the expression “section OB 1” for the expression “section FZ 2”.
 - Convertible note: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 2(1) **delayed allotment order**: inserted, on 28 July 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Director: this definition was substituted, as from 16 December 1982, by section 2(7) Securities Amendment Act 1982 (1982 No 147).
 - Section 2(1) **director** paragraph (b): amended, on 2 May 2008, by [section 121(3)](../2008/1-limited-partnerships-act-2008.md#DLM1183103) of the Limited Partnerships Act 2008 (2008 No 1).
 - Section 2(1) **director** paragraph (c): amended, on 2 May 2008, by [section 121(3)](../2008/1-limited-partnerships-act-2008.md#DLM1183103) of the Limited Partnerships Act 2008 (2008 No 1).
 - Section 2(1) **director** paragraph (d): amended, on 2 May 2008, by [section 121(3)](../2008/1-limited-partnerships-act-2008.md#DLM1183103) of the Limited Partnerships Act 2008 (2008 No 1).
+- Section 2(1) **disclosure obligation**: inserted, on 28 July 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 2(1) **local authority**: inserted, on 9 April 2008, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Local authority: this definition was substituted, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84). *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 - Local authority: this definition was repealed, as from 15 April 2004, by section [3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31).
+- Section 2(1) **offered in a simplified disclosure prospectus**: inserted, on 28 July 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 2(1) **portfolio investment entity**: inserted, on 1 October 2007, by [section 232](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401684) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2(1) **portfolio investment interest**: inserted, on 1 October 2007, by [section 232](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401684) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 2(1) **prohibition order**: inserted, on 28 July 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 2(1) **Registrar**: amended, on 20 September 2007, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/79-securities-amendment-act-2007.md) of the Securities Amendment Act 2007 (2007 No 79).
 - Registrar: this definition was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2(1) **relative**: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Relative: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “Income Tax Act 1994” for the words “Income Tax Act 1976”.
 - Relative: this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 2(1) **simplified disclosure prospectus**: inserted, on 28 July 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Subsection (2) was inserted, as from 16 December 1982, by section 2(12) Securities Amendment Act 1982 (1982 No 147).
 - Subsection (2) was repealed by section [3(22)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
 
@@ -846,6 +873,9 @@ whether or not any such offer is calculated to result in the securities becoming
   - (i) Relatives or close business associates of the issuer or of a director of the issuer:
   - (ii) Persons whose principal business is the investment of money or who, in the course of and for the purposes of their business, habitually invest money:
   - (iia) persons who are each required to pay a minimum subscription price of at least $500,000 for the securities before the allotment of those securities:
+  - (iib) persons who have each previously paid a minimum subscription price of at least $500,000 for securities (the **initial securities**) in a single transaction before the allotment of the initial securities, provided that—
+    - (A) the offer of the securities is made by the issuer of the initial securities; and
+    - (B) the offer of the securities is made within 18 months of the date of the first allotment of the initial securities:
   - (iii) Any other person who in all the circumstances can properly be regarded as having been selected otherwise than as a member of the public:
 - (b) An invitation to a person to enter into a bona fide underwriting or sub-underwriting agreement with respect to an offer of securities:
 - (c) *\[Repealed\]*
@@ -865,14 +895,15 @@ whether or not any such offer is calculated to result in the securities becoming
 
 shall not constitute an offer of securities to the public.
 
-(8) In calculating the subscription price payable, or paid, for securities for the purposes of subsection [(2)(a)(iia)](#DLM27271), any amount payable, or paid, must be disregarded to the extent to which it is to be paid, or was paid, out of money lent by the issuer, the offeror, or any associated person of the issuer or offeror.
+(8) In calculating the subscription price payable, or paid, for securities for the purposes of subsection [(2)(a)(iia)](#DLM27271) or (iib), any amount payable, or paid, must be disregarded to the extent to which it is to be paid, or was paid, out of money lent by the issuer, the offeror, or any associated person of the issuer or offeror.
 
-(9) The Governor-General may, by Order in Council, amend the minimum subscription price that applies under subsection [(2)(a)(iia)](#DLM27271).
+(9) The Governor-General may, by Order in Council, amend the minimum subscription price that applies under subsection [(2)(a)(iia)](#DLM27271) or (iib).
 
 <details><summary>Amendment history</summary>
 
 - Subsection (2)(a)(i) was amended, as from 15 April 2004, by section [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31) by inserting the words “or of a director of the issuer”.
 - Subsection (2)(a)(iia) was inserted, as from 15 April 2004, by section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31).
+- Section 3(2)(a)(iib): inserted, on 28 July 2009, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Subsection (2)(c) was repealed, as from 1 July 2001, by section [12(2)](../2001/30-takeovers-amendment-act-2001.md#DLM91747) Takeovers Amendment Act 2001 (2001 No 30).
 - Subsection (3) was amended, as from 3 May 2001, pursuant to section [5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) Securities Amendment Act 2001 (2001 No 25), by inserting after the word “he” the words “or she”.
 - Subsection (4) was substituted, as from 1 September 1983, by section 3(1) Securities Amendment Act 1982 (1982 No 147).
@@ -880,6 +911,22 @@ shall not constitute an offer of securities to the public.
 - Subsection (6) was repealed, as from 15 April 2004, by section [5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31).
 - Subsection (7) was inserted, as from 1 September 1983, by section 3(2) Securities Amendment Act 1982 (1982 No 147).
 - Subsections (8) and (9) were inserted, as from 15 April 2004, by section [5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31).
+- Section 3(8): amended, on 28 July 2009, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 3(9): amended, on 28 July 2009, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+
+</details>
+
+<a id="DLM2245913"></a>
+
+#### 3A Status of examples
+
+(1) An example used in this Act is only illustrative of the provisions to which it relates. It does not limit those provisions.
+
+(2) If an example and a provision to which it relates are inconsistent, the provision prevails.
+
+<details><summary>Amendment history</summary>
+
+- Section 3A: inserted, on 28 July 2009, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 
 </details>
 
@@ -920,7 +967,7 @@ shall not constitute an offer of securities to the public.
   - (i) Forms part of a contributory scheme; and
   - (ii) Does not entitle the holder to a right in respect of a specified part of the land for which a separate certificate of title can be so issued; or
 - (c) Any proprietary right to chattels (other than any such right that forms part of a contributory scheme); or
-- (d) Any share in the share capital of a flat or office owning company (as defined in section [121A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)):
+- (d) Any share in the share capital of a flat or office owning company (as defined in section [121A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)); or
 - (e) Any interest or right to participate in the capital, assets, earnings, royalties, or other property of any company, partnership, or other person whose sole undertaking is the practice, conduct, or operation of any one or more of the professions, occupations, or businesses that may in law be practised, conducted, or operated only by persons having or possessing qualifications specified in Schedule [2](#DLM30446) to this Act; or
 - (f) A mortgage of land other than a contributory mortgage; or
 - (g) *\[Repealed\]*
@@ -941,7 +988,7 @@ shall not constitute an offer of securities to the public.
 
 - (a) states that—
   - (i) the issuer is considering making an offer of securities to the public; and
-  - (ii) no money is currently being sought and that no applications for securities will be accepted or money received unless the subscriber has received an investment statement; and
+  - (ii) no money is currently being sought and that no applications for securities will be accepted or money received unless the subscriber has received an investment statement or, if the securities are to be offered in a simplified disclosure prospectus, a copy of that prospectus; and
 - (b) if the issuer wishes, states that the issuer is seeking preliminary indications of interest and, in this case, also states—
   - (i) how indications of interest may be made; and
   - (ii) that no indication of interest will involve an obligation or commitment of any kind; and
@@ -958,19 +1005,33 @@ shall not constitute an offer of securities to the public.
 
 (2CB) Nothing in Part [2](#DLM28186) (except sections [38B](#DLM28802) and [58](#DLM29406)) or the regulations applies in respect of a security if—
 
-- (a) the only persons who are able, under the terms of the offer of the security, to subscribe for the security are eligible persons; and
+- (a) the only persons in New Zealand who are able, under the terms of the offer of the security, to subscribe for the security are eligible persons; and
 - (b) the subscriber is an eligible person.
 
-(2CC) For the purposes of subsection [(2CB)](#DLM27289), a person is an **eligible person** if the person is 1 or more of the following:
+(2CBA) Nothing in [Part 2](#DLM28186) (except [sections 38B](#DLM28802) and [58](#DLM29406)) or the regulations applies in respect of a security if—
+
+- (a) the only persons in New Zealand who are able, under the terms of the offer of the security, to subscribe for the security are—
+  - (i) eligible persons; and
+  - (ii) persons who fall within 1 or more of the categories set out in subparagraphs (i) to (iii) of [section 3(2)(a)](#DLM27271); and
+- (b) the subscriber is either—
+  - (i) an eligible person; or
+  - (ii) a person who falls within 1 or more of the categories set out in subparagraphs (i) to (iii) of [section 3(2)(a)](#DLM27271).
+
+(2CC) For the purposes of subsections (2CB) and (2CBA), a person is an **eligible person** if the person is 1 or more of the following:
 
 - (a) wealthy (as defined in subsection [(2CD)](#DLM27289)):
 - (b) experienced in investing money (as defined in subsection [(2CE)](#DLM27289)):
 - (c) experienced in the industry or business to which the security relates (as defined in subsection [(2CE)](#DLM27289)).
 
-(2CD) For the purposes of subsection [(2CC)(a)](#DLM27289), a person is **wealthy** if an independent chartered accountant certifies, no more than 6 months before the offer is made, that the chartered accountant is satisfied on reasonable grounds that the person—
+(2CD) For the purposes of subsection [(2CC)(a)](#DLM27289), a person is **wealthy** if an independent chartered accountant certifies, no more than 12 months before the offer is made, that the chartered accountant is satisfied on reasonable grounds that the person—
 
 - (a) has net assets of at least $2,000,000; or
 - (b) had an annual gross income of at least $200,000 for each of the last 2 financial years.
+
+(2CDA) To avoid doubt, for the purposes of subsections (2CC)(a) and (2CD), **person** includes—
+
+- (a) the trustees of a trust acting jointly in their capacity as trustees of that trust; and
+- (b) the sole trustee of a trust acting in his, her, or its capacity as trustee of that trust.
 
 (2CE) For the purposes of subsection [(2CC)(b)](#DLM27289) and [(c)](#DLM27289), a person is **experienced** in investing money or in the industry or business to which the security relates (as the case may be) if—
 
@@ -981,7 +1042,9 @@ shall not constitute an offer of securities to the public.
   - (iv) that person's own information needs; and
   - (v) the adequacy of the information given by the person making the offer; and
 - (b) the financial service provider gives the person to whom the offer is made, before the security is allotted to the person, a written statement of the financial service provider's reasons for being satisfied as to those matters; and
-- (c) the person to whom the offer is made signs a written acknowledgment, before the security is allotted to the person, that the financial service provider has given the person neither an investment statement nor a registered prospectus relating to the security.
+- (c) the person to whom the offer is made signs a written acknowledgment, before the security is allotted to the person, that—
+  - (i) the financial service provider has given the person neither an investment statement nor a registered prospectus relating to the security; and
+  - (ii) the person understands that he, she, or it will not receive information usually provided by an issuer in respect of an offer of securities to the public including (in particular) an investment statement and a registered prospectus.
 
 (2CF) For the purposes of subsection [(2CE)](#DLM27289),—
 
@@ -1060,6 +1123,7 @@ and may in like manner vary or revoke any such exemption. Every such exemption s
 
 - Subsection (1)(a) was repealed, as from 21 December 1988, by section [43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) Securities Amendment Act 1988 (1988 No 234).
 - Subsection (1)(d) was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 5(1)(d): amended, on 28 July 2009, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Subsection (1)(g) was repealed, as from 1 September 1983, by section 5(1) Securities Amendment Act 1982 (1982 No 147).
 - Section 5(1)(h): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(h) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words “section OB 1 of the Income Tax Act 1994” for the words “section 166 of the Income Tax Act 1976”.
@@ -1081,6 +1145,13 @@ and may in like manner vary or revoke any such exemption. Every such exemption s
 - A new subsection (2C) was inserted, as from 1 July 1996, by section [181(8)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202430) Reserve Bank of New Zealand Amendment Act 1989 (1989 No 157) (as substituted by section 11 Reserve Bank of New Zealand Amendment Act 1995). *See* clause [3](../../../secondary-legislation/pco-drafted/1995/249-reserve-bank-of-new-zealand-act-commencement-order-1995.md#DLM207315) [Reserve Bank of New Zealand Commencement Order 1995](../../../secondary-legislation/pco-drafted/1995/249-reserve-bank-of-new-zealand-act-commencement-order-1995.md#DLM207309) (SR 1995/249).
 - Subsection (2C) was substituted, as from 1 October 1997, by section [6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
 - Subsections (2CA) to (2CG) were inserted, as from 15 April 2004, by section [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31).
+- Section 5(2CA)(a)(ii): amended, on 28 July 2009, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 5(2CB)(a): amended, on 28 July 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 5(2CBA): inserted, on 28 July 2009, by [section 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 5(2CC): amended, on 28 July 2009, by [section 7(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 5(2CD): amended, on 28 July 2009, by [section 7(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 5(2CDA): inserted, on 28 July 2009, by [section 7(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 5(2CE)(c): substituted, on 28 July 2009, by [section 7(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 5(2CF) **investment advice**: amended, on 29 February 2008, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/47-securities-markets-amendment-act-2006.md) of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Subsections (2D) to (2F) were inserted, as from 1 October 1997, by section [6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
 - Subsections (2E) and (2F) were repealed, as from 15 April 2004, by section [7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31).
@@ -2102,11 +2173,14 @@ The income of the Commission shall be exempt from income tax.
 - (a) If the registered prospectus refers to, but does not contain, financial statements registered under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), a copy of those financial statements; and
 - (b) A copy of any documents registered under this Act for the purpose of extending the period during which allotments may be made under the registered prospectus.
 
+(3) However, subsection (2)(a) does not apply to a simplified disclosure prospectus.
+
 <details><summary>Amendment history</summary>
 
 - Section 34 was substituted, as from 1 September 1983, by section 14 Securities Amendment Act 1982 (1982 No 147)).
 - Subsection (1)(a) was substituted, as from 28 July 1997, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/54-securities-amendment-act-no-2-1997.md) Securities Amendment Act (No 2) 1997 (1997 No 54).
 - Subsection (2) was inserted, as from 1 October 1997, by section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
+- Section 34(3): added, on 28 July 2009, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 
 </details>
 
@@ -2156,6 +2230,11 @@ An issuer must ensure that subscriptions for securities offered to the public ar
 
 (1) No allotment of a security offered to the public for subscription shall be made unless at the time of the subscription for the security there was a registered prospectus relating to the security.
 
+(1A) No allotment of a security that is offered in a simplified disclosure prospectus may be made—
+
+- (a) by a person who is subject to a prohibition order while that order is in force; or
+- (b) in contravention of [section 44AD(1)](#DLM2245924).
+
 (2) No allotment shall be made of an equity security or a participatory security or a unit in an unit trust offered to the public for subscription unless the amount stated in the registered prospectus relating thereto as the minimum amount which, in the opinion of the directors of the issuer, must be raised by the issue of the securities in order to provide for the matters specified in regulations made under this Act, is subscribed, and that amount is paid to, and received by, the issuer within 4 months after the date of the registered prospectus; and, for the purposes of this subsection—
 
 - (a) A sum shall be deemed to have been paid to, and received by, the issuer if a cheque for that sum is received in good faith by the issuer and the directors of the issuer have no reason to suspect that the cheque will not be paid:
@@ -2184,6 +2263,7 @@ Provided that a director shall not be so liable if he or she proves that the def
 <details><summary>Amendment history</summary>
 
 - Section 37 was substituted, as from 1 September 1983, by section 15 Securities Amendment Act 1982 (1982 No 147)).
+- Section 37(1A): inserted, on 28 July 2009, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Subsection (2) was amended, as from 1 October 1997, by section [14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100) by inserting the words “or a unit in an unit trust”. *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
 - Subsection (2) was amended, as from 15 April 2004, by section [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31) by omitting the words “if the allotment is the first allotment of such security to the public”.
 - Subsection (2A) was inserted, as from 15 April 2004, by section [11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31).
@@ -2289,7 +2369,10 @@ Section [37(4) to (6)](#DLM28302) does not apply to the allotment of a security 
   - (iii) any information, documents, or copies of documents required to be sent, delivered, or provided to the person in accordance with an exemption granted under section [5(5)](#DLM27289) or provided under section 5(3A) or [5A](#DLM27537), if the contravention of section [37](#DLM28302) was caused by a failure to send, deliver, or provide that information, those documents, or those copies to the person in accordance with that exemption:
   - (iv) an investment statement relating to the security, unless an exemption from section [37A(1)(a)](#DLM28351) granted or provided under section [5](#DLM27289) applies to the security or to the issuer in respect of the security (or would have applied but for a failure to comply with a condition of that exemption):
   - (v) a statement to the effect that there is a registered prospectus in relation to the security and that, at the request of the person and on payment of any prescribed fee, the issuer will send the registered prospectus to the person:
-  - (vi) a statement that describes the effect of section [363](../1993/105-companies-act-1993.md#DLM323211) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (as applied by section [66](#DLM29712)) in relation to that prospectus.
+  - (vi) a statement that describes the effect of section [363](../1993/105-companies-act-1993.md#DLM323211) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (as applied by section [66](#DLM29712)) in relation to that prospectus:
+  - (vii) if the security is offered in a simplified disclosure prospectus, a copy of that simplified disclosure prospectus.
+
+(1A) However, subsection (1)(b)(iv) and (v) do not apply to securities that are offered in a simplified disclosure prospectus.
 
 (2) Subsection [(1)(b)(v)](#DLM28325) and [(vi)](#DLM28325) does not apply if an exemption from section [37(1)](#DLM28302) granted or provided under section [5](#DLM27289) or section [5A](#DLM27537) applies to the security or to the issuer in respect of the security (or would have applied but for a failure to comply with a condition of that exemption).
 
@@ -2302,6 +2385,8 @@ Section [37(4) to (6)](#DLM28302) does not apply to the allotment of a security 
 
 - Sections 37AA to 37AL were inserted, as from 15 April 2004, by section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31).
 - Section 37AD(1)(b)(iii): amended, on 9 April 2008, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
+- Section 37AD(1)(b)(vii): added, on 28 July 2009, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 37AD(1A): inserted, on 28 July 2009, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 
 </details>
 
@@ -2604,12 +2689,19 @@ If the Court makes a relief order under section [37AH](#DLM28335) or section [37
 (1) No allotment of a security offered to the public for subscription shall be made if—
 
 - (a) The subscriber did not receive an investment statement relating to the security before subscribing for the security; or
+- (ab) in the case of a security that is offered in a simplified disclosure prospectus,—
+  - (i) the subscriber did not receive, before subscribing for the security, a copy of—
+    - (A) that simplified disclosure prospectus; and
+    - (B) every memorandum of amendments to that prospectus that is registered by the Registrar under [section 43](#DLM28836) before the time of allotment; or
+  - (ii) the Commission made a delayed allotment order in relation to that simplified disclosure prospectus and the subscriber subscribed for the security before the delayed allotment order was made; or
 - (b) At the time of allotment, the investment statement or registered prospectus relating to the security is known by the issuer of the security, or any director of the issuer, to be false or misleading in a material particular by reason of failing to refer, or give proper emphasis, to adverse circumstances (whether or not the investment statement or registered prospectus became so false or misleading as a result of a change of circumstances occurring after the date of the investment statement or registered prospectus); or
 - (c) The date of allotment would be more than,—
   - (i) Where the registered prospectus relating to the security contains or refers to a statement of financial position or interim statement of financial position in accordance with regulations and no certificate has been registered in relation to that prospectus under subsection [(1A)](#DLM28351) of this section, 9 months after the date of that statement of financial position or interim statement of financial position (whichever is the later); or
   - (ii) Where the registered prospectus relating to the security contains or refers to a statement of financial position (but not an interim statement of financial position) in accordance with regulations and a certificate has been registered in relation to that prospectus under subsection [(1A)](#DLM28351) of this section, 9 months after the date of that certificate; or
   - (iii) In any other case, 6 months after the date of the registered prospectus; or
 - (d) In the case of an equity security, debt security, or participatory security, after the allotment, the total amount of securities allotted under the registered prospectus relating to the security would (after deducting, in the case of an allotment of debt securities, the total amount of debt securities of the issuer redeemed since the date of the registered prospectus) exceed the amount specified in the registered prospectus as the maximum amount that will be so allotted.
+
+(1AA) However, subsection (1)(a) does not apply to securities that are offered in a simplified disclosure prospectus.
 
 (1A) For the purposes of subsection [(1)(c)](#DLM28351) of this section, if no interim statement of financial position is contained or referred to in a registered prospectus, an issuer may deliver to the Registrar for registration under this Act, and the Registrar shall register, a certificate that relates to the registered prospectus and that—
 
@@ -2624,7 +2716,7 @@ If the Court makes a relief order under section [37AH](#DLM28335) or section [37
 
 (2) *\[Repealed\]*
 
-(3) An allotment made in contravention of this section shall (whether or not the issuer is being in liquidation) be voidable at the instance of the subscriber by notice in writing to the issuer at any time within the prescribed period.
+(3) An allotment made in contravention of this section is (whether or not the issuer is in liquidation) voidable at the instance of the subscriber by notice in writing to the issuer at any time within the prescribed period.
 
 (4) For the purpose of subsection [(3)](#DLM28351) of this section, **prescribed period** means—
 
@@ -2648,11 +2740,14 @@ Provided that a director shall not be so liable if he or she proves that the def
 - Section 37A was inserted, as from 1 September 1983, by section 16 Securities Amendment Act 1982 (1982 No 147).
 - Subsection (1) was substituted, as from 1 October 1997, by section [15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
 - Subsection (1)(a) was amended, as from 1 October 1997, by section [4(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) Securities Amendment Act 1997 (1997 No 16) by substituting the word “an” for the word “any”.
+- Section 37A(1)(ab): inserted, on 28 July 2009, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Subsection (1)(b) was amended, as from 1 October 1997, by section [4(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) Securities Amendment Act 1997 (1997 No 16) by substituting the word “the” for the word “any”.
 - Subsection (1)(c)(i) and (ii) was amended, as from 1 October 1997, by section [4(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) Securities Amendment Act 1997 (1997 No 16) by substituting the words “statement of financial position” for the words “balance sheet” in each place where they occur.
+- Section 37A(1AA): inserted, on 28 July 2009, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Subsection (1A) was inserted, as from 1 October 1997, by section [15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
 - Subsection (1A) was amended, as from 1 October 1997, by section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) Securities Amendment Act 1997 (1997 No 16) by substituting the words “statement of financial position” for the words “balance sheet”.
 - Subsection (2) was repealed, as from 15 April 2004, by section [13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/31-securities-amendment-act-2004.md) Securities Amendment Act 2004 (2004 No 31).
+- Section 37A(3): amended, on 28 July 2009, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Subsection (3) was amended, as from 1 October 1997, by section [15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100) by substituting the words “in liquidation” for the words “wound up”. *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
 - Subsection (7) was amended, as from 1 October 1997, by section [4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/16-securities-amendment-act-1997.md) Securities Amendment Act 1997 (1997 No 16) by substituting the words “a rate prescribed from time to time by regulations made under this Act” for the words “the rate of 10 percent per annum”.
 - Subsection (7) was amended, as from 3 May 2001, pursuant to section [5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) Securities Amendment Act 2001 (2001 No 25), by inserting after the word “he” the words “or she”.
@@ -3294,6 +3389,220 @@ Every prospectus delivered to the Registrar for registration under this Act shal
 
 </details>
 
+### Delayed allotment orders and prohibition orders concerning simplified disclosure prospectuses
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 July 2009, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+
+</details>
+
+<a id="DLM28858"></a>
+
+#### 44A Commission may make delayed allotment orders
+
+(1) This section applies if the Commission is of the opinion that the issuer of a security that is offered in a simplified disclosure prospectus—
+
+- (a) has disclosed information in the prospectus that has not previously been publicly disclosed under the issuer's disclosure obligations, and that information is adverse to the issuer or the scheme and is material to the offer of the security; or
+- (b) has disclosed information under the issuer's disclosure obligations between the date of the prospectus and the allotment date, and that information is adverse to the issuer or the scheme and is material to the offer of the security; or
+- (c) has failed to comply with the issuer's disclosure obligations at any time during the previous 12 months.
+
+(2) If either subsection (1)(a) or (b) applies, the Commission may, if it considers that it is desirable in the public interest, make an order delaying the date of allotment for the securities that are offered in a simplified disclosure prospectus for a period not exceeding 14 days from the date of allotment stated in the terms of the offer.
+
+(3) If subsection (1)(c) applies, the Commission may, if it considers that it is desirable in the public interest, make an order delaying the date of allotment for the securities that are offered in a simplified disclosure prospectus until a date not exceeding the later of—
+
+- (a) 14 days after the date of allotment stated in the terms of the offer; or
+- (b) 14 days after the date on which the issuer's failure to comply with the issuer's disclosure obligations is remedied.
+
+(4) The Commission may make a delayed allotment order on the terms and conditions that the Commission thinks fit (which may include a condition that the issuer disclose or give public notice of specified information in any manner that the Commission thinks fit in the circumstances).
+
+(5) The Commission may vary a delayed allotment order in the same way as it may make the order.
+
+(6) The Commission may revoke a delayed allotment order, on the terms and conditions it thinks fit, if it is satisfied that it should not continue in force.
+
+(7) In this section, **issuer's disclosure obligations** means the disclosure obligations that an issuer is subject to and that the issuer has relied on in order to permit the issuer to use a simplified disclosure prospectus in accordance with the regulations and the definition of simplified disclosure prospectus.
+
+<details><summary>Amendment history</summary>
+
+- Section 44A: substituted, on 28 July 2009, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+
+</details>
+
+<a id="DLM2245922"></a>
+
+#### 44AB Notices and submissions concerning delayed allotment orders
+
+(1) The Commission may make a delayed allotment order only if—
+
+- (a) the Commission gives the issuer at least 3 days' written notice of the following matters before the Commission makes the delayed allotment order:
+  - (i) the paragraph of [section 44A(1)](#DLM28858) that is alleged to apply to the issuer; and
+  - (ii) the proposed terms and conditions of the delayed allotment order; and
+  - (iii) the reasons for the proposed delayed allotment order; and
+- (b) the Commission gives the issuer an opportunity to make a written submission within that notice period; and
+- (c) the Commission has regard to any written submissions made to it within that notice period.
+
+(2) If the Commission makes a delayed allotment order,—
+
+- (a) it must, immediately after the making of the order, notify the issuer of—
+  - (i) the terms and conditions of the order; and
+  - (ii) the reasons for the order; and
+- (b) it must, immediately after the making of the order, give notice on its Internet site of—
+  - (i) the terms and conditions of the order; and
+  - (ii) the reasons for the order; and
+  - (iii) the information that is adverse to the issuer or the scheme and is material to the offer of the security, or the nature of the issuer's failure to comply with the issuer's disclosure obligations; and
+  - (iv) any other information the Commission thinks relevant in the circumstances; and
+- (c) it may give public notice by any other means of the matters in paragraph (b); and
+- (d) it may notify any other person of the matters in paragraph (b).
+
+(3) If the Commission varies or revokes a delayed allotment order under [section 44A(5)](#DLM28858) or (6),—
+
+- (a) it must immediately notify the issuer of—
+  - (i) the terms and conditions of the variation or revocation; and
+  - (ii) the reasons for the variation or revocation; and
+- (b) it may give notice on its Internet site or give public notice by any other means of those matters; and
+- (c) it may notify any other person of those matters.
+
+<details><summary>Amendment history</summary>
+
+- Section 44AB: inserted, on 28 July 2009, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+
+</details>
+
+<a id="DLM2245923"></a>
+
+#### 44AC Limited notice and submissions for urgent delayed allotment orders
+
+If the Commission thinks it necessary or desirable in the public interest for a delayed allotment order to be made more urgently than [section 44AB](#DLM2245922) permits,—
+
+- (a) it may give less than 3 days' notice before it makes the order, and the notice and submissions may be oral, not written; but
+- (b) it must include in that notice the reasons for acting urgently and must otherwise comply with that section.
+
+<details><summary>Amendment history</summary>
+
+- Section 44AC: inserted, on 28 July 2009, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+
+</details>
+
+<a id="DLM2245924"></a>
+
+#### 44AD Effect of delayed allotment orders
+
+(1) No allotment of a security that is offered in a simplified disclosure prospectus to which a delayed allotment order applies may be made—
+
+- (a) in contravention of the terms or conditions of the delayed allotment order or of its revocation; or
+- (b) if a term or condition of the delayed allotment order remains unfulfilled; or
+- (c) until after the delayed allotment order expires or is revoked.
+
+(2) If a person contravenes subsection (1), [section 37(1A)(b)](#DLM28351) and (4) to (7) apply (which provide that an allotment of a security that is offered in a simplified disclosure prospectus in contravention of subsection (1) is invalid and of no effect).
+
+(3) If the Commission makes a delayed allotment order and a subscriber has subscribed for a security that is offered in a simplified disclosure prospectus to which that delayed allotment order applies before the Commission made the delayed allotment order, [section 37A(1)(ab)(ii)](#DLM28351) and (3) to (8) apply (which provide that an allotment of a security in those circumstances is voidable at the instance of the subscriber by notice in writing).
+
+**Example**
+
+**Example**
+
+Issuer A makes an offer of securities to the public for subscription in a simplified disclosure prospectus. Tom subscribes for some of those securities. After Tom has subscribed for the securities, the Commission makes a delayed allotment order that applies to the simplified disclosure prospectus. Section 37A(1)(ab)(ii) and (3) to (8) apply.
+
+In these circumstances, Issuer A's options may include the following:
+
+- (a) Issuer A may ask Tom if he wants to resubscribe for the securities. In this case, Issuer A could obtain Tom's permission to use the money that Tom paid Issuer A when he originally subscribed for the securities (**Tom's subscription money**) to resubscribe for those securities after the date on which the delayed allotment order was made. Issuer A may then allot those securities to Tom (once the delayed allotment order has expired or has been revoked) without contravening section 37A(1)(ab)(ii); or
+- (b) Issuer A could withdraw the offer or take some other similar course of action. If Issuer A withdraws the offer it must pay Tom's subscription money back to him. Tom's subscription money must be held in trust for him until it is repaid (*see* section 36A); or
+- (c) Issuer A could allot the securities to Tom (once the delayed allotment order has expired or has been revoked) without Tom having resubscribed for the securities. In this case, the allotment would be valid (*see* section 37A(5)), but it is voidable at the instance of Tom (*see* section 37A(3)) and Issuer A has committed an offence (*see* sections 37A(1)(ab)(ii) and 59(1)).
+
+Tom's options include the following:
+
+- (a) Tom may decide to leave Tom's subscription money with Issuer A and use that money to resubscribe for the securities. If Issuer A agrees to this, Issuer A may allot those securities to Tom (once the delayed allotment order has expired or has been revoked) without contravening section 37A(1)(ab)(ii); or
+- (b) Tom may require Issuer A to pay Tom's subscription money back to him. Tom's subscription money must be held in trust for him until it is repaid (*see* section 36A); or
+- (c) Tom may decide to take no action at all. In this case, if Issuer A allots the securities to Tom (once the delayed allotment order has expired or has been revoked), the allotment would be valid (*see* section 37A(5)), but it is voidable at the instance of Tom (*see* section 37A(3)) and Issuer A has committed an offence (*see* sections 37A(1)(ab)(ii) and 59(1)). If Issuer A does not allot the securities to Tom, Issuer A must pay Tom's subscription money back to him (*see* section 36A).
+
+Regardless of which option is taken by Issuer A or Tom, if Issuer A allots securities to Tom in contravention of section 44AD(1) (for example, by allotting the securities to Tom before the delayed allotment order has expired or has been revoked), that allotment is invalid and of no effect (*see* sections 44AD(1), (2), and (4) and 37(1A)(b) and (4) to (7)) and Issuer A has committed offences (*see* sections 59(1) and 60(2)).
+
+(4) Subsections (1) and (2) override subsection (3).
+
+(5) This section applies despite anything in the terms of the offer.
+
+<details><summary>Amendment history</summary>
+
+- Section 44AD: inserted, on 28 July 2009, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+
+</details>
+
+<a id="DLM2245925"></a>
+
+#### 44AE Commission may make prohibition orders
+
+(1) If the Commission is satisfied that a person (**person A**) who is subject to a disclosure obligation has failed to comply with that obligation at any time during the previous 12 months, the Commission may, if it considers that it is desirable in the public interest, make an order prohibiting person A from using a simplified disclosure prospectus for a period not exceeding 24 months.
+
+(2) The Commission may make a prohibition order on the terms and conditions that the Commission thinks fit.
+
+(3) The Commission may vary a prohibition order in the same way as it may make the order.
+
+(4) The Commission may, either of its own volition or on the application of the person concerned, revoke or suspend a prohibition order, on the terms and conditions it thinks fit, if it is satisfied that it should not continue in force.
+
+<details><summary>Amendment history</summary>
+
+- Section 44AE: inserted, on 28 July 2009, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+
+</details>
+
+<a id="DLM2245927"></a>
+
+#### 44AF Notices and submissions concerning prohibition orders
+
+(1) The Commission may make a prohibition order only if—
+
+- (a) the Commission gives the person concerned (**person A**) at least 14 days' written notice of the following matters before the Commission makes the prohibition order:
+  - (i) the nature of person A's failure to comply with his, her, or its disclosure obligations; and
+  - (ii) the proposed terms and conditions of the prohibition order; and
+  - (iii) the reasons for the proposed prohibition order; and
+- (b) the Commission gives person A an opportunity to make a written submission within that notice period; and
+- (c) the Commission has regard to any written submissions made to it within that notice period.
+
+(2) If the Commission makes a prohibition order,—
+
+- (a) it must, immediately after the making of the order, notify person A of—
+  - (i) the terms and conditions of the order; and
+  - (ii) the reasons for the order; and
+- (b) it must, immediately after the making of the order, give notice on its Internet site of—
+  - (i) the terms and conditions of the order; and
+  - (ii) the reasons for the order; and
+  - (iii) the nature of person A's failure to comply with his, her, or its disclosure obligations; and
+  - (iv) any other information the Commission thinks relevant in the circumstances; and
+- (c) it may give public notice by any other means of the matters in paragraph (b); and
+- (d) it may notify any other person of the matters in paragraph (b).
+
+(3) If the Commission varies, revokes, or suspends a prohibition order under [section 44AE(3)](#DLM2245925) or (4),—
+
+- (a) it must immediately notify person A of—
+  - (i) the terms and conditions of the variation, revocation, or suspension; and
+  - (ii) the reasons for the variation, revocation, or suspension; and
+- (b) it may give notice on its Internet site or give public notice by any other means of those matters; and
+- (c) it may notify any other person of those matters.
+
+<details><summary>Amendment history</summary>
+
+- Section 44AF: inserted, on 28 July 2009, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+
+</details>
+
+<a id="DLM2245928"></a>
+
+#### 44AG Effect of prohibition orders
+
+If the Commission makes a prohibition order,—
+
+- (a) a person who is prohibited by that order from using a simplified disclosure prospectus must not, while the prohibition order is in force,—
+  - (i) make an offer of securities to the public in, or accompanied by, a simplified disclosure prospectus; or
+  - (ii) distribute a simplified disclosure prospectus that relates to a security; or
+  - (iii) allot securities offered in a simplified disclosure prospectus; and
+- (b) [section 37(1A)(a)](#DLM28351) and (4) to (7) apply (which provide that an allotment of a security that is offered in a simplified disclosure prospectus by a person who is subject to a prohibition order while that order is in force is invalid and of no effect).
+
+<details><summary>Amendment history</summary>
+
+- Section 44AG: inserted, on 28 July 2009, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+
+</details>
+
 ### Contributory mortgages
 
 <details><summary>Amendment history</summary>
@@ -3301,21 +3610,6 @@ Every prospectus delivered to the Registrar for registration under this Act shal
 - The heading “Contributory Mortgages” was inserted, as from 1 October 1997, by section [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
 
 </details>
-
-<a id="DLM28858"></a>
-
-#### 44A Prohibition of advertisements
-
-<details><summary>Amendment history</summary>
-
-- Sections 44A to 44D were inserted, as from 1 September 1983, by section 24 Securities Amendment Act 1982 (1982 No 147).
-- Section 44A was substituted, as from 21 December 1988, by section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) Securities Amendment Act 1988 (1988 No 234).
-- Subsection (1A) was inserted, as from 24 March 1995, by section 13(5) Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
-- Section 44A was repealed, as from 1 October 1997, by section [20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100). *See* section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) of that Act for transitional provisions relating to its application.
-
-</details>
-
-*\[Repealed\]*
 
 <a id="DLM28863"></a>
 
@@ -3434,12 +3728,12 @@ Provided that no such order shall deprive any other person of any estate or inte
 - (b) It contains any misdescription or error or any matter that is not clearly legible; or
 - (c) The prescribed registration fee is not paid.
 
-(3) Upon registration of a copy of a deed pursuant to this section, the Registrar shall forthwith give a certificate under his or her hand of that registration, and the certificate shall be conclusive evidence that the deed has been registered under this section.
+(3) Upon registration of a copy of a deed pursuant to this section, the Registrar shall forthwith give a certificate of that registration, and the certificate shall be conclusive evidence that the deed has been registered under this section.
 
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was amended, as from 3 May 2001, pursuant to section [5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) Securities Amendment Act 2001 (2001 No 25), by inserting after the word “him” the words “or her”.
-- Subsection (3) was amended, as from 3 May 2001, pursuant to section [5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) Securities Amendment Act 2001 (2001 No 25), by inserting after the word “his” the words “or her”.
+- Section 46(3): amended, on 28 July 2009, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 
 </details>
 
@@ -4640,8 +4934,8 @@ In sections [61 to 61B](#DLM29466),—
 
 (1) If in any proceedings against any person for negligence, default, breach of duty, or breach of trust in connection with—
 
-- (a) An offer to the public or allotment of securities;
-- (b) The distribution of a registered prospectus or advertisement;
+- (a) An offer to the public or allotment of securities; or
+- (b) The distribution of a registered prospectus or advertisement; or
 - (c) The management of securities offered to the public; or
 - (d) Any matter related thereto—
 
@@ -4653,7 +4947,9 @@ it appears to the Court hearing the case that the person is or may be liable in 
 
 <details><summary>Amendment history</summary>
 
+- Section 63(1)(a): amended, on 28 July 2009, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Subsection (1)(b) was substituted, as from 1 September 1983, by section 33 Securities Amendment Act 1982 (1982 No 147).
+- Section 63(1)(b): amended, on 28 July 2009, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Subsection (1) was amended, as from 3 May 2001, pursuant to section [5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) Securities Amendment Act 2001 (2001 No 25), by inserting after the word “his” the words “or her”.
 - Section 63 was amended, as from 3 May 2001, pursuant to section [5(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) Securities Amendment Act 2001 (2001 No 25), by inserting after the word “he” the words “or she”.
 - Section 63 was amended, as from 3 May 2001, pursuant to section [5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/25-securities-amendment-act-2001.md) Securities Amendment Act 2001 (2001 No 25), by inserting after every occurrence of the word “him” the words “or her”.
@@ -5555,7 +5851,7 @@ No person is excused from answering any question or providing any information or
 
 - (c) providing that statements included in, or relating to an advertisement, investment statement, or registered prospectus or to securities to which an advertisement, investment statement, or registered prospectus relates, made for the purposes of regulations under this Act shall be deemed to be statements made in the advertisement, investment statement, or registered prospectus for the purposes of [sections 55 to 65](#DLM29143) of this Act:
 - (ca) prescribing, in respect of securities offered to the public, the kinds of information that must be sent to security holders periodically or on request; and different kinds of information may be prescribed in respect of different kinds of securities:
-- (d) *\[Repealed\]*
+- (d) specifying obligations that are disclosure obligations for the purposes of this Act:
 - (e) *\[Repealed\]*
 - (f) *\[Repealed\]*
 - (g) prescribing the information and other matters that shall be included in trust deeds and deeds of participation for the purposes of this Act, and the clauses that shall be deemed to be contained in, or may be adopted by, such deeds; and different matters and clauses may be prescribed in respect of deeds relating to different kinds of securities and different classes of issuers; and, without limiting the generality of the foregoing, clauses specifying the duties and powers of trustees or statutory supervisors, as the case may be, and the obligations of issuers may be prescribed as clauses that are deemed to be contained in such deeds:
@@ -5582,6 +5878,7 @@ No person is excused from answering any question or providing any information or
 - Subsection (1)(c) was substituted, as from 16 December 1982, by section 35 Securities Amendment Act 1982 (1982 No 147).
 - Subsection (1)(c) was amended, as from 2 September 1996, by section [37(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100) by inserting, after the word “advertisement”, in each place where it occurs, the words “, investment statement,”.
 - Subsection (1)(ca) was inserted, as from 2 September 1996, by section [37(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/100-securities-amendment-act-1996.md) Securities Amendment Act 1996 (1996 No 100).
+- Section 70(1)(d): substituted, on 28 July 2009, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Subsection (1)(d) to (f) was repealed, as from 16 December 1982, by section 35 Securities Amendment Act 1982 (1982 No 147).
 - Section 70(2): amended, on 12 March 2009, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
 - Section 70(3): substituted, on 12 March 2009, by [section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/43-securities-amendment-act-2002.md) of the Securities Amendment Act 2002 (2002 No 43).
@@ -6368,13 +6665,15 @@ This Act is the Securities Amendment Act 2006.
 
 ### 1 General
 
-This is an eprint of the Securities Act 1978. It incorporates all the amendments to the Act as at 12 March 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Act 1978. It incorporates all the amendments to the Act as at 28 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Securities (Disclosure) Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/23-securities-disclosure-amendment-act-2009.md) (2009 No 23)
 
 Financial Advisers Act 2008 (2008 No 91): [section 163](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
 
