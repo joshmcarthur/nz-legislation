@@ -10,9 +10,9 @@ gazetted: "2004-09-02"
 
 # Takeovers Code (Auckland Energy Consumer Trust) Exemption Notice 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/267-takeovers-code-auckland-energy-consumer-trust-exemption-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/267-takeovers-code-auckland-energy-consumer-trust-exemption-notice-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/267-takeovers-code-auckland-energy-consumer-trust-exemption-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/267/en/2004-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/267-takeovers-code-auckland-energy-consumer-trust-exemption-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/267-takeovers-code-auckland-energy-consumer-trust-exemption-notice-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/267-takeovers-code-auckland-energy-consumer-trust-exemption-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/267/en/2009-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 September 2004
+**Version as at:** 31 July 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -58,18 +58,19 @@ Michael Joseph Buczkowski, Shale Chambers, John Gregory Collinge, Warren James K
 
 #### 4 Exemption from rule 6(1) of Code for future trustees
 
-(1) Every person who is appointed a trustee of the Auckland Energy Consumer Trust in accordance with the trust deed is exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of any increase in that person’s control percentage resulting from the appointment.
-
-(2) This clause—
-
-- (a) applies to acts or omissions occurring on or after 3 September 2004; and
-- (b) expires on 31 July 2009.
-
 2009-07-31
 
 [clause 4](#DLM281680)
 
 expiry
+
+<details><summary>Amendment history</summary>
+
+- Clause 4: expired, on 31 July 2009, by [clause 4(2)(b)](#DLM281680).
+
+</details>
+
+*\[Expired\]*
 
 Dated at Auckland this 30th day of August 2004.
 
@@ -102,7 +103,7 @@ Date of notification in *Gazette*: 2 September 2004.
 
 ### 1 General
 
-This is a reprint of the Takeovers Code (Auckland Energy Consumer Trust) Exemption Notice 2004. The reprint incorporates all the amendments to the notice as at 3 September 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Takeovers Code (Auckland Energy Consumer Trust) Exemption Notice 2004. The reprint incorporates all the amendments to the notice as at 31 July 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -142,3 +143,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Takeovers Code (Auckland Energy Consumer Trust) Exemption Notice 2004 (SR 2004/267): [clause 4(2)(b)](#DLM281680)
