@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2008-10-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2009-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 October 2008
+**Version as at:** 1 August 2009
 
 **Assent:** 24 August 2004
 
@@ -7841,6 +7841,10 @@ A provision of an agreement or instrument that purports to restrict or remove th
 
 - (j) prescribing procedures for regulating and controlling the construction, maintenance, and demolition of buildings:
 - (k) prescribing the form or content of applications, or any other documentation or information required under this Act:
+- (ka) prescribing eligibility criteria for national multiple-use approvals:
+- (kb) prescribing the period of time within which the chief executive must decide, under section 30E(1), whether to issue a national multiple-use approval:
+- (kc) defining the minor customisations that may be made to plans and specifications in relation to which a national multiple-use approval has been issued when incorporating those plans and specifications into a building consent:
+- (kd) defining the minor variations that may be made to a building consent for the purposes of section 45A:
 - (l) prescribing information to be provided to the chief executive by—
   - (i) territorial authorities and building consent authorities in relation to buildings and building work; and
   - (ii) regional authorities and owners of dams in relation to dams:
@@ -7884,12 +7888,31 @@ A provision of an agreement or instrument that purports to restrict or remove th
 
 - Section 402(1)(d)(ii): amended, on 15 March 2008, by [section 87(1)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
 - Section 402(1)(d)(iii): amended, on 15 March 2008, by [section 87(1)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
+- Section 402(1)(ka): inserted, on 1 August 2009, by [section 30](../2009/25-building-amendment-act-2009.md#DLM1524762) of the Building Amendment Act 2009 (2009 No 25).
+- Section 402(1)(kb): inserted, on 1 August 2009, by [section 30](../2009/25-building-amendment-act-2009.md#DLM1524762) of the Building Amendment Act 2009 (2009 No 25).
+- Section 402(1)(kc): inserted, on 1 August 2009, by [section 30](../2009/25-building-amendment-act-2009.md#DLM1524762) of the Building Amendment Act 2009 (2009 No 25).
+- Section 402(1)(kd): inserted, on 1 August 2009, by [section 30](../2009/25-building-amendment-act-2009.md#DLM1524762) of the Building Amendment Act 2009 (2009 No 25).
 - Section 402(1)(na): inserted, on 15 March 2008, by [section 87(2)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
 - Section 402(1)(qa): inserted, on 15 March 2008, by [section 87(3)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
 - Section 402(1)(qb): inserted, on 15 March 2008, by [section 87(3)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
 - Section 402(1)(t)(ii): repealed, on 14 April 2005, by [section 20(2)](../2005/31-building-amendment-act-2005.md#DLM340873) of the Building Amendment Act 2005 (2005 No 31).
 - Section 402(1)(ta): inserted, on 15 March 2008, by [section 87(4)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
 - Section 402(1)(w): substituted, on 15 March 2008, by [section 87(5)](../2008/4-building-amendment-act-2008.md#DLM1149869) of the Building Amendment Act 2008 (2008 No 4).
+
+</details>
+
+<a id="DLM2261315"></a>
+
+#### 402A Chief executive must review regulations made under section 402(1)(kb)
+
+The chief executive must, within 2 years after the commencement of regulations made under [section 402(1)(kb)](#DLM309069),—
+
+- (a) review the prescribed period of time within which the chief executive must decide whether to issue a national multiple-use approval; and
+- (b) prepare for the Minister a report on the findings of that review.
+
+<details><summary>Amendment history</summary>
+
+- Section 402A: inserted, on 1 August 2009, by [section 31](../2009/25-building-amendment-act-2009.md#DLM2027505) of the Building Amendment Act 2009 (2009 No 25).
 
 </details>
 
@@ -9479,7 +9502,7 @@ A territorial authority that issues a project information memorandum need not co
 
 ### 1 General
 
-This is a reprint of the Building Act 2004. The reprint incorporates all the amendments to the Act as at 16 October 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Building Act 2004. The reprint incorporates all the amendments to the Act as at 1 August 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -9519,6 +9542,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Building Amendment Act 2009](../2009/25-building-amendment-act-2009.md#DLM1524700) (2009 No 25)
 
 Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67): [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/67-affordable-housing-enabling-territorial-authorities-act-2008.md)
 
