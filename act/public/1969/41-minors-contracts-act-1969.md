@@ -9,9 +9,15 @@ assent: "1969-09-29"
 
 # Minors' Contracts Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/41-minors-contracts-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/41-minors-contracts-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/41/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/41-minors-contracts-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/41-minors-contracts-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/41/en/2009-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2009
 
 **Assent:** 29 September 1969
+
+Changes authorised by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
 This Act is administered in the Ministry of Justice.
 
@@ -345,24 +351,29 @@ Provided that where the trustee has made an application or received notice that 
 (1) A Disputes Tribunal established under the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281) shall have jurisdiction to exercise the powers conferred by any of the provisions of sections [5 to 7](#DLM392371) of this Act in any case where—
 
 - (a) The occasion for the exercise of the power arises in the course of proceedings properly before that Tribunal; and
-- (b) Subject to subsection [(3)](#DLM392611) of this section, the total amount in respect of which an order of the Tribunal is sought does not exceed $7,500.
+- (b) Subject to subsection [(3)](#DLM392611) of this section, the total amount in respect of which an order of the Tribunal is sought does not exceed $15,000.
 
 (2) Subject to subsection [(3)](#DLM392611) of this section, an order of a Disputes Tribunal under section [7](#DLM392382) of this Act shall not—
 
-- (a) Require a person to pay an amount exceeding $7,500:
-- (b) Declare a person not liable to another for an amount exceeding $7,500:
-- (c) Vest any property exceeding $7,500 in value in any person:
+- (a) Require a person to pay an amount exceeding $15,000:
+- (b) Declare a person not liable to another for an amount exceeding $15,000:
+- (c) Vest any property exceeding $15,000 in value in any person:
 - (d) Direct the transfer or assignment or delivery of possession of any such property—
 
 and an order of a Tribunal that exceeds any such restriction shall be entirely of no effect.
 
-(3) Where, in respect of any proceedings properly before a Disputes Tribunal, the jurisdiction of the Tribunal has been extended under an agreement made pursuant to section [13](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281), subsections [(1)](#DLM392611) and [(2)](#DLM392611) of this section shall be read as if every reference in those subsections to $7,500 were a reference to $12,000.
+(3) Where, in respect of any proceedings properly before a Disputes Tribunal, the jurisdiction of the Tribunal has been extended under an agreement made pursuant to section [13](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281), subsections [(1)](#DLM392611) and [(2)](#DLM392611) of this section shall be read as if every reference in those subsections to $15,000 were a reference to $20,000.
 
 <details><summary>Amendment history</summary>
 
 - The original section 14A was inserted, as from 1 November 1976, by section 45 Small Claims Tribunals Act 1976 (1976 No 35).
 - Section 14A was substituted, as from 1 March 1989, by section [81](../1988/110-disputes-tribunals-act-1988.md#DLM134166) Disputes Tribunal Act 1988 (1988 No 110).
 - Section 14A was amended, as from 3 July 1998, by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) Disputes Tribunals Amendment Act 1998 (1998 No 84) by substituting the expression “$7,500” for the expression “$3,000”. Subsection (3) was amended by section [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) of that Act by substituting the expression “$12,000” for the expression “$5,000”.
+- Section 14A(1)(b): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 14A(2)(a): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 14A(2)(b): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 14A(2)(c): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 14A(3): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 
 </details>
 
@@ -463,3 +474,19 @@ Section [19](#DLM392623)
 - This Schedule was amended, as from 19 December 1989, by section [2(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/145-infants-act-repeal-act-1989.md) Infants Act Repeal Act 1989 (1989 No 145) by omitting so much of the Schedule as relates to the Infants Act 1908.
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Minors' Contracts Act 1969. It incorporates all the amendments to the Act as at 1 August 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Disputes Tribunals Amendment Act 2009 (2009 No 22): [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616)
