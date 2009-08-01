@@ -9,19 +9,19 @@ assent: "2003-10-30"
 
 # Retirement Villages Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2009-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 August 2009
 
 **Assent:** 30 October 2003
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 2
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Ministry of Economic Development and the Ministry of Social Development.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Parliament of New Zealand enacts as follows:
+This Act is administered by the Department of Building and Housing.
 
 <a id="DLM220368"></a>
 
@@ -37,9 +37,16 @@ This Act is the Retirement Villages Act 2003.
 
 #### 2 Commencement
 
-(1) Part [2](#DLM220835), sections [38 to 47](#DLM220884), Part [4](#DLM220895), sections [94 to 100](#DLM220962), sections [107 to 110](#DLM220978), and Schedules [1 to 4](#DLM220982) come into force on a date to be appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made appointing different dates for different provisions.
+(1) [Part 2](#DLM220835), [sections 38 to 47](#DLM220884), [Part 4](#DLM220895), [sections 94 to 100](#DLM220962), [sections 107 to 110](#DLM220978), and [Schedules 1 to 4](#DLM220982) come into force on a date to be appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made appointing different dates for different provisions.
 
 (2) The rest of this Act comes into force on 1 February 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: Part 4 brought into force, on 1 October 2006, by the [Retirement Villages Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/197-retirement-villages-act-commencement-order-2006.md#DLM397489) (SR 2006/197).
+- Section 2: Part 2, sections 38–47, 94–100, 107–110, and Schedules 1–4 brought into force, on 1 May 2007, by the [Retirement Villages Act Commencement Order (No 2) 2006](../../../secondary-legislation/pco-drafted/2006/296-retirement-villages-act-commencement-order-no-2-2006.md#DLM409851) (SR 2006/296).
+
+</details>
 
 <a id="DLM220371"></a>
 
@@ -49,11 +56,11 @@ The purpose of this Act is—
 
 - (a) to protect the interests of residents and intending residents of retirement villages:
 - (b) to enable the development of retirement villages under a legal framework readily understandable by residents, intending residents, and operators:
-- (c) for the purposes in paragraphs [(a)](#DLM220371) and [(b)](#DLM220371),—
+- (c) for the purposes in paragraphs (a) and (b),—
   - (i) to promote understanding of the financial and occupancy interests of residents and intending residents of retirement villages:
   - (ii) to provide an industry-focused regulatory and monitoring regime for retirement villages in which compliance costs are minimised:
   - (iii) to provide external oversight of the conditions of entry into, and the continuing operations of, retirement villages:
-  - (iv) to introduce requirements and procedures necessary to give effect to the regulatory and monitoring regime referred to in subparagraph [(ii)](#DLM220371):
+  - (iv) to introduce requirements and procedures necessary to give effect to the regulatory and monitoring regime referred to in subparagraph (ii):
   - (v) to provide an environment of security and protection of rights for residents of retirement villages:
   - (vi) to confer on the Registrar of Retirement Villages and the Retirement Commissioner powers, functions, and duties relating to this Act.
 
@@ -69,34 +76,34 @@ This Act binds the Crown.
 
 In this Act, unless the context otherwise requires,—
 
-**advertisement** —
+**advertisement**—
 
 - (a) means any publication to the public or to any section of the public or to any individual of any words, whether written or printed, spoken, or in any electronic form, or of any pictorial representation or design or device, used to promote a retirement village,—
   - (i) that is authorised or instigated by, or on behalf of, the operator or promoter of the retirement village; or
   - (ii) that is prepared with the co-operation of, or by arrangement with, the operator or promoter of that village; and
 - (b) includes a disclosure statement
 
-**capital sum**, in relation to a residential unit, means any of the following
+**capital sum**, in relation to a residential unit, means any of the following:
 
-- (a) any lump sum or sums payable for the right to occupy the unit (other than a sum that is a bond or rent within the meaning of section [2](../1986/120-residential-tenancies-act-1986.md#DLM94283) of the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277)):
+- (a) any lump sum or sums payable for the right to occupy the unit (other than a sum that is a bond or rent within the meaning of [section 2](../1986/120-residential-tenancies-act-1986.md#DLM94283) of the Residential Tenancies Act 1986):
 - (b) any periodical payment for the right to occupy the unit that, in respect of the period for which it is payable, substantially exceeds the total of—
   - (i) the amount that would be payable as a market rent for the unit under the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) during that period if the unit were let under a tenancy to which that Act applies; and
   - (ii) the lesser of the value of any services or facilities supplied to the resident during that period or the cost to the operator of that supply during that period
 
-**code of practice** means a code of practice approved by the Minister under section [89](#DLM220956)
+**code of practice** means a code of practice approved by the Minister under [section 89](#DLM220956)
 
-**code of residents' rights** means the code of residents' right described in Schedule [4](#DLM221417)
+**code of residents' rights** means the code of residents' right described in [Schedule 4](#DLM221417)
 
-**Court** means the High Court of New Zealand
+**court** means the High Court of New Zealand
 
-**deed of supervision** —
+**deed of supervision**—
 
-- (a) means the document setting out the terms and conditions on which a statutory supervisor is appointed under section [38](#DLM220884); and
-- (b) includes a deed of participation relating to the supervision of a retirement village entered into before the commencement of section [38](#DLM220884), in accordance with the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or any regulations made under that Act
+- (a) means the document setting out the terms and conditions on which a statutory supervisor is appointed under [section 38](#DLM220884); and
+- (b) includes a deed of participation relating to the supervision of a retirement village entered into before the commencement of [section 38](#DLM220884), in accordance with the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or any regulations made under that Act
 
 **disclosure statement**, in relation to a retirement village, means a written document that—
 
-- (a) contains all the information that it is required to contain by Schedule [2](#DLM221407), any applicable code of practice, and regulations made under this Act; and
+- (a) contains all the information that it is required to contain by [Schedule 2](#DLM221407), any applicable code of practice, and regulations made under this Act; and
 - (b) states that it is a disclosure statement for the purposes of this Act
 
 **facilities**, in relation to a retirement village, means facilities of a shared or communal kind provided in the retirement village for the benefit of residents of the retirement village and includes recreational facilities and amenities
@@ -106,7 +113,7 @@ In this Act, unless the context otherwise requires,—
 - (a) who was a resident of a retirement village on or after the date on which this section comes into force; and
 - (b) whose occupation right agreement has since terminated
 
-**hospital care institution** has the meaning specified in section [58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974)
+**hospital care institution** has the meaning specified in [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001
 
 **intending resident** means a person—
 
@@ -115,7 +122,7 @@ In this Act, unless the context otherwise requires,—
   - (ii) had discussions with the operator or the operator's agent about entering into an occupation right agreement; and
 - (b) in respect of whom the operator or the operator's agent has a current address, or sufficient other contact details to enable the operator to send notices to that person
 
-**lawyer** has the meaning given to it by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006.
+**lawyer** has the meaning given to it by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
 **Minister** means the Minister of the Crown who is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
 
@@ -126,7 +133,7 @@ In this Act, unless the context otherwise requires,—
 
 **offer of occupation** means an offer made to any person to become a resident of a retirement village
 
-**operator**, in relation to a retirement village, means any person who is 1 or more of the following
+**operator**, in relation to a retirement village, means any person who is 1 or more of the following:
 
 - (a) a person who is, or will be, liable to fulfil all or any of the obligations under occupation right agreements to residents of the village:
 - (b) a holder of a security interest who is exercising effective management or control of the retirement village:
@@ -140,33 +147,29 @@ In this Act, unless the context otherwise requires,—
   - (i) acting solely in his or her professional capacity; or
   - (ii) who has ceased to have any involvement with the village
 
-**register** means the register maintained under Schedule [1](#DLM220982)
+**register** means the register maintained under [Schedule 1](#DLM220982)
 
-**registered document** means, in respect of any registered retirement village, any document registered in accordance with Schedule [1](#DLM220982)
+**registered document** means, in respect of any registered retirement village, any document registered in accordance with [Schedule 1](#DLM220982)
 
-**Registrar** means the Registrar of Retirement Villages appointed under section [87](#DLM220953)
+**Registrar** means the Registrar of Retirement Villages appointed under [section 87](#DLM220953)
 
-**resident** means any of the following
+**resident** means any of the following:
 
 - (a) a person who enters into an occupation right agreement with the operator of a retirement village:
 - (b) a person who, under an occupation right agreement, is, for the time being, entitled to occupy a residential unit within a retirement village, whether or not the agreement is made with that person or some other person:
 - (c) if the occupation right agreement so provides or with the consent of the operator of the retirement village, the spouse, civil union partner, or de facto partner of the person referred to in paragraph (b) who is occupying the residential unit with that person, or after that person's death or departure from the retirement village
 
-<details><summary>Amendment history</summary>
-
-- resident: paragraph (c) of this definition was amended, as from 26 April 2005, by section [7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words “, civil union partner, or de facto partner” for the words “or partner”.
-
-</details>
-
 **residential unit or unit** means a building, or part of a building, that is a house, flat, townhouse, unit, serviced unit or apartment (whether or not it has cooking facilities), villa, or similar dwelling erected, or currently used, primarily and principally as a unit of accommodation; and includes any land, improvements, or appurtenances belonging to the unit or usually enjoyed with it
 
-**rest home** has the meaning specified in section [58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974)
+**rest home** has the meaning specified in [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001
 
-**Retirement Commissioner** means the Retirement Commissioner appointed under the Retirement Income Act 1993 retirement village has the meaning specified in section [6](#DLM220831)
+**Retirement Commissioner** means the Retirement Commissioner appointed under the Retirement Income Act 1993
+
+**retirement village** has the meaning specified in [section 6](#DLM220831)
 
 **security interest**, in relation to a retirement village, means an interest that a person (other than as an intending resident or resident of the retirement village or a person whose occupation right agreement has terminated) has in all or any part of the retirement village as a consequence of the person holding a debt security or participatory security (within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)) over that part of the retirement village
 
-**services** means services provided at a retirement village of 1 or more of the following kinds
+**services** means services provided at a retirement village of 1 or more of the following kinds:
 
 - (a) gardening, repair, or maintenance services:
 - (b) nursing or medical services:
@@ -181,11 +184,12 @@ In this Act, unless the context otherwise requires,—
 
 **statutory manager** means a statutory manager of the operator of a retirement village appointed under the [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263)
 
-**statutory supervisor**, in relation to a retirement village, means a person appointed under section [38](#DLM220884).
+**statutory supervisor**, in relation to a retirement village, means a person appointed under [section 38](#DLM220884).
 
 <details><summary>Amendment history</summary>
 
 - Section 5 **lawyer**: substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 5 **resident** paragraph (c): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -193,7 +197,7 @@ In this Act, unless the context otherwise requires,—
 
 #### 6 Meaning of retirement village
 
-(1) In this Act, but subject to subsections [(2) to (6)](#DLM220831), retirement village means the part of any property, building, or other premises that contains 2 or more residential units that provide, or are intended to provide, residential accommodation together with services or facilities, or both, predominantly for persons in their retirement, or persons in their retirement and their spouses or partners, or both, and for which the residents pay, or agree to pay, a capital sum as consideration and regardless of whether—
+(1) In this Act, but subject to subsections (2) to (6), **retirement village** means the part of any property, building, or other premises that contains 2 or more residential units that provide, or are intended to provide, residential accommodation together with services or facilities, or both, predominantly for persons in their retirement, or persons in their retirement and their spouses or partners, or both, and for which the residents pay, or agree to pay, a capital sum as consideration and regardless of whether—
 
 - (a) a resident's right of occupation of any residential unit is provided by way of freehold or leasehold title, crosslease title, unit title, lease, licence to occupy, residential tenancy, or other form of assurance, for life or any other term; or
 - (b) the form of the consideration for that right is a lump sum payment or deduction, or a contribution or a payment in kind of any form, a periodic payment or deduction, or any combination of such payments or deductions, whether made before, during, or after occupancy; or
@@ -203,7 +207,7 @@ In this Act, unless the context otherwise requires,—
 
 (2) A retirement village includes any common areas and facilities to which residents of the retirement village have access under their occupation right agreements.
 
-(3) Despite subsections [(1)](#DLM220831) and [(2)](#DLM220831), if 1 or more of the residential units referred to in subsection [(1)](#DLM220831) are located in a rest home or hospital care institution, the only parts of that rest home or hospital care institution that comprise, or are included in, the retirement village are—
+(3) Despite subsections (1) and (2), if 1 or more of the residential units referred to in subsection (1) are located in a rest home or hospital care institution, the only parts of that rest home or hospital care institution that comprise, or are included in, the retirement village are—
 
 - (a) the residential unit or units themselves; and
 - (b) the common areas and facilities within the rest home or hospital care institution (if any) to which the resident or residents of the unit or units have access only by reason of their occupation right agreement.
@@ -223,7 +227,7 @@ In this Act, unless the context otherwise requires,—
 - (a) a property, building, or other premises does not cease to be a retirement village by reason only that persons in their retirement cease to predominate amongst residents of the village:
 - (b) a retirement village does not include any land or building that is under development as a retirement village, or as part of a retirement village, that is not occupied by any resident.
 
-(7) This section must be read in conjunction with section [103](#DLM220974) (which authorises the making of regulations declaring specified property, buildings, or other premises, or property, buildings, or other premises of a specified class, to be or not to be a retirement village for the purposes of this Act).
+(7) This section must be read in conjunction with [section 103](#DLM220974) (which authorises the making of regulations declaring specified property, buildings, or other premises, or property, buildings, or other premises of a specified class, to be or not to be a retirement village for the purposes of this Act).
 
 <a id="DLM220832"></a>
 
@@ -243,21 +247,21 @@ If obligations are imposed on the operator of a retirement village by this Act,�
 - (a) exempting any operator or any director, trustee, or office holder of an operator from any liability that, by virtue of any rule of law, would otherwise attach to him or her in respect of any negligence, default, breach of duty, or breach of trust of which he or she may be liable in relation to the retirement village; or
 - (b) indemnifying any such operator or director, trustee, or office holder against any such liability.
 
-(2) Except as provided in subsection [(3)](#DLM220833), any provision to which this section applies is void.
+(2) Except as provided in subsection (3), any provision to which this section applies is void.
 
-(3) Nothing in subsection [(2)](#DLM220833) deprives any operator or director, trustee, or office holder of an operator, of any exemption or right to be indemnified in respect of anything done or omitted to be done by him or her while any such provision was in force if the exemption or indemnity was in existence on or before the day on which this section comes into force.
+(3) Nothing in subsection (2) deprives any operator or director, trustee, or office holder of an operator, of any exemption or right to be indemnified in respect of anything done or omitted to be done by him or her while any such provision was in force if the exemption or indemnity was in existence on or before the day on which this section comes into force.
 
 <a id="DLM220834"></a>
 
-#### 9 Power of Court to grant relief in proceedings for negligence, etc
+#### 9 Power of court to grant relief in proceedings for negligence, etc
 
-(1) Subsection [(2)](#DLM220834) applies if, in any civil proceeding for negligence, default, breach of duty, or breach of trust against an operator or director, trustee, or office holder of an operator in connection with a retirement village, it appears to the Court hearing the case that—
+(1) Subsection (2) applies if, in any civil proceeding for negligence, default, breach of duty, or breach of trust against an operator or director, trustee, or office holder of an operator in connection with a retirement village, it appears to the court hearing the case that—
 
 - (a) the person is or may be liable in respect of the negligence, default, breach of duty, or breach of trust; but
 - (b) the person has acted honestly and reasonably; and
 - (c) having regard to all the circumstances of the case, the person ought fairly to be excused for the negligence, default, breach of duty, or breach of trust.
 
-(2) If this subsection applies, the Court may relieve the person referred to in subsection [(1)](#DLM220834), either wholly or partly, from the person's liability on any terms that the Court thinks fit.
+(2) If this subsection applies, the court may relieve the person referred to in subsection (1), either wholly or partly, from the person's liability on any terms that the court thinks fit.
 
 <a id="DLM220835"></a>
 
@@ -275,11 +279,11 @@ If obligations are imposed on the operator of a retirement village by this Act,�
 
 - (a) the form of the disclosure statement or statements, which must—
   - (i) be complete, apart from personal information relating to particular residents or particular occupation right agreements; and
-  - (ii) disclose whether any holder of a security interest to whom section [12(1)(b)](#DLM220840) applies has refused to consent to the registration of the village and the effect of that refusal; and
+  - (ii) disclose whether any holder of a security interest to whom [section 12(1)(b)](#DLM220840) applies has refused to consent to the registration of the village and the effect of that refusal; and
 - (b) a full legal description of the part of the property, building, or premises comprising the retirement village, together with—
   - (i) copies of any certificates of title, plans, deeds, leases, or other documents evidencing that description, and identifying any computer registers on which the certificates of title are recorded; and
   - (ii) the address of the holder of any security interest registered against any of those certificates of title; and
-- (c) unless the operator of the retirement village is exempt, under section [41](#DLM220887), from the requirement to appoint a statutory supervisor, the name of the statutory supervisor, a copy of the statutory supervisor's consent to act, and a copy of the deed of supervision; and
+- (c) unless the operator of the retirement village is exempt, under [section 41](#DLM220887), from the requirement to appoint a statutory supervisor, the name of the statutory supervisor, a copy of the statutory supervisor's consent to act, and a copy of the deed of supervision; and
 - (d) the form of the occupation right agreement; and
 - (e) the prescribed fee for registration or an application for approval to pay the prescribed fee by arrangement; and
 - (f) any other matter prescribed by regulations.
@@ -287,17 +291,17 @@ If obligations are imposed on the operator of a retirement village by this Act,�
 (3) The Registrar must—
 
 - (a) not register any retirement village if, in the opinion of the Registrar, the application or any information supplied contains a statement that is false or misleading or omits any material particular:
-- (b) register the retirement village if the operator has complied with subsection [(2)](#DLM220837), the circumstances in paragraph [(a)](#DLM220837) do not exist, and all prescribed fees have been paid, or satisfactory arrangements have been made for their payment.
+- (b) register the retirement village if the operator has complied with subsection (2), the circumstances in paragraph (a) do not exist, and all prescribed fees have been paid, or satisfactory arrangements have been made for their payment.
 
 (4) The Registrar may refuse to consider an application for registration or an amendment to registered documents if arrangements for the payment of prescribed fees are not in place.
 
-(5) After registering a retirement village, the Registrar must allocate a month to the retirement village for the purpose of delivering the annual return required by section [13](#DLM220841) and may, at any time by written notice to the operator, alter the month allocated.
+(5) After registering a retirement village, the Registrar must allocate a month to the retirement village for the purpose of delivering the annual return required by [section 13](#DLM220841) and may, at any time by written notice to the operator, alter the month allocated.
 
-(6) This section is subject to section [12](#DLM220840).
+(6) This section is subject to [section 12](#DLM220840).
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3)(b) was amended, as from 15 December 2005, by section [3](../2005/113-retirement-villages-amendment-act-2005.md#DLM362297) Retirement Villages Amendment Act 2005 (2005 No 113) by substituting the expression “subsection (2)” for the expression “subsection (1)”.
+- Section 10(3)(b): amended, on 15 December 2005, by [section 3](../2005/113-retirement-villages-amendment-act-2005.md#DLM362297) of the Retirement Villages Amendment Act 2005 (2005 No 113).
 
 </details>
 
@@ -313,24 +317,24 @@ Registration of a retirement village does not imply approval by the Registrar or
 
 (1) If a retirement village has 1 or more residents at the commencement of this section,—
 
-- (a) an application for registration must be lodged under section [10](#DLM220837) within 6 months from the day on which this section comes into force:
+- (a) an application for registration must be lodged under [section 10](#DLM220837) within 6 months from the day on which this section comes into force:
 - (b) the operator must seek the written consent to the registration of the village of any person who—
   - (i) was a holder of a security interest in the village on 31 December 2002; and
-  - (ii) has not, since that date, obtained any new security interest in the village or agreed to any increase
+  - (ii) has not, since that date, obtained any new security interest in the village or agreed to any increase—
     - (A) in the term of the security interest; or
     - (B) if the holder offers a credit facility (for example, an overdraft), in the maximum sum secured by that security interest; or
     - (C) if any other sum is secured by the security interest, in the sum secured by that security interest:
 - (c) the operator must include the written consent of that person with the application for registration, if that consent is given:
 - (d) no offer of occupation may be made after the expiry of 12 months from the day on which this section comes into force unless the retirement village is registered under this Act.
 
-(2) If the holder of a security interest to whom subsection [(1)(b)](#DLM220840) applies fails or refuses to consent to the registration of a retirement village,—
+(2) If the holder of a security interest to whom subsection (1)(b) applies fails or refuses to consent to the registration of a retirement village,—
 
 - (a) the operator of the village must promptly notify the statutory supervisor of the village (if there is one), and every resident and intending resident, of that failure or refusal and its effect:
 - (b) that failure or refusal does not prevent the registration of the village as a retirement village, or affect the obligation of the operator to apply for registration of the village.
 
 (3) Nothing in this section exempts any operator from the obligation to issue a disclosure statement that complies with this Act to any intending resident after the commencement of this section.
 
-(4) The operator of a retirement village to which subsection [(1)](#DLM220840) applies must issue a disclosure statement that complies with this Act to every resident, within 12 months after the date on which this section comes into force.
+(4) The operator of a retirement village to which subsection (1) applies must issue a disclosure statement that complies with this Act to every resident, within 12 months after the date on which this section comes into force.
 
 <a id="DLM220841"></a>
 
@@ -342,20 +346,20 @@ Registration of a retirement village does not imply approval by the Registrar or
 
 (3) The annual return that is delivered for registration must be accompanied by—
 
-- (a) the certificate referred to in section [16](#DLM220845); and
+- (a) the certificate referred to in [section 16](#DLM220845); and
 - (b) a copy of the audited financial statements that the operator is required to prepare under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) (being statements that comply with that Act); and
-- (c) if the operator is not exempt, under section [41](#DLM220887), from the requirement to appoint a statutory supervisor, a certificate signed by the statutory supervisor stating that—
+- (c) if the operator is not exempt, under [section 41](#DLM220887), from the requirement to appoint a statutory supervisor, a certificate signed by the statutory supervisor stating that—
   - (i) the operator has supplied to the supervisor a copy of the retirement village's audited financial statements (being statements that in the supervisor's opinion comply with the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)); and
   - (ii) the information contained in the annual return is, to the best of the supervisor's knowledge and belief, accurate; and
 - (d) the prescribed fee for filing an annual return or an application to pay that prescribed fee by arrangement.
 
 (4) The annual return must be dated as at a day within the month in which the return is required to be delivered to the Registrar, and the information required to be contained in it must be accurate as at that date.
 
-(5) Despite subsection [(1)](#DLM220841), a retirement village need not make an annual return in the calendar year of its registration.
+(5) Despite subsection (1), a retirement village need not make an annual return in the calendar year of its registration.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3)(b) was substituted, as from 15 December 2005, by section [4](../2005/113-retirement-villages-amendment-act-2005.md#DLM362298) Retirement Villages Amendment Act 2005 (2005 No 113).
+- Section 13(3)(b): substituted, on 15 December 2005, by [section 4](../2005/113-retirement-villages-amendment-act-2005.md#DLM362298) of the Retirement Villages Amendment Act 2005 (2005 No 113).
 
 </details>
 
@@ -395,16 +399,16 @@ An operator of a retirement village must, in the prescribed form and within the 
   - (ii) of the controlling interests in any operator of the retirement village (whether as a result of the sale of shares in the operator or otherwise); or
   - (iii) to the name or address of any operator of the retirement village.
 
-(2) Nothing in subsection [(1)](#DLM220846) prevents an operator of a retirement village from—
+(2) Nothing in subsection (1) prevents an operator of a retirement village from—
 
-- (a) notifying the Registrar of any change to a registered document or to the information in a registered document that is not required to be notified under subsection [(1)](#DLM220846):
-- (b) complying with subsection [(1)(a)](#DLM220846) or [(b)](#DLM220846) or [(d)](#DLM220846) by lodging with the Registrar an amended or new document in place of a registered document together with the appropriate prescribed form (if any).
+- (a) notifying the Registrar of any change to a registered document or to the information in a registered document that is not required to be notified under subsection (1):
+- (b) complying with subsection (1)(a) or (b) or (d) by lodging with the Registrar an amended or new document in place of a registered document together with the appropriate prescribed form (if any).
 
-(3) If notice is given to the Registrar under subsection [(1)](#DLM220846) or subsection [(2)(a)](#DLM220846), the Registrar may—
+(3) If notice is given to the Registrar under subsection (1) or subsection (2)(a), the Registrar may—
 
 - (a) amend the registered document accordingly or add the document to the register; or
-- (b) require a new document to be lodged under section [10(2)](#DLM220837); or
-- (c) if section [18(1)](#DLM220848) applies, suspend registration of the retirement village under that provision.
+- (b) require a new document to be lodged under [section 10(2)](#DLM220837); or
+- (c) if [section 18(1)](#DLM220848) applies, suspend registration of the retirement village under that provision.
 
 ### Suspension of registration
 
@@ -437,12 +441,12 @@ An operator of a retirement village must, in the prescribed form and within the 
 (1) The Registrar must cancel the registration of a retirement village if the Registrar—
 
 - (a) receives a request in writing for cancellation from the operator of that retirement village in the prescribed form; and
-- (b) is satisfied that the requirements of subsection [(2)](#DLM220850) (if applicable) and subsection [(3)](#DLM220850) have been complied with; and
+- (b) is satisfied that the requirements of subsection (2) (if applicable) and subsection (3) have been complied with; and
 - (c) is satisfied that the village has ceased to operate as a retirement village or will do so on cancellation of its registration.
 
 (2) If there is more than 1 operator of the retirement village, the request in writing must be made by all operators of the village.
 
-(3) Except as provided in section [23](#DLM220856), cancellation of registration has the same effect as suspension of registration and the operator must take action under section [18](#DLM220848) as if notice of suspension of registration had been given under section [18(2)](#DLM220848).
+(3) Except as provided in [section 23](#DLM220856), cancellation of registration has the same effect as suspension of registration and the operator must take action under [section 18](#DLM220848) as if notice of suspension of registration had been given under section 18(2).
 
 (4) No operator may request the cancellation of the registration of any retirement village that has any residents unless—
 
@@ -455,7 +459,7 @@ An operator of a retirement village must, in the prescribed form and within the 
 
 #### 20 Further requirements as to registration and keeping registers
 
-Every operator of a retirement village and the Registrar must comply with the applicable provisions of Schedule [1](#DLM220982) (which sets out requirements relating to the lodging of documents for registration and the keeping of the register by the Registrar).
+Every operator of a retirement village and the Registrar must comply with the applicable provisions of [Schedule 1](#DLM220982) (which sets out requirements relating to the lodging of documents for registration and the keeping of the register by the Registrar).
 
 ### Memorials
 
@@ -463,27 +467,27 @@ Every operator of a retirement village and the Registrar must comply with the ap
 
 #### 21 Memorial on certificates of title of retirement villages
 
-(1) The Registrar must notify the Registrar-General of Land of the registration of a retirement village, and of any change to the property, building, or premises comprising the retirement village notified to the Registrar in accordance with section [13](#DLM220841) or section [17](#DLM220846).
+(1) The Registrar must notify the Registrar-General of Land of the registration of a retirement village, and of any change to the property, building, or premises comprising the retirement village notified to the Registrar in accordance with [section 13](#DLM220841) or [section 17](#DLM220846).
 
-(2) The notification must contain a description of the land that comprises the retirement village and identifies the particular certificates of title or computer registers required to be noted under subsection [(3)](#DLM220853), a copy of any written consent to registration of the village lodged with the Registrar under section [12(1)(c)](#DLM220840), and the address of the holder of any security interest that is registered against the title.
+(2) The notification must contain a description of the land that comprises the retirement village and identifies the particular certificates of title or computer registers required to be noted under subsection (3), a copy of any written consent to registration of the village lodged with the Registrar under [section 12(1)(c)](#DLM220840), and the address of the holder of any security interest that is registered against the title.
 
-(3) The Registrar-General of Land must note on every certificate of title or computer register relating to a registered retirement village the words “Subject to section 22 of the Retirement Villages Act 2003 (which provides priority for the rights of residents ahead of the rights of holders of security interests)”.
+(3) The Registrar-General of Land must note on every certificate of title or computer register relating to a registered retirement village the words “Subject to [section 22](#DLM220854) of the Retirement Villages Act 2003 (which provides priority for the rights of residents ahead of the rights of holders of security interests)”.
 
-(4) The Registrar-General of Land must, when the memorial referred to in subsection [(3)](#DLM220853) is noted, give notice of the memorial to the holder of any security interest registered against the certificate of title.
+(4) The Registrar-General of Land must, when the memorial referred to in subsection (3) is noted, give notice of the memorial to the holder of any security interest registered against the certificate of title.
 
 <a id="DLM220854"></a>
 
 #### 22 Effect of memorial
 
-(1) If a memorial is entered under section [21](#DLM220853), then, unless all residents of the retirement village have received independent legal advice and at least 90% of those residents have consented in writing, the holder of a security interest or any receiver or liquidator or statutory manager of property comprising the retirement village or of any operator of the village must not exercise any right to—
+(1) If a memorial is entered under [section 21](#DLM220853), then, unless all residents of the retirement village have received independent legal advice and at least 90% of those residents have consented in writing, the holder of a security interest or any receiver or liquidator or statutory manager of property comprising the retirement village or of any operator of the village must not exercise any right to—
 
 - (a) dispose of the retirement village other than as a going concern; or
 - (b) disclaim any occupation right agreement relating to the retirement village as onerous property under [section 269](../1993/105-companies-act-1993.md#DLM321933) of the Companies Act 1993 or [section 117](../2006/55-insolvency-act-2006.md#DLM386425) of the Insolvency Act 2006; or
 - (c) evict any resident or exclude any resident from the use of any facilities or any part of the retirement village to which that resident is ordinarily entitled.
 
-(2) Subsection [(1)](#DLM220854) applies whether or not the security interest is registered against the certificate of title.
+(2) Subsection (1) applies whether or not the security interest is registered against the certificate of title.
 
-(3) The holder of the security interest, or any receiver or liquidator or statutory manager of property comprising the retirement village or of an operator of the village, may apply to the High Court for an exemption from any requirement of subsection [(1)](#DLM220854), and that exemption may be granted subject to any conditions that the Court considers appropriate.
+(3) The holder of the security interest, or any receiver or liquidator or statutory manager of property comprising the retirement village or of an operator of the village, may apply to the High Court for an exemption from any requirement of subsection (1), and that exemption may be granted subject to any conditions that the court considers appropriate.
 
 (4) This section does not affect—
 
@@ -496,7 +500,7 @@ Every operator of a retirement village and the Registrar must comply with the ap
     - (C) if any other sum is secured by the security interest, in the maximum sum secured by that interest; and
   - (iii) has failed or refused to consent to the registration of the village.
 
-(5) In subsection [(4)(b)](#DLM220854), **specified right** means any right conferred by the security interest referred to in subsection [(4)(b)(i)](#DLM220854) (being a right provided in that security interest as at 31 December 2002).
+(5) In subsection (4)(b), **specified right** means any right conferred by the security interest referred to in subsection (4)(b)(i) (being a right provided in that security interest as at 31 December 2002).
 
 <details><summary>Amendment history</summary>
 
@@ -508,11 +512,11 @@ Every operator of a retirement village and the Registrar must comply with the ap
 
 #### 23 Memorial and loss of registration
 
-(1) If the registration of a retirement village is cancelled under section [19](#DLM220850) (but not if it is suspended under section [18](#DLM220848)), the Registrar must notify the Registrar-General of Land of that cancellation.
+(1) If the registration of a retirement village is cancelled under [section 19](#DLM220850) (but not if it is suspended under [section 18](#DLM220848)), the Registrar must notify the Registrar-General of Land of that cancellation.
 
-(2) The notification must identify the particular certificates of title or computer registers to enable the Registrar-General of Land to act under subsection [(3)](#DLM220856).
+(2) The notification must identify the particular certificates of title or computer registers to enable the Registrar-General of Land to act under subsection (3).
 
-(3) Upon receipt of a notice under subsection [(1)](#DLM220856), the Registrar-General of Land must remove a memorial on a certificate of title entered under section [21](#DLM220853).
+(3) Upon receipt of a notice under subsection (1), the Registrar-General of Land must remove a memorial on a certificate of title entered under [section 21](#DLM220853).
 
 ### Statutory supervisor to be asked to act as representative
 
@@ -536,14 +540,14 @@ If a receiver is appointed in respect of property of an operator that includes a
 
 that relates to a retirement village that is not registered under this Act.
 
-(2) Subsection [(1)](#DLM220860) does not apply if—
+(2) Subsection (1) does not apply if—
 
 - (a) the retirement village has never been registered under this Act; and
-- (b) section [12](#DLM220840) is complied with; and
+- (b) [section 12](#DLM220840) is complied with; and
 - (c) the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and all other applicable legislation is complied with; and
 - (d) the offer is made and the occupation right agreement is entered into no later than the expiry of 12 months from the day on which this section comes into force.
 
-(3) Subsection [(1)](#DLM220860) does not apply to a statement made by, or on behalf of, the promoter of a retirement village if the statement is to the effect that the promoter intends to apply for registration of the village under this Act and to make offers of occupation to the public and the statement contains no information other than—
+(3) Subsection (1) does not apply to a statement made by, or on behalf of, the promoter of a retirement village if the statement is to the effect that the promoter intends to apply for registration of the village under this Act and to make offers of occupation to the public and the statement contains no information other than—
 
 - (a) the name of the promoter; and
 - (b) a description of the occupation rights intended to be offered, including a brief description of any rights or privileges to be included in the offer; and
@@ -561,7 +565,7 @@ that relates to a retirement village that is not registered under this Act.
 
 (1) Before any advertisement for occupation rights in a retirement village is published, the operator and promoter of the village must take all practicable steps to ensure that the advertisement is not misleading or deceptive.
 
-(2) Subsection [(1)](#DLM220862) does not affect the obligations of the operator or promoter under the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438).
+(2) Subsection (1) does not affect the obligations of the operator or promoter under the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438).
 
 ### Occupation right agreements
 
@@ -571,7 +575,7 @@ that relates to a retirement village that is not registered under this Act.
 
 (1) No person may make any other person an offer of occupation in a retirement village, or accept an offer by a person to become a resident in a retirement village, except in accordance with an occupation right agreement that contains, in a clear and unambiguous form,—
 
-- (a) provisions and information of the kind specified in Schedule [3](#DLM221413); and
+- (a) provisions and information of the kind specified in [Schedule 3](#DLM221413); and
 - (b) any other provisions required to be specified in an occupation right agreement by this Act or regulations made under this Act; and
 - (c) if the occupation right relates to a residential unit to be built or completed at a later date, a proposed date for completion of that unit.
 
@@ -586,9 +590,9 @@ that relates to a retirement village that is not registered under this Act.
 
 (5) The lawyer who witnesses the signature of an intending resident must certify on the prescribed form (if any) that, before the intending resident signed the agreement, the lawyer explained to that person the general effect of the agreement and its implications.
 
-(6) The explanation required to be given by subsection [(5)](#DLM220864) must be given in a manner and in language that is appropriate to the age and understanding of the intending resident.
+(6) The explanation required to be given by subsection (5) must be given in a manner and in language that is appropriate to the age and understanding of the intending resident.
 
-(7) If an occupation right agreement is to be signed by an attorney of an intending resident, or a welfare guardian or manager of the property of an intending resident appointed under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527), that person must be treated as the intending resident for the purposes of subsections [(3) to (6)](#DLM220864).
+(7) If an occupation right agreement is to be signed by an attorney of an intending resident, or a welfare guardian or manager of the property of an intending resident appointed under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527), that person must be treated as the intending resident for the purposes of subsections (3) to (6).
 
 <a id="DLM220865"></a>
 
@@ -612,20 +616,20 @@ that relates to a retirement village that is not registered under this Act.
 
 (4) The operator is entitled to reasonable compensation for services provided to the resident under the occupation right agreement and for damage to a residential unit or any facilities in the retirement village for which the resident is responsible before the cancellation takes effect.
 
-(5) Despite subsection [(1)](#DLM220865), an occupation right agreement may contain a cancellation provision of the kind referred to in subsection [(1)](#DLM220865) that is more favourable to the resident than the provision referred to in subsection [(1)](#DLM220865), but, if the agreement fails to contain any provision of the kind referred to in subsection [(1)](#DLM220865) or contains a provision that is less favourable to the resident than that provision, the agreement is deemed to contain the provision referred to in subsection [(1)](#DLM220865).
+(5) Despite subsection (1), an occupation right agreement may contain a cancellation provision of the kind referred to in subsection (1) that is more favourable to the resident than the provision referred to in subsection (1), but, if the agreement fails to contain any provision of the kind referred to in subsection (1) or contains a provision that is less favourable to the resident than that provision, the agreement is deemed to contain the provision referred to in subsection (1).
 
 <a id="DLM220866"></a>
 
 #### 29 Deposits and other payments must be independently held
 
-(1) Every deposit, progress payment, and other payment made by a resident as payment for an occupation right or future occupation right in a retirement village must be held for the benefit of the resident in an interest-bearing account until settlement of the transaction or cancellation of the occupation right agreement under section [28](#DLM220865) by either—
+(1) Every deposit, progress payment, and other payment made by a resident as payment for an occupation right or future occupation right in a retirement village must be held for the benefit of the resident in an interest-bearing account until settlement of the transaction or cancellation of the occupation right agreement under [section 28](#DLM220865) by either—
 
 - (a) the statutory supervisor of the retirement village (if there is one); or
 - (b) if there is no statutory supervisor, by a lawyer nominated by both the resident and the operator in a document that is separate from the occupation right agreement.
 
-(2) If an occupation right agreement is cancelled under section [28](#DLM220865) the resident is entitled, on request, to a refund, with interest and without deduction other than tax, of the deposit and all progress payments within 10 working days after the request.
+(2) If an occupation right agreement is cancelled under [section 28](#DLM220865) the resident is entitled, on request, to a refund, with interest and without deduction other than tax, of the deposit and all progress payments within 10 working days after the request.
 
-(3) If, at the expiry of the period allowed under section [28](#DLM220865) for the cancellation of an occupation right agreement, notice of cancellation has not been given, any interest accrued on a deposit, progress payment, or other payment to which subsection [(1)](#DLM220865) applies must be paid to the operator.
+(3) If, at the expiry of the period allowed under [section 28](#DLM220865) for the cancellation of an occupation right agreement, notice of cancellation has not been given, any interest accrued on a deposit, progress payment, or other payment to which subsection (1) applies must be paid to the operator.
 
 <a id="DLM220867"></a>
 
@@ -633,12 +637,12 @@ that relates to a retirement village that is not registered under this Act.
 
 (1) Before any occupation right agreement can be entered into, the intending resident must receive—
 
-- (a) a disclosure statement that complies with Schedule [2](#DLM221407); and
+- (a) a disclosure statement that complies with [Schedule 2](#DLM221407); and
 - (b) the residents' code of rights; and
 - (c) the code of practice (if any), and, if the code is not yet in force, a statement in writing that the code is not yet in force and the date on which it comes into force; and
 - (d) a copy of the occupation right agreement.
 
-(2) In any proceedings that involve an issue as to whether an intending resident has received the information specified in subsection [(1)](#DLM220867),—
+(2) In any proceedings that involve an issue as to whether an intending resident has received the information specified in subsection (1),—
 
 - (a) it is for the operator to prove that the intending resident received the information or advice; but
 - (b) a written acknowledgement by the intending resident that he or she has received the information is, in the absence of evidence to the contrary, sufficient proof that the resident has received the information or advice.
@@ -647,31 +651,31 @@ that relates to a retirement village that is not registered under this Act.
 
 #### 31 Occupation right agreement voidable
 
-(1) If an occupation right agreement is entered in contravention of section [18(3)](#DLM220848) or section [25(1)](#DLM220860) or section [27](#DLM220864) or section [30(1)](#DLM220867) in any substantial respect, the agreement is, unless it has been terminated, voidable by the resident by notice in writing to the operator and to the statutory supervisor of the village (if there is one) given at any time within the prescribed period).
+(1) If an occupation right agreement is entered in contravention of [section 18(3)](#DLM220848) or [section 25(1)](#DLM220860) or [section 27](#DLM220864) or [section 30(1)](#DLM220867) in any substantial respect, the agreement is, unless it has been terminated, voidable by the resident by notice in writing to the operator and to the statutory supervisor of the village (if there is one) given at any time within the prescribed period).
 
-(2) If a resident exercises the right conferred by subsection [(1)](#DLM220868), the resident is entitled to receive—
+(2) If a resident exercises the right conferred by subsection (1), the resident is entitled to receive—
 
 - (a) a refund, without deduction, of—
   - (i) all capital sums paid before or during the resident's occupancy as consideration for right of occupation in the residential unit and all other payments for which services or facilities were not provided:
   - (ii) *\[Repealed\]*
   - (iii) *\[Repealed\]*
 - (b) interest at the prescribed rate:
-- (c) actual and reasonable costs associated with the voiding of the agreement (for example, legal expenses. and removal costs).
+- (c) actual and reasonable costs associated with the voiding of the agreement (for example, legal expenses, and removal costs).
 
-(3) Despite subsections [(1)](#DLM220868) and [(2)](#DLM220868),—
+(3) Despite subsections (1) and (2),—
 
-- (a) if the resident and the operator cannot agree when the refund required by subsection [(2)](#DLM220868) is to be made, either party may give a dispute notice under section [53](#DLM220910) or section [54](#DLM220911), as the case requires:
-- (b) if an operator receives from a resident a notice purporting to avoid an occupation right agreement for a contravention of section [18(3)](#DLM220848) or section [25(1)](#DLM220860) or section [27](#DLM220864) or section [30(1)](#DLM220867) that the operator considers not to involve a contravention of any of those provisions in any substantial respect, the operator—
-  - (i) may give a dispute notice under section [54](#DLM220911) concerning the operation of subsections [(1)](#DLM220868) and [(2)](#DLM220868); and
+- (a) if the resident and the operator cannot agree when the refund required by subsection (2) is to be made, either party may give a dispute notice under [section 53](#DLM220910) or [section 54](#DLM220911), as the case requires:
+- (b) if an operator receives from a resident a notice purporting to avoid an occupation right agreement for a contravention of [section 18(3)](#DLM220848) or [section 25(1)](#DLM220860) or [section 27](#DLM220864) or [section 30(1)](#DLM220867) that the operator considers not to involve a contravention of any of those provisions in any substantial respect, the operator—
+  - (i) may give a dispute notice under [section 54](#DLM220911) concerning the operation of subsections (1) and (2); and
   - (ii) must take all reasonable steps to remedy the contravention; and
-  - (iii) if a dispute notice is given by the operator, is not required to make the refund referred to in subsection [(2)](#DLM220868) while the dispute is unresolved.
+  - (iii) if a dispute notice is given by the operator, is not required to make the refund referred to in subsection (2) while the dispute is unresolved.
 
-(4) In subsection [(1)](#DLM220868), the **prescribed period**,—
+(4) In subsection (1), the **prescribed period**,—
 
-- (a) in relation to a contravention of section [18(3)](#DLM220848) or section [25(1)](#DLM220860) is the lesser of—
+- (a) in relation to a contravention of [section 18(3)](#DLM220848) or [section 25(1)](#DLM220860) is the lesser of—
   - (i) a period of 3 years after the date on which the agreement was entered into; or
   - (ii) a period of 6 months after the resident knows, or ought to know, of the contravention:
-- (b) in relation to a contravention of section [27](#DLM220864) or section [30(1)](#DLM220867) is the lesser of—
+- (b) in relation to a contravention of [section 27](#DLM220864) or [section 30(1)](#DLM220867) is the lesser of—
   - (i) a period of 1 year after the date on which the agreement was entered into; or
   - (ii) a period of 6 months after the resident knows, or ought to know, of the contravention.
 
@@ -683,7 +687,8 @@ that relates to a retirement village that is not registered under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2)(a)(ii) and (iii) was repealed, as from 15 December 2005, by section [5](../2005/113-retirement-villages-amendment-act-2005.md#DLM362299) Retirement Villages Amendment Act 2005 (2005 No 113).
+- Section 31(2)(a)(ii): repealed, on 15 December 2005, by [section 5](../2005/113-retirement-villages-amendment-act-2005.md#DLM362299) of the Retirement Villages Amendment Act 2005 (2005 No 113).
+- Section 31(2)(a)(iii): repealed, on 15 December 2005, by [section 5](../2005/113-retirement-villages-amendment-act-2005.md#DLM362299) of the Retirement Villages Amendment Act 2005 (2005 No 113).
 
 </details>
 
@@ -693,7 +698,7 @@ that relates to a retirement village that is not registered under this Act.
 
 #### 32 Retirement villages to have code of residents' rights
 
-(1) The code of residents' rights set out in Schedule [4](#DLM221417) is a summary of the minimum rights conferred on a resident of a retirement village by this Act.
+(1) The code of residents' rights set out in [Schedule 4](#DLM221417) is a summary of the minimum rights conferred on a resident of a retirement village by this Act.
 
 (2) Nothing in the code of residents' rights applies to any health services or disability services or any facilities to which the Code of Health and Disability Services Consumers' Rights under the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) applies.
 
@@ -712,9 +717,9 @@ that relates to a retirement village that is not registered under this Act.
 - (b) the statutory supervisor of the retirement village (if there is one):
 - (c) the Registrar:
 - (d) the Retirement Commissioner:
-- (e) a disputes panel, in the manner provided in Part [4](#DLM220895).
+- (e) a disputes panel, in the manner provided in [Part 4](#DLM220895).
 
-(3) Subsection [(2)](#DLM220873) does not limit the ability of a resident to bring any alleged breach of a right referred to in the code of residents' rights to the attention of any other person.
+(3) Subsection (2) does not limit the ability of a resident to bring any alleged breach of a right referred to in the code of residents' rights to the attention of any other person.
 
 ### Other information relevant to occupancy
 
@@ -729,17 +734,17 @@ that relates to a retirement village that is not registered under this Act.
 
 (2) The operator of a retirement village must,—
 
-- (a) if the village has a statutory supervisor, promptly notify the statutory supervisor and, if the statutory supervisor so directs, each resident and intending resident of the retirement village of the matters referred to in subsection [(3)](#DLM220875); or
-- (b) if the village does not have a statutory supervisor, promptly notify each resident and intending resident of the retirement village of the matters referred to in subsection [(3)](#DLM220875).
+- (a) if the village has a statutory supervisor, promptly notify the statutory supervisor and, if the statutory supervisor so directs, each resident and intending resident of the retirement village of the matters referred to in subsection (3); or
+- (b) if the village does not have a statutory supervisor, promptly notify each resident and intending resident of the retirement village of the matters referred to in subsection (3).
 
-(3) The matters required to be notified under subsection [(2)](#DLM220875) are—
+(3) The matters required to be notified under subsection (2) are—
 
 - (a) any proposal by the operator to develop or redevelop any part of the land on which the retirement village is situated or to acquire any contiguous land for development:
 - (b) the receipt by the operator of a notice from the Registrar of suspension of the registration of the retirement village:
 - (c) any request by the operator to the Registrar for cancellation of the registration of the retirement village:
-- (d) any decision by the Registrar, under section [41](#DLM220887), to exempt the operator from the requirement to appoint a statutory supervisor:
+- (d) any decision by the Registrar, under [section 41](#DLM220887), to exempt the operator from the requirement to appoint a statutory supervisor:
 - (e) the appointment of a new statutory supervisor:
-- (f) any decision by the Registrar, under section [93](#DLM220960), to exempt the operator from the requirement to comply with a provision in the code of practice:
+- (f) any decision by the Registrar, under [section 93](#DLM220960), to exempt the operator from the requirement to comply with a provision in the code of practice:
 - (g) any proposed increase in secured liabilities held by any person over any part of the retirement village:
 - (h) any proposed increase in the maximum sum available to the operator of a retirement village under any credit facility:
 - (i) any actual or threatened action by a creditor, mortgagee, or chargeholder in respect of the retirement village against the operator of the retirement village in respect of that person's security or any sum over $1,000:
@@ -747,7 +752,7 @@ that relates to a retirement village that is not registered under this Act.
 - (k) any actual or threatened legal proceedings against the retirement village or an operator of the retirement village that affect the interests of any resident or intending resident:
 - (l) any action by a creditor to put the operator or the retirement village in receivership or liquidation.
 
-(4) This section does not limit section [32](#DLM220872) or Schedule [4](#DLM221417).
+(4) This section does not limit [section 32](#DLM220872) or [Schedule 4](#DLM221417).
 
 ### Rights of residents in relation to occupancy right
 
@@ -783,7 +788,7 @@ The operators of a retirement village must ensure that, at the commencement of t
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was repealed, as from 21 April 2005, by section [10(2)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346495) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 36(2): repealed, on 21 April 2005, by [section 10(2)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346495) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 
 </details>
 
@@ -793,9 +798,9 @@ The operators of a retirement village must ensure that, at the commencement of t
 
 #### 37 Registrar must approve statutory supervisor
 
-(1) Subject to subsection [(2)](#DLM220883), a person must not be appointed a statutory supervisor unless first approved by the Registrar for that purpose.
+(1) Subject to subsection (2), a person must not be appointed a statutory supervisor unless first approved by the Registrar for that purpose.
 
-(2) Every person who was, immediately before the commencement of this section, approved under section [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) to act as the statutory supervisor of retirement village schemes is, subject to subsection [(4)](#DLM220883), approved as a statutory supervisor for the purposes of this Act.
+(2) Every person who was, immediately before the commencement of this section, approved under [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 to act as the statutory supervisor of retirement village schemes is, subject to subsection (4), approved as a statutory supervisor for the purposes of this Act.
 
 (3) The Registrar may approve a person as a statutory supervisor for—
 
@@ -809,13 +814,13 @@ The operators of a retirement village must ensure that, at the commencement of t
 
 #### 38 Operator must appoint statutory supervisor
 
-(1) The operator of a retirement village must appoint a statutory supervisor for the village, unless the operator has obtained an exemption under section [41](#DLM220887).
+(1) The operator of a retirement village must appoint a statutory supervisor for the village, unless the operator has obtained an exemption under [section 41](#DLM220887).
 
 (2) The statutory supervisor must be appointed under a deed of supervision between the operator and the statutory supervisor, on the terms and conditions set out in that document.
 
 (3) A deed of supervision must contain all information and other matters or provisions that are required to be included in it by regulations made under this Act.
 
-(4) Subject to section [37(3)](#DLM220883), the same person may be a statutory supervisor for more than 1 retirement village, whether or not owned by the same operator.
+(4) Subject to [section 37(3)](#DLM220883), the same person may be a statutory supervisor for more than 1 retirement village, whether or not owned by the same operator.
 
 <a id="DLM220885"></a>
 
@@ -834,13 +839,13 @@ The operators of a retirement village must ensure that, at the commencement of t
 
 (1) The operator must not indemnify the statutory supervisor for, or exempt the statutory supervisor from, any liability for breach of duty, breach of trust or other fiduciary obligation, that involves gross negligence, bad faith, or wilful misconduct by the statutory supervisor.
 
-(2) An indemnity or agreement contrary to subsection [(1)](#DLM220886) is void.
+(2) An indemnity or agreement contrary to subsection (1) is void.
 
 <a id="DLM220887"></a>
 
 #### 41 Exemption from requirement for statutory supervisor
 
-(1) The Registrar may exempt an operator from appointing a statutory supervisor if the Registrar is satisfied that the criteria for exemption prescribed under section [104](#DLM220975) are met.
+(1) The Registrar may exempt an operator from appointing a statutory supervisor if the Registrar is satisfied that the criteria for exemption prescribed under [section 104](#DLM220975) are met.
 
 (2) An operator applies to the Registrar for an exemption by—
 
@@ -862,7 +867,7 @@ The operators of a retirement village must ensure that, at the commencement of t
 
 A statutory supervisor must—
 
-- (a) provide a stakeholder facility (for example, under section [29(l)](#DLM220866)) for intending residents and residents who pay deposits or progress payments in respect of occupation right agreements or uncompleted residential units or facilities at the retirement village; and
+- (a) provide a stakeholder facility (for example, under [section 29(1)](#DLM220866)) for intending residents and residents who pay deposits or progress payments in respect of occupation right agreements or uncompleted residential units or facilities at the retirement village; and
 - (b) monitor the financial position of the retirement village; and
 - (c) report annually to the Registrar and residents on the performance of its duties and the exercise of its powers; and
 - (d) perform any other duties that are imposed by this Act or any other Act, any regulations made under this Act, and any documents of appointment.
@@ -875,7 +880,7 @@ A statutory supervisor must—
 
 - (a) direct the operator to supply all residents (or their nominated representatives) with the information that the statutory supervisor may specify; or
 - (b) direct the operator to operate the retirement village in a specified manner; or
-- (c) apply to the Court under section [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) which applies with all necessary modifications.
+- (c) apply to the court under [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 which applies with all necessary modifications.
 
 (2) The statutory supervisor may direct that an advertisement that the statutory supervisor considers is inconsistent with this Act or regulations made under this Act, or the disclosure statement, occupation right agreement, or code of practice, not be published or distributed to the public.
 
@@ -889,7 +894,7 @@ The Registrar may authorise a statutory supervisor to make a public statement co
 
 #### 45 Liability for loss limited
 
-A statutory supervisor is not liable for any loss suffered by any resident or other person as a result of any action taken under section [43](#DLM220889) or section [44](#DLM220890) unless the statutory supervisor has acted in bad faith or recklessly.
+A statutory supervisor is not liable for any loss suffered by any resident or other person as a result of any action taken under [section 43](#DLM220889) or [section 44](#DLM220890) unless the statutory supervisor has acted in bad faith or recklessly.
 
 <a id="DLM220892"></a>
 
@@ -921,16 +926,16 @@ A statutory supervisor is not liable for any loss suffered by any resident or ot
 
 In this Part,—
 
-**applicant** means a person who gives a dispute notice under section [52](#DLM220909)
+**applicant** means a person who gives a dispute notice under [section 52](#DLM220909)
 
 **dispute resolution** means the resolution of a dispute by a disputes panel
 
 **resident** means—
 
 - (a) a resident of a retirement village; or
-- (b) a former resident.
+- (b) a former resident
 
-**respondent** means a person who is given a dispute notice under section [52](#DLM220909).
+**respondent** means a person who is given a dispute notice under [section 52](#DLM220909).
 
 <a id="DLM220906"></a>
 
@@ -956,7 +961,7 @@ The operator must operate and make known to the residents of a retirement villag
 
 (1) A resident or the operator may require that a dispute be resolved by a disputes panel by giving the other party or parties a dispute notice.
 
-(2) A resident may not require resolution of a dispute (other than a dispute referred to in section [53(3)](#DLM220910)) by a disputes panel unless—
+(2) A resident may not require resolution of a dispute (other than a dispute referred to in [section 53(3)](#DLM220910)) by a disputes panel unless—
 
 - (a) the dispute has earlier been referred to the complaints facility; and
 - (b) 20 working days have elapsed since referral to the complaints facility.
@@ -975,10 +980,10 @@ The operator must operate and make known to the residents of a retirement villag
 
 - (a) affecting the resident's occupation right or right to access services or facilities; or
 - (b) relating to changes to charges for outgoings or access to services or facilities imposed or payable under the resident's occupation right agreement; or
-- (c) relating to the charges or deductions imposed as a result of the resident's occupation right coming to an end for any reason or relating to money due to the resident under the resident's occupation right agreement following termination or avoidance under section [31](#DLM220868) of the resident's occupation right agreement; or
+- (c) relating to the charges or deductions imposed as a result of the resident's occupation right coming to an end for any reason or relating to money due to the resident under the resident's occupation right agreement following termination or avoidance under [section 31](#DLM220868) of the resident's occupation right agreement; or
 - (d) relating to an alleged breach of a right referred to in the code of residents' rights or of the code of practice.
 
-(2) Nothing in subsection [(1)](#DLM220910) enables a resident to give a dispute notice concerning any health services or disability services, or any facilities to which the Code of Health and Disability Services Consumers' Rights under the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) applies.
+(2) Nothing in subsection (1) enables a resident to give a dispute notice concerning any health services or disability services, or any facilities to which the Code of Health and Disability Services Consumers' Rights under the [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) applies.
 
 (3) A resident may give a dispute notice for resolution of a dispute concerning the operator's breach of the resident's occupation right agreement or code of practice in disposing of a residential unit in a retirement village formerly occupied by the resident.
 
@@ -991,9 +996,9 @@ The operator must operate and make known to the residents of a retirement villag
 
 #### 54 Types of dispute for which operator may give dispute notice
 
-(1) An operator may give a dispute notice concerning any of the matters referred to in section [53(1)(a) to (c)](#DLM220910).
+(1) An operator may give a dispute notice concerning any of the matters referred to in [section 53(1)(a) to (c)](#DLM220910).
 
-(2) An operator may give a dispute notice concerning the operation of section [31(1)](#DLM220868) and [(2)](#DLM220370) on the grounds of alleged contravention of section [18(3)](#DLM220848) or section [25(1)](#DLM220860) or section [27](#DLM220864) or section [30(1)](#DLM220867).
+(2) An operator may give a dispute notice concerning the operation of [section 31(1) and (2)](#DLM220868) on the grounds of alleged contravention of [section 18(3)](#DLM220848) or [section 25(1)](#DLM220860) or [section 27](#DLM220864) or [section 30(1)](#DLM220867).
 
 <a id="DLM220912"></a>
 
@@ -1005,7 +1010,7 @@ The operator must operate and make known to the residents of a retirement villag
   - (i) a significant number of the retirement village's residents; or
   - (ii) the general operation of the village; or
   - (iii) the operator's rights and obligations under the deed of supervision; or
-- (b) the dispute notice has been given under section [53(3)](#DLM220910).
+- (b) the dispute notice has been given under [section 53(3)](#DLM220910).
 
 (2) The operator must, immediately after forwarding a dispute notice to the statutory supervisor, advise the parties to the dispute that the statutory supervisor has been notified of the dispute.
 
@@ -1023,7 +1028,7 @@ The operator must operate and make known to the residents of a retirement villag
 - (d) state the grounds on which it is made; and
 - (e) state the efforts that have been made to resolve the dispute.
 
-(2) A dispute notice is valid if it substantially complies with subsection [(1)](#DLM220913).
+(2) A dispute notice is valid if it substantially complies with subsection (1).
 
 <a id="DLM220914"></a>
 
@@ -1033,13 +1038,13 @@ The operator must operate and make known to the residents of a retirement villag
 
 (2) However, a dispute notice may be given after 6 months if the parties to the dispute agree.
 
-(3) A resident must not give a dispute notice for a dispute under section [53(3)](#DLM220910) before 9 months after the residential unit has become available to the operator for disposal in accordance with the resident's occupation right agreement or the code of practice.
+(3) A resident must not give a dispute notice for a dispute under [section 53(3)](#DLM220910) before 9 months after the residential unit has become available to the operator for disposal in accordance with the resident's occupation right agreement or the code of practice.
 
 (4) This section does not affect, and is not affected by, the responsibilities of an operator under the provisions of the code of practice relating to the disposal of vacant residential units.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 15 December 2005, by section [6](../2005/113-retirement-villages-amendment-act-2005.md#DLM362600) Retirement Villages Amendment Act 2005 (2005 No 113) by substituting the words “dispute notice given” for the word “complaint”.
+- Section 57(1): amended, on 15 December 2005, by [section 6](../2005/113-retirement-villages-amendment-act-2005.md#DLM362600) of the Retirement Villages Amendment Act 2005 (2005 No 113).
 
 </details>
 
@@ -1066,7 +1071,7 @@ The operator must operate and make known to the residents of a retirement villag
 - (e) has been on the list for more than 5 years; or
 - (f) for any other sufficient reason should not, in the Commissioner's opinion, be appointed to a disputes panel.
 
-(5) The Retirement Commissioner may restore a person to the list whose name has been removed under subsection [(4)](#DLM220916) if the Commissioner again approves that person for appointment as a member of a disputes panel.
+(5) The Retirement Commissioner may restore a person to the list whose name has been removed under subsection (4) if the Commissioner again approves that person for appointment as a member of a disputes panel.
 
 <a id="DLM220917"></a>
 
@@ -1087,13 +1092,13 @@ The operator must operate and make known to the residents of a retirement villag
 
 (2) The operator must consult the other parties to the dispute before making an appointment.
 
-(3) A person must not be appointed a member of a disputes panel unless that person's name appears on the Retirement Commissioner's list under section [58(1)](#DLM220916).
+(3) A person must not be appointed a member of a disputes panel unless that person's name appears on the Retirement Commissioner's list under [section 58(1)](#DLM220916).
 
-(4) In the case of a dispute referred to in section [53(3)](#DLM220910),—
+(4) In the case of a dispute referred to in [section 53(3)](#DLM220910),—
 
 - (a) the operator must appoint at least 3 members to the panel; and
-- (b) 1 of the members must be a retired Judge or have held a practising certificate as a barrister or solicitor for at least 7 years; and
-- (c) the person referred to in paragraph [(b)](#DLM220918) must chair the panel.
+- (b) one of the members must be a retired Judge or have held a practising certificate as a barrister or solicitor for at least 7 years; and
+- (c) the person referred to in paragraph (b) must chair the panel.
 
 <a id="DLM220919"></a>
 
@@ -1129,9 +1134,9 @@ The operator must operate and make known to the residents of a retirement villag
 
 #### 63 Meaning of previous involvement in dispute
 
-(1) For the purposes of sections [61](#DLM220919) and [62](#DLM220920), a person has a **previous involvement** in a dispute between a resident and another resident or person living with another resident if the person is related, or is or was formerly living with or in a relationship with, either the applicant or the respondent.
+(1) For the purposes of [sections 61](#DLM220919) and [62](#DLM220920), a person has a **previous involvement** in a dispute between a resident and another resident or person living with another resident if the person is related, or is or was formerly living with or in a relationship with, either the applicant or the respondent.
 
-(2) Subsection [(1)](#DLM220921) does not limit the meaning of **previous involvement**.
+(2) Subsection (1) does not limit the meaning of **previous involvement**.
 
 <a id="DLM220923"></a>
 
@@ -1171,24 +1176,24 @@ The disputes panel may conduct the dispute resolution in any manner it thinks fi
 - (b) that the dispute should be heard by a court of law; or
 - (c) that the panel should not hear it for any other sufficient reason.
 
-(2) When the panel consults the parties on a proposal to exercise any of its powers under subsection [(1)](#DLM220925), the panel must advise the parties of the effect and implications of the proposal.
+(2) When the panel consults the parties on a proposal to exercise any of its powers under subsection (1), the panel must advise the parties of the effect and implications of the proposal.
 
-(3) If the panel refuses to hear, or to continue to hear, a dispute under subsection [(1)(b)](#DLM220925), the panel must refer the dispute to the nearest District Court for hearing.
+(3) If the panel refuses to hear, or to continue to hear, a dispute under subsection (1)(b), the panel must refer the dispute to the nearest District Court for hearing.
 
-(4) A District Court to which a dispute is referred under subsection [(3)](#DLM220925)—
+(4) A District Court to which a dispute is referred under subsection (3)—
 
 - (a) must hear and determine the dispute as if it were a disputes panel, and has all the powers and duties of a disputes panel under this Act:
 - (b) in respect of any matter not otherwise provided for, may hear and determine the dispute in accordance with the [District Courts Act 1948](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
 
 (5) The panel at its discretion may award costs for the hearing to the point that the panel refuses to continue to hear the dispute, and must take into account the conduct of the parties.
 
-(6) If the panel refuses to hear, or continue to hear, a dispute under subsection [(1)(c)](#DLM220925), the operator must appoint another panel to hear the dispute.
+(6) If the panel refuses to hear, or continue to hear, a dispute under subsection (1)(c), the operator must appoint another panel to hear the dispute.
 
 (7) Any person against whom costs are awarded under this section must pay them within 28 days of the decision to award them.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (7) was inserted, as from 15 December 2005, by section [7](../2005/113-retirement-villages-amendment-act-2005.md#DLM362601) Retirement Villages Amendment Act 2005 (2005 No 113).
+- Section 66(7): added, on 15 December 2005, by [section 7](../2005/113-retirement-villages-amendment-act-2005.md#DLM362601) of the Retirement Villages Amendment Act 2005 (2005 No 113).
 
 </details>
 
@@ -1216,7 +1221,7 @@ The disputes panel may conduct the dispute resolution in any manner it thinks fi
 
 #### 68 Matters that disputes panel must take into account in deciding certain disputes
 
-The matters that a disputes panel must take into account in deciding a dispute referred to in section [53(3)](#DLM220910) include—
+The matters that a disputes panel must take into account in deciding a dispute referred to in [section 53(3)](#DLM220910) include—
 
 - (a) the relevant real estate market; and
 - (b) the age and condition of the retirement village; and
@@ -1228,7 +1233,7 @@ The matters that a disputes panel must take into account in deciding a dispute r
 
 (1) A disputes panel may—
 
-- (a) amend an occupation right agreement so that it complies with any applicable code of practice or section [27(1)](#DLM220864); or
+- (a) amend an occupation right agreement so that it complies with any applicable code of practice or [section 27(1)](#DLM220864); or
 - (b) order any party to comply with its obligations under an occupation right agreement or the code of practice, or to give effect to a right referred to in the code of residents' rights; or
 - (c) in the case of a dispute with the operator concerning the liability for, or payment of, any monetary amount, order the operator or, as the case may be, the resident to pay or refund all or part of the amount in dispute; or
 - (d) in the case of a dispute where the operator is not a party to the dispute,—
@@ -1242,20 +1247,20 @@ The matters that a disputes panel must take into account in deciding a dispute r
 
 #### 70 Additional powers of disputes panel in certain disputes
 
-(1) In a dispute referred to in section [53(3)](#DLM220910), a disputes panel may make 1 or more of the following orders:
+(1) In a dispute referred to in [section 53(3)](#DLM220910), a disputes panel may make 1 or more of the following orders:
 
 - (a) an order that the operator must market the residential unit concerned in a particular way, or at a particular price:
 - (b) an order that the operator must pay the resident a sum in compensation:
-- (c) an order that the operator must pay the resident interest not exceeding the rate of interest prescribed under section [87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md):
+- (c) an order that the operator must pay the resident interest not exceeding the rate of interest prescribed under [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908:
 - (d) an order that the operator,—
   - (i) if the resident has a legal or equitable estate or interest in the residential unit, must buy the resident's estate or interest at a price and within the time fixed by the panel; or
   - (ii) in any other case, must pay the resident a sum fixed by the panel within a time fixed by the panel as if the operator had disposed of the residential unit.
 
-(2) The panel must not make an order under subsection [(1)(d)](#DLM220930) unless it has considered the alternative orders it could make and is satisfied that none is appropriate.
+(2) The panel must not make an order under subsection (1)(d) unless it has considered the alternative orders it could make and is satisfied that none is appropriate.
 
-(3) The powers in subsection [(1)](#DLM220930) are additional to the panel's powers under section [69](#DLM220929).
+(3) The powers in subsection (1) are additional to the panel's powers under [section 69](#DLM220929).
 
-(4) The panel may, in relation to an order under subsection [(1)](#DLM220930),—
+(4) The panel may, in relation to an order under subsection (1),—
 
 - (a) suspend the operation of the order until a specified date:
 - (b) adjourn the hearing to a specified date to review an order or orders that it has made.
@@ -1278,14 +1283,14 @@ The matters that a disputes panel must take into account in deciding a dispute r
 
 (2) A dispute resolution decision in relation to a dispute with another resident or person living with another resident is binding on the applicant and the respondent.
 
-(3) Subsections [(1)](#DLM220932) and [(2)](#DLM220932) do not prevent any action by way of judicial review.
+(3) Subsections (1) and (2) do not prevent any action by way of judicial review.
 
 (4) An order made by a disputes panel—
 
 - (a) has effect and is enforceable as if it were an order of—
   - (i) the District Court if a District Court had jurisdiction to hear the dispute as a court of first instance; or
   - (ii) the High Court in any other case:
-- (b) if it is an order to pay money, creates a judgement debt.
+- (b) if it is an order to pay money, creates a judgment debt.
 
 <a id="DLM220933"></a>
 
@@ -1323,16 +1328,16 @@ Except in the case of a single member disputes panel, the death, resignation, or
 (2) The appeal is to—
 
 - (a) the nearest District Court if a District Court had jurisdiction to hear the dispute as a court of first instance; or
-- (b) in the case of a dispute referred to a District Court under section [66(3)](#DLM220925), the High Court; or
+- (b) in the case of a dispute referred to a District Court under [section 66(3)](#DLM220925), the High Court; or
 - (c) the High Court in any other case.
 
-(3) The appeal must be heard by the Court in accordance with the directions made by the Court after the appeal has been filed.
+(3) The appeal must be heard by the court in accordance with the directions made by the court after the appeal has been filed.
 
-(4) The Court must hear the appeal by rehearing the dispute.
+(4) The court must hear the appeal by rehearing the dispute.
 
-(5) The appeal must be filed in the appropriate Court within 20 working days after the disputes panel has made the decision.
+(5) The appeal must be filed in the appropriate court within 20 working days after the disputes panel has made the decision.
 
-(6) The decision of the Court hearing the appeal is final, and there is no further appeal.
+(6) The decision of the court hearing the appeal is final, and there is no further appeal.
 
 ### Enforcement and penalties
 
@@ -1340,178 +1345,187 @@ Except in the case of a single member disputes panel, the death, resignation, or
 
 #### 76 Jurisdiction of High Court
 
-In accordance with sections [79 to 86](#DLM220940), the High Court must hear and determine the following matters:
+In accordance with [sections 79 to 86](#DLM220940), the High Court must hear and determine the following matters:
 
-- (a) appeals from criminal proceedings in a District Court for offences against section [79](#DLM220940):
-- (b) applications for injunctions under section [80](#DLM220941):
-- (c) applications for orders under sections [81](#DLM220942) and [82](#DLM220944).
+- (a) appeals from criminal proceedings in a District Court for offences against [section 79](#DLM220940):
+- (b) applications for injunctions under [section 80](#DLM220941):
+- (c) applications for orders under [sections 81](#DLM220942) and [82](#DLM220944).
 
-[1986 No 5](../1986/5-commerce-act-1986.md#DLM87622) s [37](../1986/5-commerce-act-1986.md#DLM88290)
+1986 No 5 [s 37](../1986/5-commerce-act-1986.md#DLM88290)
 
 <a id="DLM220938"></a>
 
 #### 77 Jurisdiction of District Court
 
-In accordance with sections [79 to 86](#DLM220940), the District Court must hear and determine the following matters:
+In accordance with [sections 79 to 86](#DLM220940), the District Court must hear and determine the following matters:
 
-- (a) proceedings for offences against section [79](#DLM220940):
-- (b) applications for orders under sections [81](#DLM220942) and [82](#DLM220944).
+- (a) proceedings for offences against [section 79](#DLM220940):
+- (b) applications for orders under [sections 81](#DLM220942) and [82](#DLM220944).
 
-[1986 No 5](../1986/5-commerce-act-1986.md#DLM87622) s [38](../1986/5-commerce-act-1986.md#DLM88295)
+1986 No 5 [s 38](../1986/5-commerce-act-1986.md#DLM88295)
 
 <a id="DLM220939"></a>
 
 #### 78 Jurisdiction of Disputes Tribunal
 
-In accordance with sections [76 to 83](#DLM220937), a Disputes Tribunal established under section [4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281) has jurisdiction to hear and determine applications for orders under section [82(3)(c) to (e)](#DLM220944).
+In accordance with [sections 76 to 83](#DLM220937), a Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunals Act 1988 has jurisdiction to hear and determine applications for orders under [section 82(3)(c) to (e)](#DLM220944).
 
-[1986 No 5](../1986/5-commerce-act-1986.md#DLM87622) s [39](../1986/5-commerce-act-1986.md#DLM88401)
+1986 No 5 [s 39](../1986/5-commerce-act-1986.md#DLM88401)
 
 <a id="DLM220940"></a>
 
 #### 79 Contraventions of certain provisions an offence
 
-(1) Every person commits an offence who, without reasonable excuse, contravenes any of sections [12](#DLM220840), [18(3)](#DLM220848), [22(1)](#DLM220854), [25(1)](#DLM220860), [32](#DLM220872), [33(1)](#DLM220873), [35](#DLM220877), [38(1)](#DLM220884), [39](#DLM220885), or [97(3)](#DLM220968), or includes any material that is false or misleading in an application for an exemption under section [41](#DLM220887) or section [93](#DLM220960), and is liable on summary conviction,—
+(1) Every person commits an offence who, without reasonable excuse, contravenes any of [sections 12](#DLM220840), [18(3)](#DLM220848), [22(1)](#DLM220854), [25(1)](#DLM220860), [32](#DLM220872), [33(1)](#DLM220873), [35](#DLM220877), [38(1)](#DLM220884), [39](#DLM220885), or [97(3)](#DLM220968), or includes any material that is false or misleading in an application for an exemption under [section 41](#DLM220887) or [section 93](#DLM220960), and is liable on summary conviction,—
 
 - (a) in the case of a person other than a body corporate, to a fine not exceeding $30,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $100,000.
 
-(2) Every person commits an offence who, without reasonable excuse, contravenes any of sections [17](#DLM220846), [19(3)](#DLM220850), [26(1)](#DLM220862), [27(1)](#DLM220864), [28(1)](#DLM220865), [29](#DLM220866), [30(1)](#DLM220867), [34(2)](#DLM220875), [59(2)](#DLM220917), [92(2)](#DLM220959), or [98(5)](#DLM220969) and is liable on summary conviction,—
+(2) Every person commits an offence who, without reasonable excuse, contravenes any of [sections 17](#DLM220846), [19(3)](#DLM220850), [26(1)](#DLM220862), [27(1)](#DLM220864), [28(1)](#DLM220865), [29](#DLM220866), [30(1)](#DLM220867), [34(2)](#DLM220875), [59(2)](#DLM220917), [92(2)](#DLM220959), or [98(5)](#DLM220969) and is liable on summary conviction,—
 
 - (a) in the case of a person other than a body corporate, to a fine not exceeding $15,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
 
-(3) Every person commits an offence who, without reasonable excuse, contravenes any of sections [13](#DLM220841), [16](#DLM220845), [26](#DLM220862), [70(2)](#DLM220930), [92(2)](#DLM220959), [95(2)](#DLM220964), [96(4)](#DLM220966), or [98(2)](#DLM220969) and [(3)](#DLM220371) and is liable on summary conviction,—
+(3) Every person commits an offence who, without reasonable excuse, contravenes any of [sections 13](#DLM220841), [16](#DLM220845), [26](#DLM220862), [70(2)](#DLM220930), [92(2)](#DLM220959), [95(2)](#DLM220964), [96(4)](#DLM220966), or [98(2) and (3)](#DLM220969) and is liable on summary conviction,—
 
 - (a) in the case of a person other than a body corporate, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
-(4) Every auditor of a retirement village commits an offence who fails to comply with any reasonable request made under section [47](#DLM220894) by the statutory supervisor, the Registrar, or the Retirement Commissioner and is liable on summary conviction to a fine not exceeding $10,000.
+(4) Every auditor of a retirement village commits an offence who fails to comply with any reasonable request made under [section 47](#DLM220894) by the statutory supervisor, the Registrar, or the Retirement Commissioner and is liable on summary conviction to a fine not exceeding $10,000.
 
-(5) Every operator of a retirement village commits an offence who fails to comply with any reasonable request made under section [46](#DLM220892) and is liable on summary conviction to a fine not exceeding $10,000.
+(5) Every operator of a retirement village commits an offence who fails to comply with any reasonable request made under [section 46](#DLM220892) and is liable on summary conviction to a fine not exceeding $10,000.
 
 (6) Every person commits an offence who, without reasonable excuse, contravenes any other provision of this Act and is liable on summary conviction to a fine not exceeding $5,000.
 
 (7) Proceedings under this section may be commenced at any time within 3 years after the matter giving rise to the contravention arose.
 
-[1986 No 5](../1986/5-commerce-act-1986.md#DLM87622) s [40](../1986/5-commerce-act-1986.md#DLM88402)
+1986 No 5 [s 40](../1986/5-commerce-act-1986.md#DLM88402)
 
 <a id="DLM220941"></a>
 
-#### 80 Injunctions may be granted by Court for contravention of certain provisions
+#### 80 Injunctions may be granted by court for contravention of certain provisions
 
-(1) The Court may, on the application of the Registrar, a statutory supervisor of a retirement village, or any other person, grant an injunction restraining a person from engaging in conduct that constitutes or would constitute any of the following:
+(1) The court may, on the application of the Registrar, a statutory supervisor of a retirement village, or any other person, grant an injunction restraining a person from engaging in conduct that constitutes or would constitute any of the following:
 
-- (a) a contravention of any of sections [25 to 33](#DLM220860):
+- (a) a contravention of any of [sections 25 to 33](#DLM220860):
 - (b) an attempt to contravene any of those provisions:
 - (c) aiding, abetting, counselling, or procuring any other person to contravene any of those provisions:
 - (d) inducing, or attempting to induce, any other person, whether by threats, promises or otherwise, to contravene any of those provisions:
 - (e) being in any way directly or indirectly knowingly concerned in, or party to, the contravention by any other person of any of those provisions:
 - (f) conspiring with any other person to contravene any of those provisions.
 
-(2) The Court may, at any time, rescind or vary an injunction granted under this section.
+(2) The court may, at any time, rescind or vary an injunction granted under this section.
 
-(3) If an application is made to the Court under this section for the grant of an injunction restraining a person from engaging in conduct of a particular kind, the Court may,—
+(3) If an application is made to the court under this section for the grant of an injunction restraining a person from engaging in conduct of a particular kind, the court may,—
 
 - (a) if it is satisfied that the person has engaged in conduct of that kind, grant an injunction restraining the person from engaging in conduct of that kind; or
-- (b) if, in the opinion of the Court, it is desirable to do so, grant an interim injunction restraining the person from engaging in conduct of that kind.
+- (b) if, in the opinion of the court, it is desirable to do so, grant an interim injunction restraining the person from engaging in conduct of that kind.
 
-(4) An injunction referred to in subsection [(3)](#DLM220941) may be granted whether or not it appears to the Court that the person intends to engage again, or to continue to engage, in conduct of that kind.
+(4) An injunction referred to in subsection (3) may be granted whether or not it appears to the court that the person intends to engage again, or to continue to engage, in conduct of that kind.
 
-(5) If an application is made to the Court under this section for the grant of an injunction restraining a person from engaging in conduct of a particular kind, the Court may,—
+(5) If an application is made to the court under this section for the grant of an injunction restraining a person from engaging in conduct of a particular kind, the court may,—
 
-- (a) if it appears to the Court that, in the event that an injunction is not granted, it is likely that the person will engage in conduct of that kind, grant an injunction restraining the person from engaging in conduct of that kind; or
-- (b) if, in the opinion of the Court, it is desirable to do so, grant an interim injunction restraining the person from engaging in conduct of that kind.
+- (a) if it appears to the court that, in the event that an injunction is not granted, it is likely that the person will engage in conduct of that kind, grant an injunction restraining the person from engaging in conduct of that kind; or
+- (b) if, in the opinion of the court, it is desirable to do so, grant an interim injunction restraining the person from engaging in conduct of that kind.
 
-(6) To avoid doubt, an injunction referred to in subsection [(5)](#DLM220941) may be granted—
+(6) To avoid doubt, an injunction referred to in subsection (5) may be granted—
 
 - (a) whether or not the person has previously engaged in conduct of that kind; and
 - (b) whether or not there is an imminent danger of substantial damage to any person if the first-mentioned person engages in conduct of that kind.
 
-[1986 No 5](../1986/5-commerce-act-1986.md#DLM87622) s [41](../1986/5-commerce-act-1986.md#DLM88403)
+1986 No 5 [s 41](../1986/5-commerce-act-1986.md#DLM88403)
 
 <a id="DLM220942"></a>
 
 #### 81 Order to disclose information or publish advertisement
 
-(1) If, on the application of the Registrar, a statutory supervisor of a retirement village, or any other person, the Court is satisfied that a person has engaged in conduct constituting a contravention of sections [18(3)](#DLM220848), [25](#DLM220860), or [26](#DLM220862), the Court may (whether or not that person has previously engaged in that conduct) make either or both of the following orders:
+(1) If, on the application of the Registrar, a statutory supervisor of a retirement village, or any other person, the court is satisfied that a person has engaged in conduct constituting a contravention of [sections 18(3)](#DLM220848), [25](#DLM220860), or [26](#DLM220862), the court may (whether or not that person has previously engaged in that conduct) make either or both of the following orders:
 
 - (a) an order requiring that person, or any other person involved in the contravention, to disclose, at that person's own expense, to the public, or to a particular person or to persons included in a particular class of persons, in any manner specified in the order, any applicable information or applicable information of any kind that is specified:
 - (b) an order requiring that person, or any other person involved in the contravention, to publish, at that person's own expense, in any manner and at any times that are specified in the order, corrective statements the terms of which are specified in, or are to be determined in accordance with, the order.
 
-(2) In subsection [(1)](#DLM220942), **applicable information** is information that is in the possession of the person to whom the order is directed or to which that person has access.
+(2) In subsection (1), **applicable information** is information that is in the possession of the person to whom the order is directed or to which that person has access.
 
-[1986 No 5](../1986/5-commerce-act-1986.md#DLM87622) s [42](../1986/5-commerce-act-1986.md#DLM88404)
+1986 No 5 [s 42](../1986/5-commerce-act-1986.md#DLM88404)
 
 <a id="DLM220944"></a>
 
 #### 82 Other orders
 
-(1) The Court may make all or any of the orders referred to in subsection [(3)](#DLM220944) if, in any proceedings under sections [79 to 86](#DLM220940) or on the application of a resident, or the statutory supervisor of a retirement village, or the Registrar, the Court finds that a person, whether or not that person is a party to the proceedings, has suffered, or is likely to suffer, loss or damage due to the conduct of any other person that constitutes or would constitute—
+(1) The court may make all or any of the orders referred to in subsection (3) if, in any proceedings under [sections 79 to 86](#DLM220940) or on the application of a resident, or the statutory supervisor of a retirement village, or the Registrar, the court finds that a person, whether or not that person is a party to the proceedings, has suffered, or is likely to suffer, loss or damage due to the conduct of any other person that constitutes or would constitute—
 
-- (a) a contravention of any of sections [25 to 33](#DLM220860); or
+- (a) a contravention of any of [sections 25 to 33](#DLM220860); or
 - (b) aiding, abetting, counselling, or procuring the contravention of any of those provisions; or
 - (c) inducing by threats, promises, or otherwise the contravention of any of those provisions; or
 - (d) being in any way directly or indirectly knowingly concerned in, or party to, the contravention of any of those provisions; or
 - (e) conspiring with any other person in the contravention of any of those provisions.
 
-(2) The Court may make all or any of the orders referred to in subsection [(3)](#DLM220944), whether or not it grants an injunction or makes any other order under this Part.
+(2) The court may make all or any of the orders referred to in subsection (3), whether or not it grants an injunction or makes any other order under this Part.
 
-(3) For the purposes of subsection [(1)](#DLM220944), the Court may make the following orders:
+(3) For the purposes of subsection (1), the court may make the following orders:
 
-- (a) an order declaring the whole or any part of an occupation right agreement made between the person who suffered, or is likely to suffer, the loss or damage and the person who engaged in the conduct referred to in subsection [(1)](#DLM220944), or of a collateral arrangement relating to that occupation right agreement, to be void and, if the Court thinks fit,—
+- (a) an order declaring the whole or any part of an occupation right agreement made between the person who suffered, or is likely to suffer, the loss or damage and the person who engaged in the conduct referred to in subsection (1), or of a collateral arrangement relating to that occupation right agreement, to be void and, if the court thinks fit,—
   - (i) to have been void from the beginning; or
   - (ii) at all times on and after any date, before the date on which the order is made, that is specified in the order:
-- (b) an order varying that occupation right agreement or arrangement in any manner that is specified in the order and, if the Court thinks fit, declaring the agreement or arrangement to have had effect as so varied on and after any date, before the date on which the order is made, that is specified in the order:
-- (c) an order directing the person who engaged in the conduct referred to in subsection [(1)](#DLM220944) to refund money or return property to the person who suffered the loss or damage:
-- (d) an order directing the person who engaged in the conduct referred to in subsection [(1)](#DLM220944) to pay to the person who suffered the loss or damage the amount of the loss or damage:
-- (e) an order directing the person who engaged in the conduct referred to in subsection [(1)](#DLM220944), at that person's own expense, to supply specified services to the person who suffered, or is likely to suffer, the loss or damage.
+- (b) an order varying that occupation right agreement or arrangement in any manner that is specified in the order and, if the court thinks fit, declaring the agreement or arrangement to have had effect as so varied on and after any date, before the date on which the order is made, that is specified in the order:
+- (c) an order directing the person who engaged in the conduct referred to in subsection (1) to refund money or return property to the person who suffered the loss or damage:
+- (d) an order directing the person who engaged in the conduct referred to in subsection (1) to pay to the person who suffered the loss or damage the amount of the loss or damage:
+- (e) an order directing the person who engaged in the conduct referred to in subsection (1), at that person's own expense, to supply specified services to the person who suffered, or is likely to suffer, the loss or damage.
 
-[1986 No 5](../1986/5-commerce-act-1986.md#DLM87622) s [43(1)](../1986/5-commerce-act-1986.md#DLM88405), [(2)](../1986/5-commerce-act-1986.md#DLM87631)
+1986 No 5 [s 43(1), (2)](../1986/5-commerce-act-1986.md#DLM88405)
 
 <a id="DLM220945"></a>
 
 #### 83 Monetary limits and exercise of jurisdiction
 
-(1) In the exercise of its jurisdiction under section [82](#DLM220944), a District Court must not—
+(1) In the exercise of its jurisdiction under [section 82](#DLM220944), a District Court must not—
 
-- (a) make any order under section [82(3)](#DLM220944) in any case where the value of the consideration for the promise or act of any party to the occupation right agreement or collateral arrangement exceeds $200,000:
-- (b) make an order under section [82(3)(b)](#DLM220944) in any case where the value of the consideration for the promise or act of any party to the occupation right agreement or arrangement exceeds $200,000:
-- (c) make an order under section [82(3)(c)](#DLM220944) directing a person to refund money or return property if the amount of money or the value of the property exceeds $200,000:
-- (d) make an order under section [82(3)(d)](#DLM220944) requiring a person to pay an amount exceeding $200,000:
-- (e) make an order under section [82(3)(e)](#DLM220944) directing a person to supply services if the value of the services exceeds $200,000.
+- (a) make any order under [section 82(3)](#DLM220944) in any case where the value of the consideration for the promise or act of any party to the occupation right agreement or collateral arrangement exceeds $200,000:
+- (b) make an order under [section 82(3)(b)](#DLM220944) in any case where the value of the consideration for the promise or act of any party to the occupation right agreement or arrangement exceeds $200,000:
+- (c) make an order under [section 82(3)(c)](#DLM220944) directing a person to refund money or return property if the amount of money or the value of the property exceeds $200,000:
+- (d) make an order under [section 82(3)(d)](#DLM220944) requiring a person to pay an amount exceeding $200,000:
+- (e) make an order under [section 82(3)(e)](#DLM220944) directing a person to supply services if the value of the services exceeds $200,000.
 
-(2) In the exercise of its jurisdiction under section [82](#DLM220944), a Disputes Tribunal must not—
+(2) In the exercise of its jurisdiction under [section 82](#DLM220944), a Disputes Tribunal must not—
 
-- (a) make an order under section [82(3)(c)](#DLM220944) directing a person to refund money or return property if the amount of money or the value of the property exceeds $7,500:
-- (b) make an order under section [82(3)(d)](#DLM220944) requiring a person to pay an amount exceeding $7,500:
-- (c) make an order under section [82(3)(e)](#DLM220944) directing a person to supply services if the value of the services exceeds $7,500.
+- (a) make an order under [section 82(3)(c)](#DLM220944) directing a person to refund money or return property if the amount of money or the value of the property exceeds $15,000:
+- (b) make an order under [section 82(3)(d)](#DLM220944) requiring a person to pay an amount exceeding $15,000:
+- (c) make an order under [section 82(3)(e)](#DLM220944) directing a person to supply services if the value of the services exceeds $15,000.
 
-(3) Despite subsection [(2)](#DLM220945), if, in respect of any proceedings properly before a Disputes Tribunal, the jurisdiction of the Tribunal has been extended under an agreement made under section [13](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281), subsection [(2)](#DLM220945) must be read as if every reference in that subsection to $7,500 were a reference to $12,000.
+(3) Despite subsection (2), if, in respect of any proceedings properly before a Disputes Tribunal, the jurisdiction of the Tribunal has been extended under an agreement made under [section 13](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the Disputes Tribunals Act 1988, subsection (2) must be read as if every reference in that subsection to $15,000 were a reference to $20,000.
 
-[1986 No 5](../1986/5-commerce-act-1986.md#DLM87622) s [43(3)](../1986/5-commerce-act-1986.md#DLM88405), [(4)](../1986/5-commerce-act-1986.md#DLM87956), [(4A)](../1986/5-commerce-act-1986.md#DLM88405)
+1986 No 5 [s 43(3), (4), (4A)](../1986/5-commerce-act-1986.md#DLM88405)
+
+<details><summary>Amendment history</summary>
+
+- Section 83(2)(a): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 83(2)(b): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 83(2)(c): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 83(3): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+
+</details>
 
 <a id="DLM220946"></a>
 
-#### 84 General provisions relating to section [82](#DLM220944) orders
+#### 84 General provisions relating to section 82 orders
 
-(1) An application under section [82(1)](#DLM220944) may be made at any time within 3 years after the date on which the loss or damage, or the likelihood of loss or damage, was discovered or ought reasonably to have been discovered.
+(1) An application under [section 82(1)](#DLM220944) may be made at any time within 3 years after the date on which the loss or damage, or the likelihood of loss or damage, was discovered or ought reasonably to have been discovered.
 
-(2) An order made under section [82(3)(a)](#DLM220944) or [(b)](#DLM220944) does not prevent proceedings being instituted or commenced under sections [79 to 86](#DLM220940).
+(2) An order made under [section 82(3)(a) or (b)](#DLM220944) does not prevent proceedings being instituted or commenced under [sections 79 to 86](#DLM220940).
 
-(3) Nothing in section [82](#DLM220944) or section [83](#DLM220945) limits or affects the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md).
+(3) Nothing in [section 82](#DLM220944) or [section 83](#DLM220945) limits or affects the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md).
 
-(4) For the purposes of sections [81](#DLM220942) and [82](#DLM220944), a reference to **Court** includes a reference to a District Court and also, for the purposes of section [82](#DLM220944), a Disputes Tribunal.
+(4) For the purposes of [sections 81](#DLM220942) and [82](#DLM220944), a reference to **court** includes a reference to a District Court and also, for the purposes of section 82, a Disputes Tribunal.
 
-(5) Nothing in section [82](#DLM220944) or section [83](#DLM220945) affects section [317](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103473) of the [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
+(5) Nothing in [section 82](#DLM220944) or [section 83](#DLM220945) affects [section 317](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103473) of the Injury Prevention, Rehabilitation, and Compensation Act 2001.
 
-[1986 No 5](../1986/5-commerce-act-1986.md#DLM87622) s [43(5)-(9)](../1986/5-commerce-act-1986.md#DLM88405)
+1986 No 5 [s 43(5)–(9)](../1986/5-commerce-act-1986.md#DLM88405)
 
 <a id="DLM220948"></a>
 
 #### 85 Defences
 
-(1) It is a defence to a prosecution for an offence against section [79](#DLM220940) if the defendant proves—
+(1) It is a defence to a prosecution for an offence against [section 79](#DLM220940) if the defendant proves—
 
 - (a) that the contravention was due to a reasonable mistake; or
 - (b) that the contravention was due to reasonable reliance on information or legal advice supplied by another person; or
@@ -1519,28 +1533,28 @@ In accordance with sections [76 to 83](#DLM220937), a Disputes Tribunal establis
   - (i) the contravention was due to the act or default of another person, or to an accident or to another cause beyond the defendant's control; and
   - (ii) the defendant took reasonable precautions and exercised due diligence to avoid the contravention.
 
-(2) For the purposes of subsection [(1)(b)](#DLM220948) and [(c)](#DLM220948), **another person** does not include—
+(2) For the purposes of subsection (1)(b) and (c), **another person** does not include—
 
 - (a) a servant or agent of the defendant (other than a lawyer); or
 - (b) if the defendant is a body corporate, a director, servant, or agent of the defendant (other than a lawyer).
 
-(3) It is a defence to a prosecution for an offence against section [79](#DLM220940) or to any other proceedings under sections [80 to 86](#DLM220941), in relation to a contravention of a provision committed by the publication of an advertisement, if the defendant proves—
+(3) It is a defence to a prosecution for an offence against [section 79](#DLM220940) or to any other proceedings under [sections 80 to 86](#DLM220941), in relation to a contravention of a provision committed by the publication of an advertisement, if the defendant proves—
 
 - (a) that the defendant's business is publishing or arranging for the publication of advertisements; and
 - (b) that the defendant received the advertisement or the information contained in the advertisement, as the case may be, in the ordinary course of that business and did not know and had no reason to suspect that the publication of the advertisement or the publication of the advertisement containing that information, as the case may be, would constitute a contravention of the provision.
 
-[1986 No 5](../1986/5-commerce-act-1986.md#DLM87622) s [44(1)](../1986/5-commerce-act-1986.md#DLM88406), [(2)](../1986/5-commerce-act-1986.md#DLM87631). (4)
+1986 No 5 [s 44(1), (2), (4)](../1986/5-commerce-act-1986.md#DLM88406)
 
 <a id="DLM220950"></a>
 
 #### 86 Finding in proceedings to be evidence
 
-In any application for an order against a person under section [82](#DLM220944), a finding of any fact made in proceedings for an injunction under section [80](#DLM220941) or for an order under section [81](#DLM220942) or for an offence under section [79](#DLM220940) (being proceedings before the High Court or a District Court in which that person was found to have engaged in conduct of the kind referred to in section [82(1)(a) to (e)](#DLM220944)) is—
+In any application for an order against a person under [section 82](#DLM220944), a finding of any fact made in proceedings for an injunction under [section 80](#DLM220941) or for an order under [section 81](#DLM220942) or for an offence under [section 79](#DLM220940) (being proceedings before the High Court or a District Court in which that person was found to have engaged in conduct of the kind referred to in section 82(1)(a) to (e)) is—
 
 - (a) prima facie evidence of that fact; and
 - (b) may be proved by production of a document under the seal of the High Court or District Court, as the case may be, in which the finding was made.
 
-[1986 No 5](../1986/5-commerce-act-1986.md#DLM87622) s [46](../1986/5-commerce-act-1986.md#DLM88416)
+1986 No 5 [s 46](../1986/5-commerce-act-1986.md#DLM88416)
 
 <a id="DLM220951"></a>
 
@@ -1578,30 +1592,30 @@ In any application for an order against a person under section [82](#DLM220944),
 
 #### 89 Code of practice must be prepared and published
 
-(1) The Minister may approve 1 of the draft codes of practice submitted to the Minister by any retirement village, group of retirement villages, or association of operators of a retirement village as the code of practice applicable to all retirement villages, after considering any recommendations of the Retirement Commissioner made in accordance with subsection [(2)](#DLM220956).
+(1) The Minister may approve one of the draft codes of practice submitted to the Minister by any retirement village, group of retirement villages, or association of operators of a retirement village as the code of practice applicable to all retirement villages, after considering any recommendations of the Retirement Commissioner made in accordance with subsection (2).
 
-(2) Before making a recommendation to the Minister for the purposes of subsection [(1)](#DLM220956), the Retirement Commissioner must consider any recommendations by any groups of persons or bodies that, in the opinion of the Retirement Commissioner, represent the interests of—
+(2) Before making a recommendation to the Minister for the purposes of subsection (1), the Retirement Commissioner must consider any recommendations by any groups of persons or bodies that, in the opinion of the Retirement Commissioner, represent the interests of—
 
 - (a) operators of retirement villages; or
 - (b) residents or intending residents; or
 - (c) statutory supervisors; or
 - (d) other persons.
 
-(3) The Minister is not obliged to approve a draft code of practice submitted under subsection [(1)](#DLM220956) that the Minister considers is incomplete or inappropriate or that fails to comply with the requirements of subsection [(5)](#DLM220956) or Schedule [5](#DLM221425).
+(3) The Minister is not obliged to approve a draft code of practice submitted under subsection (1) that the Minister considers is incomplete or inappropriate or that fails to comply with the requirements of subsection (5) or [Schedule 5](#DLM221425).
 
-(4) If no draft code of practice acceptable to the Minister has been submitted under subsection [(1)](#DLM220956) before 1 January 2005, the Minister must prepare, approve, and publish a code of practice after considering any recommendations of—
+(4) If no draft code of practice acceptable to the Minister has been submitted under subsection (1) before 1 January 2005, the Minister must prepare, approve, and publish a code of practice after considering any recommendations of—
 
 - (a) the Retirement Commissioner; and
 - (b) any groups of persons or bodies that, in the opinion of the Minister, represent the interests of operators of retirement villages, residents or intending residents, statutory supervisors, or other persons.
 
-(5) A draft code of practice submitted under subsection [(1)](#DLM220956) or a code of practice prepared under subsection [(4)](#DLM220956) must—
+(5) A draft code of practice submitted under subsection (1) or a code of practice prepared under subsection (4) must—
 
-- (a) specify rules of practice in relation to every matter that the code is required by Schedule [5](#DLM221425) to address:
+- (a) specify rules of practice in relation to every matter that the code is required by [Schedule 5](#DLM221425) to address:
 - (b) be consistent with the rights referred to in the code of residents' rights.
 
 (6) The Minister must publish in the *Gazette* notice of—
 
-- (a) the approval of any code of practice approved by the Minister under subsection [(1)](#DLM220956) or subsection [(4)](#DLM220956) and any variation under section [90(4)](#DLM220957); and
+- (a) the approval of any code of practice approved by the Minister under subsection (1) or subsection (4) and any variation under [section 90(4)](#DLM220957); and
 - (b) the place or places at which copies of the code and any variation can be obtained.
 
 <a id="DLM220957"></a>
@@ -1611,9 +1625,9 @@ In any application for an order against a person under section [82](#DLM220944),
 (1) The code of practice—
 
 - (a) comes into force,—
-  - (i) in the case of the first code of practice, 1 year after it is approved under section [89(1)](#DLM220956) or [(4)](#DLM220372):
-  - (ii) in the case of any subsequent code of practice approved under section [89(1)](#DLM220956), on the date stated by the Minister in the document approving the code; and
-- (b) continues in force until a subsequent code of practice approved under section [89(1)](#DLM220956) comes into force.
+  - (i) in the case of the first code of practice, 1 year after it is approved under [section 89(1) or (4)](#DLM220956):
+  - (ii) in the case of any subsequent code of practice approved under [section 89(1)](#DLM220956), on the date stated by the Minister in the document approving the code; and
+- (b) continues in force until a subsequent code of practice approved under [section 89(1)](#DLM220956) comes into force.
 
 (2) An operator of a retirement village may elect to be bound by a code of practice that is not yet in force, by giving notice of that election to—
 
@@ -1621,12 +1635,12 @@ In any application for an order against a person under section [82](#DLM220944),
 - (b) the statutory supervisor of the village (if there is one); and
 - (c) every resident and intending resident of the retirement village.
 
-(3) If an operator elects, under subsection [(2)](#DLM220957), to be bound by a code of practice that is not yet in force,—
+(3) If an operator elects, under subsection (2), to be bound by a code of practice that is not yet in force,—
 
 - (a) that code must for all purposes be treated as if it were in force in respect of that operator and the retirement village to which the election relates; and
 - (b) any earlier code of practice ceases to apply to that operator and the retirement village to which the election relates.
 
-(4) The code of practice approved under section [89(1)](#DLM220956) or [(4)](#DLM220372) maybe varied by the Minister after considering any recommendations of—
+(4) The code of practice approved under [section 89(1) or (4)](#DLM220956) may be varied by the Minister after considering any recommendations of—
 
 - (a) the Retirement Commissioner; and
 - (b) any groups of persons or bodies that, in the opinion of the Minister, represent the interests of operators of retirement villages, residents or intending residents, statutory supervisors, or other persons.
@@ -1637,14 +1651,14 @@ In any application for an order against a person under section [82](#DLM220944),
 
 #### 91 Retirement Commissioner to provide publication information
 
-(1) Before making any recommendation under section [89](#DLM220956) or section [90(4)](#DLM220957), the Retirement Commissioner must give public notice of—
+(1) Before making any recommendation under [section 89](#DLM220956) or [section 90(4)](#DLM220957), the Retirement Commissioner must give public notice of—
 
 - (a) the places at which the public may inspect or obtain, without charge,—
   - (i) the draft code of practice under consideration; or
   - (ii) the proposed variation under consideration:
 - (b) the last date on which the Retirement Commissioner will receive written submissions on the draft code of practice or variation (which date must not be less than 1 month after the date of the publication of the notice).
 
-(2) The Retirement Commissioner must also ensure that the information required to be given by public notice under subsection [(1)](#DLM220958) can be accessed by the public at a website maintained by the Commissioner.
+(2) The Retirement Commissioner must also ensure that the information required to be given by public notice under subsection (1) can be accessed by the public at a website maintained by the Commissioner.
 
 <a id="DLM220959"></a>
 
@@ -1664,13 +1678,13 @@ In any application for an order against a person under section [82](#DLM220944),
 
 (4) The operator of a retirement village must make a copy of the code of practice available to every resident and intending resident on request.
 
-(5) Subsection [(2)](#DLM220959) is subject to section [93](#DLM220960).
+(5) Subsection (2) is subject to [section 93](#DLM220960).
 
 <a id="DLM220960"></a>
 
 #### 93 Exemption from requirement to comply with code of practice
 
-(1) The Registrar may exempt an operator from complying with any provision of the code of practice if the Registrar is satisfied that the criteria for exemption prescribed under section [105](#DLM220976) are met.
+(1) The Registrar may exempt an operator from complying with any provision of the code of practice if the Registrar is satisfied that the criteria for exemption prescribed under [section 105](#DLM220976) are met.
 
 (2) An operator applies to the Registrar for an exemption by—
 
@@ -1697,7 +1711,7 @@ In any application for an order against a person under section [82](#DLM220944),
 
 (1) A retirement village must always have a registered office in New Zealand.
 
-(2) The registered office of a retirement village at a particular time is the place that is described as its registered office in the register maintained under Schedule [1](#DLM220982) at that time.
+(2) The registered office of a retirement village at a particular time is the place that is described as its registered office in the register maintained under [Schedule 1](#DLM220982) at that time.
 
 (3) The description of the registered office must—
 
@@ -1707,7 +1721,7 @@ In any application for an order against a person under section [82](#DLM220944),
   - (ii) particulars of the location in any building of those offices; or
 - (c) if the registered office is not at the offices of any such firm or person but is located in a building occupied by persons other than the retirement village, state particulars of its location in the building.
 
-[1993 No 105](../1993/105-companies-act-1993.md#DLM319569) s [186](../1993/105-companies-act-1993.md#DLM320858)
+1993 No 105 [s 186](../1993/105-companies-act-1993.md#DLM320858)
 
 ### Change of registered office
 
@@ -1721,7 +1735,7 @@ In any application for an order against a person under section [82](#DLM220944),
 
 (3) The change in the registered office takes effect on a date stated in the notice, not being a date earlier than 5 working days after the notice is registered.
 
-[1993 No 105](../1993/105-companies-act-1993.md#DLM319569) s [187](../1993/105-companies-act-1993.md#DLM320859)
+1993 No 105 [s 187](../1993/105-companies-act-1993.md#DLM320859)
 
 ### Address for service of retirement village
 
@@ -1729,7 +1743,7 @@ In any application for an order against a person under section [82](#DLM220944),
 
 #### 96 Address for service
 
-(1) A retirement village's address for service at any particular time is the address that is described as its address for service in New Zealand in the register maintained under Schedule [1](#DLM220982) at that time.
+(1) A retirement village's address for service at any particular time is the address that is described as its address for service in New Zealand in the register maintained under [Schedule 1](#DLM220982) at that time.
 
 (2) A retirement village's address for service must not be at a postal centre or document exchange.
 
@@ -1739,7 +1753,7 @@ In any application for an order against a person under section [82](#DLM220944),
 
 (5) A change of address for service takes effect on a date stated in the notice, not being a date that is earlier than 5 working days after the notice is registered.
 
-[1993 No 105](../1993/105-companies-act-1993.md#DLM319569) s [193](../1993/105-companies-act-1993.md#DLM320869)
+1993 No 105 [s 193](../1993/105-companies-act-1993.md#DLM320869)
 
 ### Registrar's powers of inspection
 
@@ -1747,11 +1761,12 @@ In any application for an order against a person under section [82](#DLM220944),
 
 #### 97 Registrar's powers of inspection
 
-(1) The Registrar or a person authorised by the Registrar may,(a) for the purpose of—
+(1) The Registrar or a person authorised by the Registrar may,—
 
-- (i) ascertaining whether a retirement village or operator complies, or has complied, with this Act or the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md); or
-- (ii) ascertaining whether the Registrar should exercise any of his or her rights or powers under this Act or the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md); or
-- (iii) detecting offences against this Act or the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md); and
+- (a) for the purpose of—
+  - (i) ascertaining whether a retirement village or operator complies, or has complied, with this Act or the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md); or
+  - (ii) ascertaining whether the Registrar should exercise any of his or her rights or powers under this Act or the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md); or
+  - (iii) detecting offences against this Act or the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md); and
 - (b) if, in the Registrar's opinion, it is in the public interest to do so,—
   - (i) inspect and take copies of relevant documents; or
   - (ii) take possession of relevant documents and remove them from the place where they are kept, and retain them for a reasonable time, for the purpose of taking copies; or
@@ -1759,9 +1774,9 @@ In any application for an order against a person under section [82](#DLM220944),
 
 (2) Nothing in this section affects the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
 
-(3) A person must not obstruct or hinder the Registrar or a person authorised by the Registrar while exercising a power conferred by subsection [(1)](#DLM220968).
+(3) A person must not obstruct or hinder the Registrar or a person authorised by the Registrar while exercising a power conferred by subsection (1).
 
-(4) In this section relevant document, in relation to a retirement village, means a document that contains information relating to—
+(4) In this section **relevant document**, in relation to a retirement village, means a document that contains information relating to—
 
 - (a) the retirement village; or
 - (b) money or other property that is, or has been, managed, supervised, controlled, or held in trust by or for the retirement village.
@@ -1772,7 +1787,7 @@ In any application for an order against a person under section [82](#DLM220944),
 
 #### 98 Disclosure of information and reports
 
-(1) Subsection [(2)](#DLM220969) applies if a person authorised by the Registrar for the purpose of section [97](#DLM220968) has—
+(1) Subsection (2) applies if a person authorised by the Registrar for the purpose of [section 97](#DLM220968) has—
 
 - (a) obtained a document or information in the course of making an inspection under that section; or
 - (b) prepared a report in relation to an inspection under that section.
@@ -1785,22 +1800,22 @@ In any application for an order against a person under section [82](#DLM220944),
 - (d) any person authorised by the Registrar to receive the document, information, or report for the purposes of this Act or in connection with the exercise of powers conferred by this Act; or
 - (e) a liquidator for the purposes of the liquidation of a retirement village or an operator of a retirement village.
 
-(3) A person authorised - by the Registrar for the purposes of section [97](#DLM220968) who has—
+(3) A person authorised by the Registrar for the purposes of [section 97](#DLM220968) who has—
 
 - (a) obtained a document or information in the course of making an inspection under that section; or
 - (b) prepared a report in relation to an inspection under that section—
 
 must give the document, information, or report to the Registrar when directed to do so by the Registrar.
 
-(4) Subsection [(5)](#DLM220969) applies if a person authorised by the Registrar for the purposes of section [97](#DLM220968) has—
+(4) Subsection (5) applies if a person authorised by the Registrar for the purposes of [section 97](#DLM220968) has—
 
 - (a) obtained a document or information in the course of making an inspection under that section; or
 - (b) prepared a report in relation to an inspection under that section.
 
 (5) A person to whom this subsection applies must not disclose that document, information, or report except—
 
-- (a) in accordance with subsection [(2)](#DLM220969) or subsection [(3)](#DLM220969); or
-- (b) subject to the approval of the Registrar, with the con sent of the person to whom it relates; or
+- (a) in accordance with subsection (2) or subsection (3); or
+- (b) subject to the approval of the Registrar, with the consent of the person to whom it relates; or
 - (c) subject to the approval of the Registrar, for the purposes of this Act or in connection with the exercise of powers conferred by this Act; or
 - (d) to the extent that the information, or information contained in the document or report, is available under any Act or in a public document; or
 - (e) subject to the approval of the Registrar, to a liquidator for the purposes of the liquidation of a company or the assets of an overseas company; or
@@ -1808,17 +1823,17 @@ must give the document, information, or report to the Registrar when directed to
 
 <a id="DLM220970"></a>
 
-#### 99 Certain provisions of [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) apply
+#### 99 Certain provisions of Companies Act 1993 apply
 
-(1) Sections [364](../1993/105-companies-act-1993.md#DLM323212) and [388 to 392](../1993/105-companies-act-1993.md#DLM323273) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (which provide for the method of service to be undertaken by the Registrar) apply, with any necessary modifications, in respect of the service of any document by the Registrar under this Act or any regulations made under this Act.
+(1) [Sections 364](../1993/105-companies-act-1993.md#DLM323212) and [388 to 392](../1993/105-companies-act-1993.md#DLM323273) of the Companies Act 1993 (which provide for the method of service to be undertaken by the Registrar) apply, with any necessary modifications, in respect of the service of any document by the Registrar under this Act or any regulations made under this Act.
 
-(2) Sections [368 to 372](../1993/105-companies-act-1993.md#DLM323224) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) apply in respect of the disclosure of information or reports referred to in section [97](#DLM220968), with any necessary modifications.
+(2) [Sections 368 to 372](../1993/105-companies-act-1993.md#DLM323224) of the Companies Act 1993 apply in respect of the disclosure of information or reports referred to in [section 97](#DLM220968), with any necessary modifications.
 
 <a id="DLM220971"></a>
 
 #### 100 Deeds of participation
 
-If a deed of participation relating to the supervision of a retirement village that was entered into before the commencement of section [38](#DLM220884) contains any provision that is inconsistent with this Act, that provision is void.
+If a deed of participation relating to the supervision of a retirement village that was entered into before the commencement of [section 38](#DLM220884) contains any provision that is inconsistent with this Act, that provision is void.
 
 <a id="DLM220972"></a>
 
@@ -1837,7 +1852,7 @@ If a deed of participation relating to the supervision of a retirement village t
 - (i) prescribing forms for the purposes of this Act:
 - (j) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-(2) Without limiting the generality of subsection [(1)(a)](#DLM220972), regulations may be made under that provision—
+(2) Without limiting the generality of subsection (1)(a), regulations may be made under that provision—
 
 - (a) prescribing the information, statements, certificates, documents, or other matters that must or must not be contained in, or endorsed on, or attached to, advertisements or disclosure statements, either generally or in respect of any specified class of advertisement or disclosure statement; or
 - (b) prohibiting or restricting the use in advertisements or disclosure statements of prescribed words, information, statements, sounds, and images, graphics, or other matters, either generally or in respect of any specified class of advertisement or disclosure statement; or
@@ -1847,7 +1862,7 @@ If a deed of participation relating to the supervision of a retirement village t
 
 #### 102 Fees and charges
 
-(1) Without limiting the generality of section [101](#DLM220972), regulations may be made under that section prescribing—
+(1) Without limiting the generality of [section 101](#DLM220972), regulations may be made under that section prescribing—
 
 - (a) fees or other amounts payable to the Registrar or the Registrar-General of Land in respect of the performance of functions and the exercise of powers under this Act or regulations made under this Act:
 - (b) amounts payable to the Registrar by way of penalty for failure to deliver a document within the time prescribed by this Act or regulations made under this Act:
@@ -1855,7 +1870,7 @@ If a deed of participation relating to the supervision of a retirement village t
 
 (2) The Registrar or the Registrar-General of Land may refuse to perform a function or exercise a power until the prescribed fee or amount is paid.
 
-(3) Regulations made under section [101(1)(h)](#DLM220972) may authorise the Registrar or the Registrar-General of Land to waive, in whole or in part and on any conditions prescribed, payment of any amount referred to in subsection [(1)(b)](#DLM220973).
+(3) Regulations made under [section 101(1)(h)](#DLM220972) may authorise the Registrar or the Registrar-General of Land to waive, in whole or in part and on any conditions prescribed, payment of any amount referred to in subsection (1)(b).
 
 (4) Any fee or amount payable to the Registrar or the Registrar-General of Land is recoverable in any court of competent jurisdiction as a debt due to the Crown.
 
@@ -1865,7 +1880,7 @@ If a deed of participation relating to the supervision of a retirement village t
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, declare specified property, buildings, or other premises, or property, buildings, or other premises of a specified class, to be or not to be a retirement village for the purposes of this Act.
 
-(2) The Minister must not recommend the making of any Order in Council under subsection [(1)](#DLM220974) unless, in the opinion of the Minister, the Order in Council is necessary—
+(2) The Minister must not recommend the making of any Order in Council under subsection (1) unless, in the opinion of the Minister, the Order in Council is necessary—
 
 - (a) to prevent the avoidance of obligations under this Act as a consequence of any scheme or arrangement; or
 - (b) to clarify whether—
@@ -1876,19 +1891,19 @@ If a deed of participation relating to the supervision of a retirement village t
 
 <a id="DLM220975"></a>
 
-#### 104 Regulations prescribing criteria for exemptions under section [41](#DLM220887)
+#### 104 Regulations prescribing criteria for exemptions under section 41
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing criteria for the grant of exemptions under section [41](#DLM220887) (which relates to the grant of exemptions from the requirement to appoint a statutory supervisor).
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing criteria for the grant of exemptions under [section 41](#DLM220887) (which relates to the grant of exemptions from the requirement to appoint a statutory supervisor).
 
-(2) The Minister must not recommend the making of any Order in Council under subsection [(1)](#DLM220975) unless, in the opinion of the Minister, the regulations will enable the grant of an exemption from the requirement to appoint a statutory supervisor only in circumstances where the appointment of a statutory supervisor is unnecessary for the protection of residents' interests or undesirable.
+(2) The Minister must not recommend the making of any Order in Council under subsection (1) unless, in the opinion of the Minister, the regulations will enable the grant of an exemption from the requirement to appoint a statutory supervisor only in circumstances where the appointment of a statutory supervisor is unnecessary for the protection of residents' interests or undesirable.
 
 <a id="DLM220976"></a>
 
-#### 105 Regulations prescribing criteria for exemptions under section [93](#DLM220960)
+#### 105 Regulations prescribing criteria for exemptions under section 93
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing criteria for the grant of exemptions under section [93](#DLM220960) (which relates to the grant of exemptions from the requirement to comply with a provision or provisions of the code of practice).
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing criteria for the grant of exemptions under [section 93](#DLM220960) (which relates to the grant of exemptions from the requirement to comply with a provision or provisions of the code of practice).
 
-(2) The Minister must not recommend the making of an Order in Council under subsection [(1)](#DLM220976) unless, in the opinion of the Minister, the regulations will enable the grant of an exemption from the requirement to comply with a provision or provisions of the code of practice only in circumstances where compliance with the provision or provisions that are the subject of the exemption is unnecessary for the protection of residents' interests or undesirable.
+(2) The Minister must not recommend the making of an Order in Council under subsection (1) unless, in the opinion of the Minister, the regulations will enable the grant of an exemption from the requirement to comply with a provision or provisions of the code of practice only in circumstances where compliance with the provision or provisions that are the subject of the exemption is unnecessary for the protection of residents' interests or undesirable.
 
 <a id="DLM220977"></a>
 
@@ -1910,70 +1925,50 @@ If a deed of participation relating to the supervision of a retirement village t
   - (iii) any advertisement for occupation of a retirement village; or
 - (b) applies to any rights or obligations on a resident or operator of a retirement village acting in that capacity.
 
-(2) To avoid doubt, subsection [(1)](#DLM220978) does not exempt any person from the application of any provision of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)—
+(2) To avoid doubt, subsection (1) does not exempt any person from the application of any provision of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)—
 
-- (a) in relation to the offer of any securities (other than a security arising out of a matter referred to in subsection [(1)(a)](#DLM220978)),—
+- (a) in relation to the offer of any securities (other than a security arising out of a matter referred to in subsection (1)(a)),—
   - (i) in the retirement village; or
   - (ii) by any operator of a retirement village; or
 - (b) in relation to an offer of securities to any person who is already a resident and who is not obliged to subscribe to the securities by an occupation right agreement.
 
 <a id="DLM220979"></a>
 
-#### 108 Amendment to [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263)
+#### 108 Amendment to Corporations (Investigation and Management) Act 1989
 
-Section [11](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144909) of the [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) is amended by inserting, after the words “Securities Act 1978”, the words “or the Retirement Villages Act 2003”.
+*Amendment(s) incorporated in the [Act(s)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144909)*.
 
 <a id="DLM220980"></a>
 
-#### 109 Amendments to [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+#### 109 Amendments to Financial Reporting Act 1993
 
-(1) Section [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is amended by adding the following paragraph:
-
-> - (e) every operator within the meaning of the Retirement Villages Act 2003 (other than a receiver or liquidator, or a person who has no financial interest in the village).
-
-(2) Section [9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is amended by adding the following subsections:
-
-> (4) Subsection (5) applies if—
->
-> - (a) the financial statements of an operator of a retirement village (as those terms are defined in sections 5 and 6 of the Retirement Villages Act 2003) include the activities of—
->   - (i) more than 1 retirement village; or
->   - (ii) another trading activity that operates independently of the retirement village; and
-> - (b) either the statutory supervisor of the retirement village, or (if the operator is exempted under section 41 of that Act from appointing a statutory supervisor) the Registrar, as a condition of that exemption, requires the operator to comply with subsection (5).
->
-> (5) If this subsection applies, any requirement for an operator of a retirement village to prepare financial statements includes—
->
-> - (a) a requirement to prepare financial statements in respect of the retirement village as well as in respect of the operator; and
-> - (b) a requirement to lodge a copy of both statements, within 20 working days after the financial statements are required to be signed,—
->   - (i) with the statutory supervisor of the retirement village (if there is one); or
->   - (ii) if the operator is exempted from appointing a statutory supervisor, with the Registrar or with any person the Registrar appoints under a condition of that exemption.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)*.
 
 <a id="DLM220981"></a>
 
-#### 110 Amendment to [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+#### 110 Amendment to Securities Act 1978
 
-Section [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) is amended by adding the following paragraph:
-
-> - (k) an interest in a retirement village that is an interest exempted from this Act by section 107(1) of the Retirement Villages Act 2003.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)*.
 
 <a id="DLM220982"></a>
 
 ## Schedule 1 Registration and register
 
-s [20](#DLM220851)
+[s 20](#DLM220851)
 
-<a id="DLM220983"></a>
+<a id="DLM1963339"></a>
 
-###### Form of register
+### Form of register
 
-<a id="DLM220984"></a>
+<a id="DLM1963340"></a>
 
-###### Register
+#### Register
 
 <a id="DLM220985"></a>
 
 #### 1
 
-The Registrar must ensure that a register of retirement villages registered under Part [2](#DLM220835), the application for registration and supporting documents, and the other documents required to be registered under this Act is kept.
+The Registrar must ensure that a register of retirement villages registered under [Part 2](#DLM220835), the application for registration and supporting documents, and the other documents required to be registered under this Act is kept.
 
 <a id="DLM220986"></a>
 
@@ -1990,9 +1985,9 @@ The register may be—
 - (a) an electronic register; or
 - (b) kept in any other manner that the Registrar thinks fit.
 
-<a id="DLM220988"></a>
+<a id="DLM1963341"></a>
 
-###### Registrar may direct transfer
+#### Registrar may direct transfer
 
 <a id="DLM220989"></a>
 
@@ -2004,19 +1999,19 @@ The Registrar may direct the transfer of part of the register and of any record 
 
 #### 5
 
-Despite clause [4](#DLM220989), the Registrar must not direct the transfer of any part of the register or of any record relating to a particular retirement village unless the operator of the retirement village has requested the transfer and written notice of the proposed transfer is given to the operator.
+Despite [clause 4](#DLM220989), the Registrar must not direct the transfer of any part of the register or of any record relating to a particular retirement village unless the operator of the retirement village has requested the transfer and written notice of the proposed transfer is given to the operator.
 
 <a id="DLM220991"></a>
 
 #### 6
 
-The Registrar must give notice in the *Gazette* of any transfer under clause [4](#DLM220989) as soon as practicable after the transfer is made.
+The Registrar must give notice in the *Gazette* of any transfer under [clause 4](#DLM220989) as soon as practicable after the transfer is made.
 
 <a id="DLM220992"></a>
 
 #### 7
 
-Nothing in clauses [5](#DLM220990) and [6](#DLM220991) applies to the transfer of part of the register or of any record relating to a particular retirement village from one place in New Zealand to another place in New Zealand if—
+Nothing in [clauses 5](#DLM220990) and [6](#DLM220991) applies to the transfer of part of the register or of any record relating to a particular retirement village from one place in New Zealand to another place in New Zealand if—
 
 - (a) the register is an electronic register; and
 - (b) the transfer is of the whole of the register kept in that place.
@@ -2027,9 +2022,9 @@ Nothing in clauses [5](#DLM220990) and [6](#DLM220991) applies to the transfer o
 
 All the records relating to a particular retirement village must be kept in the same place.
 
-<a id="DLM220994"></a>
+<a id="DLM1963342"></a>
 
-###### Registration of documents
+#### Registration of documents
 
 <a id="DLM220995"></a>
 
@@ -2037,7 +2032,7 @@ All the records relating to a particular retirement village must be kept in the 
 
 On receipt of an application for registration as a retirement village or any other document for registration under this Act, the Registrar must,—
 
-- (a) subject to clause [10](#DLM220996), register the document in the register; and
+- (a) subject to [clause 10](#DLM220996), register the document in the register; and
 - (b) give written advice of the registration to the person from whom the document was received.
 
 <a id="DLM220996"></a>
@@ -2057,7 +2052,7 @@ The Registrar may refuse to register a document received by the Registrar for re
 
 #### 11
 
-If the Registrar refuses to register a document in reliance on clause [10](#DLM220996), the Registrar must request either—
+If the Registrar refuses to register a document in reliance on [clause 10](#DLM220996), the Registrar must request either—
 
 - (a) that the document be appropriately amended or completed and submitted for registration again; or
 - (b) that a fresh document be submitted in its place.
@@ -2069,7 +2064,7 @@ If the Registrar refuses to register a document in reliance on clause [10](#DLM2
 A document is **registered** when—
 
 - (a) the document itself is constituted as part of the register; or
-- (b) particulars of the document are entered in any device or facility referred to in clause [3](#DLM220987).
+- (b) particulars of the document are entered in any device or facility referred to in [clause 3](#DLM220987).
 
 <a id="DLM221400"></a>
 
@@ -2077,9 +2072,9 @@ A document is **registered** when—
 
 Neither registration nor refusal of registration of a document by the Registrar affects, or creates a presumption as to, the validity or invalidity of the document or the correctness or otherwise of the information contained in it.
 
-<a id="DLM221401"></a>
+<a id="DLM1963343"></a>
 
-###### Inspection and evidence of register
+#### Inspection and evidence of register
 
 <a id="DLM221402"></a>
 
@@ -2088,7 +2083,7 @@ Neither registration nor refusal of registration of a document by the Registrar 
 A person may, on payment of fees (if any) that are prescribed, inspect—
 
 - (a) any document that constitutes part of the register:
-- (b) particulars of any registered document that have been entered on the register referred to in clause [3](#DLM220987):
+- (b) particulars of any registered document that have been entered on the register referred to in [clause 3](#DLM220987):
 - (c) any registered document, particulars of which have been entered in the register.
 
 <a id="DLM221403"></a>
@@ -2098,7 +2093,7 @@ A person may, on payment of fees (if any) that are prescribed, inspect—
 A person may, on payment of any prescribed fees, require the Registrar to give or certify—
 
 - (a) a copy of, or extract from, a document that constitutes part of the register; or
-- (b) particulars of any registered document that have been entered in the register referred to in clause [3](#DLM220987); or
+- (b) particulars of any registered document that have been entered in the register referred to in [clause 3](#DLM220987); or
 - (c) a copy of, or extract from, a registered document, particulars of which have been entered in that register.
 
 <a id="DLM221404"></a>
@@ -2108,9 +2103,9 @@ A person may, on payment of any prescribed fees, require the Registrar to give o
 A process to compel the production of—
 
 - (a) a registered document kept by the Registrar; or
-- (b) evidence of the entry of particulars of a registered document in the register referred to in clause [3](#DLM220987)—
+- (b) evidence of the entry of particulars of a registered document in the register referred to in [clause 3](#DLM220987)—
 
-must not issue from the Court without the leave of the Court, and, if it is issued from the Court with the leave of the Court, it must have a statement attached to it that it is issued with the leave of the Court.
+must not issue from the court without the leave of the court, and, if it is issued from the court with the leave of the court, it must have a statement attached to it that it is issued with the leave of the court.
 
 <a id="DLM221405"></a>
 
@@ -2119,7 +2114,7 @@ must not issue from the Court without the leave of the Court, and, if it is issu
 A copy of, or extract from, a registered document—
 
 - (a) that constitutes part of the register; or
-- (b) particulars of which have been entered in the register referred to in clause [3](#DLM220987)—
+- (b) particulars of which have been entered in the register referred to in [clause 3](#DLM220987)—
 
 that is certified to be a true copy or extract by the Registrar is admissible in evidence in legal proceedings to the same extent as the original document.
 
@@ -2127,17 +2122,15 @@ that is certified to be a true copy or extract by the Registrar is admissible in
 
 #### 18
 
-An extract certified by the Registrar as containing particulars of a registered document that have been entered in the register referred to in clause [3](#DLM220987) is, in the absence of proof to the contrary, conclusive evidence of the entry of those particulars.
+An extract certified by the Registrar as containing particulars of a registered document that have been entered in the register referred to in [clause 3](#DLM220987) is, in the absence of proof to the contrary, conclusive evidence of the entry of those particulars.
 
 <a id="DLM221407"></a>
 
 ## Schedule 2 Disclosure statements
 
-s [30](#DLM220867)
+[s 30](#DLM220867)
 
-<a id="DLM221408"></a>
-
-###### Required information
+### Required information
 
 <a id="DLM221409"></a>
 
@@ -2178,7 +2171,7 @@ A disclosure statement must contain all prescribed details relating to the follo
 
 A disclosure statement must contain all prescribed details relating to the following:
 
-- (a) the cooling-off period and the right to cancel for delay provided by section [28](#DLM220865) of the Retirement Villages Act 2003, and any additional cooling-off period or right to cancel for delay given by the occupation right agreement:
+- (a) the cooling-off period and the right to cancel for delay provided by [section 28](#DLM220865) of the Retirement Villages Act 2003, and any additional cooling-off period or right to cancel for delay given by the occupation right agreement:
 - (b) whether the operator or a resident can vary an occupation right agreement and if so in what circumstances:
 - (c) the arrangements for termination of an occupation right agreement, including (without limitation)—
   - (i) the effect of termination on the position of other persons living in the residential unit vacated by the resident; and
@@ -2199,7 +2192,7 @@ A disclosure statement must contain all prescribed details relating to the follo
 
 A disclosure statement must—
 
-- (a) disclose whether any holder of a security interest to whom section [12(1)(b)](#DLM220840) applies has refused to consent to the registration of the village and the effect of that refusal; and
+- (a) disclose whether any holder of a security interest to whom [section 12(1)(b)](#DLM220840) applies has refused to consent to the registration of the village and the effect of that refusal; and
 - (b) contain all prescribed details of any exemption from the requirement to comply with a provision or provisions of the code of practice; and
 - (c) contain any other matters required to be included in the statement by the code of practice or any regulations made under the Retirement Villages Act 2003.
 
@@ -2207,13 +2200,13 @@ A disclosure statement must—
 
 ## Schedule 3 Occupation right agreements
 
-s [27](#DLM220864)
+[s 27](#DLM220864)
 
-<a id="DLM221414"></a>
+<a id="DLM2367605"></a>
 
-###### Required information and provisions
+##### Required information and provisions
 
-<a id="DLM221415"></a>
+<a id="DLM1963346"></a>
 
 #### 1
 
@@ -2231,7 +2224,7 @@ The occupation right agreement must contain—
   - (ix) communication to those for whom English is a second language or whose ability to communicate is limited:
 - (b) provisions requiring—
   - (i) the operator and the purchaser to consult with residents before the operator's interest in the village is sold or otherwise disposed of:
-  - (ii) the consultation referred to in subparagraph [(i)](#DLM221415) to take place—
+  - (ii) the consultation referred to in subparagraph (i) to take place—
     - (A) at a time directed by the statutory supervisor of the retirement village (if there is one); or
     - (B) in any other case, at an appropriate time that is a reasonable time before settlement of the transaction:
   - (iii) the operator to consult with residents before appointing a new manager:
@@ -2243,11 +2236,11 @@ The occupation right agreement must contain—
 - (e) any provisions required by the code of practice, unless the operator is exempt from the requirement to comply with that provision:
 - (f) information on the code of residents' rights and the code of practice.
 
-<a id="DLM221416"></a>
+<a id="DLM1963347"></a>
 
 #### 2
 
-The provisions referred to in paragraphs [(a) to (e)](#DLM221415) of clause 1 must be consistent with—
+The provisions referred to in paragraphs (a) to (e) of [clause 1](#DLM1963346) must be consistent with—
 
 - (a) the Retirement Villages Act 2003, and any regulations made under that Act; and
 - (b) any provision in the code of practice, unless the operator is exempt from the requirement to comply with that provision.
@@ -2256,47 +2249,96 @@ The provisions referred to in paragraphs [(a) to (e)](#DLM221415) of clause 1 mu
 
 ## Schedule 4 Code of residents' rights
 
-s [32](#DLM220872)
+[s 32](#DLM220872)
 
-<a id="DLM221418"></a>
+<a id="DLM1963336"></a>
 
 ###### Basic rights of residents
 
 This is a summary of the basic rights given to you by the Retirement Villages Act 2003.
 
-**Services and other benefits**
+<a id="DLM1963348"></a>
 
-- (1) You have the right to services and other benefits promised to you in your occupation right agreement.
+###### *Services and other benefits*
 
-**Information**
+<a id="DLM1963349"></a>
 
-- (2) You have the right to information relating to any matters affecting, or likely to affect, the terms or conditions of your residency.
+#### 1
 
-**Consultation**
+You have the right to services and other benefits promised to you in your occupation right agreement.
 
-- (3) You have the right to be consulted by the operator about any proposed changes in the services and benefits provided or the charges that you pay that will or might have a material impact on your—
-  - (a) occupancy; or
-  - (b) ability to pay for the services and benefits provided.
+<a id="DLM1963350"></a>
 
-**Right to complain**
+###### *Information*
 
-- (4) You have the right to complain to the operator and to receive a response within a reasonable time.
+<a id="DLM1963351"></a>
 
-**Disputes**
+#### 2
 
-- (5) You have the right to a speedy and efficient process for resolving disputes between you and the operator or between you and other residents of the village.
+You have the right to information relating to any matters affecting, or likely to affect, the terms or conditions of your residency.
 
-**Use of support person or representative**
+<a id="DLM1963352"></a>
 
-- (6) You have the right, in your dealings with the operator or other residents of the village, to involve a support person or a person to represent you. The cost of involving a support person or person to represent you must be met by you.
+###### *Consultation*
 
-**Right to be treated with courtesy and have rights respected**
+<a id="DLM1963353"></a>
 
-- (7) You have the right to be treated with courtesy and have your rights respected by the operator, the people who work at the village, and the people who provide services at the village.
+#### 3
 
-**Right not to be exploited**
+You have the right to be consulted by the operator about any proposed changes in the services and benefits provided or the charges that you pay that will or might have a material impact on your—
 
-- (8) You have the right not to be exploited by the operator, the people who work at the village, and the people who provide services at the village.
+- (a) occupancy; or
+- (b) ability to pay for the services and benefits provided.
+
+<a id="DLM1963354"></a>
+
+###### *Right to complain*
+
+<a id="DLM1963355"></a>
+
+#### 4
+
+You have the right to complain to the operator and to receive a response within a reasonable time.
+
+<a id="DLM1963356"></a>
+
+###### *Disputes*
+
+<a id="DLM1963357"></a>
+
+#### 5
+
+You have the right to a speedy and efficient process for resolving disputes between you and the operator or between you and other residents of the village.
+
+<a id="DLM1963358"></a>
+
+###### *Use of support person or representative*
+
+<a id="DLM1963359"></a>
+
+#### 6
+
+You have the right, in your dealings with the operator or other residents of the village, to involve a support person or a person to represent you. The cost of involving a support person or person to represent you must be met by you.
+
+<a id="DLM1963360"></a>
+
+###### *Right to be treated with courtesy and have rights respected*
+
+<a id="DLM1963361"></a>
+
+#### 7
+
+You have the right to be treated with courtesy and have your rights respected by the operator, the people who work at the village, and the people who provide services at the village.
+
+<a id="DLM1963362"></a>
+
+###### *Right not to be exploited*
+
+<a id="DLM1963363"></a>
+
+#### 8
+
+You have the right not to be exploited by the operator, the people who work at the village, and the people who provide services at the village.
 
 <a id="DLM221419"></a>
 
@@ -2308,7 +2350,7 @@ Your rights exist alongside the rights of other residents and the rights of the 
 
 ###### Operator's contact person
 
-If you want more information about your rights or wish to make a complaint against the operator or another resident, the operator's contact person is \[name\] \[telephone number\].
+If you want more information about your rights or wish to make a complaint against the operator or another resident, the operator's contact person is \[*name*\] \[*telephone number*\].
 
 <a id="DLM221421"></a>
 
@@ -2317,7 +2359,7 @@ If you want more information about your rights or wish to make a complaint again
 Other contact persons, if you want to make a complaint about a breach of your rights, are—
 
 - (a) the statutory supervisor (if there is one):
-- (b) the Registrar of Retirement Villages:
+- (b) the Registrar of Retirement Villages.
 - (c) *\[Repealed\]*
 
 <a id="DLM221422"></a>
@@ -2328,8 +2370,8 @@ The Retirement Commissioner publishes information on the code of residents' righ
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (c) of the item “Other contact persons” was repealed, as from 15 December 2005, by section [8(1)](../2005/113-retirement-villages-amendment-act-2005.md#DLM362602) Retirement Villages Amendment Act 2005 (2005 No 113).
-- The item “Information” was inserted, as from 15 December 2005, by section [8(2)](../2005/113-retirement-villages-amendment-act-2005.md#DLM362602) Retirement Villages Amendment Act 2005 (2005 No 113).
+- Schedule 4 **Information**: added, on 15 December 2005, by [section 8(2)](../2005/113-retirement-villages-amendment-act-2005.md#DLM362602) of the Retirement Villages Amendment Act 2005 (2005 No 113).
+- Schedule 4 **Other contact persons** paragraph (c): repealed, on 15 December 2005, by [section 8(1)](../2005/113-retirement-villages-amendment-act-2005.md#DLM362602) of the Retirement Villages Amendment Act 2005 (2005 No 113).
 
 </details>
 
@@ -2337,7 +2379,7 @@ The Retirement Commissioner publishes information on the code of residents' righ
 
 ## Schedule 5 Matters to be included in code of practice
 
-s [89](#DLM220956)
+[s 89](#DLM220956)
 
 The code of practice must specify minimum requirements to be given effect to in any occupation right agreement in relation to the following topics:
 
@@ -2377,7 +2419,7 @@ The matters that must be addressed in the code of practice are—
 The matters that must be addressed in the code of practice are—
 
 - (a) requirements to be included in occupation right agreements about the transfer of residents from independent self-care units to parts of the retirement village providing greater care:
-- (b) requirements relating to the financial and other arrangements that apply in the event of a transfer of a resident in the circumstances referred to in paragraph [(a)](#DLM221429).
+- (b) requirements relating to the financial and other arrangements that apply in the event of a transfer of a resident in the circumstances referred to in paragraph (a).
 
 <a id="DLM221430"></a>
 
@@ -2396,7 +2438,9 @@ The matters that must be addressed in the code of practice are—
 
 - (a) the procedures for making and acknowledging receipt of complaints by residents (including complaints about another resident of the retirement village):
 - (b) requirements for informing a resident about progress on the resident's complaint at regular intervals:
-- (c) the procedures for (i) resolving complaints; and (ii) making decisions on complaints where resolution is not possible:
+- (c) the procedures for—
+  - (i) resolving complaints; and
+  - (ii) making decisions on complaints where resolution is not possible:
 - (d) time limits within which the person dealing with the complaint on behalf of the operator must make and notify a decision on the complaint:
 - (e) requirements as to the form of notification of a decision about a complaint.
 
@@ -2451,16 +2495,61 @@ The matters that must be addressed in the code of practice are requirements in r
 
 ### 1 General
 
-This is an eprint of the Retirement Villages Act 2003. It incorporates all the amendments to the Retirement Villages Act 2003 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Retirement Villages Act 2003. The reprint incorporates all the amendments to the Act as at 1 August 2009, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Disputes Tribunals Amendment Act 2009 (2009 No 22): [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616)
 
 [Retirement Villages Amendment Act 2007](../2007/78-retirement-villages-amendment-act-2007.md#DLM968514) (2007 No 78)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
+[Retirement Villages Act Commencement Order (No 2) 2006](../../../secondary-legislation/pco-drafted/2006/296-retirement-villages-act-commencement-order-no-2-2006.md#DLM409851) (SR 2006/296)
+
+[Retirement Villages Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/197-retirement-villages-act-commencement-order-2006.md#DLM397489) (SR 2006/197)
+
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
+
+[Retirement Villages Amendment Act 2005](../2005/113-retirement-villages-amendment-act-2005.md#DLM362291) (2005 No 113)
+
+New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): [section 10(2)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346495)
+
+Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
