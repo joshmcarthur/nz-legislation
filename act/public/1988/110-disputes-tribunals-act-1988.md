@@ -9,9 +9,9 @@ assent: "1988-07-28"
 
 # Disputes Tribunals Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2007-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2009-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2007
+**Version as at:** 1 August 2009
 
 **Assent:** 28 July 1988
 
@@ -296,23 +296,23 @@ There shall be paid to every Referee, out of money appropriated by Parliament fo
 
 #### 10 Jurisdiction of Tribunals
 
-(1) Subject to this section and to sections [11](#DLM133642) and [12](#DLM133647) of this Act, a Tribunal shall have jurisdiction in respect of—
+(1) Subject to this section and to [sections 11](#DLM133642) and [12](#DLM133647) of this Act, a Tribunal shall have jurisdiction in respect of—
 
-- (a) A claim founded on contract or quasi-contract; and
-- (b) A claim for a declaration that a person is not liable to another person in respect of a claim or demand, founded on contract or quasi-contract, made against that person by that other person; and
-- (c) A claim in tort in respect of—
-  - (i) The destruction or loss of any property:
-  - (ii) Any damage or injury to any property:
-  - (iii) The recovery of any property.
+- (a) a claim founded on contract or quasi-contract; and
+- (b) a claim for a declaration that a person is not liable to another person in respect of a claim or demand, founded on contract or quasi-contract, made against that person by that other person; and
+- (c) a claim in tort in respect of—
+  - (i) the destruction or loss of any property:
+  - (ii) any damage or injury to any property:
+  - (iii) the recovery of any property.
 
-(1A) A Tribunal has jurisdiction to exercise any power conferred on a Court by any enactment listed in Part [1](#DLM134177) of Schedule 1 if—
+(1A) A Tribunal has jurisdiction to exercise any power conferred on a Court by any enactment listed in [Part 1](#DLM134177) of Schedule 1 if—
 
 - (a) the occasion for the exercise of the power arises in the course of proceedings properly before the Tribunal; and
-- (b) subject to section [13](#DLM133648), the total amount in respect of which an order of the Tribunal is sought does not exceed $7,500.
+- (b) subject to section [13](#DLM133648), the total amount in respect of which an order of the Tribunal is sought does not exceed $15,000.
 
 (2) A Tribunal shall have such other jurisdiction as is conferred upon it by any of the enactments specified in Part [2](#DLM134178) of Schedule 1.
 
-(3) Subject to section [13](#DLM133648) of this Act, for the purposes of subsection [(1)](#DLM133638) of this section, a claim is within the jurisdiction of a Tribunal only if the total amount in respect of which an order of the Tribunal is sought does not exceed $7,500, including,—
+(3) Subject to section [13](#DLM133648) of this Act, for the purposes of subsection [(1)](#DLM133638) of this section, a claim is within the jurisdiction of a Tribunal only if the total amount in respect of which an order of the Tribunal is sought does not exceed $15,000, including,—
 
 - (a) Where a claim is made for the recovery of property, the value of that property; and
 - (b) Where a claim is made for a work order, the value of the work sought to be included in the order.
@@ -326,8 +326,9 @@ There shall be paid to every Referee, out of money appropriated by Parliament fo
 <details><summary>Amendment history</summary>
 
 - Subsection (1A) was inserted, as from 19 December 2002, by section [3(1)](../2002/80-disputes-tribunals-amendment-act-2002.md#DLM169827) Disputes Tribunals Amendment Act 2002 (2002 No 80).
+- Section 10(1A)(b): amended, on 1 August 2009, by [section 4](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919611) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Subsection (2) was amended, as from 19 December 2002, by section [3(2)](../2002/80-disputes-tribunals-amendment-act-2002.md#DLM169827) Disputes Tribunals Amendment Act 2002 (2002 No 80) by substituting the words “Part 2 of Schedule 1” for the words “the First Schedule to this Act”.
-- Subsection (3) was amended, as from 3 July 1998, by section [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) Disputes Tribunals Amendment Act 1998 (1998 No 84) by substituting the expression “$7,500” for the expression “$3,000”.
+- Section 10(3): amended, on 1 August 2009, by [section 4](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919611) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 
 </details>
 
@@ -402,7 +403,7 @@ There shall be paid to every Referee, out of money appropriated by Parliament fo
 
 (1) If, but for the amount or value of the subject-matter claimed or in issue, a claim would be within the jurisdiction conferred by section [10(1)](#DLM133638), [(1A)](#DLM133638), or [(2)](#DLM133638), and the parties, by memorandum signed by them or by their respective agents, agree that a Tribunal shall have jurisdiction to hear and determine the claim, a Tribunal shall, notwithstanding anything in subsection [(3)](#DLM133638) of that section or in any other enactment, but subject to subsection [(2)](#DLM133648) of this section, have jurisdiction to hear and determine the claim.
 
-(2) No agreement made pursuant to subsection [(1)](#DLM133648) of this section may confer jurisdiction on a Tribunal to hear and determine any claim where the total amount in respect of which an order of the Tribunal is sought exceeds $12,000, including,—
+(2) No agreement made pursuant to subsection [(1)](#DLM133648) of this section may confer jurisdiction on a Tribunal to hear and determine any claim where the total amount in respect of which an order of the Tribunal is sought exceeds $20,000, including,—
 
 - (a) Where a claim is made for the recovery of any property, the value of that property; and
 - (b) Where a claim is made for a work order, the value of the work sought to be included in that order.
@@ -416,7 +417,7 @@ There shall be paid to every Referee, out of money appropriated by Parliament fo
 <details><summary>Amendment history</summary>
 
 - Subsection (1) was amended, as from 19 December 2002, by section [5](../2002/80-disputes-tribunals-amendment-act-2002.md#DLM169829) Disputes Tribunals Amendment Act 2002 (2002 No 80) by substituting the words “section 10(1), (1A), or (2)” for the words “subsection (1) or subsection (2) of section 10 of this Act”.
-- Subsection (2) was amended, as from 3 July 1998, by section [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) Disputes Tribunals Amendment Act 1998 (1998 No 84) by substituting the expression “$12,000” for the expression “$5,000”.
+- Section 13(2): amended, on 1 August 2009, by [section 5](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919612) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 
 </details>
 
@@ -424,7 +425,7 @@ There shall be paid to every Referee, out of money appropriated by Parliament fo
 
 #### 14 Abandonment to bring claim within jurisdiction
 
-A person may abandon so much of a claim as exceeds $7,500 in order to bring the claim within the jurisdiction of a Tribunal; and in that event the approval of an agreed settlement under section [18(3)](#DLM133656) of this Act or, as the case may require, an order of the Tribunal under this Act or any other enactment, in relation to the claim, shall operate to discharge from liability in respect of the amount so abandoned any other person—
+A person may abandon so much of a claim as exceeds $15,000 in order to bring the claim within the jurisdiction of a Tribunal; and in that event the approval of an agreed settlement under section [18(3)](#DLM133656) of this Act or, as the case may require, an order of the Tribunal under this Act or any other enactment, in relation to the claim, shall operate to discharge from liability in respect of the amount so abandoned any other person—
 
 - (a) Who is a party to that agreed settlement; or
 - (b) Against whom the claim and the subsequent order are made.
@@ -433,7 +434,7 @@ A person may abandon so much of a claim as exceeds $7,500 in order to bring the 
 
 <details><summary>Amendment history</summary>
 
-- Section 14 was amended, as from 5 March 1999, by section [2](../1999/3-disputes-tribunals-amendment-act-1999.md#DLM19356) Disputes Tribunals Amendment Act 1999 (1999 No 3) by substituting the expression “$7,500” for the expression “$3,000”.
+- Section 14: amended, on 1 August 2009, by [section 6](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919613) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 
 </details>
 
@@ -540,15 +541,15 @@ the Tribunal shall proceed to determine the dispute.
 
 (5) Subject to subsection [(7)](#DLM133657) of this section, the monetary restrictions that apply for the purposes of subsection [(4)](#DLM133657) of this section are as follows:
 
-- (a) An order under subsection [(1)(a)](#DLM133657) of this section or under section [47(3)(b)](#DLM133698) of this Act shall not require payment of money exceeding $7,500:
-- (b) A declaration under subsection [(1)(b)](#DLM133657) of this section shall not relate to a claim or demand exceeding $7,500:
-- (c) An order under subsection [(1)(c)](#DLM133657) of this section shall not relate to any property exceeding $7,500 in value:
-- (d) The work to be done or matters to be attended to under a work order shall not exceed $7,500 in value:
-- (e) An order under paragraph [(e)](#DLM133657) or paragraph [(f)](#DLM133657) of subsection (1) of this section shall not be made in respect of an agreement if the total amount in respect of which an order of the Tribunal is sought exceeds $7,500.
+- (a) An order under subsection [(1)(a)](#DLM133657) of this section or under section [47(3)(b)](#DLM133698) of this Act shall not require payment of money exceeding $15,000:
+- (b) A declaration under subsection [(1)(b)](#DLM133657) of this section shall not relate to a claim or demand exceeding $15,000:
+- (c) An order under subsection [(1)(c)](#DLM133657) of this section shall not relate to any property exceeding $15,000 in value:
+- (d) The work to be done or matters to be attended to under a work order shall not exceed $15,000 in value:
+- (e) An order under paragraph [(e)](#DLM133657) or paragraph [(f)](#DLM133657) of subsection (1) of this section shall not be made in respect of an agreement if the total amount in respect of which an order of the Tribunal is sought exceeds $15,000.
 
-(6) Except as provided in subsection [(3)](#DLM133657) of this section, and subject to subsection [(7)](#DLM133657) of this section, a Tribunal shall not, in respect of a claim, make more than one of the orders authorised by paragraphs [(a) to (d)](#DLM133657) of subsection (1) of this section, or by any other enactment, if the aggregate amount or value of those orders exceeds $7,500, and every order so made contrary to this subsection shall be entirely of no effect.
+(6) Except as provided in subsection [(3)](#DLM133657) of this section, and subject to subsection [(7)](#DLM133657) of this section, a Tribunal shall not, in respect of a claim, make more than one of the orders authorised by paragraphs [(a) to (d)](#DLM133657) of subsection (1) of this section, or by any other enactment, if the aggregate amount or value of those orders exceeds $15,000, and every order so made contrary to this subsection shall be entirely of no effect.
 
-(7) Where, in respect of any claim, the jurisdiction of a Tribunal has been extended under an agreement made pursuant to section [13](#DLM133648) of this Act, subsections [(5)](#DLM133657) and [(6)](#DLM133657) of this section shall be read as if every reference in those subsections to $7,500 were a reference to $12,000.
+(7) Where, in respect of any claim, the jurisdiction of a Tribunal has been extended under an agreement made pursuant to section [13](#DLM133648) of this Act, subsections [(5)](#DLM133657) and [(6)](#DLM133657) of this section shall be read as if every reference in those subsections to $15,000 were a reference to $20,000.
 
 (8) Nothing in subsection [(1)](#DLM133657) of this section shall restrict the making by a Tribunal of any order that it is authorised to make by any other enactment.
 
@@ -556,7 +557,14 @@ the Tribunal shall proceed to determine the dispute.
 
 <details><summary>Amendment history</summary>
 
-- Subsections (5) to (7) were amended, as from 3 July 1998, by section [8(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) Disputes Tribunals Amendment Act 1998 (1998 No 84) by substituting the expression “$7,500” for the expression “$3,000”. Subsection (7) was further amended by section [8(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) of that Act by substituting the expression “$12,000” for the expression “$5,000”.
+- Section 19(5)(a): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(5)(b): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(5)(c): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(5)(d): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(5)(e): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(6): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(7): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(7): amended, on 1 August 2009, by [section 7(2)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 
 </details>
 
@@ -1766,12 +1774,14 @@ By repealing from Schedule [1](https://github.com/joshmcarthur/nz-legislation/bl
 
 ### 1 General
 
-This is an eprint of the Disputes Tribunals Act 1988. It incorporates all the amendments to the Disputes Tribunals Act 1988 as at 18 October 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Disputes Tribunals Act 1988. It incorporates all the amendments to the Act as at 1 August 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Disputes Tribunals Amendment Act 2009](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919600) (2009 No 22)
 
 Arbitration Amendment Act 2007 (2007 No 94): [section 11](../2007/94-arbitration-amendment-act-2007.md#DLM970264)
