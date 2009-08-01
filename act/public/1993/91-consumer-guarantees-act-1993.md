@@ -9,24 +9,24 @@ assent: "1993-08-20"
 
 # Consumer Guarantees Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/91-consumer-guarantees-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/91/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/91-consumer-guarantees-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/91/en/2009-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 1 August 2009
 
 **Assent:** 20 August 1993
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+**Commencement:** see section 1(2)
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-This Act is administered in the Ministry of Commerce
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Ministry of Economic Development.
 
 An Act to amend the law relating to—
 
-- (a) The guarantees given, or deemed to be given, to consumers upon the supply of goods or services; and
-- (b) The rights of redress against suppliers and manufacturers in respect of any failure of goods or services to comply with any such guarantees
-
-BE IT ENACTED by the Parliament of New Zealand as follows:
+- (a) the guarantees given, or deemed to be given, to consumers upon the supply of goods or services; and
+- (b) the rights of redress against suppliers and manufacturers in respect of any failure of goods or services to comply with any such guarantees
 
 <a id="DLM311057"></a>
 
@@ -34,7 +34,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) This Act may be cited as the Consumer Guarantees Act 1993.
 
-(2) This Act shall come into force on the 1st day of April 1994.
+(2) This Act shall come into force on 1 April 1994.
 
 <a id="DLM311058"></a>
 
@@ -42,34 +42,34 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (1) In this Act, unless the context otherwise requires,—
 
-**Acquire**,—
+**acquire**,—
 
-- (a) In relation to goods, means obtain by way of gift, purchase, or exchange; and also means take on lease, hire, or hire purchase:
-- (b) In relation to services, includes accept:
+- (a) in relation to goods, means obtain by way of gift, purchase, or exchange; and also means take on lease, hire, or hire purchase:
+- (b) in relation to services, includes accept
 
-**Business** means—
+**business** means—
 
-- (a) Any undertaking whether carried on for gain or reward or not; or
-- (b) Any undertaking in the course of which—
-  - (i) Goods or services are acquired or supplied; or
-  - (ii) Any interest in land is acquired or disposed of—
+- (a) any undertaking whether carried on for gain or reward or not; or
+- (b) any undertaking in the course of which—
+  - (i) goods or services are acquired or supplied; or
+  - (ii) any interest in land is acquired or disposed of—
 
-  whether free of charge or not:
+  whether free of charge or not
 
-**Consumer** means a person who—
+**consumer** means a person who—
 
-- (a) Acquires from a supplier goods or services of a kind ordinarily acquired for personal, domestic, or household use or consumption; and
-- (b) Does not acquire the goods or services, or hold himself or herself out as acquiring the goods or services, for the purpose of—
-  - (i) Resupplying them in trade; or
-  - (ii) Consuming them in the course of a process of production or manufacture; or
-  - (iii) In the case of goods, repairing or treating in trade other goods or fixtures on land:
+- (a) acquires from a supplier goods or services of a kind ordinarily acquired for personal, domestic, or household use or consumption; and
+- (b) does not acquire the goods or services, or hold himself or herself out as acquiring the goods or services, for the purpose of—
+  - (i) resupplying them in trade; or
+  - (ii) consuming them in the course of a process of production or manufacture; or
+  - (iii) in the case of goods, repairing or treating in trade other goods or fixtures on land
 
-**Express guarantee**, in relation to any goods, means an undertaking, assertion, or representation in relation to—
+**express guarantee**, in relation to any goods, means an undertaking, assertion, or representation in relation to—
 
-- (a) The quality, performance, or characteristics of the goods; or
-- (b) The provision of services that are or may at any time be required in respect of the goods; or
-- (c) The supply of parts that are or may at any time be required for the goods; or
-- (d) The future availability of identical goods, or of goods constituting or forming part of a set of which the goods in relation to which the undertaking, assertion, or representation is given or made form part—
+- (a) the quality, performance, or characteristics of the goods; or
+- (b) the provision of services that are or may at any time be required in respect of the goods; or
+- (c) the supply of parts that are or may at any time be required for the goods; or
+- (d) the future availability of identical goods, or of goods constituting or forming part of a set of which the goods in relation to which the undertaking, assertion, or representation is given or made form part—
 
 given or made in connection with the supply of the goods or in connection with the promotion by any means of the supply or use of the goods
 
@@ -81,39 +81,25 @@ given or made in connection with the supply of the goods or in connection with t
   - (ii) ships, aircraft, and vehicles:
   - (iii) animals, including fish:
   - (iv) minerals, trees, and crops, whether on, under, or attached to land or not:
-  - (v) gas and electricity:
+  - (v) electricity and gas:
   - (vi) to avoid doubt, water and computer software; but
 - (c) despite paragraph (b)(i), does not include a whole building, or part of a whole building, attached to land unless the building is a structure that is easily removable and is not designed for residential accommodation
 
-<details><summary>Amendment history</summary>
+**manufacturer** means a person that carries on the business of assembling, producing, or processing goods, and includes—
 
-- goods: this definition was substituted, as from 8 July 2003, by section [3](../2003/33-consumer-guarantees-amendment-act-2003.md#DLM198915) Consumer Guarantees Amendment Act 2003 (2003 No 33).
+- (a) any person that holds itself out to the public as the manufacturer of the goods:
+- (b) any person that attaches its brand or mark or causes or permits its brand or mark to be attached, to the goods:
+- (c) where goods are manufactured outside New Zealand and the foreign manufacturer of the goods does not have an ordinary place of business in New Zealand, a person that imports or distributes those goods
 
-</details>
+**ordinary place of business in New Zealand**, in relation to a manufacturer, does not include a New Zealand subsidiary of a foreign manufacturer
 
-**Manufacturer** means a person that carries on the business of assembling, producing, or processing goods, and includes—
+**ownership**, in relation to goods, means the general property in the goods
 
-- (a) Any person that holds itself out to the public as the manufacturer of the goods:
-- (b) Any person that attaches its brand or mark or causes or permits its brand or mark to be attached, to the goods:
-- (c) Where goods are manufactured outside New Zealand and the foreign manufacturer of the goods does not have an ordinary place of business in New Zealand, a person that imports or distributes those goods:
+**person** includes a local authority, every public body, and any association of persons whether incorporated or not
 
-**Ordinary place of business in New Zealand**, in relation to a manufacturer, does not include a New Zealand subsidiary of a foreign manufacturer
+**price** includes valuable consideration in any form
 
-**Ownership**, in relation to goods, means the general property in the goods
-
-**Person** includes a local authority, every public body, and any association of persons whether incorporated or not
-
-**Price** includes valuable consideration in any form
-
-**Security** includes charge and encumbrance
-
-**Service**
-
-<details><summary>Amendment history</summary>
-
-- Service: this definition was repealed, as from 8 July 2003, by section [3](../2003/33-consumer-guarantees-amendment-act-2003.md#DLM198915) Consumer Guarantees Amendment Act 2003 (2003 No 33).
-
-</details>
+**security** includes charge and encumbrance
 
 **services**—
 
@@ -129,19 +115,7 @@ given or made in connection with the supply of the goods or in connection with t
   - (i) any rights, benefits, privileges, or facilities that are, or are to be, provided, granted, or conferred by a supplier by simply paying or crediting any money to the consumer without the performance of any other task (other than one that is merely incidental to the making of the payment or credit); and
   - (ii) rights or benefits in the form of the supply of goods or the performance of work under a contract of service
 
-<details><summary>Amendment history</summary>
-
-- services: this definition was inserted, as from 8 July 2003, by section [3](../2003/33-consumer-guarantees-amendment-act-2003.md#DLM198915) Consumer Guarantees Amendment Act 2003 (2003 No 33).
-
-</details>
-
-**Subsidiary** has the same meaning as in sections [5](105-companies-act-1993.md#DLM319999) and [6](105-companies-act-1993.md#DLM320101) of the [Companies Act 1993](105-companies-act-1993.md#DLM319569)
-
-<details><summary>Amendment history</summary>
-
-- Subsidiary: this definition was substituted, as from 1 July 1994, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-
-</details>
+**subsidiary** has the same meaning as in [sections 5](105-companies-act-1993.md#DLM319999) and [6](105-companies-act-1993.md#DLM320101) of the Companies Act 1993
 
 **supplier**—
 
@@ -159,28 +133,32 @@ given or made in connection with the supply of the goods or in connection with t
 - (c) for the avoidance of doubt in the following circumstances, means only,—
   - (i) in the case of a supply of electricity as a good, the retailer of the electricity with whom the consumer has a contract; and
   - (ii) in the case of a supply of electricity line function services, the distributor who owns or operates the line that is connected to the consumer's premises; and
-  - (iii) in the case of other services relating to electricity, the person who provides that service to the consumer.
+  - (iii) in the case of other services relating to electricity, the person who provides that service to the consumer
 
-<details><summary>Amendment history</summary>
+**supply**,—
 
-- supplier: this definition was substituted, as from 8 July 2003, by section [3](../2003/33-consumer-guarantees-amendment-act-2003.md#DLM198915) Consumer Guarantees Amendment Act 2003 (2003 No 33).
-- supplier: paragraph (b)(ii) and (iii) of this definition was substituted, as from 1 April 2005, by section [139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) Credit Contracts and Consumer Finance Act 2003 (2003 No 52). *See* sections [141 to 143](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213535) of that Act as to the transitional provisions.
+- (a) in relation to goods, means supply (or resupply) by way of gift, sale, exchange, lease, hire, or hire purchase; and
+- (b) in relation to services, means provide, grant, or confer
 
-</details>
-
-**Supply**,—
-
-- (a) In relation to goods, means supply (or resupply) by way of gift, sale, exchange, lease, hire, or hire purchase; and
-- (b) In relation to services, means provide, grant, or confer:
-
-**Trade** means any trade, business, industry, profession, occupation, activity of commerce, or undertaking relating to the supply or acquisition of goods or services.
+**trade** means any trade, business, industry, profession, occupation, activity of commerce, or undertaking relating to the supply or acquisition of goods or services.
 
 (2) In any case where it is necessary under this Act to determine the time at which a guarantee in this Act commences to apply,—
 
-- (a) Goods shall be treated as supplied at the time when the consumer acquires the right to possess the goods:
-- (b) Services shall be treated as supplied at the time when they are provided, granted, or conferred.
+- (a) goods shall be treated as supplied at the time when the consumer acquires the right to possess the goods:
+- (b) services shall be treated as supplied at the time when they are provided, granted, or conferred.
 
-1971 No 147 s 2; [1986 No 121](../1986/121-fair-trading-act-1986.md#DLM96438) s [2](../1986/121-fair-trading-act-1986.md#DLM96444); Trade Practices Act 1974, ss 4B, 74A(1), (3), (4) (Australia); Consumer Products Warranties Act 1977, s 2(h) (Saskatchewan)
+1971 No 147 s 2; 1986 No 121 [s 2](../1986/121-fair-trading-act-1986.md#DLM96444); Trade Practices Act 1974 ss 4B, 74A(1), (3), (4) (Aust); Consumer Products Warranties Act 1977 s 2(h) (Saskatchewan)
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1) **goods**: substituted, on 8 July 2003, by [section 3](../2003/33-consumer-guarantees-amendment-act-2003.md#DLM198915) of the Consumer Guarantees Amendment Act 2003 (2003 No 33).
+- Section 2(1) **services**: substituted, on 8 July 2003, by [section 3](../2003/33-consumer-guarantees-amendment-act-2003.md#DLM198915) of the Consumer Guarantees Amendment Act 2003 (2003 No 33).
+- Section 2(1) **subsidiary**: substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(1) **supplier**: substituted, on 8 July 2003, by [section 3](../2003/33-consumer-guarantees-amendment-act-2003.md#DLM198915) of the Consumer Guarantees Amendment Act 2003 (2003 No 33).
+- Section 2(1) **supplier** paragraph (b)(ii): substituted, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+- Section 2(1) **supplier** paragraph (b)(iii): substituted, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+
+</details>
 
 <a id="DLM311099"></a>
 
@@ -196,7 +174,7 @@ This Act shall bind the Crown.
 
 (2) No provision of this Act shall be construed as repealing, invalidating, or superseding the provisions of any other Act unless this Act by express provision or by necessary implication clearly intends such a provision to be so construed.
 
-Consumer Products Warranties Act 1977, s 3 (Saskatchewan)
+Consumer Products Warranties Act 1977 s 3 (Saskatchewan)
 
 <a id="DLM312801"></a>
 
@@ -206,33 +184,31 @@ Consumer Products Warranties Act 1977, s 3 (Saskatchewan)
 
 #### 5 Guarantees as to title
 
-(1) Subject to section [41](#DLM312857) of this Act, the following guarantees apply where goods are supplied to a consumer:
+(1) Subject to [section 41](#DLM312857), the following guarantees apply where goods are supplied to a consumer:
 
-- (a) That the supplier has a right to sell the goods; and
-- (b) That the goods are free from any undisclosed security; and
-- (c) That the consumer has the right to undisturbed possession of the goods, except in so far as that right is varied pursuant to—
-  - (i) A term of the agreement for supply in any case where that agreement is a hire purchase agreement within the meaning of the Income Tax Act 2007; or
-  - (ii) A security, or a term of the agreement for supply, in respect of which the consumer has received—
-    - (A) Oral advice, acknowledged in writing by the consumer, as to the way in which the consumer's right to undisturbed possession of the goods could be affected, sufficient to enable a reasonable consumer to understand the general nature and effect of the variation; and
-    - (B) A written copy of the agreement for supply or security, or a written copy of the part thereof which provides for the variation.
+- (a) that the supplier has a right to sell the goods; and
+- (b) that the goods are free from any undisclosed security; and
+- (c) that the consumer has the right to undisturbed possession of the goods, except in so far as that right is varied pursuant to—
+  - (i) a term of the agreement for supply in any case where that agreement is a hire purchase agreement within the meaning of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); or
+  - (ii) a security, or a term of the agreement for supply, in respect of which the consumer has received—
+    - (A) oral advice, acknowledged in writing by the consumer, as to the way in which the consumer's right to undisturbed possession of the goods could be affected, sufficient to enable a reasonable consumer to understand the general nature and effect of the variation; and
+    - (B) a written copy of the agreement for supply or security, or a written copy of the part thereof which provides for the variation.
 
-(2) A reference in subsection [(1)(a)](#DLM312802) of this section to a **right to sell goods** means a right to dispose of the ownership of the goods to the consumer at the time when that ownership is to pass.
+(2) A reference in subsection (1)(a) to a **right to sell** goods means a right to dispose of the ownership of the goods to the consumer at the time when that ownership is to pass.
 
 (3) An **undisclosed security** referred to in this section means any security that was neither disclosed to the consumer in writing before he or she agreed to the supply nor created by or with the express consent of the consumer.
 
-(4) Nothing in subsection [(1)(a)](#DLM312802) or [(1)(b)](#DLM312802) of this section shall apply in any case where the goods are only hired or leased.
+(4) Nothing in subsection (1)(a) or (1)(b) shall apply in any case where the goods are only hired or leased.
 
-(5) Where the goods are only hired or leased, the guarantee set out in subsection [(1)(c)](#DLM312802) of this section shall confer a right to undisturbed possession of the goods only for the period of the hire or lease.
+(5) Where the goods are only hired or leased, the guarantee set out in subsection (1)(c) shall confer a right to undisturbed possession of the goods only for the period of the hire or lease.
 
-(6) Part [2](#DLM312818) of this Act gives the consumer a right of redress against the supplier where the goods fail to comply with any guarantee in this section.
+(6) [Part 2](#DLM312818) gives the consumer a right of redress against the supplier where the goods fail to comply with any guarantee in this section.
 
-[1908 No 168](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) s [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md); 1971 No 147 s 11
+1908 No 168 [s 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md); 1971 No 147 s 11
 
 <details><summary>Amendment history</summary>
 
-- Section 5(1)(c)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1)(c)(i) was amended, as from 1 April 2005, by section [139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) Credit Contracts and Consumer Finance Act 2003 (2003 No 52) by substituting the words “Income Tax Act 1994” for the words “Hire Purchase Act 1971”. *See* sections [141 to 143](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213535) of that Act as to the transitional provisions.
-- Subsection (1)(c)(i) was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Section 5(1)(c)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -240,133 +216,133 @@ Consumer Products Warranties Act 1977, s 3 (Saskatchewan)
 
 #### 6 Guarantee as to acceptable quality
 
-(1) Subject to section [41](#DLM312857) of this Act, where goods are supplied to a consumer there is a guarantee that the goods are of acceptable quality.
+(1) Subject to [section 41](#DLM312857), where goods are supplied to a consumer there is a guarantee that the goods are of acceptable quality.
 
 (2) Where the goods fail to comply with the guarantee in this section,—
 
-- (a) Part [2](#DLM312818) of this Act may give the consumer a right of redress against the supplier; and
-- (b) Part [3](#DLM312832) of this Act may give the consumer a right of redress against the manufacturer.
+- (a) [Part 2](#DLM312818) may give the consumer a right of redress against the supplier; and
+- (b) [Part 3](#DLM312832) may give the consumer a right of redress against the manufacturer.
 
-[1908 No 168](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) s [16(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md); 1971 No 147 s 12; Consumer Products Warranties Act 1977, s 11(4), 11(7) (Saskatchewan)
+1908 No 168 [s 16(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md); 1971 No 147 s 12; Consumer Products Warranties Act 1977 s 11(4), (7) (Saskatchewan)
 
 <a id="DLM312808"></a>
 
-#### 7 Meaning of **acceptable quality**
+#### 7 Meaning of acceptable quality
 
-(1) For the purposes of section [6](#DLM312807) of this Act, goods are of acceptable quality if they are as—
+(1) For the purposes of [section 6](#DLM312807), goods are of **acceptable quality** if they are as—
 
-- (a) Fit for all the purposes for which goods of the type in question are commonly supplied; and
-- (b) Acceptable in appearance and finish; and
-- (c) Free from minor defects; and
-- (d) Safe; and
-- (e) Durable,—
+- (a) fit for all the purposes for which goods of the type in question are commonly supplied; and
+- (b) acceptable in appearance and finish; and
+- (c) free from minor defects; and
+- (d) safe; and
+- (e) durable,—
 
 as a reasonable consumer fully acquainted with the state and condition of the goods, including any hidden defects, would regard as acceptable, having regard to—
 
-- (f) The nature of the goods:
-- (g) The price (where relevant):
-- (h) Any statements made about the goods on any packaging or label on the goods:
-- (i) Any representation made about the goods by the supplier or the manufacturer:
-- (j) All other relevant circumstances of the supply of the goods.
+- (f) the nature of the goods:
+- (g) the price (where relevant):
+- (h) any statements made about the goods on any packaging or label on the goods:
+- (i) any representation made about the goods by the supplier or the manufacturer:
+- (j) all other relevant circumstances of the supply of the goods.
 
 (2) Where any defects in goods have been specifically drawn to the consumer's attention before he or she agreed to the supply, then notwithstanding that a reasonable consumer may not have regarded the goods as acceptable with those defects, the goods will not fail to comply with the guarantee as to acceptable quality by reason only of those defects.
 
-(3) Where goods are displayed for sale or hire, the defects that are to be treated as having been specifically drawn to the consumer's attention for the purposes of subsection [(2)](#DLM312808) of this section are those disclosed on a written notice displayed with the goods.
+(3) Where goods are displayed for sale or hire, the defects that are to be treated as having been specifically drawn to the consumer's attention for the purposes of subsection (2) are those disclosed on a written notice displayed with the goods.
 
 (4) Goods will not fail to comply with the guarantee of acceptable quality if—
 
-- (a) The goods have been used in a manner, or to an extent which is inconsistent with the manner or extent of use that a reasonable consumer would expect to obtain from the goods; and
-- (b) The goods would have complied with the guarantee of acceptable quality if they had not been used in that manner or to that extent.
+- (a) the goods have been used in a manner, or to an extent which is inconsistent with the manner or extent of use that a reasonable consumer would expect to obtain from the goods; and
+- (b) the goods would have complied with the guarantee of acceptable quality if they had not been used in that manner or to that extent.
 
-(5) A reference in subsections [(2)](#DLM312808) and [(3)](#DLM312808) of this section to a defect means any failure of the goods to comply with the guarantee of acceptable quality.
+(5) A reference in subsections (2) and (3) to a defect means any failure of the goods to comply with the guarantee of acceptable quality.
 
-Consumer Products Warranties Act 1977, ss 2(a), 34 (Saskatchewan)
+Consumer Products Warranties Act 1977 ss 2(a), 34 (Saskatchewan)
 
 <a id="DLM312809"></a>
 
 #### 8 Guarantees as to fitness for particular purpose
 
-(1) Subject to section [41](#DLM312857) of this Act, the following guarantees apply where goods are supplied to a consumer:
+(1) Subject to [section 41](#DLM312857), the following guarantees apply where goods are supplied to a consumer:
 
-- (a) That the goods are reasonably fit for any particular purpose that the consumer makes known, expressly or by implication, to the supplier as the purpose for which the goods are being acquired by the consumer; and
-- (b) That the goods are reasonably fit for any particular purpose for which the supplier represents that they are or will be fit.
+- (a) that the goods are reasonably fit for any particular purpose that the consumer makes known, expressly or by implication, to the supplier as the purpose for which the goods are being acquired by the consumer; and
+- (b) that the goods are reasonably fit for any particular purpose for which the supplier represents that they are or will be fit.
 
 (2) Those guarantees do not apply where the circumstances show that—
 
-- (a) The consumer does not rely on the supplier's skill or judgment; or
-- (b) It is unreasonable for the consumer to rely on the supplier's skill or judgment.
+- (a) the consumer does not rely on the supplier's skill or judgment; or
+- (b) it is unreasonable for the consumer to rely on the supplier's skill or judgment.
 
 (3) This section applies whether or not the purpose is a purpose for which the goods are commonly supplied.
 
-(4) Part [2](#DLM312818) of this Act gives the consumer a right of redress against the supplier where the goods fail to comply with any guarantee in this section.
+(4) [Part 2](#DLM312818) gives the consumer a right of redress against the supplier where the goods fail to comply with any guarantee in this section.
 
-[1908 No 168](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) s [16(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md); 1971 No 147 s 13
+1908 No 168 [s 16(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md); 1971 No 147 s 13
 
 <a id="DLM312810"></a>
 
 #### 9 Guarantee that goods comply with description
 
-(1) Subject to section [41](#DLM312857) of this Act, where goods are supplied by description to a consumer, there is a guarantee that the goods correspond with the description.
+(1) Subject to [section 41](#DLM312857), where goods are supplied by description to a consumer, there is a guarantee that the goods correspond with the description.
 
 (2) A supply of goods is not prevented from being a supply by description by reason only that, being exposed for sale or hire, they are selected by a consumer.
 
-(3) If the goods are supplied by reference to a sample or demonstration model as well as by description, the guarantees in this section and in section [10](#DLM312811) of this Act will both apply.
+(3) If the goods are supplied by reference to a sample or demonstration model as well as by description, the guarantees in this section and in [section 10](#DLM312811) will both apply.
 
 (4) Where the goods fail to comply with the guarantee in this section,—
 
-- (a) Part [2](#DLM312818) of this Act gives the consumer a right of redress against the supplier; and
-- (b) Part [3](#DLM312832) of this Act may give the consumer a right of redress against the manufacturer.
+- (a) [Part 2](#DLM312818) gives the consumer a right of redress against the supplier; and
+- (b) [Part 3](#DLM312832) may give the consumer a right of redress against the manufacturer.
 
-[1908 No 168](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) s [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md); 1971 No 147 s 14(2); Trade Practices Act 1974, s 70(2) (Australia)
+1908 No 168 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md); 1971 No 147 s 14(2); Trade Practices Act 1974 s 70(2) (Aust)
 
 <a id="DLM312811"></a>
 
 #### 10 Guarantee that goods comply with sample
 
-(1) Subject to section [41](#DLM312857) of this Act, the following guarantees apply where goods are supplied to a consumer by reference to a sample or demonstration model:
+(1) Subject to [section 41](#DLM312857), the following guarantees apply where goods are supplied to a consumer by reference to a sample or demonstration model:
 
-- (a) That the goods correspond with the sample or demonstration model in quality; and
-- (b) That the consumer will have a reasonable opportunity to compare the goods with the sample.
+- (a) that the goods correspond with the sample or demonstration model in quality; and
+- (b) that the consumer will have a reasonable opportunity to compare the goods with the sample.
 
-(2) If the goods are supplied by reference to a sample or demonstration model as well as by description, the guarantees in this section and section [9](#DLM312810) of this Act will both apply.
+(2) If the goods are supplied by reference to a sample or demonstration model as well as by description, the guarantees in this section and [section 9](#DLM312810) will both apply.
 
-(3) Part [2](#DLM312818) of this Act gives the consumer a right of redress against the supplier where the goods fail to comply with any guarantee in this section.
+(3) [Part 2](#DLM312818) gives the consumer a right of redress against the supplier where the goods fail to comply with any guarantee in this section.
 
-[1908 No 168](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) s [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md); 1971 No 147 s 14(1)
+1908 No 168 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md); 1971 No 147 s 14(1)
 
 <a id="DLM312812"></a>
 
 #### 11 Guarantee as to price
 
-(1) Subject to section [41](#DLM312857) of this Act, where goods are supplied to a consumer there is a guarantee that the consumer is not liable to pay to the supplier more than a reasonable price for the goods in any case where the price for the goods is not—
+(1) Subject to [section 41](#DLM312857), where goods are supplied to a consumer there is a guarantee that the consumer is not liable to pay to the supplier more than a reasonable price for the goods in any case where the price for the goods is not—
 
-- (a) Determined by the contract; nor
-- (b) Left to be determined in a manner agreed by the contract; nor
-- (c) Left to be determined by the course of dealing between the parties.
+- (a) determined by the contract; nor
+- (b) left to be determined in a manner agreed by the contract; nor
+- (c) left to be determined by the course of dealing between the parties.
 
 (2) Where there is a failure to comply with the guarantee in this section, the consumer's right of redress is to refuse to pay more than a reasonable price.
 
-(3) Nothing in Part [2](#DLM312818) of this Act confers any other right of redress.
+(3) Nothing in [Part 2](#DLM312818) confers any other right of redress.
 
-[1908 No 168](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) s [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md); Supply of Goods and Services Act 1982, s 15 (UK)
+1908 No 168 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md); Supply of Goods and Services Act 1982 s 15 (UK)
 
 <a id="DLM312813"></a>
 
 #### 12 Guarantee as to repairs and spare parts
 
-(1) Subject to sections [41](#DLM312857) and [42](#DLM312858) of this Act, where goods are first supplied to a consumer in New Zealand (whether or not that supply is the first-ever supply of the goods), there is a guarantee that the manufacturer will take reasonable action to ensure that facilities for repair of the goods and supply of parts for the goods are reasonably available for a reasonable period after the goods are so supplied.
+(1) Subject to [sections 41](#DLM312857) and [42](#DLM312858), where goods are first supplied to a consumer in New Zealand (whether or not that supply is the first-ever supply of the goods), there is a guarantee that the manufacturer will take reasonable action to ensure that facilities for repair of the goods and supply of parts for the goods are reasonably available for a reasonable period after the goods are so supplied.
 
-(2) Part [3](#DLM312832) of this Act gives the consumer a right of redress against the manufacturer where the goods fail to comply with the guarantee in this section.
+(2) [Part 3](#DLM312832) gives the consumer a right of redress against the manufacturer where the goods fail to comply with the guarantee in this section.
 
-Trade Practices Act 1974, s 74F(1) (Australia); Consumer Products Warranties Act 1977, s 11(8) (Saskatchewan)
+Trade Practices Act 1974 s 74F(1) (Aust); Consumer Products Warranties Act 1977 s 11(8) (Saskatchewan)
 
 <a id="DLM312814"></a>
 
 #### 13 Express guarantees
 
-(1) Where goods are supplied to a consumer, this Act applies to any express guarantee given by a manufacturer of the goods which is binding on the manufacturer in accordance with section [14](#DLM312816) of this Act.
+(1) Where goods are supplied to a consumer, this Act applies to any express guarantee given by a manufacturer of the goods which is binding on the manufacturer in accordance with [section 14](#DLM312816).
 
-(2) Part [3](#DLM312832) of this Act gives the consumer a right of redress against the manufacturer where the goods fail to comply with any such guarantee.
+(2) [Part 3](#DLM312832) gives the consumer a right of redress against the manufacturer where the goods fail to comply with any such guarantee.
 
 ### General provisions
 
@@ -380,13 +356,13 @@ Trade Practices Act 1974, s 74F(1) (Australia); Consumer Products Warranties Act
 
 (3) Proof that a consumer was given a document containing express guarantees by a manufacturer in respect of goods in connection with the supply of those goods to the consumer shall, in the absence of proof to the contrary, constitute proof that the document was given to the consumer with the authority of the manufacturer.
 
-Trade Practices Act 1974, s 74G (Australia)
+Trade Practices Act 1974 s 74G (Aust)
 
 <a id="DLM312817"></a>
 
 #### 15 Contracts of work and materials
 
-The guarantees in this Part of this Act apply whether or not the goods are supplied in connection with a service.
+The guarantees in this Part apply whether or not the goods are supplied in connection with a service.
 
 <a id="DLM312818"></a>
 
@@ -398,16 +374,16 @@ The guarantees in this Part of this Act apply whether or not the goods are suppl
 
 #### 16 Circumstances where consumers have right of redress against suppliers
 
-This Part of this Act gives a consumer a right of redress against a supplier of goods where the goods fail to comply with any guarantee set out in any of sections [5 to 10](#DLM312802) of this Act.
+This Part gives a consumer a right of redress against a supplier of goods where the goods fail to comply with any guarantee set out in any of [sections 5 to 10](#DLM312802).
 
 <a id="DLM312821"></a>
 
 #### 17 Exception in respect of guarantee as to acceptable quality
 
-Notwithstanding section [16](#DLM312820) of this Act, where—
+Notwithstanding [section 16](#DLM312820), where—
 
-- (a) The manufacturer, or a servant or agent of the manufacturer, makes a representation in respect of goods (otherwise than a statement on any packaging or label); and
-- (b) The goods would have complied with the guarantee of acceptable quality if that representation had not been made,—
+- (a) the manufacturer, or a servant or agent of the manufacturer, makes a representation in respect of goods (otherwise than a statement on any packaging or label); and
+- (b) the goods would have complied with the guarantee of acceptable quality if that representation had not been made,—
 
 there shall be no right of redress against the supplier under this Act in respect of the failure of the goods to comply with the guarantee of acceptable quality.
 
@@ -417,23 +393,23 @@ there shall be no right of redress against the supplier under this Act in respec
 
 #### 18 Options against suppliers where goods do not comply with guarantees
 
-(1) Where a consumer has a right of redress against the supplier in accordance with this Part of this Act in respect of the failure of any goods to comply with a guarantee, the consumer may exercise the following remedies.
+(1) Where a consumer has a right of redress against the supplier in accordance with this Part in respect of the failure of any goods to comply with a guarantee, the consumer may exercise the following remedies.
 
 (2) Where the failure can be remedied, the consumer may—
 
-- (a) Require the supplier to remedy the failure within a reasonable time in accordance with section [19](#DLM312824) of this Act:
-- (b) Where a supplier who has been required to remedy a failure refuses or neglects to do so, or does not succeed in doing so within a reasonable time,—
-  - (i) Have the failure remedied elsewhere and obtain from the supplier all reasonable costs incurred in having the failure remedied; or
-  - (ii) Subject to section [20](#DLM312826) of this Act, reject the goods in accordance with section [22](#DLM312829) of this Act.
+- (a) require the supplier to remedy the failure within a reasonable time in accordance with [section 19](#DLM312824):
+- (b) where a supplier who has been required to remedy a failure refuses or neglects to do so, or does not succeed in doing so within a reasonable time,—
+  - (i) have the failure remedied elsewhere and obtain from the supplier all reasonable costs incurred in having the failure remedied; or
+  - (ii) subject to [section 20](#DLM312826), reject the goods in accordance with [section 22](#DLM312829).
 
-(3) Where the failure cannot be remedied or is of a substantial character within the meaning of section [21](#DLM312828) of this Act, the consumer may—
+(3) Where the failure cannot be remedied or is of a substantial character within the meaning of [section 21](#DLM312828), the consumer may—
 
-- (a) Subject to section [20](#DLM312826) of this Act, reject the goods in accordance with section [22](#DLM312829) of this Act; or
-- (b) Obtain from the supplier damages in compensation for any reduction in value of the goods below the price paid or payable by the consumer for the goods.
+- (a) subject to [section 20](#DLM312826), reject the goods in accordance with [section 22](#DLM312829); or
+- (b) obtain from the supplier damages in compensation for any reduction in value of the goods below the price paid or payable by the consumer for the goods.
 
-(4) In addition to the remedies set out in subsection [(2)](#DLM312823) and subsection [(3)](#DLM312823) of this section, the consumer may obtain from the supplier damages for any loss or damage to the consumer resulting from the failure (other than loss or damage through reduction in value of the goods) which was reasonably foreseeable as liable to result from the failure.
+(4) In addition to the remedies set out in subsection (2) and subsection (3), the consumer may obtain from the supplier damages for any loss or damage to the consumer resulting from the failure (other than loss or damage through reduction in value of the goods) which was reasonably foreseeable as liable to result from the failure.
 
-Consumer Products Warranties Act 1977, s 20(1) (Saskatchewan)
+Consumer Products Warranties Act 1977 s 20(1) (Saskatchewan)
 
 <a id="DLM312824"></a>
 
@@ -441,15 +417,15 @@ Consumer Products Warranties Act 1977, s 20(1) (Saskatchewan)
 
 (1) A supplier may comply with a requirement to remedy a failure of any goods to comply with a guarantee—
 
-- (a) By—
-  - (i) Repairing the goods (in any case where the failure does not relate to title); or
-  - (ii) Curing any defect in title (in any case where the failure relates to title); or
-- (b) By replacing the goods with goods of identical type; or
-- (c) Where the supplier cannot reasonably be expected to repair the goods, by providing a refund of any money paid or other consideration provided by the consumer in respect of the goods.
+- (a) by—
+  - (i) repairing the goods (in any case where the failure does not relate to title); or
+  - (ii) curing any defect in title (in any case where the failure relates to title); or
+- (b) by replacing the goods with goods of identical type; or
+- (c) where the supplier cannot reasonably be expected to repair the goods, by providing a refund of any money paid or other consideration provided by the consumer in respect of the goods.
 
-(2) Where a consumer obtains goods to replace defective goods pursuant to subsection [(1)](#DLM312824) of this section, the replacement goods shall, for the purposes of this Act, be deemed to be supplied by the supplier and the guarantees and obligations arising under this Act consequent upon a supply of goods to a consumer shall apply to the replacement goods.
+(2) Where a consumer obtains goods to replace defective goods pursuant to subsection (1), the replacement goods shall, for the purposes of this Act, be deemed to be supplied by the supplier and the guarantees and obligations arising under this Act consequent upon a supply of goods to a consumer shall apply to the replacement goods.
 
-(3) A refund referred to in subsection [(1)(c)](#DLM312824) of this section means a refund in cash of the money paid or the value of any other consideration provided, or both, as the case may require.
+(3) A refund referred to in subsection (1)(c) means a refund in cash of the money paid or the value of any other consideration provided, or both, as the case may require.
 
 ### Provisions relating to rejection of goods
 
@@ -459,32 +435,32 @@ Consumer Products Warranties Act 1977, s 20(1) (Saskatchewan)
 
 (1) The right to reject goods conferred by this Act shall not apply if—
 
-- (a) The right is not exercised within a reasonable time within the meaning of subsection [(2)](#DLM312826) of this section; or
-- (b) The goods have been disposed of by the consumer, or have been lost or destroyed while in the possession of a person other than the supplier or an agent of the supplier; or
-- (c) The goods were damaged after delivery to the consumer for reasons not related to their state or condition at the time of supply; or
-- (d) The goods have been attached to or incorporated in any real or personal property and they cannot be detached or isolated without damaging them.
+- (a) the right is not exercised within a reasonable time within the meaning of subsection (2); or
+- (b) the goods have been disposed of by the consumer, or have been lost or destroyed while in the possession of a person other than the supplier or an agent of the supplier; or
+- (c) the goods were damaged after delivery to the consumer for reasons not related to their state or condition at the time of supply; or
+- (d) the goods have been attached to or incorporated in any real or personal property and they cannot be detached or isolated without damaging them.
 
-(2) In subsection [(1)(a)](#DLM312826) of this section, the term **reasonable time** means a period from the time of supply of the goods in which it would be reasonable to expect the defect to become apparent having regard to—
+(2) In subsection (1)(a), the term **reasonable time** means a period from the time of supply of the goods in which it would be reasonable to expect the defect to become apparent having regard to—
 
-- (a) The type of goods:
-- (b) The use to which a consumer is likely to put them:
-- (c) The length of time for which it is reasonable for them to be used:
-- (d) The amount of use to which it is reasonable for them to be put before the defect becomes apparent.
+- (a) the type of goods:
+- (b) the use to which a consumer is likely to put them:
+- (c) the length of time for which it is reasonable for them to be used:
+- (d) the amount of use to which it is reasonable for them to be put before the defect becomes apparent.
 
-(3) This section applies notwithstanding section [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md).
+(3) This section applies notwithstanding [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the Sale of Goods Act 1908.
 
-Consumer Products Warranties Act 1977, s 20(2), (3) (Saskatchewan)
+Consumer Products Warranties Act 1977 s 20(2), (3) (Saskatchewan)
 
 <a id="DLM312828"></a>
 
 #### 21 Failure of substantial character
 
-For the purposes of section [18(3)](#DLM312823) of this Act, a failure to comply with a guarantee is of a substantial character in any case where—
+For the purposes of [section 18(3)](#DLM312823), a failure to comply with a guarantee is of a substantial character in any case where—
 
-- (a) The goods would not have been acquired by a reasonable consumer fully acquainted with the nature and extent of the failure; or
-- (b) The goods depart in one or more significant respects from the description by which they were supplied or, where they were supplied by reference to a sample or demonstration model, from the sample or demonstration model; or
-- (c) The goods are substantially unfit for a purpose for which goods of the type in question are commonly supplied or, where section [8(1)](#DLM312809) of this Act applies, the goods are unfit for a particular purpose made known to the supplier or represented by the supplier to be a purpose for which the goods would be fit, and the goods cannot easily and within a reasonable time be remedied to make them fit for such purpose; or
-- (d) The goods are not of acceptable quality within the meaning of section [7](#DLM312808) of this Act because they are unsafe.
+- (a) the goods would not have been acquired by a reasonable consumer fully acquainted with the nature and extent of the failure; or
+- (b) the goods depart in 1 or more significant respects from the description by which they were supplied or, where they were supplied by reference to a sample or demonstration model, from the sample or demonstration model; or
+- (c) the goods are substantially unfit for a purpose for which goods of the type in question are commonly supplied or, where [section 8(1)](#DLM312809) applies, the goods are unfit for a particular purpose made known to the supplier or represented by the supplier to be a purpose for which the goods would be fit, and the goods cannot easily and within a reasonable time be remedied to make them fit for such purpose; or
+- (d) the goods are not of acceptable quality within the meaning of [section 7](#DLM312808) because they are unsafe.
 
 <a id="DLM312829"></a>
 
@@ -494,17 +470,17 @@ For the purposes of section [18(3)](#DLM312823) of this Act, a failure to comply
 
 (2) Where the consumer exercises the right to reject goods, the consumer shall return the rejected goods to the supplier—
 
-- (a) Unless,—
-  - (i) Because of the nature of the failure to comply with the guarantee in respect of which the consumer has the right to reject the goods; or
-  - (ii) Because of the size or height or method of attachment,—
+- (a) unless,—
+  - (i) because of the nature of the failure to comply with the guarantee in respect of which the consumer has the right to reject the goods; or
+  - (ii) because of the size or height or method of attachment,—
 
   the goods cannot be returned or removed or transported without significant cost to the consumer, in which case the supplier shall collect the goods at the expense of the supplier; or
 
-- (b) Unless the goods have already been returned to, or retrieved by, the supplier.
+- (b) unless the goods have already been returned to, or retrieved by, the supplier.
 
 (3) Where the ownership in the goods has passed to the consumer before the consumer exercises the right of rejection, the ownership in the goods revests in the supplier upon notification of rejection.
 
-Trade Practices Act 1974, s 75A (Australia); Consumer Products Warranties Act 1977, ss 18, 22, 23 (Saskatchewan)
+Trade Practices Act 1974 s 75A (Aust); Consumer Products Warranties Act 1977 ss 18, 22, 23 (Saskatchewan)
 
 <a id="DLM312830"></a>
 
@@ -512,24 +488,24 @@ Trade Practices Act 1974, s 75A (Australia); Consumer Products Warranties Act 19
 
 (1) Where the consumer exercises the right to reject goods, the consumer may choose to have either—
 
-- (a) A refund of any money paid or other consideration provided by the consumer in respect of the rejected goods; or
-- (b) Goods of the same type and of similar value to replace the rejected goods, where such goods are reasonably available to the supplier as part of the stock of the supplier,—
+- (a) a refund of any money paid or other consideration provided by the consumer in respect of the rejected goods; or
+- (b) goods of the same type and of similar value to replace the rejected goods, where such goods are reasonably available to the supplier as part of the stock of the supplier,—
 
 and the supplier shall make provision accordingly.
 
-(2) A refund referred to in subsection [(1)(a)](#DLM312830) of this section means a refund in cash of the money paid or the value of any other consideration provided, or both, as the case may require.
+(2) A refund referred to in subsection (1)(a) means a refund in cash of the money paid or the value of any other consideration provided, or both, as the case may require.
 
 (3) The obligation to refund cannot be satisfied by permitting the consumer to acquire goods from the supplier.
 
-(4) Where a consumer obtains goods to replace rejected goods pursuant to subsection [(1)(b)](#DLM312830) of this section, the replacement goods shall, for the purposes of this Act, be deemed to be supplied by the supplier, and the guarantees and obligations arising under this Act consequent upon a supply of goods to a consumer shall apply to the replacement goods.
+(4) Where a consumer obtains goods to replace rejected goods pursuant to subsection (1)(b), the replacement goods shall, for the purposes of this Act, be deemed to be supplied by the supplier, and the guarantees and obligations arising under this Act consequent upon a supply of goods to a consumer shall apply to the replacement goods.
 
 <a id="DLM312831"></a>
 
 #### 24 Rights of donees
 
-Where a consumer acquires goods from a supplier and gives them to another person as a gift, that person may, subject to any defence which would be available to the supplier against the consumer, exercise any rights or remedies under this Part of this Act which would be available to that person if he or she had acquired the goods from the supplier, and any reference in this Part of this Act to a consumer shall include a reference to that person accordingly.
+Where a consumer acquires goods from a supplier and gives them to another person as a gift, that person may, subject to any defence which would be available to the supplier against the consumer, exercise any rights or remedies under this Part which would be available to that person if he or she had acquired the goods from the supplier, and any reference in this Part to a consumer shall include a reference to that person accordingly.
 
-Consumer Products Warranties Act 1977, s 4 (Saskatchewan)
+Consumer Products Warranties Act 1977 s 4 (Saskatchewan)
 
 <a id="DLM312832"></a>
 
@@ -541,26 +517,26 @@ Consumer Products Warranties Act 1977, s 4 (Saskatchewan)
 
 #### 25 Circumstances where consumers have right of redress against manufacturers
 
-This Part of this Act gives a consumer a right of redress against a manufacturer of goods where—
+This Part gives a consumer a right of redress against a manufacturer of goods where—
 
-- (a) The goods fail to comply with the guarantee as to acceptable quality set out in section [6](#DLM312807) of this Act:
-- (b) The goods fail to comply with the guarantee as to correspondence with description set out in section [9](#DLM312810) of this Act due to the failure of the goods to correspond with any description applied to the goods by or on behalf of the manufacturer or with the express or implied consent of the manufacturer:
-- (c) The goods fail to comply with the guarantee as to repairs and parts set out in section [12](#DLM312813) of this Act:
-- (d) The goods fail, during the currency of the guarantee, to comply with any express guarantee given by the manufacturer that is binding on the manufacturer in accordance with section [14](#DLM312816) of this Act.
+- (a) the goods fail to comply with the guarantee as to acceptable quality set out in [section 6](#DLM312807):
+- (b) the goods fail to comply with the guarantee as to correspondence with description set out in [section 9](#DLM312810) due to the failure of the goods to correspond with any description applied to the goods by or on behalf of the manufacturer or with the express or implied consent of the manufacturer:
+- (c) the goods fail to comply with the guarantee as to repairs and parts set out in [section 12](#DLM312813):
+- (d) the goods fail, during the currency of the guarantee, to comply with any express guarantee given by the manufacturer that is binding on the manufacturer in accordance with [section 14](#DLM312816).
 
 <a id="DLM312835"></a>
 
 #### 26 Exceptions to right of redress against manufacturers
 
-Notwithstanding section [25](#DLM312834) of this Act, there shall be no right of redress against the manufacturer under this Act in respect of goods which—
+Notwithstanding [section 25](#DLM312834), there shall be no right of redress against the manufacturer under this Act in respect of goods which—
 
-- (a) Fail to comply with the guarantee of acceptable quality only because of—
-  - (i) An act or default or omission of, or any representation made by, any person other than the manufacturer or a servant or agent of the manufacturer; or
-  - (ii) A cause independent of human control, occurring after the goods have left the control of the manufacturer; or
-  - (iii) The price charged by the supplier being higher than the manufacturer's recommended retail price or the average retail price:
-- (b) Fail to correspond with the guarantee as to correspondence with description because of—
-  - (i) An act or default or omission of a person other than the manufacturer or a servant or agent of the manufacturer; or
-  - (ii) A cause independent of human control, occurring after the goods have left the control of the manufacturer.
+- (a) fail to comply with the guarantee of acceptable quality only because of—
+  - (i) an act or default or omission of, or any representation made by, any person other than the manufacturer or a servant or agent of the manufacturer; or
+  - (ii) a cause independent of human control, occurring after the goods have left the control of the manufacturer; or
+  - (iii) the price charged by the supplier being higher than the manufacturer's recommended retail price or the average retail price:
+- (b) fail to correspond with the guarantee as to correspondence with description because of—
+  - (i) an act or default or omission of a person other than the manufacturer or a servant or agent of the manufacturer; or
+  - (ii) a cause independent of human control, occurring after the goods have left the control of the manufacturer.
 
 ### Remedies
 
@@ -568,27 +544,27 @@ Notwithstanding section [25](#DLM312834) of this Act, there shall be no right of
 
 #### 27 Options against manufacturers where goods do not comply with guarantees
 
-(1) Subject to subsection [(3)](#DLM312837) of this section, where a consumer has a right of redress against a manufacturer in accordance with this Part of this Act, the consumer, or any person who acquires the goods from or through the consumer, may obtain damages from the manufacturer—
+(1) Subject to subsection (3), where a consumer has a right of redress against a manufacturer in accordance with this Part, the consumer, or any person who acquires the goods from or through the consumer, may obtain damages from the manufacturer—
 
-- (a) Subject to subsection [(2)](#DLM312837) of this section, for any reduction in the value of the goods resulting from the failure—
-  - (i) Below the price paid or payable by the consumer for the goods; or
-  - (ii) Below the average retail price of the goods at the time of supply,—
+- (a) subject to subsection (2), for any reduction in the value of the goods resulting from the failure—
+  - (i) below the price paid or payable by the consumer for the goods; or
+  - (ii) below the average retail price of the goods at the time of supply,—
 
   whichever price is lower:
 
-- (b) For any loss or damage to the consumer or that other person resulting from the failure (other than loss or damage through a reduction in value of the goods) which was reasonably foreseeable as liable to result from the failure.
+- (b) for any loss or damage to the consumer or that other person resulting from the failure (other than loss or damage through a reduction in value of the goods) which was reasonably foreseeable as liable to result from the failure.
 
-(2) Subject to subsection [(3)](#DLM312837) of this section, where the consumer, or any person who acquires the goods from or through the consumer, is entitled by an express guarantee given by the manufacturer to require the manufacturer to remedy the failure by—
+(2) Subject to subsection (3), where the consumer, or any person who acquires the goods from or through the consumer, is entitled by an express guarantee given by the manufacturer to require the manufacturer to remedy the failure by—
 
-- (a) Repairing the goods; or
-- (b) Replacing the goods with goods of identical type,—
+- (a) repairing the goods; or
+- (b) replacing the goods with goods of identical type,—
 
-no action shall be commenced under subsection [(1)(a)](#DLM312837) of this section unless the consumer or that other person has required the manufacturer to remedy the failure and the manufacturer—
+no action shall be commenced under subsection (1)(a) unless the consumer or that other person has required the manufacturer to remedy the failure and the manufacturer—
 
-- (c) Has either refused or neglected to remedy the failure; or
-- (d) Has not succeeded in remedying the failure within a reasonable time.
+- (c) has either refused or neglected to remedy the failure; or
+- (d) has not succeeded in remedying the failure within a reasonable time.
 
-(3) This section shall not apply to any person who acquires goods from or through a consumer unless that person comes within the terms of paragraph (b) of the definition of **consumer** in section 2 of this Act.
+(3) This section shall not apply to any person who acquires goods from or through a consumer unless that person comes within the terms of paragraph (b) of the definition of consumer in [section 2](#DLM311058).
 
 <a id="DLM312838"></a>
 
@@ -598,53 +574,53 @@ no action shall be commenced under subsection [(1)(a)](#DLM312837) of this secti
 
 #### 28 Guarantee as to reasonable care and skill
 
-Subject to section [41](#DLM312857) of this Act, where services are supplied to a consumer there is a guarantee that the service will be carried out with reasonable care and skill.
+Subject to [section 41](#DLM312857), where services are supplied to a consumer there is a guarantee that the service will be carried out with reasonable care and skill.
 
-Trade Practices Act 1974, s 74(1) (Australia); Supply of Goods and Services Act 1982, s 13 (UK)
+Trade Practices Act 1974 s 74(1) (Aust); Supply of Goods and Services Act 1982 s 13 (UK)
 
 <a id="DLM312840"></a>
 
 #### 29 Guarantee as to fitness for particular purpose
 
-Subject to section [41](#DLM312857) of this Act, where services are supplied to a consumer there is a guarantee that the service, and any product resulting from the service, will be—
+Subject to [section 41](#DLM312857), where services are supplied to a consumer there is a guarantee that the service, and any product resulting from the service, will be—
 
-- (a) Reasonably fit for any particular purpose; and
-- (b) Of such a nature and quality that it can reasonably be expected to achieve any particular result,—
+- (a) reasonably fit for any particular purpose; and
+- (b) of such a nature and quality that it can reasonably be expected to achieve any particular result,—
 
 that the consumer makes known to the supplier, before or at the time of the making of the contract for the supply of the service, as the particular purpose for which the service is required or the result that the consumer desires to achieve, as the case may be, except where the circumstances show that—
 
-- (c) The consumer does not rely on the supplier's skill or judgment; or
-- (d) It is unreasonable for the consumer to rely on the supplier's skill or judgment.
+- (c) the consumer does not rely on the supplier's skill or judgment; or
+- (d) it is unreasonable for the consumer to rely on the supplier's skill or judgment.
 
-Trade Practices Act 1974, s 74(2) (Australia)
+Trade Practices Act 1974 s 74(2) (Aust)
 
 <a id="DLM312841"></a>
 
 #### 30 Guarantee as to time of completion
 
-Subject to section [41](#DLM312857) of this Act, where services are supplied to a consumer there is a guarantee that the service will be completed within a reasonable time in any case where the time for the service to be carried out is not—
+Subject to [section 41](#DLM312857), where services are supplied to a consumer there is a guarantee that the service will be completed within a reasonable time in any case where the time for the service to be carried out is not—
 
-- (a) Fixed by the contract; nor
-- (b) Left to be fixed in a manner agreed by the contract; nor
-- (c) Left to be determined by the course of dealing between the parties.
+- (a) fixed by the contract; nor
+- (b) left to be fixed in a manner agreed by the contract; nor
+- (c) left to be determined by the course of dealing between the parties.
 
-Supply of Goods and Services Act 1982, s 14 (UK)
+Supply of Goods and Services Act 1982 s 14 (UK)
 
 <a id="DLM312842"></a>
 
 #### 31 Guarantee as to price
 
-(1) Subject to section [41](#DLM312857) of this Act, where services are supplied to a consumer there is a guarantee that the consumer is not liable to pay to the supplier more than a reasonable price for the service in any case where the price for the service is not—
+(1) Subject to [section 41](#DLM312857), where services are supplied to a consumer there is a guarantee that the consumer is not liable to pay to the supplier more than a reasonable price for the service in any case where the price for the service is not—
 
-- (a) Determined by the contract; nor
-- (b) Left to be determined in a manner agreed by the contract; nor
-- (c) Left to be determined by the course of dealing between the parties.
+- (a) determined by the contract; nor
+- (b) left to be determined in a manner agreed by the contract; nor
+- (c) left to be determined by the course of dealing between the parties.
 
 (2) Where there is a failure to comply with the guarantee in this section, the consumer's right of redress is to refuse to pay more than a reasonable price.
 
-(3) Nothing in this Part of this Act confers any other right of redress.
+(3) Nothing in this Part confers any other right of redress.
 
-[1908 No 168](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) s [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md); Supply of Goods and Services Act 1982, s 15 (UK)
+1908 No 168 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md); Supply of Goods and Services Act 1982 s 15 (UK)
 
 ### Right of redress against suppliers where services fail to comply with guarantees
 
@@ -652,21 +628,21 @@ Supply of Goods and Services Act 1982, s 14 (UK)
 
 #### 32 Options of consumers where services do not comply with guarantees
 
-Where a service supplied to a consumer fails to comply with a guarantee set out in any of sections [28 to 30](#DLM312839) of this Act, the consumer may,—
+Where a service supplied to a consumer fails to comply with a guarantee set out in any of [sections 28 to 30](#DLM312839), the consumer may,—
 
-- (a) Where the failure can be remedied,—
-  - (i) Require the supplier to remedy it within a reasonable time:
-  - (ii) Where a supplier who has been required to remedy a failure refuses or neglects to do so, or does not succeed in doing so within a reasonable time,—
-  - (A) Have the failure remedied elsewhere and recover from the supplier all reasonable costs incurred in having the failure remedied; or
-  - (B) Subject to section [35](#DLM312849) of this Act, cancel the contract for the supply of the service in accordance with section [37](#DLM312851) of this Act:
-- (b) Where the failure cannot be remedied or is of a substantial character within the meaning of section [36](#DLM312850) of this Act,—
-  - (i) subject to section [35](#DLM312849), if there is a contract between the supplier and the consumer for the supply of the service, cancel that contract in accordance with section [37](#DLM312851); or.
-  - (ii) Obtain from the supplier damages in compensation for any reduction in value of the product of a service below the charge paid or payable by the consumer for the service:
-- (c) In addition to the remedies set out in paragraphs [(a)](#DLM312844) and [(b)](#DLM312844) of this section, obtain from the supplier damages for any loss or damage to the consumer resulting from the failure (other than loss or damage through reduction in value of the product of the service) which was reasonably foreseeable as liable to result from the failure.
+- (a) where the failure can be remedied,—
+  - (i) require the supplier to remedy it within a reasonable time:
+  - (ii) where a supplier who has been required to remedy a failure refuses or neglects to do so, or does not succeed in doing so within a reasonable time,—
+    - (A) have the failure remedied elsewhere and recover from the supplier all reasonable costs incurred in having the failure remedied; or
+    - (B) subject to [section 35](#DLM312849), cancel the contract for the supply of the service in accordance with [section 37](#DLM312851):
+- (b) where the failure cannot be remedied or is of a substantial character within the meaning of [section 36](#DLM312850),—
+  - (i) subject to [section 35](#DLM312849), if there is a contract between the supplier and the consumer for the supply of the service, cancel that contract in accordance with [section 37](#DLM312851); or.
+  - (ii) obtain from the supplier damages in compensation for any reduction in value of the product of a service below the charge paid or payable by the consumer for the service:
+- (c) in addition to the remedies set out in paragraphs (a) and (b), obtain from the supplier damages for any loss or damage to the consumer resulting from the failure (other than loss or damage through reduction in value of the product of the service) which was reasonably foreseeable as liable to result from the failure.
 
 <details><summary>Amendment history</summary>
 
-- Paragraph (b)(i) was substituted, as from 8 July 2003, by section [4](../2003/33-consumer-guarantees-amendment-act-2003.md#DLM198922) Consumer Guarantees Amendment Act 2003 (2003 No 33).
+- Section 32(b)(i): substituted, on 8 July 2003, by [section 4](../2003/33-consumer-guarantees-amendment-act-2003.md#DLM198922) of the Consumer Guarantees Amendment Act 2003 (2003 No 33).
 
 </details>
 
@@ -674,16 +650,16 @@ Where a service supplied to a consumer fails to comply with a guarantee set out 
 
 #### 33 Exceptions to right of redress against supplier in relation to services
 
-Notwithstanding section [32](#DLM312844) of this Act, there shall be no right of redress against a supplier under this Act in respect of a service or any product resulting from a service which fails to comply with a guarantee set out in section [29](#DLM312840) or section [30](#DLM312841) of this Act only because of—
+Notwithstanding [section 32](#DLM312844), there shall be no right of redress against a supplier under this Act in respect of a service or any product resulting from a service which fails to comply with a guarantee set out in [section 29](#DLM312840) or [section 30](#DLM312841) only because of—
 
-- (a) An act or default or omission of, or any representation made by, any person other than the supplier or a servant or agent of the supplier; or
-- (b) A cause independent of human control.
+- (a) an act or default or omission of, or any representation made by, any person other than the supplier or a servant or agent of the supplier; or
+- (b) a cause independent of human control.
 
 <a id="DLM312847"></a>
 
 #### 34 Contracts of work and materials
 
-Nothing in section [32](#DLM312844) of this Act limits or affects the rights of a consumer under Part [2](#DLM312818) or Part [3](#DLM312832) of this Act where the contract is one of work and materials.
+Nothing in [section 32](#DLM312844) limits or affects the rights of a consumer under [Part 2](#DLM312818) or [Part 3](#DLM312832) where the contract is one of work and materials.
 
 ### Provisions relating to cancellation
 
@@ -691,18 +667,18 @@ Nothing in section [32](#DLM312844) of this Act limits or affects the rights of 
 
 #### 35 Application of right to cancel contract
 
-Where the service to be supplied under the contract is merely incidental to the supply of goods, the consumer cannot cancel the contract under this Act if he or she has or had the right to reject the goods under section [18](#DLM312823) of this Act.
+Where the service to be supplied under the contract is merely incidental to the supply of goods, the consumer cannot cancel the contract under this Act if he or she has or had the right to reject the goods under [section 18](#DLM312823).
 
 <a id="DLM312850"></a>
 
 #### 36 Failure of substantial character
 
-For the purposes of section [32(b)](#DLM312844) of this Act, a failure to comply with a guarantee is of a substantial character in any case where—
+For the purposes of [section 32(b)](#DLM312844), a failure to comply with a guarantee is of a substantial character in any case where—
 
-- (a) The services would not have been acquired by a reasonable consumer fully acquainted with the nature and extent of the failure; or
-- (b) The product of the service is substantially unfit for a purpose for which services of the type in question are commonly supplied and the product cannot easily and within a reasonable time be remedied to make it fit for the purpose; or
-- (c) Where section [29](#DLM312840) of this Act applies, the product of the service is unfit for a particular purpose, or is of such a nature and quality that the product of the service cannot be expected to achieve any particular result, made known to the supplier and the product cannot easily and within a reasonable time be remedied to make it fit for the particular purpose or to achieve the particular result; or
-- (d) The product of the service is unsafe.
+- (a) the services would not have been acquired by a reasonable consumer fully acquainted with the nature and extent of the failure; or
+- (b) the product of the service is substantially unfit for a purpose for which services of the type in question are commonly supplied and the product cannot easily and within a reasonable time be remedied to make it fit for the purpose; or
+- (c) where [section 29](#DLM312840) applies, the product of the service is unfit for a particular purpose, or is of such a nature and quality that the product of the service cannot be expected to achieve any particular result, made known to the supplier and the product cannot easily and within a reasonable time be remedied to make it fit for the particular purpose or to achieve the particular result; or
+- (d) the product of the service is unsafe.
 
 <a id="DLM312851"></a>
 
@@ -710,14 +686,14 @@ For the purposes of section [32(b)](#DLM312844) of this Act, a failure to comply
 
 (1) The cancellation by a consumer of a contract for the supply of a service shall not take effect—
 
-- (a) Before the time at which the cancellation is made known to the supplier; or
-- (b) Where it is not reasonably practicable to communicate with the supplier, before the time at which the consumer indicates, by means which are reasonable in the circumstances, his or her intention to cancel the contract.
+- (a) before the time at which the cancellation is made known to the supplier; or
+- (b) where it is not reasonably practicable to communicate with the supplier, before the time at which the consumer indicates, by means which are reasonable in the circumstances, his or her intention to cancel the contract.
 
-(2) Subject to subsection [(3)](#DLM312851) of this section, the cancellation may be made known by words, or by conduct indicating an intention to cancel, or both, and it shall not be necessary to use any particular form of words, so long as the intention to cancel is made known.
+(2) Subject to subsection (3), the cancellation may be made known by words, or by conduct indicating an intention to cancel, or both, and it shall not be necessary to use any particular form of words, so long as the intention to cancel is made known.
 
-(3) Where it is reasonably practicable to communicate with the supplier, subsection [(2)](#DLM312851) of this section shall take effect subject to any provision in the contract for the supply of a service requiring notice of cancellation in writing.
+(3) Where it is reasonably practicable to communicate with the supplier, subsection (2) shall take effect subject to any provision in the contract for the supply of a service requiring notice of cancellation in writing.
 
-[1979 No 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) s [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md), [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md)
+1979 No 11 [s 8(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md)
 
 <a id="DLM312852"></a>
 
@@ -725,66 +701,66 @@ For the purposes of section [32(b)](#DLM312844) of this Act, a failure to comply
 
 (1) Where a consumer cancels a contract for the supply of services under this Act,—
 
-- (a) The consumer shall be entitled to recover from the supplier a refund of any money paid or other consideration provided in respect of the services unless a Court or Disputes Tribunal orders that the supplier may retain the whole or part of the money paid or other consideration provided by the consumer:
-- (b) So far as the contract has been performed at the time of the cancellation, no party shall, by reason of the cancellation, be divested of any property transferred or money paid pursuant to the contract, except as otherwise provided in paragraph [(a)](#DLM312852) of this subsection:
-- (c) So far as the contract remains unperformed at the time of the cancellation, no party shall be obliged or entitled to perform it further.
+- (a) the consumer shall be entitled to recover from the supplier a refund of any money paid or other consideration provided in respect of the services unless a court or Disputes Tribunal orders that the supplier may retain the whole or part of the money paid or other consideration provided by the consumer:
+- (b) so far as the contract has been performed at the time of the cancellation, no party shall, by reason of the cancellation, be divested of any property transferred or money paid pursuant to the contract, except as otherwise provided in paragraph (a):
+- (c) so far as the contract remains unperformed at the time of the cancellation, no party shall be obliged or entitled to perform it further.
 
-(2) Nothing in subsection [(1)](#DLM312852) of this section shall affect—
+(2) Nothing in subsection (1) shall affect—
 
-- (a) The right of a party to recover damages in respect of a misrepresentation or the repudiation or breach of the contract by another party; or
-- (b) The right of the consumer to recover damages under section [32(b)(ii)](#DLM312844) or [32(c)](#DLM312844) of this Act for failure to comply with a guarantee; or
-- (c) The right of the consumer under this Act to reject goods supplied in connection with the service.
+- (a) the right of a party to recover damages in respect of a misrepresentation or the repudiation or breach of the contract by another party; or
+- (b) the right of the consumer to recover damages under [section 32(b)(ii) or 32(c)](#DLM312844) for failure to comply with a guarantee; or
+- (c) the right of the consumer under this Act to reject goods supplied in connection with the service.
 
-[1979 No 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) s [8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md), [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md)
+1979 No 11 [s 8(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md)
 
 <a id="DLM312853"></a>
 
-#### 39 Ancillary power of Court or Disputes Tribunal to grant relief
+#### 39 Ancillary power of court or Disputes Tribunal to grant relief
 
-(1) Where a consumer cancels under this Act a contract for the supply of services, a Court or a Disputes Tribunal, in any proceedings or on application made for the purpose, may from time to time if it is just and practicable to do so, make an order or orders granting relief under this section.
+(1) Where a consumer cancels under this Act a contract for the supply of services, a court or a Disputes Tribunal, in any proceedings or on application made for the purpose, may from time to time if it is just and practicable to do so, make an order or orders granting relief under this section.
 
 (2) An order under this section may—
 
-- (a) Vest in any party to the proceedings the whole or any part of any real or personal property that was the subject of the contract or was the whole or part of the consideration for it:
-- (b) Direct any party to the proceedings to transfer or assign to any other such party or to give him or her the possession of the whole or any part of any real or personal property that was the subject of the contract or was the whole or part of the consideration for it:
-- (c) Without prejudice to any right to recover damages, direct any party to the proceedings to pay to any other such party such sum as the Court or Tribunal thinks just:
-- (d) Direct any party to the proceedings to do or refrain from doing in relation to any other party any act or thing as the Court or Tribunal thinks just:
-- (e) Permit a supplier to retain the whole or part of any money paid or other consideration provided in respect of the services under the contract.
+- (a) vest in any party to the proceedings the whole or any part of any real or personal property that was the subject of the contract or was the whole or part of the consideration for it:
+- (b) direct any party to the proceedings to transfer or assign to any other such party or to give him or her the possession of the whole or any part of any real or personal property that was the subject of the contract or was the whole or part of the consideration for it:
+- (c) without prejudice to any right to recover damages, direct any party to the proceedings to pay to any other such party such sum as the court or Tribunal thinks just:
+- (d) direct any party to the proceedings to do or refrain from doing in relation to any other party any act or thing as the court or Tribunal thinks just:
+- (e) permit a supplier to retain the whole or part of any money paid or other consideration provided in respect of the services under the contract.
 
-(3) Any such order, or any provision of it, may be made upon and subject to such terms and conditions as the Court or the Tribunal thinks fit, not being in any case a term or condition that would have the effect of preventing a claim for damages by any party.
+(3) Any such order, or any provision of it, may be made upon and subject to such terms and conditions as the court or the Tribunal thinks fit, not being in any case a term or condition that would have the effect of preventing a claim for damages by any party.
 
-(4) In considering whether to make an order under this section, and in considering the terms of any order it proposes to make, the Court or Tribunal shall have regard to—
+(4) In considering whether to make an order under this section, and in considering the terms of any order it proposes to make, the court or Tribunal shall have regard to—
 
-- (a) Any benefit or advantage obtained by the consumer by reason of anything done by the supplier in or for the purpose of supplying the service; and
-- (b) The value, in the opinion of the Court or Tribunal, of any work or services performed by the supplier in or for the purpose of supplying the service; and
-- (c) Any expenditure incurred by the consumer or the supplier in or for the purpose of the performance of the service; and
-- (d) The extent to which the supplier or the consumer was or would have been able to perform the contract in whole or in part; and
-- (e) Such other matters as the Court or the Tribunal thinks fit.
+- (a) any benefit or advantage obtained by the consumer by reason of anything done by the supplier in or for the purpose of supplying the service; and
+- (b) the value, in the opinion of the court or Tribunal, of any work or services performed by the supplier in or for the purpose of supplying the service; and
+- (c) any expenditure incurred by the consumer or the supplier in or for the purpose of the performance of the service; and
+- (d) the extent to which the supplier or the consumer was or would have been able to perform the contract in whole or in part; and
+- (e) such other matters as the court or the Tribunal thinks fit.
 
-(5) No order shall be made under subsection [(2)(a)](#DLM312853) of this section that would have the effect of depriving a person, not being a party to the contract, of the possession of or any estate or interest in any property acquired by him or her in good faith and for valuable consideration.
+(5) No order shall be made under subsection (2)(a) that would have the effect of depriving a person, not being a party to the contract, of the possession of or any estate or interest in any property acquired by him or her in good faith and for valuable consideration.
 
-(6) No order shall be made under this section in respect of any property if any party to the contract has so altered his or her position in relation to the property, whether before or after the cancellation of the contract, that, having regard to all relevant circumstances, it would in the opinion of the Court or Tribunal be inequitable to any party to make such an order.
+(6) No order shall be made under this section in respect of any property if any party to the contract has so altered his or her position in relation to the property, whether before or after the cancellation of the contract, that, having regard to all relevant circumstances, it would in the opinion of the court or Tribunal be inequitable to any party to make such an order.
 
 (7) An application for an order under this section may be made by—
 
-- (a) The consumer; or
-- (b) The supplier; or
-- (c) Any person claiming through or under the consumer or the supplier; or
-- (d) Any other person if it is material for him or her to know whether relief under this section will be granted.
+- (a) the consumer; or
+- (b) the supplier; or
+- (c) any person claiming through or under the consumer or the supplier; or
+- (d) any other person if it is material for him or her to know whether relief under this section will be granted.
 
-[1979 No 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) s [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md)
+1979 No 11 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md)
 
 <a id="DLM312854"></a>
 
 #### 40 Saving
 
-Nothing in this Part of this Act limits or affects—
+Nothing in this Part limits or affects—
 
-- (a) Any rule of law or any enactment which imposes on the supplier a duty stricter than that imposed by this Part of this Act; or
-- (b) Any rule of law whereby any term not inconsistent with this Part of this Act is to be implied in a contract for the supply of a service; or
-- (c) Any enactment which defines or restricts the rights, duties, or liabilities arising in connection with a service of any description; or
-- (d) Any rule of law or any enactment relating to contracts of employment or contracts of apprenticeship; or
-- (e) Any rule of law conferring immunity from suit on a barrister or solicitor for work done in the course of, or in connection with, proceedings before any Court or Tribunal.
+- (a) any rule of law or any enactment which imposes on the supplier a duty stricter than that imposed by this Part; or
+- (b) any rule of law whereby any term not inconsistent with this Part is to be implied in a contract for the supply of a service; or
+- (c) any enactment which defines or restricts the rights, duties, or liabilities arising in connection with a service of any description; or
+- (d) any rule of law or any enactment relating to contracts of employment or contracts of apprenticeship; or
+- (e) any rule of law conferring immunity from suit on a barrister or solicitor for work done in the course of, or in connection with, proceedings before any court or Tribunal.
 
 <a id="DLM312855"></a>
 
@@ -802,49 +778,49 @@ Nothing in this Part of this Act limits or affects—
 
 (3) Nothing in this Act shall apply in cases where goods are supplied—
 
-- (a) By auction; or
-- (b) By competitive tender.
+- (a) by auction; or
+- (b) by competitive tender.
 
 <a id="DLM312858"></a>
 
 #### 42 Exception in respect of repairs and parts
 
-(1) Section [12](#DLM312813) of this Act does not apply where reasonable action is taken to notify the consumer who first acquires the goods from a supplier in New Zealand, at or before the time the goods are supplied, that the manufacturer does not undertake that repair facilities and parts will be available for those goods.
+(1) [Section 12](#DLM312813) does not apply where reasonable action is taken to notify the consumer who first acquires the goods from a supplier in New Zealand, at or before the time the goods are supplied, that the manufacturer does not undertake that repair facilities and parts will be available for those goods.
 
-(2) Where reasonable action is taken to notify the consumer who first acquires the goods from a supplier in New Zealand, at or before the time the goods are supplied, that the manufacturer does not undertake that repair facilities and parts will be available for those goods after the expiration of a specified period, section [12](#DLM312813) of this Act shall not apply in relation to those goods after the expiration of that period.
+(2) Where reasonable action is taken to notify the consumer who first acquires the goods from a supplier in New Zealand, at or before the time the goods are supplied, that the manufacturer does not undertake that repair facilities and parts will be available for those goods after the expiration of a specified period, [section 12](#DLM312813) shall not apply in relation to those goods after the expiration of that period.
 
-Trade Practices Act 1974, s 74F(2), (3) (Australia)
+Trade Practices Act 1974 s 74F(2), (3) (Aust)
 
 <a id="DLM312859"></a>
 
 #### 43 No contracting out except for business transactions
 
-(1) Subject to this section and to sections [40](#DLM312854), [41](#DLM312857), and [43A](#DLM312862), the provisions of this Act shall have effect notwithstanding any provision to the contrary in any agreement.
+(1) Subject to this section and to [sections 40](#DLM312854), [41](#DLM312857), and [43A](#DLM312862), the provisions of this Act shall have effect notwithstanding any provision to the contrary in any agreement.
 
-(2) Nothing in subsection [(1)](#DLM312859) of this section shall apply to an agreement made between a supplier and a consumer who acquires, or holds himself or herself out as acquiring, under the agreement, goods or services for the purposes of a business provided either—
+(2) Nothing in subsection (1) shall apply to an agreement made between a supplier and a consumer who acquires, or holds himself or herself out as acquiring, under the agreement, goods or services for the purposes of a business provided either—
 
-- (a) That the agreement is in writing; or
-- (b) Where it is not possible to conclude an agreement in writing because the supplier is unaware of the acceptance by the consumer of the supplier's offer at the time of acceptance, that the supplier has clearly displayed the terms and conditions of the service at every place of the supplier's business.
+- (a) that the agreement is in writing; or
+- (b) where it is not possible to conclude an agreement in writing because the supplier is unaware of the acceptance by the consumer of the supplier's offer at the time of acceptance, that the supplier has clearly displayed the terms and conditions of the service at every place of the supplier's business.
 
-(3) Section [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) shall be read subject to the provisions of this section.
+(3) [Section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the Sale of Goods Act 1908 shall be read subject to the provisions of this section.
 
-(4) Every supplier and every manufacturer commits an offence against section [13(i)](../1986/121-fair-trading-act-1986.md#DLM96908) of the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) who purports to contract out of any provision of this Act other than in accordance with subsection [(2)](#DLM312859) or section [43A](#DLM312862).
+(4) Every supplier and every manufacturer commits an offence against [section 13(i)](../1986/121-fair-trading-act-1986.md#DLM96908) of the Fair Trading Act 1986 who purports to contract out of any provision of this Act other than in accordance with subsection (2) or [section 43A](#DLM312862).
 
-(5) Where an agreement of the kind described in subsection [(2)](#DLM312859) of this section excludes any provision of this Act, the benefit of the exclusion shall be deemed to be conferred on any manufacturer of the goods supplied under the agreement, as well as on the supplier of those goods.
+(5) Where an agreement of the kind described in subsection (2) excludes any provision of this Act, the benefit of the exclusion shall be deemed to be conferred on any manufacturer of the goods supplied under the agreement, as well as on the supplier of those goods.
 
-(6) Nothing in subsection [(1)](#DLM312859) of this section shall limit or affect any term in an agreement in writing between a supplier and a consumer to the extent that the term—
+(6) Nothing in subsection (1) shall limit or affect any term in an agreement in writing between a supplier and a consumer to the extent that the term—
 
-- (a) Imposes a stricter duty on the supplier than that imposed by this Act; or
-- (b) Provides a remedy more advantageous to the consumer than the remedies provided by this Act.
+- (a) imposes a stricter duty on the supplier than that imposed by this Act; or
+- (b) provides a remedy more advantageous to the consumer than the remedies provided by this Act.
 
-(7) Nothing in subsection [(1)](#DLM312859) of this section prevents a consumer who has a claim under this Act from agreeing to settle or compromise that claim.
+(7) Nothing in subsection (1) prevents a consumer who has a claim under this Act from agreeing to settle or compromise that claim.
 
 1971 No 147 s 51
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 8 July 2003, by section [5(1)](../2003/33-consumer-guarantees-amendment-act-2003.md#DLM198923) Consumer Guarantees Amendment Act 2003 (2003 No 33) by substituting the expression “40, 41, and 43A” for the words “40 and 41 of this Act”.
-- Subsection (4) was amended, as from 8 July 2003, by section [5(2)](../2003/33-consumer-guarantees-amendment-act-2003.md#DLM198923) Consumer Guarantees Amendment Act 2003 (2003 No 33) by substituting the words “or section 43A” for the words “of this section”.
+- Section 43(1): amended, on 8 July 2003, by [section 5(1)](../2003/33-consumer-guarantees-amendment-act-2003.md#DLM198923) of the Consumer Guarantees Amendment Act 2003 (2003 No 33).
+- Section 43(4): amended, on 8 July 2003, by [section 5(2)](../2003/33-consumer-guarantees-amendment-act-2003.md#DLM198923) of the Consumer Guarantees Amendment Act 2003 (2003 No 33).
 
 </details>
 
@@ -852,13 +828,13 @@ Trade Practices Act 1974, s 74F(2), (3) (Australia)
 
 #### 43A Exclusion of liability in favour of non-contracting supplier
 
-(1) An agreement of the kind referred to in section [43(2)](#DLM312859) may exclude any provision of this Act that applies to a non-contracting supplier of services to the consumer with whom the agreement is made.
+(1) An agreement of the kind referred to in [section 43(2)](#DLM312859) may exclude any provision of this Act that applies to a non-contracting supplier of services to the consumer with whom the agreement is made.
 
 (2) The non-contracting supplier has the benefit of the exclusion.
 
 <details><summary>Amendment history</summary>
 
-- Section 43A was inserted, as from 8 July 2003, by section [6](../2003/33-consumer-guarantees-amendment-act-2003.md#DLM198924) Consumer Guarantees Amendment Act 2003 (2003 No 33).
+- Section 43A: inserted, on 8 July 2003, by [section 6](../2003/33-consumer-guarantees-amendment-act-2003.md#DLM198924) of the Consumer Guarantees Amendment Act 2003 (2003 No 33).
 
 </details>
 
@@ -876,12 +852,12 @@ The damages that a consumer may recover for a failure of goods supplied under a 
 
 #### 45 Liability for representations
 
-(1) Where goods assigned or procured to be assigned to the supplier by a person acting in trade (in this section referred to as the dealer) are supplied to a consumer, every representation made to the consumer by the dealer, or anyone acting on behalf of the dealer, in connection with or in the course of negotiations leading to the supply of the goods shall give the consumer—
+(1) Where goods assigned or procured to be assigned to the supplier by a person acting in trade (in this section referred to as the **dealer**) are supplied to a consumer, every representation made to the consumer by the dealer, or anyone acting on behalf of the dealer, in connection with or in the course of negotiations leading to the supply of the goods shall give the consumer—
 
-- (a) As against the supplier, subject to section [46](#DLM312867) of this Act, the same rights as the consumer would have had under this Act if the representation had been made by the supplier personally:
-- (b) As against the dealer who made the representation and any person on whose behalf the dealer was acting in making it, the same rights against any or all of them personally as the consumer would have had under this Act if that person had supplied the goods to the consumer as a result of the negotiations.
+- (a) as against the supplier, subject to [section 46](#DLM312867), the same rights as the consumer would have had under this Act if the representation had been made by the supplier personally:
+- (b) as against the dealer who made the representation and any person on whose behalf the dealer was acting in making it, the same rights against any or all of them personally as the consumer would have had under this Act if that person had supplied the goods to the consumer as a result of the negotiations.
 
-(2) Without prejudice to any other rights or remedies to which a supplier may be entitled, a supplier shall be entitled, where the representation was made without his or her express or implied authority, to be indemnified by the dealer who made the representation and by any person on whose behalf the dealer was acting in making it, against any damage suffered by the supplier through the operation of subsection [(1)](#DLM312866) of this section.
+(2) Without prejudice to any other rights or remedies to which a supplier may be entitled, a supplier shall be entitled, where the representation was made without his or her express or implied authority, to be indemnified by the dealer who made the representation and by any person on whose behalf the dealer was acting in making it, against any damage suffered by the supplier through the operation of subsection (1).
 
 1971 No 147 s 17
 
@@ -893,7 +869,7 @@ The damages that a consumer may recover for a failure of goods supplied under a 
 
 (2) The liability under this Act of a creditor who has lent money on the security of goods supplied to a consumer shall not exceed the amount owing by the consumer at the date of the loan.
 
-(3) Where the assignee referred to in subsection [(1)](#DLM312867), or the financier referred to in subsection [(2)](#DLM312867), of this section suffers any losses because of a liability to the consumer under this Act, the assignee or creditor shall, subject to any agreement with the supplier, be entitled to be indemnified by the supplier against those losses.
+(3) Where the assignee referred to in subsection (1), or the creditor referred to in subsection (2), suffers any losses because of a liability to the consumer under this Act, the assignee or creditor shall, subject to any agreement with the supplier, be entitled to be indemnified by the supplier against those losses.
 
 (4) No assignment of the rights under a contract of supply shall affect the exercise of any right or remedy given by this Act against the supplier.
 
@@ -901,8 +877,9 @@ The damages that a consumer may recover for a failure of goods supplied under a 
 
 <details><summary>Amendment history</summary>
 
-- The heading to section 46 was amended, as from 1 April 2005, by section [139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) Credit Contracts and Consumer Finance Act 2003 (2003 No 52) by substituting the word “creditors” for the word “financiers”. *See* sections [141 to 143](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213535) of that Act as to the transitional provisions.
-- Subsections (2) and (3) were amended, as from 1 April 2005, by section [139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) Credit Contracts and Consumer Finance Act 2003 (2003 No 52) by substituting the word “creditor” for the word “financier”. *See* sections [141 to 143](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213535) of that Act as to the transitional provisions.
+- Section 46 heading: amended, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+- Section 46(2): amended, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+- Section 46(3): amended, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 
 </details>
 
@@ -910,37 +887,41 @@ The damages that a consumer may recover for a failure of goods supplied under a 
 
 #### 47 Jurisdiction
 
-(1) Any Court of competent jurisdiction, and any Disputes Tribunal having jurisdiction under this section, may hear and determine any claim for costs, damages, or for a refund payable under this Act and may make an order under section [39](#DLM312853) of this Act.
+(1) Any court of competent jurisdiction, and any Disputes Tribunal having jurisdiction under this section, may hear and determine any claim for costs, damages, or for a refund payable under this Act and may make an order under [section 39](#DLM312853).
 
-(2) In this section, **Court of competent jurisdiction** means—
+(2) In this section, **court of competent jurisdiction** means—
 
-- (a) The High Court:
-- (b) A District Court in any case where—
-  - (i) A claim referred to in subsection [(1)](#DLM312870) of this section does not exceed $200,000; or
-  - (ii) An order under section [39](#DLM312853) of this Act does not exceed the limits prescribed by subsection [(3)](#DLM312870) of this section.
+- (a) the High Court:
+- (b) a District Court in any case where—
+  - (i) a claim referred to in subsection (1) does not exceed $200,000; or
+  - (ii) an order under [section 39](#DLM312853) does not exceed the limits prescribed by subsection (3).
 
-(3) A District Court may make an order under section [39](#DLM312853) of this Act if the order does not—
+(3) A District Court may make an order under [section 39](#DLM312853) if the order does not—
 
-- (a) Require a person to pay an amount exceeding $200,000:
-- (b) Vest any property exceeding $200,000 in value in any person:
-- (c) Direct the transfer or assignment or delivery of possession of any property exceeding $200,000 in value:
-- (d) Permit a supplier to retain any money paid or other consideration provided in excess of an aggregate value of $200,000.
+- (a) require a person to pay an amount exceeding $200,000:
+- (b) vest any property exceeding $200,000 in value in any person:
+- (c) direct the transfer or assignment or delivery of possession of any property exceeding $200,000 in value:
+- (d) permit a supplier to retain any money paid or other consideration provided in excess of an aggregate value of $200,000.
 
-(4) Subject to subsection [(6)](#DLM312870) of this section, a Disputes Tribunal shall have jurisdiction to hear and determine any claim referred to in subsection [(1)](#DLM312870) of this section where the claim does not exceed $7,500.
+(4) Subject to subsection (6), a Disputes Tribunal shall have jurisdiction to hear and determine any claim referred to in subsection (1) where the claim does not exceed $15,000.
 
-(5) Subject to subsection [(6)](#DLM312870) of this section, a Disputes Tribunal may make an order under section [39](#DLM312853) of this Act if the order does not—
+(5) Subject to subsection (6), a Disputes Tribunal may make an order under [section 39](#DLM312853) if the order does not—
 
-- (a) Require a person to pay an amount exceeding $7,500:
-- (b) Vest any property exceeding $7,500 in value:
-- (c) Direct the transfer or assignment or delivery of possession of any property exceeding $7,500 in value:
-- (d) Permit a supplier to retain any money paid or other consideration provided in excess of an aggregate value of $7,500.
+- (a) require a person to pay an amount exceeding $15,000:
+- (b) vest any property exceeding $15,000 in value:
+- (c) direct the transfer or assignment or delivery of possession of any property exceeding $15,000 in value:
+- (d) permit a supplier to retain any money paid or other consideration provided in excess of an aggregate value of $15,000.
 
-(6) Where in respect of any proceedings properly before a Disputes Tribunal, the jurisdiction of the Tribunal has been extended under an agreement made pursuant to section [13](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281), subsections [(4)](#DLM312870) and [(5)](#DLM312870) of this section shall be read as if every reference in those subsections to $7,500 were a reference to $12,000.
+(6) Where in respect of any proceedings properly before a Disputes Tribunal, the jurisdiction of the Tribunal has been extended under an agreement made pursuant to [section 13](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the Disputes Tribunals Act 1988, subsections (4) and (5) shall be read as if every reference in those subsections to $15,000 were a reference to $20,000.
 
 <details><summary>Amendment history</summary>
 
-- Subsections (4) and (5) were amended, as from 5 March 1999, by section [2(1)](../1999/1-consumer-guarantees-amendment-act-1999.md#DLM19349) Consumers Guarantees Amendment Act 1999 (1999 No 1) by substituting the expression “$7,500” for the expression “$3,000”.
-- Subsection (6) was amended, as from 5 March 1999, by section [2(2)](../1999/1-consumer-guarantees-amendment-act-1999.md#DLM19349) Consumers Guarantees Amendment Act 1999 (1999 No 1) by substituting the expressions “$7,500” and “$12,000” for the expressions “$3,000” and “$5,000” respectively.
+- Section 47(4): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 47(5)(a): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 47(5)(b): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 47(5)(c): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 47(5)(d): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 47(6): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 
 </details>
 
@@ -950,17 +931,13 @@ The damages that a consumer may recover for a failure of goods supplied under a 
 
 #### 48 Exclusion where Consumer Guarantees Act 1993 applies
 
-The [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) is hereby amended by inserting, after section [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md), the following section:
-
-> #### 56A
->
-> Nothing in section 10 or in sections 13 to 17 or in section 38 or in section 54 of this Act shall apply to any supply of goods to which the Consumer Guarantees Act 1993 applies.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md).*
 
 ### Amendment to Hire Purchase Act 1971
 
 <details><summary>Amendment history</summary>
 
-- This heading was repealed, as from 1 April 2005, by section [139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+- Heading: repealed, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 
 </details>
 
@@ -970,7 +947,7 @@ The [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob
 
 <details><summary>Amendment history</summary>
 
-- Section 49 was repealed, as from 1 April 2005, by section [139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) Credit Contracts and Consumer Finance Act 2003 (2003 No 52). *See* sections [141 to 143](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213535) of that Act as to the transitional provisions.
+- Section 49: repealed, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 
 </details>
 
@@ -982,36 +959,19 @@ The [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob
 
 #### 50 Application of Motor Vehicle Dealers Fidelity Guarantee Fund
 
-Section 39 of the Motor Vehicle Dealers Act 1975 is hereby amended by adding to paragraph (f) the words “or the failure of any motor vehicle supplied by a licensee to comply with any guarantee set out in sections 5, 6, 8, 9, and 10 of the Consumer Guarantees Act 1993.”
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM312883"></a>
 
 #### 51 Jurisdiction of Disputes Tribunal
 
-Section 98(2) of the Motor Vehicle Dealers Act 1975 is hereby amended by repealing paragraph (b), and substituting the following paragraph:
-
-> - (b) The application to any contract for the sale of a motor vehicle of any of the provisions of—
->   - (i) Sections 14 to 16 of the Sale of Goods Act 1908; or
->   - (ii) Sections 11 to 13 of the Hire Purchase Act 1971; or
->   - (iii) The Consumer Guarantees Act 1993,—
->
->   in any case referred to it under section 108 of this Act.
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM312884"></a>
 
 #### 52 Referral of certain disputes to Disputes Tribunal
 
-The Motor Vehicle Dealers Act 1975 is hereby amended by repealing section 108, and substituting the following section:
-
-> #### 108
->
-> If, in respect of any contract for the sale of a motor vehicle, a dispute arises as to the application to that contract of any of the provisions of—
->
-> - (a) Sections 14 to 16 of the Sale of Goods Act 1908; or
-> - (b) Sections 11 to 13 of the Hire Purchase Act 1971; or
-> - (c) The Consumer Guarantees Act 1993,—
->
-> the parties may agree in writing to refer the dispute to a Disputes Tribunal for determination, and in any such case section 99 of this Act, with any necessary modifications, shall apply accordingly.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Amendments to Contractual Remedies Act 1979
 
@@ -1019,19 +979,13 @@ The Motor Vehicle Dealers Act 1975 is hereby amended by repealing section 108, a
 
 #### 53 Assignees
 
-Section [11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) of the [Contractual Remedies Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) is hereby amended by adding the following paragraph:
-
-> - (c) In the case of a contract for the supply of goods or services to a consumer, to section 46 of the Consumer Guarantees Act 1993.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md).*
 
 <a id="DLM312888"></a>
 
 #### 54 Savings
 
-Section [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) of the [Contractual Remedies Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) is hereby amended by inserting, after paragraph [(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md), the following paragraph:
-
-> - (ga) The Consumer Guarantees Act 1993:
-
-.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md).*
 
 ### Amendment to Building Act 1991
 
@@ -1039,11 +993,7 @@ Section [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 #### 55 Fair Trading Act 1986 and Consumer Guarantees Act 1993 not affected
 
-The Building Act 1991 is hereby amended by repealing section 63, and substituting the following section:
-
-> #### 63
->
-> Nothing in this Part of this Act shall derogate from the provisions of the Fair Trading Act 1986 or the Consumer Guarantees Act 1993.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Application of Act
 
@@ -1053,18 +1003,59 @@ The Building Act 1991 is hereby amended by repealing section 63, and substitutin
 
 This Act does not apply to any contract for the supply of goods or services made before the commencement of this Act.
 
-[1979 No 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) s [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md); [1982 No 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/132-contracts-privity-act-1982.md) s [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/132-contracts-privity-act-1982.md)
+1979 No 11 [s 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md); 1982 No 132 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/132-contracts-privity-act-1982.md)
 
 **Notes**
 
 ### 1 General
 
-This is an eprint of the Consumer Guarantees Act 1993. It incorporates all the amendments to the Consumer Guarantees Act 1993 as at 1 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Consumer Guarantees Act 1993. The reprint incorporates all the amendments to the Act as at 1 August 2009, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Disputes Tribunals Amendment Act 2009 (2009 No 22): [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616)
+
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
+
+Credit Contracts and Consumer Finance Act 2003 (2003 No 52): [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532)
+
+[Consumer Guarantees Amendment Act 2003](../2003/33-consumer-guarantees-amendment-act-2003.md#DLM198909) (2003 No 33)
+
+Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)
