@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2009-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 1 August 2009
 
 **Assent:** 17 December 1986
 
@@ -1045,12 +1045,12 @@ the Court may (whether or not it grants an injunction or makes any other order u
 
 (4) Subject to subsection [(4A)](#DLM97304) of this section, in the exercise of its jurisdiction under this section a Disputes Tribunal shall not—
 
-- (a) Make an order under subsection [(2)(c)](#DLM97304) of this section directing a person to refund money or return property where the amount of money or the value of the property exceeds $7,500:
-- (b) Make an order under subsection [(2)(d)](#DLM97304) of this section requiring a person to pay an amount exceeding $7,500:
-- (c) Make an order under subsection [(2)(e)](#DLM97304) of this section directing a person to repair goods or provide parts for goods where the value of the work required to repair the goods, or the value of the parts, as the case may be, exceeds $7,500:
-- (d) Make an order under subsection [(2)(f)](#DLM97304) of this section directing a person to supply services where the value of the services exceeds $7,500.
+- (a) Make an order under subsection [(2)(c)](#DLM97304) of this section directing a person to refund money or return property where the amount of money or the value of the property exceeds $15,000:
+- (b) Make an order under subsection [(2)(d)](#DLM97304) of this section requiring a person to pay an amount exceeding $15,000:
+- (c) Make an order under subsection [(2)(e)](#DLM97304) of this section directing a person to repair goods or provide parts for goods where the value of the work required to repair the goods, or the value of the parts, as the case may be, exceeds $15,000:
+- (d) Make an order under subsection [(2)(f)](#DLM97304) of this section directing a person to supply services where the value of the services exceeds $15,000.
 
-(4A) Where, in respect of any proceedings properly before a Disputes Tribunal, the jurisdiction of the Tribunal has been extended under an agreement made pursuant to section [13](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281), subsection [(4)](#DLM97304) of this section shall be read as if every reference in that subsection to $7,500 were a reference to $12,000.
+(4A) Where, in respect of any proceedings properly before a Disputes Tribunal, the jurisdiction of the Tribunal has been extended under an agreement made pursuant to section [13](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281), subsection [(4)](#DLM97304) of this section shall be read as if every reference in that subsection to $15,000 were a reference to $20,000.
 
 (5) An application under subsection [(1)](#DLM97304) may be made at any time within 3 years after the date on which the loss or damage, or the likelihood of loss or damage, was discovered or ought reasonably to have been discovered.
 
@@ -1069,6 +1069,11 @@ Trade Practices Act 1974 (Aust), s 87(1), (1A), (2)
 - Subsection (3)(a) to (f) was amended, as from 13 November 1989, by section 10(1) Districts Courts Amendment Act 1989 (1989 No 107) by substituting the figure “$50,000” for the figure “$12,000”. This amount was further amended by section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) District Courts Amendment Act 1991 (1991 No 61) by increasing the figure to “$200,000”.
 - Subsection (4) was substituted, and subsection (4A) was inserted, as from 1 March 1989, by section [82(2)](../1988/110-disputes-tribunals-act-1988.md#DLM134169) Disputes Tribunals Act 1988 (1988 No 110).
 - Subsection (4) was amended, as from 5 March 1999, by section [2(1)](../1999/5-fair-trading-amendment-act-1999.md#DLM19372) Fair Trading Amendment Act 1999 (1999 No 5) by substituting the expression “$7,500” for the expression “$3,000”.
+- Section 43(4)(a): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 43(4)(b): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 43(4)(c): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 43(4)(d): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 43(4A): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Subsection (4A) was amended, as from 5 March 1999, by section [2(2)](../1999/5-fair-trading-amendment-act-1999.md#DLM19372) Fair Trading Amendment Act 1999 (1999 No 5) by substituting the expression “$7,500” for the expression “$3,000”. It was further amended by section [2(2)(b)](../1999/5-fair-trading-amendment-act-1999.md#DLM19372) of that Act by substituting the expression “$12,000” for the expression “$5,000”.
 - Subsection (5) was substituted, as from 3 May 2001, by section [3](../2001/20-fair-trading-amendment-act-2001.md#DLM90709) Fair Trading Amendment Act 2001 (2001 No 20). *See* section [4](../2001/20-fair-trading-amendment-act-2001.md#DLM90710) of that Act, which states that nothing in this Act: (a) enables any proceedings to be brought which were barred before the commencement of this Act; or (b) affects any proceedings commenced before the commencement of this Act.
 - Subsection (8) was amended, as from 1 March 1989, by section [82(2)](../1988/110-disputes-tribunals-act-1988.md#DLM134169) Disputes Tribunals Act 1988 (1988 No 110) by substituting the words “Disputes Tribunal” for the words “Small Claims Tribunal”.
@@ -1544,13 +1549,15 @@ Section [49(4)](#DLM97350)
 
 ### 1 General
 
-This is an eprint of the Fair Trading Act 1986. It incorporates all the amendments to the Fair Trading Act 1986 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fair Trading Act 1986. It incorporates all the amendments to the Act as at 1 August 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Disputes Tribunals Amendment Act 2009 (2009 No 22): [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616)
 
 [Fair Trading Amendment Act 2008](../2008/52-fair-trading-amendment-act-2008.md#DLM1448000) (2008 No 52)
 
