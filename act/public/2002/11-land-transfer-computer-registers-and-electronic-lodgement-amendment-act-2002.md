@@ -9,9 +9,9 @@ assent: "2002-05-16"
 
 # Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/11/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/11/en/2009-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 August 2009
 
 **Assent:** 16 May 2002
 
@@ -19,7 +19,7 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-This Act is administered in Land Information New Zealand.
+This Act is administered by Land Information New Zealand.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1581,13 +1581,13 @@ The principal Act is amended by repealing sections [239](https://github.com/josh
 
 #### 67 Transitional provisions relating to landbrokers
 
-(1) This section applies to persons who, immediately before the commencement of this section, held a licence as a landbroker under section [229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act.
+<details><summary>Amendment history</summary>
 
-(2) Despite the repeal of sections [229 to 234](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and Schedule [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act by section [64(1)](#DLM141496), those sections of the principal Act continue to apply to persons to whom this section applies until the close of the appointed date.
+- Section 67: repealed, on 1 August 2009 (being the close of the period of 12 months referred to in section 388(2) of the Lawyers and Conveyancers Act 2006), by [section 389(1)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367899)of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 
-(3) The Governor-General may, by Order in Council made on the recommendation of the Minister, declare the appointed date for the purposes of subsection [(2)](#DLM141499).
+</details>
 
-(4) The Minister must not make a recommendation under subsection [(3)](#DLM141499) unless he or she is satisfied that persons to whom this section applies are eligible to be licensed under an enactment providing for the licensing of conveyancers.
+*\[Repealed\]*
 
 <a id="DLM141900"></a>
 
@@ -2199,7 +2199,7 @@ Add to section [224(g)](../1991/69-resource-management-act-1991.md#DLM237221) th
 
 ### 1 General
 
-This is an eprint of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002. It incorporates all the amendments to the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002. It incorporates all the amendments to the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 as at 1 August 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
@@ -2207,4 +2207,4 @@ This eprint has not been officialised. For more information about officialisatio
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
-Lawyers and Conveyancers Act 2006 (2006 No 1): [section 345(2)-347](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367842)
+Lawyers and Conveyancers Act 2006 (2006 No 1): [sections 345(2)–347](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367842), [389(1)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367899)
