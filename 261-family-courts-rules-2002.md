@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Courts Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2009-05-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2009-08-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 May 2009
+**Version as at:** 3 August 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -823,20 +823,42 @@ A notice of defence or notice of intention to appear must be filed and served by
 
 <a id="DLM144709"></a>
 
-#### 42 Procedure if person served with application fails to file and serve notice in time
+#### 42 Family Courts Amendment Rules 2009
 
-(1) However, a person served under [rule 35](#DLM144199) with an application who fails to file and serve a notice of defence or notice of intention to appear within the time specified in or under [rule 41](#DLM144708) may nevertheless—
+(1) This rule applies to a person who—
 
-- (a) file in Court and serve on every other party to the proceedings at any time before the hearing of the application—
-  - (i) a notice of defence to the application; or
-  - (ii) a notice of intention to appear and be heard in relation to the application; or
-- (b) appear on the day of the hearing of the application to oppose or support the application without having filed any notice of defence or notice of intention to appear.
+- (a) is served with an application; and
+- (b) is permitted to file and serve a notice of defence or notice of intention to appear; and
+- (c) fails to file and serve a notice of defence or notice of intention to appear within the time specified in or under [rule 41](#DLM144708).
 
-(2) If a person served under [rule 35](#DLM144199) with an application appears on the day of the hearing to oppose or support the application without having filed or served a notice of defence or notice of intention to appear, the Judge may, if satisfied that it is in the interests of justice to do so,—
+(2) If the person appears on the day of the hearing of the application to oppose or support the application, the Judge must decide whether it is in the interests of justice to allow the person to be heard.
 
-- (a) adjourn the hearing of the application:
-- (b) give any directions the Judge thinks fit:
-- (c) order the person to pay any costs properly incurred because of his or her delay or failure.
+(3) In deciding, for the purpose of subclause (2), whether to allow the person to be heard in relation to the application, the Judge must take into account the following matters:
+
+- (a) any reason given by the person for failing to comply with [rule 41](#DLM144708); and
+- (b) the effect of the person's failure to comply with [rule 41](#DLM144708) on—
+  - (i) the other parties to the proceeding:
+  - (ii) the management of the proceeding.
+
+(4) The Judge may—
+
+- (a) allow the person to be heard in relation to the application on such terms as the Judge thinks fit; or
+- (b) decline to allow the person to be heard.
+
+(5) If the Judge allows the person to be heard in relation to the application, the Judge may—
+
+- (a) either—
+  - (i) proceed with the hearing of the application in accordance with any directions that the Judge thinks fit; or
+  - (ii) adjourn the hearing of the application and give any directions about the adjourned hearing that the Judge thinks fit; and
+- (b) make an order against the person for costs properly incurred in consequence of his or her failure to comply with [rule 41](#DLM144708).
+
+(6) If the Judge declines to allow the person to be heard, the Judge may proceed with the hearing of the application in accordance with [rule 55(2)](#DLM144735) as if the person had not appeared.
+
+<details><summary>Amendment history</summary>
+
+- Rule 42: substituted, on 3 August 2009, by [rule 4](../2009/185-family-courts-amendment-rules-2009.md#DLM2167020) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+
+</details>
 
 <a id="DLM144710"></a>
 
@@ -1034,7 +1056,15 @@ If a Court is required, or considers it necessary or desirable, to ascertain the
 - (a) adjourn the hearing; or
 - (b) dismiss the application.
 
+(4) Subclause (3) does not apply to a person to whom [rule 42](#DLM144709) applies.
+
 [SR 1992/109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) [rr 485-487](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 55(4): added, on 3 August 2009, by [rule 5](../2009/185-family-courts-amendment-rules-2009.md#DLM2167022) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+
+</details>
 
 <a id="DLM144736"></a>
 
@@ -1052,9 +1082,17 @@ SR 1992/109 [r 488](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) When that party finishes stating his or her case and giving evidence in support, the other parties must state their cases and give evidence in support in a sequence directed by the Court.
 
+(2A) Subclause (2) does not apply to a person to whom [rule 42](#DLM144709) applies.
+
 (3) When all parties have stated their cases and given evidence in support, the parties may address the Court on the application generally in reverse sequence to that in which they stated their cases unless the Court directs another sequence.
 
 SR 1992/109 [r 489](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 57(2A): inserted, on 3 August 2009, by [rule 6](../2009/185-family-courts-amendment-rules-2009.md#DLM2167023) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+
+</details>
 
 ### Steps at end of hearing
 
@@ -5319,13 +5357,21 @@ SR 1996/148 [r 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM148236"></a>
 
-#### 323 Witness summons and decision of Court made under section 42 of Act
+#### 323 Witness summons calling respondent or associated respondent before Court
 
-(1) If a Court, under [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, calls the respondent or an associated respondent to appear before the Court, the summons must be in [form DV 13](#DLM151547).
+(1) If a Registrar under [section 41A(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, or a Judge under [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, calls the respondent or an associated respondent to appear before the Court, the summons must be in [form DV 13](#DLM151547).
 
-(2) [Rule 321](#DLM148234) applies, as far as applicable and with all necessary modifications, to a decision of the Court made under [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
+(2) [Rule 321](#DLM148234) applies, as far as applicable and with all necessary modifications, to a decision of the Court made under [section 42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
 
 SR 1996/148 [rr 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md), [88](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 323 heading: substituted, on 3 August 2009, by [rule 7(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167024) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+- Rule 323(1): amended, on 3 August 2009, by [rule 7(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167024) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+- Rule 323(2): amended, on 3 August 2009, by [rule 7(3)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167024) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+
+</details>
 
 <a id="DLM148237"></a>
 
@@ -6423,12 +6469,15 @@ SR 1992/109 [r 443](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) [Section 4(3)](../../../act/public/1955/88-family-protection-act-1955.md#DLM291789) of the Family Protection Act affects who must be served with a copy of an application under that Act.
 
-(2) An applicant to proceedings under either or both of the Acts must file an interlocutory application without notice for directions as to service and, if required, orders for representation if—
+(2) An applicant to proceedings under either or both of the Acts must file an interlocutory application without notice for directions as to service if—
 
 - (a) that is required by law; or
 - (b) the applicant is in doubt as to the person on whom the application must be served; or
 - (c) an order is sought that a person represent a person, or class of persons, who should be served; or
-- (d) the Court directs the applicant to do so.
+- (d) the Court directs the applicant to do so; or
+- (e) the Registrar directs the applicant to do so.
+
+(2A) An interlocutory application filed under subclause (2) must also seek such orders for representation as may be required.
 
 (3) An application under subclause (2) must—
 
@@ -6437,6 +6486,15 @@ SR 1992/109 [r 443](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (c) be accompanied by a memorandum signed by the applicant's lawyer setting out the reasons why the directions are considered appropriate.
 
 SR 1992/109 [r 444(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 380(2): amended, on 3 August 2009, by [rule 8(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167025) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+- Rule 380(2)(d): amended, on 3 August 2009, by [rule 8(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167025) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+- Rule 380(2)(e): added, on 3 August 2009, by [rule 8(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167025) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+- Rule 380(2A): inserted, on 3 August 2009, by [rule 8(3)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167025) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+
+</details>
 
 <a id="DLM149165"></a>
 
@@ -6463,13 +6521,15 @@ SR 1992/109 [r 444(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 #### 382 Order for directions as to service or for representation
 
-(1) On an application being made under [rule 380(2)](#DLM149164), the Court may make any order for service or representation that it thinks fit and, in particular, may make orders regarding the representation of—
+(1) On an application being made under [rule 380(2)](#DLM149164) for directions as to service, the Court or Registrar may make any order for service that the Court or Registrar thinks fit.
+
+(1A) On an application being made under [rule 380(2)](#DLM149164) for orders for representation, the Court may make any order for representation that it thinks fit and, in particular, may make orders regarding the representation of—
 
 - (a) a minor; or
 - (b) an incapacitated person; or
 - (c) a person who is subject to a property order under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527).
 
-(2) An appointment under subclause (1) may be made without the appointment of a representative under [rule 90](#DLM144786) if the Court considers that an appointment of that kind is not necessary.
+(2) An appointment under subclause (1A) may be made without the appointment of a representative under [rule 90](#DLM144786) if the Court considers that an appointment of that kind is not necessary.
 
 (3) The effect of every order for directions as to service or for representation made under this rule must be noted on the list (*see* [rule 20(1)(a)](#DLM144174)) of names and addresses of the persons on whom the application is required or intended to be served.
 
@@ -6477,7 +6537,9 @@ SR 1992/109 [r 444(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 <details><summary>Amendment history</summary>
 
-- Rule 382(1)(b): substituted, on 7 August 2008, by [rule 22](../2008/207-family-courts-amendment-rules-2008.md#DLM1425833) of the Family Courts Amendment Rules 2008 (SR 2008/207).
+- Rule 382(1): substituted, on 3 August 2009, by [rule 9(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167026) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+- Rule 382(1A): inserted, on 3 August 2009, by [rule 9(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167026) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+- Rule 382(2): amended, on 3 August 2009, by [rule 9(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167026) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 
 </details>
 
@@ -6763,7 +6825,7 @@ SR 2001/380 r 15
 - (a) an order requiring the respondent to attend at a time and place stated in the order for examination by the Court as to any or all of the matters required to be disclosed in an affidavit of assets and liabilities; or
 - (b) an order, under [section 38(1)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441688) of the Act, for an inquiry into the nature and value of the property of the respondent that is or may be in issue in the proceedings.
 
-(3) On an application made under subclause (2)(a) in the circumstances referred to in subclause (1)(a), a Judge may make an order for the attendance and examination by the Court of the respondent and for the production of any books or documents relating to the respondent's property.
+(3) On an application made under subclause (2)(a) in the circumstances referred to in subclause (1)(a), a Judge or Registrar may make an order for the attendance and examination by the Court of the respondent and for the production of any books or documents relating to the respondent's property.
 
 (4) An order under subclause (3) must be in [form P(R) 3](#DLM152580), and must be served personally on the respondent.
 
@@ -6777,6 +6839,12 @@ SR 2001/380 r 15
 (7) In exercising the Court's power under [section 40](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441715) of the Act to make an order as to costs, a Judge must take into account a failure by the applicant or a respondent to file an affidavit of assets and liabilities or, as the case requires, a sufficient affidavit of assets and liabilities.
 
 SR 2001/380 r 16
+
+<details><summary>Amendment history</summary>
+
+- Rule 400(3): amended, on 3 August 2009, by [rule 10](../2009/185-family-courts-amendment-rules-2009.md#DLM2167027) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+
+</details>
 
 <a id="DLM150104"></a>
 
@@ -6795,7 +6863,7 @@ SR 2001/380 r 17
 
 #### 402 Power to summon witness
 
-(1) A Judge may issue a summons in [form P(R) 5](#DLM152585), requiring a person (other than the respondent) to appear before the Court as a witness at the time and place appointed in the summons, if the Judge believes, in relation to an examination to be held under [rule 400](#DLM150103), that the person—
+(1) A Judge or Registrar may issue a summons in [form P(R) 5](#DLM152585), requiring a person (other than the respondent) to appear before the Court as a witness at the time and place appointed in the summons, if the Judge or Registrar believes, in relation to an examination to be held under [rule 400](#DLM150103), that the person—
 
 - (a) has possession of a book, paper, or document relating to the affairs or property of the respondent; or
 - (b) is capable of giving information concerning the respondent's property, or liabilities, or both.
@@ -6807,6 +6875,12 @@ SR 2001/380 r 17
 (4) On the failure of a person to appear before the Court in answer to a summons under subclause (1), a Judge may issue a warrant in [form P(R) 6](#DLM152587) to arrest the person and bring the person before the Court as soon as possible.
 
 SR 2001/380 r 18
+
+<details><summary>Amendment history</summary>
+
+- Rule 402(1): amended, on 3 August 2009, by [rule 11](../2009/185-family-courts-amendment-rules-2009.md#DLM2167028) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+
+</details>
 
 <a id="DLM150106"></a>
 
@@ -8083,9 +8157,68 @@ r [255](#DLM147551)
 
 r [32(2)(b)](#DLM144194), [268(1)(a)](#DLM147564)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_274_v2.jpg)
+###### (General heading—[Form G 2](#DLM150163))
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_275_v2.jpg)
+**To:**
+
+###### Notification of application for order
+
+\[*Full name*\], the applicant, has filed an application in this Court. A copy of the application is attached.
+
+The order (*or* orders) sought by the applicant are specified in the application.
+
+###### Notice of defence
+
+If you wish to defend the application, you must, within 21 days after the date on which you receive this notice,—
+
+- (a) file a notice of defence and an accompanying affidavit in this office of the Court; and
+- (b) serve a copy of the notice of defence and a copy of the accompanying affidavit on the other party (*or* parties) to the proceedings. Those copies may be delivered to the address for service given by the applicant (*or* by other parties).
+
+You should note that if you do not file and serve a notice of defence and accompanying affidavit within that time you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
+
+- (a) allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
+- (b) decline to allow you to take part.
+
+You should also note that the Judge may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence and accompanying affidavit within time.
+
+If you do not file and serve a notice of defence and accompanying affidavit, the case may proceed without further notice to you.
+
+###### Address for service
+
+If you do not wish to defend the application but you do wish to know what is happening, you must—
+
+- (a) file in this office of the Court a notice giving the address of a place in New Zealand at which documents may be left for you; and
+- (b) serve a copy of the notice on the other party (*or* parties) to the proceedings. That copy may be delivered to the address for service given by the applicant (*or* by other parties).
+
+###### Assistance
+
+A lawyer will prepare a notice of defence for you. If you want a lawyer but think you cannot afford one, contact an office of the Family Court immediately. You may also see a specimen form of the notice of defence at any office of the Family Court.
+
+###### Liability as a witness
+
+Even if you take no action, the Court may summon you as a witness to help it deal with the application.
+
+###### Copies of orders
+
+You will get a copy of any orders made against you. However, any order will probably be in force from the time it is made. The fact that you have not got a copy of the order will not be an excuse for not obeying it.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+..............................................<br>Registrar
+
+..............................................<br>Date
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 form CS 25: amended, on 3 August 2009, by [rule 12(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167029) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+
+</details>
 
 <a id="DLM151225"></a>
 
@@ -8093,9 +8226,62 @@ r [32(2)(b)](#DLM144194), [268(1)(a)](#DLM147564)
 
 r [32(2)(b)](#DLM144194)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_276_v1.jpg)
+###### (General heading—[Form G 2](#DLM150163))
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_277_v2.jpg)
+**To:**
+
+###### Notification of application for order
+
+\[*Full name*\], the applicant, has filed an application in this Court. A copy of the application is attached.
+
+The order (*or* orders) sought by the applicant are specified in the application.
+
+###### Jurisdiction of Court
+
+The Court may make an order for \[*set out order*\] if \[*set out bases for jurisdiction in respect of each order sought, following closely the relevant provisions of the Act*\].
+
+###### Notice of defence
+
+If you wish to defend the application or be heard on it, you must, either directly or through a lawyer in the place where you are, send authority to a lawyer in New Zealand, by air mail, instructing that lawyer to act for you. If you wish to defend the application, you must, within \[*specify number*\] days of receiving this notice,—
+
+- (a) file a notice of defence and an accompanying affidavit in this office of the Court; and
+- (b) serve a copy of the notice of defence and a copy of the accompanying affidavit on the other party (*or* parties) to the proceedings. Those copies may be delivered to the address for service given by the applicant (*or* by other parties).
+
+You should note that if you do not file and serve a notice of defence and accompanying affidavit within that time you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
+
+- (a) allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
+- (b) decline to allow you to take part.
+
+You should also note that the Judge may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence and accompanying affidavit within time.
+
+If you do not file and serve a notice of defence and accompanying affidavit, the case may proceed without further notice to you.
+
+###### Address for service
+
+If you do not wish to defend the application but you do wish to know what is happening, you must—
+
+- (a) file in this office of the Court a notice giving the address of a place in New Zealand at which documents may be left for you; and
+- (b) serve a copy of the notice on the other party (*or* parties) to the proceedings. That copy may be delivered to the address for service given by the applicant (*or* by other parties).
+
+###### Copies of orders
+
+You will get a copy of any orders made against you. However, any order will probably be in force from the time it is made. The fact that you have not got a copy of the order will not be an excuse for not obeying it.
+
+###### Advice
+
+If you need help, consult a lawyer in the place where you are immediately.
+
+If you intend to employ a lawyer in New Zealand, you should ask about your eligibility for legal aid in this country.
+
+..............................................<br>Registrar
+
+.............................................<br>Date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 form CS 26: amended, on 3 August 2009, by [rule 12(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167029) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+
+</details>
 
 <a id="DLM151228"></a>
 
@@ -8303,11 +8489,69 @@ r [20(1)(b)](#DLM144174)
 
 r [32(2)(b)](#DLM144194)
 
-###### [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
+[Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_305_v1.jpg)
+###### (Heading—[Form CYPF 2](#DLM151265))
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_306_v1.jpg)
+**To:**
+
+\[*Repeat if more than 1 respondent.*\]
+
+###### Notification of application for order
+
+\[*Full name*\], the applicant, has filed an application at this Court.
+
+A copy of the application is attached. The order(s) or declaration(s) sought by the applicant is (*or* are) specified in the application.
+
+###### Notice of intention to appear
+
+If you wish to appear at the hearing of the application, either to support or to oppose the application, you must, within 7 days after the service of this notice on you, file a notice of intention to appear in this office of the Court.
+
+If you file a notice of intention to appear, you must serve a copy of the notice on the applicant or the applicant’s solicitor. The copy may be delivered to the address for service given by the applicant. You must also serve a copy of the notice on the barrister or solicitor representing the child (or young person) that the application is about, who is \[*full name*\], of \[*address*\]
+
+You should note that if you do not file and serve a notice of intention to appear within 7 days after receiving service of this notice you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
+
+- (a) allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
+- (b) decline to allow you to take part.
+
+You should also note that the Judge may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of intention to appear within time.
+
+If you do not file and serve a notice of intention to appear, the case may proceed without further notice to you.
+
+If you do not wish to appear either to support or to oppose the application, but you do wish to be kept informed of what is happening in respect of the application, you must—
+
+- (a) file in this office of the Court a notice giving the address of a place in New Zealand at which documents may be left for you; and
+- (b) serve a copy of the notice on the other party (*or* parties) to the proceedings. That copy may be delivered to the address for service given by the other party (*or* parties).
+
+If you do not appear at the hearing of the application, and the Court considers that your presence is necessary to enable the Court to hear and determine the application, a summons may be issued requiring you to attend. If you do not obey the summons, you may be arrested and brought before the Court.
+
+A mediation conference may be held to discuss the application. You will be given notice of the time and place at which the conference will be held. You will be requested to attend that conference.
+
+###### Assistance
+
+You may instruct a lawyer to prepare on your behalf a notice of intention to appear. If you want a lawyer but think you cannot afford one, contact an office of the Family Court immediately. You may also see a specimen form of the notice of intention to appear at any office of the Family Court.
+
+###### Copies of orders
+
+You will get copies of any orders made pursuant to this application.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+..............................................<br>Registrar
+
+..............................................<br>Date
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 form CYPF 5: amended, on 3 August 2009, by [rule 13](../2009/185-family-courts-amendment-rules-2009.md#DLM2167030) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+
+</details>
 
 <a id="DLM151277"></a>
 
@@ -8545,11 +8789,65 @@ r [305](#DLM148218)
 
 r [32(2)(b)](#DLM144194)
 
-###### [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+[Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_347_v1.jpg)
+###### (Heading—[Form DV 2](#DLM151503))
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_348_v1.jpg)
+**To:**
+
+###### Notification of application for order
+
+\[*Full name* \], the applicant, has filed an application in this Court.
+
+A copy of the application is attached. The order (*or* orders) sought is (*or* are) specified in the application.
+
+The applicant's address for service is \[*address*\].
+
+###### Notice of defence
+
+If you wish to defend the application, you must file a notice of defence in this office of the Court at least 5 clear days before the date of the hearing. In some cases, an affidavit must be filed with the notice of defence.
+
+If you file a notice of defence, you must serve a copy of the notice of defence on the other party to the proceedings. That copy may be delivered to the address for service given by the applicant.
+
+You should note that if you do not file and serve a notice of defence and an affidavit (if required) at least 5 clear days before the date of the hearing you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
+
+- (a) allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
+- (b) decline to allow you to take part.
+
+You should also note that the Judge may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence and an affidavit (if required) within time.
+
+###### Address for service
+
+If you do not wish to defend the application but you do wish to know what is happening, you should—
+
+- (a) file in this office of the Court a notice giving the address of a place in New Zealand at which documents may be left for you; and
+- (b) serve a copy of the notice on the other party to the proceedings. That copy may be delivered to the address for service given by the applicant.
+
+###### Assistance
+
+If you wish, a lawyer will prepare a notice of defence for you. If you want a lawyer but think you cannot afford one, contact an office of the Family Court immediately. You may also see an example of the form of the notice of defence at any office of the Family Court.
+
+###### Copies of orders
+
+You will get copies of any orders made against you. However, any order will probably be in force from the time it is made. The fact that you have not got a copy of the order will not be an excuse for not obeying it.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+..............................................<br>Registrar
+
+..............................................<br>Date
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 9: amended, on 3 August 2009, by [rule 14(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167031) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+
+</details>
 
 <a id="DLM151539"></a>
 
@@ -8587,11 +8885,74 @@ r [305](#DLM148218)
 
 r [305](#DLM148218), [323(1)](#DLM148236)
 
-###### Section [82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+[Section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_354_v1.jpg)
+###### Heading––[Form DV 2](#DLM151503)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_355_v1.jpg)
+**To** \[*full name*\], of \[*address*\], \[*occupation*\]
+
+###### \*Summons to appear as witness
+
+\*An application has been made by \[*full name*\], the applicant, against \[*full name* \], the respondent, for the following order(s): \[*specify nature of order(s) sought*\].
+
+###### ***or***
+
+\*On application by \[*full name*\], the applicant, against \[*full name*\] the respondent, the Court has made the following temporary order: \[*specify order made*\].
+
+\*A hearing is to be held to decide—
+
+- (\*(a) whether the order(s) sought should be made.
+- (\*(b) whether a final order should be substituted for the temporary
+- (\*(c) whether specified parts of the order made or sought should be part of a final order.
+
+I believe that you are capable of giving evidence that may assist the Court.
+
+###### \*Summons to appear before court
+
+\*On \[*date*\], the Court directed you to attend a programme.
+
+The programme provider of that programme—
+
+- (\*(a) has notified the Registrar that you have failed to comply with that direction as follows: \[*set out nature of non-compliance alleged*\].
+- (\*(b) has requested that the direction be varied because the programme provider considers that—
+  - (\*(i) the programme is not appropriate for you.
+  - (\*(ii) you are not participating fully in the programme, and this is significantly affecting your ability to benefit fully from the programme.
+
+**You are summoned** to appear (\*as a witness) at the hearing at \[*time*\] on \[*date*\] at the Family Court at \[*place*\].
+
+|  |
+| --- |
+| \**Delete if inapplicable.* |
+
+..............................................<br>Judge (*or* Registrar)
+
+..............................................<br>Date
+
+###### Notes
+
+###### Failure to appear
+
+If (\*, having been tendered or paid allowances and travelling expenses at the appropriate rate,) you fail to attend, the Court may issue a warrant to arrest you and bring you before the Court.
+
+If, without sufficient cause, you refuse or fail to attend, you may be prosecuted and fined.
+
+|  |
+| --- |
+| \**Delete if inapplicable.* |
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 form DV 13: amended, on 3 August 2009, by [rule 14(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167031) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+
+</details>
 
 <a id="DLM151550"></a>
 
@@ -9133,37 +9494,189 @@ r [334](#DLM148261)
 
 <a id="DLM152213"></a>
 
-### FP 16 Notice to respondent of application under [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) or [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232)
+### FP 16 Notice to respondent of application under Family Proceedings Act 1980 or Care of Children Act 2004
 
 r [32(2)(b)](#DLM144194), [341(2)(b)](#DLM148282), [367(1)(a)](#DLM149143)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_442_v3.jpg)
+###### General heading––[Form G 2](#DLM150163)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_443_v2.jpg)
+**To:**
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_444_v1.jpg)
+An application (*see* the attached copy) has been filed in this Court by \[*full name*\]. The order or orders sought by the applicant are specified in the application.
+
+###### \*Interim maintenance order
+
+\*On \[*date*\] at \[*time*\] at \[*place*\], there will be a hearing to decide whether interim maintenance should be paid.
+
+\*If you do not appear at this hearing, the Court may make an interim maintenance order in your absence.
+
+|  |
+| --- |
+| \*Include these paragraphs only if a maintenance order is applied for. |
+
+###### Notice of defence
+
+If you wish to defend the application, you must, within 21 days after the date on which you receive this notice,—
+
+- (a) file a notice of defence in this office of the Court; and
+- (b) serve a copy of the notice of defence on the other party (*or* parties) to the proceedings. That copy may be delivered to the address for service given by the applicant (*or* other parties).
+
+You should note that if you do not file and serve a notice of defence within that time you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
+
+- (a) allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
+- (b) decline to allow you to take part.
+
+You should also note that the Judge may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence within time.
+
+If you do not file and serve a notice of defence, the case may proceed without further notice to you.
+
+A lawyer will prepare a notice of defence for you. If you want a lawyer but think you cannot afford one, contact an office of the Family Court immediately. You may also see a specimen form of the notice of defence at any office of the Family Court.
+
+###### \*Request for an appearance or request for hearing
+
+This note applies if—
+
+- (a) the application is for an order dissolving the marriage or civil union; and
+- (b) the applicant has indicated in the application that the applicant consents to the order being made in his or her absence.
+
+If you do not consent to the order being made in your absence, you may file, in this office of the Court, a request for an appearance.
+
+You may file a request for an appearance instead of, or in addition to, a notice of defence.
+
+If you file a request for an appearance, you must serve a copy on the applicant. That copy may be delivered to the address for service given by the applicant.
+
+If there is a change of circumstances after the application is filed and before the order takes effect as a final order, so that you want to appear before the Family Court, you may seek a hearing by filing, in this office of the Court, a request for a hearing in [form FP 20](#DLM152236).
+
+If you do not file and serve a notice of defence or a request for an appearance or a request for a hearing, an order dissolving the marriage or civil union may be made by the Registrar in your absence.
+
+A lawyer will prepare a request for an appearance or a request for a hearing for you. If you want a lawyer but think you cannot afford one, you should contact an office of the Family Court immediately. You may also see a specimen form of the request for an appearance and request for a hearing at any office of the Family Court.
+
+###### Address for service
+
+If you do not wish to defend the application (\*or appear before the Family Court at the hearing of the application) but you do wish to know what is happening, you must—
+
+- (a) file in this office of the Court a notice giving the address of a place in New Zealand at which documents may be left for you; and
+- (b) serve a copy of the notice on the other party to the proceedings. That copy may be delivered to the address for service given by the applicant.
+
+|  |
+| --- |
+| \*Include only if an order dissolving a marriage or civil union is applied for. |
+
+###### Liability as witness
+
+Even if you take no action, the Court may summon you as a witness to help it deal with the application.
+
+###### Copies of orders
+
+You will get a copy of any orders made against you. However, any order will probably be in force from the time it is made. The fact that you have not got a copy of the order will not be an excuse for not obeying it.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+###### Office hours
+
+The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Fridays inclusive.
+
+..............................................<br>Registrar
+
+..............................................<br>Date
 
 <details><summary>Amendment history</summary>
 
-- Form FP 16 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
 - The heading was amended, as from 1 July 2005, by rule [37(8)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the expression “Care of Children Act 2004” for the expression “Guardianship Act 1968”.
+- Schedule 6 form FP 16: amended, on 3 August 2009, by [rule 15(1)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167032) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+- Form FP 16 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
 
 </details>
 
 <a id="DLM152219"></a>
 
-### FP 17 Notice to respondent residing outside New Zealand of application under [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) or [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232)
+### FP 17 Notice to respondent residing outside New Zealand of application under Family Proceedings Act 1980 or Care of Children Act 2004
 
 r [32(2)(b)](#DLM144194), [341(2)(b)](#DLM148282)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_445_v3.jpg)
+###### (General heading—[Form G 2](#DLM150163))
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_446_v2.jpg)
+**To:**
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_447_v2.jpg)
+An application (*see* the attached copy) has been filed in this Court by \[*full name*\]. The order or orders sought by the applicant are described in the application.
+
+###### Jurisdiction of Court
+
+The Court may make an order if \[*set out bases for jurisdiction in respect of each order sought, following closely the relevant provisions of the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) or of the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) or of both*\].
+
+###### Notice of defence
+
+If you wish to defend the application or be heard on it, you must, either directly or through a lawyer in the place where you are, send authority to a lawyer in New Zealand instructing him or her to act for you.
+
+If you wish to defend the application, you must, within \[*number*\] days after the date on which you received this notice,—
+
+- (a) file a notice of defence in this office of the Court; and
+- (b) serve a copy of the notice of defence on the other party (*or* parties) to the proceedings. That copy may be delivered to the address for service given by the applicant (*or* other parties).
+
+You should note that if you do not file and serve a notice of defence within that time you may not be able to defend the application. On the day of the hearing of the application, should you appear, the Judge may—
+
+- (a) allow you to take part in the hearing of the application only on such terms as the Judge thinks fit; or
+- (b) decline to allow you to take part.
+
+You should also note that the Judge may make an order against you for costs properly incurred as a consequence of your failure to file and serve a notice of defence within time.
+
+If you do not file and serve a notice of defence, the case may proceed without further notice to you.
+
+###### \*Request for appearance or request for hearing
+
+This note applies if—
+
+- (a) the application is for an order dissolving the marriage; and
+- (b) the applicant has indicated in the application that the applicant consents to the order being made in his or her absence.
+
+If you do not consent to the order being made in your absence, you may, within \[*number*\] days of receiving this notice, file in this office of the Court a request for an appearance.
+
+You may file a request for an appearance instead of, or in addition to, a notice of defence.
+
+If you file a request for an appearance, you must serve a copy on the applicant. That copy may be delivered to the address for service given by the applicant.
+
+If there is a change of circumstances after the application is filed and before the order takes effect as a final order, so that you want to appear before the Family Court, you may seek a hearing by filing, in this office of the Court, a request for a hearing in [form FP 20](#DLM152236).
+
+If you do not file and serve a notice of defence or a request for an appearance or a request for a hearing, an order dissolving the marriage may be made by the Registrar in your absence.
+
+###### Address for service
+
+If you do not wish to defend the application (\*or appear before the Family Court at the hearing of the application) but you do wish to know what is happening, you must—
+
+- (a) file in this office of the Court a notice giving the address of a place in New Zealand at which documents may be left for you; and
+- (b) serve a copy of the notice on the other party to the proceedings. That copy may be delivered to the address for service given by the applicant.
+
+|  |
+| --- |
+| \*Include only if an order dissolving a marriage or civil union is applied for. |
+
+###### Copies of orders
+
+You will get a copy of any orders made against you. However, any order will probably be in force from the time it is made. The fact that you have not got a copy of the order will not be an excuse for not obeying it.
+
+###### \*Warning
+
+If you are not domiciled in New Zealand, you are warned that a dissolution of marriage granted on the application of your marriage or civil union partner may not be recognised as valid outside New Zealand. The dissolution will be valid for all purposes within New Zealand.
+
+If you wish to marry or enter into a civil union in a country outside New Zealand, you should take legal advice on whether you are legally free to do so.
+
+|  |
+| --- |
+| \*Include if an order dissolving a marriage or civil union is applied for. |
+
+###### Advice
+
+If you need help, consult a lawyer in the place where you are immediately. If you intend to employ a lawyer in New Zealand, you should ask about your eligibility for legal aid in this country.
+
+..............................................<br>Registrar
+
+..............................................<br>Date
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6 form FP 17: amended, on 3 August 2009, by [rule 15(2)](../2009/185-family-courts-amendment-rules-2009.md#DLM2167032) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 - Form FP 17 was amended, as from 26 April 2005, by section [8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “or civil union” after the word “marriage” wherever it appears.
 - Form FP 17 was amended, as from 26 April 2005, by section [8(2)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) Relationships (Statutory References) Act 2005 (2005 No 3) by substituting, in the paragraph following the heading “Warning”, the words “or enter into a civil union” for the word “again”.
 - The heading was amended, as from 1 July 2005, by rule [37(9)(a)](../2005/101-family-courts-amendment-rules-2005.md#DLM326655) Family Courts Amendment Rules 2005 (SR 2005/101) by substituting the expression “Care of Children Act 2004” for the expression “Guardianship Act 1968”.
@@ -9734,7 +10247,7 @@ r [32(2)(b)](#DLM144194)
 
 <a id="DLM152563"></a>
 
-## Schedule 8 Forms for proceedings under [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944)
+## Schedule 8 Forms for proceedings under Property (Relationships) Act 1976
 
 rr [62(2)](#DLM144748), [389](#DLM149188)
 
@@ -9744,7 +10257,7 @@ rr [62(2)](#DLM144748), [389](#DLM149188)
 
 r [398(1)](#DLM150101), [398(2)](#DLM150101)
 
-###### [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944)
+[Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944)
 
 ![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_499_v2.jpg)
 
@@ -9816,9 +10329,51 @@ r [400(5)](#DLM150103)
 
 r [402(1)](#DLM150105)
 
-###### [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944)
+[Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944)
 
-![Image](261-family-courts-rules-2002/reg_nzl_pub.2002_261_end_page_512_v1.jpg)
+###### (General heading—[Form G 2](#DLM150163))
+
+**To:**
+
+\[*Full name*\] has been ordered to attend for examination as to any or all of the matters required to be disclosed in an affidavit of assets and liabilities under the Family Courts Rules 2002.
+
+I believe—
+
+\*that you have possession of books, papers, or documents relating to the affairs or property of the respondent.
+
+\*that you are capable of giving information concerning the respondent's property or the respondent’s liabilities.
+
+You are summoned to appear as a witness at the examination at \[*time*\] on \[*date*\] at the Family Court at \[*place*\]
+
+\*You are required to bring with you and produce \[*set out details of the book, paper, or document*\].
+
+|  |
+| --- |
+| \*Delete if inapplicable. |
+
+..............................................<br>Judge (*or* Registrar)
+
+..............................................<br>Date
+
+###### Notes
+
+###### Travelling expenses
+
+If you are required to travel more than 20 kilometres to attend the examination, you are entitled to a sum for expenses.
+
+###### Failure to appear
+
+If you fail to appear in answer to this order, a warrant may be issued for your arrest.
+
+###### Advice
+
+If you need help, consult a lawyer or contact a Family Court office immediately.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 form P(R) 5: amended, on 3 August 2009, by [rule 16](../2009/185-family-courts-amendment-rules-2009.md#DLM2167033) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+
+</details>
 
 <a id="DLM152587"></a>
 
@@ -10709,13 +11264,15 @@ Date of notification in *Gazette*: 19 September 2002.
 
 ### 1 General
 
-This is an eprint of the Family Courts Rules 2002. It incorporates all the amendments to the rules as at 18 May 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Family Courts Rules 2002. It incorporates all the amendments to the rules as at 3 August 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Family Courts Amendment Rules 2009](../2009/185-family-courts-amendment-rules-2009.md#DLM2167013) (SR 2009/185)
 
 Family Courts Fees Regulations 2009 (SR 2009/88): [regulation 11(1)](../2009/88-family-courts-fees-regulations-2009.md#DLM1847821)
 
