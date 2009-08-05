@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2009-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2009-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 June 2009
+**Version as at:** 5 August 2009
 
 **Assent:** 10 October 1975
 
@@ -1470,6 +1470,8 @@ Ngāti Tūrangitukua Claims Settlement Act 1999, [section 9(3)](../1999/118-ngat
 
 Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005, [section 15(3)](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM350064) and (4).
 
+Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009, [section 10(4) and (5)](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525860)
+
 Pouakani Claims Settlement Act 2000, [section 12(3)](../2000/90-pouakani-claims-settlement-act-2000.md#DLM79840) and (4).
 
 Te Arawa Lakes Settlement Act 2006, [section 15(4)](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381863) and (5).
@@ -1484,6 +1486,7 @@ Waikato Raupatu Claims Settlement Act 1995, [section 9(2)](../1995/58-waikato-ra
 
 - Schedule 3 Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008: inserted, on 4 June 2009, by [section 15](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375730) of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98).
 - Schedule 3 Central North Island Forests Land Collective Settlement Act 2008: inserted, on 30 September 2008, by [section 33(2)](../2008/99-central-north-island-forests-land-collective-settlement-act-2008.md#DLM1378541) of the Central North Island Forests Land Collective Settlement Act 2008 (2008 No 99).
+- Schedule 3 Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009: inserted, on 5 August 2009, by [section 11](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525862) of the Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26).
 - Schedule 3 Te Roroa Claims Settlement Act 2008: inserted, on 30 September 2008, by [section 14](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1580100) of the Te Roroa Claims Settlement Act 2008 (2008 No 100).
 
 </details>
@@ -1492,13 +1495,15 @@ Waikato Raupatu Claims Settlement Act 1995, [section 9(2)](../1995/58-waikato-ra
 
 ### 1 General
 
-This is an eprint of the Treaty of Waitangi Act 1975. It incorporates all the amendments to the Act as at 4 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Treaty of Waitangi Act 1975. It incorporates all the amendments to the Act as at 5 August 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26): [section 11](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525862)
 
 Te Roroa Claims Settlement Act 2008 (2008 No 100): [section 14](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1580100)
 
