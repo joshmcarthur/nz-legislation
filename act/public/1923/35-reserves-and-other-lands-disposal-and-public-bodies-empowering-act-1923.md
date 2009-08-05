@@ -9,9 +9,17 @@ assent: "1923-08-29"
 
 # Reserves and Other Lands Disposal and Public Bodies Empowering Act 1923
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1923/35-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1923.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1923/35-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1923.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1923/35-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1923.md) · [Official version](https://www.legislation.govt.nz/act/public/1923/35/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1923/35-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1923.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1923/35-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1923.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1923/35-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1923.md) · [Official version](https://www.legislation.govt.nz/act/public/1923/35/en/2009-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 August 2009
 
 **Assent:** 29 August 1923
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by Land Information New Zealand.
 
 An Act to provide for the Exchange, Sale, Reservation, and other Disposition of certain Reserves, Crown Lands, Endowments, and other Lands, to validate certain Transactions, and to confer certain Powers on certain Public Bodies.
 
@@ -29,9 +37,9 @@ This Act may be cited as the Reserves and other Lands Disposal and Public Bodies
 
 <a id="DLM196791"></a>
 
-#### 2 Reservation over lands described in Schedule [1](#DLM198071) cancelled, and lands declared to be Crown lands
+#### 2 Reservation over lands described in Schedule 1 cancelled, and lands declared to be Crown lands
 
-The reservation over the several parcels of land described in Schedule [1](#DLM198071) to this Act for the several purposes specified in that Schedule is hereby cancelled, and the said lands are hereby declared to be Crown lands available for disposal under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
+The reservation over the several parcels of land described in [Schedule 1](#DLM198071) of this Act for the several purposes specified in that Schedule is hereby cancelled, and the said lands are hereby declared to be Crown lands available for disposal under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
 
 <details><summary>Amendment history</summary>
 
@@ -439,7 +447,7 @@ Whereas it is desirable that the Taupiri Coal-mines (Limited) should be permitte
 
 #### 31 Authorizing sale by Thames County Council to Thames Borough Council of Thames Water-race, and validating a certain agreement between those Councils with respect to that race
 
-Whereas the Thames Water-race as constructed by the Government, and, except the stream called Waikiekie, all lands, streams, buildings, and works belonging thereto or connected therewith, and all rights and privileges appurtenant or belonging thereto, were, under and by virtue of the [Thames Water-supply Transfer Act 1880](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1880/7-thames-water-supply-transfer-act-1880.md), absolutely vested in the Thames County Council for the same estate and interest and upon the same terms and conditions and subject to the same liabilities as the same were formerly held on the part of His Majesty: And whereas by deed of agreement bearing date the nineteenth day of October, nineteen hundred and twenty-two, and fully set forth in Schedule [2](#DLM198073) to this Act, the Corporation of the County of Thames agreed to sell and transfer, and the Corporation of the Borough of Thames agreed to buy and accept, the said water-race and all and singular the rights and privileges appurtenant or belonging thereto at the price and upon the terms, conditions, and stipulations in such deed of agreement set forth: Be it therefore enacted as follows:—
+Whereas the Thames Water-race as constructed by the Government, and, except the stream called Waikiekie, all lands, streams, buildings, and works belonging thereto or connected therewith, and all rights and privileges appurtenant or belonging thereto, were, under and by virtue of the [Thames Water-supply Transfer Act 1880](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1880/7-thames-water-supply-transfer-act-1880.md), absolutely vested in the Thames County Council for the same estate and interest and upon the same terms and conditions and subject to the same liabilities as the same were formerly held on the part of His Majesty: And whereas by deed of agreement bearing date the nineteenth day of October, nineteen hundred and twenty-two, and fully set forth in Schedule [2](#DLM198073) of this Act, the Corporation of the County of Thames agreed to sell and transfer, and the Corporation of the Borough of Thames agreed to buy and accept, the said water-race and all and singular the rights and privileges appurtenant or belonging thereto at the price and upon the terms, conditions, and stipulations in such deed of agreement set forth: Be it therefore enacted as follows:—
 
 (1) The Thames County Council is hereby authorized to sell and transfer, and the Thames Borough Council is hereby authorized to buy and accept, the said water-race, and thereupon all and singular the rights and privileges appurtenant or in any manner appertaining thereto, and such water-race and such rights and privileges appurtenant or appertaining thereto, and all rights, privileges, and powers in respect of such water-race acquired by the Thames County Council pursuant to any lawful authority, shall absolutely vest in the Corporation of the Borough of Thames, subject to subsection [six](#DLM197535) hereof.
 
@@ -1074,13 +1082,13 @@ The expenditure by the Johnsonville Town Board of the said sum of nine hundred a
 
 #### 74 Vesting part of Somes Island in Wellington Harbour Board as a site for a lighthouse
 
-Whereas by Order in Council published in the *Gazette* of the nineteenth day of June, eighteen hundred and seventy-three, pursuant to the Waste Lands Act 1858, Somes Island, situated in Wellington Harbour, was excepted from sale and reserved as a site for a quarantine station or other uses of the General Government of New Zealand: And whereas the Marine Department has since erected a lighthouse on the said island: And whereas it has been arranged between that Department and the Wellington Harbour Board that the said Board shall take over the said lighthouse, and pay the cost of installing an automatic light therein, on condition that the site of the lighthouse, and access thereto, from the foreshore of the island are vested in the Wellington Harbour Board: And whereas it is desirable that effect should be given to this arrangement: Be it therefore enacted as follows:—
+<details><summary>Amendment history</summary>
 
-(1) The reservation as a site for a quarantine station or other uses of the General Government of New Zealand over that portion of Somes Island hereinafter described is hereby cancelled, and the said land is hereby vested in the Wellington Harbour Board in trust as a site for a lighthouse.
+- Section 74: repealed, on 5 August 2009, by [section 82(a)](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525995) of the Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26).
 
-(2) The land to which this section relates is particularly described as follows:—
+</details>
 
-All that area, being portion of Somes Island, in the Wellington Harbour, containing by admeasurement three roods twenty-two perches, be the same a little more or less, the north-west corner of this area being fixed by a peg from which the magnetic bearing to centre of lighthouse is 122° 30′, and distance to outside of same, at base, is 69 feet 3 inches: bounded on the north by a right line bearing 94° magnetic from said peg, and a distance of approximately 277 feet; on the east and west by right lines drawn from the extremities of the northern boundary, at right angles thereto, and extending to high-water mark; and on the south by said high-water mark: as the same is delineated on a plan marked L and S 22/602, deposited in the Head Office, Department of Lands and Survey, at Wellington, and thereon bordered red.
+*\[Repealed\]*
 
 <a id="DLM198010"></a>
 
@@ -1621,3 +1629,19 @@ The Otago Harbour Board is hereby empowered to accept the surrender of lease bea
 ![Image](35-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1923/act_nzl_pub.1923_035_end_sch.second_frm.100_gph.104_v1.jpg)
 
 ![Image](35-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1923/act_nzl_pub.1923_035_end_sch.second_frm.100_gph.105_v1.jpg)
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Reserves and Other Lands Disposal and Public Bodies Empowering Act 1923. The eprint incorporates all the amendments to the Act as at 5 August 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since *3 September 2007*.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26): [section 82(a)](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525995)
