@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Road User Charges Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/124-road-user-charges-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/124-road-user-charges-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/124/en/2008-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/124-road-user-charges-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/124-road-user-charges-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/124/en/2009-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2008
+**Version as at:** 11 August 2009
 
 **Assent:** 23 December 1977
 
@@ -125,6 +125,8 @@ Provided that—
 - Licence category: this definition was repealed, as from 21 October 1982, by section [3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/29-road-user-charges-amendment-act-1982.md) Road User Charges Amendment Act 1982 (1982 No 29).
 
 </details>
+
+**light electric motor vehicle** means a motor vehicle whose motive power is wholly or partly derived from an external source of electricity and whose gross laden weight is 3.5 tonnes or less
 
 **Maximum gross weight**, in relation to a licence, means the weight specified in the licence as the maximum gross weight
 
@@ -272,6 +274,7 @@ but does not include diesel or electricity
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **biofuel**: inserted, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 2(1) **light electric motor vehicle**: inserted, on 11 August 2009, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/27-road-user-charges-amendment-act-2009.md) of the Road User Charges Amendment Act 2009 (2009 No 27).
 - Petrol: this definition was inserted, as from 23 November 1979, by section [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/65-road-user-charges-amendment-act-1979.md) Road User Charges Amendment Act 1979 (1979 No 65). It was substituted, as from 1 April 1982, by section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/29-road-user-charges-amendment-act-1981.md) Road User Charges Amendment Act 1981 (1981 No 29) and further substituted, as from 1 October 1982, by section 4(1) Transport Amendment Act (No 2) 1982 (1982 No 10).
 - Section 2(1) **petrol** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Subsection (3) was amended, as from 22 December 1980, by section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/71-road-user-charges-amendment-act-1980.md) Road User Charges Amendment Act 1980 (1980 No 71).
@@ -821,6 +824,8 @@ A District Court Judge may, instead of holding an inquiry and making an assessme
 
 (1) The Governor-General may from time to time, by Order in Council, reduce or increase any or all of the rates of road user charges specified in Schedule [3](#DLM20018) to this Act.
 
+(1A) An Order in Council made under this section that increases all or any of the rates of road user charges specified in [Schedule 3](#DLM20018) comes into force 42 days after the date of its notification in the *Gazette*, or on any later date that may be specified in the order.
+
 (2) Every Order in Council made under this section shall be laid before the House of Representatives not later than the sixteenth sitting day of the House of Representatives after the day on which it is made.
 
 (3) Every Order in Council made under this section shall,—
@@ -838,24 +843,24 @@ A District Court Judge may, instead of holding an inquiry and making an assessme
 
 <details><summary>Amendment history</summary>
 
-- The original subsection (1) was amended, as from 28 October 1986, by section 12 Road User Charges Amendment Act 1986 (1986 No 77) by repealing the proviso.
-- The original subsection (2) was amended, as from 28 October 1986, by the same provision by substituting the words “displayed behind” for the words “affixed to the inside of” and inserting the words “or the previous” and inserting subsection (4) and (5).
-- Section 20 was amended, as from 1 January 1987, by section [29(2)](../1986/114-constitution-act-1986.md#DLM94263) Constitution Act 1986 (1986 No 114) by substituting the reference to the “General Assembly of New Zealand” for a reference to the “Parliament of New Zealand”.
 - Section 20 was substituted, as from 1 October 1989, by section 11 Road User Charges Amendment Act 1989 (1989 No 79).
+- Section 20(1A): inserted, on 11 August 2009, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/27-road-user-charges-amendment-act-2009.md) of the Road User Charges Amendment Act 2009 (2009 No 27).
 
 </details>
 
 <a id="DLM19196"></a>
 
-#### 21 Distance and supplementary licences become invalid 1 month after road user charge altered
+#### 21 Distance and supplementary licences for certain motor vehicles become invalid 1 month after road user charge rate increased
+
+(1) This section applies if a road user charge rate specified in [Schedule 3](#DLM20018) is increased under [section 20](#DLM19191) or by any other Act.
+
+(2) Despite any other provision of this Act, a distance licence or supplementary licence for a motor vehicle whose gross laden weight is more than 3.5 tonnes issued before the increase comes into force is no longer valid after the expiry of 1 month from the date of the increase.
 
 <details><summary>Amendment history</summary>
 
-- Section 21 was repealed, as from 25 March 2002, by section [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/4-road-user-charges-amendment-act-2002.md) Road User Charges Amendment Act 2002 (2002 No 4).
+- Section 21: substituted, on 11 August 2009, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/27-road-user-charges-amendment-act-2009.md) of the Road User Charges Amendment Act 2009 (2009 No 27).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM19198"></a>
 
@@ -1187,8 +1192,14 @@ may be given in evidence by that authorised employee and shall be admissible in 
 - (e) Requiring motor vehicles, or any class or classes of motor vehicles, to be fitted with hubodometers from specified dates; prescribing the types of hubodometers to be fitted and the manner of fitting and maintenance; regulating the replacement of hubodometers; and prohibiting or restricting, for the purposes of this Act, certain actions in respect of hubodometers:
 - (f) Requiring every person who issues a certificate of fitness or a warrant of fitness, or evidence of vehicle inspection under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), for a motor vehicle to report to the chief executive the reading of the motor vehicle's distance recorder at the time of issue of the certificate or warrant:
 - (g) Regulating the endorsement of licences for the purposes of section [7](#DLM19113) of this Act:
+- (ga) prescribing for the purposes of [section 4(c)](#DLM19102), motor vehicles (including light electric motor vehicles) that are exempt from this Part:
 - (h) Prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act; and prescribing the fines, not exceeding $3,000, that may be imposed in respect of any such offence:
 - (i) Providing for such other matters, not inconsistent with this Act, as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
+
+(1A) Regulations made under subsection (1)(ga) relating to light electric motor vehicles—
+
+- (a) must specify a date on which the exemption expires; and
+- (b) may, from time to time, be amended to provide for a later date.
 
 (2) The Governor-General may from time to time, by Order in Council, add to or omit from any of the categories specified in Schedule [2](#DLM20013) to this Act any class of motor vehicle; and every reference in this Act to Schedule [2](#DLM20013) to this Act shall be construed as a reference to that Schedule with any alterations made by any Order in Council for the time being in force under this subsection.
 
@@ -1198,7 +1209,9 @@ may be given in evidence by that authorised employee and shall be admissible in 
 - Subsection (1)(b) was repealed, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110).
 - Subsection (1)(f) was amended, as from 1 April 1988, by section 3 Road User Charges Amendment Act 1988 (1988 No 46) by substituting the words “chief executive” for the word “Commissioner”.
 - Subsection (1)(f) was further amended, as from 1 March 1999, by section [215(1)](../1998/110-land-transport-act-1998.md#DLM435656) Land Transport Act 1998 (1998 No 110) by inserting the words “, or evidence of vehicle inspection under the Land Transport Act 1998,”.
+- Section 24(1)(ga): inserted, on 11 August 2009, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/27-road-user-charges-amendment-act-2009.md) of the Road User Charges Amendment Act 2009 (2009 No 27).
 - Subsection (1)(h) was amended, as from 23 November 1979, by section [12(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/65-road-user-charges-amendment-act-1979.md) Road User Charges Amendment Act 1979 (1979 No 65) by substituting the expression “$3,000” for the expression “$1,000”.
+- Section 24(1A): inserted, on 11 August 2009, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/27-road-user-charges-amendment-act-2009.md) of the Road User Charges Amendment Act 2009 (2009 No 27).
 
 </details>
 
@@ -1802,13 +1815,15 @@ In calculating the road user charges payable in respect of a time licence for a 
 
 ### 1 General
 
-This is an eprint of the Road User Charges Act 1977. It incorporates all the amendments to the Road User Charges Act 1977 as at 1 October 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Road User Charges Act 1977. It incorporates all the amendments to the Act as at 11 August 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Road User Charges Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/27-road-user-charges-amendment-act-2009.md) (2009 No 27)
 
 Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846)
 
