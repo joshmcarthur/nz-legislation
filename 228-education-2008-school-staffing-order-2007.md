@@ -10,9 +10,9 @@ gazetted: "2007-08-23"
 
 # Education (2008 School Staffing) Order 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/228/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/228/en/2009-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 28 August 2009
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,13 @@ Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislati
 
 A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-The Education (2008 School Staffing) Order 2007 is administered by the Ministry of Education.
+This order is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education (2008 School Staffing) Order 2007: revoked, on 28 August 2009, by [clause 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/234-education-2010-school-staffing-order-2009.md) of the Education (2010 School Staffing) Order 2009 (SR 2009/234).
+
+</details>
 
 Pursuant to [section 91H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -392,7 +398,7 @@ A board must not employ regular teachers to whom salary units have been allocate
 - (b) multiply the resulting sum by 1.09; and
 - (c) if the resulting product is not a whole number, correct it to the nearest whole number.
 
-(4) For an area school that is in receipt of a tuakana-teina allowance under [clause 34](#DLM445561), the calculation in subclause (1) must be modified by adding the number of salary units that the Secretary has determined, under [clause 34](#DLM445561), to be part of the allowance to the resulting sum in subclause (1)(c).
+(4) For an area school that is in receipt of a tuakana-teina allowance under [clause 34](#DLM445561), the calculation in subclause (1) must be modified by adding the number of salary units that the Secretary has determined, under clause 34, to be part of the allowance to the resulting sum in subclause (1)(c).
 
 (5) For a school to which both subclauses (3) and (4) apply, the modifications provided for in those subclauses are cumulative.
 
@@ -899,7 +905,7 @@ A school's formula-generated staffing allowance (in FTTEs) is the sum of—
 
 #### 46 Adjustments to calculation of curriculum delivery allowance for any school with primary roll
 
-(1) For a school with a primary roll of 176 or greater, if the sum referred to in [clause 45(2)(a)](#DLM445581) or, as the case may be, [clause 45(2)(b)](#DLM445581) is less than 7, the sum must be replaced by 7.
+(1) For a school with a primary roll of 176 or greater, if the sum referred to in [clause 45(2)(a)](#DLM445581) or, as the case may be, clause 45(2)(b) is less than 7, the sum must be replaced by 7.
 
 (2) For a school that has a primary roll that is less than 176, if the sum referred to in [clause 45(2)(a)](#DLM445581) or, as the case may be, clause 45(2)(b) does not result in a quotient of 25 or smaller when the school's primary roll is divided by the sum's integer value, the sum must be increased to the first whole number that will ensure that the quotient so obtained is 25 or smaller.
 
@@ -1350,7 +1356,7 @@ The following orders are revoked:
 
 [cl 36](#DLM445563)
 
-| **School** | **Staffing (FTTEs)** | **Salary units** |
+| **School** | **Staffing** <br>**(FTTEs)** | **Salary units** |
 | --- | --- | --- |
 | Aotea College | 2.0 | 2 |
 | Bayfield High School | 2.0 | 2 |
@@ -1373,7 +1379,7 @@ The following orders are revoked:
 
 [cl 37](#DLM445564)
 
-| **Approved maximum roll** | **Staffing (FTTEs)** | **Salary units** |
+| **Approved maximum roll** | **Staffing** <br>**(FTTEs)** | **Salary units** |
 | --- | --- | --- |
 | 20 | 2.0 | 2 |
 | 25 | 2.5 | 2 |
@@ -1386,7 +1392,7 @@ The following orders are revoked:
 
 [cl 42(4), (5)](#DLM445570)
 
-| **School** | **Staffing (FTTEs)** |
+| **School** | **Staffing** <br>**(FTTEs)** |
 | --- | --- |
 | Auckland Grammar School | 4.0 |
 | Freyberg High School | 2.0 |
@@ -1425,7 +1431,7 @@ The following orders are revoked:
 
 [cl 41](#DLM445568)
 
-| **School** | **Attached unit** | **Entitlement staffing in FTTEs** | **Salary units** |
+| **School** | **Attached unit** | **Entitlement staffing in FTTEs** | **Salary** <br>**units** |
 | --- | --- | --- | --- |
 | Central Regional Health School | Lower North Youth Justice Residence | 8.6 | 5 |
 
@@ -1435,7 +1441,7 @@ The following orders are revoked:
 
 [cl 58](#DLM445602)
 
-| **School** | **Entitlement staffing in FTTEs** | **Principal's grade** | **Salary units** |
+| **School** | **Entitlement staffing in FTTEs** | **Principal's**<br>**grade** | **Salary**<br>**units** |
 | --- | --- | --- | --- |
 | Glenelg | 2.6 | U1 | 0 |
 | Health Camp School (Otago Southland) | 2.6 | U1 | 0 |
@@ -1450,7 +1456,7 @@ The following orders are revoked:
 
 [cl 59](#DLM445603)
 
-| **School** | **Entitlement staffing in FTTEs** | **Principal's grade** | **Salary units** |
+| **School** | **Entitlement staffing in FTTEs** | **Principal's**<br>**grade** | **Salary**<br>**units** |
 | --- | --- | --- | --- |
 | Kingslea | 13.9 | U4 | 7 |
 
@@ -1460,7 +1466,7 @@ The following orders are revoked:
 
 [cl 60](#DLM445604)
 
-| **School** | **Entitlement staffing in FTTEs** | **Principal's grade** | **Salary units** |
+| **School** | **Entitlement staffing in FTTEs** | **Principal's**<br>**grade** | **Salary** <br>**units** |
 | --- | --- | --- | --- |
 | Felix Donnelly College | 16.3 | U4 | 7 |
 | Halswell Residential College | 10.3 | U4 | 7 |
@@ -1475,7 +1481,7 @@ The following orders are revoked:
 
 [cl 61(1)](#DLM445605)
 
-| **School** | **Entitlement staffing in FTTEs** | **Principal's grade** | **Salary units** |
+| **School** | **Entitlement staffing in FTTEs** | **Principal's**<br>**grade** | **Salary**<br>**units** |
 | --- | --- | --- | --- |
 | Central Regional Health School | 12.8 | U5 | 8 |
 | Northern Regional Health School | 25.3 | U6 | 17 |
@@ -1497,7 +1503,7 @@ The following orders are revoked:
 
 ## Schedule 12 Provision for regional staffing structure at schools for hearing- and vision-impaired students
 
-cls [77](#DLM445623), [78(1)](#DLM445624)
+[cls 77](#DLM445623), [78(1)](#DLM445624)
 
 | **Schools** | **Additional staffing in FTTEs** | **Salary units** |
 | --- | --- | --- |
@@ -1517,7 +1523,7 @@ Date of notification in *Gazette*: 23 August 2007.
 
 ### 1 General
 
-This is a reprint of the Education (2008 School Staffing) Order 2007. The reprint incorporates all the amendments to the Education (2008 School Staffing) Order 2007 as at 1 January 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Education (2008 School Staffing) Order 2007. The reprint incorporates all the amendments to the order as at 28 August 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1529,7 +1535,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1557,6 +1563,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Education (2010 School Staffing) Order 2009 (SR 2009/234): [clause 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/234-education-2010-school-staffing-order-2009.md)
 
 [Education (2008 School Staffing) Amendment Order (No 2) 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/395-education-2008-school-staffing-amendment-order-no-2-2007.md) (SR 2007/395)
 
