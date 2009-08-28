@@ -10,7 +10,9 @@ gazetted: "2007-12-20"
 
 # Education (2008 School Staffing) Amendment Order (No 2) 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/395-education-2008-school-staffing-amendment-order-no-2-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/395-education-2008-school-staffing-amendment-order-no-2-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/395-education-2008-school-staffing-amendment-order-no-2-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/395/en/2007-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/395-education-2008-school-staffing-amendment-order-no-2-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/395-education-2008-school-staffing-amendment-order-no-2-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/395-education-2008-school-staffing-amendment-order-no-2-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/395/en/2009-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 August 2009
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,19 @@ At Wellington this 17th day of December 2007
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to section 91H of the Education Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This order is administered by the Ministry of Education
+
+<details><summary>Amendment history</summary>
+
+- Education (2008 School Staffing) Amendment Order (No 2) 2007: revoked, on 28 August 2009, pursuant to [clause 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/234-education-2010-school-staffing-order-2009.md) of the Education (2010 School Staffing) Order 2009 (SR 2009/234).
+
+</details>
+
+Pursuant to [section 91H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
 **Order**
 
@@ -44,23 +58,21 @@ This order comes into force on 1 January 2008.
 
 #### 3 Principal order amended
 
-This order amends the Education (2008 School Staffing) Order 2007.
+This order amends the [Education (2008 School Staffing) Order 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md).
 
 <a id="DLM1045107"></a>
 
 #### 4 Interpretation: general
 
-Clause 6(1) is amended by inserting the following definition in its appropriate alphabetical order:
+[Clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) is amended by inserting the following definition in its appropriate alphabetical order:
 
 > **senior management allowance**, in relation to a high school, means an allowance allocated by the Board to a teacher for undertaking duties in the school recognised by the Board as senior management activities
-
-.
 
 <a id="DLM1045110"></a>
 
 #### 5 New clauses 20, 20A, and 20B substituted
 
-Clause 20 is revoked and the following clauses are substituted:
+[Clause 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) is revoked and the following clauses are substituted:
 
 > #### 20 Employment involving senior management allowances at high schools
 >
@@ -110,24 +122,22 @@ Clause 20 is revoked and the following clauses are substituted:
 
 #### 6 Total regular staffing allowance
 
-Clause 25(a) is amended by inserting the following subparagraphs after subparagraph (v):
+[Clause 25(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) is amended by inserting the following subparagraphs after subparagraph (v):
 
 > - (va) any head of department beginning teacher time allowance:
 > - (vb) any overseas teacher time allowance:
-
-.
 
 <a id="DLM1045115"></a>
 
 #### 7 Beginning teacher allowance
 
-Clause 30(1) is amended by inserting “and in clause 30A” after “this clause”.
+[Clause 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) is amended by inserting “and in clause 30A” after “this clause”.
 
 <a id="DLM1045116"></a>
 
 #### 8 New clause 30A inserted
 
-The following clause is inserted after clause 30:
+The following clause is inserted after [clause 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md):
 
 > #### 30A Head of department beginning teacher time allowance for high schools
 >
@@ -142,7 +152,7 @@ The following clause is inserted after clause 30:
 
 #### 9 New clauses 32A and 32B inserted
 
-The following clauses are inserted after clause 32:
+The following clauses are inserted after [clause 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md):
 
 > #### 32A Overseas teacher time allowance for schools other than high schools
 >
@@ -176,7 +186,7 @@ The following clauses are inserted after clause 32:
 
 #### 10 New clause 35 substituted
 
-Clause 35 is revoked and the following clause substituted:
+[Clause 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) is revoked and the following clause substituted:
 
 > #### 35 Specialist classroom teacher time allowance for high schools
 >
@@ -188,7 +198,7 @@ Clause 35 is revoked and the following clause substituted:
 
 #### 11 Curriculum delivery allowance
 
-Clause 45 is amended by revoking subclause (2) and substituting the following subclause:
+[Clause 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) is amended by revoking subclause (2) and substituting the following subclause:
 
 > (2) The items are, in relation to a school,—
 >
@@ -224,9 +234,9 @@ Clause 45 is amended by revoking subclause (2) and substituting the following su
 
 #### 12 Adjustments to calculation of curriculum delivery allowance for any school with primary roll
 
-(1) Clause 46(1) is amended by omitting “clause 45(2)(b), 45(2)(c), or 45(2)(d)” and substituting “clause 45(2)(b)”.
+(1) [Clause 46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) is amended by omitting “clause 45(2)(b), 45(2)(c), or 45(2)(d)” and substituting “clause 45(2)(b)”.
 
-(2) Clause 46(2) is amended by omitting “clause 45(2)(b), 45(2)(c), or 45(2)(d)” and substituting “clause 45(2)(b)”.
+(2) [Clause 46(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md) is amended by omitting “clause 45(2)(b), 45(2)(c), or 45(2)(d)” and substituting “clause 45(2)(b)”.
 
 Rebecca Kitteridge,<br> for Clerk of the Executive Council.
 
@@ -236,7 +246,7 @@ Rebecca Kitteridge,<br> for Clerk of the Executive Council.
 
 *This note is not part of the order, but is intended to indicate its general effect.*
 
-This order, which comes into force on 1 January 2008, amends the Education (2008 School Staffing) Order 2007. The main changes are as follows:
+This order, which comes into force on 1 January 2008, amends the [Education (2008 School Staffing) Order 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md). The main changes are as follows:
 
 - *new clause 20* introduces a new senior management allowance for high schools on 2 July 2008.
 - *new clauses 20A and 20B* change the way middle management allowances are calculated.
@@ -245,8 +255,26 @@ This order, which comes into force on 1 January 2008, amends the Education (2008
 - *new clause 35* increases the specialist teacher time allowance in high schools with a provisional roll of greater than 1 200 students.
 - *clause 11* amends clause 45 of the principal order to provide for a teacher to student ratio of 1 teacher per 18 Māori-medium students for all schools with Māori-medium students in years 1 to 8.
 
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 20 December 2007.
 
-This order is administered by the Ministry of Education
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Education (2008 School Staffing) Amendment Order (No 2) 2007 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Education (2010 School Staffing) Order 2009 (SR 2009/234): [clause 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/234-education-2010-school-staffing-order-2009.md)
