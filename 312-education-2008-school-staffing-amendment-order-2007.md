@@ -10,9 +10,19 @@ gazetted: "2007-10-18"
 
 # Education (2008 School Staffing) Amendment Order 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/312-education-2008-school-staffing-amendment-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/312-education-2008-school-staffing-amendment-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/312-education-2008-school-staffing-amendment-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/312/en/2007-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/312-education-2008-school-staffing-amendment-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/312-education-2008-school-staffing-amendment-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/312-education-2008-school-staffing-amendment-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/312/en/2009-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 August 2009
+
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
 
 This order is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education (2008 School Staffing) Amendment Order 2007: revoked, on 28 August 2009, pursuant to [clause 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/234-education-2010-school-staffing-order-2009.md) of the Education (2010 School Staffing) Order 2009 (SR 2009/234).
+
+</details>
 
 <a id="DLM974046"></a>
 
@@ -20,7 +30,7 @@ This order is administered by the Ministry of Education.
 
 At Wellington this 15th day of October 2007
 
-Pursuant to section 91H of the Education Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+Pursuant to [section 91H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
 <a id="DLM974049"></a>
 
@@ -171,11 +181,25 @@ Clerk of the Executive Council.
 
 *This note is not part of the order, but is intended to indicate its general effect.*
 
-This order, which comes into force on 1 November 2007, amends the Education (2008 School Staffing) Order 2007. The amendments to the principal order—
+This order, which comes into force on 1 November 2007, amends the [Education (2008 School Staffing) Order 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/228-education-2008-school-staffing-order-2007.md). The amendments to the principal order—
 
-- • reduce the teacher/student ratio to 1 teacher per 18 students from the beginning of the 2008 school year for Maori-medium students (as defined in the principal order) in primary, intermediate, and special schools:
-- • increase the management time allowance for primary schools, intermediate schools, and special schools with rolls of 187 students or more. The new levels apply from the beginning of the 2008 school year for intermediate schools and special schools, and on and from 2 July 2008 for primary schools.
+- reduce the teacher/student ratio to 1 teacher per 18 students from the beginning of the 2008 school year for Maori-medium students (as defined in the principal order) in primary, intermediate, and special schools:
+- increase the management time allowance for primary schools, intermediate schools, and special schools with rolls of 187 students or more. The new levels apply from the beginning of the 2008 school year for intermediate schools and special schools, and on and from 2 July 2008 for primary schools.
 
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 18 October 2007.
+
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Education (2008 School Staffing) Amendment Order 2007 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Education (2010 School Staffing) Order 2009 (SR 2009/234): [clause 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/234-education-2010-school-staffing-order-2009.md)
