@@ -9,9 +9,9 @@ assent: "1989-12-20"
 
 # Reserve Bank of New Zealand Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2008-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2009-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 September 2008
+**Version as at:** 1 September 2009
 
 **Assent:** 20 December 1989
 
@@ -5570,6 +5570,75 @@ The Governor-General may, by Order in Council, on the advice of the Minister giv
 
 </details>
 
+### Risk management
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2009, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM2323059"></a>
+
+#### 157M Deposit taker must have and comply with risk management programme
+
+(1) Every deposit taker must have a risk management programme and take all practicable steps to comply with that programme.
+
+(2) The risk management programme must—
+
+- (a) be in writing; and
+- (b) set out the procedures that the deposit taker will use for the effective identification and management of the following risks:
+  - (i) credit risk:
+  - (ii) liquidity risk:
+  - (iii) market risk:
+  - (iv) operational risk; and
+- (c) set out appropriate and auditable documentation and record keeping requirements; and
+- (d) describe the steps that the deposit taker will take to ensure that the programme remains current, which must include procedures for—
+  - (i) regular review of the programme to systematically identify deficiencies in the effectiveness of the programme; and
+  - (ii) obtaining the approval of the trustee to amendments to the programme that are necessary to address such deficiencies; and
+- (e) be appropriate to the operations of the deposit taker, having regard to the factors relevant to the risks referred to in paragraph (b) (for example, the size of the deposit taker, its funding structure, the market sector in which it operates, its business strategy, and its relationship with its borrowing group).
+
+(3) The Bank may issue, in the manner that the Governor thinks fit, guidelines for the purpose of interpreting the risk categories referred to in subsection (2)(b) that must be covered by the risk management programme.
+
+<details><summary>Amendment history</summary>
+
+- Section 157M: inserted, on 1 September 2009, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM2323060"></a>
+
+#### 157N Risk management programme must be provided to trustee and must be amended if required by trustee
+
+(1) The deposit taker must give a copy of its risk management programme to the trustee.
+
+(2) The trustee must, as soon as practicable after receiving the copy of the risk management programme, inform the deposit taker whether the trustee is satisfied that the risk management programme meets the requirements in [section 157M(2)](#DLM2323059).
+
+(3) If the trustee is not satisfied that the risk management programme meets the requirements in [section 157M(2)](#DLM2323059),—
+
+- (a) the trustee may require the deposit taker to amend the programme and to resubmit the programme to the trustee for approval within any reasonable time that the trustee may specify; and
+- (b) the deposit taker must comply with those requirements.
+
+<details><summary>Amendment history</summary>
+
+- Section 157N: inserted, on 1 September 2009, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
+<a id="DLM2323061"></a>
+
+#### 157O Trustee may require deposit taker to have risk management programme audited
+
+(1) The trustee may require the deposit taker to have the risk management programme audited in a specified manner, at the cost of the deposit taker, within any reasonable time that the trustee may specify.
+
+(2) The deposit taker must comply with a requirement of the trustee under subsection (1) within the time specified by the trustee.
+
+<details><summary>Amendment history</summary>
+
+- Section 157O: inserted, on 1 September 2009, by [section 17](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106248) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+</details>
+
 ### Minimum capital requirement
 
 <details><summary>Amendment history</summary>
@@ -6146,9 +6215,9 @@ Every deposit taker who breaches any of the following sections commits an offenc
 
 - (a) section 157I (which relates to the requirement to have a current credit rating):
 - (b) section 157L (which relates to requirements concerning the governance of deposit takers):
-- (c) section 157M (which relates to the requirement to have and comply with a risk management programme):
-- (d) section 157N (which relates to the requirement to provide a copy of the risk management programme to the trustee and amend the programme as required):
-- (e) section 157O (which relates to the obligation to comply with a requirement of the trustee that the deposit taker have its risk management programme audited):
+- (c) [section 157M](#DLM2323059) (which relates to the requirement to have and comply with a risk management programme):
+- (d) [section 157N](#DLM2323060) (which relates to the requirement to provide a copy of the risk management programme to the trustee and amend the programme as required):
+- (e) [section 157O](#DLM2323061) (which relates to the obligation to comply with a requirement of the trustee that the deposit taker have its risk management programme audited):
 - (f) [section 157Q](#DLM1607366) (which relates to the obligation to ensure that the trust deed complies with any requirement imposed by regulations to set out the minimum capital that the deposit taker is required to maintain):
 - (g) [section 157R](#DLM1607367) (which relates to the obligation to maintain minimum capital of not less than the amount prescribed by regulations):
 - (h) [section 157T](#DLM1607370) (which relates to the obligation to ensure that the trust deed complies with any requirement imposed by regulations to include a capital ratio in the trust deed):
@@ -7243,7 +7312,7 @@ The provisions of sections 40 to 45 and section 46 of the Reserve Bank of New Ze
 
 <a id="DLM1857194"></a>
 
-#### International Finance Agreements Amendment Act 1976 (1976 No 25) ((RS Vol 16, p 374)
+#### International Finance Agreements Amendment Act 1976 (1976 No 25) (RS Vol 16, p 374)
 
 *Amendment(s) incorporated in the [Act(s)](../1976/25-international-finance-agreements-amendment-act-1976.md#DLM438781).*
 
@@ -7317,7 +7386,7 @@ The provisions of sections 40 to 45 and section 46 of the Reserve Bank of New Ze
 
 <a id="DLM1858812"></a>
 
-#### Reserve Bank of New Zealand Amendment Act Commencement Order 1988 (1988/77)
+#### Reserve Bank of New Zealand Amendment Act Commencement Order 1988 (SR 1988/77)
 
 <a id="DLM1858813"></a>
 
@@ -7329,7 +7398,7 @@ The provisions of sections 40 to 45 and section 46 of the Reserve Bank of New Ze
 
 <a id="DLM1858815"></a>
 
-#### [Decimal Currency (End of Transitional Period) Proclamation 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1968/86-decimal-currency-end-of-transitional-period-proclamation-1968.md) (SR 1968/86)
+#### Decimal Currency (End of Transitional Period) Proclamation 1986 (SR 1968/86)
 
 <a id="DLM1608204"></a>
 
@@ -7656,7 +7725,7 @@ see section 1(2)
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Reserve Bank of New Zealand Amendment Act 1993, and shall be read together with and deemed part of the Reserve Bank of New Zealand Act 1989 (hereinafter referred to as “the principal Act”).
+(1) This Act may be cited as the [Reserve Bank of New Zealand Amendment Act 1993](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327468), and shall be read together with and deemed part of the Reserve Bank of New Zealand Act 1989 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall come into force on 1 July 1994.
 
@@ -7681,9 +7750,9 @@ see section 2
 
 #### 1 Title
 
-(1) This Act is the Reserve Bank of New Zealand Amendment Act 2003.
+(1) This Act is the [Reserve Bank of New Zealand Amendment Act 2003](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201751).
 
-(2) In this Act, the Reserve Bank of New Zealand Act 1989 is called "the principal Act".
+(2) In this Act, the Reserve Bank of New Zealand Act 1989 is called “the principal Act”.
 
 #### 2 Commencement
 
@@ -7718,7 +7787,7 @@ see section 2
 
 #### 1 Title
 
-This Act is the Reserve Bank of New Zealand Amendment Act 2008.
+This Act is the [Reserve Bank of New Zealand Amendment Act 2008](../2008/59-reserve-bank-of-new-zealand-amendment-act-2008.md#DLM1106222).
 
 #### 2 Commencement
 
@@ -7738,7 +7807,7 @@ This Act amends the Reserve Bank of New Zealand Act 1989.
 
 #### 17 New Part 5D inserted
 
-The following Part is inserted after [section 156ZE](#DLM202064):
+The following Part is inserted after section 156ZE:
 
 > ## Part 5D Deposit takers
 >
@@ -7767,51 +7836,12 @@ The following Part is inserted after [section 156ZE](#DLM202064):
 > - (a) is not an employee of either the deposit taker or a related party; and
 > - (b) is not a director of a related party; and
 > - (c) does not, directly or indirectly, have a qualifying interest in more than 10% of the voting securities of the deposit taker or a related party.
->
-> ### Risk management
->
-> #### “157M Deposit taker must have and comply with risk management programme
->
-> (1) Every deposit taker must have a risk management programme and take all practicable steps to comply with that programme.
->
-> (2) The risk management programme must—
->
-> - (a) be in writing; and
-> - (b) set out the procedures that the deposit taker will use for the effective identification and management of the following risks:
->   - (i) credit risk:
->   - (ii) liquidity risk:
->   - (iii) market risk:
->   - (iv) operational risk; and
-> - (c) set out appropriate and auditable documentation and record keeping requirements; and
-> - (d) describe the steps that the deposit taker will take to ensure that the programme remains current, which must include procedures for—
->   - (i) regular review of the programme to systematically identify deficiencies in the effectiveness of the programme; and
->   - (ii) obtaining the approval of the trustee to amendments to the programme that are necessary to address such deficiencies; and
-> - (e) be appropriate to the operations of the deposit taker, having regard to the factors relevant to the risks referred to in paragraph (b) (for example, the size of the deposit taker, its funding structure, the market sector in which it operates, its business strategy, and its relationship with its borrowing group).
->
-> (3) The Bank may issue, in the manner that the Governor thinks fit, guidelines for the purpose of interpreting the risk categories referred to in subsection (2)(b) that must be covered by the risk management programme.
->
-> #### “157N Risk management programme must be provided to trustee and must be amended if required by trustee
->
-> (1) The deposit taker must give a copy of its risk management programme to the trustee.
->
-> (2) The trustee must, as soon as practicable after receiving the copy of the risk management programme, inform the deposit taker whether the trustee is satisfied that the risk management programme meets the requirements in section 157M(2).
->
-> (3) If the trustee is not satisfied that the risk management programme meets the requirements in section 157M(2),—
->
-> - (a) the trustee may require the deposit taker to amend the programme and to resubmit the programme to the trustee for approval within any reasonable time that the trustee may specify; and
-> - (b) the deposit taker must comply with those requirements.
->
-> #### “157O Trustee may require deposit taker to have risk management programme audited
->
-> (1) The trustee may require the deposit taker to have the risk management programme audited in a specified manner, at the cost of the deposit taker, within any reasonable time that the trustee may specify.
->
-> (2) The deposit taker must comply with a requirement of the trustee under subsection (1) within the time specified by the trustee.
 
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Reserve Bank of New Zealand Act 1989. The reprint incorporates all the amendments to the Act as at 10 September 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Reserve Bank of New Zealand Act 1989. The reprint incorporates all the amendments to the Act as at 1 September 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -7823,7 +7853,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
