@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2009-07-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2009-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 July 2009
+**Version as at:** 3 September 2009
 
 Silvia Cartwright, Governor-General
 
@@ -81,24 +81,7 @@ These regulations come into force on 25 August 2005.
 - (a) who are overseas persons only because of their direct or indirect connection with a person listed in [Schedule 3](#DLM341972) or [Schedule 4](#DLM341980); but
 - (b) who would not be overseas persons if 1 or more of the persons listed in [Schedule 3](#DLM341972) or [Schedule 4](#DLM341980) were not overseas persons.
 
-(2) For the purposes of [Schedule 2](#DLM341960), **specified transaction** means a transaction that has any of the following effects:
-
-- (a) the acquisition by an overseas person of any associated land in addition to land that the overseas person has already been granted consent to acquire where—
-  - (i) the associated land to be acquired is,—
-    - (A) if the person has already been granted consent to acquire land not exceeding 100 hectares in area, less than 0.4 hectares in area; or
-    - (B) if the person has already been granted consent to acquire land exceeding 100 hectares in area, less than 5 hectares in area; and
-  - (ii) neither the land that the person has already been granted consent to acquire nor the associated land is land that is on an island (other than the North or South Island) or is or includes foreshore, seabed, or the bed of a lake:
-- (b) the reacquisition by an overseas person of land that was previously owned by that person where—
-  - (i) either the person—
-    - (A) had initially been granted consent to acquire the land under the Act; or
-    - (B) had been the owner of the land at the time of becoming an overseas person; and
-  - (ii) the person had complied with all the conditions of any consent granted for that land under the Act; and
-  - (iii) the reacquisition of the land occurs, or is to occur, within 2 years of the person selling or transferring the land to another person:
-- (c) the acquisition by an overseas person of securities or rights or interests in securities of any person that owns or controls, directly or indirectly, any land or any estate or interest in land where—
-  - (i) the acquisition will result in an increase of less than 5% to the overseas person’s beneficial entitlement to, or beneficial interest in, the securities of the other person; and
-  - (ii) the overseas person’s beneficial entitlement to, or beneficial interest in, the securities of the other person remains,—
-    - (A) if the overseas person’s beneficial entitlement to, or beneficial interest in, the securities of the other person is less than 50%, at less than 50%; or
-    - (B) if the overseas person’s beneficial entitlement to, or beneficial interest in, the securities of the other person is between 50% and 75%, at less than 75%.
+(2) *\[Revoked\]*
 
 (3) Examples used in these regulations have the following status:
 
@@ -108,6 +91,7 @@ These regulations come into force on 25 August 2005.
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1) **Minister**: revoked, on 1 September 2006, by [regulation 4](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404355) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
+- Regulation 3(2): revoked, on 3 September 2009, by [regulation 4](../2009/210-overseas-investment-amendment-regulations-no-2-2009.md#DLM2242421) of the Overseas Investment Amendment Regulations (No 2) 2009 (SR 2009/210).
 
 </details>
 
@@ -722,70 +706,46 @@ Every person listed in [Schedule 4](#DLM341980) is exempted from the requirement
 
 [r 29](#DLM341938)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2: substituted, on 3 September 2009, by [regulation 5](../2009/210-overseas-investment-amendment-regulations-no-2-2009.md#DLM2242408) of the Overseas Investment Amendment Regulations (No 2) 2009 (SR 2009/210).
+
+</details>
+
 <a id="DLM1761000"></a>
 
 ## Part 1 Applications relating to overseas investments in sensitive land
 
-| **Application** |  |  | **Determination by the relevant Ministers or by the regulator under delegation** | **$** |
-| --- | --- | --- | --- | --- |
-| For consent for a transaction (other than a specified transaction): |  |  | Relevant Ministers |  |
-|  | for each consent |  |  | 8,700 |
-|  | maximum amount payable for a transaction |  |  | 21,800 |
-|  | for every tenth application by same applicant |  |  | no fee |
-| For consent for a transaction (other than a specified transaction): |  |  | Regulator |  |
-|  | for each consent |  |  | 8,200 |
-|  | maximum amount payable for a transaction |  |  | 20,500 |
-|  | for every tenth application by same applicant |  |  | no fee |
-| For consent for a specified transaction: |  |  | Relevant Ministers or regulator |  |
-|  | for each consent |  |  | 2,700 |
-| For consent for a series of transactions involving either the same vendor or the same purchaser that follows the grant of a conditional consent for that series of transactions: |  |  | Relevant Ministers or regulator |  |
-|  | for initial conditional consent |  |  | 8,000 |
-|  | for each following consent |  |  | 6,000 |
-| For variation of consent or conditions of consent |  |  | Relevant Ministers | 7,600 |
-| For variation of consent or conditions of consent |  |  | Regulator | 3,100 |
-| For exemption under [regulation 37](#DLM341951): |  |  | Relevant Ministers |  |
-|  | for 1 transaction |  |  | 2,500 |
-|  | for more than 1 transaction: |  |  |  |
-|  |  | for each transaction |  | 2,500 |
-|  |  | maximum amount payable for an application |  | 19,000 |
-| For exemption under [regulation 37](#DLM341951): |  |  | Regulator |  |
-|  | for 1 transaction |  |  | 2,200 |
-|  | for more than 1 transaction: |  |  |  |
-|  |  | for each transaction |  | 2,200 |
-|  |  | maximum amount payable for an application |  | 19,000 |
+| **Application** |  | **Determination by relevant Ministers or by regulator under delegation** | **($)** |
+| --- | --- | --- | --- |
+| For consent for a transaction |  | Relevant Ministers | 22,000 |
+| For consent for a transaction |  | Regulator | 19,100 |
+| For consent for a series of transactions involving either the same vendor or the same purchaser that follows the grant of a conditional consent for that series of transactions— |  | Relevant Ministers or regulator |  |
+| (a) | for initial conditional consent |  | 17,100 |
+| (b) | for each following consent |  | 13,000 |
+| For variation of consent or conditions of consent (including addition to and revocation of conditions of consent) |  | Relevant Ministers | 13,100 |
+| For variation of consent or conditions of consent (including addition to and revocation of conditions of consent) |  | Regulator | 12,300 |
+| For each exemption under [regulation 37](#DLM341951) |  | Relevant Ministers | 13,300 |
+| For each exemption under [regulation 37](#DLM341951) |  | Regulator | 13,100 |
 
 <a id="DLM1761001"></a>
 
 ## Part 2 Applications relating to overseas investment in significant business assets
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| **Application** |  |  | **$** |
-| For consent for a transaction: |  |  |  |
-|  | for each consent |  | 2,100 |
-|  | maximum amount payable for a transaction |  | 5,300 |
-| For variation of consent or conditions of consent |  |  | 1,200 |
-| For exemption under [regulation 37](#DLM341951): |  |  |  |
-|  | for 1 transaction |  | 1,300 |
-|  | for more than 1 transaction: |  |  |
-|  |  | for each transaction | 1,300 |
-|  |  | maximum amount payable for an application | 19,000 |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 2 Part 2: amended, on 27 April 2006, by [regulation 3](../2006/67-overseas-investment-amendment-regulations-2006.md#DLM374246) of the Overseas Investment Amendment Regulations 2006 (SR 2006/67).
-
-</details>
+| **Application** | **($)** |
+| --- | --- |
+| For consent for a transaction | 12,900 |
+| For variation of consent or conditions of consent (including addition to and revocation of conditions of consent) | 10,900 |
+| For each exemption under [regulation 37](#DLM341951) | 11,700 |
 
 <a id="DLM1761002"></a>
 
 ## Part 3 Applications relating to overseas investment in fishing quota
 
-|  |  |  |
-| --- | --- | --- |
-| **Application** |  | **$** |
-| For consent for a transaction: |  |  |
-|  | for each consent | 36,000 |
+|  |  |
+| --- | --- |
+| **Application** | **($)** |
+| For consent for a transaction | 36,000 |
 
 <a id="DLM1761003"></a>
 
@@ -793,26 +753,22 @@ Every person listed in [Schedule 4](#DLM341980) is exempted from the requirement
 
 |  |  |  |
 | --- | --- | --- |
-| **Application** |  | **$** |
-| For exemption under [regulation 37](#DLM341951) by addition to [Schedule 3](#DLM341972) (which relates to portfolio investors): |  |  |
-|  | application fee | 1,000 |
-|  | monitoring compliance with conditions of exemption for each 12-month period following addition to [Schedule 3](#DLM341972) | 700 |
-| For exemption under [regulation 37](#DLM341951) by addition to [Schedule 4](#DLM341980) (which relates to New Zealand controlled persons): |  |  |
-|  | application fee | 6,000 |
-|  | monitoring compliance with conditions of exemption for each 12-month period following addition to [Schedule 4](#DLM341980) | 4,100 |
+| **Application** |  | **($)** |
+| For exemption under [regulation 37](#DLM341951) by addition to [Schedule 3](#DLM341972) (which relates to portfolio investors)— |  |  |
+| (a) | application fee | 10,500 |
+| (b) | monitoring compliance with conditions of exemption for each 12-month period following addition to [Schedule 3](#DLM341972) | 9,500 |
+| For exemption under [regulation 37](#DLM341951) by addition to [Schedule 4](#DLM341980) (which relates to New Zealand controlled persons)— |  |  |
+| (a) | application fee | 14,500 |
+| (b) | monitoring compliance with conditions of exemption for each 12-month period following addition to [Schedule 4](#DLM341980) | 9,800 |
 
 <a id="DLM1761004"></a>
 
-## Part 5 Administrative and information services
+## Part 5 Information and services
 
 |  |  |
 | --- | --- |
-| **Service** | **$** |
-| For a copy of a document containing any consent, or a copy of a decision sheet, previously given to an applicant or the applicant’s agent | 30 |
-| For an annual subscription for monthly decision sheets compiled by the regulator | 180 |
-| For providing monthly sets of decision sheets compiled by the regulator | 30 |
-| For a set of annual statistics compiled by the regulator | 30 |
-| For the provision of other information or services | 120 per hour |
+| **Request** | **($)** |
+| For provision of information or services | $164 per hour |
 
 <a id="DLM341972"></a>
 
@@ -883,13 +839,13 @@ At Wellington this 28th day of August 2006
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 61](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358084) of the Overseas Investment Act 2005, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Finance, makes the following regulations.
+Pursuant to section 61 of the Overseas Investment Act 2005, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Finance, makes the following regulations.
 
 **Regulations**
 
 #### 1 Title
 
-These regulations are the Overseas Investment Amendment Regulations (No 2) 2006.
+These regulations are the [Overseas Investment Amendment Regulations (No 2) 2006](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404346).
 
 #### 2 Commencement
 
@@ -897,7 +853,7 @@ These regulations come into force on the day after the date of their notificatio
 
 #### 17 Transitional provision for offers in relation to special land that have not yet been decided
 
-Every notice or offer relating to special land given in accordance with [regulations 13 to 26](#DLM341906) in respect of which there has not been a Crown decision before the commencement of these regulations must be decided by the relevant Ministers as if the notice or offer had been given after the commencement of these regulations.
+Every notice or offer relating to special land given in accordance with regulations 13 to 26 in respect of which there has not been a Crown decision before the commencement of these regulations must be decided by the relevant Ministers as if the notice or offer had been given after the commencement of these regulations.
 
 Diane Morcom,<br> Clerk of the Executive Council.
 
@@ -913,7 +869,7 @@ At Wellington this 3rd day of March 2008
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 61(1)(d)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358084) of the Overseas Investment Act 2005, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Finance, makes the following regulations.
+Pursuant to section 61(1)(d) of the Overseas Investment Act 2005, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Finance, makes the following regulations.
 
 **Regulations**
 
@@ -933,11 +889,47 @@ Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 4 March 2008.
 
+**Overseas Investment Amendment Regulations (No 2) 2009**
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 3rd day of August 2009
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to section 61 of the Overseas Investment Act 2005, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Finance, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM2337601"></a>
+
+#### 1 Title
+
+These regulations are the [Overseas Investment Amendment Regulations (No 2) 2009](../2009/210-overseas-investment-amendment-regulations-no-2-2009.md#DLM2242414).
+
+<a id="DLM2337602"></a>
+
+#### 2 Commencement
+
+These regulations come into force on the 28th day after the date of their notification in the *Gazette*.
+
+<a id="DLM2337603"></a>
+
+#### 6 Transitional provision
+
+Schedule 2 of the principal regulations (as in force immediately before the commencement of these regulations) continues to apply to applications and requests made before the commencement of these regulations.
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 3 August 2009.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Overseas Investment Regulations 2005. The reprint incorporates all the amendments to the regulations as at 9 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Overseas Investment Regulations 2005. The reprint incorporates all the amendments to the regulations as at 3 September 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -949,7 +941,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -977,6 +969,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Overseas Investment Amendment Regulations (No 2) 2009](../2009/210-overseas-investment-amendment-regulations-no-2-2009.md#DLM2242414) (SR 2009/210)
 
 [Overseas Investment Amendment Regulations 2009](../2009/162-overseas-investment-amendment-regulations-2009.md#DLM2092900) (SR 2009/162)
 
