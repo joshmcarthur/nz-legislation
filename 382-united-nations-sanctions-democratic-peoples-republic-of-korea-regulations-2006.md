@@ -10,9 +10,9 @@ gazetted: "2006-12-14"
 
 # United Nations Sanctions (Democratic People's Republic of Korea) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/382-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/382-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/382-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/382/en/2008-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/382-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/382-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/382-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/382/en/2009-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 November 2008
+**Version as at:** 10 September 2009
 
 Anand Satyanand, Governor-General
 
@@ -55,16 +55,30 @@ These regulations come into force on 15 December 2006.
 
 (1) In these regulations, unless the context otherwise requires,—
 
+**arms** includes—
+
+- (a) related materiel of all types (for example, weapons and ammunition); and
+- (b) spare parts for any arms, or for any goods specified in paragraph (a); and
+- (c) military equipment, as defined in these regulations
+
 **asset** includes any financial asset or economic resource
 
-**Committee** means the Committee established by paragraph 12 of the resolution
+**bunkering service**, for a vessel, includes—
+
+- (a) the provision of fuel to the vessel; and
+- (b) the provision of supplies to the vessel; and
+- (c) other servicing of the vessel
+
+**Committee** means the Committee established by paragraph 12 of resolution 1718
 
 **designated person** means,—
 
-- (a) for the measures (which relate to funds, etc) in [regulations 15](#DLM422035) and [16](#DLM422036), persons or entities designated by the Security Council of the United Nations or the Committee, under paragraph 8(d) of the resolution, as being engaged in or providing support for, including through other illicit means, DPRK’s nuclear-related, ballistic missile-related, and other weapons of mass destruction-related programmes; and
-- (b) for the measures (which relate to entry to, or transit through, New Zealand) in [regulation 17](#DLM422038), persons designated by the Security Council of the United Nations or the Committee, under paragraph 8(e) of the resolution, as being responsible for, including through supporting or promoting, DPRK policies in relation to DPRK’s nuclear-related, ballistic missile-related, and other weapons of mass destruction-related programmes
+- (a) for the measures (which relate to funds, etc) in [regulations 15](#DLM422035) and [16](#DLM422036), persons or entities designated by the Security Council of the United Nations or the Committee, under paragraph 8(d) of resolution 1718, as being engaged in or providing support for, including through other illicit means, DPRK’s nuclear-related, ballistic missile-related, and other weapons of mass destruction-related programmes; and
+- (b) for the measures (which relate to entry to, or transit through, New Zealand) in [regulation 17](#DLM422038), persons designated by the Security Council of the United Nations or the Committee, under paragraph 8(e) of resolution 1718, as being responsible for, including through supporting or promoting, DPRK policies in relation to DPRK’s nuclear-related, ballistic missile-related, and other weapons of mass destruction-related programmes
 
 **DPRK** means the Democratic People’s Republic of Korea
+
+**DPRK vessel** means a vessel registered in the DPRK or owned or controlled by the DPRK
 
 **luxury goods** means the goods listed in the [Schedule](#DLM422045)
 
@@ -74,7 +88,7 @@ These regulations come into force on 15 December 2006.
 - (b) related materiel (including spare parts):
 - (c) items that are the subject of a determination—
   - (i) made by the Security Council of the United Nations or the Committee; and
-  - (ii) made under paragraph 8(a)(i) of the resolution; and
+  - (ii) made under paragraph 8(a)(i) of resolution 1718; and
   - (iii) that has not ceased to have effect
 
 **Minister** means the Minister of Foreign Affairs
@@ -91,7 +105,9 @@ These regulations come into force on 15 December 2006.
 
 **New Zealand ship** means a ship registered in New Zealand, or recognised by the law of New Zealand as a ship belonging to New Zealand
 
-**resolution** means resolution 1718 (2006) of the Security Council of the United Nations
+**resolution 1718** means resolution 1718 (2006) of the Security Council of the United Nations
+
+**resolution 1874** means resolution 1874 (2009) of the Security Council of the United Nations
 
 **security**—
 
@@ -101,16 +117,23 @@ These regulations come into force on 15 December 2006.
 
 **specified goods** means goods that are—
 
-- (a) military equipment; or
+- (a) arms; or
 - (b) WMD and ballistic missile-related goods; or
 - (c) luxury goods
 
 **WMD and ballistic missile-related goods** means goods that are items, materials, equipment, goods, or technology—
 
-- (a) set out in the provisions of the lists in documents S/2006/814, S/2006/815, and S/2006/853; or
+- (a) set out in the provisions of the lists in the following documents:
+  - (i) S/2006/814:
+  - (ii) S/2006/815:
+  - (iii) S/2006/853:
+  - (iv) S/2006/853/CORR.1:
+  - (v) S/2009/205:
+  - (vi) INFCIRC/254/Rev.9/Part 1a:
+  - (vii) INFCIRC/254/Rev.7/Part 2a; or
 - (b) that could contribute to DPRK’s nuclear-related, ballistic missile-related, or other weapons of mass destruction-related programmes and are the subject of a determination—
   - (i) made by the Security Council of the United Nations or the Committee; and
-  - (ii) made under paragraph 8(a)(ii) of the resolution; and
+  - (ii) made under paragraph 8(a)(ii) of resolution 1718; and
   - (iii) that has not ceased to have effect.
 
 (2) A reference in these regulations to the transfer of a security includes a reference to a transfer of a security by way of loan, mortgage, pledge, or bailment, whether in respect of a legal or an equitable interest.
@@ -125,9 +148,31 @@ These regulations come into force on 15 December 2006.
   - (ii) any persons or entities acting on behalf, or at the direction, of DPRK or an entity owned or controlled by DPRK:
 - (c) any additions to, or deletions from, either or both of the lists referred to in paragraphs (a) and (b):
 - (d) any determinations of the kind referred to in paragraph (c) of the definition (in subclause (1)) of military equipment:
+- (da) a list of the names of all or any of the goods referred to in paragraph (a) of the definition (in subclause (1)) of WMD and ballistic missile-related goods:
+- (db) any additions to, or deletions from, the list referred to in paragraph (da):
 - (e) any determinations of the kind referred to in paragraph (b) of the definition (in subclause (1)) of WMD and ballistic missile-related goods.
 
 SR 2005/339 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **arms**: inserted, on 10 September 2009, by [regulation 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+- Regulation 3(1) **bunkering service**: inserted, on 10 September 2009, by [regulation 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+- Regulation 3(1) **Committee**: amended, on 10 September 2009, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+- Regulation 3(1) **designated person** paragraph (a): amended, on 10 September 2009, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+- Regulation 3(1) **designated person** paragraph (b): amended, on 10 September 2009, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+- Regulation 3(1) **DPRK vessel**: inserted, on 10 September 2009, by [regulation 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+- Regulation 3(1) **military equipment** paragraph (c)(ii): amended, on 10 September 2009, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+- Regulation 3(1) **resolution**: revoked, on 10 September 2009, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+- Regulation 3(1) **resolution 1718**: inserted, on 10 September 2009, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+- Regulation 3(1) **resolution 1874**: inserted, on 10 September 2009, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+- Regulation 3(1) **specified goods** paragraph (a): substituted, on 10 September 2009, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+- Regulation 3(1) **WMD and ballistic missile-related goods** paragraph (a): substituted, on 10 September 2009, by [regulation 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+- Regulation 3(1) **WMD and ballistic missile-related goods** paragraph (b)(ii): amended, on 10 September 2009, by [regulation 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+- Regulation 3(3)(da): inserted, on 10 September 2009, by [regulation 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+- Regulation 3(3)(db): inserted, on 10 September 2009, by [regulation 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+
+</details>
 
 ### Importation and exportation of specified goods
 
@@ -137,12 +182,18 @@ SR 2005/339 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) No person may directly or indirectly import into New Zealand from DPRK specified goods that are—
 
-- (a) military equipment; or
+- (a) arms; or
 - (b) WMD and ballistic missile-related goods.
 
 (2) Subclause (1) does not apply to particular goods or to goods of a particular class if the Minister has consented to that importation of those goods.
 
 SR 2005/339 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1)(a): substituted, on 10 September 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+
+</details>
 
 <a id="DLM422019"></a>
 
@@ -212,7 +263,7 @@ SR 2005/339 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) This regulation applies to specified goods that are—
 
-- (a) military equipment; or
+- (a) arms; or
 - (b) WMD and ballistic missile-related goods.
 
 (2) No person in New Zealand, and no New Zealand citizen in any place outside New Zealand, may enter into, or be concerned in, any sale, transfer, carriage, or delivery of, or other dealing with, any goods to which this regulation applies, knowing that they (whether or not they originated in DPRK) are to be supplied or delivered from DPRK.
@@ -220,6 +271,12 @@ SR 2005/339 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 (3) Subclause (2) does not apply to particular goods or to goods of a particular class if the Minister has consented to that sale, transfer, carriage, or delivery of, or other dealing with, those goods.
 
 SR 2005/339 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(1)(a): substituted, on 10 September 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+
+</details>
 
 ### Carriage of specified goods
 
@@ -230,7 +287,7 @@ SR 2005/339 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 (1) No ship or aircraft to which subclause (3) applies may be used for—
 
 - (a) the carriage of any specified goods if the carriage is, or forms part of, the carriage of those goods from any place to DPRK; or
-- (b) the carriage of specified goods that are military equipment or WMD and ballistic missile-related goods if the carriage is, or forms part of, the carriage of those goods (whether or not they originated in DPRK) to any place from DPRK.
+- (b) the carriage of specified goods that are arms or WMD and ballistic missile-related goods if the carriage is, or forms part of, the carriage of those goods (whether or not they originated in DPRK) to any place from DPRK.
 
 (2) Subclause (1) does not apply if the Minister has consented to that carriage of goods under [regulation 4(2)](#DLM422018), [5(2)](#DLM422019), [10(2)](#DLM422025), or [11(3)](#DLM422026).
 
@@ -244,6 +301,12 @@ SR 2005/339 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 (4) Subclause (1) does not limit [regulations 4](#DLM422018), [5](#DLM422019), [10](#DLM422025), and [11](#DLM422026).
 
 SR 2005/339 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1)(b): amended, on 10 September 2009, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+
+</details>
 
 <a id="DLM422029"></a>
 
@@ -289,10 +352,64 @@ SR 2005/339 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (4) Advice, assistance, services, or technical training are of the specified kind for the purposes of subclauses (1) to (3) if they are related to the provision, manufacture, maintenance, or use of specified goods that are—
 
-- (a) military equipment; or
+- (a) arms; and
 - (b) WMD and ballistic missile-related goods.
 
 SR 2005/339 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(4)(a): substituted, on 10 September 2009, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+
+</details>
+
+<a id="DLM2349730"></a>
+
+#### 14A Conduct of financial transactions of specified kind prohibited
+
+(1) No person in New Zealand, and no New Zealand citizen in any place outside New Zealand, may conduct a financial transaction of the specified kind with or for—
+
+- (a) any person in DPRK; or
+- (b) a national of DPRK outside DPRK; or
+- (c) any entity owned or controlled by DPRK; or
+- (d) any person or entity acting on behalf, or at the direction, of DPRK or an entity owned or controlled by DPRK.
+
+(2) For the purposes of subclause (1), a person conducts a financial transaction if he or she—
+
+- (a) is a party to the transaction; or
+- (b) procures the transaction; or
+- (c) supplies or provides any financial or related services that facilitate the transaction.
+
+(3) Subclause (1) does not apply if the Minister has consented to the conduct of that financial transaction of the specified kind.
+
+(4) Financial transactions are of the specified kind for the purposes of subclauses (1) and (3) if they are related to the provision, manufacture, maintenance, or use of specified goods that are—
+
+- (a) arms; or
+- (b) WMD and ballistic missile-related goods.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14A: inserted, on 10 September 2009, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+
+</details>
+
+<a id="DLM2349731"></a>
+
+#### 14B Provision of bunkering services to DPRK vessels prohibited
+
+(1) No person in New Zealand, and no New Zealand citizen in any place outside New Zealand, may engage in conduct that assists or results in the provision of bunkering services to a DPRK vessel.
+
+(2) Subclause (1) does not apply if—
+
+- (a) that provision of bunkering services is necessary to facilitate the inspection of the vessel's cargo or the seizure or disposal of any specified goods on the vessel; or
+- (b) that provision of bunkering services is necessary for humanitarian purposes; or
+- (c) the Minister has consented to that provision of bunkering services.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14B: inserted, on 10 September 2009, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+
+</details>
 
 ### Funds, etc, of or for designated persons, etc
 
@@ -344,13 +461,16 @@ SR 2005/339 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) The Minister may consent to any dealing with any asset, money, or security if the Minister is satisfied that the dealing—
 
-- (a) is necessary for basic expenses within the meaning of paragraph 9(a) of the resolution and is authorised under that paragraph; or
-- (b) is necessary for extraordinary expenses within the meaning of paragraph 9(b) of the resolution and is authorised under that paragraph; or
-- (c) is authorised under paragraph 9(c) of the resolution (which relates to assets, money, or securities subject to judicial, administrative, or arbitral liens or judgments).
+- (a) is necessary for basic expenses within the meaning of paragraph 9(a) of resolution 1718 and is authorised under that paragraph; or
+- (b) is necessary for extraordinary expenses within the meaning of paragraph 9(b) of resolution 1718 and is authorised under that paragraph; or
+- (c) is authorised under paragraph 9(c) of resolution 1718 (which relates to assets, money, or securities subject to judicial, administrative, or arbitral liens or judgments).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 16A: inserted, on 20 November 2008, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/390-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2008 (SR 2008/390).
+- Regulation 16A(2)(a): amended, on 10 September 2009, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+- Regulation 16A(2)(b): amended, on 10 September 2009, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+- Regulation 16A(2)(c): amended, on 10 September 2009, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
 
 </details>
 
@@ -376,12 +496,16 @@ SR 2005/339 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 18 Preconditions to consent
 
-Before consenting to an activity under [regulation 4(2)](#DLM422018), [5(2)](#DLM422019), [10(2)](#DLM422025), [11(3)](#DLM422026), [14(3)](#DLM422033), [15(2)](#DLM422035), or [16(2)](#DLM422036), the Minister must be satisfied that the activity—
+Before consenting to an activity under [regulation 4(2)](#DLM422018), [5(2)](#DLM422019), [10(2)](#DLM422025), [11(3)](#DLM422026), [14(3)](#DLM422033), [14A(3)](#DLM2349730), [14B(2)(c)](#DLM2349731), or [16A(2)](#DLM1742951), the Minister must be satisfied that the activity—
 
-- (a) is not inconsistent with the measures set out in paragraph 8 of the resolution; or
-- (b) is, under paragraph 9 of the resolution, an activity to which those measures do not apply.
+- (a) is not inconsistent with the measures set out in paragraph 8 of resolution 1718 (as extended by paragraphs 9 and 10 of resolution 1874); or
+- (b) is, under paragraph 9 of resolution 1718 or paragraph 9, 10, or 17 of resolution 1874, as the case may be, an activity to which those measures do not apply.
 
-SR 2004/466 [r 13](../2004/466-united-nations-sanctions-sudan-regulations-2004.md#DLM309203)
+<details><summary>Amendment history</summary>
+
+- Regulation 18: substituted, on 10 September 2009, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009 (SR 2009/216).
+
+</details>
 
 ### Miscellaneous provisions
 
@@ -486,7 +610,7 @@ Date of notification in *Gazette*: 14 December 2006.
 
 ### 1 General
 
-This is a reprint of the United Nations Sanctions (Democratic People’s Republic of Korea) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 20 November 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the United Nations Sanctions (Democratic People’s Republic of Korea) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 10 September 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -526,5 +650,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/216-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) (SR 2009/216)
 
 [United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/390-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md) (SR 2008/390)
