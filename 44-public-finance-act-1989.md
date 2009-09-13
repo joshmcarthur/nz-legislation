@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2009-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 13 September 2009
 
 **Assent:** 26 July 1989
 
@@ -34,8 +34,6 @@ An Act to amend the law governing the use of public financial resources and to t
 - In the Long Title paragraphs (c) and (d) were amended, as from 21 December 1992, by section [2](../1992/142-public-finance-amendment-act-1992.md#DLM288894) Public Finance Amendment Act 1992 (1992 No 142) by substituting in both paragraphs the words “Crown entities” for the words “Crown agencies”.
 
 </details>
-
-BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <a id="DLM160814"></a>
 
@@ -3120,13 +3118,14 @@ Despite anything in the [State Sector Act 1988](https://github.com/joshmcarthur/
 (2) However, this section does not apply in relation to—
 
 - (a) any sum the Crown is liable to contribute under any Act; or
-- (b) any sum the Crown is liable to contribute under any guarantee or indemnity given by the Minister under section [65ZD](#DLM162971); or
+- (b) any sum the Crown is liable to contribute under any guarantee or indemnity given by the Minister under section [65ZD](#DLM162971) or the [Crown Retail Deposit Guarantee Scheme Act 2009](../2009/30-crown-retail-deposit-guarantee-scheme-act-2009.md#DLM2335717); or
 - (c) any sum the Crown is liable to pay a creditor of a Crown entity, Crown subsidiary, other agency, or other body corporate, by virtue of a cause of action that the creditor has against the Crown; or
 - (d) any sum the Crown is liable to pay to a creditor of the Reserve Bank of New Zealand.
 
 <details><summary>Amendment history</summary>
 
 - Parts 4 to 6 (comprising sections 33 to 65A) were substituted by new Parts 4 to 6 (comprising sections 33 to 65ZG), as from 25 January 2005, by section [16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) Public Finance Amendment Act 2004 (2004 No 113). *See* sections [32 to 36](../2004/113-public-finance-amendment-act-2004.md#DLM328861) of that Act as to the transitional provisions.
+- Section 49(2)(b): amended, on 13 September 2009, by [section 10(2)](../2009/30-crown-retail-deposit-guarantee-scheme-act-2009.md#DLM2335747) of the Crown Retail Deposit Guarantee Scheme Act 2009 (2009 No 30).
 
 </details>
 
@@ -3552,11 +3551,12 @@ Except as expressly authorised by any Act, the Crown must not issue securities (
   - (ii) must be paid from a Crown Bank Account; and
 - (b) all borrowing expenses incurred under a public security may be incurred without further appropriation, and must be paid without further authority, than this section.
 
-(2) In this section and section [65E](#DLM162906), public security does not include a guarantee or indemnity given under section [65ZD](#DLM162971).
+(2) In this section and section [65E](#DLM162906), public security does not include a guarantee or indemnity given under section [65ZD](#DLM162971) or the [Crown Retail Deposit Guarantee Scheme Act 2009](../2009/30-crown-retail-deposit-guarantee-scheme-act-2009.md#DLM2335717).
 
 <details><summary>Amendment history</summary>
 
 - Parts 4 to 6 (comprising sections 33 to 65A) were substituted by new Parts 4 to 6 (comprising sections 33 to 65ZG), as from 25 January 2005, by section [16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) Public Finance Amendment Act 2004 (2004 No 113). *See* sections [32 to 36](../2004/113-public-finance-amendment-act-2004.md#DLM328861) of that Act as to the transitional provisions.
+- Section 65D(2): amended, on 13 September 2009, by [section 10(3)](../2009/30-crown-retail-deposit-guarantee-scheme-act-2009.md#DLM2335747) of the Crown Retail Deposit Guarantee Scheme Act 2009 (2009 No 30).
 
 </details>
 
@@ -5477,13 +5477,15 @@ Section [16](#DLM161621)
 
 ### 1 General
 
-This is an eprint of the Public Finance Act 1989. It incorporates all the amendments to the Act as at 1 July 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Public Finance Act 1989. It incorporates all the amendments to the Act as at 13 September 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Crown Retail Deposit Guarantee Scheme Act 2009 (2009 No 30): [section 10](../2009/30-crown-retail-deposit-guarantee-scheme-act-2009.md#DLM2335747)
 
 Local Government (Tamaki Makaurau Reorganisation) Act 2009 (2009 No 13): [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md)
 
