@@ -9,19 +9,29 @@ assent: "1955-09-30"
 
 # Eden Park Trust Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1955/3-eden-park-trust-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1955/3-eden-park-trust-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1955/3-eden-park-trust-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/private/1955/3/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1955/3-eden-park-trust-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1955/3-eden-park-trust-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1955/3-eden-park-trust-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/private/1955/3/en/2009-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 September 2009
 
 **Assent:** 30 September 1955
 
-An Act to constitute and incorporate the Eden Park Trust Board and to declare the trusts upon which property shall be held by the said Board and to provide for various incidental matters.
+**Commencement:** 30 September 1955
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+An Act to constitute and incorporate the Eden Park Trust Board and to declare the trusts upon which property shall be held by the said Board and to provide for various incidental matters
 
 <a id="DLM102013"></a>
 
 ## Preamble
 
-WHEREAS by a certain declaration of trust bearing date the first day of June, one thousand nine hundred and twenty-six, Frederick Earl, Barrister, King's Counsel, George Thomas Bayly, Gentleman, Norman Theodore Williams, Gentleman, Alexander Nesbitt Snedden, Warehouseman, Daniel Louis Jarvis Clayton, Accountant, Thomas Douglas Baird Hay, Sharebroker, Robert Butler Lusk, Solicitor, and John Henry Watts, Merchant, all of Auckland (hereinafter called **the original Trustees**), declared certain trusts in respect of the land situated in the City of Auckland and commonly known as **Eden Park**, together with all grandstands and other buildings and appointments thereon and all other rights and appurtenances thereunto belonging and all chattels and fixtures for the time being used in connection therewith: And whereas the original trustees and the Auckland Cricket Association and the Auckland Rugby Football Union represented by the trustees thereof executed a certain deed bearing date the second day of June, one thousand nine hundred and twenty-six, whereby provision was made for the custody, management, and control of the property the subject matter of the said declaration of trust to be vested in a board of control comprising representatives of the trustees, the Auckland Cricket Association, and the Auckland Rugby Football Union: And whereas doubts have arisen as to the trusts upon which the said Park is held and it is desirable that such doubts be resolved and that the properties hitherto vested in or controlled by the trustees for the time being under the said declaration of trust or the board of control constituted under the said deed should be vested in a trust board to be a body corporate and to be called the **Eden Park Trust Board**:
+Whereas by a certain declaration of trust bearing date 1 June 1926 Frederick Earl, barrister, King's Counsel, George Thomas Bayly, gentleman, Norman Theodore Williams, gentleman, Alexander Nesbitt Snedden, warehouseman, Daniel Louis Jarvis Clayton, accountant, Thomas Douglas Baird Hay, sharebroker, Robert Butler Lusk, solicitor, and John Henry Watts, merchant, all of Auckland (hereinafter called **the original trustees**), declared certain trusts in respect of the land situated in the City of Auckland and commonly known as Eden Park, together with all grandstands and other buildings and appointments thereon and all other rights and appurtenances thereunto belonging and all chattels and fixtures for the time being used in connection therewith:
 
-BE IT THEREFORE ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+And whereas the original trustees and the Auckland Cricket Association and the Auckland Rugby Football Union represented by the trustees thereof executed a certain deed bearing date 2 June 1926, whereby provision was made for the custody, management, and control of the property the subject matter of the said declaration of trust to be vested in a board of control comprising representatives of the trustees, the Auckland Cricket Association, and the Auckland Rugby Football Union:
+
+And whereas doubts have arisen as to the trusts upon which the said park is held and it is desirable that such doubts be resolved and that the properties hitherto vested in or controlled by the trustees for the time being under the said declaration of trust or the board of control constituted under the said deed should be vested in a trust board to be a body corporate and to be called the Eden Park Trust Board.
 
 <a id="DLM102016"></a>
 
@@ -35,39 +45,54 @@ This Act may be cited as the Eden Park Trust Act 1955.
 
 (1) In this Act, except where a contrary intention appears,—
 
+**declaration of trust** means the declaration of trust referred to in the [Preamble](#DLM102013)
+
+**management agreement** means the deed bearing date 2 June 1926, referred to in the Preamble
+
+**old board of control** means the Board of Control constituted by the management agreement
+
+**old trustees** means the persons who immediately prior to the passing of this Act held office as trustees under the declaration of trust
+
 **Trust Board** means the Eden Park Trust Board constituted by the provisions of this Act
 
-**Declaration of trust** means the declaration of trust referred to in the preamble to this Act
+**trust deed**—
 
-**Management agreement** means the deed bearing date the second day of June, one thousand nine hundred and twenty-six, referred to in the preamble to this Act
+- (a) means The Eden Park Trust trust deed that specifies the trusts upon which the trust property must be held and the governance arrangements for the trust property, a copy of the text of which is set out in the [Schedule](#DLM102063); and
+- (b) includes all amendments validly made to the trust deed
 
-**Old trustees** means the persons who immediately prior to the passing of this Act held office as trustees under the declaration of trust
+**trust property** means—
 
-**Board of Control** means the Board of Control constituted as provided for in Schedule [2](#DLM102070) to this Act
+- (a) the land defined as “Primary Land” in [clause 1.1](#DLM2373863) of the trust deed; and
+- (b) all other real and personal property held by the Trust Board, being property vested in the Trust Board by this Act or acquired by the Trust Board at any time after the date on which this Act comes into force.
 
-**Old board of control** means the Board of Control constituted by the management agreement
-
-**The Association** means the Auckland Cricket Association Incorporated
-
-**The Union** means the Auckland Rugby Football Union Incorporated
-
-**Schedule 2** means Schedule [2](#DLM102070) to this Act, together with any alterations or additions duly made thereto from time to time in pursuance of the provisions of this Act.
-
-**Trust property** means all real and personal property for the time being held by the Board, being property vested in the Board by this Act or acquired by the Board, whether by purchase, lease, gift, or in any other manner whatsoever, at any time after the passing of this Act.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Trust property: this definition was inserted, as from 30 September 1955, by section [2](../1970/7-eden-park-trust-amendment-act-1970.md#DLM107003) Eden Park Trust Amendment Act 1970 (1970 No 7(P)).
+- Section 2(1) **the Association**: repealed, on 21 September 2009, by [section 4(1)](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919721) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
+- Section 2(1) **Board of Control**: repealed, on 21 September 2009, by [section 4(1)](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919721) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
+- Section 2(1) **Schedule 2**: repealed, on 21 September 2009, by [section 4(1)](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919721) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
+- Section 2(1) **trust deed**: inserted, on 21 September 2009, by [section 4(2)](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919721) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
+- Section 2(1) **trust property**: replaced, on 21 September 2009, by [section 4(3)](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919721) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
+- Section 2(1) **the Union**: repealed, on 21 September 2009, by [section 4(1)](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919721) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
+- Section 2(2): repealed, on 21 September 2009, by [section 4(4)](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919721) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
 
 </details>
-
-(2) If and whenever in connection with the trusts set forth in this Act the question arises whether any particular sport or athletic game or pursuit is of an amateur character, then such question shall be determined by the Trust Board, whose decision shall be final.
 
 <a id="DLM102039"></a>
 
 #### 3 Incorporation of the Eden Park Trust Board
 
-There is hereby established a body corporate to be called the Eden Park Trust Board, which shall have perpetual succession and a common seal, and which shall have the constitution and powers and generally shall conduct its affairs in the manner set forth in this Act.
+(1) There is hereby established a body corporate to be called the Eden Park Trust Board, which shall have perpetual succession and a common seal, and which shall have the constitution and powers and generally shall conduct its affairs in the manner set forth in this Act and in the trust deed.
+
+(2) The Trust Board is established exclusively for charitable purposes within New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(1): amended, on 21 September 2009, by [section 5(1)](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919732) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
+- Section 3(2): inserted, on 21 September 2009, by [section 5(2)](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919732) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
+
+</details>
 
 <a id="DLM102040"></a>
 
@@ -83,11 +108,11 @@ There is hereby established a body corporate to be called the Eden Park Trust Bo
 
 (1) As from the date of the passing of this Act all real and personal property whatsoever shown in the books and accounts kept by the old board of control as assets of the old board of control or of the old trustees shall be vested, without conveyance, transfer, or assignment, in the Trust Board, subject to all debts, liabilities, and charges (if any) affecting the same, and the Trust Board shall take over and satisfy all debts and liabilities of the old trustees or the old board of control existing at the date of the passing of this Act.
 
-(2) The real and personal property vested in the Board by this section shall be held by the Board free and clear of all trusts which, before the passing of this Act, affected the same in the hands of the old Trustees or the old board of control.
+(2) The real and personal property vested in the Board by this section shall be held by the Board free and clear of all trusts which, before the passing of this Act, affected the same in the hands of the old trustees or the old board of control.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was inserted, as from 30 September 1955, by section [3](../1970/7-eden-park-trust-amendment-act-1970.md#DLM107006) Eden Park Trust Amendment Act 1970 (1970 No 7(P)).
+- Section 5(2): inserted (with effect on 30 September 1955), on 3 December 1970, by [section 3](../1970/7-eden-park-trust-amendment-act-1970.md#DLM107006) of the Eden Park Trust Amendment Act 1970 (1970 No 7 (P)).
 
 </details>
 
@@ -95,152 +120,149 @@ There is hereby established a body corporate to be called the Eden Park Trust Bo
 
 #### 6 Registration of title to land, etc
 
-(1) Upon the passing of this Act all District Land Registrars and all other persons having charge of any register showing the ownership of any property shall, on written application under the seal of the Trust Board, register the Trust Board as proprietor or owner of all lands or other property vested in the Trust Board by virtue of this Act.
+<details><summary>Amendment history</summary>
 
-(2) The lands which by virtue of this Act are vested in the Trust Board are more particularly described in Schedule [1](#DLM102063) hereto.
+- Section 6: repealed, on 21 September 2009, by [section 6](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919733) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM102044"></a>
 
-#### 7 Trusts affecting property
+#### 7 Trust property held upon trust subject to Act and trust deed
 
-The Trust Board shall hold the trust property subject to the trusts hereinafter set forth.
+The Trust Board must hold and manage the trust property upon trust subject to the terms and provisions set out in this Act and in the trust deed.
 
 <details><summary>Amendment history</summary>
 
-- This section was substituted, as from 30 September 1955, by section [4](../1970/7-eden-park-trust-amendment-act-1970.md#DLM107007) Eden Park Trust Amendment Act 1970 (1970 No 7(P)).
+- Section 7: replaced, on 21 September 2009, by [section 7](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919734) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
 
 </details>
 
 <a id="DLM102046"></a>
 
-#### 8 Primary trusts
+#### 8 Amendment of Schedule by Order in Council
 
-(1) The Trust Board shall hold the trust property upon trust to permit the same to be occupied, managed, and controlled by the Board of Control for the purposes and generally upon the terms and conditions set forth in Schedule [2](#DLM102070) hereto, unless and until any or any one of the following events shall happen, namely:
+(1) The Governor-General may, by Order in Council, amend the [Schedule](#DLM102063) to reflect any amendment validly made to the trust deed.
 
-- (a) The Association shall cease to exist as a legal entity; or
-- (b) The Trust Board shall resolve by special resolution, upon reasonable grounds, that the Association has not, during both of the two consecutive cricket seasons last concluded prior to the passing of such resolution, carried on to a substantial degree the promotion and organization of the game of cricket within the area of the operations of the Association as defined for the time being in its constitution; or
-- (c) The Association shall cease to be affiliated to the New Zealand Cricket Council; or
-- (d) The Union shall cease to exist as a legal entity; or
-- (e) The Trust Board shall resolve by special resolution, upon reasonable grounds, that the Union has not, during both of the two consecutive football seasons last concluded prior to the passing of such resolution, carried on to a substantial degree the promotion and organization of the game of Rugby Union Football within the area of the operations of the Union as defined for the time being in its constitution; or
-- (f) The Union shall cease to be a member of the New Zealand Rugby Football Union Incorporated; or
-- (g) The Trust Board shall resolve by special resolution upon reasonable grounds that during the six months immediately preceding such resolution the Board of Control has committed one or more substantial breaches of any of its duties as set out in Schedule [2](#DLM102070) hereto or as set out in paragraph [21](#DLM102334) of Schedule 3 hereto.
+(2) The Trust Board must, not later than 30 days after the date on which the trust deed is validly amended, request the Governor-General to make an Order in Council under subsection (1).
 
-(2) For the purposes of subsection [1](#DLM102046) of this section the expressions “cricket season” and “football season” shall have the same meaning as is given to those expressions in Schedule [2](#DLM102070).
+(3) A failure to comply with this section does not invalidate the trust deed or any amendment to the trust deed.
 
-(3) The Trust Board and the members thereof shall not be under any duty to pass a resolution pursuant to paragraphs [(b)](#DLM102046), [(e)](#DLM102046), or [(g)](#DLM102046) of subsection 1 of this section notwithstanding that events may have occurred which would justify the passing of such a resolution.
+<details><summary>Amendment history</summary>
 
-(4) The Board of Control shall have the constitution and powers as set out in Schedule [2](#DLM102070) and in section [10](#DLM102048) of this Act.
+- Section 8: replaced, on 21 September 2009, by [section 8](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919736) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
 
-(5) During the continuance of the trust set forth in subsection [1](#DLM102046) of this section the rights and obligations of the Association and the Union in relation to the beneficial enjoyment of the trust property shall be governed by the provisions of Schedule [2](#DLM102070).
+</details>
 
 <a id="DLM102047"></a>
 
 #### 9 Alternative trusts
 
-(1) Upon the happening of any or any one of the events set forth in paragraphs [(a) to (g)](#DLM102046) inclusive of subsection one of the preceding section the Trust Board shall hold the trust property upon the following trusts, that is to say, to keep and maintain the land described in paragraphs [1](#DLM102064) and [2](#DLM102065) of Schedule 1 hereto (together with such of the other lands comprised from time to time in the trust property as the Trust Board may deem expedient) as a sports ground, and to make such land available for the following purposes:
+<details><summary>Amendment history</summary>
 
-- (a) During the cricket season, for the playing of cricket, and, in so far as the same may in the reasonable opinion of the Trust Board be made available for other purposes without causing a substantial and material interference therewith as a ground for the playing of cricket (having regard to the demand existing for the time being for the use thereof for that purpose and all other relevant circumstances), then for such sports or athletic games or pursuits of an amateur character as the Trust Board may from time to time deem expedient. If and so long as the Association shall remain in existence and affiliated to the New Zealand Cricket Council and shall in the opinion of the Trust Board be actively engaged in promoting and organizing the game of cricket, then the Trust Board shall give preference to cricket played under the control or with the sanction of the Association. In any other case the Trust Board shall give preference to cricket played under the control or with the sanction of any body or organization (whether the Association or some other body or organization) which from time to time in the opinion of the Trust Board is substantially carrying out in relation to cricket the functions at present carried out by the Association:
-- (b) During the football season, for the playing of Rugby Union football, and, in so far as the same may in the reasonable opinion of the Trust Board be made available for other purposes without causing a substantial and material interference therewith as a ground for the playing of Rugby Union football (having regard to the demand existing for the time being for the use thereof for that purpose and all other relevant circumstances), then for such sports or athletic games or pursuits of an amateur character as the Trust Board may from time to time deem expedient. If and so long as the Union shall remain in existence and a member of the New Zealand Rugby Football Union Incorporated and shall in the opinion of the Trust Board be actively engaged in promoting and organizing the game of Rugby Union football, then the Trust Board shall give preference to Rugby Union football played under the control or with the sanction of the Union. In any other case the Trust Board shall give preference to Rugby Union football played under the control or with the sanction of any body or organization (whether the Union or some other body or organization) which from time to time in the opinion of the Trust Board is substantially carrying out in relation to Rugby Union football the functions at present carried out by the Union.
+- Section 9: repealed, on 21 September 2009, by [section 9](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919738) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
 
-(2) Upon the happening of any or any one of the events set forth in paragraphs [(a) to (g)](#DLM102046) inclusive of subsection one of the preceding section, the powers, duties, and functions of the Board of Control shall determine and the provisions of Schedule [2](#DLM102070) to this Act shall cease to have effect, and the Trust Board shall assume the custody, control, and management of the trust property.
+</details>
 
-(3) For the purposes of the trusts set out in subsection [1](#DLM102047) of this section the cricket season shall be the period from the first day of October to the fourteenth day of April, and the football season the period from the fifteenth day of April to the thirtieth day of September.
+*\[Repealed\]*
 
 <a id="DLM102048"></a>
 
 #### 10 Constitution and powers of Trust Board
 
-(1) The Trust Board shall have the constitution set out in Part [1](#DLM102308) of Schedule 3 to this Act and shall have the powers set out in Parts [2](#DLM102338) and [3](#DLM102351) of Schedule 3 to this Act.
-
-(2) The powers of the Trust Board set out in Part [2](#DLM102338) of Schedule 3 to this Act shall not be exercisable by the Trust Board during the continuance of the trusts set out in subsection [1](#DLM102046) of section 8 of this Act. During the continuance of the said trusts such powers shall, however, be exercisable by the Board of Control (but subject to any provisions to the contrary contained elsewhere in this Act) for and on behalf of the Trust Board.
-
-(3) During the continuance of the trusts set out in subsection [1](#DLM102046) of section 8 of this Act the powers of the Trust Board set out in Part [3](#DLM102351) Schedule 3 to this Act shall be exercisable only with the consent of the Board of Control. The Trust Board may from time to time by special resolution delegate to a committee of not less than three of its members all or any of the said powers upon such terms and subject to such restrictions as it thinks fit.
-
-(4) In addition to the foregoing powers the Trust Board shall have power:
-
-- (a) To raise money by way of mortgage charge or encumbrance on the trust property or any part thereof for the purpose of providing funds for the discharge in whole or in part of any mortgage charge, encumbrance, debt, or liability now subsisting or hereafter created or incurred in respect of which the trust property or any part thereof is or shall be charged or the Trust Board is or shall be liable. This power to raise money is in addition to and is not to be construed as limiting or detracting from the power conferred by paragraph [3](#DLM102341) of Part 2 of Schedule 3 hereto:
-- (b) To raise money by way of mortgage charge or encumbrance on the trust property or any part thereof for the purpose of providing funds for building purposes or otherwise for effecting permanent improvements to the lands comprised for the time being in the trust property or for the purchase of additional land or for the purchase of plant or equipment. During the continuance of the trusts set out in subsection [1](#DLM102046) of section 8 of this Act the power to raise money hereby conferred on the Trust Board shall be exercised only with the consent either of the Association or of the Union expressed by resolution of the executive thereof, and further shall be exercised only pursuant to a special resolution of the Trust Board:
-- (c) To raise money by borrowing without giving security for any of the purposes set out in the preceding paragraphs [(a)](#DLM102048) and [(b)](#DLM102048) or for the maintenance or upkeep of the trust property or any part thereof.
-- (d) To make application for and to hold a special licence in accordance with the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md).
-
-(5) The powers to raise money conferred upon the Trust Board by the preceding subsection shall include power (for any of the purposes therein stated and subject to the restrictions thereby imposed) to raise money by means of the issue of a debenture or debentures with or without a trust deed and with or without security over the trust property or any part thereof.
-
-(6) Subject only to the restrictions imposed upon it by this Act the Trust Board shall have full power to hold real and personal property of whatever nature, to sue and be sued in its corporate name in all proceedings civil or criminal and in all Courts and before all tribunals or authorities, and to do and suffer all that corporate bodies may do and suffer.
-
 <details><summary>Amendment history</summary>
 
-- Subsection (4)(d) was inserted, as from 30 November 1979, by section [2](../1979/4-eden-park-trust-amendment-act-1979.md#DLM109485) Eden Park Trust Amendment Act 1979 (1979 No 4(P)).
-- Subsection (4)(d) was amended, as from 1 April 1990, by section [230(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) Sale of Liquor Act 1989 (1989 No 63) by substituting the words “special licence in accordance with the Sale of Liquor Act 1989” for the words “booth licence in accordance with the Sale of Liquor Act 1962”.
+- Section 10: repealed, on 21 September 2009, by [section 9](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919738) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM102051"></a>
 
 #### 11 Trust Board to have powers of delegation
 
-(1) Upon the happening of any of the events set out in paragraphs [(a) to (g)](#DLM102046) inclusive of subsection one of section eight hereof, the Trust Board shall have the right by special resolution to delegate to a committee any of the powers set out in Part [2](#DLM102338) of Schedule 3 to this Act.
+<details><summary>Amendment history</summary>
 
-(2) Such delegations shall be for such time or times and generally upon such conditions as the Trust Board shall determine.
+- Section 11: repealed, on 21 September 2009, by [section 9](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919738) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
 
-(3) Such committee may consist of any two or more members of the Trust Board only, or may consist of any two or more members of the Trust Board together with such other persons not being members of the Trust Board as the Trust Board shall think fit. In lieu of appointing such other persons by name, the Trust Board may make provision for some or all of such persons to be appointed to hold office on any such committee by such bodies or organizations engaged in promoting, managing, or organizing cricket, Rugby Union football, or sports or athletic games or pursuits of an amateur character at any place or places in the Provincial District of Auckland as the Trust Board shall determine.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM102052"></a>
 
 #### 12 Board of Control agent of Trust Board
 
-The Board of Control, in the exercise of its powers, functions, and duties under this Act, shall act in all things as the agent of the Trust Board, and in like manner any committee set up under the powers conferred by section [11](#DLM102051) hereof shall act as the agent of the Trust Board.
+<details><summary>Amendment history</summary>
+
+- Section 12: repealed, on 21 September 2009, by [section 9](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919738) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM102053"></a>
 
 #### 13 Members of Trust Board, etc, liable only for own acts
 
-Every member of the Trust Board or of the Board of Control or of any committee shall be chargeable only for such money as he shall actually have received, although he may have joined in any receipt for money received by any other member, and shall not be answerable for the acts of any other member, nor for any loss which may arise by reason of any trust funds being deposited in the hands of any banker, solicitor, or agent, or for the sufficiency or insufficiency or deficiency of any security upon which any trust money or any part thereof may be invested, or for any loss in the execution of any of the trusts imposed by this Act, unless the same shall happen through his own neglect or default.
+<details><summary>Amendment history</summary>
+
+- Section 13: repealed, on 21 September 2009, by [section 9](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919738) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM102054"></a>
 
 #### 14 Receipts by Secretary, etc, sufficient discharge
 
-The receipt in writing of any Secretary, Treasurer, or agent of the Trust Board or Board of Control duly authorized in that behalf shall be a good and effectual discharge for all money paid to him on behalf of the Trust Board and shall exonerate the person or persons paying such money from seeing to the application thereof.
+<details><summary>Amendment history</summary>
+
+- Section 14: repealed, on 21 September 2009, by [section 9](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919738) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM102055"></a>
 
 #### 15 Protection of purchasers and others
 
-It shall not be necessary for any purchaser or any person to or with whom any sale, exchange, or lease shall be made, or other transaction entered into under the powers conferred by this Act, to inquire into the necessity therefor or the propriety thereof.
-
-<a id="DLM102056"></a>
-
-#### 16 Sale or lease of Park
-
-(1) If at any time the Trust Board is of the opinion that it is desirable to sell or lease the whole or any part of the lands described in paragraphs [1](#DLM102064) and [2](#DLM102065) of Schedule 1, then the Trust Board may apply to the High Court for an order authorizing such sale or lease.
-
-(2) Notice of such application shall be given to the Association and to the Union, and the Association and the Union and such other persons or bodies as the High Court shall direct shall be entitled to be heard on any such application.
-
-(3) Upon any such application as aforesaid the Court shall have power to approve the sale or leasing of the whole or any part of such lands in such manner and upon such terms and conditions as the Court may direct and shall have power to make provision for the payment of the costs of any party out of the trust property.
-
-(4) The Court shall not order a sale as aforesaid unless it is satisfied either—
-
-- (a) That it is for any reason impracticable for the Trust Board to continue to hold the said lands or the part thereof which the Trust Board desires to sell; or alternatively
-- (b) That the moneys derived from the sale will be laid out in the purchase and development of other lands to be held subject to the same trusts, and that an order directing a sale would be in the best interests of the sports of cricket and Rugby Union football; or alternatively
-- (c) That the sale is of a part only of the said lands and that such sale is desirable in all the circumstances.
-
-(5) Where a sale is directed as aforesaid of all the said lands in circumstances not requiring the Trust Board to lay out the proceeds in the purchase and development of other lands, then the Trust Board shall hold the proceeds of such sale together with all other the trust property after discharging all mortgages, debts, charges, and liabilities for which the Trust Board or the trust property shall be liable upon trust to dispose of the same for the benefit and advancement of cricket, Rugby Union football, or other athletic games and pursuits of an amateur character in the Provincial District of Auckland and in such manner in all respects as the Trust Board in its untrammelled discretion may think fit.
-
 <details><summary>Amendment history</summary>
 
-- The references to the “High Court” were substituted, as from 1 April 1980, for references to the “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 15: repealed, on 21 September 2009, by [section 9](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919738) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
 
 </details>
 
+*\[Repealed\]*
+
+<a id="DLM102056"></a>
+
+#### 16 Sale or lease of park
+
+<details><summary>Amendment history</summary>
+
+- Section 16: repealed, on 21 September 2009, by [section 9](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919738) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
+
+</details>
+
+*\[Repealed\]*
+
 <a id="DLM102058"></a>
 
-#### 17 Alterations to Schedule [2](#DLM102070)
+#### 17 Alterations to Schedule 2
 
-(1) Any of the provisions of Schedule [2](#DLM102070) may from time to time be altered or added to by mutual agreement in writing between the Trust Board, the Association, and the Union, but no such alteration or addition shall have any effect until approved by the Governor-General and published in the *Gazette*.
+<details><summary>Amendment history</summary>
 
-(2) Any alteration or addition so made to the provisions of Schedule [2](#DLM102070) shall upon publication in the *Gazette*, thenceforth have the same force as if originally contained therein and be subject in like manner to alteration.
+- Section 17: repealed, on 21 September 2009, by [section 9](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919738) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
 
-(3) This section shall not be so construed as to require the approval of the Governor-General or the publication in the *Gazette* of any alterations made pursuant to the provisions of paragraph [26](#DLM102300) of Schedule 2.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM102059"></a>
 
@@ -248,10 +270,10 @@ It shall not be necessary for any purchaser or any person to or with whom any sa
 
 (1) The Trust Board may from time to time, by resolution, make by-laws for all or any of the following purposes, that is to say:
 
-- (a) For the safety and preservation of and to prevent injury to the buildings, fences, turf, and all other property vested in the Trust Board:
-- (b) For preventing and repressing betting, gambling, or disorderly or unseemly conduct or behaviour of persons, whether players or spectators, in or about the lands comprised in the trust property:
-- (c) For preventing persons gaining or attempting to gain admission to any land, building, or enclosure comprised in the trust property without payment of the proper charge payable for admission to such land, building, or enclosure:
-- (d) For the regular and efficient government and management of all buildings and land comprised in the trust property and for providing for the comfort and convenience of players and spectators attending or making use of the said buildings or land.
+- (a) for the safety and preservation of and to prevent injury to the buildings, fences, turf, and all other property vested in the Trust Board:
+- (b) for preventing and repressing betting, gambling, or disorderly or unseemly conduct or behaviour of persons, whether players or spectators, in or about the lands comprised in the trust property:
+- (c) for preventing persons gaining or attempting to gain admission to any land, building, or enclosure comprised in the trust property without payment of the proper charge payable for admission to such land, building, or enclosure:
+- (d) for the regular and efficient government and management of all buildings and land comprised in the trust property and for providing for the comfort and convenience of players and spectators attending or making use of the said buildings or land.
 
 (2) No by-laws made by the Board shall come into operation until the same have been approved by the Governor-General and have been gazetted.
 
@@ -261,11 +283,11 @@ It shall not be necessary for any purchaser or any person to or with whom any sa
 
 #### 19 Penalty for breach of by-law
 
-Every person who commits any breach of any by-law under this Act is liable to a fine not exceeding ten dollars, and shall also be liable to pay damages in respect of any injury done by such person. All such fines and damages may be recovered in a summary way, and when so recovered shall be paid without deduction to the Trust Board.
+Every person who commits any breach of any by-law under this Act is liable to a fine not exceeding $500, and shall also be liable to pay damages in respect of any injury done by such person. All such fines and damages may be recovered in a summary way, and when so recovered shall be paid without deduction to the Trust Board.
 
 <details><summary>Amendment history</summary>
 
-- The words “ten dollars” were substituted, as from 10 July 1967, for the words “five pounds” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- Section 19: amended, on 21 September 2009, by [section 10](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919739) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
 
 </details>
 
@@ -277,285 +299,529 @@ This Act is hereby declared to be a private Act.
 
 <a id="DLM102063"></a>
 
-## Schedule 1
+## Schedule 1 Trust deed
 
-<a id="DLM102064"></a>
+[s 2(1)](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919718)
 
-#### 1
+<details><summary>Amendment history</summary>
 
-All that parcel of land situate in the Suburbs of Auckland containing fifteen acres one decimal eight perches (15a 0r 1.8p), more or less, being parts of Allotments 12, 137, and 137A of Section 10, parts of the said land being more particularly shown as parts Lots 7, 8, 9, 10, 11, 12, 13, and 16, Deposited Plan No 3841, Lot 3 and part Lots 1, 2, and 4, Deposited Plan No 3856, and Lots 46, 47, 48, 49, 52, 53, and parts Lots 50, 51, 54, 55 and 56, Deposited Plan No 4194, being all the land in certificate title, Volume 727, folio 276, Auckland Registery, subject to fencing covenants in Transfers Nos 71643 (affects part Lot 46, Deposited Plan No 4194) and 75115 (part Lot 1, Deposited Plan 3856), and subject to Memorandum of Mortgage No 262653.
+- Schedule 1: replaced, on 21 September 2009, by [section 11](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919740) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
 
-<a id="DLM102065"></a>
+</details>
 
-#### 2
+<a id="DLM2373861"></a>
 
-All that parcel of land situate as aforesaid containing two roods thirty decimal two perches (2r 30.2p), more or less, being parts Lots 8, 9, 10, and 11, Deposited Plan No 3841, part Allotment 137, Section 10, Suburbs of Auckland, and being all the land in certificate of title, Volume 411, folio 193, Auckland Registry.
+###### INTRODUCTION
 
-<a id="DLM102066"></a>
+- (A) The Eden Park Trust Board is constituted under the Eden Park Trust Act 1955 and amended by the Eden Park Trust Amendment Act 2009.
+- (B) The Trustees are those persons named in Section 21 of the Deed.
+- (C) In 1912 ACA purchased land from the Eden Cricket Club comprising most of Eden Park through the support of a number of cricket enthusiasts who acted as guarantors for the necessary loan and became trustees of Eden Park. The land was then leased to ARU for the winter period from 1 January 1914. ARU financed the grandstand built in 1913 and ACA financed the Members Stand built in 1914.
+- (D) In 1926 a deed of agreement vested control of Eden Park in a Board of Control, comprising three members each from the trustees of Eden Park, ACA and ARU. In 1955 the Eden Park Trust Act was enacted setting down the legal ownership of Eden Park and the rules by which it was administered.
+- (E) In 2007 an agreement was made between the Crown, the Eden Park Trust Board and the Eden Park Board of Control whereby the Crown undertook to underwrite an amount not exceeding $190 million for the redevelopment of Eden Park with the proviso that the redevelopment be under the control of a Redevelopment Board, and that new governance arrangements for Eden Park be agreed.
+- (F) This deed sets out the terms of the new governance arrangements.
 
-#### 3
+<a id="DLM2373862"></a>
 
-All that piece of land situate as aforesaid containing twenty-seven decimal four perches (27.4p), more or less, being Lot 19 on Deposited Plan No 4194, part Allotment 137 of Section 10, Suburbs of Auckland, and being all the land in certificate of title, Volume 411, folio 192, Auckland Registry, subject to Memorandum of Mortgage No 262653.
+###### COVENANTS
 
-<a id="DLM102067"></a>
+<a id="DLM2373863"></a>
 
-#### 4
+#### 1 INTERPRETATION
 
-All that piece of land situate as aforesaid containing twenty-six decimal six perches (26.6p), more or less, being Lot 57, Deposited Plan 4194, part Allotment 137, Section 10 of the Suburbs of Auckland, and being all the land in certificate of title, Volume 153, folio 123, Auckland Registry.
+(1.1) **Definitions**: In this deed, unless the context otherwise requires:
 
-<a id="DLM102068"></a>
+**ACA** means the Auckland Cricket Association Incorporated or its successors;
 
-#### 5
+**ARU** means the Auckland Rugby Football Union Incorporated or its successors;
 
-All that piece of land situate as aforesaid containing twenty-five decimal three perches (25.3p), more or less, being Lot 131, Deposited Plan No 3513, part Allotment 12, Section 10, Suburbs of Auckland, and being all the land in certificate of title, Volume 142, folio 279, Auckland Registry.
+**Consumer Price Index** means the Consumer Price Index provided by Statistics New Zealand;
 
-<a id="DLM102069"></a>
+**Crown** means Her Majesty The Queen In Right Of New Zealand acting by and through her Minister of Sport;
 
-#### 6
+**Eden Park** means the multi-purpose sporting and cultural venue located on the Primary Land, together with such other lands from time to time comprised in the Trust Assets and the grandstands, buildings, structures, fences, and appointments from time to time within, upon, or about such lands;
 
-All that piece of land situate as aforesaid containing thirty-nine perches (39p), more or less, being Lot 122A, Deposited Plan No 3513, part Allotment 12, Section 10, Suburbs of Auckland, and being all the land in certificate of title, Volume 141, folio 297, Auckland Registry, subject to fencing covenant in Transfer No 42327.
+**GST** means goods and services tax charged under the Goods and Services Tax Act 1985 and any tax imposed in substitution for that tax;
+
+**Financial Year** means the period referred to in clause 15.1;
+
+**Force Majeure Event** means any major event or circumstance beyond the control of the Trustees which could potentially jeopardise the solvency of Eden Park including any:
+
+- (a) act of God;
+- (b) strike, lock out or other industrial disturbance (other than one caused by the Trustees);
+- (c) act of public enemy, or declared or undeclared war or threat of war;
+- (d) terrorist act, blockade, revolution, riot, insurrection, civil commotion or public demonstration (other than one caused by the Trustees); or
+- (e) governmental legislation,
+
+but does not include any event or circumstance which could have been avoided by the Trustees exercising a reasonable standard of care, having regard to the Trustees' obligations under this deed;
+
+**ICC** means the International Cricket Council;
+
+**IRB** means the International Rugby Board;
+
+**Main Ground** means the easternmost playing area and includes all surrounding grandstands and other spectator facilities and all associated player and media facilities;
+
+**Major Transaction** means any transaction, undertaking agreement or arrangement that has or is likely to have the effect of the Trustees acquiring or disposing of assets, rights or interests, or incurring obligations or liabilities the value of which is more than 10% of the value of the Trust Assets at that time;
+
+**No. 2 Ground** means the outer and westernmost playing area and includes all surrounding grandstands and other spectator facilities and all associated player and media facilities;
+
+**Objects** means the objects of the Trust as set out at clause 4.1;
+
+**Permanent Associated Facilities** means the office space and associated technology infrastructure for ACA executive, staff and management, six portable pitch trays, the ACA High Performance Centre and the outdoor turf net training centre and associated car parking;
+
+**Preferential Use Right** means the first right to use the relevant part of the Trust Assets over the period specified within this deed unless written confirmation has been given by the right holder to the Trust in accordance with clause 6.6(c) that a booking may be accepted from another party;
+
+**Primary Land** means all that parcel of land more particularly described in the Schedule to this deed;
+
+**Region** means The Auckland Region constituted by clause 4 of the Local Government (Auckland Region) Reorganisation Order 1989;
+
+**Related Party** means:
+
+- (a) the Crown or any Minister or employee of the Crown or any company or other entity owned or controlled by the Crown;
+- (b) the ARU and the ACA and any employee or officer of either of them;
+- (c) any of the Trustees from time to time;
+- (d) any spouse or partner (as defined in the Property (Relationships) Act 1976) or child of a Trustee; or
+- (e) any company, partnership, trust, or other entity in which a Trustee or any spouse or partner (as defined in the Property (Relationships) Act 1976) or child of a Trustee is financially interested, whether as a shareholder, partner, director, employee, beneficiary or otherwise;
+
+**Seasonal Associated Facilities** means the player and lounge facilities in the West Stand on the No. 2 Ground, the Cricket Society Lounge and Grandstand, the electronic Score Board, the Indoor School Grandstand including the spectator facilities on the Western side of the West Stand and the associated car parking;
+
+**Special Resolution** means a resolution of Trustees passed at a meeting of Trustees at which not less than three quarters of the Trustees present and entitled to vote, vote in favour of the resolution provided that where a body has the power to appoint two or more Trustees, the quorum must include at least one Trustee appointed by that body;
+
+**Trust** means the trust the subject of this deed known as The Eden Park Trust, and includes any subsidiary company or other controlled entity of the Trust;
+
+**Trust Assets** means all money, investments, property and assets, and leases of property and assets, from time to time owned or beneficially held by the Trust and, unless inconsistent with the context, the income from such assets;
+
+**Trustees** means the trustees of the Trust from time to time;
+
+**Week** means a consecutive period of seven days starting at midnight on a Tuesday and ending at midnight on the following Tuesday;
+
+**Working Day** means a day other than a Saturday, a Sunday or a statutory holiday in Auckland.
+
+(1.2) **Interpretation**: In this deed:
+
+- (a) A person includes any individual, company, corporation, firm, partnership, joint venture, association, organisation, trust, state or agency of state (in each case whether or not having separate legal personality).
+- (b) Headings are included for convenience only and do not affect the interpretation of this deed.
+- (c) This deed is binding upon the parties and their respective successors and permitted assigns.
+- (d) Where the context permits words describing the singular include the plural and vice versa and words imputing masculine, feminine or neuter gender include all genders.
+- (e) Unless the context otherwise requires, any reference to any legislation includes a modification and re-enactment of that legislation or legislation enacted in substitution for any regulation, Order in Council and other instrument from time to time issued or made under that legislation.
+
+<a id="DLM2374118"></a>
+
+#### 2 DECLARATION OF THE TRUST
+
+(2.1) The Trustees declare and acknowledge that the Trustees shall continue to stand possessed of the Trust Assets upon the trusts, and with and subject to the powers and discretions, contained or implied in this deed, as varied from the initial trusts, powers and discretions pursuant to the Eden Park Trust Act 1955.
+
+(2.2) The Trust Assets shall be held on trust by the Trustees and shall be managed and administered on the terms contained in this deed.
+
+(2.3) The Trust shall continue until terminated under clause 17.
+
+<a id="DLM3539500"></a>
+
+#### 3 NAME OF THE TRUST
+
+(3.1) The name of the Trust is **The Eden Park Trust**.
+
+<a id="DLM2374119"></a>
+
+#### 4 OBJECTS OF THE TRUST
+
+(4.1) The Objects for which the Trust is continued are:
+
+- (a) To promote, operate and develop Eden Park as a high quality multi-purpose stadium for the use and benefit of rugby and cricket (including under the organisations of ARU and ACA respectively pursuant to their rights under this deed) as well as other sporting codes and other recreational, musical, and cultural events for the benefit of the public of the Region; and
+- (b) To administer Eden Park and the Trust Assets on a prudent commercial basis so that Eden Park is a successful financially autonomous community asset.
+
+(4.2) In promoting, operating and developing Eden Park, the Trustees in fulfilling the Trustees’ duties as prescribed by this deed will have due regard to the needs of, and contributions made by, and historical interests of, ARU and ACA, and the contributions of the Crown, and shall make relevant determinations as regards use and access to Eden Park in implementing the Objects based on these and all other relevant circumstances which the Trustees shall in their discretion deem appropriate.
+
+(4.3) The Trust’s Objects shall primarily be carried out in, or to benefit people in, the Region.
+
+(4.4) The Trustees shall do all such things, not being contrary to law or prohibited by this deed, as shall or may be necessary for the carrying out and promotion of the Objects of the Trust.
+
+<a id="DLM2374120"></a>
+
+#### 5 POWERS OF THE TRUSTEES
+
+(5.1) In addition to the powers conferred on the Trustees by law, the Trustees shall, subject to any restrictions in this deed, have the widest possible powers and discretions to achieve the Objects of the Trust and shall be empowered to exercise all the rights, powers and privileges in relation to the Trust Assets and may incur all the liabilities and obligations of a natural person of full age and capacity.
+
+(5.2) Without in any way limiting the wide powers conferred by clause 5.1 the Trustees shall:
+
+- (a) have power to invest the Trust Assets and the income from the Trust Assets not immediately required for the Objects of the Trust;
+- (b) in making any investment exercise the care, diligence and skill required of a prudent trustee as set out in the Trustee Act 1956, provided that no Trustee shall be liable for any breach of trust merely because the investments of the Trust Assets are not diversified;
+- (c) have power to sell, lease, or licence the whole or any part of the Trust Assets provided that any sale or lease (other than a lease in the ordinary course of business) of Primary Land shall require High Court approval unless the Trustees have unanimously agreed otherwise. If High Court approval is required, notice of the application to the High Court shall be given to ACA, ARU and such other person or bodies as the High Court shall direct shall be entitled to be heard on any such application;
+- (d) have the power to employ or otherwise contract with any person or entity on such terms as the Trustees consider appropriate to do any act of whatever nature relating to the Trust and its administration;
+- (e) have the power to determine all questions and matters of doubt which arise in the course of the administration of the Trust; and
+- (f) generally do all acts, matters and things that the Trustees consider necessary or conducive to:
+  - (i) further or attain the Objects; and
+  - (ii) carry out and fulfil the duties and obligations placed upon the Trustees in this deed.
+
+(5.3) The Trustees shall be empowered to create membership schemes and the Trustees shall, through negotiations and discussions with the relevant parties, determine the terms upon which any such membership scheme shall operate.
+
+<a id="DLM2374121"></a>
+
+#### 6 TRUSTEES’ RESPONSIBILITIES
+
+(6.1) The Trustees shall have overall control of and responsibility for the governance of the Trust. The Trustees will perform all of their responsibilities under this deed in a prudent manner and shall exercise the care, diligence and skill that a prudent person of business would exercise in managing the affairs of others, subject to clause 5.2(b).
+
+(6.2) The Trustees shall devote adequate and sufficient time, attention and resources to carry out their obligations under this deed to ensure that the Trust achieves its Objects.
+
+(6.3) Notwithstanding anything to the contrary in this deed, the Trustees shall use, manage and administer Eden Park and the Trust Assets, in a manner that makes specific provision for the interests of ACA and ARU as described in clauses 6.4, 6.5 and 6.6.
+
+(6.4) ACA shall:
+
+- (a) have the preferential use right to the No. 2 Ground and the Seasonal Associated Facilities from 1 October until 15 April annually;
+- (b) have permanent use and occupation of the Permanent Associated Facilities on a year-round basis;
+- (c) have concessionary annual venue hire fee for the No. 2 Ground, and both the Permanent Associated Facilities and the Seasonal Associated Facilities for $30,000 per annum (plus GST if applicable) which will be increased annually in accordance with the increases (if any) in the Consumer Price Index;
+- (d) be the sole negotiation party with the Trustees for all games of cricket to be played at Eden Park excepting Cricket World Cup games sanctioned by ICC;
+- (e) have the Preferential Use Right to the Main Ground for every alternate week commencing from 1 November until 31 March for any cricket matches sanctioned by ACA, including but not limited to international cricket;
+- (f) hire the Main Ground and its facilities from the Trust under concessionary terms and conditions to be negotiated annually taking into account the long term contribution made and to be made to Eden Park by the ACA;
+- (g) derive revenue from:
+  - (i) the Eden Park ground membership scheme on the terms as set out in the agreement between the Trust, ACA and ARU dated on or about 28 August 2007;
+  - (ii) any additional membership schemes promoted and administered by the Trust incorporating cricket fixtures booked through ACA on the main ground with revenue to be determined annually by negotiation with the Trust on the basis of ticket value provided;
+  - (iii) in consideration for the ACA surrendering certain beneficial rights and interests previously held under the Eden Park Trust Act, an annuity of $300,000 per annum (plus GST if applicable) which will be increased annually in accordance with the increases (if any) in the Consumer Price Index payable the date this deed comes into effect in six equal instalments over the months of October to March.
+
+(6.5) ARU shall:
+
+- (a) Be the sole negotiation party with the Trustees for all games of Rugby Union to be played at Eden Park excepting Rugby World Cup matches sanctioned by the IRB;
+- (b) Derive revenue from the Eden Park ground membership scheme on the terms as set out in the agreement between the Trust, ACA and ARU dated on or about 28 August 2007;
+- (c) Derive revenue from any additional membership schemes promoted and administered by the Trust incorporating rugby fixtures booked through ARU on the main ground with revenue to be determined annually by negotiation with the Trust on the basis of ticket value provided;
+- (d) Hire Eden Park and its facilities from the Trust at a variable fixed annual fee, based on an agreed schedule of games, under concessionary terms and conditions to be negotiated annually taking into account the long term contribution made to and to be made to Eden Park by ARU. The concessionary terms to be based on either a rate which is not more than two-thirds of the standard commercial hire rate applying at the time the hire agreement is entered into, or at a fixed annual fee (that reflects the concessionary terms and conditions) based on an agreed schedule of games;
+- (e) Book games in advance based on established patterns of hire and according to booking procedures to be mutually agreed, based on best practice venue management. ARU accepts that games booked during the period 1 November to 31 March are subject to ACA's Preferential Use Right and may need consultation with other sports that traditionally play during this period before being confirmed. ARU undertakes to work with other hirers of Eden Park to ensure that where conflicts arise they will be mediated in a fair and open manner or by such means as management decree are appropriate;
+- (f) occupy offices and gymnasium facilities within the Eden Park complex on agreed terms.
+
+(6.6) The Trustees shall:
+
+- (a) Maintain the No. 2 Ground and Permanent Associated Facilities and the Seasonal Associated Facilities to an equivalent standard to that existing at the date of this deed, or to the standard required by the New Zealand Cricket warrant of fitness as amended from time to time, whichever is the higher standard, and in particular shall at all times during the period of ACA's Preferential Use Right in relation to the No. 2 Ground ensure that there is a sufficient number of pitches to meet all ACA's domestic playing requirements;
+- (b) Maintain the Main Ground cricket oval to ICC and IRB standards and the Permanent Associated Facilities in good order and conditions at all times;
+- (c) Notwithstanding ACA's Preferential Use Right, have the right exercisable within the 4 month period prior to the day which the Trustees wish to book the relevant part of the Trust Assets for another use to require ACA to provide within 14 days written confirmation that ACA will actually be using the relevant part of the Trust Assets on that day and if ACA are not doing so, the Trustees shall be entitled to book the relevant part of the Trust Assets for that other use on that day provided that such use will not have any detrimental impact on ACA's use of those Trust Assets during the remainder of the period to which such Preferential Use Rights apply;
+- (d) Maintain and meet the leasing costs as agreed by the Trust, of a training ground for the ARU. At the time of this deed the training ground and associated facilities are located at UNITEC, Carrington Road.
+
+(6.7) In a spirit of mutual goodwill and co-operation the parties shall from time to time meet with each other as necessary to discuss in good faith any differences or difficulties which may arise in relation to clauses 6.4 – 6.6 or matters arising from it and each party shall use its best endeavours to resolve the matter before recourse to any legal process.
+
+If the parties are unable to resolve any dispute in accordance with this clause 6.7, such dispute may be referred by any party (upon written notice to the other parties) to arbitration by a single arbitrator agreed upon by the parties or, in the absence of such agreement, by a single arbitrator appointed by the President for the time being of the Auckland District Law Society. Any such reference shall be deemed a submission to arbitration with the meaning of the Arbitration Act 1996.
+
+<a id="DLM2374122"></a>
+
+#### 7 INCOME OF THE TRUST
+
+(7.1) The Trustees shall with respect to all or any part of the income arising from the Trust Assets for each Financial Year:
+
+- (a) pay, apply, or appropriate from income all expenses and other charges and provisions ordinarily met from income; and
+- (b) make, retain or charge against income any payments, reserves or provisions necessary or desirable for the proper administration and maintenance of the Trust and the Trust Assets including appropriate reserves for capital works which the Trustees consider sufficient to meet the anticipated cost of repairs, refurbishment and replacement of the grandstands, buildings, structures and other improvements, and the associated plant, machinery and equipment, or otherwise desirable to achieve the Objects of the Trust.
+
+(7.2) Any income of any Financial Year not dealt with under clause 7.1 shall be used to reduce or repay any loans or liabilities of the Trust, or accumulated and added to the Trust Assets.
+
+<a id="DLM3539501"></a>
+
+#### 8 TRUSTS OF CAPITAL
+
+(8.1) At any time the Trustees may or may decide to (subject to clause 5.2(c)), pay, apply or appropriate as much of the capital of the Trust Assets as they think fit for or towards one or more of the Objects of the Trust having taken into account the Trustees' obligations under clauses 6 and 7.1. If the Trustees provide for more than one such Object they need not treat each Object equally. Any payment, application or appropriation of capital may be made either in addition to or in place of any payment, application or appropriation of income.
+
+<a id="DLM3539502"></a>
+
+#### 9 CONTROLS ON EXERCISE OF POWERS
+
+(9.1) Notwithstanding any provision in this deed the Trustees may not enter into a Major Transaction unless the Major Transaction is authorised by a Special Resolution or contingent upon the passing of a Special Resolution.
+
+<a id="DLM3539503"></a>
+
+#### 10 TRANSACTIONS WITH RELATED PARTIES
+
+(10.1) The Trustees shall not, without the passing of a Special Resolution:
+
+- (a) sell, purchase or otherwise acquire or dispose of any Trust Asset to or from any Related Party; or
+- (b) cause any Trust Assets that comprise cash to be invested or lodged with any Related Party; or
+- (c) enter into any contract, agreement or other arrangement with any Related Party to provide management, administration or other services for the Trust; or
+- (d) enter into any other transaction with any Related Party in relation to the Trust,
+
+unless they are doing so either in the normal course of business and on arms length commercial terms.
+
+<a id="DLM2374123"></a>
+
+#### 11 TRUSTEES’ DECLARATION OF INTEREST
+
+(11.1) It shall be the duty of a Trustee who is materially directly or indirectly interested in any contract or arrangement or proposed contract or arrangement with the Trust to declare the nature of his or her interest at a meeting of the Trustees. A Trustee who is interested shall, subject to clause 11.2, be entitled to vote on any issue related to the contract, proposed contract or other matter in which the interest lies.
+
+(11.2) A Trustee who has a material interest in any matter under clause 11.1 by virtue of the personal interests of that Trustee or of his or her business or family associates, shall declare that interest and shall not be entitled to vote. If any question shall arise at any meeting as to the materiality of a Trustee’s interest or as to the entitlement of any Trustee to vote and such question is not resolved by the Trustee voluntarily agreeing to abstain from voting, such question shall be referred to the chairperson of the meeting (or a replacement chairperson if the previous chairperson was the “interested Trustee”) and his or her ruling in relation to any such Trustee shall be final and conclusive.
+
+(11.3) Failure to properly declare an interest shall not disqualify the Trustee or invalidate the contract, proposed contract or any other matter in which the interest lies unless the other party to the contract, proposed contract or other matter has actual knowledge of the Trustee's interest.
+
+<a id="DLM2374124"></a>
+
+#### 12 TRUSTEES’ INDEMNITY AND LIABILITY
+
+(12.1) The Trustees shall not be liable for:
+
+- (a) any losses or liabilities; or
+- (b) any act or acts or attempted act done in exercise of or pursuant to any trust, power or discretion vested in them by this deed; or
+- (c) any omission or omissions or non-exercise in respect of any trust, power or discretion of the Trustees under this deed,
+
+except losses or liabilities arising from their own dishonesty, willful default or willful breach of trust or recklessness in the carrying out of their legal responsibilities.
+
+(12.2) The Trustees, and every other person acting on behalf of the Trustees, shall be indemnified out of the Trust Assets against all proper liabilities and expenses incurred by them in the exercise or attempted exercise of the trusts, powers and discretions vested in the Trustees pursuant to this deed and in respect of any matter or thing done or omitted to be done in any way relating to this deed and the Trust. This indemnity shall extend to any payments made to any person whom the Trustees bona fide believe to be entitled though it may be subsequently found that the person was not in fact so entitled. The Trustees shall have a lien or charge on the Trust Assets and may retain and pay out of any moneys in the Trust all sums and amounts necessary to give effect to this indemnity.
+
+(12.3) The liability of the Trustees in connection with this deed or at law, in equity, or on any other basis shall at all times be limited to the Trust Assets.
+
+<a id="DLM3539504"></a>
+
+#### 13 DELEGATION BY TRUSTEES
+
+(13.1) The Trustees shall have, to the extent permitted by law, full power to delegate to any officers, employees, managers, agents, committee or to any attorney or other person nominated or appointed by the Trustees, all or any of the powers, authorities and discretions exercisable by the Trustees under this deed but without releasing the Trustees from their obligations under this deed. Without affecting the generality of the power of delegation the Trustees may in exercising it:
+
+- (a) appoint, by power of attorney, any person to be the attorney or agent of the Trustees for such purposes and with such powers, authorities or discretions as the Trustees think fit with power for the attorney or agent to sub-delegate any such powers, authorities or discretions; or
+- (b) appoint, by writing or otherwise, any person to be an officer, employee, manager, committee member, agent or sub-agent of the Trustees as the Trustees may think necessary or proper for such purposes and with such powers, authorities and discretions (not exceeding those vested in the Trustees) as they think fit and to supersede or suspend any such officer, employee, manager, committee member, agent or sub-agent for any reason as the Trustees think sufficient.
+
+<a id="DLM3539505"></a>
+
+#### 14 COMMON SEAL
+
+(14.1) The Trustees shall maintain the common seal for the Trust and shall provide for its custody. Any documents required to be signed under the common seal shall be attested by any three Trustees.
+
+<a id="DLM2374125"></a>
+
+#### 15 ACCOUNTS AND AUDIT
+
+(15.1) The Trustees shall ensure that full and correct accounts of all the financial transactions of the Trust and the Trust Assets, liabilities and funds are kept giving a true and fair view of the financial position of the Trust. The Financial Year for the Trust shall commence on the 1st day of November in each year and end on the 31st day of October in the following year.
+
+(15.2) At the end of each Financial Year the Trustees shall prepare accounts for the Trust which comply with the requirements of the Financial Reporting Act 1993, or any other generally accepted accounting practices which may from time to time replace that Act. The Trustees will have those accounts audited by a chartered accountant firm appointed for that purpose.
+
+(15.3) The Trustees shall ensure that within three months of the end of each Financial Year an annual report including financial statements and audit report is prepared on the activities of the Trust for the past Financial Year, including a comparison of performance of the Trust with its objectives. The report shall be copied to the ARU and ACA.
+
+<a id="DLM2374126"></a>
+
+#### 16 ALTERATION TO THE DEED
+
+(16.1) The Trustees may alter, rescind or add to the provisions of this deed by Special Resolution of the Trustees provided however no change can be made to sections 4, 5, 6, 16, 17, 20 or the definitions of “Primary Land” or “Special Resolution” unless made by unanimous resolution of the Trustees.
+
+(16.2) At least 28 days’ notice of intention to make any amendment to this deed must be given to all Trustees.
+
+(16.3) No alteration, rescission or addition may be made to this deed which is prejudicial to the legal charitable status of the Trust.
+
+<a id="DLM2374127"></a>
+
+#### 17 WINDING UP OF THE TRUST
+
+(17.1) The Trust shall terminate and be wound up and dissolved only by order of the High Court or by law.
+
+(17.2) A resolution to wind up the Trust (subject to High Court approval) shall specify an effective termination date of the Trust and thereafter the Trustees shall realise or dispose of the Trust Assets as soon as reasonably practicable in accordance with clause 17.
+
+(17.3) The Trust Assets or the proceeds resulting therefrom shall be applied by the Trustees upon the winding up in the following order of priority and manner:
+
+- (a) Firstly, in meeting all costs, expenses and liabilities of the Trust including the costs and expenses of winding up the Trust and setting aside any amount that the Trustees consider necessary or desirable (having regard to generally accepted accounting practices) in respect of any contingent liability of the Trust;
+- (b) Secondly, if the Trustees so resolve, in or towards the purchase and development of other land to be held subject to the same or substantially similar terms as this Trust; and
+- (c) Thirdly, in the payment or distribution of the remaining assets of the Trust for the benefit and advancement of cricket, rugby union, or other athletic games and pursuits of an amateur character within the Region and in such manner in all respects as the Trustees in their untrammelled discretion may think fit.
+
+<a id="DLM3539506"></a>
+
+#### 18 REMUNERATION OF TRUSTEES
+
+(18.1) The Trustees may be paid such remuneration as the Trust from time to time considers appropriate, but in fixing the level of remuneration the Trust must have regard to the public purpose of its function and the extent of public funding of its activities.
+
+<a id="DLM2374128"></a>
+
+#### 19 ARU AND ACA LIABILITY
+
+(19.1) The ARU and ACA shall not in any circumstances be liable for the debts, liabilities or commitments of the Trust unless they agree in writing to such liability.
+
+(19.2) The ARU and ACA shall not in any circumstances be deemed to be acting as trustees or held to be responsible as trustees.
+
+<a id="DLM2374129"></a>
+
+#### 20 APPOINTMENT AND REMOVAL OF TRUSTEES
+
+(20.1) There shall be not less than five nor more than nine Trustees.
+
+(20.2) The Trustees shall be appointed and may at any time be removed from office as follows:
+
+- (a) As to five Trustees, by the Crown;
+- (b) For the first three years, as to two Trustees, by the members of the existing trust board constituted immediately prior to this deed coming into effect;
+- (c) For the first three years as to one Trustee, and thereafter as to two Trustees, by the ARU;
+- (d) For the first three years as to one Trustee, and thereafter as to two Trustees, by the ACA.
+
+(20.3) The Trustees named at the front of this deed have been appointed as follows:
+
+- (a) \[ \], \[ \], \[ \], \[ \] and \[ \] by the Crown under clause 20.2(a), each for a term of three years;
+- (b) \[ \] and \[ \], under clause 20.2(b), each for a term of three years;
+- (c) \[ \], by the ARU under clause 20.2(c) for a term of three years;
+- (d) \[ \], by the ACA under clause 20.2(d) for a term of three years.
+
+(20.4) The initial Trustees for the time being of the Trust shall hold office for a period of three years and thereafter a policy of rotation of Trustees shall be implemented. Such policy to be decided upon by resolution of a majority of the Trustees for the time being of the Trust.
+
+(20.5) Each holder of a power of removal of Trustees shall, in exercising its or their power of removal, act reasonably having regard to the Objects of the Trust and the criteria set out at clause 20.11.
+
+(20.6) A certificate signed by or on behalf of a holder of a power of appointment and removal of Trustees to the effect that a person has been appointed a Trustee or removed from the office of Trustee by that holder shall be conclusive evidence of that fact.
+
+(20.7) A person appointed as a Trustee shall hold office for the term specified in the instrument of appointment which term shall not be more than three years. A person appointed as a Trustee, who remains eligible to be appointed as a Trustee, may be reappointed as a Trustee for two further periods of three years. A former Trustee who has not been a Trustee for at least three years shall be eligible for appointment as if he or she had never been a Trustee.
+
+(20.8) The appointment of a Trustee shall be vacated if a Trustee:
+
+- (a) resigns or the term of appointment of that Trustee expires;
+- (b) dies;
+- (c) is removed from office by the holder for the time being of the power of removal in respect of that Trustee;
+- (d) is, under clause 20.10, not capable of holding office as a Trustee;
+- (e) refuses to act; or
+- (f) is absent without leave from three consecutive ordinary meetings of the Trustees.
+
+(20.9) If a property order is made in respect of a Trustee under section 30 of the Protection of Personal and Property Rights Act 1988 (which relates to temporary orders),—
+
+- (a) clause 20.8(d) does not apply to the Trustee by virtue only of the making of that order; but
+- (b) while the order remains in force, the Trustee is deemed to have been granted leave of absence and is not capable of acting as a Trustee during that period.
+
+(20.10) The following persons shall not be capable of being appointed or reappointed, or of holding office, as a Trustee:
+
+- (a) A bankrupt who has not obtained a final order of discharge, or whose order of discharge has been suspended for a term not yet expired, or is subject to a condition not yet fulfilled;
+- (b) A person who has been convicted within the last three years of a criminal offence punishable by imprisonment;
+- (c) A person to whom an order made under section 383 of the Companies Act 1993 applies;
+- (d) A person who is subject to a property order made under section 30 or 31 of the Protection of Personal and Property Rights Act 1988;
+- (e) A person who does not reside in the Region.
+
+(20.11) In exercising the power to appoint a Trustee each holder of such power shall have regard to the following criteria in relation to that appointment:
+
+- (a) prior experience as a director, trustee or experience in any other governance role;
+- (b) occupational skills, abilities and experience;
+- (c) empathy for the Objects; and
+- (d) the need for there to be diversity of community representation and a wide range of skills and expertise present amongst the Trustees.
+
+(20.12) In performing the function and duties, and exercising the powers, of the Trust each Trustee must act at all times in the interests of the Trust rather than in the interests of the body that appointed that Trustee.
+
+<a id="DLM2374130"></a>
+
+#### 21 APPOINTMENT OF CHAIRPERSON OF THE TRUST
+
+(21.1) The Trustees shall appoint one of the Trustees to be chairperson of the Trust. The chairperson of the Trust shall hold that office for one year, and shall be eligible for reappointment for so long as the chairperson is a Trustee.
+
+(21.2) If a chairperson is unable for any reason to perform the chairperson’s duties then the Trustees may elect an acting chairperson during the relevant period of inability.
+
+(21.3) Notwithstanding the provisions of clause 21.1, the Trustees may, by majority replace the current chairperson with a new chairperson at any time within the current chairperson’s period of office provided at least 10 Working Days' written notice of such resolution to remove the chairperson is given to all Trustees.
+
+<a id="DLM2374131"></a>
+
+#### 22 PROCEEDINGS OF TRUSTEES
+
+(22.1) Subject to this deed the Trustees may meet together for the dispatch of business and may adjourn or otherwise regulate their meetings as they think fit. With the exception of the Annual Meeting under clause 23.4, meetings of Trustees shall not be open to the public.
+
+(22.2) At any meeting of the Trustees the chairperson of the Trust shall preside or in the absence of the chairperson of the Trust (including in the circumstances contemplated by clause 11.2) the Trustees may elect one of the Trustees to preside.
+
+(22.3) In the event of an equality of votes, the chairperson shall have a second or casting vote.
+
+(22.4) No business shall be transacted at any meeting unless the required quorum is present at the commencement of business.
+
+(22.5) The quorum for passing a Special Resolution shall be three quarters of the number of Trustees provided that where a body has the power to appoint two or more Trustees, the quorum must include at least one Trustee appointed by that body.
+
+(22.6) The quorum for the transaction of any other business shall be a majority of the Trustees.
+
+(22.7) An act or decision of the Trustees shall not be invalid by reason only of:
+
+- (a) a fault, default or irregularity in or in connection with the appointment of a Trustee; or
+- (b) a vacancy in the number of the Trustees including a vacancy arising because of the failure to appoint a Trustee.
+
+(22.8) The Trustees shall keep a minute book and shall cause minutes to be kept of all meetings, resolutions and decisions made by them. Minutes purporting to be signed by the chairperson of the Trustees of a meeting shall be receivable as prima facie evidence of the matters contained in such minutes.
+
+(22.9) At least five Working Days' notice shall be given of any meeting of the Trustees, unless waived by all Trustees.
+
+<a id="DLM2374132"></a>
+
+#### 23 CONVENING OF MEETINGS
+
+(23.1) The Trustees shall hold at least six meetings in each Financial Year, including the Annual Meeting under clause 23.4.
+
+(23.2) The chairperson shall convene the meetings of the Trustees.
+
+(23.3) The chairperson shall convene any additional meeting of the Trustees if the chairperson receives a written request from at least three Trustees to hold a meeting. At least five Working Days’ prior notice of meetings of Trustees shall be given to all Trustees.
+
+(23.4) An Annual Meeting shall be held in the Region within four months of the end of the Financial Year. The Annual Meeting shall be open to the public. At least 10 Working Days’ prior notice of the Annual Meeting shall be given to the public by advertisement in a daily Auckland newspaper and to the ARU and ACA by separate written notice. At the Annual Meetings, the annual audited accounts and the annual report for the Trust in respect of the last Financial Year shall be tabled and discussed. At the discretion of the chairperson of the Trust, any other business may be raised at the Annual Meeting.
+
+<a id="DLM2374133"></a>
+
+#### 24 RESOLUTION ASSENTED TO BY TRUSTEES
+
+(24.1) A resolution in writing signed or assented to by letter, facsimile or other written manner, by all Trustees for the time being entitled to receive notice of meetings of the Trustees and entitled to vote shall be as valid and effective as if it had been passed at a meeting of Trustees duly called and constituted. Any such resolution may consist of several documents in like form either signed or purporting to have been despatched by any one or more of the Trustees.
+
+<a id="DLM3539507"></a>
+
+#### 25 TELECONFERENCE MEETING OF TRUSTEES
+
+(25.1) The contemporaneous linking together by telephone or other means of communication of a number of Trustees not less than the quorum (whether or not any one or more of the Trustees is out of New Zealand) shall be deemed to constitute a meeting of Trustees and all the provisions of this deed in respect of such meetings shall apply so long as the following conditions are met:
+
+- (a) All Trustees for the time being entitled to receive notice of a meeting of the Trustees shall be entitled to notice of the meeting by telephone or other means of communication and to be linked by telephone or other means for the purpose of such meeting, and shall have first received two Working Days’ prior notice of such meeting;
+- (b) Each Trustee taking part in a meeting by telephone or other means of communication must throughout the meeting be able to hear each of the Trustees taking part in the meeting; and
+- (c) At the commencement of the meeting each Trustee must acknowledge the Trustee’s presence for the purpose of the meeting to all other Trustees taking part.
+
+<a id="DLM2374134"></a>
+
+#### 26 SERVICE OF NOTICES
+
+(26.1) Notices shall be deemed served by one party upon another party:
+
+- (a) if posted, five Working Days following posting;
+- (b) if delivered personally, on the date of service;
+- (c) if sent by facsimile or other electronic device, on the date of transmission provided that the sender's facsimile machine confirms transmission to the intended recipient; or
+- (d) if sent by e-mail, when acknowledged by the recipient orally or by return e-mail or otherwise in writing.
+
+<a id="DLM3539508"></a>
+
+#### 27 FORCE MAJEURE
+
+(27.1) If a Force Majeure Event arises the Trustees may by way of Special Resolution suspend any obligation of the Trust Board under this deed, the performance of which is affected by the Force Majeure Event, to the extent of the effect for the duration of the Force Majeure Event.
+
+<a id="DLM4601600"></a>
+
+### **Schedule** **Primary Land**
+
+| **Area** | **Legal Description** |
+| --- | --- |
+| 6.3928ha | Lot 1 Deposited Plan 45553 and Lot 3-4 Deposited Plan 46401 being all the land contained in NA 1624/6. |
+| 675m² | Part Allotment 137 Section 10 Suburbs of Auckland being all the land contained in NA 762/2 (Limited as to Parcels). |
+| 708m² | Part Allotment 137 Section 10 Suburbs of Auckland being all the land contained in NA 762/3 (Limited as to Parcels). |
+| 443m² | Part Allotment 137 Section 10 Suburbs of Auckland being all the land contained in NA 762/5 (Limited as to Parcels). |
+| 440m² | Part Allotment 137 Section 10 Suburbs of Auckland being all the land contained in NA 762/6 (Limited as to Parcels). |
+| 440m² | Part Allotment 137 Section 10 Suburbs of Auckland being all the land contained in NA 762/7 (Limited as to Parcels). |
+| 663m² | Part Allotment 137 Section 10 Suburbs of Auckland as shown on Deposited Plan 28687 being all the land contained in NA 726/8. |
+| 676m² (1/2 share) | Lot 1 Deposited Plan 132323 being all the land contained in NA 78A/174. |
+| 676m² (1/2 share) | Lot 1 Deposited Plan 132323 being all the land contained in NA 78A/175. |
+| 668m² | Lot 2 Deposited Plan 3841 being all the land contained in NA 395/124. |
+| 822m² | Lot 3 Deposited Plan 3841 being all the land contained in NA 372/208. |
+| 661m² | Lot 1 Deposited Plan 83356 being all the land contained in NA 39D/329. |
+| 1033m² | Lot 2 Deposited Plan 83356 being all the land contained in NA 39D/330. |
+| 847m² | Lot 6 Deposited Plan 3841 being all the land contained in NA 152/144. |
+| 845m² | Part Lot 7 Deposited Plan 3841 being all the land contained in NA 640/11. |
+| 696m² | Part Lot 12 Deposited Plan 3841 being all the land contained in NA 266/103. |
+| 696m² | Part Lot 13 Deposited Plan 3841 being all the land contained in NA 159/255. |
+| 696m² | Lot 1 Deposited Plan 46401 being all the land contained in NA 1624/8. |
+| 696m² | Lot 2 Deposited Plan 46401 being all the land contained in NA 1624/7. |
+| 696m² | Part Lot 16 Deposited Plan 3841 being all the land contained in NA 422/99. |
+| 852m² | Lot 17 Deposited Plan 3841 being all the land contained in NA 150/247. |
+| 852m² | Lot 18 Deposited Plan 3841 being all the land contained in NA 150/249. |
+| 1387m² | Lot 19-20 Deposited Plan 4194 being all the land contained in NA 82C/304. |
+| 620m² | Lot 21 Deposited Plan 4194 being all the land contained in NA 210/282. |
+| 746m² | Part Lot 140-142 Deposited Plan 3513 being all the land contained in NA 154/187. |
+| 599m² | Part Lot 142-143 Deposited Plan 3513 being all the land contained in NA 150/110. |
+| 506m² | Part Lot 143 Deposited Plan 3513 being all the land contained in NA 149/202. |
+| 507m² | Part Lot 143 Deposited Plan 3513 being all the land contained in NA 1189/27. |
+| 602m² | Part Lot 56 Deposited Plan 4194 being all the land contained in NA 630/209. |
+| 673m² | Lot 57 Deposited Plan 4194 being all the land contained in NA 153/123. |
+| 673m² | Lot 58 Deposited Plan 4194 being all the land contained in NA 156/20. |
+| 673m² | Lot 59 Deposited Plan 4194 being all the land contained in NA 356/199. |
+| 673m² | Lot 60 Deposited Plan 4194 being all the land contained in NA 356/200. |
+| 680m² | Lot 139 Deposited Plan 3513 being all the land contained in NA 147/94. |
+| 680m² | Lot 138 Deposited Plan 3513 being all the land contained in NA 147/93. |
+| 617m² | Lot 137 Deposited Plan 3513 being all the land contained in NA 157/258. |
+| 609m² | Lot 136 Deposited Plan 3513 being all the land contained in NA 60D/723. |
+| 617m² | Lot 135 Deposited Plan 3513 being all the land contained in NA 159/243. |
+| 622m² | Lot 134 Deposited Plan 3513 being all the land contained in NA 138/215. |
+| 627m² | Lot 133 Deposited Plan 3513 being all the land contained in NA 165/71. |
+| 635m² | Lot 132 Deposited Plan 3513 being all the land contained in NA 161/138. |
+| 640m² | Lot 131 Deposited Plan 3513 being all the land contained in NA 142/279. |
+| 645m² | Lot 130 Deposited Plan 3513 being all the land contained in NA 150/97. |
+| 653m² | Lot 129 Deposited Plan 3513 being all the land contained in NA 154/67. |
+| 658m² | Lot 128 Deposited Plan 3513 being all the land contained in NA 161/289. |
+| 663m² | Lot 127 Deposited Plan 3513 being all the land contained in NA 161/288. |
+| 701m² | Lot 126 and Part Lot 125 Deposited Plan 3513 being all the land contained in NA 413/2. |
 
 <a id="DLM102070"></a>
 
 ## Schedule 2
 
-<a id="DLM102071"></a>
-
-#### 1
-
-The Board of Control shall consist of nine persons, of whom the Trust Board shall nominate three, the Association three, and the Union three. The first members of the Board of Control shall be the members of the old board of control holding office as at the date of the passing of this Act. As soon as is conveniently practicable after the passing of this Act, fresh nominations in terms of this paragraph shall be made by the Trust Board, the Association, and the Union respectively, and upon the making of such nominations the first members of the board of control shall cease to hold office and the nominees under such fresh nomination shall take office and shall hold office until the expiration of a period of three years, computed as from the passing of this Act. At the expiration of such period and annually thereafter one member from each group of three shall retire, but shall be eligible for renomination. The order of retirement in each group shall be governed by length of service, and in cases where this presents difficulty of application ballot shall be resorted to, it being the intention of this Act that each nominee shall hold office continuously for at least three years before being required to retire (except for the first members and those members who shall retire at the expiration of three years from the passing of this Act).
-
-<a id="DLM102072"></a>
-
-#### 2
-
-In the event of the Trust Board or the Association or the Union passing a resolution to the effect that any one or more of the persons nominated by them respectively no longer enjoy the confidence of the Trust Board, the Association, or the Union, as the case may be, then the Board of Control, upon receipt of a copy of such resolution and upon being satisfied that there are good and sufficient grounds for such resolution, may declare the seat or seats of the member or members affected to be vacant and such vacancy or vacancies shall be deemed to be casual within the meaning of the next succeeding paragraph.
-
-<a id="DLM102073"></a>
-
-#### 3
-
-In the event of a casual vacancy arising by reason of the death, resignation, refusal to act, or retirement from any cause of a member of the Board of Control, then the body by whom such member was nominated shall fill the vacancy so created and may do so immediately or at any time thereafter.
-
-<a id="DLM102074"></a>
-
-#### 4
-
-The members of the Board of Control shall from time to time appoint a Chairman, who shall preside at all meetings. Except with the consent of all the nominees for the time being of the Trust Board the Chairman shall be one of such nominees. In case of the absence of the Chairman from any meeting the members then present shall appoint a Chairman for that meeting, who shall be one of the nominees for the time being of the Trust Board, if any such nominee or nominees is or are present at such meeting.
-
-<a id="DLM102075"></a>
-
-#### 5
-
-The Board of Control shall meet for the despatch of business as often as it shall deem necessary. It shall be the duty of the Chairman to convene a meeting upon receiving a requisition in writing from any three members. If the Chairman is for any reason not available or fails forthwith upon receipt of such requisition to convene a meeting, then any three members may themselves convene a meeting. The Chairman shall also have the right to convene a meeting at any time.
-
-<a id="DLM102076"></a>
-
-#### 6
-
-Except in the case of what in the opinion of the Chairman is an emergency meeting, not less than three days' notice of any meeting shall be given. Notice of any meeting shall be given by post unless the Chairman is of opinion that it is not reasonably practicable so to do. Any notice given by post shall be deemed to have been received by the member to whom it was addressed at the time when such notice would ordinarily be delivered in the ordinary course of post and shall be deemed sufficiently given if addressed to the member concerned at his address last known to the Chairman of the Board of Control. It shall not be necessary for any such notice to give particulars of the business intended to be transacted at the meeting.
-
-<a id="DLM102077"></a>
-
-#### 7
-
-At all meetings of the Board of Control five shall form a quorum, and the Chairman shall have a casting as well as a deliberative vote. Every matter shall be determined by a majority of votes.
-
-<a id="DLM102078"></a>
-
-#### 8
-
-During the continuance of the trusts set out in subsection [(1)](#DLM102046) of section 8 of this Act, and save as otherwise expressly provided to the contrary by this Act, the custody, management, and control of the trust property shall, as from the passing of this Act, be vested in the Board of Control.
-
-<a id="DLM102079"></a>
-
-#### 9
-
-Without limiting the rights and powers of the Board of Control as custodians, managers, and controllers of the trust property, it is hereby declared that the primary duty and function of the Board of Control is to use and administer the lands from time to time comprised in the trust property and the grandstands, buildings, structures, fences, and appointments from time to time within, upon, or about the said lands (hereinafter together referred to as **the Park**) to the best advantage of the Association and the Union respectively, by encouraging and assisting in the playing thereon of the games of cricket and Rugby Union football under the organizations of the Association and the Union respectively, and to maintain and care for the Park for such purposes.
-
-<a id="DLM102080"></a>
-
-#### 10
-
-It shall be the duty of the Board of Control from time to time to make recommendations to the Trust Board for the improvement and development of the Park and for adding to its attractions and usefulness to the intent that the Park shall at all times be an efficient playing area for the games of cricket and Rugby Union football, with adequate accommodation, comfort, and convenience for players, spectators, and public generally.
-
-<a id="DLM102081"></a>
-
-#### 11
-
-In the succeeding clauses of this Schedule:
-
-- (a) The expression **current liabilities** means all liabilities of the Trust Board which from time to time have fallen due for payment but are unpaid, saving only any liability for the repayment of the principal moneys comprised in any loan of moneys.
-- (b) The expression **current assets** means all assets of the Trust Board for the time being, saving only land and any general reserve for the time being constituted under clause [14](#DLM102086) hereof.
-
-<a id="DLM102084"></a>
-
-#### 12
-
-The Board of Control shall punctually pay and discharge the current liabilities of the Trust Board, and except as may otherwise be specially arranged between the Trust Board and the Board of Control shall for that purpose use only the current assets of the Trust Board, save and except that the Board of Control may have recourse to such borrowing as is authorized by paragraph [3](#DLM102341) of Part 2 of Schedule 3 to this Act. The costs and disbursements incidental to the preparation and promotion of this Act shall be a liability of the Trust Board.
-
-<a id="DLM102085"></a>
-
-#### 13
-
-Except with the previous consent of the Trust Board, the Board of Control shall exercise reasonable care not to incur any liability the discharge of which will probably involve recourse to the sale of land comprised in the trust property or to the raising of money by the exercise of any borrowing powers (other than that conferred by paragraph [3](#DLM102073) of the Part 2 of Schedule 3) or to any general reserve constituted for the time being under paragraph [14](#DLM102086) hereof.
-
-<a id="DLM102086"></a>
-
-#### 14
-
-If the Trust Board is at any time or times of the opinion, upon reasonable grounds, that any moneys or investments are not immediately required by the Board of Control for the payment of current liabilities, then the Trust Board may resolve that such moneys or investments be constituted a general reserve. It shall be the duty of the Board of Control to apply the moneys and investments comprised in the general reserve in or towards the payment of such liabilities of the Trust Board, whether current or otherwise, as the Trust Board may from time to time resolve, and it shall not be lawful for the Board of Control to expend any of such moneys otherwise than in pursuance of such a resolution.
-
-The Trust Board may at any time require the Board of Control to keep any moneys forming part of the general reserve in a separate bank account.
-
-The Trust Board may at any time resolve that any part of the general reserve shall cease to be part of the general reserve.
-
-<a id="DLM102087"></a>
-
-#### 15
-
-The Board of Control may at any time give and undertaking to the Trust Board to set aside and apply to any specific purpose any part of the revenues from the Park or any part of the current assets of the Trust Board and it shall thereupon be the duty of the Board of Control to exercise reasonable care to carry out any such undertaking, and any moneys so set aside shall not be applied to any other purpose except with the consent of the Trust Board.
-
-<a id="DLM102088"></a>
-
-#### 16
-
-At all times, notwithstanding any rights conferred upon the Association or the Union or any person or body, the custody, control, and management of the Park shall be in the Board of Control, including the right to collect the whole of the revenue of the Park, and in particular, all moneys paid for admission to the grounds and stands, including ground members' tickets, or derived from the grant of rights (except programme rights) or privileges for advertising or exhibiting in the Park or for catering or for booths or stalls thereon, and all other rights or privileges whatsoever.
-
-<a id="DLM102089"></a>
-
-#### 17
-
-Notwithstanding the provisions of the last preceding paragraph hereof, the Board may delegate during the cricket season to the Association and during the football season to the Union, powers (limited as the Board shall see fit) to manage the ground, gates, and stands, and to collect the revenue therefrom in respect of any match or series of matches, but such delegation shall be upon such conditions and subject to such supervision, restrictions, and limitations as the Board of Control may from time to time impose, and shall be revocable in part or in whole at any time without it being necessary for the Board of Control to specify the reasons for such revocation. In every case where such delegation of powers shall be made, the body acting thereunder shall be deemed to be the agent of the Trust Board and shall be accountable as such. From and after the passing of this Act a delegation as provided for by this paragraph shall be deemed to have been made by the Board of Control to the Association and to the Union respectively to the same extent and upon the same terms and conditions, so far as the same are consistent with this Act, as existed in relation to the delegation of powers to the Association and the Union respectively by the old board of control immediately prior to the passing of this Act.
-
-<a id="DLM102090"></a>
-
-#### 18
-
-Subject to the terms of the last-preceding paragraph hereof, all persons necessary for the proper and efficient carrying out of the custody, control, and management of the Park, including groundsmen or curators, shall be appointed and employed by and be under the exclusive control of the Board of Control acting for and on behalf of the Trust Board.
-
-<a id="DLM102091"></a>
-
-#### 19
-
-Subject as aforesaid, in the case of every match or game promoted by or played under the control of or with the sanction of either the Association or the Union and in respect of which a charge for admission is made, the Board of Control shall, for and on behalf of the Trust Board, appoint and employ all gatemen, ticket sellers, clerks, attendants, and servants deemed by the Board of Control to be necessary in the circumstances.
-
-<a id="DLM102092"></a>
-
-#### 20
-
-The Board of Control shall deal with and dispose of moneys received for admission to the grounds and stands in relation to such matches and games as are referred to in the last preceding paragraph hereof as follows:
-
-In the first place the Board of Control shall retain out of such moneys such sum as shall be sufficient to cover the whole of the cost and expenses incurred by the Board of Control in connection with such match or game (including amusement tax if any) or in anywise relating or incidental thereto, and in the event of the amount received being insufficient for that purpose then the deficiency shall become a debt owing to the Trust Board by the Association or the Union as the case may be.
-
-In the next place the Board of Control shall retain and pay into the funds of the Trust Board the percentage upon the gross amount received, prescribed in the next succeeding paragraph, and any balance of the said moneys shall be paid by the Board of Control to the Association or the Union as the case may be.
-
-<a id="DLM102093"></a>
-
-#### 21
-
-The percentages to be retained (or to be received as the case may be) by the Board of Control as aforesaid shall be as follows:
-
-- (a) In the case of a cricket match other than a representative match, seventy dollars ($70) per centum of the gross amount received from all sources.
-- (b) In the case of a cricket representative match, forty dollars ($40) per centum of the gross amount received for admission to the grounds and all stands.
-- (c) In the case of a football match other than a representative match, fifty dollars ($50) per centum of the gross amount received for admission to the grounds and twenty dollars ($20) per centum of the gross moneys received for admission to the larger stand (commonly known as the **football stand**).
-- (d) In the case of a football representative match other than one controlled by the New Zealand Rugby Union, forty dollars (40) per centum of the gross amount received for admission to the grounds and twenty dollars ($20) per centum of the gross moneys received for admission to the larger football stand aforesaid.
-- (e) In the case of a football representative match controlled by the New Zealand Rugby Union, thirty-three dollars and thirty-three and one third cents ($33.33 ⅓) per centum of the gross amount received for admission to the grounds and all stands:
-
-Provided that the total amount retained or received by the Board of Control under (c) and (d) shall not in any one football season exceed the sum of two thousand dollars.
-
 <details><summary>Amendment history</summary>
 
-- The words “seventy dollars ($70)”, “forty dollars ($40)”, “fifty dollars ($50)”, “twenty dollars ($20)”, “thirty-three dollars and thirty-three and one third cents (33.33 1/3)” and the words “two thousand dollars” were substituted, as from 10 July 1967, for the words “thirty-five pounds (£35)”, “twenty pounds (£20)”, “twenty-five pounds (£25)”, “ten pounds (£10)”, “sixteen pounds thirteen shillings and fourpence (£16 13s 4d)” and the words “one thousand pounds” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
-
-</details>
-
-<a id="DLM102095"></a>
-
-#### 22
-
-Subject to the proviso hereinafter contained, the issue of ground members' tickets and the charge therefor and the privileges passing thereby shall be under the sole control of the Board of Control, and all moneys received from the issue and sale of such shall be received by the Board of Control and become part of the funds of the Trust Board, provided always that the practice and system hitherto in operation regarding the issue and sale of ground members' tickets, giving the right to admission to the ground and all stands during the year shall be maintained under the control of the Board of Control and the rights of persons who immediately prior to the passing of this Act were ground members shall be preserved and renewed from time to time. No greater number of persons shall receive ground members' tickets than held such tickets as at the passing of this Act unless the Association and the Union agree to an increase in the number of such tickets which may be issued.
-
-<a id="DLM102096"></a>
-
-#### 23
-
-Settlement by the Board of Control with the Association and the Union respectively shall be made not later than seven (7) days after each match, and quarterly accounts shall be rendered by the Board of Control to the Association and the Union respectively.
-
-<a id="DLM102097"></a>
-
-#### 24
-
-The tariff of charges for admission to the Park and any part thereof or stand thereon upon the occasion of any match or game played under the control of the Association or the Union shall be from time to time fixed by the Association or Union as the case may be, but shall not either as to gates or stands be less than the charges made during the cricket season or the football season last concluded prior to the passing of this Act without the consent of the Board of Control.
-
-<a id="DLM102098"></a>
-
-#### 25
-
-The books of account required by this Act to be kept by the Board of Control for and on behalf of the Trust Board shall be open to inspection by the Association or the Union at all reasonable times. The financial year of the Trust Board shall commence on the 1st day of April of every year and close on the 31st day of March of the following year, and the Board of Control shall on or before the 15th day of June in each year supply each of them, the Trust Board, the Association, and the Union, with three copies of the annual report, balance sheet, and profit and loss account covering the year just ended.
-
-<details><summary>Amendment history</summary>
-
-- Clause 25 was amended, as from 3 March 1994. by Gazette, 1994, p 984, by substituting the references to “1st day of April” and “31st day of March” for references to “15th day of April” and “14th day of April” respectively.
-
-</details>
-
-<a id="DLM102300"></a>
-
-#### 26
-
-(1) At any time and from time to time after the passing of this Act the terms and conditions of this Schedule so far as they relate to the percentages of match receipts to be retained or to be received by the Board of Control (and any terms and conditions relating to match receipts which may from time to time after the passing of this Act be fixed by agreement or by arbitration pursuant to the provisions of this paragraph) may be varied by an agreement in writing made between the Trust Board and the Association and the Union. The Board of Control shall not be entitled to act as the agent of the Trust Board in the making of any such agreement. Such agreement, in addition to making provision as to the percentages to be retained or received in the case of football matches, or of football matches of different categories, or of cricket matches, or of cricket matches of different categories, may also provide for a maximum amount to be retained or received by the Board of Control in any one football season or cricket season, from receipts from football matches, or from football matches of different categories, or from cricket matches, or from cricket matches of different categories. Any such agreement shall state the date upon which it is to come into force and shall continue in force until varied by further agreement or as a result of arbitration as hereinafter provided.
-
-(2) Prior to the expiration of a period of one year from and after the passing of this Act, the Trust Board shall confer with the Association and the Union with the object of settling what, if any, variation of the provisions of paragraph [21](#DLM102093) of this Schedule ought fairly to be made having regard to all the circumstances. In the event of such conference being held and resulting in agreement between the Trust Board, the Association, and the Union, the terms and conditions agreed to shall become operative as from such date as is fixed by the agreement. Unless an agreement as aforesaid sooner reached, then either the Trust Board or the Association or the Union shall have the right, within one month after the expiration of such period of one year, to refer the matter to arbitration in accordance with the provisions of the Arbitration Act 1908, of any amendments thereto or re-enactment thereof for the time being n force and the terms and conditions fixed as a result of such arbitration shall become operative as from the expiration of such period of one year.
-
-It is hereby expressly declared that the terms and conditions set forth in paragraph [21](#DLM102093) of this Schedule have been inserted herein for the purpose of providing a basis of payments to be operative until the Trust Board, the Association, and the Union have had a proper opportunity of considering the most suitable terms and conditions to be adopted in the light of the circumstances prevailing after the passing of this Act. It is further expressly declared that the terms and conditions set out in paragraph [21](#DLM102093) of this Schedule do not represent the considered views of the old trustees or of the Association or of the Union as to the most suitable basis of payments to be operative from and after the passing of this Act, and such terms and conditions shall not be regarded as in any way setting a precedent in any conference between the parties or in any arbitration as hereinbefore provided.
-
-(3) Not later than one month prior to the expiration of every successive three-year period subsequent to the expiration of the one-year period referred to in the preceding subparagraph [(2)](#DLM102300) hereof, either the Trust Board or the Association or the Union shall have the right to give notice in writing to the others of them that it is dissatisfied with the terms and conditions relating to percentages of match receipts in force at the time of giving such notice. Unless the question of percentages is then settled by agreement between the Trust Board and the Association and the Union prior to the expiration of such three-year period current at the time of the giving of such notice, then either the Trust Board or the Association or the Union shall have the right, within one month after the expiration of such three-year period, to refer the matter to arbitration in accordance with the provisions of the Arbitration Act 1908, or amendments thereto or re-enactment thereof for the time being in force, and any terms and conditions fixed as a result of such arbitration shall become operative as from the expiration of such three-year period.
-
-(4) The rights conferred upon the Trust Board and the Association and the Union by this paragraph shall apply whether or not the terms and conditions relating to percentages current at the material time are those set forth in paragraph [21](#DLM102093) of this Schedule or have been fixed by agreement or have been fixed by arbitration.
-
-(5) In any arbitration held under any of the provisions of this paragraph, the arbitrator shall fix such terms and conditions as he considers reasonable in all the circumstances, and he shall have power to fix percentages applicable to all football matches or to football matches of different categories, or to all cricket matches, or to cricket matches of different categories, and he shall also have the power to fix a maximum amount to be retained or received by the Board of Control in any one football season or cricket season from receipts from all football matches, or from football matches of different categories, or from all cricket matches, or from cricket matches of different categories.
-
-(6) It is hereby expressly declared that the Union is regarded as the likely major contributor to the revenue of the Trust Board and it is not the intention of this Act that the Association and the Union should necessarily be equal contributors to such revenue, but rather that their contributions should bear a relationship to the amounts from time to time derived from the use of the Park for the playing of cricket and Rugby Union football respectively.
-
-<a id="DLM102301"></a>
-
-#### 27
-
-The Board of Control shall have the power at any time and from time to time to appoint any person or persons to be life ground members of the Park to the intent that from and after such appointment such person or persons shall be entitled to admission free of charge at all times to all parts of the Park, to all stands and enclosures thereon. All persons who from time to time shall hold office as members of the Trust Board shall by virtue of their office be and become life ground members of the Park, and the provisions of paragraph [25](#DLM102098) of the Management Agreement are hereby ratified and confirmed to the intent that such persons as immediately prior to the passing of this Act were *ex officio* members of the Park shall continue to be so.
-
-<a id="DLM102302"></a>
-
-#### 28
-
-For the purposes of this Schedule the cricket season shall be deemed to commence on the 15th day of October and to close on the 14th day of April, and the football season to commence on the 15th day of April and to close on the 31st day of August for the grounds known at present as Nos 2 and 3, and the first Saturday after the 30th day of September for the ground at present known as Ground No 1. Notwithstanding the foregoing provisions, the Board of Control shall have power from time to time to alter the commencing and closing dates, or either of them, in relation to any particular cricket or football season provided either:
-
-- (a) It shall have first obtained the consent of the Association and the Union; or alternatively
-- (b) If, without having obtained such consent, the Board of Control considers it desirable to make such an alteration and the purpose of such alteration is a purpose directly connected either with cricket or with Rugby Union football.
-
-<a id="DLM102303"></a>
-
-#### 29
-
-For the period of the cricket season the Association shall be entitled to the use of the Park on all Saturdays and also on all such other days during the cricket season as the Board of Control shall determine and subject to such conditions and restrictions as the Board of Control may from time to time impose, and for the period of the football season the Union shall be entitled to the use of the Park on all Saturdays and also on all such other days during the football season as the Board of Control shall determine and subject to such conditions and restrictions as the Board of Control may from time to time impose: Provided always that the Board of Control may, upon giving reasonable notice and paying such compensation as to the Board of Control may seem reasonable upon the arising of circumstances deemed by the Board of Control to be exceptional, withdraw any day from either the Association or the Union and use the Park on that day for purposes other than those of the Association or the Union as the case may be, but this power shall be exercised sparingly and (except with the consent of the Association or the Union as the case may be) so as to affect one Saturday only in any one cricket or football season and only in exceptional circumstances with the object of providing for a game, demonstration, or exhibition of unusual importance and public interest, and then only provided that six members of the Board of Control shall be in favour of the power being exercised.
-
-<a id="DLM102304"></a>
-
-#### 30
-
-It shall be the duty of each of them, the Association and the Union respectively, to cause to be played at the Park all their principal first-grade matches for which accommodation can be provided and to use their best endeavours to procure to be played at the Park as many college and grammar school matches as may be practicable.
-
-It shall be the duty of the Association and the Union respectively to use their best endeavours to ensure that all matches to be played in Auckland promoted by the New Zealand Cricket Council and by the New Zealand Rugby Union respectively shall so far as is reasonably possible be played at the Park.
-
-<a id="DLM102305"></a>
-
-#### 31
-
-All questions, disputes, and differences whatsoever which may at any time or times hereafter arise between the Trust Board, the Board of Control, the Association, and the Union, or any two or more of them, concerning the proper meaning and construction of paragraphs [16 to 24](#DLM102088) inclusive and [27 to 30](#DLM102301) inclusive of this Schedule, or any of them (with any variations, modificatins, or additions made thereto from time to time), or concerning the rights or obligations of any of them under such paragraphs, or any of them, shall be referred to arbitration in accordance with the Arbitration Act 1908 or any amendment thereto or re-enactment thereof for the time being in force. Any reference to arbitration under this paragraph or under paragraph [26](#DLM102300) of this Schedule shall be to a single arbitrator to be agreed to by all the parties to the dispute or difference. In the event of the parties failing to agree upon the appointment of an arbitrator within seven days after any party to the dispute or difference has called upon the other party or parties by notice in writing to agree upon the appointment of a person named in such notice then any party to the dispute or difference may apply to the High Court which may thereupon appoint an arbitrator who shall have the like powers to act in the reference and make an award as if he had been appointed by consent of all parties.
-
-<details><summary>Amendment history</summary>
-
-- The reference to the “High Court” was substituted, as from 1 April 1980, for a reference to the “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Schedule 2: repealed, on 21 September 2009, by [section 11](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919740) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
 
 </details>
 
@@ -563,319 +829,104 @@ All questions, disputes, and differences whatsoever which may at any time or tim
 
 ## Schedule 3
 
-<a id="DLM102308"></a>
-
-### 1 Constitution and proceedings of Trust Board
-
-<a id="DLM102309"></a>
-
-#### 1
-
-The Trust Board shall have a membership of not more than twelve nor less than seven persons (hereinafter referred to as **trustees**).
-
-<a id="DLM102310"></a>
-
-#### 2
-
-The first trustees shall be the ten old trustees namely:
-
-James Marsden Caughey, of Auckland, Company Director.
-
-Norman Alexander Duthie, of Taupo, Retired Accountant.
-
-William Richardson Fee, of Auckland, Solicitor.
-
-Alexander McGregor Grant, of Auckland, Medical Practitioner.
-
-Stuart Carlton Hay, of Auckland, Sharebroker.
-
-Thomas Douglas Baird Hay, of Auckland, Sharebroker.
-
-William George Miller, of Auckland, Retired Bank Manager.
-
-Nesbit Colin Snedden, of Auckland, Solicitor.
-
-Frank Emanuel Sutherland, of Auckland, Savings Bank Manager.
-
-Roland Perceval Towle, of Auckland, Solicitor.
-
-<a id="DLM102311"></a>
-
-#### 3
-
-If and whenever the number of trustees is less than twelve the Trust Board may appoint an additional trustee or trustees, but so that the number of trustees shall not exceed twelve. If and whenever the number of trustees is less than seven, then the Trust Board shall appoint such additional trustees as may be necessary to bring the total number of trustees up to seven. Any appointment of trustees by the Trust Board shall be made by special resolution. Before any appointment of a new trustee is made the Trust Board shall give the Chairman for the time being of the Association and the Chairman for the time being of the Union a reasonable opportunity of expressing their respective views as to the proposed appointment, and the Trust Board shall take any views so expressed into consideration along with all other circumstances before making an appointment of a new trustee.
-
-<a id="DLM102312"></a>
-
-#### 4
-
-If at any time during the continuance of the trusts set out in subsection [(1)](#DLM102046) of section 8 of this Act the number of trustees shall be less than seven and the Trust Board shall fail for a period of six months after being requested so to do by either or both the Association and the Union to bring the number up to seven, then the Association and the Union may jointly appoint a new trustee or new trustees as the case may be, and in case the Association and the Union cannot agree upon any such appointment then either or both the Association and the Union may apply to the High Court for the purpose of having such appointment made.
-
 <details><summary>Amendment history</summary>
 
-- The reference to the “High Court” was substituted, as from 1 April 1980, for a reference to the “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Schedule 3: repealed, on 21 September 2009, by [section 11](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919740) of the Eden Park Trust Amendment Act 2009 (2009 No 1 (P)).
 
 </details>
 
-<a id="DLM102314"></a>
+**Eden Park Trust Amendment Act 2009**
 
-#### 5
+2009-08-22
 
-If at any time during the continuance of the trusts set out in subsection [(1)](#DLM102047) of section 9 of this Act the number of trustees shall be less than seven and the Trust Board shall fail, for a period of three months after being requested so to do by either the Association or the Union or any other body or organization for the time being engaged in promoting, managing, or controlling the sports of cricket or Rugby Union football at any place or place in the Provincial District of Auckland, to bring the number up to seven, then the Association or the Union or any such body or organization may apply to the High Court for the purpose of having such appointment made.
+see section 2
 
-<details><summary>Amendment history</summary>
+#### 1 Title
 
-- The reference to the “High Court” was substituted, as from 1 April 1980, for a reference to the “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+This Act is the [Eden Park Trust Amendment Act 2009](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919700).
 
-</details>
+#### 2 Commencement
 
-<a id="DLM102316"></a>
+This Act comes into force on the 30th day after the date on which it receives the Royal assent.
 
-#### 6
+## Part 2 Consequential matters
 
-On an application made to the High Court under either of the preceding paragraphs [4](#DLM102312) or [5](#DLM102314) the Court may require notice of such application to be given to such persons, bodies, or organizations as it thinks fit.
+#### 12 Validity of acts and liability
 
-<details><summary>Amendment history</summary>
+(1) All acts or omissions of the former trustees before the passing of this Act concerning the trusts declared by the principal Act are—
 
-- The reference to the “High Court” was substituted, as from 1 April 1980, for a reference to the “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- (a) ratified; and
+- (b) deemed to have been validly done or omitted.
 
-</details>
+(2) However, subsection (1) does not apply to an act or omission that—
 
-<a id="DLM102318"></a>
+- (a) is done or omitted in bad faith:
+- (b) constitutes or forms part of an offence.
 
-#### 7
+(3) No trustee of the Trust Board (including former trustees) is or may be personally liable for any act or omission of the Trust Board or any other trustee of the Trust Board concerning the trusts declared by the principal Act.
 
-Notwithstanding that the number of trustees may fall below seven, the trustees for the time being, not being less in number than five, may act for all purposes. If and whenever the number of trustees shall fall below five, then the remaining trustees or trustee may act for the purpose of appointing additional trustees to bring the total number of trustees up to seven.
+(4) In this section,—
 
-<a id="DLM102319"></a>
+**former trustees** means any person who held office as a trustee under the principal Act before the commencement of this Act
 
-#### 8
+**offence** means any act or omission for which anyone can be punished under the Crimes Act 1961 or under any other enactment, whether on conviction on indictment or on summary conviction
 
-The office of trustee shall become and be vacant in each of the following cases in addition to death, that is to say, if the trustee:
+**Trust Board** has the same meaning as in section 2(1) of the principal Act.
 
-- (a) By notice in writing to the Trust Board resigns his office:
-- (b) Refuses to act further:
-- (c) Becomes of unsound mind or becomes a person subject to a property order within the meaning of the [Protection of Personal and Property Rights Act 1988](../../public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
-- (d) Becomes bankrupt or enters into a composition with or assignment for the benefit of his creditors:
-- (e) Is absent without leave from three consecutive meetings of the Trust Board.
+#### 13 Trust terms
 
-<details><summary>Amendment history</summary>
+(1) None of the amendments made by this Act have the effect of—
 
-- The words “a person subject to a property order within the meaning of the Protection of Personal and Property Rights Act 1988” in paragraph (c) were substituted, as from 1 October 1988, for the words “a protected person under the Aged and Infirm Persons Act” pursuant to section [117(3)](../../public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128108) Protection of Personal and Property Rights Act 1988 (1988 No 4). The reference in the original paragraph (c) to the “Aged and Infirm Persons Act” should have read “Aged and Infirm Persons Protection Act”.
+- (a) winding up the Trust Board:
+- (b) transferring any of the trust property.
 
-</details>
+(2) Subsection (1) is for the avoidance of doubt.
 
-<a id="DLM102321"></a>
+**Notes**
 
-#### 9
+### 1 General
 
-Upon the occurrence of a vacancy in the office of trustee the Trust Board shall at its next ensuing meeting cause a note thereof to be entered in the minute book. In like manner the Trust Board shall cause a note to be entered in the minute book of the entry into office of every new trustee.
+This is a reprint of the Eden Park Trust Act 1955. The reprint incorporates all the amendments to the Act as at 21 September 2009, as specified in the list of amendments at the end of these notes.
 
-<a id="DLM102322"></a>
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-#### 10
+### 2 Status of reprints
 
-All acts done by any meeting of the Trust Board or of a committee thereof or by any person acting as a trustee shall, notwithstanding that it be afterwards discovered that there was some defect in the appointment of any trustee or person acting as aforesaid, be as valid as if every such person had been duly appointed. In like manner all such acts as aforesaid shall not be invalidated if it be afterwards discovered that any trustee had vacated his office under the provisions of paragraph [8](#DLM102319) of this Schedule.
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-<a id="DLM102323"></a>
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-#### 11
+### 3 How reprints are prepared
 
-Except where by this Act the Trust Board is required to act by means of a special resolution, every matter shall be determined by the majority of the trustees present and voting on the question. The Chairman shall have a casting vote, whether or not he shall have previously voted on the same question. There shall be a quorum when five trustees are present at any meeting, but this provision shall not be construed as limiting the provisions of paragraph [7](#DLM102318) of this Schedule whereby a lesser number of trustees may act for the purpose of filling up vacancies.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
-<a id="DLM102324"></a>
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
-#### 12
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
 
-Where by this Act any matter is required to be dealt with by the Trust Board by special resolution, then the expression **special resolution** shall mean a resolution passed by a majority of not less than three-fourths of the members for the time being of the Trust Board at a meeting of the Trust Board of which not less than twenty-one days' notice, specifying the intention to propose the resolution as a special resolution, has been duly given. Alternatively, a special resolution may be passed, without a meeting of the Trust Board or any previous notice being required, by means of an entry in the minute book signed by at least three-fourths of the members for the time being. Any such entry may be signed on behalf of a trustee by his agent duly authorized in writing. For the purpose of this paragraph a member who is for the time being out of New Zealand shall not be counted as a member for the time being of the Trust Board. A copy of every special resolution shall be posted to each trustee by the Secretary within a reasonable time after the passing of such resolution.
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
 
-<a id="DLM102326"></a>
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
 
-#### 13
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
-The Trust Board shall hold a general meeting at least once in each year at such time and in such place in the City of Auckland or within a convenient distance therefrom as the Trust Board shall appoint. Such meeting shall be called the annual general meeting.
+### 5 List of amendments incorporated in this reprint (most recent first)
 
-<a id="DLM102327"></a>
+[Eden Park Trust Amendment Act 2009](../2009/1-eden-park-trust-amendment-act-2009.md#DLM1919700) (2009 No 1 (P))
 
-#### 14
-
-The Chairman or any two trustees may at any time summon a special meeting for any cause that seems to him or them to be sufficient.
-
-<a id="DLM102328"></a>
-
-#### 15
-
-During the continuance of the trusts set out in subsection [1](#DLM102046) of section 8 of this Act the Board of Control shall have the right on not more than four occasions in any one year to call upon the Chairman of the Trust Board or any two trustees to summon a special meeting of the Trust Board for the purpose of considering any specific matter or matters which the Board of Control may resolve should be considered by the Trust Board. Upon receipt of such a request conveyed to him or them by any authorized representative of the Board of Control, the Chairman or the two trustees, as the case may be, shall summon a special meeting of the Trust Board accordingly.
-
-<a id="DLM102329"></a>
-
-#### 16
-
-Notice in writing of every meeting, whether general, special, or adjourned, shall be delivered or sent through the post to each trustee by the Secretary or by some other person acting under the direction of the Trust Board, or, in the case of a special meeting, by or under the direction of the person or persons summoning the meeting, three clear days at least before the date of the meeting; so far, however, in the case of an adjourned meeting as the interval between the original and adjourned meetings will permit. Every notice of meeting shall state the place, day, and hour of the meeting, and every notice of a special meeting shall further state the matter to be discussed thereat. In so far as it is intended at any meeting to propose any resolution as a special resolution, then the provisions of this paragraph shall be read subject to the provisions of paragraph [12](#DLM102324) of this Schedule.
-
-<a id="DLM102330"></a>
-
-#### 17
-
-If a quorum shall not have assembled within half an hour after the time appointed for any meeting, the trustee or trustees present, or the Secretary (if no trustee be present), may adjourn the meeting. Any meeting may be adjourned by the Chairman upon the adoption of a resolution for its adjournment.
-
-<a id="DLM102331"></a>
-
-#### 18
-
-The Trustees shall from time to time appoint a Chairman, who shall preside at all meetings. In case of the absence of the Chairman from any meeting, the trustees then present shall elect a Chairman for that meeting.
-
-<a id="DLM102332"></a>
-
-#### 19
-
-Any resolution of the Trust Board may be rescinded or varied from time to time by the Trust Board at a special meeting, but a special resolution shall not be rescinded or varied except by a special resolution.
-
-<a id="DLM102333"></a>
-
-#### 20
-
-(1) A minute book shall be provided and kept by the Trust Board. Minutes of all proceedings of the Trust Board and any committee thereof shall be entered in the minute book.
-
-(2) Any such minute if purporting to be signed by the Chairman of the meeting at which the proceedings were had, or by the Chairman of the next succeeding meeting, shall be evidence of the proceedings.
-
-(3) Where minutes have been made in accordance with the provisions of this rule of the proceedings at any meeting of the Trust Board, then, until the contrary is proved, the meeting shall be deemed to have been duly held and convened and all proceedings had thereat to have been duly had.
-
-<a id="DLM102334"></a>
-
-#### 21
-
-The Trust Board shall keep full and accurate accounts of all the receipts, disbursements, assets, liabilities, and engagements of the Trust Board and shall in every year cause the same to be audited by a public accountant. During the continuance of the trusts set forth in subsection [(1)](#DLM102046) of section 8 of this Act the foregoing duty of the Trust Board shall by virtue of this Act be delegated to and carried out by the Board of Control, but the trustees and any of them shall at all reasonable times be entitled in person or by their authorized agent to access to the said accounts, and the audited accounts shall in every year be made available to the Trust Board at its annual general meeting for consideration and if thought fit for adoption by the Trust Board.
-
-<a id="DLM102335"></a>
-
-#### 22
-
-The trustees shall have and use a common seal for the affairs and business of the Trust Board, and may from time to time change, alter, or make new such seal as they may think fit. If and whenever the Board of Control acting within its powers and duties set out in Schedule [2](#DLM102070) to this Act shall enter into any transaction requiring the use of the common seal, then such seal may be affixed to all necessary documents pursuant to a resolution of the Board of Control and in the presence of not less than three members of the Board of Control. In all other cases the common seal shall not be affixed to any instrument except by the authority of a resolution of the Trust Board and in the presence of any three trustees.
-
-<a id="DLM102336"></a>
-
-#### 23
-
-Contracts on behalf of the Trust Board may be made, varied, or discharged as follows:
-
-Any contract which, if made between private persons,—
-
-Firstly, must be in writing under seal;
-
-Secondly, must be in writing signed by the parties thereto;
-
-Thirdly, may be made verbally without writing—
-
-When made on behalf of the Trust Board—
-
-In the first case, shall be in writing under the common seal of the Trust Board, attested by any three trustees, or by any three members of the Board of Control, as the case may be;
-
-In the second case, shall be in writing signed by any person in the name and on behalf of the Trust Board acting under a resolution passed at a meeting of the Trust Board, or of the Board of Control, as the case may be;
-
-In the third case, may be made verbally without writing by any person in the name and on behalf of the Trust Board acting under a resolution passed at a meeting of the Trust Board, or of the Board of Control, as the case may be.
-
-<a id="DLM102337"></a>
-
-#### 24
-
-The Trust Board shall appoint a Secretary and such other officer or officers as it from time to time thinks fit, and may pay such Secretary or other officer or officers such remuneration as it from time to time thinks fit.
-
-<a id="DLM102338"></a>
-
-### 2 Powers of the Trust Board delegated to the Board of Control during the continuance of the trusts set out in subsection [(1)](#DLM102046) of section 8 of this Act
-
-<a id="DLM102339"></a>
-
-#### 1
-
-To do all such things as may be reasonably necessary for the maintenance and upkeep of the trust property.
-
-<a id="DLM102340"></a>
-
-#### 2
-
-To invest any trust moneys not immediately required in any investment for the time being authorized by law as a trustee investment and to vary such investments or convert the same into money.
-
-<a id="DLM102341"></a>
-
-#### 3
-
-To open and operate one or more banking accounts, with power to borrow on overdraft up to a total limit of $20,000 at any one time.
-
-<details><summary>Amendment history</summary>
-
-- The expression “$2,000” was substituted, as from 10 July 1967, for the expression “£1,000” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
-- Clause 3 was amended, as from 3 December 1970, by section [5](../1970/7-eden-park-trust-amendment-act-1970.md#DLM107009) Eden Park Trust Amendment Act 1970 (1970 No 7(P)) by substituting the expression “$20,000” for the expression “$2,000”.
-
-</details>
-
-<a id="DLM102344"></a>
-
-#### 4
-
-To purchase and from time to time to sell or exchange such plant and equipment as may be reasonably necessary in connection with the maintenance and upkeep of the trust property or the management to the affairs of the trust.
-
-<a id="DLM102345"></a>
-
-#### 5
-
-To employ all such persons as may be reasonably necessary for the proper and efficient carrying out of the custody, control, and management of the trust property.
-
-<a id="DLM102346"></a>
-
-#### 6
-
-From time to time to close the whole or any part of the lands comprised in the trust property for the purpose of permitting the proper maintenance thereof or in order to enable any improvements thereto to be effected.
-
-<a id="DLM102347"></a>
-
-#### 7
-
-To enter into any contract or arrangement not inconsistent with the provisions of this Act for the use of the lands comprised in the trust property, or any part thereof, by any person, body, or organization, and to make a charge for such use.
-
-<a id="DLM102348"></a>
-
-#### 8
-
-To issue tickets entitling the holders to admission to the said lands or to any stand thereon or to any part thereof for such period and upon such terms as it thinks fit.
-
-<a id="DLM102349"></a>
-
-#### 9
-
-To charge for admission to the said lands or any part thereof or any stand thereon at such rates and upon such terms as it thinks fit.
-
-<a id="DLM102350"></a>
-
-#### 10
-
-From time to time for the protection of the turf to declare that the whole or any part of the lands comprised in the trust property is unfit for use as a sports ground, either for a stated time or until further notice, whereupon no person, body, or organization shall be entitled to use the same as a sports ground while such declaration remains operative. This power may from time to time be sub-delegated by the Board of Control to a committee comprising one or more of its own members together with such other person or persons (if any) as may be deemed expedient from time to time by the Board of Control. Any such sub-delegation shall be revocable by the Board of Control at any time.
-
-<a id="DLM102351"></a>
-
-### 3 Powers of the Trust Board which during the continuance of the trusts set forth in subsection [(1)](#DLM102046) of section 8 hereof shall be exercisable only with the consent of the Board of Control
-
-<a id="DLM102352"></a>
-
-#### 1
-
-To purchase, take on lease or under a tenancy, or otherwise acquire any additional land capable of being used in connection with the trust property.
-
-<a id="DLM102353"></a>
-
-#### 2
-
-To accept gifts of any property to be held by the Trust Board upon the trusts set forth in this Act.
-
-<a id="DLM102354"></a>
-
-#### 3
-
-To sell, lease, or let on such terms and conditions as the Trust Board thinks fit any part of the lands from time to time comprised in the trust property other than the lands described in paragraphs 1 and 2 of Schedule [1](#DLM102063) to this Act.
-
-<a id="DLM102355"></a>
-
-#### 4
-
-To make any alterations or additions to any buildings from time to time on the lands comprised in the trust property, to erect additional buildings, stands, or seating accommodation, covered or uncovered, and generally to effect such improvements to the trust property as may from time to time be considered expedient by the Trust Board.
+[Eden Park Trust Amendment Act 1970](../1970/7-eden-park-trust-amendment-act-1970.md#DLM106895) (1970 No 7 (P))
