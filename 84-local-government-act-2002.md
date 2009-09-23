@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2009-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 23 September 2009
 
 **Assent:** 24 December 2002
 
@@ -8132,6 +8132,8 @@ In deciding whether or not to constitute a community, the territorial authority 
 - (b) chairpersons of committees of local authorities:
 - (c) chairpersons and members of community boards:
 - (d) chairpersons of committees of community boards.
+- (e) chairpersons and members of local boards (as defined in [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009):
+- (f) chairpersons of committees of local boards (as defined in [section 4(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM2044916) of the Local Government (Auckland Council) Act 2009).
 
 (2) The Remuneration Authority may do 1 or more of the following things under subclause (1):
 
@@ -8154,6 +8156,13 @@ In deciding whether or not to constitute a community, the territorial authority 
 - (b) a determination made under this Act or any other Act remains in force until it is superseded by a determination made under this Act.
 
 (4) A determination by the Remuneration Authority under this clause is a regulation under the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 Part 1 clause 6(1)(e): added, on 23 September 2009, by [section 36](../2009/32-local-government-auckland-council-act-2009.md#DLM2044958) of the Local Government (Auckland Council) Act 2009 (2009 No 32).
+- Schedule 7 Part 1 clause 6(1)(f): added, on 23 September 2009, by [section 36](../2009/32-local-government-auckland-council-act-2009.md#DLM2044958) of the Local Government (Auckland Council) Act 2009 (2009 No 32).
+
+</details>
 
 <a id="DLM175654"></a>
 
@@ -14709,7 +14718,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Local Government Act 2002. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Local Government Act 2002. The reprint incorporates all the amendments to the Act as at 23 September 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -14749,6 +14758,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government (Auckland Council) Act 2009 (2009 No 32): [section 36](../2009/32-local-government-auckland-council-act-2009.md#DLM2044958)
 
 Waste Minimisation Act 2008 (2008 No 89): [sections 62](../2008/89-waste-minimisation-act-2008.md#DLM1235832), [63](../2008/89-waste-minimisation-act-2008.md#DLM1235834)
 
