@@ -9,11 +9,19 @@ assent: "2009-05-23"
 
 # Local Government (Tamaki Makaurau Reorganisation) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/13/en/2009-05-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/13/en/2009-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 23 September 2009
 
 **Assent:** 23 May 2009
 
 **Commencement:** see section 2
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+This Act is administered by the Department of Internal Affairs.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -233,6 +241,7 @@ This Act is repealed on the close of 1 November 2010.
 - (c) to report to the Minister,—
   - (i) at regular intervals, on progress in relation to the reorganisation and on the matters referred to in [clause 15](#DLM2044603) of the Schedule; and
   - (ii) at the end of the transition period, by submitting a final report on its affairs for presentation to the House of Representatives (together with the financial statements required by [section 45J](../1989/44-public-finance-act-1989.md#DLM162713) of the Public Finance Act 1989):
+- (ca) to approve a process for, and oversee, the planning and management of the integration of Auckland's water supply and wastewater services by Watercare Services Limited (acting under [section 30A](#DLM2388333)):
 - (d) to provide information to existing local government organisations and their employees in relation to the reorganisation:
 - (e) to provide information to the public of Auckland, or any section of that public, as it thinks fit, in relation to the reorganisation:
 - (f) to second employees from any existing local government organisation to the Transition Agency:
@@ -241,6 +250,7 @@ This Act is repealed on the close of 1 November 2010.
   - (ii) appointing a chief executive for an existing local authority under [section 16](#DLM2044551); and
   - (iii) appointing an interim chief executive for the Auckland Council under [section 17](#DLM2044552); and
   - (iv) assisting and supporting the interim chief executive of the Auckland Council in carrying out his or her responsibilities under [section 18](#DLM2044553) (and, in certain circumstances, carrying out those responsibilities under [section 19](#DLM2044554)); and
+  - (iva) preparing a planning document for the Auckland Council for the period 1 November 2010 to 30 June 2011 in accordance with [section 19A](#DLM2388305); and
   - (v) reviewing, under [section 20](#DLM2044555), a decision made by, or on behalf of, an existing local government organisation or any item on the agenda for a meeting of an existing local government organisation (or any committee of an existing local government organisation) to be held during the transition period; and
   - (vi) confirming a decision made by an existing local government organisation under [section 21](#DLM2044556).
 
@@ -262,6 +272,16 @@ This Act is repealed on the close of 1 November 2010.
 - (a) by the existing local government organisation; and
 - (b) on terms and conditions that are agreed between the Transition Agency, the existing local government organisation, and the employee.
 
+(5) Nothing in subsection (1)(ca) applies to stormwater drainage services.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1)(ca): inserted, on 23 September 2009, by [section 38(1)](32-local-government-auckland-council-act-2009.md#DLM2044961) of the Local Government (Auckland Council) Act 2009 (2009 No 32).
+- Section 13(1)(g)(iva): inserted, on 23 September 2009, by [section 38(2)](32-local-government-auckland-council-act-2009.md#DLM2044961) of the Local Government (Auckland Council) Act 2009 (2009 No 32).
+- Section 13(5): added, on 23 September 2009, by [section 38(3)](32-local-government-auckland-council-act-2009.md#DLM2044961) of the Local Government (Auckland Council) Act 2009 (2009 No 32).
+
+</details>
+
 <a id="DLM2044549"></a>
 
 #### 14 Appointment of electoral officer for October 2010 triennial general elections
@@ -269,6 +289,17 @@ This Act is repealed on the close of 1 November 2010.
 (1) No later than 31 October 2009, the Transition Agency must appoint an electoral officer for Auckland to exercise the powers and carry out the duties conferred on an electoral officer by the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) and any other enactment in relation to the October 2010 triennial general elections.
 
 (2) For the purposes of this section, the electoral officer must exercise those powers and carry out those duties as if [Part 2](#DLM2044539) of this Act were in force and the Auckland Council were established.
+
+(3) For the purposes of the October 2010 triennial general elections,—
+
+- (a) the elections for the Auckland Council will be held using the electoral system commonly known as First Past the Post (as defined in [section 5(1)](../2001/35-local-electoral-act-2001.md#DLM93310) of the Local Electoral Act 2001); and
+- (b) the members of the Auckland Council (other than the mayor) must be elected by the electors of each ward of Auckland (as those wards and the number of members for each ward are determined by the Local Government Commission under [section 34(1)(d)](32-local-government-auckland-council-act-2009.md#DLM2044955) of the Local Government (Auckland Council) Act 2009 and given effect to by Order in Council under [section 35](32-local-government-auckland-council-act-2009.md#DLM2044956) of that Act).
+
+<details><summary>Amendment history</summary>
+
+- Section 14(3): added, on 23 September 2009, by [section 39](32-local-government-auckland-council-act-2009.md#DLM2322355) of the Local Government (Auckland Council) Act 2009 (2009 No 32).
+
+</details>
 
 <a id="DLM2044550"></a>
 
@@ -337,6 +368,25 @@ The Transition Agency may exercise the powers of the chief executive described i
 
 - (a) with the agreement of the chief executive; or
 - (b) as the chief executive, if no person is, for the time being, appointed under [section 17](#DLM2044552).
+
+<a id="DLM2388305"></a>
+
+#### 19A Preparation of planning document
+
+(1) The Transition Agency must prepare a planning document for the Auckland Council for the period 1 November 2010 to 30 June 2011.
+
+(2) The document must be treated as satisfying [section 95](../2002/84-local-government-act-2002.md#DLM172347) of the Local Government Act 2002—
+
+- (a) as that section applies to the Auckland Council as a local authority; and
+- (b) for the 2010/2011 financial year.
+
+(3) The Transition Agency must complete the document by 31 October 2010.
+
+<details><summary>Amendment history</summary>
+
+- Section 19A: inserted, on 23 September 2009, by [section 40](32-local-government-auckland-council-act-2009.md#DLM2363310) of the Local Government (Auckland Council) Act 2009 (2009 No 32).
+
+</details>
 
 <a id="DLM2044555"></a>
 
@@ -424,10 +474,13 @@ The [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) applie
 
 (2) Any assets and liabilities of the Transition Agency remaining at the time of its dissolution become assets and liabilities of the Auckland Council.
 
-(3) To avoid doubt, [section 36](#DLM2044583) does not apply to—
+(3) *\[Repealed\]*
 
-- (a) a person appointed under [section 12(1)](#DLM2044546) (being the chief executive of the Transition Agency); or
-- (b) any staff employed by that person under [section 12(2)(d)](#DLM2044546).
+<details><summary>Amendment history</summary>
+
+- Section 27(3): repealed, on 23 September 2009, by [section 41](32-local-government-auckland-council-act-2009.md#DLM2363309) of the Local Government (Auckland Council) Act 2009 (2009 No 32).
+
+</details>
 
 <a id="DLM2044571"></a>
 
@@ -457,6 +510,71 @@ The [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) applie
 - (b) comply with any reasonable request by the Transition Agency for any information that the existing local authority holds that is relevant to the reorganisation (including personal information relating to employment matters); and
 - (c) act in accordance with [section 31](#DLM2044576).
 
+<a id="DLM2388316"></a>
+
+#### 29A Obligations of existing local authorities in relation to 2010/2011 annual plan
+
+(1) This section applies in relation to the annual plan for the financial year commencing 1 July 2010 that each existing local authority is required to prepare and adopt under [section 95](../2002/84-local-government-act-2002.md#DLM172347) of the Local Government Act 2002.
+
+(2) The annual plan is only required to cover the period from 1 July 2010 to 31 October 2010 (being the period from the commencement of the financial year until the date on which each existing local authority is dissolved under [section 35](#DLM2044581)).
+
+(3) Despite [section 95(2)](../2002/84-local-government-act-2002.md#DLM172347) of the Local Government Act 2002, the annual plan may simply be adopted by resolution of the existing local authority, but only if the plan is consistent with the financial statements and funding impact statement included in its long-term council community plan (**LTCCP**) for the 2010/2011 financial year.
+
+(4) An annual plan is not inconsistent with the financial statements and funding impact statement included in the LTCCP for the 2010/2011 financial year because—
+
+- (a) the plan applies to a 4-month period; or
+- (b) the plan reflects more accurate estimates of—
+  - (i) the costs of achieving and maintaining the levels of service provision identified in the LTCCP in respect of that year; or
+  - (ii) any other costs or expenses identified in the LTCCP in respect of that year; or
+  - (iii) any revenue or other income of the existing local authority identified in the LTCCP in respect of that year.
+
+(5) An existing local authority must consult the Transition Agency throughout the preparation of the annual plan.
+
+(6) Except to the extent that it is modified by this section, [section 95](../2002/84-local-government-act-2002.md#DLM172347) of the Local Government Act 2002 applies to the annual plan.
+
+(7) Nothing in subsection (5) limits or affects the obligations imposed on an existing local authority under [section 29](#DLM2044573) or [31](#DLM2044576).
+
+<details><summary>Amendment history</summary>
+
+- Section 29A: inserted, on 23 September 2009, by [section 42](32-local-government-auckland-council-act-2009.md#DLM2363202) of the Local Government (Auckland Council) Act 2009 (2009 No 32).
+
+</details>
+
+<a id="DLM2388318"></a>
+
+#### 29B Rates and other revenue mechanisms
+
+(1) Each existing local authority must set each rate and any other revenue mechanism provided for in the funding impact statement included in the annual plan to which [section 29A](#DLM2388316) applies for the full financial year.
+
+(2) Subsection (1) applies despite the annual plan only covering the 4-month period from 1 July 2010 to 31 October 2010.
+
+(3) In setting each rate or other revenue mechanism, an existing local authority must ensure that the rate or mechanism is set at a level sufficient to meet—
+
+- (a) the amount of funds required from the mechanism (as set out in the funding impact statement) for the 4-month period; and
+- (b) the amount of funds that would be required from the mechanism for the balance of the financial year, if the requirements identified in paragraph (a) continued for that period.
+
+<details><summary>Amendment history</summary>
+
+- Section 29B: inserted, on 23 September 2009, by [section 42](32-local-government-auckland-council-act-2009.md#DLM2363202) of the Local Government (Auckland Council) Act 2009 (2009 No 32).
+
+</details>
+
+<a id="DLM2388319"></a>
+
+#### 29C Obligations of existing local authorities in relation to 2010/2011 annual report
+
+(1) An existing local authority is not required to prepare and adopt an annual report for the 2009/2010 financial year.
+
+(2) Instead, a report for the period 1 July 2009 to 31 October 2010 must be prepared for each existing local authority, and adopted by the Auckland Council.
+
+(3) [Sections 98](../2002/84-local-government-act-2002.md#DLM172354) and [99](../2002/84-local-government-act-2002.md#DLM172355) of the Local Government Act 2002 apply, with all necessary modifications, to a report prepared and adopted under subsection (2) as if the report were an annual report.
+
+<details><summary>Amendment history</summary>
+
+- Section 29C: inserted, on 23 September 2009, by [section 42](32-local-government-auckland-council-act-2009.md#DLM2363202) of the Local Government (Auckland Council) Act 2009 (2009 No 32).
+
+</details>
+
 <a id="DLM2044574"></a>
 
 #### 30 Obligations of existing local government organisations (other than existing local authorities) during transition period
@@ -473,6 +591,29 @@ The [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) applie
 - (b) comply with any reasonable request by the Transition Agency for any information that the existing local government organisation holds that is relevant to the reorganisation (including personal information relating to employment matters).
 
 (5) In this section, **existing local government organisation** includes a council organisation (as defined in [section 6(1)(a)](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002).
+
+<a id="DLM2388333"></a>
+
+#### 30A Watercare Services to plan and manage integration of water supply and wastewater services
+
+(1) Watercare Services Limited must plan and manage the integration of water supply and wastewater services in Auckland—
+
+- (a) under the oversight of the Transition Agency; and
+- (b) in accordance with the process approved by the Transition Agency under [section 13(1)(ca)](#DLM2044548); and
+- (c) in a way that ensures that Watercare Sevices Limited becomes the provider of integrated water supply and wastewater services to Auckland.
+
+(2) For the purposes of subsection (1), Watercare Services Limited must formulate—
+
+- (a) a plan for the interim management, as from 1 November 2010, of stand-alone water and wastewater schemes within Auckland; and
+- (b) detailed proposals for the long-term management and operation of those schemes for consideration by the Auckland Council and its local boards.
+
+(3) Nothing in this section applies to stormwater drainage services.
+
+<details><summary>Amendment history</summary>
+
+- Section 30A: inserted, on 23 September 2009, by [section 43](32-local-government-auckland-council-act-2009.md#DLM2044962) of the Local Government (Auckland Council) Act 2009 (2009 No 32).
+
+</details>
 
 <a id="DLM2044576"></a>
 
@@ -787,18 +928,49 @@ Each report to the Minister under [section 13(1)(c)(i)](#DLM2044601) must includ
 
 Except as otherwise provided in this Act, the Transition Agency may regulate its own procedure.
 
-**Legislative history**
+**Notes**
 
-2009-05-13 Introduction (Bill 35–1)
+### 1 General
 
-2009-05-13 First reading
+This is a reprint of the Local Government (Tamaki Makaurau Reorganisation) Act 2009. The reprint incorporates all the amendments to the Act as at 23 September 2009, as specified in the list of amendments at the end of these notes.
 
-2009-05-13 Second reading
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-2009-05-13 Committee of the whole House
+### 2 Status of reprints
 
-2009-05-13 Third reading
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-2009-05-23 Royal assent
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
-This Act is administered by the Department of Internal Affairs.
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+Local Government (Auckland Council) Act 2009 (2009 No 32): [sections 38–43](32-local-government-auckland-council-act-2009.md#DLM2044961)
