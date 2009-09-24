@@ -9,9 +9,9 @@ assent: "1975-09-19"
 
 # Protected Objects Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/41-antiquities-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/41-antiquities-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/41-antiquities-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/41/en/2007-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/41-antiquities-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/41-antiquities-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/41-antiquities-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/41/en/2009-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2007
+**Version as at:** 24 September 2009
 
 **Assent:** 19 September 1975
 
@@ -557,9 +557,9 @@ If permission is granted by the chief executive for the export of a protected Ne
 
 #### 10 Application of Customs and Excise Act 1996
 
-(1) Subject to the provisions of this Act, any protected New Zealand object exported or attempted to be exported in breach of this Act shall be forfeited to the Crown and the provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [sections 229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [235](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [236(2) to (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [237](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act) relating to forfeited goods shall apply to any such article in the same manner as they apply to goods forfeited under the Customs and Excise Act 1996.
+(1) Subject to the provisions of this Act, any protected New Zealand object exported or attempted to be exported in breach of this Act shall be forfeited to the Crown and the provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [sections 229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [231(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [233(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [234](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [235](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md),  [235C(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [236(2) to (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [237](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act) relating to forfeited goods shall apply to any such article in the same manner as they apply to goods forfeited under the Customs and Excise Act 1996.
 
-(1A) The powers conferred on Customs officers under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [sections 229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [235](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [236(2) to (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [237](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act) apply in relation to the export of a protected New Zealand object.
+(1A) The powers conferred on Customs officers under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [sections 229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [231(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [233(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [234](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [235](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [235C(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [236(2) to (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [237](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act) apply in relation to the export of a protected New Zealand object.
 
 (1B) The forfeiture of an object under subsection (1) is not dependent on the seizure of that object.
 
@@ -569,7 +569,7 @@ provided that the chief executive may, at his or her discretion, direct that the
 
 (3) Subject to the provisions of this Act,—
 
-- (a) the provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) relating to unlawful imports (except [sections 229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [235](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [236(2) to (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [237](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act) apply to an unlawfully exported protected foreign object; and
+- (a) the provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) relating to unlawful imports (except [sections 229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [231(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [233(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [234](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [235](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [235C(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [236(2) to (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [237](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act) apply to an unlawfully exported protected foreign object; and
 - (b) that object is to be treated as a prohibited import under [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
 
 (4) If the New Zealand Customs Service seizes an unlawfully exported protected foreign object or a stolen protected foreign object, that object must be—
@@ -587,9 +587,11 @@ provided that the chief executive may, at his or her discretion, direct that the
 <details><summary>Amendment history</summary>
 
 - Section 10: substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 10(1): amended, on 24 September 2009, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 - Section 10(1): amended, on 1 November 2006, by [section 13(1)](../2006/37-protected-objects-amendment-act-2006.md#DLM376267) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 10(1): amended, on 1 November 2006, by [section 13(2)](../2006/37-protected-objects-amendment-act-2006.md#DLM376267) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 10(1A): inserted, on 1 November 2006, by [section 13(3)](../2006/37-protected-objects-amendment-act-2006.md#DLM376267) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 10(1A): amended, on 24 September 2009, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 - Section 10(1B): inserted, on 1 November 2006, by [section 13(3)](../2006/37-protected-objects-amendment-act-2006.md#DLM376267) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 10(2): amended, on 1 November 2006, by [section 13(4)(a)](../2006/37-protected-objects-amendment-act-2006.md#DLM376267) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 10(2): amended, on 1 November 2006, by [section 13(4)(b)](../2006/37-protected-objects-amendment-act-2006.md#DLM376267) of the Protected Objects Amendment Act 2006 (2006 No 37).
@@ -598,6 +600,7 @@ provided that the chief executive may, at his or her discretion, direct that the
 - Section 10(2) proviso: amended, on 1 November 2006, by [section 13(4)(a)](../2006/37-protected-objects-amendment-act-2006.md#DLM376267) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 10(2) proviso: amended, on 1 November 2006, by [section 13(4)(c)](../2006/37-protected-objects-amendment-act-2006.md#DLM376267) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 10(3): added, on 1 November 2006, by [section 13(5)](../2006/37-protected-objects-amendment-act-2006.md#DLM376267) of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 10(3)(a): amended, on 24 September 2009, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 - Section 10(4): added, on 1 November 2006, by [section 13(5)](../2006/37-protected-objects-amendment-act-2006.md#DLM376267) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 10(5): added, on 1 November 2006, by [section 13(5)](../2006/37-protected-objects-amendment-act-2006.md#DLM376267) of the Protected Objects Amendment Act 2006 (2006 No 37).
 
@@ -2171,7 +2174,7 @@ This category consists of any objects, assemblages, scientific samples, and orga
 
 ### 1 General
 
-This is a reprint of the Protected Objects Act 1975. The reprint incorporates all the amendments to the Act as at 1 May 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Protected Objects Act 1975. The reprint incorporates all the amendments to the Act as at 24 September 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2183,7 +2186,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2211,6 +2214,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Customs and Excise Amendment Act (No 3) 2008 (2008 No 68): [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md)
 
 Protected Objects Amendment Act 2006 (2006 No 37)
 
