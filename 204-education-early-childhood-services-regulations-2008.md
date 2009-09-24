@@ -10,9 +10,9 @@ gazetted: "2008-07-10"
 
 # Education (Early Childhood Services) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2009-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2009-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2009
+**Version as at:** 24 September 2009
 
 Anand Satyanand, Governor-General
 
@@ -524,9 +524,19 @@ Every licence must be—
 
 <a id="DLM1412586"></a>
 
-#### 25 Fees
+#### 25 Licensing fee
 
-The Secretary may not issue any licence unless the service provider has paid the Secretary the prescribed fee (if any).
+(1) The Secretary must not issue a licence unless the service provider has paid the Secretary a fee of $2,756.25.
+
+(2) The fee is inclusive of goods and services tax.
+
+(3) Subclause (1) does not apply to the issue of a licence in respect of a service at a time when it has (by virtue of [section 319K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [319L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act) continuously been deemed to be licensed as an early childhood service since immediately before the commencement of these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25: substituted, on 24 September 2009, by [regulation 4(1)](../2009/231-education-early-childhood-services-amendment-regulations-no-2-2009.md#DLM2284419) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2009 (SR 2009/231).
+
+</details>
 
 <a id="DLM1412587"></a>
 
@@ -831,8 +841,8 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 <details><summary>Amendment history</summary>
 
-- Regulation 41(1) : amended, on 1 February 2009, by [regulation 19(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808322) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
-- Regulation 41(4) : amended, on 1 February 2009, by [regulation 19(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808322) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Regulation 41(1): amended, on 1 February 2009, by [regulation 19(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808322) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Regulation 41(4): amended, on 1 February 2009, by [regulation 19(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808322) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 
 </details>
 
@@ -915,6 +925,31 @@ This subpart applies to each licensed service provider.
 <details><summary>Amendment history</summary>
 
 - Regulation 44(4) **excluded service** paragraph (b): revoked, on 1 February 2009, by [regulation 22](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808325) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+
+</details>
+
+<a id="DLM2384504"></a>
+
+#### 44A Spare capacity for children under 2 can in certain cases be set off against number of children 2 or over in determination of adult-child ratios
+
+(1) In subclause (2),—
+
+**service affected** means a licensed early childhood education and care centre, or licensed hospital-based education and care service, attended by 3 or more children, of whom at least 1 is under 2 years old and at least 1 is 2 years old or older
+
+**spare under-2 capacity**, in relation to a service affected where the number of children under 2 years old attending is not a threshold number, means the difference between the number attending and the nearest higher number that is a threshold number
+
+**threshold number** means 5, 10, 15, 20, or 25.
+
+(2) For the purposes of [regulation 44(1)(b)](#DLM1412611), a licensed service provider to which regulation 44 applies that does not otherwise comply with the applicable minimum staffing requirements of [Schedule 2](#DLM1412637) in relation to a service affected must be treated as complying with those requirements in relation to the service if—
+
+- (a) the number of children under 2 years old attending the service is not a threshold number; and
+- (b) the staffing is equal to or greater than the sum of—
+  - (i) the applicable minimum staffing requirement for the number of children under 2 years old attending the service; and
+  - (ii) the applicable minimum staffing requirement for the number of children 2 years old and over who would be attending the service if the number actually attending were reduced by the service's spare under-2 capacity.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44A: inserted, on 24 September 2009, by [regulation 5](../2009/231-education-early-childhood-services-amendment-regulations-no-2-2009.md#DLM2284428) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2009 (SR 2009/231).
 
 </details>
 
@@ -1125,7 +1160,7 @@ In determining whether the premises and facilities standard set out in [regulati
 - (a) the person is excluded from coming into contact with the children participating in the service or, as the case requires, the children being educated by the educator; and
 - (b) if satisfied that it is necessary to do so to ensure that no child becomes ill, ensure that the person is excluded from the service and does not enter or remain in any premises where the service is provided while it is being provided or, as the case requires, is excluded from the home and does not enter it or remain in it while the educator is providing education and care.
 
-(3) This regulation does not apply in respect of a licensed hospital-based education and care service to which the Health and Disability Services (Safety) Act 2001 applies.
+(3) This regulation does not apply in respect of a licensed hospital-based education and care service to which the [Health and Disability Services (Safety) Act 2001](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM119974) applies.
 
 <a id="DLM1412633"></a>
 
@@ -1161,7 +1196,7 @@ The service provider for a licensed hospital-based education and care service mu
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 All services: amended, on 1 February 2009, by [regulation 26](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808330) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Schedule 1: amended, on 1 February 2009, by [regulation 26](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808330) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 
 </details>
 
@@ -1211,8 +1246,7 @@ The service provider for a licensed hospital-based education and care service mu
 |  |  |
 | --- | --- |
 | **Who counts as adult or child when applying ratios** |  |
-| 1 | In the case of a service other than a home-based service, a person must be 17 years or older and involved in duties other than food preparation and serving, administrative duties, and maintenance to count as an adult. |
-| 1A | For a home-based education and care service, a person must be 20 years or older and involved in duties other than food preparation and serving, administrative duties, and maintenance to count as an adult. |
+| 1 | For every service, a person must be 17 years or older and involved in duties other than food preparation and serving, administrative duties, and maintenance to count as an adult. |
 | 2 | However, in every service (except a home-based education and care service), a person does not count as an adult, while at lunch, or while having a break, or during non-contact times. |
 | 3 | For every service (except a home-based education and care service), a person present aged under 6 years counts as a child. |
 | 4 | For a home-based education and care service, a person present aged under 6 years counts as a child unless the person is enrolled at school and is the child of an educator providing education and care at the home. |
@@ -1220,14 +1254,18 @@ The service provider for a licensed hospital-based education and care service mu
 |  |  |
 | **Adult-to-child ratios are subject to exceptions** |  |
 | The adult-to-child ratios described in this schedule are subject to special rules about siblings set out in regulation 54(4). |  |
+|  |  |
+| **Spare capacity for children under 2 can be set off against number of children 2 or over in some circumstances** |  |
+| Regulation 44A allows some mixed-age early childhood education and care centres and hospital-based services to take spare capacity for children under 2 into account in determining the staffing required for children aged 2 or over. |  |
+|  |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 heading: amended, on 1 February 2009, by [regulation 27(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808331) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
-- Schedule 2 first column heading: amended, on 1 February 2009, by [regulation 27(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808331) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
-- Schedule 2 **Limited attendance conditions centres: ratios for all ages**: revoked, on 1 February 2009, by [regulation 27(3)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808331) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
-- Schedule 2 **Who counts as adult or child when applying ratios** item 1: substituted, on 1 February 2009, by [regulation 27(4)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808331) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
-- Schedule 2 **Who counts as adult or child when applying ratios** item 1A: inserted, on 1 February 2009, by [regulation 27(4)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808331) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Schedule 2: amended, on 24 September 2009, by [regulation 6(1)](../2009/231-education-early-childhood-services-amendment-regulations-no-2-2009.md#DLM2284414) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2009 (SR 2009/231).
+- Schedule 2: amended, on 24 September 2009, by [regulation 6(2)](../2009/231-education-early-childhood-services-amendment-regulations-no-2-2009.md#DLM2284414) of the Education (Early Childhood Services) Amendment Regulations (No 2) 2009 (SR 2009/231).
+- Schedule 2: amended, on 1 February 2009, by [regulation 27(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808331) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Schedule 2: amended, on 1 February 2009, by [regulation 27(3)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808331) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 
 </details>
 
@@ -1257,13 +1295,14 @@ The service provider for a licensed hospital-based education and care service mu
 | The service-size rules in this schedule must be read in conjunction with the more detailed rules set out in— |  |
 | • | regulation 23 (which deals with children of mixed ages in the same centre or hospital-based education and care service); and |
 | • | regulations 26(1)(d) and (e) and 27(1)(d) and (e) (which deal with licensing requirements for centres and hospital-based education and care services in relation to children under 2 years and children 2 years and over). |
+|  |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 heading: amended, on 1 February 2009, by [regulation 28(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808332) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
-- Schedule 3 Early childhood education and care centre: amended, on 1 February 2009, by [regulation 28(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808332) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
-- Schedule 3 Limited attendance centre: revoked, on 1 February 2009, by [regulation 28(3)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808332) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
-- Schedule 3 Home-based education and care service: amended, on 1 February 2009, by [regulation 28(4)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808332) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Schedule 3: amended, on 1 February 2009, by [regulation 28(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808332) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Schedule 3: amended, on 1 February 2009, by [regulation 28(3)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808332) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Schedule 3: amended, on 1 February 2009, by [regulation 28(4)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808332) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 
 </details>
 
@@ -1284,12 +1323,13 @@ The service provider for a licensed hospital-based education and care service mu
 | --- |
 | **What is indoor activity space** |
 | Indoor space for all services is calculated by excluding the space occupied by all fittings, fixed equipment, and stored goods and excludes passage ways, toilet facilities, staff rooms, specific sleeping areas for children under 2 years of age, and other areas not available for play. |
+|  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 4 heading: amended, on 1 February 2009, by [regulation 29(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808333) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
-- Schedule 4 Early childhood education and care centre: amended, on 1 February 2009, by [regulation 29(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808333) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
-- Schedule 4 Limited attendance centre: revoked, on 1 February 2009, by [regulation 29(3)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808333) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Schedule 4: amended, on 1 February 2009, by [regulation 29(2)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808333) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
+- Schedule 4: amended, on 1 February 2009, by [regulation 29(3)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808333) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 
 </details>
 
@@ -1299,11 +1339,55 @@ Issued under the authority of the Acts and Regulations Publication Act 1989.
 
 Date of notification in *Gazette*: 10 July 2008.
 
+**Education (Early Childhood Services) Amendment Regulations 2009**
+
+Anand Satyanand, Governor-General
+
+**Order in Council**
+
+At Wellington this 26th day of January 2009
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to section 317 of the Education Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+
+**Regulations**
+
+<a id="DLM3457301"></a>
+
+#### 1 Title
+
+These regulations are the [Education (Early Childhood Services) Amendment Regulations 2009](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808300).
+
+<a id="DLM3457302"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 1 February 2009.
+
+<a id="DLM3457303"></a>
+
+#### 3 Principal regulations amended
+
+These regulations amend the Education (Early Childhood Services) Regulations 2008.
+
+<a id="DLM3457307"></a>
+
+#### 8 Regulation 14 revoked
+
+(1) *Amendment(s) incorporated in the regulations*.
+
+(2) The specification of a date of expiry in any full licence granted before the commencement of these regulations is of no effect.
+
+Rebecca Kitteridge,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 29 January 2009.
+
 **Notes**
 
 ### 1 General
 
-This is a reprint of the Education (Early Childhood Services) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 February 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Education (Early Childhood Services) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 24 September 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -1315,7 +1399,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -1343,5 +1427,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Education (Early Childhood Services) Amendment Regulations (No 2) 2009](../2009/231-education-early-childhood-services-amendment-regulations-no-2-2009.md#DLM2284419) (SR 2009/231)
 
 [Education (Early Childhood Services) Amendment Regulations 2009](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808300) (SR 2009/5)
