@@ -10,9 +10,9 @@ gazetted: "2003-12-18"
 
 # Misuse of Drugs (Prohibition of Cannabis Utensils and Methamphetamine Utensils) Notice 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/398-misuse-of-drugs-prohibition-of-cannabis-utensils-and-methamphetamine-utensils.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/398-misuse-of-drugs-prohibition-of-cannabis-utensils-and-methamphetamine-utensils.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/398-misuse-of-drugs-prohibition-of-cannabis-utensils-and-methamphetamine-utensils.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/398/en/2003-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/398-misuse-of-drugs-prohibition-of-cannabis-utensils-and-methamphetamine-utensils.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/398-misuse-of-drugs-prohibition-of-cannabis-utensils-and-methamphetamine-utensils.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/398-misuse-of-drugs-prohibition-of-cannabis-utensils-and-methamphetamine-utensils.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/398/en/2009-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2003
+**Version as at:** 24 September 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -88,10 +88,16 @@ In this notice, unless the context otherwise requires,—
 
 **prohibited goods power, function, or duty** means a power, function, or duty conferred or imposed by the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and that may be exercised or performed in respect of prohibited goods, for example,—
 
-- (a) the power under [section 235](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act to waive forfeiture of goods, and to direct their return; and
+- (a) the power under [section 233(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act to grant relief in respect of seized goods; and
 - (b) the power under [section 236(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act to order restoration of goods forfeited to the person from whom the goods were seized
 
 **supply**, in relation to utensils that are prohibited goods because of [section 54(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, does not include the actual or purported exercise or performance, in respect of those utensils, of a prohibited goods power, function, or duty.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 **prohibited goods power, function, or duty** paragraph (a): substituted, on 24 September 2009, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+
+</details>
 
 <a id="DLM239631"></a>
 
@@ -121,48 +127,6 @@ Dated at Wellington this 16th day of December 2003.
 
 Jim Anderton,<br>for Minister of Health.
 
-<a id="DLM239635"></a>
-
-## Explanatory note
-
-*This note is not part of the notice, but is intended to indicate its general effect.*
-
-This notice, which comes into force on 15 January 2004,—
-
-- continues prohibitions (introduced in 2000) on the importation and supply of cannabis utensils; and
-- introduces prohibitions on the importation and supply of methamphetamine utensils.
-
-Importation or supply of those kinds of utensils contrary to this notice is an offence against the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436100) (*see* [section 22(3) to (5)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436453) of that Act). Another effect of this notice is that those utensils are prohibited imports under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md). However, the prohibition on supply does not prevent the exercise or performance, in respect of those utensils, of prohibited goods powers, functions, or duties under that Act.
-
-A cannabis utensil is any of the following utensils that may be used for administering cannabis, and that has a prohibited feature:
-
-- a bong:
-- a hash pipe:
-- a head pipe:
-- a hubble-bubble:
-- a hookah:
-- a roach clip with a pincer or tweezer action:
-- a water pipe.
-
-A cannabis utensil (other than a roach clip) has a prohibited feature if it has any of the following features:
-
-- more than 2 holes:
-- more than 1 inhalation hose (breathing port):
-- provision for cooling smoke by drawing the smoke through water:
-- a metal or ceramic bowl:
-- an insertion placed in a bowl, which is an insertion that is a gauze, a wire mesh screen, or an insertion made of material that is not designed or intended to be burnt or dissolved in the bowl.
-
-A roach clip with a pincer or tweezer action has a prohibited feature if it depicts cannabis fruit, cannabis seed, or any part of the cannabis plant, or a depiction that could reasonably be taken to be a depiction of cannabis fruit, cannabis seed, or any part of the cannabis plant.
-
-A methamphetamine utensil means a pipe that may be used for administering methamphetamine (common names for which include crystal meth, glass, ice, P, or pure), and that has the following features:
-
-- a bowl all of which or the base of which is made of glass, metal, ceramic, or another flameproof and heat-conducting material; and
-- a stem leading directly off the bowl and ending with a mouthpiece; and
-- no insertion (of gauze, wire mesh screen, or of another material that is not designed or intended to be burnt or dissolved) between the bowl and stem; and
-- a hole either at the top of the bowl or on the stem.
-
-However, a pipe manufactured for use as a pipe to smoke tobacco is not a methamphetamine utensil.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 18 December 2003.
@@ -171,7 +135,7 @@ Date of notification in *Gazette*: 18 December 2003.
 
 ### 1 General
 
-This is a reprint of the Misuse of Drugs (Prohibition of Cannabis Utensils and Methamphetamine Utensils) Notice 2003. The reprint incorporates all the amendments to the notice as at 19 December 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Misuse of Drugs (Prohibition of Cannabis Utensils and Methamphetamine Utensils) Notice 2003. The reprint incorporates all the amendments to the notice as at 24 September 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -183,11 +147,11 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
-[section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
 
 A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
 
@@ -211,3 +175,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Customs and Excise Amendment Act (No 3) 2008 (2008 No 68): [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md)
