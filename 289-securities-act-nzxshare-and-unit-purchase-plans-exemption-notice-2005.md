@@ -10,9 +10,9 @@ gazetted: "2005-11-03"
 
 # Securities Act (NZX—Share and Unit Purchase Plans) Exemption Notice 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/289-securities-act-nzxshare-and-unit-purchase-plans-exemption-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/289-securities-act-nzxshare-and-unit-purchase-plans-exemption-notice-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/289-securities-act-nzxshare-and-unit-purchase-plans-exemption-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/289/en/2005-11-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/289-securities-act-nzxshare-and-unit-purchase-plans-exemption-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/289-securities-act-nzxshare-and-unit-purchase-plans-exemption-notice-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/289-securities-act-nzxshare-and-unit-purchase-plans-exemption-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/289/en/2009-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 November 2005
+**Version as at:** 25 September 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -68,6 +68,8 @@ This notice expires on the close of 31 October 2010.
 - (a) a person that is listed on a securities market operated by NZX; or
 - (b) the manager of a unit trust that is listed on a securities market operated by NZX
 
+**private placement** means the placement of securities of the same class as the specified securities to persons who are not members of the public in terms of [section 3(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act
+
 **Regulations** means the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
 
 **share purchase plan** means a share purchase plan that complies with [clause 5](#DLM355775)
@@ -87,6 +89,12 @@ This notice expires on the close of 31 October 2010.
 
 (2) Any term or expression that is defined in the Act or the Regulations and used, but not defined, in this notice has the same meaning as in the Act or the Regulations.
 
+<details><summary>Amendment history</summary>
+
+- Clause 4(1) **private placement**: inserted, on 25 September 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/267-securities-act-nzxshare-and-unit-purchase-plans-exemption-amendment-notice-2009.md) of the Securities Act (NZX—Share and Unit Purchase Plans) Exemption Amendment Notice 2009 (SR 2009/267).
+
+</details>
+
 <a id="DLM355775"></a>
 
 #### 5 Requirements for share purchase plan and unit purchase plan
@@ -99,29 +107,53 @@ This notice expires on the close of 31 October 2010.
 - (d) the specified securities issued under the share purchase plan or the unit purchase plan to security holders of the same class must enjoy the same rights—
   - (i) as each other; and
   - (ii) as the securities that qualify a security holder to subscribe for the specified securities; and
-- (e) the subscription price must be less than the average end of day market price of securities of the same class as the specified securities during a period specified in the share purchase plan or the unit purchase plan that falls within the period of 30 days immediately before either—
-  - (i) the date of the offer to subscribe for the specified securities; or
-  - (ii) the date of the issue of the specified securities; and
+- (e) the subscription price must be equal to or less than the lower of the following:
+  - (i) the average end of day market price of securities of the same class as the specified securities during a period specified in the share purchase plan or the unit purchase plan that falls within the period of 30 days immediately before either—
+    - (A) the date of the offer to subscribe for the specified securities; or
+    - (B) the date of the issue of the specified securities:
+  - (ii) the lowest price paid by investors in a private placement (if the offer under the share purchase plan or the unit purchase plan is made at the same time as, or within 30 days after, a private placement); and
 - (f) the subscription price must be fixed before allotment of the specified securities; and
 - (g) the subscription price must be disclosed in accordance with [clause 7(2)](#DLM355777) before allotment of the specified securities; and
-- (h) in any 12-month period, the total issue price of the specified securities issued to a security holder must not be more than $5,000.
+- (h) in any 12-month period, the total issue price of the specified securities issued to a security holder must not be more than  $15,000.
 
-(2) Despite subclause (1)(h), the NZX issuer may issue to a custodian in any 12-month period specified securities the total issue price of which is more than $5,000 if—
+(2) Despite subclause (1)(h), the NZX issuer may issue to a custodian in any 12-month period specified securities the total issue price of which is more than $15,000 if—
 
 - (a) the custodian certifies the following in writing to the NZX issuer:
   - (i) that the custodian holds securities of the same class as the specified securities directly or indirectly as a custodian for beneficial owners; and
   - (ii) the number of those beneficial owners; and
   - (iii) in respect of each of the beneficial owners, how many specified securities the beneficial owner, or its agent, has instructed the custodian to accept on behalf of that beneficial owner; and
-  - (iv) that the custodian undertakes not to accept on behalf of any of those beneficial owners for which it acts directly or indirectly as a custodian, in any 12-month period, specified securities in any one NZX issuer, the total issue price of which is more than $5,000; and
-- (b) the NZX issuer is reasonably satisfied that in any 12-month period the total issue price of the specified securities issued to any beneficial owner is not more than $5,000, whether those specified securities are issued—
+  - (iv) that the custodian undertakes not to accept on behalf of any of those beneficial owners for which it acts directly or indirectly as a custodian, in any 12-month period, specified securities in any one NZX issuer, the total issue price of which is more than $15,000; and
+- (b) the NZX issuer is reasonably satisfied that in any 12-month period the total issue price of the specified securities issued to any beneficial owner is not more than $15,000, whether those specified securities are issued—
   - (i) through any custodian; or
   - (ii) if the beneficial owner is also a security holder, in their own right as a security holder.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(1)(e): substituted, on 25 September 2009, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/267-securities-act-nzxshare-and-unit-purchase-plans-exemption-amendment-notice-2009.md) of the Securities Act (NZX—Share and Unit Purchase Plans) Exemption Amendment Notice 2009 (SR 2009/267).
+- Clause 5(1)(h): amended, on 25 September 2009, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/267-securities-act-nzxshare-and-unit-purchase-plans-exemption-amendment-notice-2009.md) of the Securities Act (NZX—Share and Unit Purchase Plans) Exemption Amendment Notice 2009 (SR 2009/267).
+- Clause 5(2): amended, on 25 September 2009, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/267-securities-act-nzxshare-and-unit-purchase-plans-exemption-amendment-notice-2009.md) of the Securities Act (NZX—Share and Unit Purchase Plans) Exemption Amendment Notice 2009 (SR 2009/267).
+- Clause 5(2)(a)(iv): amended, on 25 September 2009, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/267-securities-act-nzxshare-and-unit-purchase-plans-exemption-amendment-notice-2009.md) of the Securities Act (NZX—Share and Unit Purchase Plans) Exemption Amendment Notice 2009 (SR 2009/267).
+- Clause 5(2)(b): amended, on 25 September 2009, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/267-securities-act-nzxshare-and-unit-purchase-plans-exemption-amendment-notice-2009.md) of the Securities Act (NZX—Share and Unit Purchase Plans) Exemption Amendment Notice 2009 (SR 2009/267).
+
+</details>
 
 <a id="DLM355776"></a>
 
 #### 6 Exemption from sections 37 and 37A of Act and Regulations (except regulation 8)
 
 Every NZX issuer and every person acting on its behalf are exempted from [sections 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and the Regulations (except [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)) in respect of the specified securities.
+
+<a id="DLM2393811"></a>
+
+#### 6A Exemptions do not apply if any securities of NZX issuer have been suspended for 5 trading days or more within previous 12 months
+
+[Clause 6](#DLM355776) does not apply in respect of any securities of a NZX issuer if, at any time within the 12-month period before the offer is first made under the share purchase plan or the unit purchase plan, trading in any securities of the NZX issuer on a securities market operated by NZX has been suspended for a total period of 5 trading days or more (whether the trading has been suspended on 1 or more occasions).
+
+<details><summary>Amendment history</summary>
+
+- Clause 6A: inserted, on 25 September 2009, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/267-securities-act-nzxshare-and-unit-purchase-plans-exemption-amendment-notice-2009.md) of the Securities Act (NZX—Share and Unit Purchase Plans) Exemption Amendment Notice 2009 (SR 2009/267).
+
+</details>
 
 <a id="DLM355777"></a>
 
@@ -185,7 +217,7 @@ Date of notification in *Gazette*: 3 November 2005.
 
 ### 1 General
 
-This is a reprint of the Securities Act (NZX—Share and Unit Purchase Plans) Exemption Notice 2005. The reprint incorporates all the amendments to the notice as at 4 November 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Act (NZX—Share and Unit Purchase Plans) Exemption Notice 2005. The reprint incorporates all the amendments to the notice as at 25 September 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -197,7 +229,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -225,3 +257,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Securities Act (NZX—Share and Unit Purchase Plans) Exemption Amendment Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/267-securities-act-nzxshare-and-unit-purchase-plans-exemption-amendment-notice-2009.md) (SR 2009/267)
