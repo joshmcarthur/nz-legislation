@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2008-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2009-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 September 2008
+**Version as at:** 30 September 2009
 
 **Assent:** 28 September 1993
 
@@ -13472,7 +13472,7 @@ Schedule 49 of the Income Tax Act 2007 (2007 No 97) says to amend sch 7 clause 5
 
 #### 3 Provisions concerning preferential payments to employees
 
-(1) The total sum to which priority is to be given under any, or all, of paragraphs (a) to (e) of [clause 1(2)](#DLM323546) must not, in the case of any one employee, exceed $16,420 or any greater amount that is prescribed under subclause (2) at the commencement of the liquidation.
+(1) The total sum to which priority is to be given under any, or all, of paragraphs (a) to (e) of [clause 1(2)](#DLM323546) must not, in the case of any one employee, exceed $18,700 or any greater amount that is prescribed under subclause (2) at the commencement of the liquidation.
 
 (2) The sum stated in subclause (1) must be adjusted as follows:
 
@@ -13491,6 +13491,12 @@ Schedule 49 of the Income Tax Act 2007 (2007 No 97) says to amend sch 7 clause 5
 - (a) remuneration in respect of a period of holiday or of absence from work through sickness or other good cause is to be treated as wages in respect of services rendered to the company during that period:
 - (b) **employee** means any person of any age employed by an employer to do any work for hire or reward under a contract of service (including a homeworker as defined in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000); but does not include a person who is, or was at any time during the 12 months before the commencement of the liquidation, a director of the company in liquidation, or a nominee or relative of, or a trustee for, a director of the company:
 - (c) **holiday pay**, in relation to a person, means all sums payable to that person by the company under [subpart 1](../2003/129-holidays-act-2003.md#DLM236870) of Part 2 of the Holidays Act 2003, and includes all sums that by or under any other enactment or any award, agreement, or contract of service are payable to that person by the company as holiday pay.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 3(1): amended, on 30 September 2009, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/227-companies-maximum-priority-amount-order-2009.md) of the Companies (Maximum Priority Amount) Order 2009 (SR 2009/227).
+
+</details>
 
 <a id="DLM323555"></a>
 
@@ -13583,7 +13589,7 @@ Sections [341(2)](#DLM322877), [342(1)](#DLM322879)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 9 heading: amended on24 July 2008 by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
+- Schedule 9 heading: amended, on 24 July 2008, by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
 
 </details>
 
@@ -13685,13 +13691,15 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 ### 1 General
 
-This is an eprint of the Companies Act 1993. It incorporates all the amendments to the Companies Act 1993 as at 17 September 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Companies Act 1993. It incorporates all the amendments to the Act as at 30 September 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
 This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Companies (Maximum Priority Amount) Order 2009 (SR 2009/227): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/227-companies-maximum-priority-amount-order-2009.md)
 
 [Companies (Minority Buy-out Rights) Amendment Act 2008](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1036513) (2008 No 69)
 
