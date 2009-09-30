@@ -10,9 +10,9 @@ gazetted: "2003-09-25"
 
 # Fisheries (Interim and Annual Deemed Values) Notice 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/269/en/2009-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/269/en/2009-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2009
+**Version as at:** 30 September 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
@@ -89,8 +89,8 @@ The interim deemed values to be demanded by the chief executive under [section 7
 Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by the chief executive under [section 76(2A) and (2B)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396546) of the Act for the stocks specified in the first column of [Schedule 1](#DLM215032) are,—
 
 - (a) the amounts per kilogram specified in the third column of [Schedule 1](#DLM215032) in the case of the following stocks:
-  - (i) all stocks of anchovy, blue shark, cardinal fish, frostfish, garfish, ghost shark, green-lipped mussel, knobbed whelk, leatherjacket, lookdown dory, mako shark, moonfish, paddle crab, pale ghost shark, parore, pilchard, porae, porbeagle shark, prawn killer, Ray's bream, ribaldo, rough skate, ruby fish, sea perch, smooth skate, spiny dogfish, sprat, swordfish, trumpeter, and yellow-eyed mullet:
-  - (ii) the individual stocks ELE3, ELE5, SCH2, STA1, STA2, WWA1, WWA2, WWA5B, WWA8, WWA9, and WWA10:
+  - (i) all stocks of blue shark, cardinal fish, frostfish, garfish, green-lipped mussel (except GLM9), knobbed whelk, leatherjacket, lookdown dory, mako shark, moonfish, paddle crab, pale ghost shark, parore, porae, porbeagle shark, prawn killer, Ray's bream, ruby fish, spiny dogfish, swordfish, trumpeter, and yellow-eyed mullet:
+  - (ii) the individual stocks RIB8, RIB9, RSK8, SPE1, SPE5, SPE6, SPE8, SPE9, SPE10, SSK8, WWA1, WWA2, WWA8, WWA9, and WWA10:
 - (ab) in the case of stocks specified in [Schedule 1A](#DLM1041402), the amounts per kilogram specified for those stocks in the third column of that schedule for the appropriate level of catch specified in the second column of that schedule:
 - (b) in the case of all other stocks,—
   - (i) for so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 20%, the amounts per kilogram specified for those stocks in the third column of [Schedule 1](#DLM215032) (the **basic annual deemed value**):
@@ -103,6 +103,14 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 <details><summary>Amendment history</summary>
 
 - Clause 6(a): substituted, on 30 September 2007, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007 (SR 2007/282).
+- Clause 6(a)(i): amended, on 30 September 2009, by [clause 5(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2009 (SR 2009/276).
+- Clause 6(a)(i): amended, on 30 September 2009, by [clause 5(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2009 (SR 2009/276).
+- Clause 6(a)(i): amended, on 30 September 2009, by [clause 5(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2009 (SR 2009/276).
+- Clause 6(a)(i): amended, on 30 September 2009, by [clause 5(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2009 (SR 2009/276).
+- Clause 6(a)(i): amended, on 30 September 2009, by [clause 5(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2009 (SR 2009/276).
+- Clause 6(a)(i): amended, on 30 September 2009, by [clause 5(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2009 (SR 2009/276).
+- Clause 6(a)(i): amended, on 30 September 2009, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2009 (SR 2009/276).
+- Clause 6(a)(ii): substituted, on 30 September 2009, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2009 (SR 2009/276).
 - Clause 6(ab): inserted, on 30 September 2007, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007 (SR 2007/282).
 
 </details>
@@ -114,6 +122,14 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 (1) Despite [clauses 5](#DLM215012) and [6](#DLM215013), the interim deemed values and basic annual deemed values specified for the stocks listed in the first column of [Schedule 2](#DLM215048) apply in respect of fish, aquatic life, and seaweed landed in the Chatham Islands and received by a licensed fish receiver located on the Chatham Islands.
 
 (2) Except in the case of sea perch and trumpeter, [clause 6(b)](#DLM215013) applies to stocks landed in and received by a licensed fish receiver located in the Chatham Islands as if references in that clause to [Schedule 1](#DLM215032) were references to [Schedule 2](#DLM215048).
+
+(3) [Clause 6(ab)](#DLM215013) does not apply to stocks landed in and received by a licensed fish receiver located in the Chatham Islands.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7(3): added, on 30 September 2009, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2009 (SR 2009/276).
+
+</details>
 
 <a id="DLM215022"></a>
 
@@ -186,19 +202,19 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 | BAR1 | 0.12 | 0.25 |
 | BAR4 | 0.12 | 0.25 |
 | BAR5 | 0.12 | 0.25 |
-| BAR7 | 0.12 | 0.25 |
-| BAR10 | 0.10 | 0.19 |
+| BAR7 | 0.12 | 0.24 |
+| BAR10 | 0.12 | 0.25 |
 | BCO1 | 0.67 | 1.34 |
 | BCO2 | 0.90 | 1.79 |
 | BCO3 | 2.50 | 3.75 |
-| BCO4 | 0.67 | 1.34 |
-| BCO5 | 0.75 | 1.50 |
+| BCO4 | 2.50 | 3.75 |
+| BCO5 | 1.00 | 2.00 |
 | BCO7 | 0.67 | 1.34 |
 | BCO8 | 0.96 | 1.91 |
-| BCO10 | 0.67 | 1.34 |
+| BCO10 | 0.90 | 1.79 |
 | BIG1 | 7.57 | 15.14 |
 | BNS1 | 1.50 | 3.00 |
-| BNS2 | 1.50 | 3.00 |
+| BNS2 | 2.00 | 4.00 |
 | BNS3 | 1.50 | 3.00 |
 | BNS7 | 1.50 | 3.00 |
 | BNS8 | 1.50 | 3.00 |
@@ -217,7 +233,7 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 | BYX3 | 0.75 | 1.50 |
 | BYX7 | 0.88 | 1.76 |
 | BYX8 | 0.63 | 1.25 |
-| BYX10 | 0.77 | 1.53 |
+| BYX10 | 0.83 | 1.66 |
 | CDL1 | 0.15 | 0.30 |
 | CDL2 | 0.15 | 0.30 |
 | CDL3 | 0.15 | 0.30 |
@@ -253,9 +269,9 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 | ELE1 | 0.24 | 0.48 |
 | ELE2 | 0.84 | 1.67 |
 | ELE3 | 1.21 | 1.41 |
-| ELE5 | 0.79 | 0.99 |
+| ELE5 | 1.10 | 1.30 |
 | ELE7 | 0.58 | 1.16 |
-| ELE10 | 0.24 | 0.48 |
+| ELE10 | 0.84 | 1.67 |
 | EMA1 | 0.13 | 0.26 |
 | EMA2 | 0.13 | 0.26 |
 | EMA3 | 0.13 | 0.26 |
@@ -275,7 +291,7 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 | FRO7 | 0.08 | 0.15 |
 | FRO8 | 0.08 | 0.15 |
 | FRO9 | 0.08 | 0.15 |
-| FRO10 | 0.08 | 0.15 |
+| FRO10 | 0.13 | 0.26 |
 | GAR1 | 0.90 | 1.80 |
 | GAR2 | 0.90 | 1.80 |
 | GAR3 | 0.90 | 1.80 |
@@ -289,7 +305,7 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 | GLM7A | 0.06 | 0.12 |
 | GLM7B | 0.06 | 0.12 |
 | GLM8 | 0.06 | 0.12 |
-| GLM9 | 1.31 | 2.61 |
+| GLM9 | 3.00 | 6.00 |
 | GLM10 | 0.06 | 0.12 |
 | GMU1 | 0.61 | 1.21 |
 | GMU2 | 0.61 | 1.21 |
@@ -298,29 +314,29 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 | GMU10 | 0.61 | 1.21 |
 | GSH1 | 0.22 | 0.43 |
 | GSH2 | 0.19 | 0.37 |
-| GSH3 | 0.03 | 0.05 |
+| GSH3 | 0.08 | 0.15 |
 | GSH4 | 0.17 | 0.34 |
 | GSH5 | 0.17 | 0.34 |
-| GSH6 | 0.04 | 0.08 |
+| GSH6 | 0.08 | 0.15 |
 | GSH7 | 0.17 | 0.34 |
 | GSH8 | 0.20 | 0.39 |
 | GSH9 | 0.20 | 0.39 |
-| GSH10 | 0.05 | 0.09 |
-| GSP1 | 0.03 | 0.05 |
-| GSP5 | 0.03 | 0.05 |
+| GSH10 | 0.22 | 0.43 |
+| GSP1 | 0.08 | 0.15 |
+| GSP5 | 0.08 | 0.15 |
 | GSP7 | 0.17 | 0.34 |
 | GUR1 | 0.62 | 1.24 |
 | GUR2 | 0.62 | 1.24 |
-| GUR3 | 0.80 | 1.60 |
-| GUR7 | 0.43 | 0.85 |
+| GUR3 | 0.75 | 1.50 |
+| GUR7 | 0.63 | 1.25 |
 | GUR8 | 0.57 | 1.13 |
 | GUR10 | 0.62 | 1.24 |
 | HAK1 | 0.59 | 1.17 |
 | HAK4 | 0.63 | 1.25 |
-| HAK7 | 0.69 | 1.38 |
+| HAK7 | 0.80 | 1.60 |
 | HAK10 | 0.59 | 1.17 |
 | HOK1 | 0.45 | 0.90 |
-| HOK10 | 0.58 | 1.16 |
+| HOK10 | 0.45 | 0.90 |
 | HPB1 | 1.48 | 2.95 |
 | HPB2 | 1.26 | 2.52 |
 | HPB3 | 1.15 | 2.30 |
@@ -333,8 +349,8 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 | JDO2 | 2.62 | 5.25 |
 | JDO3 | 0.47 | 0.94 |
 | JDO7 | 2.62 | 5.25 |
-| JDO10 | 1.50 | 3.00 |
-| JMA1 | 0.08 | 0.15 |
+| JDO10 | 2.62 | 5.25 |
+| JMA1 | 0.12 | 0.24 |
 | JMA3 | 0.08 | 0.09 |
 | JMA7 | 0.08 | 0.15 |
 | JMA10 | 0.08 | 0.15 |
@@ -343,7 +359,7 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 | KAH3 | 0.31 | 0.61 |
 | KAH4 | 0.31 | 0.61 |
 | KAH8 | 0.31 | 0.61 |
-| KAH10 | 0.31 | 0.61 |
+| KAH10 | 0.33 | 0.66 |
 | KIN1 | 4.45 | 8.90 |
 | KIN2 | 2.46 | 4.92 |
 | KIN3 | 4.45 | 8.90 |
@@ -386,7 +402,7 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 | MOK3 | 0.15 | 0.29 |
 | MOK4 | 0.15 | 0.29 |
 | MOK5 | 0.15 | 0.29 |
-| MOK10 | 0.38 | 0.75 |
+| MOK10 | 0.44 | 0.88 |
 | MOO1 | 0.25 | 0.50 |
 | OEO1 | 0.39 | 0.78 |
 | OEO3A | 0.38 | 0.76 |
@@ -394,13 +410,13 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 | OEO6 | 0.39 | 0.78 |
 | OEO10 | 0.39 | 0.78 |
 | ORH1 | 1.70 | 3.40 |
-| ORH2A | 2.00 | 4.00 |
-| ORH2B | 1.93 | 3.86 |
-| ORH3A | 1.60 | 3.20 |
+| ORH2A | 2.50 | 5.00 |
+| ORH2B | 2.50 | 5.00 |
+| ORH3A | 2.50 | 5.00 |
 | ORH3B | 2.00 | 4.00 |
 | ORH7A | 1.60 | 3.20 |
 | ORH7B | 1.60 | 3.20 |
-| ORH10 | 1.00 | 2.00 |
+| ORH10 | 2.50 | 5.00 |
 | OYS1 | 4.00 | 8.00 |
 | OYS2A | 4.00 | 8.00 |
 | OYS3 | 4.00 | 8.00 |
@@ -422,11 +438,11 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 | PAD7 | 0.45 | 0.90 |
 | PAD8 | 0.45 | 0.90 |
 | PAD9 | 0.45 | 0.90 |
-| PAD10 | 0.45 | 0.90 |
+| PAD10 | 1.05 | 2.10 |
 | PAR1 | 0.17 | 0.34 |
 | PAR2 | 0.17 | 0.34 |
 | PAR9 | 0.17 | 0.34 |
-| PAR10 | 0.16 | 0.31 |
+| PAR10 | 0.17 | 0.34 |
 | PAU1 | 50.00 | 66.00 |
 | PAU2 | 50.00 | 66.00 |
 | PAU3 | 50.00 | 66.00 |
@@ -437,7 +453,7 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 | PAU6 | 50.00 | 66.00 |
 | PAU6A | 30.00 | 60.00 |
 | PAU7 | 50.00 | 66.00 |
-| PAU10 | 30.00 | 60.00 |
+| PAU10 | 50.00 | 66.00 |
 | PHC1 | 75.00 | 100.00 |
 | PIL1 | 0.30 | 0.60 |
 | PIL2 | 0.30 | 0.60 |
@@ -482,9 +498,13 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 | PZL9 | 10.00 | 20.00 |
 | QSC3 | 1.70 | 3.40 |
 | RBM1 | 0.09 | 0.18 |
-| RBY1 | 0.03 | 0.06 |
+| RBT1 | 0.25 | 0.50 |
+| RBT3 | 0.25 | 0.50 |
+| RBT7 | 0.25 | 0.50 |
+| RBT10 | 0.25 | 0.50 |
+| RBY1 | 0.07 | 0.14 |
 | RBY2 | 0.11 | 0.21 |
-| RBY3 | 0.02 | 0.03 |
+| RBY3 | 0.10 | 0.19 |
 | RBY4 | 0.21 | 0.42 |
 | RBY5 | 0.11 | 0.21 |
 | RBY6 | 0.11 | 0.21 |
@@ -507,11 +527,11 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 | RIB8 | 0.15 | 0.30 |
 | RIB9 | 0.15 | 0.30 |
 | RIB10 | 0.15 | 0.30 |
-| RSK1 | 0.22 | 0.23 |
-| RSK3 | 0.22 | 0.30 |
-| RSK7 | 0.22 | 0.44 |
+| RSK1 | 0.15 | 0.30 |
+| RSK3 | 0.15 | 0.30 |
+| RSK7 | 0.15 | 0.30 |
 | RSK8 | 0.22 | 0.44 |
-| RSK10 | 0.22 | 0.44 |
+| RSK10 | 0.15 | 0.30 |
 | RSN1 | 2.05 | 4.09 |
 | RSN2 | 2.05 | 4.09 |
 | RSN10 | 2.05 | 4.09 |
@@ -532,14 +552,14 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 | SCA8A | 3.50 | 7.00 |
 | SCA9A | 3.50 | 7.00 |
 | SCACS | 18.50 | 37.00 |
-| SCH1 | 0.87 | 1.75 |
-| SCH2 | 0.76 | 1.51 |
+| SCH1 | 0.99 | 1.98 |
+| SCH2 | 0.88 | 1.75 |
 | SCH3 | 0.53 | 1.05 |
 | SCH4 | 0.53 | 1.05 |
-| SCH5 | 0.53 | 1.05 |
+| SCH5 | 0.63 | 1.25 |
 | SCH7 | 0.87 | 1.73 |
 | SCH8 | 0.88 | 1.75 |
-| SCH10 | 0.41 | 0.81 |
+| SCH10 | 0.99 | 1.98 |
 | SCI1 | 25.65 | 51.30 |
 | SCI2 | 25.65 | 51.30 |
 | SCI3 | 25.65 | 51.30 |
@@ -559,36 +579,36 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 | SKI2 | 0.75 | 1.50 |
 | SKI3 | 0.65 | 1.29 |
 | SKI7 | 0.65 | 1.29 |
-| SKI10 | 1.24 | 2.48 |
+| SKI10 | 0.75 | 1.50 |
 | SNA1 | 6.50 | 13.00 |
-| SNA2 | 4.00 | 5.00 |
+| SNA2 | 4.60 | 5.60 |
 | SNA3 | 0.84 | 1.68 |
 | SNA7 | 4.00 | 8.00 |
 | SNA8 | 4.00 | 8.00 |
 | SNA10 | 6.50 | 13.00 |
-| SPD1 | 0.15 | 0.30 |
-| SPD3 | 0.15 | 0.30 |
-| SPD4 | 0.15 | 0.30 |
-| SPD5 | 0.15 | 0.30 |
-| SPD7 | 0.15 | 0.30 |
-| SPD8 | 0.15 | 0.30 |
-| SPD10 | 0.03 | 0.05 |
+| SPD1 | 0.05 | 0.10 |
+| SPD3 | 0.05 | 0.10 |
+| SPD4 | 0.05 | 0.10 |
+| SPD5 | 0.05 | 0.10 |
+| SPD7 | 0.05 | 0.10 |
+| SPD8 | 0.05 | 0.10 |
+| SPD10 | 0.05 | 0.10 |
 | SPE1 | 0.23 | 0.45 |
-| SPE2 | 0.04 | 0.07 |
-| SPE3 | 0.03 | 0.06 |
-| SPE4 | 0.04 | 0.08 |
+| SPE2 | 0.08 | 0.15 |
+| SPE3 | 0.08 | 0.15 |
+| SPE4 | 0.08 | 0.15 |
 | SPE5 | 0.12 | 0.24 |
 | SPE6 | 0.12 | 0.24 |
-| SPE7 | 0.04 | 0.08 |
+| SPE7 | 0.08 | 0.15 |
 | SPE8 | 0.12 | 0.24 |
 | SPE9 | 0.12 | 0.24 |
-| SPE10 | 0.12 | 0.24 |
+| SPE10 | 0.23 | 0.45 |
 | SPO1 | 0.85 | 1.70 |
 | SPO2 | 1.35 | 2.70 |
 | SPO3 | 0.85 | 1.70 |
-| SPO7 | 1.40 | 2.80 |
+| SPO7 | 1.50 | 3.00 |
 | SPO8 | 0.85 | 1.70 |
-| SPO10 | 0.85 | 1.70 |
+| SPO10 | 1.35 | 2.70 |
 | SPR1 | 0.03 | 0.06 |
 | SPR3 | 0.03 | 0.06 |
 | SPR4 | 0.03 | 0.06 |
@@ -598,11 +618,11 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 | SQU1T | 0.44 | 0.88 |
 | SQU6T | 0.44 | 0.88 |
 | SQU10T | 0.44 | 0.88 |
-| SSK1 | 0.22 | 0.44 |
-| SSK3 | 0.22 | 0.44 |
-| SSK7 | 0.22 | 0.44 |
+| SSK1 | 0.15 | 0.30 |
+| SSK3 | 0.15 | 0.30 |
+| SSK7 | 0.15 | 0.30 |
 | SSK8 | 0.22 | 0.44 |
-| SSK10 | 0.22 | 0.44 |
+| SSK10 | 0.15 | 0.30 |
 | STA1 | 0.28 | 0.56 |
 | STA2 | 0.34 | 0.68 |
 | STA3 | 0.45 | 0.90 |
@@ -610,7 +630,7 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 | STA5 | 0.51 | 1.01 |
 | STA7 | 0.73 | 1.45 |
 | STA8 | 1.21 | 1.22 |
-| STA10 | 0.28 | 0.56 |
+| STA10 | 0.34 | 0.68 |
 | STN1 | 23.46 | 46.92 |
 | SUR1A | 0.85 | 1.70 |
 | SUR1B | 0.85 | 1.70 |
@@ -627,22 +647,22 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 | SWA1 | 0.50 | 1.22 |
 | SWA3 | 0.50 | 1.22 |
 | SWA4 | 0.50 | 1.22 |
-| SWA10 | 0.44 | 0.87 |
+| SWA10 | 0.50 | 1.22 |
 | SWO1 | 1.50 | 3.00 |
 | TAR1 | 1.50 | 3.00 |
-| TAR2 | 1.25 | 2.50 |
+| TAR2 | 1.38 | 2.75 |
 | TAR3 | 0.55 | 1.09 |
 | TAR4 | 0.83 | 0.84 |
 | TAR5 | 0.42 | 0.83 |
 | TAR7 | 1.25 | 2.50 |
 | TAR8 | 1.25 | 2.50 |
-| TAR10 | 1.05 | 2.09 |
+| TAR10 | 1.50 | 3.00 |
 | TOR1 | 13.88 | 27.75 |
-| TRE1 | 0.62 | 1.24 |
+| TRE1 | 0.55 | 1.10 |
 | TRE2 | 0.55 | 1.10 |
 | TRE3 | 0.29 | 0.57 |
 | TRE7 | 0.39 | 0.77 |
-| TRE10 | 0.39 | 0.77 |
+| TRE10 | 0.55 | 1.10 |
 | TRU1 | 0.25 | 0.50 |
 | TRU2 | 0.25 | 0.50 |
 | TRU3 | 0.91 | 1.81 |
@@ -667,12 +687,12 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 | WAR3 | 0.45 | 0.90 |
 | WAR7 | 0.45 | 0.90 |
 | WAR8 | 0.55 | 1.09 |
-| WAR10 | 0.38 | 0.75 |
+| WAR10 | 0.55 | 1.09 |
 | WWA1 | 0.27 | 0.54 |
 | WWA2 | 0.27 | 0.54 |
 | WWA3 | 0.52 | 1.03 |
 | WWA4 | 0.52 | 1.03 |
-| WWA5B | 0.27 | 0.54 |
+| WWA5B | 0.52 | 1.03 |
 | WWA7 | 0.52 | 1.03 |
 | WWA8 | 0.27 | 0.54 |
 | WWA9 | 0.27 | 0.54 |
@@ -691,6 +711,7 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 30 September 2009, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2009 (SR 2009/276).
 - Schedule 1: amended, on 17 October 2008, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/387-fisheries-interim-and-annual-deemed-values-amendment-notice-no-4-2008.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 4) 2008 (SR 2008/387).
 - Schedule 1: amended, on 30 September 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/339-fisheries-interim-and-annual-deemed-values-amendment-notice-no-3-2008.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 3) 2008 (SR 2008/339).
 - Schedule 1: amended, on 30 September 2008, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/333-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2008.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2008 (SR 2008/333).
@@ -719,10 +740,16 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 
 | **Stock** |  | **Commercial fisher's reported catch** |  | **Annual deemed value**<br>**($/kg)** |
 | --- | --- | --- | --- | --- |
-| BAR1, BAR4, BAR5, BAR7 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 10% |  | The amounts per kilogram specified for those stocks in the third column of [Schedule 1](#DLM215032) |
+| BAR1, BAR4, BAR5 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 10% |  | The amounts per kilogram specified for those stocks in the third column of [Schedule 1](#DLM215032) |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 10% but not more than 20% |  | 0.50 |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 20% |  | 1.00 |
-| BNS1, BNS2, BNS3, BNS7, BNS8, BNS10 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 5% |  | The amount per kilogram specified for that stock in the third column of [Schedule 1](#DLM215032) |
+| BCO3, BCO4 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 10% |  | The amounts per kilogram specified for those stock in the third column of [Schedule 1](#DLM215032) |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 10% but not more than 20% |  | 4.50 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 20% but not more than 30% |  | 5.25 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 30% but not more than 40% |  | 6.00 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 40% but not more than 50% |  | 6.75 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 50% |  | 7.50 |
+| BNS1, BNS3, BNS7, BNS8, BNS10 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 5% |  | The amount per kilogram specified for that stock in the third column of [Schedule 1](#DLM215032) |
 |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 5% but not more than 10% |  | 4.00 |  |
 |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 10% but not more than 20% |  | 5.00 |  |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 20% but not more than 30% |  | 6.00 |
@@ -730,20 +757,53 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 40% but not more than 50% |  | 8.00 |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 50% but not more than 60% |  | 9.00 |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 60% |  | 10.00 |
-| GUR3 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 50% |  | The amount per kilogram specified for that stock in the third column of [Schedule 1](#DLM215032) |
-|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 50% but not more than 60% |  | 2.08 |
-|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 60% but not more than 80% |  | 2.56 |
-|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 80% but not more than 100% |  | 2.88 |
-|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 100% |  | 3.20 |
+| BNS2 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 5% |  | The amounts per kilogram specified for this stock in the third column of [Schedule 1](#DLM215032) |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 5% but not more than 10% |  | 5.00 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 10% but not more than 20% |  | 6.00 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 20% but not more than 30% |  | 7.00 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 30% but not more than 40% |  | 8.00 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 40% but not more than 50% |  | 9.00 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 50% but not more than 60% |  | 10.00 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 60% |  | 11.00 |
+| ELE3 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 30% |  | The amounts per kilogram specified for this stock in the third column of [Schedule 1](#DLM215032) |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 30% but not more than 40% |  | 1.55 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 40% but not more than 50% |  | 1.83 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 50% but not more than 60% |  | 2.11 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 60% but not more than 80% |  | 2.26 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 80% but not more than 100% |  | 2.54 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 100% |  | 2.82 |
+| ELE5 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 30% |  | The amounts per kilogram specified for this stock in the third column of [Schedule 1](#DLM215032) |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 30% but not more than 40% |  | 1.43 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 40% but not more than 50% |  | 1.69 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 50% but not more than 60% |  | 1.95 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 60% but not more than 80% |  | 2.08 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 80% but not more than 100% |  | 2.34 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 100% |  | 2.60 |
+| GUR3 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 30% |  | The amount per kilogram specified for this stock in the third column of [Schedule 1](#DLM215032) |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 30% but not more than 40% |  | 1.65 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 40% but not more than 50% |  | 1.95 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 50% but not more than 60% |  | 2.25 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 60% but not more than 80% |  | 2.40 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 80% but not more than 100% |  | 2.70 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 100% |  | 3.00 |
 | HOK1 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 2% |  | The amount per kilogram specified for that stock in the third column of [Schedule 1](#DLM215032) |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 2% |  | 1.30 |
 | JDO2, JDO7 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 20% |  | The amounts per kilogram specified for those stocks in the third column of [Schedule 1](#DLM215032) |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 20% but not more than 30% |  | 6.00 |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 30% but not more than 40% |  | 8.00 |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 40% |  | 10.00 |
+| JMA1 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 10% |  | The amounts per kilogram specified for this stock in the third column of [Schedule 1](#DLM215032) |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 10% but not more than 50% |  | 0.36 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 50% |  | 0.50 |
 | LIN1, LIN2, LIN3, LIN4, LIN5, LIN6, LIN7 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 2% |  | The amounts per kilogram specified for those stocks in the third column of [Schedule 1](#DLM215032) |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 2% but not more than 20% |  | 3.40 |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 20% |  | 6.00 |
+| MOK1 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 10% |  | The amounts per kilogram specified for this stock in the third column of [Schedule 1](#DLM215032) |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 10% but not more than 20% |  | 1.06 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 20% but not more than 30% |  | 1.23 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 30% but not more than 40% |  | 1.41 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 40% but not more than 50% |  | 1.58 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 50% |  | 1.76 |
 | ORH1, ORH3B, ORH7B |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 10% |  | The amounts per kilogram specified for those stocks in the third column of [Schedule 1](#DLM215032) |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 10% |  | 5.00 |
 | RIB7 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 10% |  | The amounts per kilogram specified for those stocks in the third column of [Schedule 1](#DLM215032) |
@@ -757,7 +817,16 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 40% but not more than 60% |  | 4.20 |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 60% but not more than 80% |  | 4.80 |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 80% |  | 5.40 |
-| SNA2, SNA7, SNA8 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 10% |  | The amounts per kilogram specified for those stocks in the third column of [Schedule 1](#DLM215032) |
+| SNA2 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 10% |  | The amounts per kilogram specified for this stock in the third column of [Schedule 1](#DLM215032) |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 10% but not more than 20% |  | 9.60 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 20% but not more than 30% |  | 10.60 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 30% but not more than 40% |  | 11.60 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 40% but not more than 50% |  | 12.60 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 50% but not more than 60% |  | 13.60 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 60% but not more than 70% |  | 14.60 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 70% but not more than 80% |  | 15.60 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 80% |  | 16.60 |
+| SNA7, SNA8 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 10% |  | The amounts per kilogram specified for those stocks in the third column of [Schedule 1](#DLM215032) |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 10% but not more than 20% |  | 9.00 |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 20% but not more than 30% |  | 10.00 |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 30% but not more than 40% |  | 11.00 |
@@ -766,22 +835,30 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 60% but not more than 70% |  | 14.00 |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 70% but not more than 80% |  | 15.00 |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 80% |  | 16.00 |
+| SPO2 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 60% |  | The amounts per kilogram specified for those stocks in the third column of [Schedule 1](#DLM215032) |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 60% but not more than 80% |  | 4.32 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 80% but not more than 100% |  | 4.86 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 100% |  | 5.40 |
 | SWA1, SWA3, SWA4 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 10% |  | The amounts per kilogram specified for those stocks in the third column of [Schedule 1](#DLM215032) |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 10% but not more than 30% |  | 1.74 |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 30% |  | 3.00 |
-| TAR1, TAR2, TAR7, TAR8 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 10% |  | The amounts per kilogram specified for those stocks in the third column of [Schedule 1](#DLM215032) |
+| TAR1, TAR7, TAR8 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 10% |  | The amounts per kilogram specified for those stocks in the third column of [Schedule 1](#DLM215032) |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 10% but not more than 20% |  | 4.00 |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 20% |  | 5.50 |
+| TAR2 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 10% |  | The amounts per kilogram specified for this stock in the third column of [Schedule 1](#DLM215032) |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 10% but not more than 20% |  | 4.25 |
+|  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 20% |  | 5.75 |
 | TRE2 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 10% |  | The amount per kilogram specified for that stock in the third column of [Schedule 1](#DLM215032) |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 10% but not more than 20% |  | 2.00 |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 20% |  | 3.00 |
 | WAR3, WAR7 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 10% |  | The amounts per kilogram specified for those stocks in the third column of [Schedule 1](#DLM215032) |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 10% |  | 2.00 |
-| WWA3, WWA4, WWA7 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 10% |  | The amounts per kilogram specified for those stocks in the third column of [Schedule 1](#DLM215032) |
+| WWA3, WWA4, WWA5B WWA7 |  | For so much of the commercial fisher's reported catch as does not exceed the fisher's ACE by more than 10% |  | The amounts per kilogram specified for those stocks in the third column of [Schedule 1](#DLM215032) |
 |  |  | For so much of the commercial fisher's reported catch as exceeds the fisher's ACE by more than 10% |  | 2.00 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1A: amended, on 30 September 2009, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2009 (SR 2009/276).
 - Schedule 1A: amended, on 31 March 2009, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/55-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-2009.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice 2009 (SR 2009/55).
 - Schedule 1A: amended, on 30 September 2008, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/339-fisheries-interim-and-annual-deemed-values-amendment-notice-no-3-2008.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 3) 2008 (SR 2008/339).
 - Schedule 1A: amended, on 30 September 2008, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/333-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2008.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2008 (SR 2008/333).
@@ -796,7 +873,7 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 
 | **Fishstock** | **Interim deemed value**<br>**($/kg)** | **Annual deemed value**<br>**($/kg)** |
 | --- | --- | --- |
-| BCO4 | 0.48 | 0.95 |
+| BCO4 | 1.50 | 3.00 |
 | BNS3 | 0.53 | 1.05 |
 | BYX3 | 0.38 | 0.75 |
 | BUT4 | 0.66 | 1.31 |
@@ -817,6 +894,7 @@ Subject to [clause 7](#DLM215021), the annual deemed values to be demanded by th
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 30 September 2009, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) of the Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2009 (SR 2009/276).
 - Schedule 2: amended, on 30 September 2005, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/279-fisheries-interim-and-annual-deemed-values-amendment-notice-2005.md) of the Fisheries (Interim and Annual Deemed Values) Amendment Notice 2005 (SR 2005/279).
 
 </details>
@@ -833,7 +911,7 @@ Date of notification in *Gazette*: 25 September 2003.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Interim and Annual Deemed Values) Notice 2003. The reprint incorporates all the amendments to the notice as at 31 March 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Interim and Annual Deemed Values) Notice 2003. The reprint incorporates all the amendments to the notice as at 30 September 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -873,6 +951,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) (SR 2009/276)
 
 [Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/55-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-2009.md) (SR 2009/55)
 
