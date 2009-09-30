@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2009-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 30 September 2009
 
 **Assent:** 7 November 2006
 
@@ -3883,7 +3883,7 @@ A person who obtained an order for costs against the bankrupt before adjudicatio
 
 #### 276 Provisions concerning preferential payments to employees
 
-(1) The total sum to which priority is to be given under any, or all, of paragraphs (a) to (e) of [section 274(2)](#DLM387286) must not, in the case of any one employee, exceed $16,420 or any greater amount that is prescribed under subsection (2) at the date of adjudication.
+(1) The total sum to which priority is to be given under any, or all, of paragraphs (a) to (e) of [section 274(2)](#DLM387286) must not, in the case of any one employee, exceed $18,700 or any greater amount that is prescribed under subsection (2) at the date of adjudication.
 
 (2) The sum stated in subsection (1) must be adjusted as follows:
 
@@ -3904,6 +3904,12 @@ A person who obtained an order for costs against the bankrupt before adjudicatio
 - (c) **holiday pay**, in relation to a person, means all sums payable to that person by the bankrupt under [subpart 1](../2003/129-holidays-act-2003.md#DLM236870) of Part 2 of the Holidays Act 2003, and includes all sums that by or under any other enactment or any award, agreement, or contract of service are payable to that person by the bankrupt as holiday pay.
 
 1967 No 54 [s 104(1A), (1B), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md); 1993 No 105 Schedule 7 [cls 6](../1993/105-companies-act-1993.md#DLM323561), [6A](../1993/105-companies-act-1993.md#DLM323565), [12](../1993/105-companies-act-1993.md#DLM323578)
+
+<details><summary>Amendment history</summary>
+
+- Section 276(1): amended, on 30 September 2009, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/228-insolvency-maximum-priority-amount-order-2009.md) of the Insolvency (Maximum Priority Amount) Order 2009 (SR 2009/228).
+
+</details>
 
 <a id="DLM387298"></a>
 
@@ -7063,7 +7069,7 @@ Heading to [section 156S](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DL
 
 ### 1 General
 
-This is a reprint of the Insolvency Act 2006. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Insolvency Act 2006. The reprint incorporates all the amendments to the Act as at 30 September 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -7075,7 +7081,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -7103,6 +7109,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Insolvency (Maximum Priority Amount) Order 2009 (SR 2009/228): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/228-insolvency-maximum-priority-amount-order-2009.md)
 
 Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
