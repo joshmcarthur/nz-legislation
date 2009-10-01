@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (South-East Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2009-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2009
+**Version as at:** 1 October 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -1425,11 +1425,12 @@ No commercial fisher shall—
 - (b) Be in possession of any rock lobster taken from those waters; or
 - (c) Fish using any rock lobster pot in those waters—
 
-during the period commencing on the 20th day of November in any year and ending with the 20th day of June in the next year (both days inclusive).
+during the period commencing on the 20th day of November in any year and ending with the 31st day of May in the next year (both days inclusive).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 8 was substituted and regulation 8A was inserted by regulation 2 Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 16 (SR 1994/28).
+- Regulation 8: amended, on 1 October 2009, by [regulation 4](../2009/250-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2288544) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/250).
 - Regulation 8 was amended, as from 1 October 2001, by regulation [4](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84032) Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273) by substituting the words “commercial fisher” for the words “commercial fisherman”.
 
 </details>
@@ -2130,16 +2131,6 @@ P G MILLEN,
 
 Clerk of the Executive Council.
 
-<a id="DLM111062"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations replace the Fisheries (Christchurch Commercial Fishing Restrictions) Notice 1985 and the relevant parts of the Fisheries (Dunedin Commercial Fishing Restrictions) Notice 1984 and impose similar prohibitions and controls. Spent provisions relating to Lake Ellesmere and the Chatham Islands are omitted, as are controls on the landing of rock lobsters taken within the Otago Concession Buffer Zone.
-
-These regulations should be considered in conjunction with the Fisheries (Commercial Fishing) Regulations 1986 (SR 1986/215) which impose prohibitions and controls of nationwide application.
-
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 4 September 1986.
@@ -2148,13 +2139,17 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is an eprint of the Fisheries (South-East Area Commercial Fishing) Regulations 1986. It incorporates all the amendments to the regulations as at 1 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries (South-East Area Commercial Fishing) Regulations 1986. It incorporates all the amendments to the regulations as at 1 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 2) 2009](../2009/250-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2288537) (SR 2009/250)
 
 [Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947200) (SR 2009/103)
 
