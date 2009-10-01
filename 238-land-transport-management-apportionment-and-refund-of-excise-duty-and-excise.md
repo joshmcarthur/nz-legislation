@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/238/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/238/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 October 2009
 
 Silvia Cartwright, Governor-General
 
@@ -132,13 +132,13 @@ These regulations come into force on 9 September 2004.
 
 Refunds of excise duty, excise-equivalent duty, and goods and services tax to which persons are entitled under [regulation 5](#DLM277702) are payable at the following rates:
 
-- (a) in respect of motor spirits, at the rate of 47.8395 cents per litre:
+- (a) in respect of motor spirits, at the rate of 51.2145 cents per litre:
 - (b) in respect of liquefied petroleum gas, at the rate of 11.7 cents per litre:
 - (c) in respect of compressed natural gas, at the rate of $3.57 per gigajoule.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6(a): amended, on 1 July 2008, by [regulation 5](../2008/170-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM1390408) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2008 (SR 2008/170).
+- Regulation 6(a): amended, on 1 October 2009, by [regulation 4](../2009/235-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM2284807) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2009 (SR 2009/235).
 
 </details>
 
@@ -311,7 +311,7 @@ Date of notification in *Gazette*: 12 August 2004.
 
 ### 1 General
 
-This is a reprint of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 August 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 October 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -323,7 +323,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -352,9 +352,9 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
-Land Transport Management Amendment Act 2008 (2008 No 47): [section 51(b)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313623)
+[Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2009](../2009/235-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM2284800) (SR 2009/235)
 
-[Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2008](../2008/170-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM1390400) (SR 2008/170)
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 51(b)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313623)
 
 [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2007](../2007/36-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM427167) (SR 2007/36)
 
