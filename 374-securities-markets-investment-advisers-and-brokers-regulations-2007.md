@@ -10,9 +10,9 @@ gazetted: "2007-12-06"
 
 # Securities Markets (Investment Advisers and Brokers) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/374-securities-markets-investment-advisers-and-brokers-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/374-securities-markets-investment-advisers-and-brokers-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/374-securities-markets-investment-advisers-and-brokers-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/374/en/2008-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/374-securities-markets-investment-advisers-and-brokers-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/374-securities-markets-investment-advisers-and-brokers-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/374-securities-markets-investment-advisers-and-brokers-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/374/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 April 2008
+**Version as at:** 1 October 2009
 
 Anand Satyanand, Governor-General
 
@@ -56,11 +56,11 @@ In these regulations, unless the context otherwise requires,—
 
 **lawyer** has the same meaning as in [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006 except that, before [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) comes into force, **lawyer** means a barrister or solicitor as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982
 
-**term life insurance policy** has the same meaning as in [regulation 2A(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Securities Regulations 1983.
+**term life insurance policy** has the same meaning as in [regulation 45(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3 **term life insurance policy**: amended, on 29 February 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/36-securities-markets-investment-advisers-and-brokers-amendment-regulations-2008.md) of the Securities Markets (Investment Advisers and Brokers) Amendment Regulations 2008 (SR 2008/36).
+- Regulation 3 **term life insurance policy**: substituted, on 1 October 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/229-securities-markets-investment-advisers-and-brokers-amendment-regulations-2009.md) of the Securities Markets (Investment Advisers and Brokers) Amendment Regulations 2009 (SR 2009/229).
 
 </details>
 
@@ -171,31 +171,6 @@ A disclosure statement must comply with the following requirements:
 
 Martin Bell,<br>for Clerk of the Executive Council.
 
-<a id="DLM1348905"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations come into force on 29 February 2008. They are made under section 49C(1) of the Securities Markets Act 1988 (the **Act**) as amended by the Securities Markets Amendment Act 2006.
-
-The Act allows regulations to be made concerning investment advisers and brokers. Among other things, the Act requires an investment adviser to make certain disclosures before giving investment advice to a member of the public. These regulations—
-
-- contain 5 exemptions which have the effect of relaxing strict compliance with aspects of the disclosure required by the Act (*regulations [4 to 7](#DLM1061331), [9](#DLM1061336), and [11](#DLM1061338)*); and
-- in the case of investment advice in relation to a specific investment, increase the scope of disclosure by requiring disclosure of the dollar amount, or a percentage formula, of fees and remuneration (*regulation [8](#DLM1061335)*); and
-- prescribe standards of clarity and prominence in setting out information in a disclosure statement (*regulation [10](#DLM1061337)*); and
-- define the meaning of the term **bank term deposit** (*regulation [12](#DLM1061339)*).
-
-*The exemptions*
-
-These are found in *regulations [4](#DLM1061331), [6](#DLM1061333), [7](#DLM1061334), [9](#DLM1061336), and [11](#DLM1061338)*. They are—
-
-- an exemption for telephone advice (*regulation [4](#DLM1061331)*, subject to the conditions set out in *regulation [5](#DLM1061332)*), because full disclosure over the telephone is impractical:
-- an exemption for investment advice by a lawyer or a chartered accountant (*regulation [6](#DLM1061333)*), provided that the advice is a necessary incident of professional legal or accounting advice, as the case may be:
-- a limited exemption for disclosure of fees and remuneration when advice is not given in relation to a specific investment (*regulation [7](#DLM1061334)*), so that any disclosure of fees and remuneration would be meaningless. In this case, the investment adviser must reasonably believe that the disclosure of the material otherwise required to be disclosed is not material to the client:
-- a limited exemption for an investment adviser who is an employee or an independent contractor; the investment adviser need not disclose an interest or relationship of the employer or principal (*regulation [9](#DLM1061336)*). The provisos for the exemption to apply are that the employer or principal has in place a Chinese wall preventing the employee or contractor from knowing about the interest or relationship, and the employee or contractor does not in fact know of the interest or relationship:
-- a disclosure exemption for a person who gives investment advice in relation to a term life policy only (*regulation [11](#DLM1061338)*).
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 6 December 2007.
@@ -204,7 +179,7 @@ Date of notification in *Gazette*: 6 December 2007.
 
 ### 1 General
 
-This is a reprint of the Securities Markets (Investment Advisers and Brokers) Regulations 2007. The reprint incorporates all the amendments to the Securities Markets (Investment Advisers and Brokers) Regulations 2007 as at 2 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities Markets (Investment Advisers and Brokers) Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 October 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -216,7 +191,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -244,5 +219,7 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Securities Markets (Investment Advisers and Brokers) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/229-securities-markets-investment-advisers-and-brokers-amendment-regulations-2009.md) (SR 2009/229)
 
 [Securities Markets (Investment Advisers and Brokers) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/36-securities-markets-investment-advisers-and-brokers-amendment-regulations-2008.md) (SR 2008/36).
