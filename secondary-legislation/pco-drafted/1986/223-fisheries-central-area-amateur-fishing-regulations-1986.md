@@ -10,17 +10,27 @@ gazetted: "1986-09-04"
 
 # Fisheries (Central Area Amateur Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/223/en/2008-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/223/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 November 2008
+**Version as at:** 1 October 2009
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Paul Reeves, Governor-General
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+**Order in Council**
 
-These regulations are administered in the Ministry of Fisheries.
+At Wellington this 2nd day of September 1986
 
-PURSUANT to section [89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Present:<br>The Right Hon G W R Palmer presiding in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Fisheries.
+
+Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+
+**Regulations**
 
 <a id="DLM114668"></a>
 
@@ -38,7 +48,7 @@ These regulations apply in respect of all persons taking or possessing any fish 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2 was substituted, as from 15 July 1999, by regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/180-fisheries-central-area-amateur-fishing-amendment-regulations-1999.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/180).
+- Regulation 2: substituted, on 15 July 1999, by [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/180-fisheries-central-area-amateur-fishing-amendment-regulations-1999.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/180).
 
 </details>
 
@@ -50,102 +60,75 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)
 
-<details><summary>Amendment history</summary>
+**blue cod** means a fish of the species *Parapercis colias*
 
-- Act: this definition was inserted, as from 15 July 1999, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/180-fisheries-central-area-amateur-fishing-amendment-regulations-1999.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/180).
+**blue moki** means a fish of the species *Latridopsis ciliaris*
 
-</details>
+**butterfish** means a fish of the species *Odax pullus* or *Odax cyanoallix*
 
-**Blue cod** means a fish of the species *Parapercis colias*
+**Central Fishery Management Area** means the fishery management area described as Fishery Management Area 2—Central (East) in [Schedule 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401190) of the Fisheries Act 1996
 
-**Blue moki** means a fish of the species *Latridopsis ciliaris*
+**elephant fish** means a fish of the species *Callorhynchus milii*
 
-**Butterfish** means a fish of the species *Odax pullus* or *Odax cyanoallix*
+**flatfish** means a fish of the species—
 
-**Central Fishery Management Area** means all that area of New Zealand fisheries waters enclosed by a line commencing at Cape Runaway on the east coast of the North Island (at 37°32′S and 177°59.4′E); then proceeding due north to a point at 33°25′S and 177°59.4′E; then proceeding in a generally south-easterly direction along the outer limits of the exclusive economic zone to its intersection with the 42°10′S parallel of latitude; then proceeding due west along latitude 42°10′S to a point at 42°10′S and 174°42′E; then proceeding in a straight line to a point at 40°32′S and 174°20′E; then proceeding in a straight line to a point on the outer limits of the exclusive economic zone at 37°44′S and 169°56′E; then proceeding in a generally northerly direction along the outer limits of the exclusive economic zone to a point at 37°35′S and 170°03′E; then proceeding in a straight line to Tirua Point on the west coast of the North Island (at 38°23′S and 174°38.5′E); then proceeding in a generally southerly, easterly, and northerly direction along the mean high-water mark of the coast of New Zealand to the point of commencement
+- (a) sand flounder (“dab”, “white”, or “square” flounder) (*Rhombosolea plebeia*); or
+- (b) lemon sole (*Pelotretis flavilatus*); or
+- (c) New Zealand sole (*Peltorhampus novaezeelandiae*); or
+- (d) flounder (yellow belly) (*Rhombosolea leporina*); or
+- (e) black flounder (*Rhombosolea retiaria*); or
+- (f) greenback flounder (*Rhombosolea tapirina*); or
+- (g) brill (*Colistium guntheri*); or
+- (h) turbot (*Colistium nudipinnis*)
 
-<details><summary>Amendment history</summary>
+**grey mullet** means a fish of the species *Mugil cephalus*
 
-- Central Fishery Management Area: this definition was inserted, as from 30 November 1995, by regulation 3 Fisheries (Central Area Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1995/233).
-
-</details>
-
-**Elephant fish** means a fish of the species *Callorhynchus milii*
-
-**Flatfish** means a fish of the species—
-
-- (a) Sand flounder (“dab”, “white”, or “square” flounder) (*Rhombosolea plebeia*); or
-- (b) Lemon sole (*Pelotretis flavilatus*); or
-- (c) New Zealand sole (*Peltorhampus novazeelandiae*); or
-- (d) Flounder (yellow belly) (*Rhombosolea leporina*); or
-- (e) Black flounder (*Rhombosolea retiaria*); or
-- (f) Greenback flounder (*Rhombosolea tapirina*); or
-- (g) Brill (*Colistium guntheri*); or
-- (h) Turbot (*Colistium nudipinnis*):
-
-**Grey mullet** means a fish of the species *Mugil cephalus*
-
-**Hapuku bass** means a fish of the species *Polyprion oxygeneios* or *Polyprion moene*
+**hapuku/bass** means a fish of the species *Polyprion oxygeneios* or *Polyprion moene*
 
 **John dory** means a fish of the species *Zeus faber*
 
-**Kahawai** means a fish of the species *Arripis trutta*
+**kahawai** means a fish of the species *Arripis trutta*
 
-**Kingfish** means a fish of the species *Seriola lalandi*
+**kingfish** means a fish of the species *Seriola lalandi*
 
 **parore** means the fish that has the scientific name *Girella tricuspidata*
 
-<details><summary>Amendment history</summary>
-
-- parore: this definition was inserted, as from 1 October 2004, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/283-fisheries-central-area-amateur-fishing-amendment-regulations-2004.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/283).
-
-</details>
+**paua** means ordinary paua (*Haliotis iris*)
 
 **porae** means the fish that has the scientific name *Nemadactylus douglasii*
 
-<details><summary>Amendment history</summary>
+**red cod** means a fish of the species *Pseudophycis bacchus*
 
-- porae: this definition was inserted, as from 1 October 2004, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/283-fisheries-central-area-amateur-fishing-amendment-regulations-2004.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/283).
+**red gurnard** means a fish of the species *Chelidonichthys kumu*
 
-</details>
-
-**Red cod** means a fish of the species *Pseudophycis bacchus*
-
-**Red gurnard** means a fish of the species *Chelidonichthys kumu*
-
-**Red moki** means a fish of the species *Chelidonichthys spectabilis*
+**red moki** means a fish of the species *Cheilodactylus spectabilis*
 
 **red snapper** means the fish that has the scientific name *Centroberyx affinis*
 
-<details><summary>Amendment history</summary>
+**rig** means a fish of the species *Mustelus lenticulatus*
 
-- red snapper: this definition was inserted, as from 1 October 2004, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/283-fisheries-central-area-amateur-fishing-amendment-regulations-2004.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/283).
+**rock lobster pot** means any pot, whether baited or not, that is capable of catching or holding rock lobsters; and includes any other device capable of catching, holding, or storing rock lobsters
 
-</details>
+**school shark** means a fish of the species *Galeorhinus australis*
 
-**Rig** means a fish of the species *Mustelus lenticulatus*
+**set net** includes a gill net or any other sort of net that acts by enmeshing, entrapping, or entangling any fish
 
-**Rock lobster pot** means any pot, whether baited or not, that is capable of catching or holding rock lobsters; and includes any other device capable of catching, holding, or storing rock lobsters
+**snapper** means a fish of the species *Chrysophrys auratus*
 
-<details><summary>Amendment history</summary>
+**tarakihi** means a fish of the species *Nemadactylus macropterus*
 
-- Rock lobster pot: this definition was inserted, as from 1 April 1996, by regulation 2 Fisheries (Central Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1996/20).
-
-</details>
-
-**School shark** means a fish of the species *Galeorhinus australis*
-
-**Set net** includes a gill net or any other sort of net that acts by enmeshing, entrapping, or entangling any fish
-
-**Snapper** means a fish of the species *Chrysophrys auratus*
-
-**Tarakihi** means a fish of the species *Nemadactylus macropterus*
-
-**Trevally** means a fish of the species *Caranx georgianus*.
+**trevally** means a fish of the species *Caranx georgianus*.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2A was inserted by regulation 2 Fisheries (Central Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/286).
+- Regulation 2A: inserted, on 30 September 1993, by regulation 2 of the Fisheries (Central Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/286).
+- Regulation 2A **Act**: inserted, on 15 July 1999, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/180-fisheries-central-area-amateur-fishing-amendment-regulations-1999.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/180).
+- Regulation 2A **Central Fishery Management Area**: substituted, on 1 October 2009, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/240-fisheries-central-area-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2009 (SR 2009/240).
+- Regulation 2A **parore**: inserted, on 1 October 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/283-fisheries-central-area-amateur-fishing-amendment-regulations-2004.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/283).
+- Regulation 2A **paua**: inserted, on 1 October 2009, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/240-fisheries-central-area-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2009 (SR 2009/240).
+- Regulation 2A **porae**: inserted, on 1 October 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/283-fisheries-central-area-amateur-fishing-amendment-regulations-2004.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/283).
+- Regulation 2A **red snapper**: inserted, on 1 October 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/283-fisheries-central-area-amateur-fishing-amendment-regulations-2004.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/283).
+- Regulation 2A **rock lobster pot**: inserted, on 1 April 1996, by regulation 2 of the Fisheries (Central Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1996/20).
 
 </details>
 
@@ -153,13 +136,13 @@ In these regulations, unless the context otherwise requires,—
 
 #### 3 Maori eel fishery at Lake Horowhenua and Hokio Stream
 
-No person shall take any eel from Lake Horowhenua or the Hokio Stream (as defined in section [18](../../../act/public/1956/53-reserves-and-other-lands-disposal-act-1956.md#DLM304382) of the [Reserves and Other Lands Disposal Act 1956](../../../act/public/1956/53-reserves-and-other-lands-disposal-act-1956.md#DLM304358)) unless that person does so in the exercise of the fishing rights referred to in that section.
+No person shall take any eel from Lake Horowhenua or the Hokio Stream (as defined in [section 18](../../../act/public/1956/53-reserves-and-other-lands-disposal-act-1956.md#DLM304382) of the Reserves and Other Lands Disposal Act 1956) unless that person does so in the exercise of the fishing rights referred to in that section.
 
 <a id="DLM115230"></a>
 
 #### 3A Maximum daily number of fish
 
-(1) Subclause [(2)](#DLM115230) applies to fish of the following species:
+(1) Subclause (2) applies to fish of the following species:
 
 | Blue cod | Porae |
 | --- | --- |
@@ -175,27 +158,27 @@ No person shall take any eel from Lake Horowhenua or the Hokio Stream (as define
 
 (2) No person may, on any day,—
 
-- (a) Take from within the Central Fishery Management Area more than 20 fish to which this subclause applies; or
-- (b) Possess more than 20 such fish in that area; or
-- (c) Possess more than 20 such fish taken from within that area.
+- (a) take from within the Central Fishery Management Area more than 20 fish to which this subclause applies; or
+- (b) possess more than 20 such fish in that area; or
+- (c) possess more than 20 such fish taken from within that area.
 
 (3) No person may, on any day,—
 
-- (a) Take from within the Central Fishery Management Area more than 10 snapper; or
-- (b) Possess more than 10 snapper in that area; or
-- (c) Possess more than 10 snapper taken from within that area.
+- (a) take from within the Central Fishery Management Area more than 10 snapper; or
+- (b) possess more than 10 snapper in that area; or
+- (c) possess more than 10 snapper taken from within that area.
 
 (4) No person may, on any day,—
 
-- (a) Take from within the Central Fishery Management Area a total quantity of hapuku/bass and kingfish exceeding 5; or
-- (b) Possess a total quantity of hapuku/bass and kingfish exceeding 5 in that area; or
-- (c) Possess a total quantity of hapuku/bass and kingfish exceeding 5 taken from within that area.
+- (a) take from within the Central Fishery Management Area a total quantity of hapuku/bass and kingfish exceeding 5; or
+- (b) possess a total quantity of hapuku/bass and kingfish exceeding 5 in that area; or
+- (c) possess a total quantity of hapuku/bass and kingfish exceeding 5 taken from within that area.
 
 (5) No person may, on any day,—
 
-- (a) Take from within the Central Fishery Management Area more than 3 kingfish; or
-- (b) Possess more than 3 kingfish in that area; or
-- (c) Possess more than 3 kingfish taken from within that area.
+- (a) take from within the Central Fishery Management Area more than 3 kingfish; or
+- (b) possess more than 3 kingfish in that area; or
+- (c) possess more than 3 kingfish taken from within that area.
 
 (6) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit of fish, (as specified in this regulation), but not more than 3 times the daily limit.
 
@@ -203,20 +186,20 @@ No person shall take any eel from Lake Horowhenua or the Hokio Stream (as define
 
 <details><summary>Amendment history</summary>
 
-- Regulations 3A and 3B were inserted, as from 30 September 1993, by regulation 3 Fisheries (Central Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/286).
-- Regulation 3A was substituted, as from 15 July 1999, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/180-fisheries-central-area-amateur-fishing-amendment-regulations-1999.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/180).
-- Subclause (1) was amended, as from 1 October 2004, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/283-fisheries-central-area-amateur-fishing-amendment-regulations-2004.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/283) by inserting, in their appropriate alphabetical order, the items “Parore”, “Porae”, and “Red snapper”.
-- Subclauses (6) and (7) were inserted, as from 1 October 2001, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/262-fisheries-central-area-amateur-fishing-amendment-regulations-2001.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/262).
+- Regulation 3A: substituted, on 15 July 1999, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/180-fisheries-central-area-amateur-fishing-amendment-regulations-1999.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/180).
+- Regulation 3A(1) table: amended, on 1 October 2004, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/283-fisheries-central-area-amateur-fishing-amendment-regulations-2004.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/283).
+- Regulation 3A(6): added, on 1 October 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/262-fisheries-central-area-amateur-fishing-amendment-regulations-2001.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/262).
+- Regulation 3A(7): added, on 1 October 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/262-fisheries-central-area-amateur-fishing-amendment-regulations-2001.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/262).
 
 </details>
 
 <a id="DLM115236"></a>
 
-#### 3B Minimum net mesh size
+#### 3B Minimum set net mesh size
 
-Notwithstanding regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the [Fisheries (Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md), the mesh size of any set net used or possessed by any person in the Central Fishery Management Area shall not be less than the appropriate size specified in the following table:
+Notwithstanding [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986, the mesh size of any set net used or possessed by any person in the Central Fishery Management Area shall not be less than the appropriate size specified in the following table:
 
-| *Species of fish* | *Minimum Set Net Mesh Size (mm)* |
+| **Species of fish** | **Minimum set net mesh size**<br> **(mm)** |
 | --- | --- |
 | Blue moki | 114 |
 | Bluenose | 160 |
@@ -227,7 +210,7 @@ Notwithstanding regulation [6](https://github.com/joshmcarthur/nz-legislation/bl
 
 <details><summary>Amendment history</summary>
 
-- Regulations 3A and 3B were inserted by regulation 3 Fisheries (Central Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/286).
+- Regulation 3B: inserted, on 30 September 1993, by regulation 3 of the Fisheries (Central Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/286).
 
 </details>
 
@@ -237,15 +220,7 @@ Notwithstanding regulation [6](https://github.com/joshmcarthur/nz-legislation/bl
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3C was inserted, as from 1 April 1996, by regulation 3 Fisheries (Central Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1996/20).
-- Regulation 3C was substituted, as from 1 October 2001, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/262-fisheries-central-area-amateur-fishing-amendment-regulations-2001.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/262).
-- Subclause (1) was amended, as from 31 March 2003, by regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/22-fisheries-central-area-amateur-fishing-amendment-regulations-2003.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 2003 (SR 2003/22), by substituting the words “Gisborne, Hawke's Bay, and Wellington areas” for the words “area described in subclause (4)”.
-- Subclause (1)(a) was substituted, as from 11 July 2002, by regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/164-fisheries-central-area-amateur-fishing-amendment-regulations-2002.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 2002 (SR 2002/164).
-- Subclause (2) was amended, as from 11 July 2002, by regulation [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/164-fisheries-central-area-amateur-fishing-amendment-regulations-2002.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 2002 (SR 2002/164) by inserting the words “(being an individual to whom subclause (1)(a) applies)” after the word “person” where it second occurs.
-- Subclause (3) was amended, as from 11 July 2002, by regulation [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/164-fisheries-central-area-amateur-fishing-amendment-regulations-2002.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 2002 (SR 2002/164) by inserting the words “(being a person to whom subclause (1)(b) applies)” after the word “person” where it second occurs.
-- Subclause (4) was substituted, as from 31 March 2003, by regulation [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/22-fisheries-central-area-amateur-fishing-amendment-regulations-2003.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 2003 (SR 2003/22).
-- Subclause (5) was revoked, as from 31 March 2003, by regulation [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/22-fisheries-central-area-amateur-fishing-amendment-regulations-2003.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 2003 (SR 2003/22).
-- Regulation 3C was revoked, as from 1 October 2004, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/283-fisheries-central-area-amateur-fishing-amendment-regulations-2004.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/283).
+- Regulation 3C: revoked, on 1 October 2004, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/283-fisheries-central-area-amateur-fishing-amendment-regulations-2004.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/283).
 
 </details>
 
@@ -253,20 +228,34 @@ Notwithstanding regulation [6](https://github.com/joshmcarthur/nz-legislation/bl
 
 <a id="DLM115249"></a>
 
-#### 4 Net restrictions at Ward Hard
+#### 4 Net restrictions at Wairoa Hard
 
-No person shall use any net for taking finfish in the waters of Hawke Bay known as the Wairoa Hard, enclosed by a straight line commencing at the mouth of the Moeangiangi River at a point of 39°14.9′S and 177°01.4′E; then in a southerly direction to a point 39°16.6′S and 177°07.6′E; then in a northeasterly direction to a point 39°11.3′S and 177°21.2′E; then in a northwesterly direction to the Waihua River Mouth at a point 39°05.7′S and 177°17.1 E; then along the mean high-water mark to the northernmost bank of the mouth of the Mohaka River; then along the mean high-water mark to the point of commencement.
+(1) No person may use a net for taking finfish in the waters of Hawke Bay known as the Wairoa Hard.
+
+(2) In this regulation, **Wairoa Hard** means the waters within a line that—
+
+- (a) commences at the mouth of the Moeangiangi River at a point 39°14.75′S and 177°01.32′E; and
+- (b) then proceeds in a southerly direction to a point 39°16.6′S and 177°07.6′E; and
+- (c) then proceeds in a north-easterly direction to a point 39°11.3′S and 177°21.2′E; and
+- (d) then proceeds in a north-westerly direction to the Waihua River Mouth at a point 39°05.51′S and 177°17.60′E; and
+- (e) then proceeds along the mean high-water mark to the northernmost bank of the mouth of the Mohaka River; and
+- (f) then proceeds along the mean high-water mark to the point of commencement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4: substituted, on 1 October 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/240-fisheries-central-area-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2009 (SR 2009/240).
+
+</details>
 
 <a id="DLM115250"></a>
 
 #### 4A Set netting prohibited in Pauatahanui Inlet
 
-No person may use a set net in the waters of Pauatahanui Inlet lying inside a line drawn from North End (at 41°06.27′S and 174°52.18′E) and South End (at 41°06.33′S and 174°52.18′E).
+No person may use a set net in the waters of Pauatahanui Inlet lying inside a line drawn from North End at 41°06.13′S and 174°52.17′E to South End at 41°06.33′S and 174°52.18′E.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4A was inserted by regulation 4 Fisheries (Central Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/286).
-- Regulation 4A was substituted, as from 1 October 2004, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/283-fisheries-central-area-amateur-fishing-amendment-regulations-2004.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/283).
+- Regulation 4A: substituted, on 1 October 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/240-fisheries-central-area-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2009 (SR 2009/240).
 
 </details>
 
@@ -274,11 +263,41 @@ No person may use a set net in the waters of Pauatahanui Inlet lying inside a li
 
 #### 4B Minimum size for snapper
 
-Notwithstanding anything in regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the [Fisheries (Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md), no person shall take any snapper from the Central Fishery Management Area that is less than 27 cm in length, or be in possession of any snapper taken from within that area that is less than 27 cm in length.
+Notwithstanding anything in [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986 (SR 1986/221), no person shall take any snapper from the Central Fishery Management Area that is less than 27 cm in length, or be in possession of any snapper taken from within that area that is less than 27 cm in length.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4B was inserted, as from 30 November 1995, by regulation 3 Fisheries (Central Area Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1995/233).
+- Regulation 4B: inserted, on 30 November 1995, by regulation 3 of the Fisheries (Central Area Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1995/233).
+
+</details>
+
+<a id="DLM2417417"></a>
+
+#### 4C Minimum size for paua
+
+(1) The reference to ordinary paua in [regulation 19(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986 does not apply to the paua of the Amateur Taranaki Paua Fishery Area. Instead, subclauses (2) to (4) of this regulation apply to that paua.
+
+(2) No person may take any paua that is less than 85 mm in length from the Amateur Taranaki Paua Fishery Area.
+
+(3) No person may possess, inside the Amateur Taranaki Paua Fishery Area, any paua that is less than 85 mm in length taken from the Amateur Taranaki Paua Fishery Area.
+
+(4) No person may possess, outside the Amateur Taranaki Paua Fishery Area, any paua that is less than 125 mm in length taken from the Amateur Taranaki Paua Fishery Area.
+
+(5) In this regulation, **Amateur Taranaki Paua Fishery Area** means the waters within a line that—
+
+- (a) commences at a point on the northern bank of the Awakino River mouth at 38°39.88′S and 174°37.26′E; and
+- (b) then proceeds due east to State Highway 3 at 38°39.88′S and 174°37.44′E; and
+- (c) then proceeds in a generally north-easterly direction along State Highway 3 to a point where State Highway 3 intersects State Highway 4 at 38°24.84′S and 175°06.54′E; and
+- (d) then proceeds in a generally southerly direction along State Highway 4 to a point where State Highway 4 intersects State Highway 3 at 39°57.05′S and 175°03.36′E; and
+- (e) then proceeds in a generally north-westerly direction along State Highway 3 to a point where State Highway 3 intersects the southern bank of the Whanganui River at 39°56.76′S and 175°02.82′E; and
+- (f) then proceeds in a generally westerly direction along the southern bank of the Whanganui River and along the wharf named South Mole to the navigational light “S Mole Head” at 39°57.00′S and 174°58.90′E; and
+- (g) then proceeds due south-west to a point intersecting with the outer limit of the territorial sea at 40°06.44′S and 174°49.44′E; and
+- (h) then proceeds in a generally northerly direction following the outer limit of the territorial sea to a point at 38°39.88′S and 174°21.42′E; and
+- (i) then proceeds due east to the point of commencement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4C: inserted, on 1 October 2009, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/240-fisheries-central-area-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2009 (SR 2009/240).
 
 </details>
 
@@ -292,15 +311,32 @@ Notwithstanding anything in regulation [6](https://github.com/joshmcarthur/nz-le
 
 (3) No person shall take any fish within the conservation area other than kingfish or kahawai taken by trolling or by spearfishing.
 
-(4) No person shall be in possession of any fishing gear within the prescribed area that is not permitted to be used in that area unless the gear is stowed or sealed in such a manner that it cannot readily be used for fishing
+(4) No person shall be in possession of any fishing gear within the prescribed area that is not permitted to be used in that area unless the gear is stowed or sealed in such a manner that it cannot readily be used for fishing.
 
 (5) No person shall be in possession of any fishing gear within the conservation area that is not permitted to be used in that area unless the gear is stowed or sealed in such a manner that it cannot readily be used for fishing.
 
-(6) For the purposes of this regulation—
+(6) In this regulation,—
 
-- (a) The expression **prescribed area** means the waters and islands bounded by a line commencing at the mean high-water mark drawn from a point 39°04′19.75″S and 174°01.10.85″E; then in a westerly direction to a point 39°03′56.37″S and 173°59′57.10″E; then along the line of an arc of 900m radius from a point 39°03′29.34″S and 174°00′11.21″E on Waikaranga (Seal Rock) to a point 39°03′10.69″S and 173°59′42.41″E; in a line to a point 39°02′31.90″S and 174°00′23.72″E; then along the line of an arc of 900m radius from a point 39°02′50.54″S and 174.00′52.51″E on Matumahanga (Saddleback Island) to a point 39°02′28.42″S and 174°01′16.93″E; then along a line from the navigation light on the lee breakwater of Port Taranaki at 39°03′24.15″S and 174°02′39.98″E to a point where this line intersects the northwestern boundary of the New Plymouth Roadstead extended; then to a point where the northwestern boundary of the New Plymouth Roadstead crosses the mean high-water mark in the vicinity of Paritutu; then in a southwesterly direction along the mean high-water mark to the point of commencement:
-- (b) The expression **conservation area** means that part of the prescribed area that is the area of New Zealand fishery waters enclosed by a circle of 500m radius with a centre point at 39°03′29.34″S and 174°00′11.21″E on Waikaranga (Seal Rock):
-- (c) The expression **trolling** means line fishing using an artificial lure with the line being towed by a vessel making way.
+**conservation area** means that part of the prescribed area that is the area of New Zealand fishery waters enclosed by a circle of 500 m radius with a centre point at 39°03.38′S and 174°00.20′E on Waikaranga (Seal Rock)
+
+**prescribed area** means the waters and islands within a line that—
+
+- (a) commences at the mean high-water mark drawn from a point 39°04.22′S and 174°01.19′E; and
+- (b) then proceeds in a westerly direction to a point 39°03.83′S and 173°59.96′E; and
+- (c) then proceeds along the line of an arc of 900 m radius from a point 39°03.38′S and 174°00.20′E on Waikaranga (Seal Rock) to a point 39°03.07′S and 173°59.72′E; and
+- (d) then proceeds in a line to a point 39°02.43′S and 174°00.41′E; and
+- (e) then proceeds along the line of an arc of 900 m radius from a point 39°02.74′S and 174°00.89′E on Matumahanga (Saddleback Island) to a point 39°02.37′S and 174°01.29′E; and
+- (f) then proceeds along a line from the navigation light on the lee breakwater of Port Taranaki at 39°03.30′S and 174°02.68′E to a point where this line intersects the north-western boundary of the New Plymouth Roadstead extended; and
+- (g) then proceeds to a point where the north-western boundary of the New Plymouth Roadstead crosses the mean high-water mark in the vicinity of Paritutu; and
+- (h) then proceeds in a south-westerly direction along the mean high-water mark to the point of commencement
+
+**trolling** means line fishing using an artificial lure with the line being towed by a vessel making way.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(6): substituted, on 1 October 2009, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/240-fisheries-central-area-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2009 (SR 2009/240).
+
+</details>
 
 <a id="DLM115259"></a>
 
@@ -308,9 +344,7 @@ Notwithstanding anything in regulation [6](https://github.com/joshmcarthur/nz-le
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5A was inserted by clause 2 Fisheries (Central Area Amateur Fishing) Regulations 1986, Amendment No 1 (SR 1993/45).
-- Subclauses (2) and (3) were inserted, as from 1 October 2001, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/262-fisheries-central-area-amateur-fishing-amendment-regulations-2001.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/262).
-- Regulation 5A was revoked, as from 31 August 2002, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/245-fisheries-central-area-amateur-fishing-amendment-regulations-no-2-2002.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations (No 2) 2002 (SR 2002/245).
+- Regulation 5A: revoked, on 31 August 2002, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/245-fisheries-central-area-amateur-fishing-amendment-regulations-no-2-2002.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations (No 2) 2002 (SR 2002/245).
 
 </details>
 
@@ -320,11 +354,17 @@ Notwithstanding anything in regulation [6](https://github.com/joshmcarthur/nz-le
 
 #### 5B Set netting prohibited within defined area of coast adjacent to Cape Runaway
 
-No person shall use any set net within those waters defined by a line beginning at the mean high-water mark at Pitikirua Point (at approximately 37°32.6′S and 178° 4.8′E); then proceeding in a straight line in a northerly direction to a position approximately 2 nautical miles from the point of commencement at 37°30.6′S and 178°4.8′E; then in a generally westerly direction by a line every point of which is 2 nautical miles from the mean high-water mark to a point approximately 2 nautical miles north of Cape Runaway (at 37°30.3′S and 177°59′E); then in a straight line in a southerly direction to the mean high-water mark at Cape Runaway (at approximately 37°32.3′S and 177°50′E); and then proceeding along the line of the mean high-water mark in a generally easterly direction to the point of commencement at Pitikirua Point (at approximately 37°32.6′S and 178°4.8′E).
+No person may use a set net in waters within a line that—
+
+- (a) commences at the mean high-water mark at Potikirua Point at 37°32.53′S and 178°04.91′E; and
+- (b) then proceeds in a straight line in a northerly direction to a position approximately 2 nautical miles from the point of commencement at 37°30.6′S and 178°4.8′E; and
+- (c) then proceeds in a generally westerly direction by a line every point of which is 2 nautical miles from the mean high-water mark to a point approximately 2 nautical miles north of Cape Runaway at 37°32.30′S and 177°59.00′E; and
+- (d) then proceeds in a straight line in a southerly direction to the mean high-water mark at Cape Runaway at 37°32.3′S and 177°50′E; and
+- (e) then proceeds along the line of the mean high-water mark in a generally easterly direction to the point of commencement.
 
 <details><summary>Amendment history</summary>
 
-- Clause 5B was inserted, as from 23 October 1996, by clause 2 Fisheries (Central Area Amateur Fishing) Regulations 1986, Amendment No 5 (SR 1996/274).
+- Regulation 5B: substituted, on 1 October 2009, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/240-fisheries-central-area-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2009 (SR 2009/240).
 
 </details>
 
@@ -349,9 +389,25 @@ No person shall use any set net within those waters defined by a line beginning 
 - Regulation 5C: substituted, on 1 October 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/268-fisheries-central-area-amateur-fishing-amendment-regulations-2008.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2008 (SR 2008/268).
 - Regulation 5C(1)(f): substituted, on 20 November 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/404-fisheries-central-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/404).
 - Regulation 5C(1)(g): substituted, on 20 November 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/404-fisheries-central-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/404).
-- Regulation 5C was inserted, as from 21 September 2001, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/279-fisheries-central-area-amateur-fishing-amendment-regulations-no-2-2001.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/279).
-- Regulation 5C was substituted, as from 1 October 2005, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/193-fisheries-central-area-amateur-fishing-amendment-regulations-2005.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 2005 (SR 2005/193).
-- Regulation 5C was substituted, as from 5 January 2006, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/314-fisheries-central-area-amateur-fishing-amendment-regulations-no-2-2005.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations (No 2) 2005 (SR 2005/314).
+
+</details>
+
+<a id="DLM2417431"></a>
+
+#### 5D All fishing methods except hand-held line prohibited within Pukerua Bay
+
+(1) No person may take fish, aquatic life, or seaweed from Pukerua Bay, except by the method of a hand-held line.
+
+(2) In this regulation, **Pukerua Bay** means waters within a line that—
+
+- (a) commences at a point on the coastline east of Wairaka Point at 41°01.84′S and 174°52.26′E; and
+- (b) then proceeds north to a prominent rock at 41°01.68′S and 174°52.26′E; and
+- (c) then proceeds generally north-east to a point on the coastline at 41°00.94′S and 174°54.96′E; and
+- (d) then proceeds generally south-west following the coastline to the point of commencement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5D: inserted, on 1 October 2009, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/240-fisheries-central-area-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2009 (SR 2009/240).
 
 </details>
 
@@ -359,21 +415,19 @@ No person shall use any set net within those waters defined by a line beginning 
 
 #### 6 Offences and penalties
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of regulations [3](#DLM115229), [3A(6)](#DLM115230), [3B](#DLM115236), [4](#DLM115249), [4A](#DLM115250), [4B](#DLM115253), [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/262-fisheries-central-area-amateur-fishing-amendment-regulations-2001.md), or [5B](#DLM115263).
+(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of [regulations 3](#DLM115229), [3A(6)](#DLM115230), [3B](#DLM115236), [4](#DLM115249), [4A](#DLM115250), [4B](#DLM115253), [4C](#DLM2417417), [5](#DLM115255), [5B](#DLM115263), or [5D](#DLM2417431).
 
-(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, of fails to comply with, any of regulations [3A(7)](#DLM115230), or [5C](#DLM115265).
+(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, of fails to comply with, any of [regulations 3A(7)](#DLM115230), or [5C](#DLM115265).
 
 (3) It is a defence to a charge of possessing more than the specified maximum daily number of any fish in contravention of these regulations if the defendant satisfies the court that the number of fish possessed in excess of the relevant specified daily number were not taken in breach of the regulations.
 
 <details><summary>Amendment history</summary>
 
-- Subclauses (2) and (3) were inserted, as from 15 July 1999, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/180-fisheries-central-area-amateur-fishing-amendment-regulations-1999.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/180).
-- Regulation 6 was substituted, as from 1 October 2001, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/262-fisheries-central-area-amateur-fishing-amendment-regulations-2001.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/262).
-- Subclause (1) was amended, as from 31 August 2002, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/245-fisheries-central-area-amateur-fishing-amendment-regulations-no-2-2002.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations (No 2) 2002 (SR 2002/245) by omitting the expression “5A(2),”.
-- Subclause (1) was amended, as from 1 October 2004, by regulation [7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/283-fisheries-central-area-amateur-fishing-amendment-regulations-2004.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/283) by omitting the expression “3C(2)(a) or (3)(a),”.
-- Subclause (2) was amended, as from 31 August 2002, by regulation [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/245-fisheries-central-area-amateur-fishing-amendment-regulations-no-2-2002.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations (No 2) 2002 (SR 2002/245) by substituting the expression “or 3C(3)(b)” for the expression “3C(3)(b), or 5A(3)”.
-- Subclause (2) was amended, as from 15 January 2004, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/378-fisheries-central-area-amateur-fishing-amendment-regulations-no-2-2003.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations (No 2) 2003 (SR 2003/378) by substituting the expression “3C(3)(b), or 5C” for the expression “or 3C(3)(b)”.
-- Subclause (2) was amended, as from 1 October 2004, by regulation [7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/283-fisheries-central-area-amateur-fishing-amendment-regulations-2004.md) Fisheries (Central Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/283) by omitting the expression “3C(2)(b), 3C(3)(b),”. The amending authority proposed to omit the expression “3C(2)(b) or 3C(3)(b),”; however, subclause (2) did not contain this expression, so the expression “3C(2)(b), 3C(3)(b),” was editorially omitted.
+- Regulation 6: substituted, on 1 October 2001, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/262-fisheries-central-area-amateur-fishing-amendment-regulations-2001.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2001 (SR 2001/262).
+- Regulation 6(1): amended, on 1 October 2009, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/240-fisheries-central-area-amateur-fishing-amendment-regulations-2009.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2009 (SR 2009/240).
+- Regulation 6(1): amended, on 1 October 2004, by [regulation 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/283-fisheries-central-area-amateur-fishing-amendment-regulations-2004.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/283).
+- Regulation 6(2): amended, on 1 October 2004, pursuant to [regulation 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/283-fisheries-central-area-amateur-fishing-amendment-regulations-2004.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/283).
+- Regulation 6(2): amended, on 15 January 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/378-fisheries-central-area-amateur-fishing-amendment-regulations-no-2-2003.md) of the Fisheries (Central Area Amateur Fishing) Amendment Regulations (No 2) 2003 (SR 2003/378).
 
 </details>
 
@@ -383,19 +437,9 @@ No person shall use any set net within those waters defined by a line beginning 
 
 The Fisheries (Maori Eel Fisheries) Notice 1983 (SR 1983/298) is hereby revoked.
 
-P G MILLEN,
+P G Millen,<br>Clerk of the Executive Council.
 
-Clerk of the Executive Council.
-
-<a id="DLM115279"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations replace that part of the Fisheries (Maori Eel Fisheries) Notice 1983 that relates to the Hokio Stream. The regulations also impose net restrictions on the taking of finfish from the area known as the Wairoa Hard, and restrict fishing around the Sugar Loaf Islands. They should be considered in conjunction with the [Fisheries (Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) (SR 1986/221) which impose controls of nationwide application.
-
-Issued under the authority of the Regulations Act 1936.
+Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 4 September 1986.
 
@@ -403,14 +447,65 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is an eprint of the Fisheries (Central Area Amateur Fishing) Regulations 1986. It incorporates all the amendments to the regulations as at 20 November 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Fisheries (Central Area Amateur Fishing) Regulations 1986. The reprint incorporates all the amendments to the regulations as at 1 October 2009, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (Central Area Amateur Fishing) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/240-fisheries-central-area-amateur-fishing-amendment-regulations-2009.md) (SR 2009/240)
 
 [Fisheries (Central Area Amateur Fishing) Amendment Regulations (No 2) 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/404-fisheries-central-area-amateur-fishing-amendment-regulations-no-2-2008.md) (SR 2008/404)
 
 [Fisheries (Central Area Amateur Fishing) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/268-fisheries-central-area-amateur-fishing-amendment-regulations-2008.md) (SR 2008/268)
+
+[Fisheries (Central Area Amateur Fishing) Amendment Regulations 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/283-fisheries-central-area-amateur-fishing-amendment-regulations-2004.md) (SR 2004/283)
+
+[Fisheries (Central Area Amateur Fishing) Amendment Regulations (No 2) 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/378-fisheries-central-area-amateur-fishing-amendment-regulations-no-2-2003.md) (SR 2003/378)
+
+[Fisheries (Central Area Amateur Fishing) Amendment Regulations (No 2) 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/245-fisheries-central-area-amateur-fishing-amendment-regulations-no-2-2002.md) (SR 2002/245)
+
+[Fisheries (Central Area Amateur Fishing) Amendment Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/262-fisheries-central-area-amateur-fishing-amendment-regulations-2001.md) (SR 2001/262)
+
+[Fisheries (Central Area Amateur Fishing) Amendment Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/180-fisheries-central-area-amateur-fishing-amendment-regulations-1999.md) (SR 1999/180)
+
+Fisheries (Central Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1996/20)
+
+Fisheries (Central Area Amateur Fishing) Regulations 1986, Amendment No 3 (SR 1995/233)
+
+Fisheries (Central Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/286)
