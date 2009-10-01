@@ -10,17 +10,19 @@ gazetted: "2002-09-30"
 
 # Securities Act (Rights, Options, and Convertible Securities) Exemption Notice 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/318-securities-act-rights-options-and-convertible-securities-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/318-securities-act-rights-options-and-convertible-securities-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/318-securities-act-rights-options-and-convertible-securities-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/318/en/2009-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/318-securities-act-rights-options-and-convertible-securities-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/318-securities-act-rights-options-and-convertible-securities-exemption-notice-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/318-securities-act-rights-options-and-convertible-securities-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/318/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 May 2009
+**Version as at:** 1 October 2009
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
 
-This notice is administered in the Securities Commission.
+This notice is administered by the Securities Commission.
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice.
+
+**Notice**
 
 <a id="DLM163318"></a>
 
@@ -62,11 +64,11 @@ This notice expires on the close of 30 September 2012.
 
 **registered holder** means the person shown as the holder of the security in the register of securities kept by the issuer in accordance with [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act
 
-**Regulations** means the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
+**Regulations** means the Securities Regulations 2009
 
-**share warrant** means a warrant stating that the bearer of the warrant is entitled to the shares specified in the warrant, being shares for which no amount is payable to the issuer of the shares.
+**share warrant** means a warrant stating that the bearer of the warrant is entitled to the shares specified in the warrant, being shares for which no amount is payable to the issuer of the shares
 
-**specified securities market** means a securities market operated by New Zealand Exchange Limited or by ASX Limited, a company incorporated in Australia
+**specified securities market** means a securities market operated by New Zealand Exchange Limited or by ASX Limited, a company incorporated in Australia.
 
 (2) In this notice, a reference to an option, share warrant, convertible note, preference share, or preference unit includes a reference to a security that is in the nature of an option, share warrant, convertible note, preference share, or preference unit.
 
@@ -76,6 +78,7 @@ This notice expires on the close of 30 September 2012.
 
 - Clause 4(1) **convertible security**: inserted, on 29 May 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/149-securities-act-rights-options-and-convertible-securities-exemption-amendment.md) of the Securities Act (Rights, Options, and Convertible Securities) Exemption Amendment Notice 2009 (SR 2009/149).
 - Clause 4(1) **NZSE**: revoked, on 21 December 2007, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/405-securities-act-rights-options-and-convertible-securities-exemption-amendment.md) of the Securities Act (Rights, Options, and Convertible Securities) Exemption Amendment Notice (No 2) 2007 (SR 2007/405).
+- Clause 4(1) **Regulations**: substituted, on 1 October 2009, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/265-securities-act-rights-options-and-convertible-securities-exemption-amendment.md) of the Securities Act (Rights, Options, and Convertible Securities) Exemption Amendment Notice (No 2) 2009 (SR 2009/265).
 - Clause 4(1) **specified securities market**: added, on 21 December 2007, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/405-securities-act-rights-options-and-convertible-securities-exemption-amendment.md) of the Securities Act (Rights, Options, and Convertible Securities) Exemption Amendment Notice (No 2) 2007 (SR 2007/405).
 
 </details>
@@ -145,7 +148,7 @@ This notice expires on the close of 30 September 2012.
   - (iii) the convertible security was quoted on a specified securities market on allotment, and remains quoted on a specified securities market for the period that it is current; and
   - (iv) the new security is quoted on a specified securities market on allotment.
 
-(2) In [clauses 8](#DLM163335) and [9](#DLM163336), new security means the equity security or unit referred to in [clause 5(1)](#DLM163332) or [clause 6(1)](#DLM163333) or [clause 7(1)](#DLM163334), as the case may be.
+(2) In [clauses 8](#DLM163335) and [9](#DLM163336), **new security** means the equity security or unit referred to in [clause 5(1)](#DLM163332) or [clause 6(1)](#DLM163333) or [clause 7(1)](#DLM163334), as the case may be.
 
 <details><summary>Amendment history</summary>
 
@@ -172,9 +175,19 @@ This notice expires on the close of 30 September 2012.
 
 <a id="DLM163337"></a>
 
-#### 10 Exemption relating to rights issue
+#### 10 Exemptions relating to rights issue
 
-Every person is exempted from [section 37A(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of any allotment of securities to any subscriber for those securities in whose favour an offer of those securities (being an offer of securities to which [regulation 4(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Regulations applies) has been renounced.
+(1) Every person is exempted from [section 37A(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of any allotment of securities to any subscriber for those securities in whose favour an offer of those securities (being an offer of securities to which [regulation 4(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) of the Securities Regulations 1983 or [regulation 6(1)(a) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Regulations applies) has been renounced.
+
+(2) Every person is exempted from [section 37A(1)(ab)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act in respect of an allotment of securities to a subscriber for those securities in whose favour an offer of those securities has been renounced to the extent that the offer is an offer made to persons who already hold securities of the issuer.
+
+<details><summary>Amendment history</summary>
+
+- Clause 10 heading: amended, on 1 October 2009, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/265-securities-act-rights-options-and-convertible-securities-exemption-amendment.md) of the Securities Act (Rights, Options, and Convertible Securities) Exemption Amendment Notice (No 2) 2009 (SR 2009/265).
+- Clause 10(1): amended, on 1 October 2009, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/265-securities-act-rights-options-and-convertible-securities-exemption-amendment.md) of the Securities Act (Rights, Options, and Convertible Securities) Exemption Amendment Notice (No 2) 2009 (SR 2009/265).
+- Clause 10(2): added, on 1 October 2009, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/265-securities-act-rights-options-and-convertible-securities-exemption-amendment.md) of the Securities Act (Rights, Options, and Convertible Securities) Exemption Amendment Notice (No 2) 2009 (SR 2009/265).
+
+</details>
 
 <a id="DLM163338"></a>
 
@@ -239,7 +252,7 @@ The exemption in [clause 11](#DLM163338) from [section 37A(1)(a)](https://github
 - (a) that the investment statement relating to both the convertible securities and the new securities includes the following:
   - (i) a statement to the effect that changes of circumstance occurring between the date of the allotment of the convertible securities and the conversion date of those securities may have a material effect on the new securities (including their price) or the issuer:
   - (ii) a statement that important information relating to the securities (including their price) and the issuer will be disclosed in accordance with the continuous disclosure provisions of the listing rules of each specified securities market on which the convertible security is quoted:
-  - (iii) notice that, between 5 and 10 working days before the earliest date on which the election to convert may be made, a pre-conversion statement
+  - (iii) notice that, between 5 and 10 working days before the earliest date on which the election to convert may be made, a pre-conversion statement—
     - (A) will be provided to the operator of each specified securities market on which the convertible security is quoted, for release to the market; and
     - (B) will be available on the issuer's Internet site:
   - (iv) notice of what the pre-conversion statement will contain, as described in subclause (3):
@@ -287,21 +300,9 @@ Dated at Wellington this 27th day of September 2002.
 
 The Common Seal of the Securities Commission was affixed in the presence of:
 
-L.A.J. Kavanagh,
+\[Seal\]
 
-Member.
-
-\[LS\]
-
-<a id="DLM163345"></a>
-
-## Explanatory note
-
-*This note is not part of the notice, but is intended to indicate its general effect.*
-
-This notice, which comes into force on 1 October 2002 and expires on 30 September 2007, replaces the Securities Act (Rights, Options, and Convertible Securities) Exemption Notice 1997. The provisions of that notice have been carried forward, although they have been recast. In addition, certain drafting changes have been made to reflect current drafting practice.
-
-[Clauses 11](#DLM163338) and [12](#DLM163343) are new. Under clauses 11 and 12, the allotter of an equity security or unit is exempted, subject to conditions, from [section 37A(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 if the equity security or unit is allotted on the conversion of a convertible security (such as an option or convertible note).
+L A J Kavanagh,<br>Member.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -311,13 +312,48 @@ Date of notification in *Gazette*: 30 September 2002.
 
 ### 1 General
 
-This is an eprint of the Securities Act (Rights, Options, and Convertible Securities) Exemption Notice 2002. It incorporates all the amendments to the notice as at 29 May 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Securities Act (Rights, Options, and Convertible Securities) Exemption Notice 2002. The reprint incorporates all the amendments to the notice as at 1 October 2009, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- typeface and type size (Times Roman, generally in 11.5 point)
+- layout of provisions, including:
+  - indentation
+  - position of section headings (eg, the number and heading now appear above the section)
+- format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- position of the date of assent (it now appears on the front page of each Act)
+- punctuation (eg, colons are not used after definitions)
+- Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- case and appearance of letters and words, including:
+  - format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - small capital letters in section and subsection references are now capital letters
+- schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- running heads (the information that appears at the top of each page)
+- format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Securities Act (Rights, Options, and Convertible Securities) Exemption Amendment Notice (No 2) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/265-securities-act-rights-options-and-convertible-securities-exemption-amendment.md) (SR 2009/265)
 
 [Securities Act (Rights, Options, and Convertible Securities) Exemption Amendment Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/149-securities-act-rights-options-and-convertible-securities-exemption-amendment.md) (SR 2009/149)
 
