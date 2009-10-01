@@ -10,15 +10,15 @@ gazetted: "1983-07-07"
 
 # Securities Regulations 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/121/en/2008-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1983/121/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 April 2008
+**Version as at:** 1 October 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
 A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
 
-These regulations are administered in the Department of Justice.
+These regulations are administered in the Ministry of Economic Development.
 
 PURSUANT to section [70(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, and in accordance with a recommendation of the Securities Commission, hereby makes the following regulations.
 
@@ -29,6 +29,23 @@ PURSUANT to section [70(1)](https://github.com/joshmcarthur/nz-legislation/blob/
 (1) These regulations may be cited as the Securities Regulations 1983.
 
 (2) These regulations shall come into force on the 1st day of September 1983.
+
+<a id="DLM2422721"></a>
+
+#### 1A Application of these regulations
+
+(1) These regulations are subject to [regulations 50 to 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009.
+
+(2) In particular,—
+
+- (a) these regulations apply only in accordance with [regulations 50 to 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009; and
+- (b) these regulations do not apply to an offer of securities if the [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) apply to the offer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1A: inserted, on 1 October 2009, by [regulation 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
+
+</details>
 
 <a id="DLM85805"></a>
 
@@ -91,22 +108,6 @@ PURSUANT to section [70(1)](https://github.com/joshmcarthur/nz-legislation/blob/
 </details>
 
 **Broadcasting station** includes a diffusion service
-
-**Call building society share** has the meaning set out in regulation [2B(1)](#DLM86311)
-
-<details><summary>Amendment history</summary>
-
-- Call building society share: this definition was inserted, as from 1 October 1997, by regulation [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) Securities Amendment Regulations 1997 (SR 1997/151). *See* regulation [99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) of those Regulations for the transitional provisions.
-
-</details>
-
-**Call debt security** has the meaning set out in regulation [2B(2)](#DLM86311)
-
-<details><summary>Amendment history</summary>
-
-- Call debt security: this definition was inserted, as from 1 October 1997, by regulation [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) Securities Amendment Regulations 1997 (SR 1997/151). *See* regulation [99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) of those Regulations for the transitional provisions.
-
-</details>
 
 **Commission** means the Securities Commission established by the Act
 
@@ -536,14 +537,6 @@ but does not include any such policy, or a security referred to in paragraph (b)
 
 </details>
 
-**Term life insurance policy** has the meaning set out in regulation [2A](#DLM86308)
-
-<details><summary>Amendment history</summary>
-
-- Term life insurance policy: this definition was inserted, as from 1 October 1997, by regulation [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) Securities Amendment Regulations 1997 (SR 1997/151). *See* regulation [99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) of those Regulations for the transitional provisions.
-
-</details>
-
 **Trading exchange**
 
 <details><summary>Amendment history</summary>
@@ -625,9 +618,12 @@ and **related body corporate** has a corresponding meaning.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2(1) **associated persons** or **persons associated with each other** paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Regulation 2(1) **associated persons** or **persons associated with each other** paragraph (a): amended, on 1 April 2008, by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Associated persons: this definition was inserted, as from 1 October 1997, by regulation [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) Securities Amendment Regulations 1997 (SR 1997/151). *See* regulation [99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) of those Regulations for the transitional provisions.
 - Associated persons: paragraph (a) of this definition was amended, as from 1 April 2005, by section [YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) Income Tax Act 2004 (2004 No 35) by substituting the words “Income Tax Act 2004” for the words “Income Tax Act 1994”.
+- Regulation 2(1) **call building society share**: revoked, on 1 October 2009, by [regulation 48(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
+- Regulation 2(1) **call debt security**: revoked, on 1 October 2009, by [regulation 48(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
+- Regulation 2(1) **term life insurance policy**: revoked, on 1 October 2009, by [regulation 48(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
 - Subclause (6) was inserted, as from 1 October 1997, by regulation [2(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) Securities Amendment Regulations 1997 (SR 1997/151). *See* regulation [99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) of those Regulations for the transitional provisions.
 
 </details>
@@ -636,42 +632,25 @@ and **related body corporate** has a corresponding meaning.
 
 #### 2A Exemption for term life insurance policies
 
-For the purposes of the Act,—
-
-- (a) **Term life insurance policy** means a life insurance policy—
-  - (i) Under which an amount (other than an amount not exceeding the sum of the premiums paid to the issuer) is payable only if during the term of the policy the life insured dies or becomes ill or disabled; and
-  - (ii) That is for a specified term which is less than the life expectancy of the life insured (measured in accordance with generally accepted actuarial practice) at the time the policy is issued:
-- (b) A term life insurance policy is not a life insurance policy or a security.
-
 <details><summary>Amendment history</summary>
 
-- Regulations 2A to 2C were inserted, as from 1 October 1997, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) Securities Amendment Regulations 1997 (SR 1997/151). *See* regulation [99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) of those Regulations for the transitional provisions.
+- Regulation 2A: revoked, on 1 October 2009, by [regulation 48(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM86311"></a>
 
 #### 2B Meaning of **call building society share** and **call debt security**
 
-(1) For the purposes of section [5(2D)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act, **call building society share** means a share issued by a building society under which—
-
-- (a) The shareholder has a right to demand repayment of the value of the share in full at any time; and
-- (b) The building society has an obligation to repay the value of the share in full not later than 1 working day after such a demand is made; and
-- (c) The rate of dividend or interest payable or any other benefit provided does not alter as a result of the demand being made; and
-- (d) No fee or other amount is payable as a result of the principal sum not having been held by the issuer for a particular period of time.
-
-(2) For the purposes of section [5(2D)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act, **call debt security** means a debt security under which—
-
-- (a) The security holder has a right to demand repayment of the principal sum in full at any time; and
-- (b) The issuer has an obligation to repay the principal sum in full not later than 1 working day after such a demand is made; and
-- (c) The rate of interest payable or any other benefit provided does not alter as a result of the demand being made; and
-- (d) No fee or other amount is payable as a result of the principal sum not having been held by the issuer for a particular period of time.
-
 <details><summary>Amendment history</summary>
 
-- Regulations 2A to 2C were inserted, as from 1 October 1997, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) Securities Amendment Regulations 1997 (SR 1997/151). *See* regulation [99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) of those Regulations for the transitional provisions.
+- Regulation 2B: revoked, on 1 October 2009, by [regulation 48(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM86315"></a>
 
@@ -1151,7 +1130,7 @@ The securities have been accepted for listing by \[*name of registered exchange*
 
 <details><summary>Amendment history</summary>
 
-- Part 3A (comprising section 23A) was inserted, as from 1 October 1997, by regulation [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) Securities Amendment Regulations 1997 (SR 1997/151). *See* regulation [99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) of those Regulations for the transitional provisions.
+- Part 3A: revoked, on 1 October 2009, by [regulation 48(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
 
 </details>
 
@@ -1159,26 +1138,23 @@ The securities have been accepted for listing by \[*name of registered exchange*
 
 #### 23A Information to be disclosed by issuers on request
 
-The documents, information, and other matters that may be requested by a security holder from an issuer under section [54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act are as follows:
-
-- (a) A copy of the most recent annual report of the issuer (or, if the issuer is a manager or superannuation trustee, the scheme) sent, or required to be sent, by the issuer to persons entitled by any enactment or rule of law to receive an annual report of the issuer or scheme:
-- (b) A copy of the most recent financial statements of the issuer (or, if the issuer is a manager or superannuation trustee, the scheme) required to be registered under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), together with all documents that are required to be registered with those financial statements:
-- (c) A copy of any deed of trust or deed of participation relating to the securities held by the security holder (incorporating or together with all amendments to that deed), except that the copy of the deed of trust or deed of participation need not include information about any identifiable security holder or prospective investor:
-- (d) A copy of any guarantee of payment of any money owing in respect of the securities held by the security holder, and the most recent annual or half-yearly financial statements of the guarantor (or, at the option of the issuer, if a guarantor is a member of a guaranteeing group, the most recent annual or half-yearly consolidated financial statements of the group) together with all documents that are required by any enactment or rule of law to be incorporated in, attached to, or accompany those financial statements:
-- (e) A copy of the most recent prospectus relating to securities of the kind held by the security holder, together with copies of any documents registered under the Act for the purpose of extending the period during which allotments may be made under that prospectus:
-- (f) A copy of the most recent investment statement relating to securities of the kind held by the security holder:
-- (g) If prospective information about returns on the securities held by the security holder was contained in any prospectus, disclosure statement, or advertisement, a comparison (if practicable, in the same form and for the same period as the prospective information) of the actual returns against the prospective returns:
-- (h) If prospective financial information about the issuer (or, if the issuer is a manager or superannuation trustee, the scheme) was contained in any prospectus, disclosure statement, or advertisement, a comparison (if practicable, in the same form and for the same period as the prospective financial information) of the actual results against the prospective financial information.
-
 <details><summary>Amendment history</summary>
 
-- Part 3A (comprising section 23A) was inserted, as from 1 October 1997, by regulation [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) Securities Amendment Regulations 1997 (SR 1997/151). *See* regulation [99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) of those Regulations for the transitional provisions.
+- Regulation 23A: revoked, on 1 October 2009, by [regulation 48(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM86395"></a>
 
 ## Part 4 Content of trust deeds and deeds of participation
+
+<details><summary>Amendment history</summary>
+
+- Part 4: revoked, on 1 October 2009, by [regulation 48(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
+
+</details>
 
 ### Trust deeds
 
@@ -1186,26 +1162,13 @@ The documents, information, and other matters that may be requested by a securit
 
 #### 24 Clauses deemed to be contained in trust deeds
 
-(1) [Clauses 1 to 3](#DLM88047) of Schedule 5 to these regulations shall be deemed to be contained in every trust deed required for the purposes of the Act and relating to debt securities (whether or not the trust deed was registered before the date of commencement of these regulations).
-
-(2) In addition, [clauses 4 to 11](#DLM1010962) of Schedule 5 are deemed to be contained in every trust deed referred to in subclause (1) for an issuer that,—
-
-- (a) in the ordinary course of business, continuously offers debt securities to the public for subscription; and
-- (b) carries on the business of lending money or providing financial services; and
-- (c) is not—
-  - (i) a building society (within the meaning of [section 2(1)](../../../act/public/1965/22-building-societies-act-1965.md#DLM367774) of the Building Societies Act 1965); or
-  - (ii) a credit union (within the meaning of [section 2](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59737) of the Friendly Societies and Credit Unions Act 1982); or
-  - (iii) a co-operative company registered under [Part 2 or Part 3](../../../act/public/1996/24-co-operative-companies-act-1996.md#DLM376831) of the Co-operative Companies Act 1996.
-
-(3) Subclause (2) applies whether or not the trust deed was registered before the date on which this regulation comes into force.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 24(1): amended, on 21 September 2007, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/274-securities-amendment-regulations-2007.md) of the Securities Amendment Regulations 2007 (SR 2007/274).
-- Regulation 24(2): added, on 21 September 2007, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/274-securities-amendment-regulations-2007.md) of the Securities Amendment Regulations 2007 (SR 2007/274).
-- Regulation 24(3): added, on 21 September 2007, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/274-securities-amendment-regulations-2007.md) of the Securities Amendment Regulations 2007 (SR 2007/274).
+- Regulation 24: revoked, on 1 October 2009, by [regulation 48(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
 
 </details>
+
+*\[Revoked\]*
 
 ### Deeds of participation
 
@@ -1213,54 +1176,71 @@ The documents, information, and other matters that may be requested by a securit
 
 #### 25 Contents of deeds of participation
 
-Without limiting the provisions that may be contained in a deed of participation required for the purposes of the Act and relating to participatory securities, every such deed shall include provisions specifying the matters set out in Schedule [6](#DLM88051) to these regulations.
+<details><summary>Amendment history</summary>
+
+- Regulation 25: revoked, on 1 October 2009, by [regulation 48(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM86500"></a>
 
 #### 26 Clauses deemed to be contained in deeds of participation
 
-The clauses set out in Schedule [7](#DLM88062) to these regulations shall be deemed to be contained in every deed of participation required for the purposes of this Act and relating to participatory securities.
+<details><summary>Amendment history</summary>
+
+- Regulation 26: revoked, on 1 October 2009, by [regulation 48(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM86501"></a>
 
 ## Part 5 Miscellaneous provisions
 
+<details><summary>Amendment history</summary>
+
+- Part 5: revoked, on 1 October 2009, by [regulation 48(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
+
+</details>
+
 <a id="DLM86502"></a>
 
 #### 27 Form of declaration of non-disclosure
 
-Every declaration of non-disclosure, made for the purposes of section [67(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act shall be in the form set out in Schedule [8](#DLM88069) to these regulations.
+<details><summary>Amendment history</summary>
+
+- Regulation 27: revoked, on 1 October 2009, by [regulation 48(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM86503"></a>
 
 #### 27A Prescribed rate of interest
 
-The rate of interest payable under sections [37(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [37A(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [38F(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [44(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act is 10% per annum.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 27A was inserted, as from 1 October 1997, by regulation [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) Securities Amendment Regulations 1997 (SR 1997/151). *See* regulation [99](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) of those Regulations for the transitional provisions.
+- Regulation 27A: revoked, on 1 October 2009, by [regulation 48(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM86505"></a>
 
 #### 28 Transitional provisions
 
-(1) Notwithstanding any other enactment nothing in Part [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or in any of sections [71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act or in these regulations shall apply in respect of an offer of securities made before the close of the 31st day of March 1984 if—
+<details><summary>Amendment history</summary>
 
-- (a) The offer is one to which the Companies Act 1955 would have applied if the offer had been made before the commencement of these regulations, and a prospectus relating to the offer is registered pursuant to section 51 of that Act not later than the 30th day of September 1983; or
-- (b) The offer is one to which the Protection of Depositors Act 1968 would have applied if the offer had been made before the commencement of these regulations, and a copy of a trust deed relating to the offer and a copy of the invitation signed by the borrower is filed with the Registrar pursuant to section 4(1)(d) of that Act not later than the 30th day of September 1983; or
-- (c) The offer is one to which the Syndicates Act 1973 would have applied if the offer had been made before the date of commencement of these regulations, and a prospectus relating to the offer is registered pursuant to section 15 of that Act not later than the 30th day of September 1983.
+- Regulation 28: revoked, on 1 October 2009, by [regulation 48(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
 
-(2) Notwithstanding sections [71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act, until 4 pm on the 30th day of September 1983, the Registrar may—
+</details>
 
-- (a) Register prospectuses pursuant to the Companies Act 1955 or the Syndicates Act 1973 as if the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) had not been enacted; and
-- (b) Accept copies of trust deeds and invitations for filing under the Protection of Depositors Act 1968 as if the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) had not been enacted.
-
-(3) A trust deed relating to debt securities, or a copy thereof, that has been registered by the Registrar before the date of commencement of these regulations or pursuant to subclause [(1)](#DLM86505) or subclause [(2)](#DLM86505) of this regulation (together with any instruments amending the deed that have been so registered by the Registrar) shall in the case of an offer of debt securities to which the Act applies be deemed to be a trust deed registered under section [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act:
-
-Provided that sections [46(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [47(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act (which require the Registrar to give certificates of registration) shall not apply in respect of any such deed or instrument.
+*\[Revoked\]*
 
 <a id="DLM86506"></a>
 
@@ -4993,191 +4973,9 @@ reg [17(2)](#DLM86361)
 
 reg [24](#DLM86397)
 
-<a id="DLM88047"></a>
-
-#### 1 Duties of trustee
-
-(1) The trustee shall exercise reasonable diligence to ascertain whether or not any breach of the terms of the deed or of the terms of the offer of the debt securities has occurred and, except where it is satisfied that the breach will not materially prejudice the security (if any) of the debt securities or the interests of the holders thereof, shall do all such things as it is empowered to do to cause any breach of those terms to be remedied.
-
-(2) The trustee shall exercise reasonable diligence to ascertain whether or not the assets of the borrowing group that are or may be available, whether by way of security or otherwise, are sufficient or likely to be sufficient to discharge the amounts of the debt securities as they become due.
-
-<a id="DLM88048"></a>
-
-#### 2 Right of trustee to obtain information
-
-(1) The trustee shall be entitled to receive all notices of and other communications relating to any general meeting of the issuer which any member of the issuer is entitled to receive.
-
-(2) Any representative of the trustee, being a person authorised to act for the purposes of this clause by resolution of the directors or other governing body of the trustee, shall be entitled to attend any general meeting of the issuer, and to be heard at any such meeting which he attends on any part of the business of the meeting which concerns the trustee as such or the holders of debt securities for whom it is trustee.
-
-(3) The issuer shall from time to time—
-
-- (a) At the request in writing of the trustee, make available for its inspection the whole of the accounting and other records of the issuer:
-- (b) Give to the trustee such information as it requires with respect to all matters relating to such records.
-
-<a id="DLM88049"></a>
-
-#### 3 Meetings
-
-(1) At the request in writing of the trustee or of persons holding not less than one-tenth in nominal value of the issued debt securities to which the deed relates, the issuer shall summon a meeting of the holders of those securities for the purpose of considering the financial statements of the issuer for its last preceding financial year, or of giving directions to the trustee in relation to the exercise of its powers.
-
-(2) Every meeting summoned pursuant to subclause [(1)](#DLM88049) of this clause shall be summoned by sending by post a notice, specifying the time and place of the meeting, to every holder of such securities at his last known address not later than 14 days before the date of the proposed meeting. The meeting shall be held under the chairmanship of a person nominated by the trustee or such other person as may be appointed in that behalf by the holders of the securities present at the meeting.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 5, clause 3(1) was amended, as from 1 October 1997, by regulation [96](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) Securities Amendment Regulations 1997 (SR 1997/151) by substituting the words “financial statements” for the words “accounts and balance sheet”.
-
-</details>
-
-<a id="DLM1010962"></a>
-
-#### 4 Obligation to provide regular reports and certificate
-
-(1) The issuer is obliged to provide to the trustee, within 30 days of the end of each month, the monthly management report prepared for the directors of the issuer.
-
-(2) The issuer is obliged to provide a monthly report to the trustee, in a form required by the trustee and within 30 days of the end of each month, on—
-
-- (a) the liquidity of the issuer; and
-- (b) the asset quality of the issuer (including arrears reports, and restructured, impaired, past due, and bad debts); and
-- (c) reinvestment rates; and
-- (d) any breaches by members of the borrowing group of financial covenants in financing arrangements with third parties.
-
-(3) The issuer is obliged to provide a certificate to the trustee, at least once in every 3 months, certifying that at all times during the period covered by the report—
-
-- (a) the current prospectus of the issuer has been up to date and not false or misleading in a material particular; and
-- (b) the issuer has complied with all provisions of the trust deed.
-
-(4) Both the report referred to in subclause (2) and the certificate referred to in subclause (3) must be signed by at least 2 directors on behalf of the board of the issuer or, if the issuer has only 1 director, by that director.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 5 clause 4: added, on 21 September 2007, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/274-securities-amendment-regulations-2007.md) of the Securities Amendment Regulations 2007 (SR 2007/274).
-
-</details>
-
-<a id="DLM1010963"></a>
-
-#### 5 Obligation to keep trustee informed
-
-(1) The issuer is obliged to advise the trustee, in advance or as soon as it is known, of—
-
-- (a) every change in ownership of the shares in the issuer that results in a change to the effective control of the issuer; and
-- (b) every change of directors of the issuer; and
-- (c) significant changes in the senior management of the issuer.
-
-(2) The issuer is obliged to notify the trustee, in advance, of any major transaction (as defined in the Companies Act 1993), or any related series of transactions that have the effect of a major transaction, entered into by the issuer.
-
-(3) The issuer is obliged to provide any other reports that the trustee, by written notice, requires the issuer to provide, within the time (which must be reasonable in the circumstances) specified by the trustee.
-
-(4) Reports required under subclause (3) may be about any of the matters referred to in clause 4 or this clause, or any other matter relevant to the performance of the trustee's duties, and may include forward-looking reports.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 5 clause 5: added, on 21 September 2007, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/274-securities-amendment-regulations-2007.md) of the Securities Amendment Regulations 2007 (SR 2007/274).
-
-</details>
-
-<a id="DLM1010964"></a>
-
-#### 6 Obligation to audit or review half-yearly financial statements
-
-(1) The issuer is obliged to have the half-yearly financial statements of the borrowing group audited, unless the trustee expressly waives this requirement.
-
-(2) If the trustee waives the requirement for half-yearly audits, the issuer is obliged instead to have the half-yearly financial statements of the borrowing group reviewed by its auditor.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 5 clause 6: added, on 21 September 2007, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/274-securities-amendment-regulations-2007.md) of the Securities Amendment Regulations 2007 (SR 2007/274).
-
-</details>
-
-<a id="DLM1010965"></a>
-
-#### 7 Obligation to provide financial statements to trustee
-
-(1) The issuer is obliged to provide the trustee with copies of the annual financial statements and half-yearly financial statements of the borrowing group within 3 months of the end of the relevant financial year or half-year.
-
-(2) The financial statements given to the trustee must be signed by at least 2 directors on behalf of the board of the issuer or, if there is only 1 director, by that director.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 5 clause 7: added, on 21 September 2007, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/274-securities-amendment-regulations-2007.md) of the Securities Amendment Regulations 2007 (SR 2007/274).
-
-</details>
-
-<a id="DLM1010966"></a>
-
-#### 8 Obligation concerning appointment, etc, of auditors
-
-(1) The issuer is obliged to consult with the trustee before recommending the appointment or reappointment of a person as an auditor, and must ensure that any comments of the trustee concerning the proposed auditor are brought to the attention of the person or persons appointing or reappointing the auditor.
-
-(2) The issuer is obliged to notify the trustee if an auditor resigns from appointment, or declines to accept appointment or reappointment, and must also pass on to the trustee any explanation provided by the auditor for resigning from appointment or declining to accept appointment or reappointment.
-
-(3) The issuer is obliged to refrain from attempting to prevent a person who has resigned from appointment as an auditor, or declined to accept appointment or reappointment as an auditor, from offering an explanation, or disclosing to the trustee the reason, for resigning or declining appointment or reappointment.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 5 clause 8: added, on 21 September 2007, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/274-securities-amendment-regulations-2007.md) of the Securities Amendment Regulations 2007 (SR 2007/274).
-
-</details>
-
-<a id="DLM1010967"></a>
-
-#### 9 Terms of appointment of auditor
-
-(1) The issuer is obliged to ensure that the terms set out in subclause (2) are included in the terms of appointment of its auditor, whether the auditor is conducting an audit or a review.
-
-(2) The terms are as follows:
-
-- (a) that the auditor will report separately to the trustee on any matter, immediately upon becoming aware of it, that is (in the opinion of the auditor)—
-  - (i) relevant to the exercise of the powers or performance of the duties of the trustee; or
-  - (ii) likely to call for further investigation by the trustee in the interests of security holders:
-- (b) that the auditor will report separately to the trustee on whether, during the period covered by the audit or review, and so far as matters observed in the conduct of the audit or review are concerned,—
-  - (i) all reports and certificates given by the issuer to the trustee give a true and fair view of the matters to which they relate; and
-  - (ii) any directors' opinions expressed to the trustee are reasonable:
-- (c) that the auditor will confirm its audit opinion for the benefit of the trustee:
-- (d) that the auditor will provide the trustee with a copy of the management letter, setting out the material findings of the audit or review, that is provided to the board of the issuer:
-- (e) that the auditor will meet with the trustee, without any representative of the issuer being present, to discuss matters arising in the performance of the audit or review and to answer any questions the trustee may have concerning the audit or review.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 5 clause 9: added, on 21 September 2007, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/274-securities-amendment-regulations-2007.md) of the Securities Amendment Regulations 2007 (SR 2007/274).
-
-</details>
-
-<a id="DLM1010968"></a>
-
-#### 10 Right of trustee to appoint independent auditor
-
-(1) The trustee is entitled to appoint an independent auditor to audit the financial statements of the borrowing group if—
-
-- (a) the auditor appointed by the issuer is not, or is not a partner of, an audit firm that—
-  - (i) has at least 5 partners; and
-  - (ii) receives at least 20% of its revenue from audit or audit-related work; or
-- (b) in the reasonable opinion of the trustee, the auditor appointed by the issuer does not have sufficient experience or capacity to undertake the audit of the issuer.
-
-(2) The fees and expenses of the independent auditor, which must be reasonable in the circumstances, must be determined by the trustee and paid by the issuer.
-
-(3) If an independent auditor is appointed, the issuer is obliged to cooperate in permitting the auditor to carry out the audit.
-
-(4) The trustee must ensure that the terms of the appointment of the auditor include the terms set out in clause 9(2).
-
-<details><summary>Amendment history</summary>
-
-- Schedule 5 clause 10: added, on 21 September 2007, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/274-securities-amendment-regulations-2007.md) of the Securities Amendment Regulations 2007 (SR 2007/274).
-
-</details>
-
-<a id="DLM1010969"></a>
-
-#### 11 Right of trustee to engage expert
-
-(1) The trustee is entitled to engage an expert (such as an auditor, investigating accountant, valuer, or actuary) to assist the trustee to determine the true financial position of the issuer if the trustee considers, on reasonable grounds, that it requires the assistance of the expert.
-
-(2) If the trustee engages an expert under this clause, the fees and expenses of the expert, which must be reasonable in the circumstances, must be paid by the issuer.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 5 clause 11: added, on 21 September 2007, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/274-securities-amendment-regulations-2007.md) of the Securities Amendment Regulations 2007 (SR 2007/274).
+- Schedule 5: revoked, on 1 October 2009, by [regulation 48(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
 
 </details>
 
@@ -5187,73 +4985,11 @@ reg [24](#DLM86397)
 
 reg [25](#DLM86399)
 
-<a id="DLM88052"></a>
-
-###### Matters to be specified in deeds of participation
-
-<a id="DLM88053"></a>
-
-#### 1 Objects of scheme
-
-The businesses or other activities in which the assets of the scheme may be used.
-
-<a id="DLM88054"></a>
-
-#### 2 Capital of scheme
-
-(1) The number and amount of each class of participatory securities that have been or may be issued in respect of the scheme.
-
-(2) The liability of the holders of participatory securities to contribute to the scheme before the winding up thereof.
-
-(3) The total amount of participatory securities that must be allotted before the commencement of the scheme.
-
-<a id="DLM88055"></a>
-
-#### 3 Redemption and transfer of participatory securities
-
-The terms relating to the redemption, transfer, and transmission of the participatory securities.
-
-<a id="DLM88056"></a>
-
-#### 4 Winding up of scheme
-
-(1) The circumstances in which the scheme shall or may be wound up, and the procedure therefor.
-
-(2) The rights and liabilities of holders of participatory securities on and in the course of the winding up of the scheme.
-
-<a id="DLM88057"></a>
-
-#### 5 Meetings
-
-The frequency of, procedure for convening and holding, the business to be conducted at, and the voting rights at meetings of holders of participatory securities.
-
-<a id="DLM88058"></a>
-
-#### 6 Manager
-
-(1) The terms relating to the appointment, remuneration, and removal from office of the manager of the scheme.
-
-(2) The powers and duties of the manager of the scheme, including any borrowing powers.
-
-<a id="DLM88059"></a>
-
-#### 7 Surpluses
-
-The terms relating to the use or distribution of any surpluses of the scheme.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 6, clause 7 was amended, as from 1 October 1997, by regulation [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) Securities Amendment Regulations 1997 (SR 1997/151) by substituting the word “surpluses” for the words “profits”.
+- Schedule 6: revoked, on 1 October 2009, by [regulation 48(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
 
 </details>
-
-<a id="DLM88061"></a>
-
-#### 8 Statutory supervisor
-
-(1) The procedure to be adopted in the event of a vacancy in the office of statutory supervisor.
-
-(2) The terms relating to the remuneration and costs of the statutory supervisor.
 
 <a id="DLM88062"></a>
 
@@ -5261,68 +4997,9 @@ The terms relating to the use or distribution of any surpluses of the scheme.
 
 reg [26](#DLM86500)
 
-<a id="DLM88063"></a>
-
-###### Clauses deemed to be contained in deeds of participation
-
-<a id="DLM88064"></a>
-
-#### 1 Duties of statutory supervisor
-
-The statutory supervisor shall exercise reasonable diligence to ascertain whether or not any breach of the terms of the deed or of the offer of the participatory securities has occurred and, except where he is satisfied that the breach will not materially prejudice the interests of the holders of the participatory securities, shall do all such things as he is empowered to do to cause any breach of those terms to be remedied.
-
-<a id="DLM88065"></a>
-
-#### 2 Right of statutory supervisor to obtain information
-
-(1) The statutory supervisor shall be entitled to receive all notices and other communications relating to the scheme which any holder of the participatory securities is entitled to receive.
-
-(2) The statutory supervisor, or any representative of the statutory supervisor (being a person authorised to act for the purposes of this clause by the statutory supervisor), shall be entitled to attend any meeting of the holders of the participatory securities, and to be heard at any such meeting on any part of the business of the meeting which concerns the statutory supervisor as such or the holders of the participatory securities.
-
-(3) The manager of the scheme shall from time to time—
-
-- (a) At the request in writing of the statutory supervisor, make available for his inspection the whole of the accounting and other records relating to the scheme:
-- (b) Give to the statutory supervisor such information as he requires with respect to all matters relating to such records.
-
-<a id="DLM88066"></a>
-
-#### 3 Duties and liabilities of manager
-
-(1) The manager of the scheme shall have the following duties:
-
-- (a) To use his best endeavours and skill to ensure that the affairs of the scheme are conducted in a proper and efficient manner:
-- (b) To use due diligence and vigilance in the exercise and performance of his functions, powers, and duties as a manager:
-- (c) To account to the members of the scheme for all money that he receives on behalf of the scheme:
-- (d) Not to pay out or invest or apply any money belonging to the scheme for any purpose that is not directed by or authorised in the deed:
-- (e) To supply to the members of the scheme, in general meeting, such oral or written information relating to the affairs of the scheme as any member has given him reasonable notice to supply.
-
-(2) The manager of the scheme shall establish an account or accounts to be kept in the name of the scheme at such bank or banks as he may from time to time decide; and the manager shall ensure that all money received on behalf of the scheme is paid into such a bank account as soon as practicable.
-
-(3) The manager of the scheme shall have the same liability for any acts and omissions by him in the exercise and performance of his functions, powers, and duties as manager as he would have if he exercised and performed those functions, powers, and duties as a trustee of the property of the scheme, and shall be entitled to the same relief from such liability as he would be if he were such a trustee.
-
-<a id="DLM88067"></a>
-
-#### 4 Meetings
-
-(1) The manager of the scheme shall from time to time—
-
-- (a) Summon a meeting of the holders of the issued participatory securities for the purpose of considering the financial statements of the scheme for its last preceding financial year, which meeting shall be held not later than 6 months after the end of that financial year:
-- (b) At the request in writing of the statutory supervisor, or of persons holding not less than one-tenth in nominal value of the issued participatory securities, summon a meeting of the holders of those securities for the purpose of giving to the statutory supervisor their opinions or directions in relation to the exercise of his powers.
-
-(2) The statutory supervisor—
-
-- (a) May on his own volition or at the request of the manager; and
-- (b) Shall at the request in writing of persons holding not less than one—tenth in nominal value of the issued participatory securities—
-
-summon a meeting of the holders of the issued participatory securities for the purpose of giving to him their opinions or directions in relation to the exercise of his powers.
-
-(3) Every meeting summoned pursuant to this clause shall be summoned by sending by post a notice, specifying the time and place of the meeting, to every holder of the issued participatory securities at his last known address not later than 14 days before the date of the proposed meeting. The meeting shall be held under the chairmanship of a person nominated by the statutory supervisor or such other person as may be appointed in that behalf by the holders of the participatory securities present at the meeting.
-
-(4) The manager shall provide the statutory supervisor with a copy of the register of participatory securities kept pursuant to section [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act, and of all changes therein.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 7, clause 4(1)(a) was amended, as from 1 October 1997, by regulation [98](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/151-securities-amendment-regulations-1997.md) Securities Amendment Regulations 1997 (SR 1997/151) by substituting the words “financial statements” for the words “accounts and balance sheet”.
+- Schedule 7: revoked, on 1 October 2009, by [regulation 48(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
 
 </details>
 
@@ -5332,37 +5009,15 @@ summon a meeting of the holders of the issued participatory securities for the p
 
 reg [27](#DLM86502)
 
-###### Section [67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+<details><summary>Amendment history</summary>
 
-![Image](121-securities-regulations-1983/reg_nzl_pub.1983_121_end_sch.eighth_frm.309_parag.338_gph.310_v1.jpg) I, \[Insert name\], of \[Insert place of abode and occupation\], solemnly and sincerely declare that: (1) The Registrar of Companies has authorised me to exercise, for the purposes of the \[Specify the Act(s), being the Securities Act 1978 or an Act specified in the First Schedule to the Securities Act 1978, for the purposes of which the powers are to be exercised\], the powers specified in section 67(1) of the Securities Act 1978 in relation to the issuer(s) or promoter(s) named in the Schedule to this declaration. (2) I have been informed that the exercise of the powers specified in section 67(1) of the Securities Act 1978 in relation to the issuer(s) or promoter(s) named in the Schedule to this declaration has been requested (or approved) by the Securities Commission. (3) I will not, except— (a) In accordance with section 67(5) of the Securities Act 1978; or (b) For the purposes of the \[Specify the Act(s), being the Securities Act 1978 or an Act specified in the First Schedule to the Securities Act 1978, for the purposes of which the powers are to be exercised\]; or (c) In the course of any criminal proceeding,—make a record of or divulge or communicate to any person other than the Registrar any information that I acquire by an inspection under section 67(1) of the Securities Act 1978. Schedule Names of Issuers or Promoters And I make this solemn declaration conscientiously believing the same to be true and by virtue of the Oaths and Declarations Act 1957.Declared at this day of 19 before me:A solicitor of the High Court of New Zealand, a Justice of the Peace, a Registrar of the High Court or of any District Court, (or any other person authorised to take a statutory declaration).
+- Schedule 8: revoked, on 1 October 2009, by [regulation 48(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
+
+</details>
 
 P G MILLEN,
 
 Clerk of the Executive Council.
-
-<a id="DLM88073"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations come into force on 1 September 1983. In general terms, the principal effect of the regulations is to prescribe the contents of prospectuses containing offers of securities to the public and advertisements relating to offers of securities to the public. The regulations also relate to the contents of trust deeds and deeds of participation.
-
-Part [1](#DLM86318) of the regulations (when read together with Schedules [1](#DLM86506), [2](#DLM86731), and [3](#DLM87140) Schedules) sets out the matters to be included in prospectuses containing offers of, respectively, equity, debt, and participatory securities.
-
-Part [2](#DLM86343) of the regulations relates to the contents of advertisements which refer to offers of securities and sets out the matters which may not be contained in advertisements or which may only be contained on certain specified conditions.
-
-Part [3](#DLM86369) of the regulations applies to both prospectuses and advertisements and specifies certain matters which may not be contained therein or which may only be included on certain conditions.
-
-Part [4](#DLM86395) of the regulations relates to trust deeds and deeds of participation. Regulation [24](#DLM86397) provides that the clauses set out in Schedule [5](#DLM88046) are deemed to be contained in trust deeds relating to debt securities. Regulation [25](#DLM86399) provides that every deed of participation shall include provisions specifying the matters set out in Schedule [6](#DLM88051) and regulation [26](#DLM86500) provides that the clauses set out in Schedule [7](#DLM88062) are deemed to be contained in every deed of participation.
-
-Part [5](#DLM86501) relates to the form of declaration of non—disclosure required under section [67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and contains (in regulation [28](#DLM86505)) transitional provisions the general effect of which is to permit certain types of offers of securities to be made under enactments repealed by that Act if an offer of that type is made before 31 March 1984.
-
-The types of offer are—
-
-- (a) An offer to which the Companies Act 1955 would have applied if the offer had been made before the commencement of the regulations where a prospectus relating to the offer is registered pursuant to section 51 of that Act not later than 30 September 1983:
-- (b) An offer to which the Protection of Depositors Act 1968 would have applied if the offer had been made before the commencement of the regulations and a copy of a trust deed relating to the offer is filed with the Registrar of Companies under section 4(1)(d) of that Act not later than 30 September 1983:
-- (c) An offer to which the Syndicates Act 1973 would have applied if the offer had been made before the commencement of the regulations, and a prospectus relating to the offer is registered under section 15 of that Act not later than 30 September 1983.
 
 Issued under the authority of the Regulations Act 1936.
 
@@ -5439,16 +5094,18 @@ Date of notification in *Gazette*: 13 March 2008.
 
 ### 1 General
 
-This is an eprint of the Securities Regulations 1983. It incorporates all the amendments to the Securities Regulations 1983 as at 10 April 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Securities Regulations 1983. It incorporates all the amendments to the regulations as at 1 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
 
+Securities Regulations 2009 (SR 2009/230): [regulations 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md), [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)
+
 [Securities Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/65-securities-amendment-regulations-2008.md) (SR 2008/65)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176)
 
 [Securities Amendment Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/274-securities-amendment-regulations-2007.md) (SR 2007/274)
