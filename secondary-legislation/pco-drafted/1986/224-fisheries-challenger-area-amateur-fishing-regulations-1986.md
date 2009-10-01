@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Challenger Area Amateur Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/224/en/2009-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/224/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2009
+**Version as at:** 1 October 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -329,14 +329,30 @@ Notwithstanding regulation [6](https://github.com/joshmcarthur/nz-legislation/bl
 | *Species of fish* | *Minimum Set Net Mesh Size (mm)* |
 | Blue moki | 114 |
 | Bluenose | 160 |
+| Butterfish | 100 |
+| Grey mullet | 100 |
 | Hapuku/bass | 160 |
 | Kahawai | 100 |
-| Grey mullet | 100 |
+| Red moki | 114 |
 | School shark | 150 |
 
 <details><summary>Amendment history</summary>
 
 - Regulations 2A, 2B, and 3B were inserted by regulations 2 and 3 Fisheries (Challenger Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1993/287).
+- Regulation 3B table Butterfish: inserted, on 1 October 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/242-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/242).
+- Regulation 3B table Red moki: inserted, on 1 October 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/242-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/242).
+
+</details>
+
+<a id="DLM2421409"></a>
+
+#### 3C Minimum size for sand flounder in Challenger Fisheries Management Area
+
+Despite [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986, a person must not take or possess in the Challenger Fisheries Management Area a sand flounder that is less than 25 cm in length.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3C: inserted, on 1 October 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/242-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/242).
 
 </details>
 
@@ -609,14 +625,6 @@ P G MILLEN,
 
 Clerk of the Executive Council.
 
-<a id="DLM115594"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations replace the Fisheries (Double Cove Prohibition) Notice 1983 and the Fisheries (Nelson Amateur Fishing) Notice 1984, and impose similar controls. They should be considered in conjunction with the [Fisheries (Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) (SR 1986/221) which impose prohibitions and controls of nationwide application.
-
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 4 September 1986.
@@ -625,13 +633,17 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is an eprint of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986. It incorporates all the amendments to the regulations as at 1 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries (Challenger Area Amateur Fishing) Regulations 1986. It incorporates all the amendments to the regulations as at 1 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (Challenger Area Amateur Fishing) Amendment Regulations (No 2) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/242-fisheries-challenger-area-amateur-fishing-amendment-regulations-no-2-2009.md) (SR 2009/242)
 
 [Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/99-fisheries-challenger-area-amateur-fishing-amendment-regulations-2009.md) (SR 2009/99)
 
