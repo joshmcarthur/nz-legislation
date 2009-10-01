@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2009-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 June 2009
+**Version as at:** 1 October 2009
 
 **Assent:** 17 July 1987
 
@@ -1388,10 +1388,11 @@ Section [2](#DLM122247)
 
 <a id="DLM123618"></a>
 
-### 1 Classes of local authorities
+### Part 1 Classes of local authorities
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1: amended, on 1 October 2009, by [section 165](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349369) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Part 1 was amended, as from 1 July 2003, by section [262](../2002/84-local-government-act-2002.md#DLM174088) Local Government Act 2002 (2002 No 84), by omitting the item relating to “city councils.” *See* sections [273 to 314](../2002/84-local-government-act-2002.md#DLM174200) of that Act as to the savings and transitional provisions.
 - Part 1 was amended, as from 1 October 1991, by section [362](../1991/69-resource-management-act-1991.md#DLM239393) Resource Management Act 1991 (1991 No 69) by inserting the item relating to “Community boards”.
 - Part 1 was amended, as from 1 August 2003, by section [100](../2003/23-resource-management-amendment-act-2003.md#DLM197004) Resource Management Amendment Act 2003 (2003 No 23) by inserting the item relating to “Community boards” by inserting the expression “34A,” after the expression “34,”. *See* sections [109 to 113](../2003/23-resource-management-amendment-act-2003.md#DLM197018) of that Act as to the transitional and savings provisions.
@@ -1403,7 +1404,7 @@ Section [2](#DLM122247)
 
 - Administering bodies of reserves as defined in section [2(1)](../1977/66-reserves-act-1977.md#DLM444310) of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) (other than a Minister of the Crown or a Department)
 - Airport Authorities (other than airport companies (as defined in section [2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823)))
-- Community boards, boards of inquiry, public bodies, special tribunals, or any person given authority to conduct hearings under sections [33](../1991/69-resource-management-act-1991.md#DLM232593), [34](../1991/69-resource-management-act-1991.md#DLM233000), [34A](../1991/69-resource-management-act-1991.md#DLM233006), [117](../1991/69-resource-management-act-1991.md#DLM234875), [146](../1991/69-resource-management-act-1991.md#DLM235411), or [202](../1991/69-resource-management-act-1991.md#DLM236756) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+- Community boards, boards of inquiry, public bodies, special tribunals, or any person given authority to conduct hearings under sections [33](../1991/69-resource-management-act-1991.md#DLM232593), [34](../1991/69-resource-management-act-1991.md#DLM233000), [34A](../1991/69-resource-management-act-1991.md#DLM233006), [117](../1991/69-resource-management-act-1991.md#DLM234875), [149J](../1991/69-resource-management-act-1991.md#DLM2417778), or [202](../1991/69-resource-management-act-1991.md#DLM236756) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 - Community Boards
 - Irrigation Boards
 - Licensing Trusts
@@ -1611,13 +1612,17 @@ Section [58(2)](#DLM123615)
 
 ### 1 General
 
-This is an eprint of the Local Government Official Information and Meetings Act 1987. It incorporates all the amendments to the Act as at 29 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Local Government Official Information and Meetings Act 1987. It incorporates all the amendments to the Act as at 1 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31): [section 165](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349369)
 
 Criminal Disclosure Act 2008 (2008 No 38): [section 37](../2008/38-criminal-disclosure-act-2008.md#DLM1378897)
 
