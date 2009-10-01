@@ -10,17 +10,27 @@ gazetted: "1991-04-11"
 
 # Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/57/en/2009-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/57/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2009
+**Version as at:** 1 October 2009
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Catherine A Tizard, Governor-General
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+**Order in Council**
 
-These regulations are administered in the Ministry of Fisheries .
+At Wellington this 8th day of April 1991
 
-PURSUANT to section [89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+
+A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+
+These regulations are administered by the Ministry of Fisheries.
+
+Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+
+**Regulations**
 
 <a id="DLM145809"></a>
 
@@ -38,7 +48,7 @@ These regulations apply in respect of all persons taking or possessing any fish 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 2 was substituted, as from 15 July 1999, by regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/183-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 1999 (SR 1999/183).
+- Regulation 2: substituted, on 15 July 1999, by [regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/183-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 1999 (SR 1999/183).
 
 </details>
 
@@ -50,437 +60,187 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) or the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191)
 
-<details><summary>Amendment history</summary>
+**barracouta** means a fish of the species *Thyrsites atun*
 
-- Act: this definition was inserted, as from 15 July 1999, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/183-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 1999 (SR 1999/183).
+**blue cod** means a fish of the species *Parapercis colias*
 
-</details>
+**blue cod pot**—
 
-**Barracouta** means a fish of the species *Thyrsites atun*
+- (a) means any pot (whether baited or not) that is capable of catching or holding blue cod; and
+- (b) includes any other device capable of catching, holding, or storing blue cod; but
+- (c) does not include a rock lobster pot
 
-<details><summary>Amendment history</summary>
+**blue moki** means a fish of the species *Latridopsis ciliaris*
 
-- Barracouta: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+**bluenose** means a fish of the species *Hyperoglyphe antarctica*
 
-</details>
+**blue shark** means a fish of the species *Prionace glauca*
 
-**Blue cod** means a fish of the species *Parapercis colias*
+**bronze shark** means a fish of the species *Carcharhinus brachyurus*
 
-<details><summary>Amendment history</summary>
+**butterfish** means a fish of the species *Odax pullus* or *Odax cyanoallix*
 
-- Blue cod: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+**dredge** means a device towed on or over or capable of being towed on or over the seabed primarily for the collection of shellfish; and includes a box dredge or ring device
 
-</details>
+**dropline** or **dahn line** means a weighted line to which a number of hooks are attached to the bottom portion that is placed vertically for the purposes of taking fish
 
-**Blue cod pot**—
+**elephant fish** means a fish of the species *Callorhynchus milii*
 
-- (a) Means any pot (whether baited or not) that is capable of catching or holding blue cod; and
-- (b) Includes any other device capable of catching, holding, or storing blue cod; but
-- (c) Does not include a rock lobster pot:
+**Fiordland (Te Moana o Atawhenua) Marine Area** means the area established by [section 6(1)](../../../act/public/2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md#DLM341252) of the Fiordland (Te Moana o Atawhenua) Marine Management Act 2005
 
-<details><summary>Amendment history</summary>
+**flatfish** means a fish of the species—
 
-- Blue cod pot: this definition was inserted, as from 1 October 1994, by regulation 2 Fisheries (Southland and Sub-Antarctic areas Amateur Fishing) Regulations 1991, Amendment No 2 (SR 1994/173).
+- (a) sand flounder (“dab”, “white”, or “square” flounder) (*Rhombosolea plebeia*); or
+- (b) lemon sole (*Pelotretis flavilatus*); or
+- (c) New Zealand sole (*Peltorhampus novaezeelandiae*); or
+- (d) flounder (“yellow belly”) ( *Rhombosolea leporina*); or
+- (e) black flounder (*Rhombosolea retiaria*); or
+- (f) greenblack flounder (*Rhombosolea tapirina*); or
+- (g) brill (*Colistium guntheri*); or
+- (h) turbot (*Colistium nudipinnis*)
 
-</details>
+**grey mullet** means a fish of the species *Mugil cephalus*
 
-**Blue moki** means a fish of the species *Latridopsis ciliaris*
+**hammerhead shark** means a fish of the species *Sphyrna zygaena*
 
-<details><summary>Amendment history</summary>
-
-- Blue moki: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Bluenose** means a fish of the species *Hyperoglyphe antarctica*
-
-<details><summary>Amendment history</summary>
-
-- Bluenose: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Blue shark** means a fish of the species *Prionace glauca*
-
-<details><summary>Amendment history</summary>
-
-- Blue shark: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Bronze shark** means a fish of the species *Carcharhinus brachyurus*
-
-<details><summary>Amendment history</summary>
-
-- Bronze shark: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Butterfish** means a fish of the species *Odax pullus* or *Odax cyanoallix*
-
-<details><summary>Amendment history</summary>
-
-- Butterfish: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Dredge** means a device towed on or over or capable of being towed on or over the seabed primarily for the collection of shellfish; and includes a box dredge or ring device
-
-<details><summary>Amendment history</summary>
-
-- Dredge: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**dropline or dahn line** means a weighted line to which a number of hooks are attached to the bottom portion that is placed vertically for the purposes of taking fish
-
-<details><summary>Amendment history</summary>
-
-- dropline or dahn line: this definition was inserted, as from 30 June 2005, by regulation [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
-
-</details>
-
-**Elephant fish** means a fish of the species *Callorhynchus milii*
-
-<details><summary>Amendment history</summary>
-
-- Elephant fish: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Fiordland (Te Moana o Atawhenua) Marine Area** means the area established by section [6(1)](../../../act/public/2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md#DLM341252) of the [Fiordland (Te Moana o Atawhenua) Marine Management Act 2005](../../../act/public/2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md#DLM341225)
-
-<details><summary>Amendment history</summary>
-
-- Fiordland (Te Moana o Atawhenua) Marine Area: this definition was inserted, as from 30 June 2005, by regulation [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
-
-</details>
-
-**Flatfish** means a fish of the species—
-
-- (a) Sand flounder (“dab”, “white”, or “square” flounder) (*Rhombosolea plebia*); or
-- (b) Lemon sole (*Pelotretis flavlatus*); or
-- (c) New Zealand sole (*Peltorhampus novazeelandiae*); or
-- (d) Flounder (yellow belly) (*Rhombosolea leporina*); or
-- (e) Black flounder (*Rhombosolea retiaria*); or
-- (f) Greenback flounder (*Rhombosolea tapirina*); or
-- (g) Brill (*Colistium guntheri*); or
-- (h) Turbot (*Colistium nudipinnis*):
-
-<details><summary>Amendment history</summary>
-
-- Flatfish: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Grey mullet** means a fish of the species *Mugil cephalus*
-
-<details><summary>Amendment history</summary>
-
-- Grey mullet: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Groper**
-
-<details><summary>Amendment history</summary>
-
-- Groper: this definition was revoked by regulation 2(1) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Hammerhead shark** means a fish of the species *Sphyrna zygaena*
-
-<details><summary>Amendment history</summary>
-
-- Hammerhead shark: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Hapuku bass** means a fish of the species *Polyprion oxygeneios* or *Polyprion moene*
-
-<details><summary>Amendment history</summary>
-
-- Hapuku bass: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
+**hapuku/bass** means a fish of the species *Polyprion oxygeneios* or *Polyprion moene*
 
 **internal waters of Fiordland** means an area within the Fiordland (Te Moana o Atawhenua) Marine Area described in the [Schedule](#DLM146323)
 
-<details><summary>Amendment history</summary>
+**kahawai** means a fish of the species *Arripis trutta*
 
-- internal waters of Fiordland: this definition was inserted, as from 30 June 2005, by regulation [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
+**kingfish** means a fish of the species *Seriola lalandi* (formerly known as *Seriola grandis*)
 
-</details>
+**lamprey** means a fish of the species *Geotria australis*
 
-**Kahawai** means a fish of the species *Arripis trutta*
+**ling** means a fish of the species *Genypterus blacodes*
 
-<details><summary>Amendment history</summary>
+**longline** means any line to which more than 7 hooks (whether baited or not) are attached
 
-- Kahawai: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+**loop** means a snare, lasso, or noose attached to a length of tubing that is used to take fish by being placed over the fish and being drawn tight
 
-</details>
+**mako shark** means a fish of the species *Isurus oxyrinchus*
 
-**Kingfish** means a fish of the species *Seriola lalandi* (formerly known as *Seriola grandis*)
+**marblefish** means a fish of the species *Aplodactylus etheridgi* or *Aplodactylus arctidens*
 
-<details><summary>Amendment history</summary>
+**marlin** means a fish of the species *Tetrapturus audax, Makaira nigricans,* or *Makaira indica*
 
-- Kingfish: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Lamprey** means a fish of the species *Geotria australis*
-
-<details><summary>Amendment history</summary>
-
-- Lamprey: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Ling** means a fish of the species *Genypterus blacodes*
-
-<details><summary>Amendment history</summary>
-
-- Ling: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Longline** means any line to which more than 7 hooks (whether baited or not) are attached
-
-<details><summary>Amendment history</summary>
-
-- Longline: this definition was inserted, as from 1 October 1994, by regulation 2 Fisheries (Southland and Sub-Antarctic areas Amateur Fishing) Regulations 1991, Amendment No 2 (SR 1994/173).
-
-</details>
-
-**Mako shark** means a fish of the species *Isurus oxyrinchus*
-
-<details><summary>Amendment history</summary>
-
-- Mako shark: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Marblefish** means a fish of the species *Aplodactylus etheridgi* or *Aplodactylus arctidens*
-
-<details><summary>Amendment history</summary>
-
-- Marblefish: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Marlin** means a fish of the species *Tetrapturus audax, Makaira nigricans,* or *Makaira indica*
-
-<details><summary>Amendment history</summary>
-
-- Marlin: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**paua** means a shellfish of the following species
+**paua** means a shellfish of the following species:
 
 - (a) ordinary paua (*Haliotis iris*):
 - (b) yellow foot paua (*Haliotis australis*):
 - (c) virgin paua (*Haliotis virginea*)
 
-<details><summary>Amendment history</summary>
+**porbeagle shark** means a fish of the species *Lamna nasus*
 
-- paua: this definition was inserted, as from 30 June 2005, by regulation [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
+**red cod** means a fish of the species *Pseudophycis bacchus*
 
-</details>
+**red coral** means a coelenterate of the order *stylasterina*
 
-**Porbeagle shark** means a fish of the species *Lamna nasus*
+**red gurnard** means a fish of the species *Chelidonichthys kumu*
 
-<details><summary>Amendment history</summary>
+**red moki** means a fish of the species *Cheilodactylus spectabilis*
 
-- Porbeagle shark: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Red cod** means a fish of the species *Pseudophycis bacchus*
-
-<details><summary>Amendment history</summary>
-
-- Red cod: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Red coral** means a coelenterate of the order stylasterina
-
-**Red gurnard** means a fish of the species *Chelidonichthys kumu*
-
-<details><summary>Amendment history</summary>
-
-- Red gurnard: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Red moki** means a fish of the species *Cheilodactylus spectabilis*
-
-<details><summary>Amendment history</summary>
-
-- Red moki: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Rig** means a fish of the species *Mustelus lenticulatus*
-
-<details><summary>Amendment history</summary>
-
-- Rig: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
+**rig** means a fish of the species *Mustelus lenticulatus*
 
 **rock lobster** means the fish that has the scientific name *Jasus edwardsii* (commonly known as the spiny or red lobster) or *Jasus verreauxi* (commonly known as the packhorse or green rock lobster)
 
-<details><summary>Amendment history</summary>
+**rock lobster holding pot** means a pot or cage that is used, or is capable of being used, for holding or storing rock lobster, but excludes any pot or cage that is capable of catching rock lobster
 
-- rock lobster: this definition was inserted, as from 30 June 2005, by regulation [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
+**rock lobster pot** means any pot, whether baited or not, that is capable of catching or holding rock lobsters, and includes any other device capable of catching, holding, or storing rock lobsters except a loop, bob, or ring pot
 
-</details>
+**scallop** means the mollusc *Pecten novaezelandiae*
 
-**rock lobster pot** means any pot, whether baited or not, which is capable of catching or holding rock lobster; and includes any other device capable of catching, holding, or storing rock lobster
-
-<details><summary>Amendment history</summary>
-
-- rock lobster pot: this definition was inserted, as from 1 October 1994, by regulation 2 Fisheries (Southland and Sub-Antarctic areas Amateur Fishing) Regulations 1991, Amendment No 2 (SR 1994/173).
-- rock lobster pot: this definition was substituted, as from 30 June 2005, by regulation [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
-
-</details>
-
-**Scallop** means the mollusc *Pecten novaezelandiae*
-
-**School shark** means a fish of the species *Galeorhinus australis*
-
-<details><summary>Amendment history</summary>
-
-- School shark: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
+**school shark** means a fish of the species *Galeorhinus australis*
 
 **sea perch** or **Jock Stewart** means a fish of the genus *Helicolenus*
 
-<details><summary>Amendment history</summary>
+**set net** includes a gill net or any other sort of net that acts by enmeshing, entrapping, or entangling any fish
 
-- sea perch or Jock Stewart: this definition was inserted, as from 30 June 2005, by regulation [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
+**seven gilled shark** means a fish of the species *Notorhynchus cepedianus* or *Heptranchias perlo*
 
-</details>
+**skate ray** means a fish of the order *Rajiformes*
 
-**Set net** includes a gill net or any other sort of net that acts by enmeshing, entrapping, or entangling any fish
-
-<details><summary>Amendment history</summary>
-
-- Set net: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Seven gilled shark** means a fish of the species *Notorhynchus cepedianus* or *Heptranchias perlo*
-
-<details><summary>Amendment history</summary>
-
-- Seven gilled shark: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Skate ray** means a fish of the Order *Rajiformes*
-
-<details><summary>Amendment history</summary>
-
-- Skate ray: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Snapper** means a fish of the species *Chrysophrys auratus*
-
-<details><summary>Amendment history</summary>
-
-- Snapper: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
+**snapper** means a fish of the species *Chrysophrys auratus*
 
 **Southland and Sub-Antarctic Fishery Management Areas** means the areas comprising the Southland Fishery Management Area and the Sub-Antarctic Fishery Management Area
 
 **Southland Fishery Management Area** means the fishery management area described as Fishery Management Area 5–Southland in [Schedule 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401190) of the Fisheries Act 1996
 
-**Spiky dog** means a fish of the species *Squalus acanthias*
+**spiky dog** means a fish of the species *Squalus acanthias*
 
-<details><summary>Amendment history</summary>
-
-- Spiky dog: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Stargazer** means a fish of the species *Kathetostoma giganteum*
-
-<details><summary>Amendment history</summary>
-
-- Stargazer: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
+**stargazer** means a fish of the species *Kathetostoma giganteum*
 
 **Sub-Antarctic Fishery Management Area** means the fishery management area described as Fishery Management Area 6–Sub-Antarctic in [Schedule 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401190) of the Fisheries Act 1996
 
-**Tarakihi** means a fish of the species *Nemadactylus macropterus*
+**tarakihi** means a fish of the species *Nemadactylus macropterus*
+
+**thresher shark** means a fish of the species *Alopias vulpinus*
+
+**trevally** means a fish of the species *Caranx georgianus*
+
+**trumpeter** means a fish of the species *Latris lineata*
+
+**warehou** means a fish of the species *Seriolella punctata* or *Seriolella brama*
+
+**wrasse** means a fish of the family *Labridae*.
 
 <details><summary>Amendment history</summary>
 
-- Tarakihi: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Thresher shark** means a fish of the species *Alopias vulpinus*
-
-<details><summary>Amendment history</summary>
-
-- Thresher shark: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Trevally** means a fish of the species *Caranx georgianus*
-
-<details><summary>Amendment history</summary>
-
-- Trevally: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Trumpeter** means a fish of the species *Latris lineata*
-
-<details><summary>Amendment history</summary>
-
-- Trumpeter: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**Warehou** means a fish of the species *Seriolella punctata* or *Seriolella brama*
-
-<details><summary>Amendment history</summary>
-
-- Warehou: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-**White pointer** means a fish of the species *Carcharodon carcharias*
-
-<details><summary>Amendment history</summary>
-
-- White pointer: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-- White pointer: this definition was revoked, as from 1 April 2007, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/47-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2007 (SR 2007/47).
-
-</details>
-
-**Wrasse** means a fish of the family *Labridae*.
-
-<details><summary>Amendment history</summary>
-
-- Wrasse: this definition was inserted, as from 30 September 1993, by regulation 2(2) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-
-</details>
-
-<details><summary>Amendment history</summary>
-
+- Regulation 3 **Act**: inserted, on 15 July 1999, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/183-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 1999 (SR 1999/183).
+- Regulation 3 **barracouta**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **blue cod**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **blue cod pot**: inserted, on 1 October 1994, by regulation 2(1) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 2 (SR 1994/173).
+- Regulation 3 **blue moki**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **bluenose**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **blue shark**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **bronze shark**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **butterfish**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **dredge**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **dropline** or **dahn line**: inserted, on 30 June 2005, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
+- Regulation 3 **elephant fish**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **Fiordland (Te Moana o Atawhenua) Marine Area**: inserted, on 30 June 2005, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
+- Regulation 3 **flatfish**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **grey mullet**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **groper**: revoked, on 30 September 1993, by regulation 2(1) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **hammerhead shark**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **hapuku/bass**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **internal waters of Fiordland**: inserted, on 30 June 2005, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
+- Regulation 3 **kahawai**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **kingfish**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **lamprey**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **ling**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **longline**: inserted, on 1 October 1994, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 2 (SR 1994/173).
+- Regulation 3 **loop**: inserted, on 1 October 2009, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/251-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 3) 2009 (SR 2009/251).
+- Regulation 3 **mako shark**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **marblefish**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **marlin**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **paua**: inserted, on 30 June 2005, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
+- Regulation 3 **porbeagle shark**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **red cod**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **red gurnard**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **red moki**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **rig**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **rock lobster**: inserted, on 30 June 2005, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
+- Regulation 3 **rock lobster holding pot**: inserted, on 1 October 2009, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/251-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 3) 2009 (SR 2009/251).
+- Regulation 3 **rock lobster pot**: substituted, on 1 October 2009, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/251-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 3) 2009 (SR 2009/251).
+- Regulation 3 **school shark**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **sea perch** or **Jock Stewart**: inserted, on 30 June 2005, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
+- Regulation 3 **set net**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **seven gilled shark**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **skate ray**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **snapper**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
 - Regulation 3 **Southland Fishery Management Area**: substituted, on 1 June 2009, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/104-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2009 (SR 2009/104).
+- Regulation 3 **spiky dog**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **stargazer**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
 - Regulation 3 **Sub-Antarctic Fishery Management Area**: substituted, on 1 June 2009, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/104-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2009 (SR 2009/104).
+- Regulation 3 **tarakihi**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **thresher shark**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **trevally**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **trumpeter**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **warehou**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 3 **white pointer**: revoked, on 1 April 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/47-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2007 (SR 2007/47).
+- Regulation 3 **wrasse**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
 
 </details>
 
@@ -511,78 +271,77 @@ In these regulations, unless the context otherwise requires,—
 
 #### 4 Maximum daily number of fish
 
-(1) The following table sets out the maximum daily number of particular species of fish that may be taken or possessed in accordance with subclauses [(2)](#DLM146180) and [(3)](#DLM146180):
+(1) The following table sets out the maximum daily number of particular species of fish that may be taken or possessed in accordance with subclauses (2) and (3):
 
-| Species | Maximum Daily Number |
+| **Species** | **Maximum daily number** |
 | --- | --- |
-| Barracouta \_\_\_\_ | — |
-| Blue cod \_\_\_\_ | — |
-| Blue moki \_\_\_\_ | 15 |
-| Bluenose \_\_\_\_ | — |
-| Blue shark \_\_\_\_ | 1 |
-| Bronze shark \_\_\_\_ | 1 |
-| Butterfish \_\_\_\_ | 15 |
-| Elephant fish \_\_\_\_ | 5 |
-| Flatfish \_\_\_\_ | — |
-| Grey mullet \_\_\_\_ | — |
-| Hammerhead shark \_\_\_\_ | 1 |
-| Kahawai \_\_\_\_ | 15 |
-| Lamprey \_\_\_\_ | — |
-| Ling \_\_\_\_ | — |
-| Mako shark \_\_\_\_ | 1 |
-| Marblefish \_\_\_\_ | — |
-| Marlin \_\_\_\_ | 1 |
-| Porbeagle shark \_\_\_\_ | 1 |
-| Quinnat salmon \_\_\_\_ | 2 |
-| Red cod \_\_\_\_ | 10 |
-| Red gurnard \_\_\_\_ | — |
-| Red moki \_\_\_\_ | 15 |
-| Rig \_\_\_\_ | 5 |
-| School shark \_\_\_\_ | 5 |
-| Seven gilled shark \_\_\_\_ | 1 |
-| Skate ray \_\_\_\_ | 5 |
-| Snapper \_\_\_\_ | — |
-| Spiky dog \_\_\_\_ | 15 |
-| Stargazer \_\_\_\_ | — |
-| Tarakihi \_\_\_\_ | 15 |
-| Thresher shark \_\_\_\_ | 1 |
-| Trevally \_\_\_\_ | — |
-| Trumpeter \_\_\_\_ | 15 |
-| Warehou \_\_\_\_ | 15 |
-|  |  |
-| Wrasse \_\_\_\_ | — |
+| Barracouta | — |
+| Blue cod | — |
+| Blue moki | 15 |
+| Bluenose | — |
+| Blue shark | 1 |
+| Bronze shark | 1 |
+| Butterfish | 15 |
+| Elephant fish | 5 |
+| Flatfish | — |
+| Grey mullet | — |
+| Hammerhead shark | 1 |
+| Kahawai | 15 |
+| Lamprey | — |
+| Ling | — |
+| Mako shark | 1 |
+| Marblefish | — |
+| Marlin | 1 |
+| Porbeagle shark | 1 |
+| Quinnat salmon | 2 |
+| Red cod | 10 |
+| Red gurnard | — |
+| Red moki | 15 |
+| Rig | 5 |
+| School shark | 5 |
+| Seven gilled shark | 1 |
+| Skate ray | 5 |
+| Snapper | — |
+| Spiky dog | 15 |
+| Stargazer | — |
+| Tarakihi | 15 |
+| Thresher shark | 1 |
+| Trevally | — |
+| Trumpeter | 15 |
+| Warehou | 15 |
+| Wrasse | — |
 
 (2) No person may, on any day,—
 
-- (a) Take from within the Southland and Sub-Antarctic Fishery Management Areas any fish in excess of the maximum daily number specified in respect of that fish in the table set out in subclause [(1)](#DLM146180); or
-- (b) Possess more than the specified maximum daily number of any such fish in those areas; or
-- (c) Possess more than the specified maximum daily number of any such fish taken from within those areas.
+- (a) take from within the Southland and Sub-Antarctic Fishery Management Areas any fish in excess of the maximum daily number specified in respect of that fish in the table set out in subclause (1); or
+- (b) possess more than the specified maximum daily number of any such fish in those areas; or
+- (c) possess more than the specified maximum daily number of any such fish taken from within those areas.
 
 (3) No person may, on any day,—
 
-- (a) Take from within the Southland and Sub-Antarctic Fishery Management Areas more than 30 fish to which the table set out in subclause [(1)](#DLM146180) applies; or
-- (b) Possess more than 30 of any such fish in those areas; or
-- (c) Possess more than 30 of any such fish taken from within those areas.
+- (a) take from within the Southland and Sub-Antarctic Fishery Management Areas more than 30 fish to which the table set out in subclause (1) applies; or
+- (b) possess more than 30 of any such fish in those areas; or
+- (c) possess more than 30 of any such fish taken from within those areas.
 
-(3A) The total numbers referred to in subclause [(3)](#DLM146180) include any hapuku/bass taken or possessed in accordance with regulation [4AA(2)](#DLM146190) or [(3)](#DLM146190).
+(3A) The total numbers referred to in subclause (3) include any hapuku/bass or any sea perch (Jock Stewart) taken or possessed in accordance with [regulation 4AA(2)](#DLM146190) or (3).
 
 (4) No person may, on any day,—
 
-- (a) Take from within the Southland and Sub-Antarctic Fishery Management Areas a total quantity of hapuku/bass and kingfish exceeding 5; or
-- (b) Possess a total quantity of hapuku/bass and kingfish exceeding 5 in those areas; or
-- (c) Possess a total quantity of hapuku/bass and kingfish exceeding 5 taken from within those areas.
+- (a) take from within the Southland and Sub-Antarctic Fishery Management Areas a total quantity of hapuku/bass and kingfish exceeding 5; or
+- (b) possess a total quantity of hapuku/bass and kingfish exceeding 5 in those areas; or
+- (c) possess a total quantity of hapuku/bass and kingfish exceeding 5 taken from within those areas.
 
 (5) No person may, on any day,—
 
-- (a) Take from within the Southland and Sub-Antarctic Fishery Management Areas more than 3 kingfish; or
-- (b) Possess more than 3 kingfish in those areas; or
-- (c) Possess more than 3 kingfish taken from within those areas.
+- (a) take from within the Southland and Sub-Antarctic Fishery Management Areas more than 3 kingfish; or
+- (b) possess more than 3 kingfish in those areas; or
+- (c) possess more than 3 kingfish taken from within those areas.
 
 (6) No person may, on any day,—
 
-- (a) take more than 15 blue cod from within those waters of Paterson Inlet lying inside a straight line drawn from Ackers Point on Stewart Island (at 46°53.80′S and 168°09.80′E) to Bullers Point on The Neck on Stewart Island (at 46°55.23′S and 168° 11.65'E); or
-- (b) Possess more than 15 blue cod in those waters; or
-- (c) Possess more than 15 blue cod taken from within those waters.
+- (a) take more than 15 blue cod from within those waters of Paterson Inlet lying inside a straight line drawn from Ackers Point on Stewart Island (at 46°53.80′S and 168°09.80′E) to Bullers Point on The Neck on Stewart Island (at 46°55.23′S and 168°11.65′E); or
+- (b) possess more than 15 blue cod in those waters; or
+- (c) possess more than 15 blue cod taken from within those waters.
 
 (7) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit of fish (as specified in this regulation), but not more than 3 times the daily limit.
 
@@ -590,15 +349,16 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4 was substituted, as from 15 July 1999, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/183-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 1999 (SR 1999/183).
-- Regulation 4(1) table Red cod: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/31-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2008 (SR 2008/31).
-- Subclause (1) was amended, as from 1 April 2007, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/47-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2007 (SR 2007/47) by omitting the item relating to “white pointer”.
-- Subclause (3A) was inserted, as from 30 June 2005, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
-- Subclause (3A) was amended, as from 1 July 2005, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/195-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2005 (SR 2005/195) by inserting “or any sea perch (Jock Stewart)” after “any hapuku/bass”.
-- Subclause (6)(a) was substituted, as from 26 July 2001, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/149-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2001 (SR 2001/149).
+- Regulation 4: substituted, on 15 July 1999, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/183-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 1999 (SR 1999/183).
+- Regulation 4(1) table: amended, on 1 April 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/31-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2008 (SR 2008/31).
+- Regulation 4(1) table: amended, on 1 April 2007, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/47-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2007 (SR 2007/47).
+- Regulation 4(3A): inserted, on 30 June 2005, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
+- Regulation 4(3A): amended, on 1 July 2005, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/195-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2005 (SR 2005/195).
+- Regulation 4(6)(a): substituted, on 26 July 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/149-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md)of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2001 (SR 2001/149).
 - Regulation 4(6)(a): amended, on 1 June 2009, by [regulation 5(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/104-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2009 (SR 2009/104).
 - Regulation 4(6)(a): amended, on 1 June 2009, by [regulation 5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/104-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2009 (SR 2009/104).
-- Subclauses (7) and (8) were inserted, as from 1 October 2001, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/272-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/272).
+- Regulation 4(7): added, on 1 October 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/272-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/272).
+- Regulation 4(8): added, on 1 October 2001, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/272-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/272).
 
 </details>
 
@@ -606,7 +366,7 @@ In these regulations, unless the context otherwise requires,—
 
 #### 4AA Maximum daily number of fish in Fiordland (Te Moana o Atawhenua) Marine Area, including internal waters of Fiordland
 
-(1) The following table sets out the maximum daily number of particular species of fish that may be taken or possessed in accordance with subclauses [(2)](#DLM146190) and [(3)](#DLM146190):
+(1) The following table sets out the maximum daily number of particular species of fish that may be taken or possessed in accordance with subclauses (2) and (3):
 
 |  |  |  |
 | --- | --- | --- |
@@ -620,18 +380,18 @@ In these regulations, unless the context otherwise requires,—
 
 (2) No person may, on any day,—
 
-- (a) take from within the Fiordland (Te Moana o Atawhenua) Marine Area any fish in excess of the maximum daily number specified in respect of that fish in the second column of the table set out in subclause [(1)](#DLM146190); or
+- (a) take from within the Fiordland (Te Moana o Atawhenua) Marine Area any fish in excess of the maximum daily number specified in respect of that fish in the second column of the table set out in subclause (1); or
 - (b) possess more than the specified maximum daily number of any such fish taken from within that area.
 
 (3) No person may, on any day,—
 
-- (a) take from within any internal waters of Fiordland any fish in excess of the maximum daily number specified in respect of that fish in the third column of the table set out in subclause [(1)](#DLM146190); or
+- (a) take from within any internal waters of Fiordland any fish in excess of the maximum daily number specified in respect of that fish in the third column of the table set out in subclause (1); or
 - (b) possess more than the specified maximum daily number of any such fish taken from within those waters.
 
-(4) The maximum daily numbers specified in the table set out in subclause [(1)](#DLM146190) are subject to the following conditions:
+(4) The maximum daily numbers specified in the table set out in subclause (1) are subject to the following conditions:
 
-- (a) the maximum daily numbers of fish specified in the second column of the table includes any fish taken from the internal waters of Fiordland in accordance with subclause [(3)](#DLM146190):
-- (b) the maximum daily numbers specified in the third column of the table in respect of blue cod are subject to the prohibition set out in regulation [3A(2)](#DLM146176).
+- (a) the maximum daily numbers of fish specified in the second column of the table includes any fish taken from the internal waters of Fiordland in accordance with subclause (3):
+- (b) the maximum daily numbers specified in the third column of the table in respect of blue cod are subject to the prohibition set out in [regulation 3A(2)](#DLM146176).
 
 (5) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit of fish (as specified in this regulation).
 
@@ -639,7 +399,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Regulations 4AA and 4AAB were inserted, as from 30 June 2005, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
+- Regulation 4AA: inserted, on 30 June 2005, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
 
 </details>
 
@@ -651,19 +411,29 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) not more than 2 dahn lines are possessed on, or used or set from, that vessel on any day; and
 - (b) no dahn line possessed on, or used or set from, that vessel has more than 5 hooks attached; and
-- (c) not more than 3 rock lobster pots are possessed on, or used or set from, that vessel on any day; and
-- (d) no dredge or set net is possessed on, or used or set from, that vessel at any time.
+- (c) not more than 3 rock lobster pots capable of being used to take rock lobster are possessed on, or used or set from, that vessel on any day; and
+- (d) if there are 2 or more people on that vessel on any day, not more than 2 rock lobster holding pots are possessed, or used, on or from that vessel on that day; and
+- (e) if there is only 1 person on the vessel on any day, not more than 1 rock lobster holding pot is possessed, or used, on or from that vessel on that day; and
+- (f) no dredge or set net is possessed on, or used or set from, that vessel at any time.
 
 (2) No person may—
 
 - (a) use or set a blue cod pot within the internal waters of Fiordland; or
-- (b) on any day possess, use, or set more than 3 rock lobster pots within the Fiordland (Te Moana o Atawhenua) Marine Area.
+- (b) on any day possess, use, or set more than 3 rock lobster pots capable of being used to take rock lobster within the Fiordland (Te Moana o Atawhenua) Marine Area; or
+- (c) on any day possess or use more than 1 rock lobster holding pot within the Fiordland (Te Moana o Atawhenua) Marine Area.
 
-(3) A person contravenes this subclause if the person fails to comply with the limits or prohibitions specified in subclause [(1)](#DLM146193) or subclause [(2)](#DLM146193).
+(3) A person contravenes this subclause if the person fails to comply with the limits or prohibitions specified in subclause (1) or (2).
+
+(4) Despite [regulation 15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986, no person may use, set, possess, or have on board any vessel or vehicle any rock lobster holding pot within the Fiordland (Te Moana o Atawhenua) Marine Area unless the rock lobster holding pot and the buoy or float attached to the rock lobster holding pot or float line are clearly and permanently marked,—
+
+- (a) in the case of a rock lobster holding pot used from or transported on a vessel, with the name of the vessel from which it is used or transported, and the characters *HP1* for the first rock lobster holding pot and, if applicable, *HP2* for the second rock lobster holding pot:
+- (b) in the case of a rock lobster holding pot not used from or transported on a vessel, with the person’s surname and initials, and the characters *HP*.
+
+(5) Despite [regulation 25B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986 but subject to subclauses (1), (2), and (4) of this regulation, a person may use or possess a rock lobster holding pot without the escape apertures prescribed for rock lobster pots in that regulation within the Fiordland (Te Moana o Atawhenua) Marine Area.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 4AA and 4AAB were inserted, as from 30 June 2005, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
+- Regulation 4AAB: substituted, on 1 October 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/251-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 3) 2009 (SR 2009/251).
 
 </details>
 
@@ -701,21 +471,21 @@ In these regulations, unless the context otherwise requires,—
 
 #### 4A Minimum set net mesh size
 
-Notwithstanding regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the [Fisheries (Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md), the mesh size of any set net used or possessed by any person in the Southland and Sub-Antarctic Fishery Management Areas shall not be less than the appropriate size specified in the following table:
+Notwithstanding [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986, the mesh size of any set net used or possessed by any person in the Southland and Sub-Antarctic Fishery Management Areas shall not be less than the appropriate size specified in the following table:
 
-| Species of Fish | Minimum Set Net Mesh Size (mm) |
+| **Species of fish** | **Minimum set net mesh size (mm)** |
 | --- | --- |
-| Blue moki \_\_\_\_ | 114 |
-| Bluenose \_\_\_\_ | 160 |
-| Hapuku/bass \_\_\_\_ | 160 |
-| Kahawai \_\_\_\_ | 90 |
-| Grey mullet \_\_\_\_ | 90 |
-| School shark \_\_\_\_ | 150 |
-| Snapper \_\_\_\_ | 125 |
+| Blue moki | 114 |
+| Bluenose | 160 |
+| Hapuku/bass | 160 |
+| Kahawai | 90 |
+| Grey mullet | 90 |
+| School shark | 150 |
+| Snapper | 125 |
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4A was inserted by regulation 3 Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 4A: inserted, on 30 September 1993, by regulation 3 of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
 
 </details>
 
@@ -723,19 +493,19 @@ Notwithstanding regulation [6](https://github.com/joshmcarthur/nz-legislation/bl
 
 #### 5 Scallops
 
-(1) Notwithstanding anything in regulation [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the [Fisheries (Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md), but subject to subclause [(2)](#DLM146198) of this regulation,—
+(1) Notwithstanding anything in [regulation 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986 (SR 1986/221), but subject to subclause (2),—
 
-- (a) Any person may take any scallops from, or possess any scallops taken from, the Southland Fishery Management Area between the 1st day of October in any year and the 15th day of March in the next year (both days inclusive); but
-- (b) No person shall take any scallops from, or possess any scallops taken from, those waters between the 16th day of March in any year and the 30th day of September in the same year (both days inclusive).
+- (a) any person may take any scallops from, or possess any scallops taken from, the Southland Fishery Management Area between 1 October in any year and 15 March in the next year (both days inclusive); but
+- (b) no person shall take any scallops from, or possess any scallops taken from, those waters between 16 March in any year and 30 September in the same year (both days inclusive).
 
-(1A) A person contravenes this subclause if the person, in taking or being in possession of scallops in breach of subclause [(1)](#DLM146198), takes or is in possession of not more than 10 scallops.
+(1A) A person contravenes this subclause if the person, in taking or being in possession of scallops in breach of subclause (1), takes or is in possession of not more than 10 scallops.
 
-(1B) A person contravenes this subclause if the person, in taking or being in possession of scallops in breach of subclause [(1)](#DLM146198), takes or is in possession of more than 10 scallops.
+(1B) A person contravenes this subclause if the person, in taking or being in possession of scallops in breach of subclause (1), takes or is in possession of more than 10 scallops.
 
 (2) No person shall, on any day,—
 
-- (a) Take more than 10 scallops from the Southland and Sub-Antarctic Fishery Management Areas; or
-- (b) Possess more than 10 scallops taken from those areas.
+- (a) take more than 10 scallops from the Southland and Sub-Antarctic Fishery Management Areas; or
+- (b) possess more than 10 scallops taken from those areas.
 
 (3) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit of scallops, but not more than 3 times the daily limit.
 
@@ -743,9 +513,11 @@ Notwithstanding regulation [6](https://github.com/joshmcarthur/nz-legislation/bl
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5 was substituted, as from 1 October 1994, by regulation 4 Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 2 (SR 1994/173).
-- Subclauses (1A) and (1B) were inserted, as from 1 October 2001, by regulation [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/272-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/272).
-- Subclauses (3) and (4) were inserted, as from 1 October 2001, by regulation [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/272-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/272).
+- Regulation 5: substituted, on 1 October 1994, by regulation 4 of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 2 (SR 1994/173).
+- Regulation 5(1A): inserted, on 1 October 2001, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/272-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/272).
+- Regulation 5(1B): inserted, on 1 October 2001, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/272-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/272).
+- Regulation 5(3): added, on 1 October 2001, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/272-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/272).
+- Regulation 5(4): added, on 1 October 2001, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/272-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/272).
 
 </details>
 
@@ -753,11 +525,11 @@ Notwithstanding regulation [6](https://github.com/joshmcarthur/nz-legislation/bl
 
 #### 5A Dredging prohibited in Paterson Inlet
 
-No person may use or possess a dredge within those waters of Paterson Inlet lying inside a straight line drawn from Ackers Point on Stewart Island (at 46°53.80′S and 168°09.80′E) to Bullers Point on The Neck on Stewart Island (at 46°55.23′S and 168° 11.65'E).
+No person may use or possess a dredge within those waters of Paterson Inlet lying inside a straight line drawn from Ackers Point on Stewart Island (at 46°53.80′S and 168°09.80′E) to Bullers Point on The Neck on Stewart Island (at 46°55.23′S and 168°11.65′E).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5A was substituted, as from 26 July 2001, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/149-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2001 (SR 2001/149).
+- Regulation 5A: substituted, on 26 July 2001, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/149-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2001 (SR 2001/149).
 - Regulation 5A: amended, on 1 June 2009, by [regulation 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/104-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2009 (SR 2009/104).
 - Regulation 5A: amended, on 1 June 2009, by [regulation 6(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/104-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2009 (SR 2009/104).
 
@@ -769,26 +541,26 @@ No person may use or possess a dredge within those waters of Paterson Inlet lyin
 
 (1) No person shall—
 
-- (a) Use or have in possession a set net or longline or blue cod pot; or
-- (b) Use more than 2 rock lobster pots on any day,—
+- (a) use or have in possession a set net or longline or blue cod pot; or
+- (b) use more than 2 rock lobster pots on any day,—
 
-within those waters of Paterson Inlet lying inside a straight line drawn from Ackers Point on Stewart Island (at 46°53.80′S and 168°09.80′E) to Bullers Point on The Neck on Stewart Island (at 46°55.23′S and 168° 11.65'E).
+within those waters of Paterson Inlet lying inside a straight line drawn from Ackers Point on Stewart Island (at 46°53.80′S and 168°09.80′E) to Bullers Point on The Neck on Stewart Island (at 46°55.23′S and 168°11.65′E).
 
-(2) A person contravenes this subclause if the person, in using rock lobster pots in breach of subclause [(1)](#DLM146305), uses—
+(2) A person contravenes this subclause if the person, in using rock lobster pots in breach of subclause (1), uses—
 
 - (a) 3 pots; or
 - (b) 4 pots.
 
-(3) A person contravenes this subclause if the person, in using rock lobster pots in breach of subclause [(1)](#DLM146305), uses 5 or more pots.
+(3) A person contravenes this subclause if the person, in using rock lobster pots in breach of subclause (1), uses 5 or more pots.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5AA was inserted, as from 1 October 1994, by regulation 5 Fisheries (Southland and Sub-Antarctic areas Amateur Fishing) Regulations 1991, Amendment No 2 (SR 1994/173).
-- Regulation 5AA(1)(b): amended, on 1 June 2009, by [regulation 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/104-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2009 (SR 2009/104).
-- Regulation 5AA(1)(b): amended, on 1 June 2009, by [regulation 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/104-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2009 (SR 2009/104).
-- Regulation 5AA was amended, as from 26 July 2001, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/149-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2001 (SR 2001/149) by substituting the words “on Stewart Island (at approximately 46°; 53.74'S and 168° 09.86'E) to Bullers Point on The Neck on Stewart Island (at approximately 46° 55.21'S and 168° 11.65'E)” for the words “(at 46° 53.83'S and 168° 09.82'E) to Bullers Point on Stewart Island (at 46° 55.26'S and 168° 11.45'E)”.
-- Subclauses (2) and (3) were inserted, as from 1 October 2001, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/272-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/272).
-- Subclause (2) was substituted, as from 21 October 2004, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/336-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2004 (SR 2004/336).
+- Regulation 5AA: inserted, on 1 October 1994, by regulation 5 of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 2 (SR 1994/173).
+- Regulation 5AA(1): amended, on 1 June 2009, by [regulation 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/104-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2009 (SR 2009/104).
+- Regulation 5AA(1): amended, on 1 June 2009, by [regulation 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/104-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2009 (SR 2009/104).
+- Regulation 5AA(1): amended, on 26 July 2001, by regulation 5 of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2001 (SR 2001/149).
+- Regulation 5AA(2): substituted, on 21 October 2004, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/336-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2004 (SR 2004/336).
+- Regulation 5AA(3): added, on 1 October 2001, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/272-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/272).
 
 </details>
 
@@ -796,7 +568,7 @@ within those waters of Paterson Inlet lying inside a straight line drawn from Ac
 
 #### 5B Daily allowance for mussels in Southland Fishery Management Area
 
-(1) Notwithstanding regulation [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the [Fisheries (Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md), no person shall on any day take more than 25 mussels, or possess more than 25 mussels taken, from any waters of the Southland Fishery Management Area other than the waters south of the latitude 46°41.0′S.
+(1) Notwithstanding [regulation 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) of the Fisheries (Amateur Fishing) Regulations 1986, no person shall on any day take more than 25 mussels, or possess more than 25 mussels taken, from any waters of the Southland Fishery Management Area other than the waters south of the latitude 46°41.0′S.
 
 (2) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit of mussels, but not more than 3 times the daily limit.
 
@@ -804,8 +576,9 @@ within those waters of Paterson Inlet lying inside a straight line drawn from Ac
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5B was inserted by regulation 4 Fisheries (Southland and Sub-Antarctic areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
-- Subclauses (2) and (3) were inserted, as from 1 October 2001, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/272-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/272).
+- Regulation 5B: inserted, on 30 September 1993, by regulation 4 of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289).
+- Regulation 5B(2): added, on 1 October 2001, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/272-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/272).
+- Regulation 5B(3): added, on 1 October 2001, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/272-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/272).
 
 </details>
 
@@ -838,18 +611,18 @@ No person shall take any red coral from the Southland and Sub-Antarctic Fishery 
 
 #### 7 Offences and penalties
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of regulations [3A(1)](#DLM146176), [4(7)](#DLM146180), [4AA(5)](#DLM146190), [4AAB(3)](#DLM146193), [4A](#DLM146195), [5(1A)](#DLM146198) or [(3)](#DLM146198), [5A](#DLM146302), [5AA(1)(a)](#DLM146305) or [(2)](#DLM146305), [5B(2)](#DLM146310), [5C](#DLM1089619), or [6](#DLM146313).
+(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of [regulations 3A(1)](#DLM146176), [4(7)](#DLM146180), [4AA(5)](#DLM146190), [4AAB(3)](#DLM146193) or (4), [4A](#DLM146195), [5(1A) or (3)](#DLM146198), [5A](#DLM146302), [5AA(1)(a) or (2)](#DLM146305), [5B(2)](#DLM146310), [5C](#DLM1089619), or [6](#DLM146313).
 
-(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of regulations [4(8)](#DLM146180), [4AA(6)](#DLM146190), [4AAC(1)](#DLM1659700), [5(1B)](#DLM146198) or [(4)](#DLM146198), [5AA(3)](#DLM146305), or [5B(3)](#DLM146310).
+(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with, any of [regulations 4(8)](#DLM146180), [4AA(6)](#DLM146190), [4AAC(1)](#DLM1659700), [5(1B) or (4)](#DLM146198), [5AA(3)](#DLM146305), or [5B(3)](#DLM146310).
 
 (3) It is a defence to a charge of possessing more than the specified maximum daily number of any fish in contravention of these regulations if the defendant satisfies the court that the number of fish possessed in excess of the relevant specified daily number were not taken in breach of the regulations.
 
-(4) Subject to subclause [(5)](#DLM146314), subclause [(3)](#DLM146314) does not apply to the maximum daily number of fish specified in regulation [4](#DLM146180) or regulation [4AA](#DLM146190) if those fish were taken within the Fiordland (Te Moana o Atawhenua) Marine Area (including any internal waters of Fiordland).
+(4) Subject to subclause (5), subclause (3) does not apply to the maximum daily number of fish specified in [regulation 4](#DLM146180) or [regulation 4AA](#DLM146190) if those fish were taken within the Fiordland (Te Moana o Atawhenua) Marine Area (including any internal waters of Fiordland).
 
-(5) It is a defence to a charge of possessing more than the specified maximum daily number of rock lobster taken within the, Fiordland (Te Moana o Atawhenua) Marine Area if—
+(5) It is a defence to a charge of possessing more than the specified maximum daily number of rock lobster taken within the Fiordland (Te Moana o Atawhenua) Marine Area if—
 
 - (a) not more than 15 rock lobster are possessed; and
-- (b) the daily limit for rock lobster specified in regulation [4AA(2)](#DLM146190) was not exceeded; and
+- (b) the daily limit for rock lobster specified in [regulation 4AA(2)](#DLM146190) was not exceeded; and
 - (c) not more than 3 of the rock lobster possessed were taken from within the internal waters of Fiordland; and
 - (d) the rock lobster are held in containers or bags that—
   - (i) contain only rock lobster taken on a single day; and
@@ -859,20 +632,24 @@ No person shall take any red coral from the Southland and Sub-Antarctic Fishery 
     - (C) the number of rock lobster held in the container or bag; and
     - (D) the number of those rock lobster (if any) taken from within the internal waters of Fiordland.
 
-(6) Despite subclause [(4)](#DLM146314), any fish taken in accordance with regulation [4AA](#DLM146190) must, for the purposes of the subclause [(3)](#DLM146314) defence, be included in the total number of fish possessed.
+(6) Despite subclause (4), any fish taken in accordance with [regulation 4AA](#DLM146190) must, for the purposes of the subclause (3) defence, be included in the total number of fish possessed.
 
-(7) Subclause [(6)](#DLM146314) is for the avoidance of doubt.
+(7) Subclause (6) is for the avoidance of doubt.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7 was substituted, as from 1 October 2001, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/272-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/272).
+- Regulation 7: substituted, on 1 October 2001, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/272-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/272).
+- Regulation 7(1): amended, on 1 October 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/251-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 3) 2009 (SR 2009/251).
 - Regulation 7(1): amended, on 30 June 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/177-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/177).
 - Regulation 7(1): amended, on 1 October 2007, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/246-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 3) 2007 (SR 2007/246).
+- Regulation 7(1): amended, on 30 June 2005, by [regulation 7(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
+- Regulation 7(1): amended, on 30 June 2005, by [regulation 7(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
 - Regulation 7(2): amended, on 1 October 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/278-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/278).
-- Subclause (1) was amended, as from 30 June 2005, by regulation [7(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141) by inserting the expression “3A(4),” after the word “regulations”.
-- Subclause (1) was amended, as from 30 June 2005, by regulation [7(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141) by inserting the expression “4AA(5), 4AAB(3),” after expression “4(7),”.
-- Subclause (2) was amended, as from 30 June 2005, by regulation [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141) by inserting the expression “4AA(6),” after the expression “4(8),”.
-- Subclauses (4) to (7) were inserted, as from 30 June 2005, by regulation [7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
+- Regulation 7(2): amended, on 30 June 2005, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
+- Regulation 7(4): added, on 30 June 2005, by [regulation 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
+- Regulation 7(5): added, on 30 June 2005, by [regulation 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
+- Regulation 7(6): added, on 30 June 2005, by [regulation 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
+- Regulation 7(7): added, on 30 June 2005, by [regulation 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
 
 </details>
 
@@ -880,51 +657,35 @@ No person shall take any red coral from the Southland and Sub-Antarctic Fishery 
 
 ## Schedule Description of internal waters of Fiordland
 
-r [3](#DLM145812)
+[r 3](#DLM145812)
 
 <details><summary>Amendment history</summary>
 
-- The Schedule was inserted, as from 30 June 2005, by regulation [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
+- Schedule: added, on 30 June 2005, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005 (SR 2005/141).
 
 </details>
 
-- (1) Those waters of Long Sound lying to the east of a line drawn from 46°05.16'S and 166°42.67'E to 46°03.67'S and 166°41.41'E.
-- (2) Those waters of Chalky Inlet lying to the east of a line drawn from 45°58.22'S and 166°35.74'E to 45°58.99'S and 166°37.69'E.
+- (1) Those waters of Long Sound lying to the east of a line drawn from 46°05.16′S and 166°42.67′E to 46°03.67′S and 166°41.41′E.
+- (2) Those waters of Chalky Inlet lying to the east of a line drawn from 45°58.22′S and 166°35.74′E to 45°58.99′S and 166°37.69′E.
 - (3) Those waters of Dusky Sound lying to the east of lines drawn—
-  - (a) from 45°45.06'S and 166°36.83'E to 45°46.38'S and 166°36.45'E; and
-  - (b) from 45°46.38'S and 166°36.45'E to 45°47.72'S and 166°35.77'E.
-- (4) Those waters of Acheron Passage lying to the east and to the south of a line drawn from 45°36.76'S and 166°42.40'E to 45°36.15'S and 166°43.38'E.
-- (5) Those waters of Breaksea Sound lying to the east of a line drawn from 45°35.85'S and 166°43.74'E to 45°34.91'S and 166°42.73'E.
-- (6) Those waters of Dagg Sound lying to the east of a line drawn from 45°23.81'S and 166°48.44'E to 45°23.44'S and 166°48.52'E.
+  - (a) from 45°45.06′S and 166°36.83′E to 45°46.38′S and 166°36.45′E; and
+  - (b) from 45°46.38′S and 166°36.45′E to 45°47.72′S and 166°35.77′E.
+- (4) Those waters of Acheron Passage lying to the east and to the south of a line drawn from 45°36.76′S and 166°42.40′E to 45°36.15′S and 166°43.38′E.
+- (5) Those waters of Breaksea Sound lying to the east of a line drawn from 45°35.85′S and 166°43.74′E to 45°34.91′S and 166°42.73′E.
+- (6) Those waters of Dagg Sound lying to the east of a line drawn from 45°23.81′S and 166°48.44′E to 45°23.44′S and 166°48.52′E.
 - (7) Those waters of Doubtful Sound lying—
-  - (a) to the east of a line drawn from 45°17.15'S and 166°53.01'E to 45°17.56'S and 166°52.68'E; and
-  - (b) to the east of a line drawn from 45°16.81'S and 166°54.61'E to 45°16.59'S and 166°55.21'E.
-- (8) Those waters of Thompson and Bradshaw Sounds lying to the east and to the south of a line drawn from 45°11.33'S and 166°58.32'E to 45°10.60'S and 166°57.90'E.
-- (9) Those waters of Nancy Sound lying to the east of a line drawn from 45°07.98'S and 167°04.43'E to 45°06.77'S and 167°02.38'E.
-- (10) Those waters of Charles Sound lying to the east of a line drawn from 45°04.68'S and 167°06.21'E to 45°04.41'S and 167°06.66'E.
-- (11) Those waters of Caswell Sound lying to the east of a line drawn from 45°01.23'S and 167°10.23'E to 45°00.58'S and 167°08.95'E.
-- (12) Those waters of George Sound lying to the east and to the south of a line drawn from 44°53.10'S and 167°23.11'E to 44°53.43'S and 167°21.99'E.
-- (13) Those waters of Bligh Sound lying to the east and to the south of a line drawn from 44°48.05'S and 167°32.29'E to 44°47.88'S and 167°32.43'E.
-- (14) Those waters of Sutherland Sound lying to the east of a line drawn from 44°44.31'S and 167°35.61'E to 44°44.36'S and 167°35.64'E.
-- (15) Those waters of Milford Sound lying to the east of a line drawn from 44°35.99'S and 167°49.12'E to 44°36.33'E and 167°48.71'E.
+  - (a) to the east of a line drawn from 45°17.15′S and 166°53.01′E to 45°17.56′S and 166°52.68′E; and
+  - (b) to the east of a line drawn from 45°16.81′S and 166°54.61′E to 45°16.59′S and 166°55.21′E.
+- (8) Those waters of Thompson and Bradshaw Sounds lying to the east and to the south of a line drawn from 45°11.33′S and 166°58.32′E to 45°10.60′S and 166°57.90′E.
+- (9) Those waters of Nancy Sound lying to the east of a line drawn from 45°07.98′S and 167°04.43′E to 45°06.77′S and 167°02.38′E.
+- (10) Those waters of Charles Sound lying to the east of a line drawn from 45°04.68′S and 167°06.21′E to 45°04.41′S and 167°06.66′E.
+- (11) Those waters of Caswell Sound lying to the east of a line drawn from 45°01.23′S and 167°10.23′E to 45°00.58′S and 167°08.95′E.
+- (12) Those waters of George Sound lying to the east and to the south of a line drawn from 44°53.10′S and 167°23.11′E to 44°53.43′S and 167°21.99′E.
+- (13) Those waters of Bligh Sound lying to the east and to the south of a line drawn from 44°48.05′S and 167°32.29′E to 44°47.88′S and 167°32.43′E.
+- (14) Those waters of Sutherland Sound lying to the east of a line drawn from 44°44.31′S and 167°35.61′E to 44°44.36′S and 167°35.64′E.
+- (15) Those waters of Milford Sound lying to the east of a line drawn from 44°35.99′S and 167°49.12′E to 44°36.33′E and 167°48.71′E.
 
-MARIE SHROFF,
-
-Clerk of the Executive Council.
-
-<a id="DLM146326"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on the 28th day after the date of their notification in the *Gazette*, relate to the Southland and Sub-Antarctic Fishery Management Areas, and impose 3 restrictions on amateur fishing in those areas that are additional to the general restrictions contained in the [Fisheries (Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) (SR 1986/221).
-
-The 3 restrictions are as follows:
-
-- (a) The maximum daily limit for groper is set at 5. The former limit was 30:
-- (b) The maximum daily limit for scallops is set at 10. The former limit was 20:
-- (c) The taking and possession of red coral is absolutely prohibited.
+Marie Shroff,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
@@ -934,13 +695,48 @@ Date of notification in *Gazette*: 11 April 1991.
 
 ### 1 General
 
-This is an eprint of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991. It incorporates all the amendments to the regulations as at 30 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991. The reprint incorporates all the amendments to the regulations as at 1 October 2009, as specified in the list of amendments at the end of these notes.
 
-### 2 About this eprint
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+### 2 Status of reprints
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+
+This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+
+### 3 How reprints are prepared
+
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+
+### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+
+[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
+
+A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+
+In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
+
+- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
+- • typeface and type size (Times Roman, generally in 11.5 point)
+- • layout of provisions, including:
+  - • indentation
+  - • position of section headings (eg, the number and heading now appear above the section)
+- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
+- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
+- • position of the date of assent (it now appears on the front page of each Act)
+- • punctuation (eg, colons are not used after definitions)
+- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
+- • case and appearance of letters and words, including:
+  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
+  - • small capital letters in section and subsection references are now capital letters
+- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
+- • running heads (the information that appears at the top of each page)
+- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
+
+### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 3) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/251-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) (SR 2009/251)
 
 [Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/177-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) (SR 2009/177)
 
@@ -951,3 +747,21 @@ This eprint has not been officialised. For more information about officialisatio
 [Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/31-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) (SR 2008/31)
 
 Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 3) 2007 (SR 2007/246)
+
+[Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/47-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) (SR 2007/47)
+
+[Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/195-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md)(SR 2005/195)
+
+[Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/141-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) (SR 2005/141)
+
+[Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/336-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) (SR 2004/336)
+
+[Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations (No 2) 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/272-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) (SR 2001/272)
+
+[Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/149-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) (SR 2001/149)
+
+[Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/183-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) (SR 1999/183)
+
+Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 2 (SR 1994/173)
+
+Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991, Amendment No 1 (SR 1993/289)
