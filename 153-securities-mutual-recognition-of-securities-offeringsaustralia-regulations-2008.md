@@ -10,9 +10,9 @@ gazetted: "2008-06-05"
 
 # Securities (Mutual Recognition of Securities Offerings—Australia) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/153/en/2008-06-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/153/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 June 2008
+**Version as at:** 1 October 2009
 
 Anand Satyanand, Governor-General
 
@@ -112,7 +112,7 @@ Australia is designated as the country to which the recognition scheme establish
 
 **regulated offer** means an offer of securities by an Australian issuer in respect of which a disclosure document or a product disclosure statement or a similar offer document is required under Australian securities legislation
 
-**Regulations** means the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
+**Regulations** means the [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) and the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md)
 
 **securities** means any or all of the following securities:
 
@@ -126,6 +126,12 @@ Australia is designated as the country to which the recognition scheme establish
 - (b) in relation to New Zealand, the Act and any regulations made under that Act, or any legislation enacted in substitution for that Act or those regulations.
 
 (2) Any term or expression that is defined in the Act or the Regulations and used, but not defined, in these regulations has the same meaning as in the Act or the Regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1) **Regulations**: substituted, on 1 October 2009, by [regulation 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
+
+</details>
 
 <a id="DLM1339244"></a>
 
@@ -316,6 +322,20 @@ The offer must be a regulated offer in Australia.
 
 (2) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and the Regulations do not apply to securities offered in Australia by a New Zealand issuer under subclause (1) to the extent that the offer is exempted under [section 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act from compliance with Part 2 and the Regulations.
 
+(3) In this regulation, **Regulations** means—
+
+- (a) the [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md); or
+- (b) the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) if those regulations apply to the offer in accordance with subclause (4).
+
+(4) For the purposes of subclause (3), [regulations 50 to 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 apply with all necessary modifications as if the securities were offered in New Zealand (with the effect that the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) may apply if, for example, a prospectus is registered before 1 October 2009 or the issuer elects to comply with those regulations).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(3): added, on 1 October 2009, by [regulation 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
+- Regulation 14(4): added, on 1 October 2009, by [regulation 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (SR 2009/230).
+
+</details>
+
 <a id="DLM1339258"></a>
 
 #### 15 Notice to Registrar of intention to make offer under Australian recognition scheme
@@ -419,32 +439,6 @@ The offer must be a regulated offer in Australia.
 
 Martin Bell,<br>for Clerk of the Executive Council.
 
-<a id="DLM1339264"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations implement an agreement between the New Zealand and Australian Governments for the mutual recognition of securities offerings in their respective countries. That agreement is dated 22 February 2006 but is not yet in force. These regulations come into force on the date on which the agreement comes into force.
-
-The statutory basis for these regulations is found in [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 (the **Act**). According to [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act, the purpose of Part 5 is to enable recognition and application regimes to be implemented that—
-
-- provide for exemptions from [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act (**Part 2**) and the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) (the **Securities Regulations**) so that issuers may offer securities in New Zealand in accordance with the securities laws of designated countries:
-- extend the territorial scope of [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and the [Securities Regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) so that issuers may offer securities in designated countries in accordance with New Zealand securities laws, and investors in those countries may rely on and enforce those laws:
-- provide for enforcement in New Zealand of fines and pecuniary penalties imposed for breaches of securities laws of designated countries.
-
-These regulations are intended to implement the first of those objectives in relation to securities offered by an Australian issuer of securities to investors in New Zealand, and to implement the second of those objectives in relation to securities offered by a New Zealand issuer to investors in Australia. The comparable provisions in Australia are contained in Chapter 8 of the Corporations Act 2001 (Aust) and amendments made or to be made to the Corporations Regulations 2001 (Aust).
-
-*[Regulations 5 to 12](#DLM1339245)* deal with what an Australian issuer must do in order to offer securities in New Zealand under the mutual recognition scheme (the **scheme**) established by these regulations. [Section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act sets out the matters that must be dealt with by these regulations. In outline, an Australian issuer of securities under a regulated offer in Australia may offer those securities to the public in New Zealand without [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act and the [Securities Regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) coming into play (with some exceptions: *see* below) if—
-
-- the offer is a regulated offer in Australia, that is, if a disclosure document or product disclosure statement is required in Australia (*see* *[regulation 9](#DLM1339249)* read with the definition of **regulated offer** in *[regulation 4](#DLM1339207)*); and
-- the Australian issuer is entitled to offer the securities under Australian securities legislation (*see [regulation 10](#DLM1339250)* ); and
-- the Australian issuer has given the New Zealand Registrar of Companies an opt-in notice accompanied by the requisite documentation (*see [regulations 11](#DLM1339251) and [12](#DLM1339252))*.
-
-The effect of an offer made under the scheme is that almost the whole of [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Act, and all of the [Securities Regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md), do not apply to the offer. There are 3 exceptions: [sections 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (restrictions on door-to-door sales), [38B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (prohibition of advertisements), and [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (criminal liability for misstatement in advertisement or registered prospectus). Under *[regulation 13](#DLM1339254)*, the Australian issuer has a number of ongoing responsibilities: failure to comply does not jeopardise an exemption under the scheme, but breach may preclude future offers under the scheme.
-
-Just as the Australian Corporations Regulations 2001 extend Australian securities law to offers by Australian issuers in New Zealand under the scheme, *[regulation 14](#DLM1339257)* extends [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and the [Securities Regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) to offers by New Zealand issuers in Australia. Under *[regulation 15](#DLM1339258)*, a New Zealand issuer who intends to offer securities in Australia under the scheme must give notice to the New Zealand Registrar of Companies.
-
 Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
 
 Date of notification in *Gazette*: 5 June 2008.
@@ -453,9 +447,9 @@ Date of notification in *Gazette*: 5 June 2008.
 
 ### 1 General
 
-This is a reprint of the Securities (Mutual Recognition of Securities Offerings—Australia) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 13 June 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Securities (Mutual Recognition of Securities Offerings—Australia) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 October 2009, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
 ### 2 Status of reprints
 
@@ -465,7 +459,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -493,3 +487,5 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+Securities Regulations 2009 (SR 2009/230): [regulation 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)
