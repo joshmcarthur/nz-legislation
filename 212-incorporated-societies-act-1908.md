@@ -9,11 +9,17 @@ assent: "1908-09-15"
 
 # Incorporated Societies Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/212/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/212-incorporated-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/212/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2009
 
 **Assent:** 15 September 1908
 
-This Act is administered in the Ministry of Justice
+Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+
+A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+
+This Act is administered by the Ministry of Economic Development.
 
 An Act to make provision for the incorporation of societies which are not established for the purpose of pecuniary gain
 
@@ -238,11 +244,11 @@ Any summons, notice, order, or other document required to be served upon a socie
 
 (1) Where a society is the plaintiff in any action or other legal proceeding, and there appears by any credible testimony to be reason to believe that if the defendant is successful in his defence the assets of the society will be insufficient to pay his costs, any Court or Judge having jurisdiction in the matter may require sufficient security to be given for those costs, and may stay all proceedings until that security is given.
 
-(2) Subsection [(1)](#DLM176115) is subject to section [284A](../1991/69-resource-management-act-1991.md#DLM238211) of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Subsection (2) was inserted, as from 1 August 2003, by section [97](../2003/23-resource-management-amendment-act-2003.md#DLM197001) Resource Management Amendment Act 2003 (2003 No 23).
+- Section 17(2): repealed, on 1 October 2009, by [section 164](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286150) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -719,3 +725,19 @@ Section [7(1)(b)](#DLM175794)
 - Schedule 2 was repealed, as from 1 April 1954, by section [2(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/80-incorporated-societies-amendment-act-1953.md) Incorporated Societies Amendment Act 1953 (1953 No 80).
 
 </details>
+
+**Notes**
+
+### 1 General
+
+This is an eprint of the Incorporated Societies Act 1908. It incorporates all the amendments to the Act as at 1 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+
+### 2 About this eprint
+
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+
+### 3 List of amendments incorporated in this eprint (most recent first)
+
+Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31): [section 164](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286150)
