@@ -10,9 +10,9 @@ gazetted: "1978-02-23"
 
 # Road User Charges Regulations 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1978/30-road-user-charges-regulations-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1978/30-road-user-charges-regulations-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1978/30-road-user-charges-regulations-1978.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1978/30/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1978/30-road-user-charges-regulations-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1978/30-road-user-charges-regulations-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1978/30-road-user-charges-regulations-1978.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1978/30/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2008
+**Version as at:** 1 October 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -42,19 +42,11 @@ In these regulations, unless the context otherwise requires,—
 
 **Automotive surveyor** means a person authorised by the Agency to perform any functions and exercise any powers of an automotive surveyor under these regulations
 
-**Hubodometer** means a hubodometer manufactured under the brand name “Accu-Trak type AT”, “Argo”, “Chicago Rawhide”, “Engler”, “Jost”, “Macro”, “Mechanex”, “Stemco”, “Trailmark”, or “Veeder-Root” that records in kilometres and has on its face—
+**hubodometer** means a hubodometer manufactured under the brand name “Abbott”, “Accu-Trak type AT”, “Argo”, “Chicago Rawhide”, “Engler”, “Jost”, “Macro”, “Mechanex”, “Stemco”, “Trailmark”, or “Veeder-Root” that records in kilometres and has on its face—
 
 - (a) A unique manufacturer's serial number that cannot be altered without dismantling the hubodometer; and
 - (b) The tyre size or number of revolutions per kilometre for which the device is calibrated; and
 - (c) A display showing the actual distance travelled:
-
-<details><summary>Amendment history</summary>
-
-- Hubodometer: this definition was substituted by regulation 2 Road User Charges Regulations 1978, Amendment No 8 (SR 1993/71).
-- Hubodometer: this definition was amended, as from 8 July 1996, by regulation 2 Road User Charges Regulations 1978, Amendment No 9 (SR 1996/137) by inserting the words “Jost” and “Stemco”.
-- Hubodometer: this definition was amended, as from 1 May 2003, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/72-road-user-charges-amendment-regulations-2003.md) Road User Charges Amendment Regulations 2003 (SR 2003/72) by inserting the words ““Chicago Rawhide”,” after the word ““Argo”,”.
-
-</details>
 
 **Local authority** means a territorial authority within the meaning of the [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531), the Auckland Regional Authority, or the Christchurch Transport Board
 
@@ -82,6 +74,10 @@ Other expressions defined in the Act have the meanings so defined.
 - Regulation 2 **Director**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Director: this definition was inserted, as from 20 August 1993, by section 35(3) Land Transport Act 1993 (1993 No 88).
 - Director: this definition was amended, as from 1 December 2004, by section [19(2)](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321838) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word “Safety”. *See* sections [20 to 22](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md#DLM321839) of that Act as to the savings and transitional provisions.
+- hubodometer: this definition was substituted by regulation 2 Road User Charges Regulations 1978, Amendment No 8 (SR 1993/71).
+- Regulation 2 **hubodometer**: amended, on 1 October 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/237-road-user-charges-amendment-regulations-2009.md) of the Road User Charges Amendment Regulations 2009 (SR 2009/237).
+- hubodometer: this definition was amended, as from 1 May 2003, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/72-road-user-charges-amendment-regulations-2003.md) Road User Charges Amendment Regulations 2003 (SR 2003/72) by inserting the words ““Chicago Rawhide”,” after the word ““Argo”,”.
+- hubodometer: this definition was amended, as from 8 July 1996, by regulation 2 Road User Charges Regulations 1978, Amendment No 9 (SR 1996/137) by inserting the words “Jost” and “Stemco”.
 
 </details>
 
@@ -89,18 +85,27 @@ Other expressions defined in the Act have the meanings so defined.
 
 #### 3 Vehicles exempted from Act
 
-The following motor vehicles are hereby exempted from Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) of the Act:
+(1) The following motor vehicles are hereby exempted from [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) of the Act:
 
 - (a) all motor vehicles that are exempted vehicles (as defined in [regulation 3(1)](../2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM276777) of the Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004):
 - (b) Two-wheeled motor vehicles whose gross laden weight is 1 tonne or less:
-- (c) Trailers designed and used exclusively as part of the armament of any of Her Majesty's Forces (other than trailers designed solely for the carriage of goods).
+- (c) Trailers designed and used exclusively as part of the armament of any of Her Majesty's Forces (other than trailers designed solely for the carriage of goods):
+- (d) light electric motor vehicles whose motive power is wholly or partly derived from an external source of electricity and whose gross laden weight is 3.5 tonnes or less.
+
+(2) The exemption in subclause (1)(d) relating to light electric motor vehicles expires with the close of 30 June 2013.
+
+2013-07-01
+
+[Road User Charges Regulations 1978](#DLM61045)
+
+See reg 3(2) above which expires reg 3(1)(d)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3 was substituted by regulation 3 Road User Charges Regulations 1978, Amendment No 1 (SR 1978/177).
 - Regulation 3(a): substituted, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Paragraph (a) was substituted, as from 1 April 1993, by regulation 3 Road User Charges Regulations 1978, Amendment No 8 (SR 1993/71).
-- Paragraph (a) was amended, as from 1 May 2003, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/72-road-user-charges-amendment-regulations-2003.md) Road User Charges Amendment Regulations 2003 (SR 2003/72) by substituting the words “regulation 2(1) of the Transit New Zealand (Apportionment and Refund of Excise Duty) Regulations 1998” for the words “section 99 of the Transit New Zealand Act 1989”.
+- Regulation 3(1)(d): added, on 1 October 2009, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/237-road-user-charges-amendment-regulations-2009.md) of the Road User Charges Amendment Regulations 2009 (SR 2009/237).
+- Regulation 3(2): added, on 1 October 2009, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/237-road-user-charges-amendment-regulations-2009.md) of the Road User Charges Amendment Regulations 2009 (SR 2009/237).
 
 </details>
 
@@ -319,26 +324,6 @@ P G MILLEN,
 
 Clerk of the Executive Council.
 
-<a id="DLM61501"></a>
-
-## Explanatory Note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-Regulation [2](#DLM61050) relates to interpretation.
-
-Regulation [3](#DLM61071) exempts certain vehicles from the [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md).
-
-Regulation [4](#DLM61075) prescribes additional information to be included in an application for a road user licence.
-
-Regulation [5](#DLM61077) prescribes the forms of road user licences and empowers the Registrar of Motor Vehicles to determine the colours thereof.
-
-Regulation [6](#DLM61078) prescribes the dates by which certain vehicles must be fitted with hubodometers, and prescribes the manner of fitting.
-
-Regulation [7](#DLM61083) imposes certain restrictions in respect of the endorsement of supplementary licences with the details of overweight permits.
-
-Regulation [8](#DLM61091) prescribes the administration fee payable on application for a licence.
-
 Issued under the authority of the Regulations Act 1936.
 
 Date of notification in *Gazette*: 23 February 1978.
@@ -347,12 +332,16 @@ Date of notification in *Gazette*: 23 February 1978.
 
 ### 1 General
 
-This is an eprint of the Road User Charges Regulations 1978. It incorporates all the amendments to the Road User Charges Regulations 1978 as at 1 August 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Road User Charges Regulations 1978. It incorporates all the amendments to the regulations as at 1 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Road User Charges Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/237-road-user-charges-amendment-regulations-2009.md) (SR 2009/237)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
