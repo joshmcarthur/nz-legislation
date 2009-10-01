@@ -10,9 +10,9 @@ gazetted: "2001-07-26"
 
 # Fisheries (Reporting) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/188/en/2009-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/188/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2009
+**Version as at:** 1 October 2009
 
 Silvia Cartwright, Governor-General
 
@@ -262,7 +262,8 @@ These regulations come into force on 1 October 2001.
 - Regulation 3(1) **point of landing** paragraph (b)(v): added, on 1 October 2001, by [regulation 3(3)](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79634) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
 - Regulation 3(1) **protected fish species**: inserted, on 1 October 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
 - Regulation 3(1) **shark fins** paragraph (d): amended, on 1 April 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/50-fisheries-reporting-amendment-regulations-no-2-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2007 (SR 2007/50).
-- Regulation 3(1) **species**: amended, on 1 October 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
+- Regulation 3(1) **species** second definition: revoked, on 1 June 2009, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
+- Regulation 3(1) **species**: inserted, on 1 October 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
 - Regulation 3(1) **wet fins**: inserted, on 1 October 2004, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
 - Regulation 3(1) **wet shark fins by-product**: inserted, on 1 October 2004, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
 - Regulation 3(3): amended, on 1 June 2009, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
@@ -410,7 +411,7 @@ The kinds of returns required by these regulations are as follows:
 - (e) is an operator who, being a New Zealand national using a New Zealand ship, takes any highly migratory species that is—
   - (i) subject to the quota management system outside New Zealand fisheries waters; and
   - (ii) taken outside New Zealand fisheries waters; and
-  - (iii) taken for the purpose of sale
+  - (iii) taken for the purpose of sale.
 
 (1A) [Regulation 7(1)(e)](#DLM61825) does not apply, and no monthly harvest return is required, if the operator proves to the satisfaction of the chief executive that—
 
@@ -1207,7 +1208,23 @@ The chief executive may, at the request of a person required to provide returns,
 
 #### 34 Duplicate returns must be retained for 7 years
 
-A person who is required by these regulations to provide a return must retain in the person's custody the duplicate or second copy of any return (except a monthly harvest return, monthly harvest return amendment, licensed fish receiver return, or licensed fish receiver return amendment) for a period of not less than 7 years after the date of completion of the return.
+(1) A person who is required by these regulations to provide a return must retain in the person's custody, for a period of not less than 7 years after the date of completion of the return,—
+
+- (a) in the case of a return made in accordance with [regulation 30](#DLM61886), the duplicate or second copy of the return; or
+- (b) in the case of a return made under [Part 4A](#DLM2407405), a copy of the return.
+
+(2) Subclause (1) does not apply to the following returns:
+
+- (a) a monthly harvest return:
+- (b) a monthly harvest return amendment:
+- (c) a licensed fish receiver return:
+- (d) a licensed fish receiver return amendment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34: substituted, on 1 October 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+
+</details>
 
 <a id="DLM61891"></a>
 
@@ -1253,7 +1270,8 @@ A person who is required by these regulations to provide a return or who has cus
   - (i) the conversion factors stated in a notice or certificate given by the chief executive under [section 188(1) or (2)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398372) of the Act; or
   - (ii) any spat ratio set by a notice made under [section 188A](../../../act/public/1996/88-fisheries-act-1996.md#DLM398375) of the Act:
 - (b) all scallop weights must be recorded in meatweight, being the weight of scallops remaining when the shell, skirt, and gut has been removed and discarded:
-- (c) all Foveaux Strait dredge oysters must be recorded in oyster numbers, and those numbers must, if appropriate, be recorded in any part of a return that refers to weight as if 1 oyster weighed 1 kilogram.
+- (c) all Foveaux Strait dredge oysters must be recorded in oyster numbers, and those numbers must, if appropriate, be recorded in any part of a return that refers to weight as if 1 oyster weighed 1 kilogram:
+- (d) all paua weights in PAU 4 must be recorded in greenweight kilograms using the appropriate conversion factor set out in any notice given by the chief executive under [section 188(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398372) of the Act to translate the shucked weight to greenweight.
 
 (4) For the purpose of trawl catch, effort, and processing returns and tuna longlining catch effort returns, any reference to a processed state must be read as if it were a reference to a landed state, and the weight of fish in those states must be calculated in accordance with this regulation.
 
@@ -1262,6 +1280,7 @@ A person who is required by these regulations to provide a return or who has cus
 - Regulation 36(1)(i): added, on 1 April 2008, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
 - Regulation 36(3)(a): substituted, on 1 October 2004, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/328-fisheries-reporting-amendment-regulations-no-3-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2004 (SR 2004/328).
 - Regulation 36(3)(a)(i): substituted, on 1 October 2006, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
+- Regulation 36(3)(d): added, on 1 October 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
 - Regulation 36(4): amended, on 31 March 2003, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/25-fisheries-reporting-amendment-regulations-2003.md) of the Fisheries (Reporting) Amendment Regulations 2003 (SR 2003/25).
 
 </details>
@@ -1364,6 +1383,322 @@ Unless the chief executive otherwise notifies the person who is required to comp
 - (b) must apply for the period and be subject to the conditions that may be stated by the chief executive:
 - (c) may be revoked by the chief executive at any time in the manner stated in paragraph (a).
 
+<a id="DLM2407405"></a>
+
+## Part 4A Electronic transmission of returns
+
+<details><summary>Amendment history</summary>
+
+- Part 4A: inserted, on 1 October 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+
+</details>
+
+<a id="DLM2407406"></a>
+
+#### 41A Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**access identifier** means an identifier that—
+
+- (a) is issued to an individual by the chief executive for the purpose of completing and providing returns using electronic software; and
+- (b) uniquely identifies that individual
+
+**authorised user** means a person approved by the chief executive under [regulation 41C](#DLM2407415) to complete and provide returns using electronic software
+
+**electronic software** means software that—
+
+- (a) is approved by the chief executive under [regulation 41N](#DLM2407429); and
+- (b) must be used by every authorised user for completing and providing returns under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41A: inserted, on 1 October 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+
+</details>
+
+<a id="DLM2407413"></a>
+
+#### 41B Application of this Part
+
+This Part—
+
+- (a) applies to all returns approved for electronic transmission by the chief executive under [section 296(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399501) of the Act; but
+- (b) does not limit the application of the other provisions of these regulations to returns completed or provided under this Part, unless otherwise specified in this Part.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41B: inserted, on 1 October 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+
+</details>
+
+### Approval of authorised users
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+
+</details>
+
+<a id="DLM2407415"></a>
+
+#### 41C Approval as authorised user
+
+(1) A permit holder may apply to the chief executive—
+
+- (a) for approval as an authorised user; and
+- (b) for any other person to be approved as an authorised user so that the person may act on behalf of the permit holder.
+
+(2) An application made under subclause (1) must be made in the approved form, accompanied by the prescribed fee (if any).
+
+(3) The chief executive must give written notice to the permit holder and any person acting as an authorised user on behalf of that permit holder—
+
+- (a) of the decision on the application; and
+- (b) of the date on and from which the permit holder and any authorised user acting on behalf of the permit holder must complete and provide returns using electronic software.
+
+(4) [Regulation 30(1)(b) to (d) and (2)(b)](#DLM61886) does not apply to an authorised user completing and providing returns under this Part, except in the circumstances described in [regulations 41G(1)(a)](#DLM2407420) and [41J(1)(a)](#DLM2407423).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41C: inserted, on 1 October 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+
+</details>
+
+<a id="DLM2407416"></a>
+
+#### 41D Obligations on authorised user
+
+(1) A permit holder or any authorised user acting on behalf of the permit holder must, from the date specified by notice given under [regulation 41C(3)](#DLM2407415), complete and provide all returns for which the permit holder is approved under that regulation, using electronic software.
+
+(2) A permit holder contravenes this regulation if the permit holder, or an authorised user acting on behalf of the permit holder, fails to complete and provide returns as required by subclause (1) on and from the date specified in the notice given under [regulation 41C(3)(b)](#DLM2407415).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41D: inserted, on 1 October 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+
+</details>
+
+### Changes to approvals
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+
+</details>
+
+<a id="DLM2407418"></a>
+
+#### 41E Chief executive may direct
+
+(1) The chief executive may, by notice in the *Gazette*, direct a permit holder or class of permit holders to complete and provide returns to the chief executive using electronic software.
+
+(2) A notice given under subclause (1) must specify the date on and from which the direction applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41E: inserted, on 1 October 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+
+</details>
+
+<a id="DLM2407419"></a>
+
+#### 41F Alternative requirements may be specified
+
+(1) The chief executive may, by notice in the *Gazette*, direct a permit holder or class of permit holders to complete and provide returns using electronic software to the chief executive at intervals, after periods, or on dates that the chief executive determines.
+
+(2) The chief executive must consult with the Minister before giving notice under subclause (1).
+
+(3) A permit holder contravenes this regulation if the permit holder, or an authorised user acting on behalf of that permit holder, fails to complete and provide a return in accordance with a direction given under subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41F: inserted, on 1 October 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+
+</details>
+
+<a id="DLM2407420"></a>
+
+#### 41G Failure of electronic software
+
+(1) If, because the electronic software fails or for any other reason beyond the control of the authorised user, an authorised user is unable to complete or provide a return using electronic software,—
+
+- (a) the authorised user must complete and provide a return in accordance with [regulation 30](#DLM61886); and
+- (b) as soon as practicable, the permit holder on whose behalf the authorised user is acting must notify the chief executive that the authorised user is unable to complete or provide a return using electronic software.
+
+(2) A permit holder contravenes this regulation if a return is not able to be completed or provided using electronic software unless—
+
+- (a) the authorised user acting on behalf of the permit holder completes and provides a return in accordance with [regulation 30](#DLM61886); and
+- (b) the permit holder notifies the chief executive as required by subclause (1)(b).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41G: inserted, on 1 October 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+
+</details>
+
+<a id="DLM2407421"></a>
+
+#### 41H Chief executive may cancel or vary approval of authorised user
+
+(1) The chief executive may, on his or her own initiative, cancel or vary the approval of the following persons as authorised users:
+
+- (a) a permit holder:
+- (b) an authorised user acting on behalf of a permit holder.
+
+(2) Before the chief executive may cancel or vary an approval under subclause (1), the chief executive must—
+
+- (a) give written notice of the proposal to do so to the permit holder or authorised user acting on behalf of the permit holder; and
+- (b) give that person a reasonable opportunity to make submissions to the chief executive on the proposal; and
+- (c) consider any submissions made by the permit holder or any authorised user.
+
+(3) The chief executive must give notice in writing to the permit holder or authorised user—
+
+- (a) of the decision; and
+- (b) of the date on which any cancellation or variation of an approval takes effect.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41H: inserted, on 1 October 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+
+</details>
+
+<a id="DLM2407422"></a>
+
+#### 41I Application by permit holder to cancel or vary approval
+
+(1) A permit holder may apply to the chief executive to cancel or vary the approval as an authorised user—
+
+- (a) of the permit holder; or
+- (b) of an authorised user acting on behalf of that permit holder.
+
+(2) An application under subclause (1) to vary an approval must be made in the approved form, accompanied by the prescribed fee (if any).
+
+(3) In the case of an application to cancel or vary the approval of an authorised user acting on behalf of the permit holder, the chief executive must give written notice of the application to the authorised user concerned.
+
+(4) When the chief executive has determined an application, written notice of the decision and the date on which any cancellation or variation takes effect must be given to—
+
+- (a) the permit holder; and
+- (b) any authorised user acting on behalf of that permit holder who is the subject of the decision.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41I: inserted, on 1 October 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+
+</details>
+
+<a id="DLM2407423"></a>
+
+#### 41J Consequences of cancellation or variation of approval
+
+(1) A permit holder whose approval as an authorised user is cancelled under [regulation 41H](#DLM2407421)or [41I](#DLM2407422)—
+
+- (a) must comply with the requirements of [regulation 30(1)(b) to (d) and (2)(b)](#DLM61886); and
+- (b) contravenes this regulation if the permit holder—
+  - (i) purports to complete or provide a return by electronic software on or after the date specified in the notice; or
+  - (ii) fails to comply with the requirements of [regulation 30(1)(b) to (d) and (2)(b)](#DLM61886).
+
+(2) A permit holder whose approval as an authorised user is varied under [regulation 41H](#DLM2407421) or [41I](#DLM2407422) contravenes this regulation if the permit holder fails to complete and provide a return using electronic software in accordance with the approval as varied.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41J: inserted, on 1 October 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+
+</details>
+
+### Access identifier
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+
+</details>
+
+<a id="DLM2407425"></a>
+
+#### 41K Chief executive to issue access identifiers
+
+(1) The chief executive must issue an access identifier to every person approved as an authorised user.
+
+(2) The access identifier may be in a form or of a kind determined by the chief executive.
+
+(3) The chief executive may, by written notice to the authorised user, impose conditions for the use and security of the access identifier that apply—
+
+- (a) to all authorised users generally; or
+- (b) to a particular authorised user.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41K: inserted, on 1 October 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+
+</details>
+
+<a id="DLM2407426"></a>
+
+#### 41L Use of access identifier
+
+(1) The access identifier issued to an authorised user must not be used except by that person.
+
+(2) If a return is completed and provided using an access identifier issued to an authorised user, the completion or provision of that return is, in the absence of proof to the contrary, sufficient evidence that the authorised user to whom the access identifier was issued has completed and provided that return.
+
+(3) If an access identifier is used by a person other than by the person to whom it was issued, subclause (2) does not apply provided, before any unauthorised use occurs, the chief executive is notified that the access identifier is no longer secure by—
+
+- (a) the authorised user to whom it was issued; or
+- (b) the permit holder on whose behalf the authorised user is acting.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41L: inserted, on 1 October 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+
+</details>
+
+### Electronic software
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+
+</details>
+
+<a id="DLM2407428"></a>
+
+#### 41M Requirements for electronic software
+
+(1) The chief executive may issue circulars setting out the requirements that apply to electronic software.
+
+(2) Different requirements may be set out for different types of electronic software.
+
+(3) Without limiting subclauses (1) and (2), a circular may specify the following matters:
+
+- (a) the organisations authorised to test electronic software:
+- (b) the minimum requirements for the operation of electronic software.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41M: inserted, on 1 October 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+
+</details>
+
+<a id="DLM2407429"></a>
+
+#### 41N Approval of electronic software
+
+(1) Any person may apply to the chief executive to approve electronic software.
+
+(2) An application must be accompanied by the prescribed fee (if any).
+
+(3) If the electronic software submitted for approval complies with the requirements set out in the circulars issued under [regulation 41M](#DLM2407428), the chief executive must—
+
+- (a) approve that software; and
+- (b) notify its approval in the *Gazette*.
+
+(4) The chief executive may, by notice in the *Gazette*, vary or cancel an approval given under this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41N: inserted, on 1 October 2009, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+
+</details>
+
 <a id="DLM62906"></a>
 
 ## Part 5 Offences and penalties
@@ -1375,8 +1710,8 @@ Unless the chief executive otherwise notifies the person who is required to comp
 Every person commits an offence who—
 
 - (a) contravenes or fails to comply with the requirements of any of [regulations 14](#DLM61860), [15](#DLM61861), [20(2)](#DLM61868), [31](#DLM61887), [32(3)(a)](#DLM61888), [34](#DLM61890), or [35](#DLM61891):
-- (b) contravenes or fails to comply with the requirements of any of [regulations 5(3), (4A), or (5)](#DLM61815), [6(3A) or (4)](#DLM61820), [7(2A), (4), or (6)](#DLM61825), [8(2) or (4)](#DLM61838), [9(2), (3A), (4), or (5)](#DLM61840), [10(2), (3A), or (4)](#DLM61842), [11(3)](#DLM61844), [11A(3)](#DLM61847), [11B(2), (4), or (6)](#DLM61850), [11C(2) or (4)](#DLM1069713), [11D(2) or (3)](#DLM1069715), [11E(2) or (6)](#DLM1650342), [12(3)](#DLM61853), [13(3)](#DLM61856), [16(2A) or (3)](#DLM61862), [18](#DLM61866), [19](#DLM61867), or [20(1A) or (4)](#DLM61868):
-- (c) contravenes or fails to comply with the requirements of any of [regulations 5(4B)](#DLM61815), [6(2) or (3B)](#DLM61820), [7(2B)](#DLM61825), [8(5)](#DLM61838), [9(3B)](#DLM61840), [10(3B)](#DLM61842), [11(2) or (4)](#DLM61844), [11A(4)](#DLM61847), [11B(5)](#DLM61850), [11C(5)](#DLM1069713), [11D(4)](#DLM1069715), [11E(7)](#DLM1650342), [12(2) or (4)](#DLM61853), [13(2) or (4)](#DLM61856), [16(2B)](#DLM61862), [20(1B) or (5)](#DLM61868), [21 to 26](#DLM61871), or [40](#DLM62904).
+- (b) contravenes or fails to comply with the requirements of any of [regulations 5(3), (4A), or (5)](#DLM61815), [6(2), (3A), or (4)](#DLM61820), [7(2A), (4), or (6)](#DLM61825), [8(2) or (4)](#DLM61838), [9(2), (3A), (4), or (5)](#DLM61840), [10(2), (3A), or (4)](#DLM61842), [11(3)](#DLM61844), [11A(2) or (3),](#DLM61847) [11B(2), (4), or (6)](#DLM61850), [11C(2) or (4)](#DLM1069713), [11D(2) or (3)](#DLM1069715), [11E(2) or (6)](#DLM1650342), [12(2) or (3),](#DLM61853) [13(2) or (3),](#DLM61856) [16(2A) or (3)](#DLM61862), [18](#DLM61866), [19](#DLM61867), or [20(1A) or (4)](#DLM61868):
+- (c) contravenes or fails to comply with the requirements of any of [regulations 5(4B)](#DLM61815), [6(3B),](#DLM61820) [7(2B)](#DLM61825), [8(5)](#DLM61838), [9(3B)](#DLM61840), [10(3B)](#DLM61842), [11(4),](#DLM61844) [11A(4)](#DLM61847), [11B(5)](#DLM61850), [11C(5)](#DLM1069713), [11D(4)](#DLM1069715), [11E(7)](#DLM1650342), [12(4),](#DLM61853) [13(4),](#DLM61856) [16(2B)](#DLM61862), [20(1B) or (5)](#DLM61868), [21 to 26](#DLM61871), [40](#DLM62904), [41D(2)](#DLM2407416), [41F(3)](#DLM2407419), [41G(2)](#DLM2407420), or [41J(1) and (2)](#DLM2407423):
 - (d) fails to provide returns in the manner specified by these regulations:
 - (e) makes any false or misleading statement or entry of information in any returns required by these regulations.
 
@@ -1384,11 +1719,19 @@ Every person commits an offence who—
 
 - Regulation 42: substituted, on 1 October 2001, by [regulation 11](255-fisheries-reporting-offences-and-other-matters-amendment-regulations-2001.md#DLM79646) of the Fisheries (Reporting Offences and Other Matters) Amendment Regulations 2001 (SR 2001/255).
 - Regulation 42(b): substituted, on 11 July 2002, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Regulation 42(b): amended, on 1 October 2009, by [regulation 7(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+- Regulation 42(b): amended, on 1 October 2009, by [regulation 7(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+- Regulation 42(b): amended, on 1 October 2009, by [regulation 7(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+- Regulation 42(b): amended, on 1 October 2009, by [regulation 7(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
 - Regulation 42(b): amended, on 1 October 2008, by [regulation 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
 - Regulation 42(b): amended, on 1 October 2007, by [regulation 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2007 (SR 2007/247).
 - Regulation 42(b): amended, on 1 October 2006, by [regulation 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
-- Regulation 42(b): amended, on 15 January 2004, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/380-fisheries-reporting-amendment-regulations-no-3-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 3) 2003 (SR 2003/380).
 - Regulation 42(c): substituted, on 11 July 2002, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/152-fisheries-reporting-amendment-regulations-2002.md) of the Fisheries (Reporting) Amendment Regulations 2002 (SR 2002/152).
+- Regulation 42(c): amended, on 1 October 2009, by [regulation 7(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+- Regulation 42(c): amended, on 1 October 2009, by [regulation 7(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+- Regulation 42(c): amended, on 1 October 2009, by [regulation 7(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+- Regulation 42(c): amended, on 1 October 2009, by [regulation 7(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
+- Regulation 42(c): amended, on 1 October 2009, by [regulation 7(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
 - Regulation 42(c): amended, on 1 October 2008, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/28-fisheries-reporting-amendment-regulations-2008.md) of the Fisheries (Reporting) Amendment Regulations 2008 (SR 2008/28).
 - Regulation 42(c): amended, on 1 October 2007, by [regulation 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2007 (SR 2007/247).
 - Regulation 42(c): amended, on 1 October 2006, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/240-fisheries-reporting-amendment-regulations-2006.md) of the Fisheries (Reporting) Amendment Regulations 2006 (SR 2006/240).
@@ -1534,7 +1877,7 @@ Any columns not specified should be left blank.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 1 notes  **B Catch data**: inserted, on 14 January 2005, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
+- Schedule 2 form 1 notes **B Catch data**: inserted, on 14 January 2005, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
 - Schedule 2 form 1 note 5(c): added, on 14 January 2005, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
 - Schedule 2 form 1 note 6(d): added, on 14 January 2005, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/438-fisheries-reporting-amendment-regulations-no-4-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2004 (SR 2004/438).
 
@@ -2005,6 +2348,10 @@ In this Part,—
 |  |  | 10 |  |  | PRK 10 |
 | Queen scallop |  | 3, 5 |  |  | QSC 3 |
 | Ray's bream |  | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |  |  | RBM 1 |
+| Redbait |  | 1, 2 |  |  | RBT 1 |
+|  |  | 3, 4, 5, 6 |  |  | RBT 3 |
+|  |  | 7, 8, 9 |  |  | RBT 7 |
+|  |  | 10 |  |  | RBT 10 |
 | Red cod |  | 1, 9 |  |  | RCO 1 |
 |  |  | 2, 8 |  |  | RCO 2 |
 |  |  | 3, 4, 5, 6 |  |  | RCO 3 |
@@ -2276,6 +2623,7 @@ In this Part,—
 - Schedule 3 Part 1 table 1 Prawn killer: inserted, on 1 October 2007, by [regulation 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) of the Fisheries (Reporting) Amendment Regulations (No 4) 2007 (SR 2007/247).
 - Schedule 3 Part 1 table 1 Queen scallop: inserted, on 1 October 2002, by [regulation 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/272-fisheries-reporting-amendment-regulations-no-2-2002.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2002 (SR 2002/272).
 - Schedule 3 Part 1 table 1 Ray's bream: inserted, on 1 October 2004, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 1 table 1 Redbait: inserted, on 1 October 2009, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2009 (SR 2009/247).
 - Schedule 3 Part 1 table 1 Red crab: inserted, on 1 April 2004, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/71-fisheries-reporting-amendment-regulations-2004.md) of the Fisheries (Reporting) Amendment Regulations 2004 (SR 2004/71).
 - Schedule 3 Part 1 table 1 Red snapper: inserted, on 1 October 2004, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
 - Schedule 3 Part 1 table 1 Rough skate: inserted, on 2 October 2003, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/221-fisheries-reporting-amendment-regulations-no-2-2003.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2003 (SR 2003/221).
@@ -2313,8 +2661,17 @@ In this Part,—
 
 ###### Notes:
 
-- 1 The quota management areas referred to are the quota management areas described in [Schedule 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401190) of the Act.
-- 2 \[*Revoked*\]
+- 1 Except as provided in note 2 of this table, the quota management areas referred to are the quota management areas described in [Schedule 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401190) of the Act.
+- 2 In this table,––
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 1 table 2 note 1: amended, on 1 October 2005, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 1 table 2 note 2 **Auckland Islands**: revoked, on 1 October 2004, by [regulation 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+- Schedule 3 Part 1 table 2 note 2 **Part-Southland**: revoked, on 1 October 2005, by [regulation 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
+- Schedule 3 Part 1 table 2 note 2 **Part Sub-Antarctic**: revoked, on 1 October 2004, by [regulation 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
+
+</details>
 
 | **Quota management area name** | **Area reference number used in fishstock code** |
 | --- | --- |
@@ -2338,9 +2695,6 @@ In this Part,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 Part 1 table 2 note 1: amended, on 1 October 2005, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
-- Schedule 3 Part 1 table 2 note 1: amended, on 1 October 2005, pursuant to [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
-- Schedule 3 Part 1 table 2 note 2: revoked, on 1 October 2005, pursuant to [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
 - Schedule 3 Part 1 table 2 Auckland Islands: revoked, on 1 October 2004, by [regulation 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
 - Schedule 3 Part 1 table 2 Part-Southland: revoked, on 1 October 2005, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
 - Schedule 3 Part 1 table 2 Part Sub-Antarctic: revoked, on 1 October 2004, by [regulation 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
@@ -2563,12 +2917,12 @@ The quota management areas referred to by name and reference number in this tabl
 
 | **Species of eel** | **Quota management area name** | **Quota management area** | **Fishstock code for use in CELR, CLR, and ECLR** | **Fishstock code for use in MHR** |
 | --- | --- | --- | --- | --- |
-| Long-finned freshwater eel | Nelson/Marlborough | ANG11 | LFEI1 | ANG11 |
+| Long-finned freshwater eel | Nelson/Marlborough | ANG11 | LFE11 | ANG11 |
 | North Canterbury | ANG12 | LFE12 | ANG12 |  |
 |  | Lake Ellesmere | ANG13 | LFE13 | ANG13 |
 |  | South Canterbury/Waitaki | ANG14 | LFE14 | ANG14 |
 |  | Otago/Southland | ANG15 | LFE15 | ANG15 |
-|  | West Coast | ANG16 | LFEI6 | ANG16 |
+|  | West Coast | ANG16 | LFE16 | ANG16 |
 |  | South-East (Chatham Rise) | LFE17 | LFE17 | LFE17 |
 |  | Northland/Auckland | LFE20 | LFE20 | LFE20 |
 |  | Waikato/Poverty Bay | LFE21 | LFE21 | LFE21 |
@@ -3696,7 +4050,7 @@ Date of notification in *Gazette*: 26 July 2001.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Reporting) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 June 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Reporting) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 October 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -3708,7 +4062,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -3736,6 +4090,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 - • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
+
+[Fisheries (Reporting) Amendment Regulations (No 2) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/247-fisheries-reporting-amendment-regulations-no-2-2009.md) (SR 2009/247)
 
 [Fisheries (Reporting) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) (SR 2009/96)
 
