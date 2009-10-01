@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2009-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2009
+**Version as at:** 1 October 2009
 
 Silvia Cartwright, Governor-General
 
@@ -279,7 +279,10 @@ In these regulations, unless the context otherwise requires,—
 
 **scallop**, for the purpose of these regulations, means a shellfish of the species *Pecten novaezelandiae*
 
-**seabird scaring device** means a device that is used for the purpose of avoiding or mitigating the effect of fishing-related mortality on seabirds
+**seabird mitigation measure** means a measure or device carried, used, or adopted (as the case may require) for the purpose of avoiding or mitigating the effect of fishing-related seabird mortality, such as (but not limited to)––
+
+- (a) using, adopting, or avoiding a particular fishing practice:
+- (b) using or carrying a seabird scaring device
 
 **set net** includes a gill net or other sort of net that acts by enmeshing, entrapping, or entangling fish; but does not include a fyke net or hinaki
 
@@ -344,7 +347,8 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **deepwater clam**: inserted, on 1 October 2006, by [regulation 4](../2006/235-fisheries-commercial-fishing-amendment-regulations-no-2-2006.md#DLM404518) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2006 (SR 2006/235).
 - Regulation 3 **New Zealand authorities**: amended, on 1 July 2005, by [section 11(4)](../../../act/public/2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Regulation 3 **prawn killer**: inserted, on 1 October 2007, by [regulation 4](../2007/252-fisheries-commercial-fishing-amendment-regulations-no-2-2007.md#DLM972171) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2007 (SR 2007/252).
-- Regulation 3 **seabird scaring device**: inserted, on 30 March 2006, by [regulation 3](../2006/27-fisheries-commercial-fishing-amendment-regulations-2006.md#DLM368716) of the Fisheries (Commercial Fishing) Amendment Regulations 2006 (SR 2006/27).
+- Regulation 3 **seabird mitigation measure**: inserted, on 1 October 2009, by [regulation 4](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284017) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/243).
+- Regulation 3 **seabird scaring device**: revoked, on 1 October 2009, by [regulation 4](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284017) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/243).
 
 </details>
 
@@ -1274,7 +1278,7 @@ SR 1986/215 r 36
 
 #### 58 Seabird scaring devices required for tuna longlining
 
-(1) Commercial fishers taking tuna by using longlines from a vessel must ensure that—
+(1) Commercial fishers taking tuna by using longlines from a vessel must ensure that, for the purpose of avoiding or mitigating the effect of fishing-related seabird mortality,—
 
 - (a) seabird scaring devices approved by the chief executive are carried on a vessel whenever the vessel is being used to take tuna by longline fishing; and
 - (b) seabird scaring devices are used in accordance with specifications (if any) issued by the chief executive.
@@ -1283,39 +1287,58 @@ SR 1986/215 r 36
 
 SR 1986/215 r 36A
 
-<a id="DLM78013"></a>
+<details><summary>Amendment history</summary>
 
-#### 58A Certain vessels required to carry and use seabird scaring devices
+- Regulation 58(1): amended, on 1 October 2009, by [regulation 5](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284020) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/243).
 
-(1) This regulation and [regulations 58B](#DLM78015) and [58C](#DLM78017) apply to New Zealand fishing vessels 28 m or more in overall length that use a trawl net in New Zealand fisheries waters.
+</details>
 
-(2) Vessels—
-
-- (a) must carry a seabird scaring device authorised by the chief executive under [regulation 58B(1)(a)](#DLM78015) at all times when fishing; and
-- (b) must, subject to any requirements issued by the chief executive under [regulation 58B(1)(b)](#DLM78015) relating to the use of the device, use the device whenever the vessel's trawl net is in the water.
+### Avoidance or mitigation of fishing-related seabird mortality
 
 <details><summary>Amendment history</summary>
 
-- Regulation 58A: inserted, on 30 March 2006, by [regulation 4](../2006/27-fisheries-commercial-fishing-amendment-regulations-2006.md#DLM368719) of the Fisheries (Commercial Fishing) Amendment Regulations 2006 (SR 2006/27).
+- Heading: inserted, on 1 October 2009, by [regulation 6](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284021) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/243).
+
+</details>
+
+<a id="DLM78013"></a>
+
+#### 58A Circulars may authorise or require seabird mitigation measures
+
+(1) The chief executive may, by notice in the *Gazette*, issue, amend, or revoke a circular—
+
+- (a) authorising or requiring a particular seabird mitigation measure to be carried, used, or adopted (as the case may require) in relation to any specified vessel or class of vessel, if that measure is reasonably necessary to avoid or mitigate the effect of fishing-related seabird mortality:
+- (b) specifying the standards and requirements (if any) applying in respect of any seabird mitigation measure authorised or required under paragraph (a).
+
+(2) Before issuing, amending, or revoking a circular the chief executive must consult, to the extent that is practicable in the circumstances, with any persons or organisations that the chief executive considers to be representative of the classes of persons or organisations likely to be substantially affected by the circular.
+
+(3) A circular may specify different standards and requirements in respect of different types of seabird mitigation measure, including, in relation to any specified vessel or class of vessel,—
+
+- (a) a specified fishing practice or method:
+- (b) a specified fishery or area.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58A: substituted, on 1 October 2009, by [regulation 6](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284021) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/243).
 
 </details>
 
 <a id="DLM78015"></a>
 
-#### 58B Circulars relating to seabird scaring devices
+#### 58B Responsibility for compliance
 
-(1) The chief executive may, by notice in the *Gazette*, issue, amend, or revoke a circular—
+(1) The operator or master of a vessel to which this regulation applies must comply with any seabird mitigation measure authorised or required by any circular issued under [regulation 58A(1)(a)](#DLM78013).
 
-- (a) authorising seabird scaring devices in relation to any specified class of vessel:
-- (b) specifying the standards or requirements (if any) applying in respect of any seabird scaring device.
+(2) The operator or master must also ensure that a seabird mitigation measure—
 
-(2) Before issuing, amending, or revoking a circular, the chief executive must consult, to the extent that is practicable in the circumstances, with any persons or organisations considered by the chief executive to be representative of the classes of persons or organisations likely to be substantially affected by the circular.
+- (a) complies with any standards and requirements specified under [regulation 58A(1)(b)](#DLM78013); and
+- (b) is carried, used, or adopted (as the case may require) in accordance with those standards and requirements.
 
-(3) Circulars may specify different standards or requirements in respect of different types of seabird scaring devices.
+(3) The operator or master must permit a fishery officer or observer to inspect at any reasonable time any seabird mitigation measure that is authorised or required by circular to be carried, used, or adopted (as the case may require) in relation to that vessel.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 58B: inserted, on 30 March 2006, by [regulation 4](../2006/27-fisheries-commercial-fishing-amendment-regulations-2006.md#DLM368719) of the Fisheries (Commercial Fishing) Amendment Regulations 2006 (SR 2006/27).
+- Regulation 58B: substituted, on 1 October 2009, by [regulation 6](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284021) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/243).
 
 </details>
 
@@ -1323,23 +1346,13 @@ SR 1986/215 r 36A
 
 #### 58C Responsibilities of vessel operator or master in relation to seabird scaring devices
 
-(1) The operator or master of a vessel must ensure that a seabird scaring device authorised by the chief executive under [regulation 58B(1)(a)](#DLM78015)—
-
-- (a) is carried at all times on the vessel when fishing; and
-- (b) is used, subject to any requirements issued by the chief executive under [regulation 58B(1)(b)](#DLM78015) relating to the use of the device, whenever the vessel's trawl net is in the water.
-
-(2) The operator or master of a vessel required to carry and use a seabird scaring device must ensure that the device—
-
-- (a) complies with any standards or requirements specified by the chief executive under [regulation 58B(1)(b)](#DLM78015); and
-- (b) is used in accordance with those standards or requirements.
-
-(3) The operator or master of a vessel required to carry and use a seabird scaring device must permit inspection of the device at any reasonable time by a fishery officer or an observer appointed under [section 223(2)](../../../act/public/1996/88-fisheries-act-1996.md#DLM398667) of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 58C: inserted, on 30 March 2006, by [regulation 4](../2006/27-fisheries-commercial-fishing-amendment-regulations-2006.md#DLM368719) of the Fisheries (Commercial Fishing) Amendment Regulations 2006 (SR 2006/27).
+- Regulation 58C: revoked, on 1 October 2009, by [regulation 6](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284021) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/243).
 
 </details>
+
+*\[Revoked\]*
 
 ### General provisions relating to nets
 
@@ -1694,8 +1707,8 @@ SR 1986/215 r 53
 (3) Rock lobster pots that are required to have escape apertures must be constructed so that—
 
 - (a) there are escape apertures in at least 2 opposite faces of the pots; and
-- (b) if the escape apertures are placed vertically, the total inside length of the escape aperture or apertures on one face of the pots is not less than 80% of the total height of the face of the pots on which the aperture or apertures are placed; and
-- (c) if the apertures are not placed vertically, the total inside length of the escape aperture or apertures on one face of the pots is not less than 80% of the total length of the face of the pots on which the aperture or apertures are placed.
+- (b) if the escape apertures are placed vertically, the total inside length of the escape aperture or apertures on 1 face of the pots is not less than 80% of the total height of the face of the pots on which the aperture or apertures are placed; and
+- (c) if the apertures are not placed vertically, the total inside length of the escape aperture or apertures on 1 face of the pots is not less than 80% of the total length of the face of the pots on which the aperture or apertures are placed.
 
 (4) Despite subclauses (1) and (3), commercial fishers must not use round rock lobster pots, or have them on board fishing vessels, unless—
 
@@ -1798,21 +1811,21 @@ SR 1986/215 r 56A
 
 (1) A person commits an offence who contravenes or fails to comply with [regulation 6](#DLM77026).
 
-(2) A person commits an offence who contravenes or fails to comply with [regulations 5](#DLM77025), [7](#DLM77027), [8(1)](#DLM77028), [16(1) to (6)](#DLM77037), [17(4) to (6)](#DLM77040), [18](#DLM77041), [19(3), (7), (8) or (10)](#DLM77042), [20(1), (3), (5) or (7)](#DLM77043), [21(1)](#DLM77044), [22](#DLM77045), [25](#DLM77049), [42(1) or (2)](#DLM77081), [43(1), (2) or (4)](#DLM77083),  [52(1)](#DLM77098), [52A](#DLM78001), [53 to 57](#DLM78005), [58C(2) or (3)](#DLM78017), [62](#DLM78023), [76](#DLM78047), [77](#DLM78051), or [80](#DLM78058).
+(2) A person commits an offence who contravenes or fails to comply with [regulations 5](#DLM77025), [7](#DLM77027), [8(1)](#DLM77028), [16(1) to (6)](#DLM77037), [17(4) to (6)](#DLM77040), [18](#DLM77041), [19(3), (7), (8) or (10)](#DLM77042), [20(1), (3), (5) or (7)](#DLM77043), [21(1)](#DLM77044), [22](#DLM77045), [25](#DLM77049), [42(1) or (2)](#DLM77081), [43(1), (2) or (4)](#DLM77083),  [52(1)](#DLM77098), [52A](#DLM78001), [53 to 57](#DLM78005), [58B(2) or (3)](#DLM78015), [62](#DLM78023), [76](#DLM78047), [77](#DLM78051), or [80](#DLM78058).
 
-(3) A person commits an offence who contravenes or fails to comply with [regulations 9](#DLM77030), [10(2) or (3)](#DLM77031), [11 to 13](#DLM77032), [14](#DLM77035), [17(3) or (7) to (10)](#DLM77040), [19(2), (4) to (6) or (9)](#DLM77042), [23](#DLM77046), [24(2)](#DLM77048), [27 to 29](#DLM77053), [30(2) to (4)](#DLM77060), [31(1), (2), (5) or (6)](#DLM77062), [32(1) to (3)](#DLM77067), [33(1) or (2)](#DLM77069), [34](#DLM77070), [35](#DLM77071), [36(1) or (2)](#DLM77072), [37(1) or (2)](#DLM77074), [41(2) or (3)](#DLM77080), [44(1) or (2)](#DLM77085), [45(1)](#DLM77087), [46 to 48](#DLM77088), [50(1) or (2)](#DLM77093), [58](#DLM78012), [58C(1)](#DLM78017), [60](#DLM78021), [61](#DLM78022), [63](#DLM78024), [64](#DLM78026), [65(1), (3), (8) or (9)](#DLM78028), [66](#DLM78030), [67(1)](#DLM78032), [68](#DLM78033), [69(1)](#DLM78035), [70](#DLM78036), [71(1)](#DLM78038), [72](#DLM78040), [73](#DLM78041), [74](#DLM78043), [75](#DLM78045), [78](#DLM78053), [79(1) to (4)](#DLM78055), or [79A](#DLM2117328).
+(3) A person commits an offence who contravenes or fails to comply with [regulations 9](#DLM77030), [10(2) or (3)](#DLM77031), [11 to 13](#DLM77032), [14](#DLM77035), [17(3) or (7) to (10)](#DLM77040), [19(2), (4) to (6) or (9)](#DLM77042), [23](#DLM77046), [24(2)](#DLM77048), [27 to 29](#DLM77053), [30(2) to (4)](#DLM77060), [31(1), (2), (5) or (6)](#DLM77062), [32(1) to (3)](#DLM77067), [33(1) or (2)](#DLM77069), [34](#DLM77070), [35](#DLM77071), [36(1) or (2)](#DLM77072), [37(1) or (2)](#DLM77074), [41(2) or (3)](#DLM77080), [44(1) or (2)](#DLM77085), [45(1)](#DLM77087), [46 to 48](#DLM77088), [50(1) or (2)](#DLM77093), [58](#DLM78012), [58B(1)](#DLM78015), [60](#DLM78021), [61](#DLM78022), [63](#DLM78024), [64](#DLM78026), [65(1), (3), (8) or (9)](#DLM78028), [66](#DLM78030), [67(1)](#DLM78032), [68](#DLM78033), [69(1)](#DLM78035), [70](#DLM78036), [71(1)](#DLM78038), [72](#DLM78040), [73](#DLM78041), [74](#DLM78043), [75](#DLM78045), [78](#DLM78053), [79(1) to (4)](#DLM78055), or [79A](#DLM2117328).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 84(2): amended, on 1 October 2009, by [regulation 7(1)](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284025) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/243).
 - Regulation 84(2): amended, on 1 June 2009, by [regulation 11(1)](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943317) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
 - Regulation 84(2): amended, on 1 October 2008, by [regulation 6(1)](../2008/272-fisheries-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563409) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/272).
 - Regulation 84(2): amended, on 1 April 2007, by [regulation 7](../2007/32-fisheries-commercial-fishing-amendment-regulations-2007.md#DLM427101) of the Fisheries (Commercial Fishing) Amendment Regulations 2007 (SR 2007/32).
-- Regulation 84(2): amended, on 30 March 2006, by [regulation 5(1)](../2006/27-fisheries-commercial-fishing-amendment-regulations-2006.md#DLM368723) of the Fisheries (Commercial Fishing) Amendment Regulations 2006 (SR 2006/27).
 - Regulation 84(2): amended, on 1 October 2004, by [regulation 7(a)](../2004/284-fisheries-commercial-fishing-amendment-regulations-no-2-2004.md#DLM284692) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/284).
 - Regulation 84(2): amended, on 1 October 2004, by [regulation 7(b)](../2004/284-fisheries-commercial-fishing-amendment-regulations-no-2-2004.md#DLM284692) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/284).
+- Regulation 84(3): amended, on 1 October 2009, by [regulation 7(2)](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284025) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/243).
 - Regulation 84(3): amended, on 1 June 2009, by [regulation 11(2)](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943317) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
 - Regulation 84(3): amended, on 1 October 2008, by [regulation 6(2)](../2008/272-fisheries-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563409) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/272).
-- Regulation 84(3): amended, on 30 March 2006, by [regulation 5(2)](../2006/27-fisheries-commercial-fishing-amendment-regulations-2006.md#DLM368723) of the Fisheries (Commercial Fishing) Amendment Regulations 2006 (SR 2006/27).
 - Regulation 84(3): amended, on 14 January 2005, by [regulation 3](../2004/443-fisheries-commercial-fishing-amendment-regulations-no-5-2004.md#DLM305363) of the Fisheries (Commercial Fishing) Amendment Regulations (No 5) 2004 (SR 2004/443).
 
 </details>
@@ -2420,7 +2433,7 @@ Date of notification in *Gazette*: 20 September 2001.
 
 ### 1 General
 
-This is a reprint of the Fisheries (Commercial Fishing) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 June 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Fisheries (Commercial Fishing) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 1 October 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -2432,7 +2445,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 ### 3 How reprints are prepared
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -2461,6 +2474,8 @@ In outline, the editorial changes made in reprints under the authority of [secti
 
 ### 5 List of amendments incorporated in this reprint (most recent first)
 
+[Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284010) (SR 2009/243)
+
 [Fisheries (Commercial Fishing) Amendment Regulations 2009](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943300) (SR 2009/94)
 
 [Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2008](../2008/272-fisheries-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1563400) (SR 2008/272)
@@ -2472,8 +2487,6 @@ In outline, the editorial changes made in reprints under the authority of [secti
 [Fisheries (Commercial Fishing) Amendment Regulations 2007](../2007/32-fisheries-commercial-fishing-amendment-regulations-2007.md#DLM426784) (SR 2007/32)
 
 [Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2006](../2007/32-fisheries-commercial-fishing-amendment-regulations-2007.md#DLM426784) (SR 2006/235)
-
-[Fisheries (Commercial Fishing) Amendment Regulations 2006](../2006/27-fisheries-commercial-fishing-amendment-regulations-2006.md#DLM368708) (SR 2006/27)
 
 [Fisheries (Commercial Fishing) Amendment Regulations (No 5) 2004](../2004/443-fisheries-commercial-fishing-amendment-regulations-no-5-2004.md#DLM305356) (SR 2004/443)
 
