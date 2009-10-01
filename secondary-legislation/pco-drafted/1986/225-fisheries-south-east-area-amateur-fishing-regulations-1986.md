@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (South-East Area Amateur Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/225/en/2009-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/225/en/2009-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2009
+**Version as at:** 1 October 2009
 
 Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
 
@@ -55,6 +55,8 @@ In these regulations, unless the context otherwise requires,—
 - Act: this definition was inserted, as from 15 July 1999, by regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/182-fisheries-south-east-area-amateur-fishing-amendment-regulations-1999.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/182).
 
 </details>
+
+**Akaroa Harbour taiapure** means the area described in the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/28-fisheries-akaroa-harbour-taiapure-order-2006.md) of the Fisheries (Akaroa Harbour Taiapure) Order 2006
 
 **Barracouta** means a fish of the species *Thyrsites atun*
 
@@ -111,6 +113,8 @@ In these regulations, unless the context otherwise requires,—
 - Barracouta, Blue cod, Blue moki, Bluenose, Blue shark, Bronze shark and Butterfish: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
 
 </details>
+
+**cat's eye** means the shellfish of the species *Turbo smaragdus*
 
 **Chatham Islands rock lobster fishery** means the rock lobster fishery within all that area of New Zealand fisheries waters enclosed by a line commencing at the point 40° 25′S and 178°W on the outer limits of the exclusive economic zone, then proceeding along the outer limits of the zone to the point 51° 50′S and 174° 35′E, then proceeding in a straight line to the point 50° 55′S and 173° 50′E, then proceeding along the outer limits of the zone to the point 48° 15′S and 174°E, then proceeding in a straight line to the point of commencement
 
@@ -257,6 +261,8 @@ In these regulations, unless the context otherwise requires,—
 
 </details>
 
+**Onawe Peninsula marine area** means the area described in the [Schedule](#DLM2418340)
+
 **Porbeagle shark** means a fish of the species *Lamna nasus*
 
 <details><summary>Amendment history</summary>
@@ -320,6 +326,10 @@ In these regulations, unless the context otherwise requires,—
 - School shark, Set net, Seven gilled shark, Skate ray, Spiky dog, Snapper, Stargazer, Tarakihi, Thresher shark, Trevally, Trumpeter, Warehou, White pointer and Wrasse: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
 
 </details>
+
+**sea horse** means a fish of the genus *Hippocampus*
+
+**sea perch** or **Jock Stewart** means a fish of the genus *Helicolenus*
 
 **Set net** includes a gill net or any other sort of net that acts by enmeshing, entrapping, or entangling any fish
 
@@ -430,6 +440,11 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **Akaroa Harbour taiapure**: inserted, on 1 October 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/249-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/249).
+- Regulation 3 **cat's eye**: inserted, on 1 October 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/249-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/249).
+- Regulation 3 **Onawe Peninsula marine area**: inserted, on 1 October 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/249-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/249).
+- Regulation 3 **sea horse**: inserted, on 1 October 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/249-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/249).
+- Regulation 3 **sea perch**: inserted, on 1 October 2009, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/249-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/249).
 - School shark, Set net, Seven gilled shark, Skate ray, Spiky dog, Snapper, Stargazer, Tarakihi, Thresher shark, Trevally, Trumpeter, Warehou, White pointer and Wrasse: these definitions were inserted, as from 30 September 1993, by regulation 2(2) Fisheries (South-East Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
 
 </details>
@@ -694,29 +709,77 @@ No person shall—
 
 <a id="DLM115977"></a>
 
-#### 6C
+#### 6C Akaroa Harbour taiapure: maximum daily number of fish
+
+(1) The following table sets out the maximum daily number of particular species of fish that may be taken or possessed in the Akaroa Harbour taiapure in accordance with subclause (2):
+
+| **Species** | **Maximum daily number** |
+| --- | --- |
+| Blue cod | 3 |
+| Blue moki | 3 |
+| Butterfish | 3 |
+| Cat's eye | 20 |
+| Cockle | 20 |
+| Red cod | 3 |
+| Rock lobster | 3 |
+| Sea perch (Jock Stewart) | 3 |
+| Trumpeter | 3 |
+
+(2) No person may, on any day,—
+
+- (a) take from the taiapure more fish of a species specified in the first column of the table in subclause (1) than the maximum daily number specified in respect of that species in the second column of the table; or
+- (b) possess more than the specified maximum daily number of fish of a specified species in the taiapure; or
+- (c) possess more than the specified maximum daily number of fish of a specified species taken from the taiapure.
+
+(3) No person may, on any day,—
+
+- (a) take more than 10 finfish from the taiapure; or
+- (b) possess more than 10 finfish in the taiapure; or
+- (c) possess more than 10 finfish taken from the taiapure.
+
+(4) A person contravenes this subclause if the person, on any day, takes or possesses more than the maximum daily number of fish specified in this regulation, but not more than 3 times the maximum daily number.
+
+(5) A person contravenes this subclause if the person, on any day, takes or possesses more than 3 times the maximum daily number of fish.
+
+(6) This regulation overrides [regulation 3A](#DLM115950).
 
 <details><summary>Amendment history</summary>
 
-- Regulations 6C to 6F were inserted by regulation 4 Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1991/59).
-- Regulations 6C and 6D were revoked by regulation 5(1) Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 6C: substituted, on 1 October 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/249-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/249).
 
 </details>
-
-*\[Revoked\]*
 
 <a id="DLM115980"></a>
 
-#### 6D
+#### 6D Akaroa Harbour taiapure: prohibition on taking or possessing sea horse
+
+No person may—
+
+- (a) take a sea horse from the Akaroa Harbour taiapure; or
+- (b) possess a sea horse in the taiapure; or
+- (c) possess a sea horse that has been taken from the taiapure.
 
 <details><summary>Amendment history</summary>
 
-- Regulations 6C to 6F were inserted by regulation 4 Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1991/59).
-- Regulations 6C and 6D were revoked by regulation 5(1) Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 4 (SR 1993/288).
+- Regulation 6D: substituted, on 1 October 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/249-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/249).
 
 </details>
 
-*\[Revoked\]*
+<a id="DLM2418332"></a>
+
+#### 6DA Onawe Peninsula marine area: prohibition on taking or possessing shellfish
+
+No person may—
+
+- (a) take shellfish from the Onawe Peninsula marine area; or
+- (b) possess shellfish in the marine area; or
+- (c) possess shellfish that has been taken from the marine area.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6DA: inserted, on 1 October 2009, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/249-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/249).
+
+</details>
 
 <a id="DLM115983"></a>
 
@@ -909,20 +972,20 @@ No person shall use a dragnet in the waters of the Catlins Lake described in reg
 
 #### 8 Offences and penalties
 
-(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of regulations [3A(6)](#DLM115950), [3B to 6B](#DLM115958), [6F to 7](#DLM115985), or [7B(1)(b)](#DLM115997) or [(2)](#DLM115997).
+(1) A person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 if the person contravenes, or fails to comply with, any of regulations [3A(6)](#DLM115950), [3B to 6B](#DLM115958), [6C(4)](#DLM115977), [6D](#DLM115980), [6DA](#DLM2418332), [6F to 7](#DLM115985), or [7B(1)(b)](#DLM115997) or [(2)](#DLM115997).
 
-(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with any of regulations [3A(7)](#DLM115950), [6E](#DLM115983), or [7B(3)](#DLM115997).
+(2) A person commits a serious non-commercial offence and is liable on summary conviction to a fine not exceeding $20,000 if the person contravenes, or fails to comply with any of regulations [3A(7)](#DLM115950), [6C(5)](#DLM115977), [6E](#DLM115983), or [7B(3)](#DLM115997).
 
 (3) It is a defence to a charge of possessing more than the specified maximum daily number of any fish in contravention of these regulations if the defendant satisfies the court that the number of fish possessed in excess of the relevant specified daily number were not taken in breach of the regulations.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 8 was substituted by regulation 5 Fisheries (South-East Area Amateur Fishing) Regulations 1986, Amendment No 2 (SR 1991/59).
-- Subclauses (5) and (6) of the previous regulation 8 were inserted, as from 15 July 1999, by regulation [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/182-fisheries-south-east-area-amateur-fishing-amendment-regulations-1999.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations 1999 (SR 1999/182).
 - Regulation 8 was substituted, as from 1 October 2001, by regulation [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/274-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2001.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2001 (SR 2001/274).
-- Regulation 8(1): amended, on 20 November 2008, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/408-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-3-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 3) 2008 (SR 2008/408).
+- Regulation 8(1): amended, on 1 October 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/249-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/249).
+- Regulation 8(1): amended, on 20 November 2008, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/408-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-3-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 3) 2008 (SR 2008/408).
 - Regulation 8(1): amended, on 1 October 2008, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/276-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/276).
 - Subclause (1) was amended, as from 21 October 2004, by regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/332-fisheries-south-east-area-amateur-fishing-amendment-regulations-2004.md) Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2004 (SR 2004/332) by substituting the expression “7” for the expression “7A”.
+- Regulation 8(2): amended, on 1 October 2009, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/249-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/249).
 - Regulation 8(2): amended, on 1 October 2008, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/276-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2008.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2008 (SR 2008/276).
 
 </details>
@@ -933,17 +996,28 @@ No person shall use a dragnet in the waters of the Catlins Lake described in reg
 
 The Fisheries (Christchurch Amateur Fishing) Notice 1983 (SR 1983/305) and the Fisheries (Chatham Islands Amateur Fishing) Notice 1983 (SR 1983/306) are hereby revoked.
 
+<a id="DLM2418340"></a>
+
+## Schedule Onawe Peninsula marine area
+
+r3
+
+<details><summary>Amendment history</summary>
+
+- Schedule: added, on 1 October 2009, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/249-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2009.md) of the Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2009 (SR 2009/249).
+
+</details>
+
+All the marine and estuarine waters surrounding Onawe Peninsula in Akaroa Harbour that are enclosed by a line—
+
+- (a) commencing at a point east of the southernmost point of Onawe Flat Road on the eastern coast of Onawe Peninsula at 43°45.79′S and 172°55.63′E; then
+- (b) proceeding in a north-easterly direction for 50m to a point at 43°45.78′S and 172°55.67′E; then
+- (c) proceeding south and then north along a line every point of which is 50m from the mean high-water springs mark of Onawe Peninsula to a point 50m off the coast on the western side of the peninsula at 43°45.82′S and 172°55.54′E; then
+- (d) proceeding in a north-easterly direction for 50m to a point south-west of the most southern point of Onawe Flat Road on the western coast of Onawe Peninsula at 43°45.80′S and 172°55.58′E.
+
 P G MILLEN,
 
 Clerk of the Executive Council.
-
-<a id="DLM116110"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations replace the Fisheries (Christchurch Amateur Fishing) Notice 1983, the Fisheries (Chatham Islands Amateur Fishing) Notice 1983 and the part of the Fisheries (Maori Eel Fisheries) Notice 1983 that relates to Lake Forsyth, and impose similar prohibitions and controls. They should be considered in conjunction with the [Fisheries (Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) (SR 1986/221) which impose prohibitions and controls of nationwide application.
 
 Issued under the authority of the Regulations Act 1936.
 
@@ -953,13 +1027,17 @@ Date of notification in *Gazette*: 4 September 1986.
 
 ### 1 General
 
-This is an eprint of the Fisheries (South-East Area Amateur Fishing) Regulations 1986. It incorporates all the amendments to the regulations as at 1 June 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Fisheries (South-East Area Amateur Fishing) Regulations 1986. It incorporates all the amendments to the regulations as at 1 October 2009. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
 
 ### 3 List of amendments incorporated in this eprint (most recent first)
+
+[Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/249-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2009.md) (SR 2009/249)
 
 [Fisheries (South-East Area Amateur Fishing) Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/102-fisheries-south-east-area-amateur-fishing-amendment-regulations-2009.md) (SR 2009/102)
 
